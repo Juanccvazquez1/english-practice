@@ -15396,6 +15396,3409 @@
      "id": "mp-b1-10-4-30"
     }
    ]
+  },
+  {
+   "id": "mp-b1-fx-1",
+   "level": "B1",
+   "group": "Fix your mistakes",
+   "title": "Plans: plan to, I'm planning to, going to, will",
+   "intro": "Use plan, want, hope and decide + to + verb. For arranged plans, use am / is / are + verb-ing. Use going to for decided plans, and will for quick decisions, opinions and promises.",
+   "watch": [
+    {
+     "wrong": "I planned visit them.",
+     "right": "I'm planning to visit them.",
+     "why": "After plan, want, hope and decide use to + verb."
+    },
+    {
+     "wrong": "I plan visit another country.",
+     "right": "I plan to visit another country.",
+     "why": "Do not forget to before the verb."
+    },
+    {
+     "wrong": "I visiting my parents next week.",
+     "right": "I'm visiting my parents next week.",
+     "why": "Present continuous needs am / is / are."
+    }
+   ],
+   "items": [
+    {
+     "type": "translate",
+     "prompt": "Estoy planeando visitar a mis abuelos en diciembre.",
+     "answers": [
+      "I'm planning to visit my grandparents in December.",
+      "I am planning to visit my grandparents in December.",
+      "I'm planning to visit my grandparents in December"
+     ],
+     "explain": "Plan + to + verb.",
+     "id": "mp-b1-fx-1-1"
+    },
+    {
+     "type": "gap",
+     "prompt": "I'm planning ___ buy a new phone next month.",
+     "answers": [
+      "to"
+     ],
+     "explain": "After plan, want, hope and decide, use to + verb.",
+     "id": "mp-b1-fx-1-2"
+    },
+    {
+     "type": "gap",
+     "prompt": "My brother ___ visiting his friends in Cancún next weekend. (be)",
+     "answers": [
+      "is"
+     ],
+     "explain": "Present continuous for plans = am / is / are + verb-ing.",
+     "id": "mp-b1-fx-1-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "I ___ my grandparents in July.",
+     "options": [
+      "plan visit",
+      "plan to visit",
+      "am plan to visit"
+     ],
+     "answer": 1,
+     "explain": "After plan, want, hope and decide, use to + verb.",
+     "id": "mp-b1-fx-1-4"
+    },
+    {
+     "type": "fix",
+     "prompt": "I planned visit my aunt in Monterrey this summer.",
+     "answers": [
+      "I planned to visit my aunt in Monterrey this summer.",
+      "I'm planning to visit my aunt in Monterrey this summer.",
+      "I am planning to visit my aunt in Monterrey this summer."
+     ],
+     "explain": "After planned use to + verb.",
+     "id": "mp-b1-fx-1-5"
+    },
+    {
+     "type": "gap",
+     "prompt": "She decided ___ look for a new job.",
+     "answers": [
+      "to"
+     ],
+     "explain": "After plan, want, hope and decide, use to + verb.",
+     "id": "mp-b1-fx-1-6"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I'm",
+      "planning",
+      "to",
+      "start",
+      "a",
+      "new",
+      "course",
+      "next",
+      "month."
+     ],
+     "answers": [
+      "I'm planning to start a new course next month."
+     ],
+     "explain": "After plan, want, hope and decide, use to + verb.",
+     "id": "mp-b1-fx-1-7"
+    },
+    {
+     "type": "gap",
+     "prompt": "___ meeting my boss at nine tomorrow. It's in my calendar. (I)",
+     "answers": [
+      "I'm",
+      "I am"
+     ],
+     "explain": "Present continuous for plans = am / is / are + verb-ing.",
+     "id": "mp-b1-fx-1-8"
+    },
+    {
+     "type": "choice",
+     "prompt": "Next Sunday I ___ my cousins. We arranged it already.",
+     "options": [
+      "visiting",
+      "am visiting",
+      "visit going"
+     ],
+     "answer": 1,
+     "explain": "Present continuous for plans = am / is / are + verb-ing.",
+     "id": "mp-b1-fx-1-9"
+    },
+    {
+     "type": "fix",
+     "prompt": "My friends plan open a restaurant next year.",
+     "answers": [
+      "My friends plan to open a restaurant next year.",
+      "My friends are planning to open a restaurant next year."
+     ],
+     "explain": "After plan, want, hope and decide, use to + verb.",
+     "id": "mp-b1-fx-1-10"
+    },
+    {
+     "type": "gap",
+     "prompt": "Look at those black clouds! It is ___ rain.",
+     "answers": [
+      "going to"
+     ],
+     "explain": "Use going to for a plan you already decided or for a prediction with evidence.",
+     "id": "mp-b1-fx-1-11"
+    },
+    {
+     "type": "translate",
+     "prompt": "Espero pasar el examen.",
+     "answers": [
+      "I hope to pass the exam.",
+      "I hope I pass the exam.",
+      "I hope I'll pass the exam.",
+      "I hope I will pass the exam."
+     ],
+     "explain": "Hope + to + verb.",
+     "id": "mp-b1-fx-1-12"
+    },
+    {
+     "type": "gap",
+     "prompt": "They hope ___ move to a bigger house soon.",
+     "answers": [
+      "to"
+     ],
+     "explain": "After plan, want, hope and decide, use to + verb.",
+     "id": "mp-b1-fx-1-13"
+    },
+    {
+     "type": "choice",
+     "prompt": "A: I can't open this jar. B: Give it to me. I ___ you.",
+     "options": [
+      "will help",
+      "am going to help",
+      "am helping"
+     ],
+     "answer": 0,
+     "explain": "Use will for a decision made now, an opinion or a promise.",
+     "id": "mp-b1-fx-1-14"
+    },
+    {
+     "type": "fix",
+     "prompt": "I meeting my dentist at four tomorrow.",
+     "answers": [
+      "I'm meeting my dentist at four tomorrow.",
+      "I am meeting my dentist at four tomorrow."
+     ],
+     "explain": "Do not forget am / is / are before verb-ing.",
+     "id": "mp-b1-fx-1-15"
+    },
+    {
+     "type": "gap",
+     "prompt": "We ___ having dinner with my aunt on Saturday. Everything is arranged. (be)",
+     "answers": [
+      "are"
+     ],
+     "explain": "Present continuous for plans = am / is / are + verb-ing.",
+     "id": "mp-b1-fx-1-16"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "We",
+      "are",
+      "visiting",
+      "my",
+      "grandmother",
+      "on",
+      "Sunday."
+     ],
+     "answers": [
+      "We are visiting my grandmother on Sunday."
+     ],
+     "explain": "Present continuous for plans = am / is / are + verb-ing.",
+     "id": "mp-b1-fx-1-17"
+    },
+    {
+     "type": "gap",
+     "prompt": "Oh, there's no milk. I ___ buy some. I'm going to the store anyway. (decision now)",
+     "answers": [
+      "will",
+      "'ll"
+     ],
+     "explain": "Use will for a decision made now, an opinion or a promise.",
+     "id": "mp-b1-fx-1-18"
+    },
+    {
+     "type": "choice",
+     "prompt": "Look! That car is going very fast. It ___ crash!",
+     "options": [
+      "will",
+      "is going to",
+      "is crash"
+     ],
+     "answer": 1,
+     "explain": "Use going to for a plan you already decided or for a prediction with evidence.",
+     "id": "mp-b1-fx-1-19"
+    },
+    {
+     "type": "fix",
+     "prompt": "We decided buy a house near the beach.",
+     "answers": [
+      "We decided to buy a house near the beach."
+     ],
+     "explain": "After plan, want, hope and decide, use to + verb.",
+     "id": "mp-b1-fx-1-20"
+    },
+    {
+     "type": "translate",
+     "prompt": "Decidimos mudarnos a otra ciudad.",
+     "answers": [
+      "We decided to move to another city.",
+      "We've decided to move to another city."
+     ],
+     "explain": "Decide + to + verb.",
+     "id": "mp-b1-fx-1-21"
+    },
+    {
+     "type": "gap",
+     "prompt": "I think the test ___ be easy. (opinion, positive)",
+     "answers": [
+      "will"
+     ],
+     "explain": "Use will for a decision made now, an opinion or a promise.",
+     "id": "mp-b1-fx-1-22"
+    },
+    {
+     "type": "gap",
+     "prompt": "Don't worry. I ___ tell anyone your secret. (promise, negative)",
+     "answers": [
+      "won't",
+      "will not"
+     ],
+     "explain": "Use will for a decision made now, an opinion or a promise.",
+     "id": "mp-b1-fx-1-23"
+    },
+    {
+     "type": "choice",
+     "prompt": "She ___ study medicine. She decided last year.",
+     "options": [
+      "wants",
+      "wants to",
+      "want to"
+     ],
+     "answer": 1,
+     "explain": "After plan, want, hope and decide, use to + verb.",
+     "id": "mp-b1-fx-1-24"
+    },
+    {
+     "type": "fix",
+     "prompt": "They traveling to Spain in December.",
+     "answers": [
+      "They're traveling to Spain in December.",
+      "They are traveling to Spain in December.",
+      "They're travelling to Spain in December.",
+      "They are travelling to Spain in December."
+     ],
+     "explain": "Present continuous for plans = am / is / are + verb-ing.",
+     "id": "mp-b1-fx-1-25"
+    },
+    {
+     "type": "gap",
+     "prompt": "I ___ to visit Peru next year, but I haven't bought tickets yet. (plan, present continuous)",
+     "answers": [
+      "am planning",
+      "'m planning"
+     ],
+     "explain": "Use am / is / are + planning, then to + verb.",
+     "id": "mp-b1-fx-1-26"
+    },
+    {
+     "type": "gap",
+     "prompt": "They ___ planning to move this year. (negative)",
+     "answers": [
+      "aren't",
+      "are not"
+     ],
+     "explain": "Present continuous for plans = am / is / are + verb-ing.",
+     "id": "mp-b1-fx-1-27"
+    },
+    {
+     "type": "gap",
+     "prompt": "My sister wants ___ be a doctor.",
+     "answers": [
+      "to"
+     ],
+     "explain": "After plan, want, hope and decide, use to + verb.",
+     "id": "mp-b1-fx-1-28"
+    },
+    {
+     "type": "choice",
+     "prompt": "I hope ___ you again soon.",
+     "options": [
+      "see",
+      "seeing",
+      "to see"
+     ],
+     "answer": 2,
+     "explain": "After plan, want, hope and decide, use to + verb.",
+     "id": "mp-b1-fx-1-29"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I",
+      "promise",
+      "I",
+      "won't",
+      "be",
+      "late."
+     ],
+     "answers": [
+      "I promise I won't be late."
+     ],
+     "explain": "Use will for a decision made now, an opinion or a promise.",
+     "id": "mp-b1-fx-1-30"
+    },
+    {
+     "type": "translate",
+     "prompt": "Mañana veo a mi dentista a las cuatro; ya tengo la cita.",
+     "answers": [
+      "I'm seeing my dentist at four tomorrow.",
+      "I am seeing my dentist at four tomorrow.",
+      "I'm going to see my dentist at four tomorrow.",
+      "I am going to see my dentist at four tomorrow.",
+      "I'm meeting my dentist at four tomorrow.",
+      "I am meeting my dentist at four tomorrow."
+     ],
+     "explain": "Present continuous for plans = am / is / are + verb-ing.",
+     "id": "mp-b1-fx-1-31"
+    },
+    {
+     "type": "gap",
+     "prompt": "He ___ planning to sell his car.",
+     "answers": [
+      "is"
+     ],
+     "explain": "Present continuous for plans = am / is / are + verb-ing.",
+     "id": "mp-b1-fx-1-32"
+    },
+    {
+     "type": "choice",
+     "prompt": "I think people ___ more electric cars in the future.",
+     "options": [
+      "will use",
+      "is using",
+      "use to"
+     ],
+     "answer": 0,
+     "explain": "Use will for a decision made now, an opinion or a promise.",
+     "id": "mp-b1-fx-1-33"
+    },
+    {
+     "type": "fix",
+     "prompt": "Tomorrow we having lunch with my parents.",
+     "answers": [
+      "Tomorrow we're having lunch with my parents.",
+      "Tomorrow we are having lunch with my parents."
+     ],
+     "explain": "Present continuous for plans = am / is / are + verb-ing.",
+     "id": "mp-b1-fx-1-34"
+    },
+    {
+     "type": "gap",
+     "prompt": "She hopes ___ pass the exam this time.",
+     "answers": [
+      "to"
+     ],
+     "explain": "After plan, want, hope and decide, use to + verb.",
+     "id": "mp-b1-fx-1-35"
+    },
+    {
+     "type": "translate",
+     "prompt": "Hace mucho calor. Voy a abrir la ventana ahora mismo.",
+     "answers": [
+      "It's very hot. I'll open the window now.",
+      "It is very hot. I'll open the window now.",
+      "It's very hot. I will open the window now.",
+      "It is very hot. I will open the window now.",
+      "It's very hot. I'm going to open the window now.",
+      "It is very hot. I am going to open the window now.",
+      "It's very hot. I'll open the window right now.",
+      "It's very hot. I will open the window right now."
+     ],
+     "explain": "Use will for a decision made now, an opinion or a promise.",
+     "id": "mp-b1-fx-1-36"
+    },
+    {
+     "type": "choice",
+     "prompt": "We ___ at the airport at 6 a.m. tomorrow. Our taxi is booked.",
+     "options": [
+      "are meeting",
+      "will meeting",
+      "meeting"
+     ],
+     "answer": 0,
+     "explain": "Present continuous for plans = am / is / are + verb-ing.",
+     "id": "mp-b1-fx-1-37"
+    },
+    {
+     "type": "gap",
+     "prompt": "What ___ you doing this weekend? Do you have plans? (be)",
+     "answers": [
+      "are"
+     ],
+     "explain": "Present continuous for plans = am / is / are + verb-ing.",
+     "id": "mp-b1-fx-1-38"
+    },
+    {
+     "type": "fix",
+     "prompt": "She hopes get a better job next year.",
+     "answers": [
+      "She hopes to get a better job next year."
+     ],
+     "explain": "After plan, want, hope and decide, use to + verb.",
+     "id": "mp-b1-fx-1-39"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Are",
+      "you",
+      "going",
+      "to",
+      "travel",
+      "this",
+      "summer?"
+     ],
+     "answers": [
+      "Are you going to travel this summer?"
+     ],
+     "explain": "Use going to for a plan you already decided or for a prediction with evidence.",
+     "id": "mp-b1-fx-1-40"
+    }
+   ]
+  },
+  {
+   "id": "mp-b1-fx-2",
+   "level": "B1",
+   "group": "Fix your mistakes",
+   "title": "Right now: be + -ing (I'm working, not I working)",
+   "intro": "Use am, is or are + verb-ing for actions happening now. Do not forget the verb be. Say at the moment or right now, and remember look for is not the same as look forward to.",
+   "watch": [
+    {
+     "wrong": "I looking for a job.",
+     "right": "I'm looking for a job.",
+     "why": "Present continuous needs am / is / are before the -ing verb."
+    },
+    {
+     "wrong": "In this moment I am busy.",
+     "right": "At the moment I am busy.",
+     "why": "Say at the moment or right now."
+    },
+    {
+     "wrong": "I'm looking for seeing the park.",
+     "right": "I'm looking forward to seeing the park.",
+     "why": "Look for = find. Look forward to + -ing = feel happy about the future."
+    }
+   ],
+   "items": [
+    {
+     "type": "gap",
+     "prompt": "Right now, ___ looking for a new job.",
+     "answers": [
+      "I'm",
+      "I am"
+     ],
+     "explain": "Present continuous = am / is / are + verb-ing. Never leave out be.",
+     "id": "mp-b1-fx-2-1"
+    },
+    {
+     "type": "gap",
+     "prompt": "Shh! The baby ___ sleeping right now. (be)",
+     "answers": [
+      "is"
+     ],
+     "explain": "Present continuous = am / is / are + verb-ing. Never leave out be.",
+     "id": "mp-b1-fx-2-2"
+    },
+    {
+     "type": "gap",
+     "prompt": "At the moment, my parents ___ watching TV. (be)",
+     "answers": [
+      "are"
+     ],
+     "explain": "Present continuous = am / is / are + verb-ing. Never leave out be.",
+     "id": "mp-b1-fx-2-3"
+    },
+    {
+     "type": "gap",
+     "prompt": "___ working at the moment, so call me later. (I, negative)",
+     "answers": [
+      "I'm not",
+      "I am not"
+     ],
+     "explain": "Negative: am / is / are + not + verb-ing.",
+     "id": "mp-b1-fx-2-4"
+    },
+    {
+     "type": "gap",
+     "prompt": "___ you working right now?",
+     "answers": [
+      "Are"
+     ],
+     "explain": "Questions: put am / is / are before the subject.",
+     "id": "mp-b1-fx-2-5"
+    },
+    {
+     "type": "gap",
+     "prompt": "Where ___ she going right now? (be)",
+     "answers": [
+      "is"
+     ],
+     "explain": "Present continuous = am / is / are + verb-ing. Never leave out be.",
+     "id": "mp-b1-fx-2-6"
+    },
+    {
+     "type": "gap",
+     "prompt": "I usually drink tea, but today I am ___ coffee. (drink)",
+     "answers": [
+      "drinking"
+     ],
+     "explain": "Use present continuous for something different from the usual habit.",
+     "id": "mp-b1-fx-2-7"
+    },
+    {
+     "type": "gap",
+     "prompt": "He ___ to work by bus every day. (go)",
+     "answers": [
+      "goes"
+     ],
+     "explain": "Use present simple for habits and routines.",
+     "id": "mp-b1-fx-2-8"
+    },
+    {
+     "type": "gap",
+     "prompt": "I ___ the answer to question five. (know)",
+     "answers": [
+      "know"
+     ],
+     "explain": "Know is a state verb: do not use -ing.",
+     "id": "mp-b1-fx-2-9"
+    },
+    {
+     "type": "gap",
+     "prompt": "She ___ a new phone, but it is too expensive. (want)",
+     "answers": [
+      "wants"
+     ],
+     "explain": "Want is a state verb: use present simple, not -ing.",
+     "id": "mp-b1-fx-2-10"
+    },
+    {
+     "type": "gap",
+     "prompt": "I can't find my keys. I'm ___ for them. (look)",
+     "answers": [
+      "looking"
+     ],
+     "explain": "Look for = try to find something.",
+     "id": "mp-b1-fx-2-11"
+    },
+    {
+     "type": "gap",
+     "prompt": "I'm looking ___ to seeing my cousins this weekend.",
+     "answers": [
+      "forward"
+     ],
+     "explain": "Look forward to + -ing = feel happy about something in the future.",
+     "id": "mp-b1-fx-2-12"
+    },
+    {
+     "type": "gap",
+     "prompt": "They ___ living in Puebla this year, but usually they live in Oaxaca. (be)",
+     "answers": [
+      "are"
+     ],
+     "explain": "Present continuous = am / is / are + verb-ing. Never leave out be.",
+     "id": "mp-b1-fx-2-13"
+    },
+    {
+     "type": "gap",
+     "prompt": "Look! It ___ raining. (be)",
+     "answers": [
+      "is"
+     ],
+     "explain": "Present continuous = am / is / are + verb-ing. Never leave out be.",
+     "id": "mp-b1-fx-2-14"
+    },
+    {
+     "type": "gap",
+     "prompt": "I'm looking forward ___ seeing the park tomorrow.",
+     "answers": [
+      "to"
+     ],
+     "explain": "Look forward to + -ing: to is a preposition here.",
+     "id": "mp-b1-fx-2-15"
+    },
+    {
+     "type": "gap",
+     "prompt": "My sister is studying ___ the moment.",
+     "answers": [
+      "at"
+     ],
+     "explain": "Say at the moment, not in this moment.",
+     "id": "mp-b1-fx-2-16"
+    },
+    {
+     "type": "choice",
+     "prompt": "Right now my sister ___ in the kitchen.",
+     "options": [
+      "cooks",
+      "is cooking",
+      "cooking"
+     ],
+     "answer": 1,
+     "explain": "Right now = present continuous.",
+     "id": "mp-b1-fx-2-17"
+    },
+    {
+     "type": "choice",
+     "prompt": "I ___ this song. It's great!",
+     "options": [
+      "am liking",
+      "like",
+      "liking"
+     ],
+     "answer": 1,
+     "explain": "Like is a state verb: do not use -ing.",
+     "id": "mp-b1-fx-2-18"
+    },
+    {
+     "type": "choice",
+     "prompt": "___ the moment I'm waiting for the bus.",
+     "options": [
+      "In this",
+      "At the",
+      "On the"
+     ],
+     "answer": 1,
+     "explain": "Say at the moment.",
+     "id": "mp-b1-fx-2-19"
+    },
+    {
+     "type": "choice",
+     "prompt": "I love that band! I'm ___ the concert on Friday.",
+     "options": [
+      "looking for",
+      "looking forward to",
+      "looking forward"
+     ],
+     "answer": 1,
+     "explain": "Look forward to = feel happy about a future event.",
+     "id": "mp-b1-fx-2-20"
+    },
+    {
+     "type": "choice",
+     "prompt": "Excuse me, I'm ___ the train station. Where is it?",
+     "options": [
+      "looking for",
+      "looking forward to",
+      "looking forward"
+     ],
+     "answer": 0,
+     "explain": "Look for = try to find.",
+     "id": "mp-b1-fx-2-21"
+    },
+    {
+     "type": "choice",
+     "prompt": "How often ___ you go to the gym?",
+     "options": [
+      "are",
+      "do",
+      "does"
+     ],
+     "answer": 1,
+     "explain": "Habits use present simple: do you + verb.",
+     "id": "mp-b1-fx-2-22"
+    },
+    {
+     "type": "choice",
+     "prompt": "Be quiet! The teacher ___ to us.",
+     "options": [
+      "talks",
+      "is talking",
+      "talking"
+     ],
+     "answer": 1,
+     "explain": "Now = am / is / are + verb-ing.",
+     "id": "mp-b1-fx-2-23"
+    },
+    {
+     "type": "choice",
+     "prompt": "She ___ at the moment.",
+     "options": [
+      "isn't working",
+      "not working",
+      "doesn't working"
+     ],
+     "answer": 0,
+     "explain": "Negative: is not + verb-ing.",
+     "id": "mp-b1-fx-2-24"
+    },
+    {
+     "type": "fix",
+     "prompt": "I looking for a job.",
+     "answers": [
+      "I'm looking for a job.",
+      "I am looking for a job."
+     ],
+     "explain": "Do not forget be before the -ing verb.",
+     "id": "mp-b1-fx-2-25"
+    },
+    {
+     "type": "fix",
+     "prompt": "She working today.",
+     "answers": [
+      "She is working today.",
+      "She's working today."
+     ],
+     "explain": "Present continuous needs is after she.",
+     "id": "mp-b1-fx-2-26"
+    },
+    {
+     "type": "fix",
+     "prompt": "They playing football in the park right now.",
+     "answers": [
+      "They are playing football in the park right now.",
+      "They're playing football in the park right now."
+     ],
+     "explain": "Use are with they.",
+     "id": "mp-b1-fx-2-27"
+    },
+    {
+     "type": "fix",
+     "prompt": "In this moment I am studying for my exam.",
+     "answers": [
+      "At the moment I am studying for my exam.",
+      "At the moment I'm studying for my exam.",
+      "Right now I am studying for my exam.",
+      "Right now I'm studying for my exam."
+     ],
+     "explain": "Say at the moment or right now.",
+     "id": "mp-b1-fx-2-28"
+    },
+    {
+     "type": "fix",
+     "prompt": "I am wanting a glass of water.",
+     "answers": [
+      "I want a glass of water."
+     ],
+     "explain": "Want is a state verb: no -ing.",
+     "id": "mp-b1-fx-2-29"
+    },
+    {
+     "type": "fix",
+     "prompt": "I am looking for seeing the park tomorrow.",
+     "answers": [
+      "I am looking forward to seeing the park tomorrow.",
+      "I'm looking forward to seeing the park tomorrow."
+     ],
+     "explain": "Look for = find. Look forward to + -ing = feel excited.",
+     "id": "mp-b1-fx-2-30"
+    },
+    {
+     "type": "fix",
+     "prompt": "She is looking forward to meet her cousins.",
+     "answers": [
+      "She is looking forward to meeting her cousins.",
+      "She's looking forward to meeting her cousins."
+     ],
+     "explain": "After look forward to use -ing.",
+     "id": "mp-b1-fx-2-31"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "right",
+      "now?",
+      "working",
+      "Are",
+      "you"
+     ],
+     "answers": [
+      "Are you working right now?"
+     ],
+     "explain": "Questions start with am / is / are.",
+     "id": "mp-b1-fx-2-32"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "moment.",
+      "at",
+      "I'm",
+      "the",
+      "not",
+      "working"
+     ],
+     "answers": [
+      "I'm not working at the moment."
+     ],
+     "explain": "Negative: be + not + verb-ing.",
+     "id": "mp-b1-fx-2-33"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "doing",
+      "is",
+      "What",
+      "he",
+      "right",
+      "now?"
+     ],
+     "answers": [
+      "What is he doing right now?"
+     ],
+     "explain": "Question word + is + subject + verb-ing.",
+     "id": "mp-b1-fx-2-34"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "she",
+      "Is",
+      "studying",
+      "at",
+      "the",
+      "moment?"
+     ],
+     "answers": [
+      "Is she studying at the moment?"
+     ],
+     "explain": "Questions start with is.",
+     "id": "mp-b1-fx-2-35"
+    },
+    {
+     "type": "translate",
+     "prompt": "Estoy buscando mis llaves en este momento.",
+     "answers": [
+      "I'm looking for my keys at the moment.",
+      "I'm looking for my keys right now.",
+      "I am looking for my keys at the moment.",
+      "I am looking for my keys right now.",
+      "At the moment I'm looking for my keys.",
+      "At the moment I am looking for my keys.",
+      "Right now I'm looking for my keys.",
+      "Right now I am looking for my keys."
+     ],
+     "explain": "Look for = try to find; at the moment = right now.",
+     "id": "mp-b1-fx-2-36"
+    },
+    {
+     "type": "translate",
+     "prompt": "Tengo muchas ganas de ver a mi abuela.",
+     "answers": [
+      "I'm looking forward to seeing my grandmother.",
+      "I am looking forward to seeing my grandmother.",
+      "I'm looking forward to seeing my grandma.",
+      "I am looking forward to seeing my grandma."
+     ],
+     "explain": "Look forward to + -ing.",
+     "id": "mp-b1-fx-2-37"
+    },
+    {
+     "type": "translate",
+     "prompt": "Mi hermano no está trabajando hoy.",
+     "answers": [
+      "My brother isn't working today.",
+      "My brother is not working today.",
+      "My brother's not working today."
+     ],
+     "explain": "Negative: is not + verb-ing.",
+     "id": "mp-b1-fx-2-38"
+    },
+    {
+     "type": "translate",
+     "prompt": "¿Qué estás haciendo ahora?",
+     "answers": [
+      "What are you doing now?",
+      "What are you doing right now?",
+      "What are you doing at the moment?"
+     ],
+     "explain": "Question: What + are you + verb-ing?",
+     "id": "mp-b1-fx-2-39"
+    },
+    {
+     "type": "translate",
+     "prompt": "Ella quiere un café ahora.",
+     "answers": [
+      "She wants a coffee now.",
+      "She wants a coffee right now.",
+      "She wants a coffee at the moment."
+     ],
+     "explain": "Want is a state verb: no -ing.",
+     "id": "mp-b1-fx-2-40"
+    }
+   ]
+  },
+  {
+   "id": "mp-b1-fx-3",
+   "level": "B1",
+   "group": "Fix your mistakes",
+   "title": "used to + base verb (I used to go)",
+   "intro": "Use used to + base verb for a habit or state in the past that is not true now. After did / didn't, use use: Did you use to…? I didn't use to…",
+   "watch": [
+    {
+     "wrong": "I used to went to school by bus.",
+     "right": "I used to go to school by bus.",
+     "why": "After used to, always use the base verb."
+    },
+    {
+     "wrong": "He used to be some friendly.",
+     "right": "He used to be really friendly.",
+     "why": "Some is not an adverb. Use really or very before an adjective."
+    },
+    {
+     "wrong": "Did you used to live here?",
+     "right": "Did you use to live here?",
+     "why": "After did / didn't, use use (not used)."
+    }
+   ],
+   "items": [
+    {
+     "type": "gap",
+     "prompt": "When I was a child, I used to ___ football in the street every afternoon. (play)",
+     "answers": [
+      "play"
+     ],
+     "explain": "After used to, always use the base verb.",
+     "id": "mp-b1-fx-3-1"
+    },
+    {
+     "type": "gap",
+     "prompt": "My grandfather used to ___ us stories before bed. (tell)",
+     "answers": [
+      "tell"
+     ],
+     "explain": "After used to, always use the base verb.",
+     "id": "mp-b1-fx-3-2"
+    },
+    {
+     "type": "gap",
+     "prompt": "We ___ to live in Cuautla, but now we live in Cuernavaca.",
+     "answers": [
+      "used"
+     ],
+     "explain": "Use used to + base verb for a past habit that is finished.",
+     "id": "mp-b1-fx-3-3"
+    },
+    {
+     "type": "gap",
+     "prompt": "I didn't ___ to like vegetables when I was small.",
+     "answers": [
+      "use"
+     ],
+     "explain": "In negatives and questions use use (not used) after did / didn't.",
+     "id": "mp-b1-fx-3-4"
+    },
+    {
+     "type": "gap",
+     "prompt": "She ___ use to drive to work, but now she takes the bus. (negative)",
+     "answers": [
+      "didn't",
+      "did not"
+     ],
+     "explain": "In negatives and questions use use (not used) after did / didn't.",
+     "id": "mp-b1-fx-3-5"
+    },
+    {
+     "type": "gap",
+     "prompt": "___ you use to walk to school when you were ten?",
+     "answers": [
+      "Did"
+     ],
+     "explain": "Questions about past habits start with Did + use to.",
+     "id": "mp-b1-fx-3-6"
+    },
+    {
+     "type": "gap",
+     "prompt": "There used to ___ a small cinema on our street. (be)",
+     "answers": [
+      "be"
+     ],
+     "explain": "After used to, always use the base verb.",
+     "id": "mp-b1-fx-3-7"
+    },
+    {
+     "type": "gap",
+     "prompt": "We never ___ to have a car, so we took the bus everywhere.",
+     "answers": [
+      "used"
+     ],
+     "explain": "Use used to + base verb for a past habit that is finished.",
+     "id": "mp-b1-fx-3-8"
+    },
+    {
+     "type": "gap",
+     "prompt": "My sister ___ to share a room with me when we were kids.",
+     "answers": [
+      "used"
+     ],
+     "explain": "Use used to + base verb for a past habit that is finished.",
+     "id": "mp-b1-fx-3-9"
+    },
+    {
+     "type": "gap",
+     "prompt": "Where did you ___ to work before this job?",
+     "answers": [
+      "use"
+     ],
+     "explain": "In negatives and questions use use (not used) after did / didn't.",
+     "id": "mp-b1-fx-3-10"
+    },
+    {
+     "type": "gap",
+     "prompt": "In my last job, we used to ___ meetings every Monday. (have)",
+     "answers": [
+      "have"
+     ],
+     "explain": "After used to, always use the base verb.",
+     "id": "mp-b1-fx-3-11"
+    },
+    {
+     "type": "gap",
+     "prompt": "I ___ to hate mornings, but now I love them.",
+     "answers": [
+      "used"
+     ],
+     "explain": "Use used to + base verb for a past habit that is finished.",
+     "id": "mp-b1-fx-3-12"
+    },
+    {
+     "type": "gap",
+     "prompt": "Did your family ___ to travel every summer?",
+     "answers": [
+      "use"
+     ],
+     "explain": "In negatives and questions use use (not used) after did / didn't.",
+     "id": "mp-b1-fx-3-13"
+    },
+    {
+     "type": "gap",
+     "prompt": "I ___ use to stay up late, because my mum was very strict. (negative)",
+     "answers": [
+      "didn't",
+      "did not"
+     ],
+     "explain": "In negatives and questions use use (not used) after did / didn't.",
+     "id": "mp-b1-fx-3-14"
+    },
+    {
+     "type": "gap",
+     "prompt": "Our neighbours used to ___ loud music every weekend. (play)",
+     "answers": [
+      "play"
+     ],
+     "explain": "After used to, always use the base verb.",
+     "id": "mp-b1-fx-3-15"
+    },
+    {
+     "type": "gap",
+     "prompt": "I used to visit my aunt every week, but last Friday I ___ her only for an hour. (visit)",
+     "answers": [
+      "visited"
+     ],
+     "explain": "One time in the past uses the simple past, not used to.",
+     "id": "mp-b1-fx-3-16"
+    },
+    {
+     "type": "choice",
+     "prompt": "When I was a child, I used to ___ in a small house.",
+     "options": [
+      "lived",
+      "live",
+      "living"
+     ],
+     "answer": 1,
+     "explain": "After used to, use the base verb.",
+     "id": "mp-b1-fx-3-17"
+    },
+    {
+     "type": "choice",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "I used to went to school by bus.",
+      "I used to go to school by bus.",
+      "I used to going to school by bus."
+     ],
+     "answer": 1,
+     "explain": "After used to, use the base verb: go.",
+     "id": "mp-b1-fx-3-18"
+    },
+    {
+     "type": "choice",
+     "prompt": "My first boss used to be ___ friendly. He always smiled.",
+     "options": [
+      "some",
+      "really",
+      "a lot"
+     ],
+     "answer": 1,
+     "explain": "Use really or very before an adjective. Some is not an adverb.",
+     "id": "mp-b1-fx-3-19"
+    },
+    {
+     "type": "choice",
+     "prompt": "___ you use to play video games when you were younger?",
+     "options": [
+      "Were",
+      "Did",
+      "Do"
+     ],
+     "answer": 1,
+     "explain": "Questions about past habits start with Did.",
+     "id": "mp-b1-fx-3-20"
+    },
+    {
+     "type": "choice",
+     "prompt": "Yesterday it rained, so we ___ at home.",
+     "options": [
+      "used to stay",
+      "stayed",
+      "use to stay"
+     ],
+     "answer": 1,
+     "explain": "One time in the past uses the simple past.",
+     "id": "mp-b1-fx-3-21"
+    },
+    {
+     "type": "choice",
+     "prompt": "We ___ have a dog, but it died two years ago.",
+     "options": [
+      "use to",
+      "used to",
+      "were use to"
+     ],
+     "answer": 1,
+     "explain": "Used to + base verb shows a finished past habit or state.",
+     "id": "mp-b1-fx-3-22"
+    },
+    {
+     "type": "choice",
+     "prompt": "They ___ live near the river, so the house never flooded.",
+     "options": [
+      "didn't use to",
+      "didn't used to",
+      "don't use to"
+     ],
+     "answer": 0,
+     "explain": "In negatives and questions use use (not used) after did / didn't.",
+     "id": "mp-b1-fx-3-23"
+    },
+    {
+     "type": "choice",
+     "prompt": "My uncle ___ really funny when we were kids.",
+     "options": [
+      "used to be",
+      "used to being",
+      "use to be"
+     ],
+     "answer": 0,
+     "explain": "Use used to + be for a past state.",
+     "id": "mp-b1-fx-3-24"
+    },
+    {
+     "type": "fix",
+     "prompt": "I used to went to the park every day.",
+     "answers": [
+      "I used to go to the park every day."
+     ],
+     "explain": "After used to, use the base verb.",
+     "id": "mp-b1-fx-3-25"
+    },
+    {
+     "type": "fix",
+     "prompt": "My father used to be some friendly.",
+     "answers": [
+      "My father used to be really friendly.",
+      "My father used to be very friendly.",
+      "My father used to be so friendly.",
+      "My father used to be quite friendly.",
+      "My father used to be pretty friendly."
+     ],
+     "explain": "Some is not an adverb. Use really or very.",
+     "id": "mp-b1-fx-3-26"
+    },
+    {
+     "type": "fix",
+     "prompt": "Did you used to live in Cuautla?",
+     "answers": [
+      "Did you use to live in Cuautla?"
+     ],
+     "explain": "In negatives and questions use use (not used) after did / didn't.",
+     "id": "mp-b1-fx-3-27"
+    },
+    {
+     "type": "fix",
+     "prompt": "She didn't used to eat meat.",
+     "answers": [
+      "She didn't use to eat meat.",
+      "She did not use to eat meat."
+     ],
+     "explain": "In negatives and questions use use (not used) after did / didn't.",
+     "id": "mp-b1-fx-3-28"
+    },
+    {
+     "type": "fix",
+     "prompt": "We used to playing cards after dinner.",
+     "answers": [
+      "We used to play cards after dinner."
+     ],
+     "explain": "After used to, use the base verb.",
+     "id": "mp-b1-fx-3-29"
+    },
+    {
+     "type": "fix",
+     "prompt": "My teacher used to be some strict.",
+     "answers": [
+      "My teacher used to be really strict.",
+      "My teacher used to be very strict.",
+      "My teacher used to be so strict.",
+      "My teacher used to be quite strict.",
+      "My teacher used to be pretty strict."
+     ],
+     "explain": "Some is not an adverb. Use really or very.",
+     "id": "mp-b1-fx-3-30"
+    },
+    {
+     "type": "fix",
+     "prompt": "Last year I used to visit Mexico City once.",
+     "answers": [
+      "Last year I visited Mexico City once."
+     ],
+     "explain": "One time in the past uses the simple past, not used to.",
+     "id": "mp-b1-fx-3-31"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "to",
+      "school.",
+      "I",
+      "used",
+      "walk",
+      "to"
+     ],
+     "answers": [
+      "I used to walk to school."
+     ],
+     "explain": "Used to + base verb.",
+     "id": "mp-b1-fx-3-32"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "use",
+      "Did",
+      "outside?",
+      "play",
+      "you",
+      "to"
+     ],
+     "answers": [
+      "Did you use to play outside?"
+     ],
+     "explain": "Did + subject + use to + base verb.",
+     "id": "mp-b1-fx-3-33"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "didn't",
+      "have",
+      "We",
+      "use",
+      "a",
+      "to",
+      "car."
+     ],
+     "answers": [
+      "We didn't use to have a car."
+     ],
+     "explain": "Didn't + use to + base verb.",
+     "id": "mp-b1-fx-3-34"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "uncle",
+      "used",
+      "My",
+      "funny.",
+      "be",
+      "really",
+      "to"
+     ],
+     "answers": [
+      "My uncle used to be really funny."
+     ],
+     "explain": "Used to + be + really + adjective.",
+     "id": "mp-b1-fx-3-35"
+    },
+    {
+     "type": "translate",
+     "prompt": "Yo solía vivir en Cuautla cuando era niño.",
+     "answers": [
+      "I used to live in Cuautla when I was a child.",
+      "I used to live in Cuautla when I was a kid.",
+      "When I was a child, I used to live in Cuautla.",
+      "When I was a kid, I used to live in Cuautla.",
+      "I used to live in Cuautla when I was little."
+     ],
+     "explain": "Use used to + base verb for a past habit that is finished.",
+     "id": "mp-b1-fx-3-36"
+    },
+    {
+     "type": "translate",
+     "prompt": "Mi abuela solía ser muy amable.",
+     "answers": [
+      "My grandmother used to be very kind.",
+      "My grandmother used to be very nice.",
+      "My grandmother used to be really kind.",
+      "My grandmother used to be really nice.",
+      "My grandma used to be very kind.",
+      "My grandma used to be very nice.",
+      "My grandma used to be really kind.",
+      "My grandma used to be really nice.",
+      "My grandmother used to be very friendly.",
+      "My grandmother used to be really friendly.",
+      "My grandma used to be very friendly.",
+      "My grandma used to be really friendly."
+     ],
+     "explain": "Use used to + be + very / really + adjective.",
+     "id": "mp-b1-fx-3-37"
+    },
+    {
+     "type": "translate",
+     "prompt": "¿Solías jugar fútbol en la escuela?",
+     "answers": [
+      "Did you use to play football at school?",
+      "Did you use to play soccer at school?",
+      "Did you use to play football in school?",
+      "Did you use to play soccer in school?"
+     ],
+     "explain": "In negatives and questions use use (not used) after did / didn't.",
+     "id": "mp-b1-fx-3-38"
+    },
+    {
+     "type": "translate",
+     "prompt": "No solíamos tener internet en casa.",
+     "answers": [
+      "We didn't use to have internet at home.",
+      "We didn't use to have the internet at home.",
+      "We did not use to have internet at home.",
+      "We did not use to have the internet at home."
+     ],
+     "explain": "In negatives and questions use use (not used) after did / didn't.",
+     "id": "mp-b1-fx-3-39"
+    },
+    {
+     "type": "translate",
+     "prompt": "Ayer fui al mercado con mi mamá.",
+     "answers": [
+      "Yesterday I went to the market with my mom.",
+      "Yesterday I went to the market with my mum.",
+      "Yesterday I went to the market with my mother.",
+      "I went to the market with my mom yesterday.",
+      "I went to the market with my mum yesterday.",
+      "I went to the market with my mother yesterday."
+     ],
+     "explain": "One time in the past uses the simple past.",
+     "id": "mp-b1-fx-3-40"
+    }
+   ]
+  },
+  {
+   "id": "mp-b1-fx-4",
+   "level": "B1",
+   "group": "Fix your mistakes",
+   "title": "Imagining: would (I would feel homesick)",
+   "intro": "Use would + the base verb to talk about imaginary situations. Put the object next to the verb, and put 'a lot', 'very much' or 'the most' at the end.",
+   "watch": [
+    {
+     "wrong": "I'm sure that I feel homesick (if I lived abroad).",
+     "right": "I'm sure I would feel homesick.",
+     "why": "For imaginary situations, use would + base verb."
+    },
+    {
+     "wrong": "I miss most the food.",
+     "right": "I would miss the food the most.",
+     "why": "Keep the object next to the verb; the most goes at the end."
+    },
+    {
+     "wrong": "I would to miss my family.",
+     "right": "I would miss my family.",
+     "why": "After would, use the base verb without to."
+    }
+   ],
+   "items": [
+    {
+     "type": "gap",
+     "prompt": "If I lived in another country, I ___ miss my family a lot. (positive)",
+     "answers": [
+      "would"
+     ],
+     "explain": "Use would + base verb for imaginary situations.",
+     "id": "mp-b1-fx-4-1"
+    },
+    {
+     "type": "gap",
+     "prompt": "I ___ like living far from my friends. (negative)",
+     "answers": [
+      "wouldn't",
+      "would not"
+     ],
+     "explain": "Negative = wouldn't + base verb.",
+     "id": "mp-b1-fx-4-2"
+    },
+    {
+     "type": "gap",
+     "prompt": "___ you feel lonely if you moved to a big city?",
+     "answers": [
+      "Would"
+     ],
+     "explain": "Questions start with Would.",
+     "id": "mp-b1-fx-4-3"
+    },
+    {
+     "type": "gap",
+     "prompt": "If she moved to Canada, she ___ learn English faster. (full form)",
+     "answers": [
+      "would"
+     ],
+     "explain": "Use would + base verb for imaginary situations.",
+     "id": "mp-b1-fx-4-4"
+    },
+    {
+     "type": "gap",
+     "prompt": "If I lived abroad, I ___ miss the food the most. (full form)",
+     "answers": [
+      "would"
+     ],
+     "explain": "Use would + base verb for imaginary situations.",
+     "id": "mp-b1-fx-4-5"
+    },
+    {
+     "type": "gap",
+     "prompt": "I would miss my friends a ___ if I lived abroad.",
+     "answers": [
+      "lot"
+     ],
+     "explain": "Put a lot at the end, after the object.",
+     "id": "mp-b1-fx-4-6"
+    },
+    {
+     "type": "gap",
+     "prompt": "I would miss the food the ___.",
+     "answers": [
+      "most"
+     ],
+     "explain": "The most goes at the end of the sentence.",
+     "id": "mp-b1-fx-4-7"
+    },
+    {
+     "type": "gap",
+     "prompt": "If I moved abroad, I would miss my family very ___.",
+     "answers": [
+      "much"
+     ],
+     "explain": "Very much goes after the object.",
+     "id": "mp-b1-fx-4-8"
+    },
+    {
+     "type": "gap",
+     "prompt": "What ___ you miss if you lived abroad?",
+     "answers": [
+      "would"
+     ],
+     "explain": "Questions: What + would + subject + verb.",
+     "id": "mp-b1-fx-4-9"
+    },
+    {
+     "type": "gap",
+     "prompt": "I'm sure I would ___ homesick at first. (feel)",
+     "answers": [
+      "feel"
+     ],
+     "explain": "Use would + base verb for imaginary situations.",
+     "id": "mp-b1-fx-4-10"
+    },
+    {
+     "type": "gap",
+     "prompt": "If we lived near the beach, we ___ go swimming every day. (positive)",
+     "answers": [
+      "would"
+     ],
+     "explain": "Use would + base verb for imaginary situations.",
+     "id": "mp-b1-fx-4-11"
+    },
+    {
+     "type": "gap",
+     "prompt": "Where ___ you live if you could choose any city?",
+     "answers": [
+      "would"
+     ],
+     "explain": "Questions: Where + would + subject + verb.",
+     "id": "mp-b1-fx-4-12"
+    },
+    {
+     "type": "gap",
+     "prompt": "I ___ be happy far from my family. (negative, short form)",
+     "answers": [
+      "wouldn't"
+     ],
+     "explain": "Negative short form = wouldn't.",
+     "id": "mp-b1-fx-4-13"
+    },
+    {
+     "type": "gap",
+     "prompt": "If I ___ in another country, I would miss my dog. (live)",
+     "answers": [
+      "lived"
+     ],
+     "explain": "In the if part, use the past simple.",
+     "id": "mp-b1-fx-4-14"
+    },
+    {
+     "type": "gap",
+     "prompt": "If he ___ more money, he would travel the world. (have)",
+     "answers": [
+      "had"
+     ],
+     "explain": "In the if part, use the past simple.",
+     "id": "mp-b1-fx-4-15"
+    },
+    {
+     "type": "gap",
+     "prompt": "I'd ___ my grandmother the most if I moved away. (miss)",
+     "answers": [
+      "miss"
+     ],
+     "explain": "I'd = I would, then the base verb.",
+     "id": "mp-b1-fx-4-16"
+    },
+    {
+     "type": "choice",
+     "prompt": "What would you miss if you lived abroad? I ___ my friends.",
+     "options": [
+      "miss",
+      "would miss",
+      "would to miss"
+     ],
+     "answer": 1,
+     "explain": "Use would + base verb for imaginary situations.",
+     "id": "mp-b1-fx-4-17"
+    },
+    {
+     "type": "choice",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "I miss most the food.",
+      "I would miss the food the most.",
+      "I would miss most the food."
+     ],
+     "answer": 1,
+     "explain": "Keep the object next to the verb; the most goes at the end.",
+     "id": "mp-b1-fx-4-18"
+    },
+    {
+     "type": "choice",
+     "prompt": "If I lived abroad, I ___ homesick.",
+     "options": [
+      "would feel",
+      "will feel",
+      "feel"
+     ],
+     "answer": 0,
+     "explain": "Use would + base verb for imaginary situations.",
+     "id": "mp-b1-fx-4-19"
+    },
+    {
+     "type": "choice",
+     "prompt": "___ you miss your family if you lived abroad?",
+     "options": [
+      "Do",
+      "Would",
+      "Are"
+     ],
+     "answer": 1,
+     "explain": "Questions with if + past use Would.",
+     "id": "mp-b1-fx-4-20"
+    },
+    {
+     "type": "choice",
+     "prompt": "If I lived abroad, I ___ speak Spanish very often.",
+     "options": [
+      "wouldn't",
+      "don't",
+      "not would"
+     ],
+     "answer": 0,
+     "explain": "Negative = wouldn't + base verb.",
+     "id": "mp-b1-fx-4-21"
+    },
+    {
+     "type": "choice",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "I would miss a lot my family.",
+      "I would miss my family a lot.",
+      "I would a lot miss my family."
+     ],
+     "answer": 1,
+     "explain": "A lot goes at the end, after the object.",
+     "id": "mp-b1-fx-4-22"
+    },
+    {
+     "type": "choice",
+     "prompt": "I'm sure I ___ homesick if I lived alone abroad.",
+     "options": [
+      "am",
+      "would be",
+      "will being"
+     ],
+     "answer": 1,
+     "explain": "Use would + base verb for imaginary situations.",
+     "id": "mp-b1-fx-4-23"
+    },
+    {
+     "type": "choice",
+     "prompt": "What would you do if you ___ a lot of money?",
+     "options": [
+      "win",
+      "won",
+      "would win"
+     ],
+     "answer": 1,
+     "explain": "In the if part, use the past simple, not would.",
+     "id": "mp-b1-fx-4-24"
+    },
+    {
+     "type": "fix",
+     "prompt": "I'm sure I feel homesick if I lived abroad.",
+     "answers": [
+      "I'm sure I would feel homesick if I lived abroad.",
+      "I'm sure that I would feel homesick if I lived abroad.",
+      "I'm sure I'd feel homesick if I lived abroad.",
+      "I'm sure that I'd feel homesick if I lived abroad."
+     ],
+     "explain": "For imaginary situations, use would + base verb.",
+     "id": "mp-b1-fx-4-25"
+    },
+    {
+     "type": "fix",
+     "prompt": "If I lived abroad, I miss most the food.",
+     "answers": [
+      "If I lived abroad, I would miss the food the most.",
+      "If I lived abroad, I'd miss the food the most.",
+      "If I lived abroad, I would miss the food most.",
+      "If I lived abroad, I'd miss the food most."
+     ],
+     "explain": "Use would + verb, and put the most at the end.",
+     "id": "mp-b1-fx-4-26"
+    },
+    {
+     "type": "fix",
+     "prompt": "If I lived in Spain, I would to speak Spanish every day.",
+     "answers": [
+      "If I lived in Spain, I would speak Spanish every day.",
+      "If I lived in Spain, I'd speak Spanish every day."
+     ],
+     "explain": "After would, use the base verb without to.",
+     "id": "mp-b1-fx-4-27"
+    },
+    {
+     "type": "fix",
+     "prompt": "Would you to move to another country?",
+     "answers": [
+      "Would you move to another country?"
+     ],
+     "explain": "After would, use the base verb without to.",
+     "id": "mp-b1-fx-4-28"
+    },
+    {
+     "type": "fix",
+     "prompt": "I wouldn't to like living alone.",
+     "answers": [
+      "I wouldn't like living alone.",
+      "I would not like living alone."
+     ],
+     "explain": "After wouldn't, use the base verb without to.",
+     "id": "mp-b1-fx-4-29"
+    },
+    {
+     "type": "fix",
+     "prompt": "I would miss very much my parents.",
+     "answers": [
+      "I would miss my parents very much.",
+      "I'd miss my parents very much."
+     ],
+     "explain": "Very much goes at the end, after the object.",
+     "id": "mp-b1-fx-4-30"
+    },
+    {
+     "type": "fix",
+     "prompt": "If she lived abroad, she would misses her sister.",
+     "answers": [
+      "If she lived abroad, she would miss her sister.",
+      "If she lived abroad, she'd miss her sister."
+     ],
+     "explain": "After would, never add -s to the verb.",
+     "id": "mp-b1-fx-4-31"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I",
+      "would",
+      "miss",
+      "the",
+      "food",
+      "the",
+      "most."
+     ],
+     "answers": [
+      "I would miss the food the most."
+     ],
+     "explain": "The object goes after the verb; the most goes at the end.",
+     "id": "mp-b1-fx-4-32"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Would",
+      "you",
+      "feel",
+      "lonely",
+      "if",
+      "you",
+      "lived",
+      "abroad?"
+     ],
+     "answers": [
+      "Would you feel lonely if you lived abroad?"
+     ],
+     "explain": "Questions start with Would.",
+     "id": "mp-b1-fx-4-33"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "miss",
+      "I",
+      "a",
+      "my",
+      "would",
+      "friends",
+      "lot."
+     ],
+     "answers": [
+      "I would miss my friends a lot."
+     ],
+     "explain": "A lot goes at the end of the sentence.",
+     "id": "mp-b1-fx-4-34"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "If",
+      "I",
+      "moved",
+      "away,",
+      "I",
+      "would",
+      "call",
+      "my",
+      "mother",
+      "every",
+      "day."
+     ],
+     "answers": [
+      "If I moved away, I would call my mother every day."
+     ],
+     "explain": "If + past simple, then would + base verb.",
+     "id": "mp-b1-fx-4-35"
+    },
+    {
+     "type": "translate",
+     "prompt": "Yo extrañaría mucho a mi familia.",
+     "answers": [
+      "I would miss my family a lot.",
+      "I'd miss my family a lot.",
+      "I would miss my family very much.",
+      "I'd miss my family very much."
+     ],
+     "explain": "Use would + base verb for imaginary situations.",
+     "id": "mp-b1-fx-4-36"
+    },
+    {
+     "type": "translate",
+     "prompt": "Si viviera en otro país, me sentiría solo.",
+     "answers": [
+      "If I lived in another country, I would feel lonely.",
+      "If I lived in another country, I'd feel lonely.",
+      "If I lived in another country, I would feel alone.",
+      "If I lived in another country, I'd feel alone.",
+      "If I lived abroad, I would feel lonely.",
+      "If I lived abroad, I'd feel lonely."
+     ],
+     "explain": "Use would + base verb for imaginary situations.",
+     "id": "mp-b1-fx-4-37"
+    },
+    {
+     "type": "translate",
+     "prompt": "¿Qué extrañarías más si vivieras en el extranjero?",
+     "answers": [
+      "What would you miss the most if you lived abroad?",
+      "What would you miss most if you lived abroad?"
+     ],
+     "explain": "Use would + base verb for imaginary situations.",
+     "id": "mp-b1-fx-4-38"
+    },
+    {
+     "type": "translate",
+     "prompt": "No me gustaría vivir lejos de mis amigos.",
+     "answers": [
+      "I wouldn't like to live far from my friends.",
+      "I would not like to live far from my friends.",
+      "I wouldn't like living far from my friends.",
+      "I wouldn't like to live far away from my friends.",
+      "I would not like to live far away from my friends."
+     ],
+     "explain": "Use would + base verb for imaginary situations.",
+     "id": "mp-b1-fx-4-39"
+    },
+    {
+     "type": "translate",
+     "prompt": "¿Te sentirías triste si te mudaras a otro país?",
+     "answers": [
+      "Would you feel sad if you moved to another country?",
+      "Would you feel sad if you moved to a different country?",
+      "Would you feel sad if you moved abroad?"
+     ],
+     "explain": "Use would + base verb for imaginary situations.",
+     "id": "mp-b1-fx-4-40"
+    }
+   ]
+  },
+  {
+   "id": "mp-b1-fx-5",
+   "level": "B1",
+   "group": "Fix your mistakes",
+   "title": "Time and place words: at the moment, next month, on weekends",
+   "intro": "In English we say at the moment, next month and last year with no in and no the. Use on with days, weekends and apps, at with clock times, school, work and home.",
+   "watch": [
+    {
+     "wrong": "I'm busy in this moment.",
+     "right": "I'm busy at the moment.",
+     "why": "Use at the moment for now."
+    },
+    {
+     "wrong": "We travel the next month.",
+     "right": "We travel next month.",
+     "why": "Next, last and this + time word: no in and no the."
+    },
+    {
+     "wrong": "I saw it in the WhatsApp.",
+     "right": "I saw it on WhatsApp.",
+     "why": "Use on with apps and social media, with no the."
+    }
+   ],
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "I can't talk ___. I'm in a meeting.",
+     "options": [
+      "in this moment",
+      "at the moment",
+      "on the moment"
+     ],
+     "answer": 1,
+     "explain": "Say at the moment for now.",
+     "id": "mp-b1-fx-5-1"
+    },
+    {
+     "type": "gap",
+     "prompt": "Sorry, he is on a call ___ the moment.",
+     "answers": [
+      "at"
+     ],
+     "explain": "Say at the moment for now.",
+     "id": "mp-b1-fx-5-2"
+    },
+    {
+     "type": "gap",
+     "prompt": "We are going to Cancun ___ month. (the month after this one)",
+     "answers": [
+      "next"
+     ],
+     "explain": "Next, last and this + time word: no in, no the.",
+     "id": "mp-b1-fx-5-3"
+    },
+    {
+     "type": "fix",
+     "prompt": "I am studying in this moment.",
+     "answers": [
+      "I am studying at the moment.",
+      "I'm studying at the moment.",
+      "I am studying at this moment.",
+      "I'm studying at this moment."
+     ],
+     "explain": "Say at the moment for now.",
+     "id": "mp-b1-fx-5-4"
+    },
+    {
+     "type": "gap",
+     "prompt": "I saw my cousins ___ week. (the week before this one)",
+     "answers": [
+      "last"
+     ],
+     "explain": "Next, last and this + time word: no in, no the.",
+     "id": "mp-b1-fx-5-5"
+    },
+    {
+     "type": "choice",
+     "prompt": "We are going to Spain ___.",
+     "options": [
+      "the next month",
+      "next month",
+      "in next month",
+      "at next month"
+     ],
+     "answer": 1,
+     "explain": "Next, last and this + time word: no in, no the.",
+     "id": "mp-b1-fx-5-6"
+    },
+    {
+     "type": "gap",
+     "prompt": "My exam is ___ Monday.",
+     "answers": [
+      "on"
+     ],
+     "explain": "Use on with days.",
+     "id": "mp-b1-fx-5-7"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "at",
+      "lunch",
+      "I'm",
+      "the",
+      "having",
+      "moment."
+     ],
+     "answers": [
+      "I'm having lunch at the moment.",
+      "At the moment I'm having lunch."
+     ],
+     "explain": "Say at the moment for now.",
+     "id": "mp-b1-fx-5-8"
+    },
+    {
+     "type": "gap",
+     "prompt": "I usually wake up ___ six o'clock.",
+     "answers": [
+      "at"
+     ],
+     "explain": "Use at with clock times.",
+     "id": "mp-b1-fx-5-9"
+    },
+    {
+     "type": "fix",
+     "prompt": "We will travel the next week.",
+     "answers": [
+      "We will travel next week.",
+      "We'll travel next week."
+     ],
+     "explain": "Next, last and this + time word: no in, no the.",
+     "id": "mp-b1-fx-5-10"
+    },
+    {
+     "type": "gap",
+     "prompt": "My birthday is ___ March.",
+     "answers": [
+      "in"
+     ],
+     "explain": "Use in with months.",
+     "id": "mp-b1-fx-5-11"
+    },
+    {
+     "type": "choice",
+     "prompt": "I got married ___.",
+     "options": [
+      "in the November of the last year",
+      "last November",
+      "the last November",
+      "at last November"
+     ],
+     "answer": 1,
+     "explain": "Next, last and this + time word: no in, no the.",
+     "id": "mp-b1-fx-5-12"
+    },
+    {
+     "type": "gap",
+     "prompt": "I never work ___ weekends.",
+     "answers": [
+      "on",
+      "at"
+     ],
+     "explain": "Use on weekends (or at weekends) for a repeated habit.",
+     "id": "mp-b1-fx-5-13"
+    },
+    {
+     "type": "translate",
+     "prompt": "En este momento estoy ocupado.",
+     "answers": [
+      "I'm busy at the moment.",
+      "I am busy at the moment.",
+      "I'm busy at this moment.",
+      "I am busy at this moment.",
+      "I'm busy right now.",
+      "I am busy right now."
+     ],
+     "explain": "Say at the moment for now.",
+     "id": "mp-b1-fx-5-14"
+    },
+    {
+     "type": "gap",
+     "prompt": "We met ___ 2019.",
+     "answers": [
+      "in"
+     ],
+     "explain": "Use in with years.",
+     "id": "mp-b1-fx-5-15"
+    },
+    {
+     "type": "fix",
+     "prompt": "I never study in the weekends.",
+     "answers": [
+      "I never study on weekends.",
+      "I never study on the weekends.",
+      "I never study at weekends.",
+      "I never study at the weekend.",
+      "I never study on the weekend."
+     ],
+     "explain": "Use on weekends (or at weekends) for a repeated habit.",
+     "id": "mp-b1-fx-5-16"
+    },
+    {
+     "type": "choice",
+     "prompt": "I go to the gym ___.",
+     "options": [
+      "in the weekends",
+      "on weekends",
+      "by weekends"
+     ],
+     "answer": 1,
+     "explain": "Use on weekends (or at weekends) for a repeated habit.",
+     "id": "mp-b1-fx-5-17"
+    },
+    {
+     "type": "gap",
+     "prompt": "I met her ___ school.",
+     "answers": [
+      "at"
+     ],
+     "explain": "Use at for home, school and work.",
+     "id": "mp-b1-fx-5-18"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "visiting",
+      "weekend.",
+      "aunt",
+      "next",
+      "my",
+      "We",
+      "are"
+     ],
+     "answers": [
+      "We are visiting my aunt next weekend.",
+      "Next weekend we are visiting my aunt."
+     ],
+     "explain": "Next, last and this + time word: no in, no the.",
+     "id": "mp-b1-fx-5-19"
+    },
+    {
+     "type": "gap",
+     "prompt": "He is not ___ home today.",
+     "answers": [
+      "at"
+     ],
+     "explain": "Use at for home, school and work.",
+     "id": "mp-b1-fx-5-20"
+    },
+    {
+     "type": "fix",
+     "prompt": "My mother is in the work until five.",
+     "answers": [
+      "My mother is at work until five.",
+      "My mom is at work until five.",
+      "My mother is at work until 5."
+     ],
+     "explain": "Use at for home, school and work.",
+     "id": "mp-b1-fx-5-21"
+    },
+    {
+     "type": "choice",
+     "prompt": "I met my best friend ___.",
+     "options": [
+      "in the school",
+      "at school",
+      "on school"
+     ],
+     "answer": 1,
+     "explain": "Use at for home, school and work.",
+     "id": "mp-b1-fx-5-22"
+    },
+    {
+     "type": "translate",
+     "prompt": "El próximo mes voy a viajar a Canadá.",
+     "answers": [
+      "Next month I'm going to travel to Canada.",
+      "Next month I am going to travel to Canada.",
+      "I'm going to travel to Canada next month.",
+      "I am going to travel to Canada next month.",
+      "I'm traveling to Canada next month.",
+      "I am traveling to Canada next month.",
+      "I'm going to Canada next month.",
+      "I am going to Canada next month.",
+      "Next month I'm going to Canada.",
+      "Next month I will travel to Canada.",
+      "I will travel to Canada next month."
+     ],
+     "explain": "Next, last and this + time word: no in, no the.",
+     "id": "mp-b1-fx-5-23"
+    },
+    {
+     "type": "gap",
+     "prompt": "I'm ___ work until six today.",
+     "answers": [
+      "at"
+     ],
+     "explain": "Use at for home, school and work.",
+     "id": "mp-b1-fx-5-24"
+    },
+    {
+     "type": "gap",
+     "prompt": "I watched that movie ___ TV last night.",
+     "answers": [
+      "on"
+     ],
+     "explain": "Use on with apps, social media, TV and the internet. No the.",
+     "id": "mp-b1-fx-5-25"
+    },
+    {
+     "type": "choice",
+     "prompt": "Send me the file ___.",
+     "options": [
+      "in WhatsApp",
+      "on WhatsApp",
+      "on the WhatsApp",
+      "at WhatsApp"
+     ],
+     "answer": 1,
+     "explain": "Use on with apps, social media, TV and the internet. No the.",
+     "id": "mp-b1-fx-5-26"
+    },
+    {
+     "type": "fix",
+     "prompt": "I saw your post in the Facebook.",
+     "answers": [
+      "I saw your post on Facebook."
+     ],
+     "explain": "Use on with apps, social media, TV and the internet. No the.",
+     "id": "mp-b1-fx-5-27"
+    },
+    {
+     "type": "gap",
+     "prompt": "She sent me the photo ___ WhatsApp.",
+     "answers": [
+      "on"
+     ],
+     "explain": "Use on with apps, social media, TV and the internet. No the.",
+     "id": "mp-b1-fx-5-28"
+    },
+    {
+     "type": "translate",
+     "prompt": "Conocí a mi novia en noviembre del año pasado.",
+     "answers": [
+      "I met my girlfriend last November.",
+      "I met my girlfriend in November last year.",
+      "I met my girlfriend in November of last year."
+     ],
+     "explain": "Next, last and this + time word: no in, no the.",
+     "id": "mp-b1-fx-5-29"
+    },
+    {
+     "type": "gap",
+     "prompt": "I read the news ___ the internet.",
+     "answers": [
+      "on"
+     ],
+     "explain": "Use on with apps, social media, TV and the internet. No the.",
+     "id": "mp-b1-fx-5-30"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "on",
+      "photos",
+      "She",
+      "every",
+      "Instagram",
+      "posts",
+      "day."
+     ],
+     "answers": [
+      "She posts photos on Instagram every day.",
+      "Every day she posts photos on Instagram."
+     ],
+     "explain": "Use on with apps, social media, TV and the internet. No the.",
+     "id": "mp-b1-fx-5-31"
+    },
+    {
+     "type": "choice",
+     "prompt": "This is a picture ___ my trip to Japan.",
+     "options": [
+      "in",
+      "from",
+      "about"
+     ],
+     "answer": 1,
+     "explain": "Say a picture from a place or trip, not in or about.",
+     "id": "mp-b1-fx-5-32"
+    },
+    {
+     "type": "gap",
+     "prompt": "I study ___ the evening.",
+     "answers": [
+      "in"
+     ],
+     "explain": "Use in the morning / afternoon / evening, but at night.",
+     "id": "mp-b1-fx-5-33"
+    },
+    {
+     "type": "fix",
+     "prompt": "This is a picture in Japan.",
+     "answers": [
+      "This is a picture from Japan.",
+      "This is a photo from Japan."
+     ],
+     "explain": "Say a picture from a place, not in.",
+     "id": "mp-b1-fx-5-34"
+    },
+    {
+     "type": "translate",
+     "prompt": "Mi mamá no trabaja los fines de semana.",
+     "answers": [
+      "My mom doesn't work on weekends.",
+      "My mom does not work on weekends.",
+      "My mother doesn't work on weekends.",
+      "My mother does not work on weekends.",
+      "My mum doesn't work on weekends.",
+      "My mom doesn't work on the weekends.",
+      "My mother doesn't work on the weekends.",
+      "My mom doesn't work at weekends.",
+      "My mother doesn't work at weekends.",
+      "My mom doesn't work on the weekend.",
+      "My mother doesn't work on the weekend."
+     ],
+     "explain": "Use on weekends (or at weekends) for a repeated habit.",
+     "id": "mp-b1-fx-5-35"
+    },
+    {
+     "type": "choice",
+     "prompt": "I'll see you ___ Friday.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 1,
+     "explain": "Use on with days.",
+     "id": "mp-b1-fx-5-36"
+    },
+    {
+     "type": "gap",
+     "prompt": "I wake up late ___ the weekend. (one weekend, not every week)",
+     "answers": [
+      "on",
+      "at"
+     ],
+     "explain": "Use on weekends (or at weekends) for a repeated habit.",
+     "id": "mp-b1-fx-5-37"
+    },
+    {
+     "type": "translate",
+     "prompt": "Vi esa foto en Facebook.",
+     "answers": [
+      "I saw that photo on Facebook.",
+      "I saw that picture on Facebook.",
+      "I saw that photo on Facebook."
+     ],
+     "explain": "Use on with apps, social media, TV and the internet. No the.",
+     "id": "mp-b1-fx-5-38"
+    },
+    {
+     "type": "fix",
+     "prompt": "I will call you in the next month.",
+     "answers": [
+      "I will call you next month.",
+      "I'll call you next month."
+     ],
+     "explain": "Next, last and this + time word: no in, no the.",
+     "id": "mp-b1-fx-5-39"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "eat",
+      "at",
+      "We",
+      "Sundays.",
+      "home",
+      "on",
+      "usually"
+     ],
+     "answers": [
+      "We usually eat at home on Sundays."
+     ],
+     "explain": "Use at home and on + day.",
+     "id": "mp-b1-fx-5-40"
+    }
+   ]
+  },
+  {
+   "id": "mp-b1-fx-6",
+   "level": "B1",
+   "group": "Fix your mistakes",
+   "title": "Travel words: trip or travel, make a budget, one, the USA",
+   "intro": "Use trip for one journey and travel for the general idea. Use one to avoid repeating a noun, and use the with the USA and the UK. Use an -ing form as a subject.",
+   "watch": [
+    {
+     "wrong": "The travel to Cancun was long.",
+     "right": "The trip to Cancun was long.",
+     "why": "Use trip for one specific journey. Travel is the general activity."
+    },
+    {
+     "wrong": "I need to write a budget.",
+     "right": "I need to make a budget.",
+     "why": "We say make a budget."
+    },
+    {
+     "wrong": "Maybe in another country is a good idea.",
+     "right": "Maybe living in another country is a good idea.",
+     "why": "Use an -ing form as the subject."
+    }
+   ],
+   "learn": [
+    {
+     "id": "mp-b1-fx-6-w1",
+     "en": "trip",
+     "es": "viaje (uno concreto)",
+     "def": "one specific journey to a place",
+     "example": "We took a trip to Veracruz."
+    },
+    {
+     "id": "mp-b1-fx-6-w2",
+     "en": "travel (verb)",
+     "es": "viajar",
+     "def": "to go from one place to another",
+     "example": "I like to travel in the summer."
+    },
+    {
+     "id": "mp-b1-fx-6-w3",
+     "en": "journey",
+     "es": "trayecto, viaje largo",
+     "def": "the act of going from one place to another",
+     "example": "The journey to the airport took an hour."
+    },
+    {
+     "id": "mp-b1-fx-6-w4",
+     "en": "make a budget",
+     "es": "hacer un presupuesto",
+     "def": "to plan how much money you will spend",
+     "example": "We made a budget for our holiday."
+    },
+    {
+     "id": "mp-b1-fx-6-w5",
+     "en": "save money",
+     "es": "ahorrar dinero",
+     "def": "to keep money so you can use it later",
+     "example": "I save money every month for trips."
+    },
+    {
+     "id": "mp-b1-fx-6-w6",
+     "en": "book a hotel",
+     "es": "reservar un hotel",
+     "def": "to reserve a room before you arrive",
+     "example": "She booked a hotel near the beach."
+    },
+    {
+     "id": "mp-b1-fx-6-w7",
+     "en": "Airbnb",
+     "es": "alojamiento tipo Airbnb",
+     "def": "a private home or room you rent for a short stay",
+     "example": "We stayed in two Airbnbs in Spain."
+    },
+    {
+     "id": "mp-b1-fx-6-w8",
+     "en": "the USA",
+     "es": "Estados Unidos",
+     "def": "the country; use the before USA, UK and the Netherlands",
+     "example": "My uncle lives in the USA."
+    },
+    {
+     "id": "mp-b1-fx-6-w9",
+     "en": "homesick",
+     "es": "con nostalgia del hogar",
+     "def": "sad because you miss your home",
+     "example": "I felt homesick on my first week abroad."
+    },
+    {
+     "id": "mp-b1-fx-6-w10",
+     "en": "abroad",
+     "es": "en el extranjero",
+     "def": "in or to another country",
+     "example": "Many people work abroad for a year."
+    }
+   ],
+   "items": [
+    {
+     "type": "translate",
+     "prompt": "Viajar solo al extranjero puede ser difícil.",
+     "answers": [
+      "Traveling alone abroad can be difficult.",
+      "Travelling alone abroad can be difficult.",
+      "Traveling alone abroad can be hard.",
+      "Travelling alone abroad can be hard.",
+      "Traveling abroad alone can be difficult.",
+      "Travelling abroad alone can be difficult."
+     ],
+     "explain": "Use the -ing form as the subject.",
+     "id": "mp-b1-fx-6-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "Maybe I will visit ___ next year.",
+     "options": [
+      "USA",
+      "the USA",
+      "a USA"
+     ],
+     "answer": 1,
+     "explain": "Use the with USA.",
+     "id": "mp-b1-fx-6-2",
+     "answers": [
+      "travel"
+     ]
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "hotels",
+      "prefer",
+      "I",
+      "Airbnbs",
+      "or"
+     ],
+     "answers": [
+      "I prefer hotels or Airbnbs.",
+      "I prefer Airbnbs or hotels."
+     ],
+     "explain": "Use plural nouns for general ideas.",
+     "id": "mp-b1-fx-6-3"
+    },
+    {
+     "type": "fix",
+     "prompt": "We need to write a budget for the trip.",
+     "answers": [
+      "We need to make a budget for the trip."
+     ],
+     "explain": "We say make a budget.",
+     "id": "mp-b1-fx-6-4"
+    },
+    {
+     "type": "gap",
+     "prompt": "After two weeks abroad, I felt ___ for my family.",
+     "answers": [
+      "homesick"
+     ],
+     "explain": "Homesick means sad because you miss home.",
+     "id": "mp-b1-fx-6-5"
+    },
+    {
+     "type": "fix",
+     "prompt": "I write some message to my friends every day.",
+     "answers": [
+      "I write messages to my friends every day."
+     ],
+     "explain": "Use plural nouns without some for a habit.",
+     "id": "mp-b1-fx-6-6"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "a",
+      "We",
+      "budget",
+      "made",
+      "for",
+      "the",
+      "trip"
+     ],
+     "answers": [
+      "We made a budget for the trip."
+     ],
+     "explain": "We say make a budget.",
+     "id": "mp-b1-fx-6-7"
+    },
+    {
+     "type": "gap",
+     "prompt": "My cousin lives in ___ USA.",
+     "answers": [
+      "the"
+     ],
+     "explain": "Use the with USA, UK and the Netherlands.",
+     "id": "mp-b1-fx-6-8"
+    },
+    {
+     "type": "gap",
+     "prompt": "We need to ___ money for the flight.",
+     "answers": [
+      "save"
+     ],
+     "explain": "Save money means to keep money for later.",
+     "id": "mp-b1-fx-6-9"
+    },
+    {
+     "type": "gap",
+     "prompt": "The ___ from Mexico City to Madrid takes about twelve hours. (a long trip)",
+     "answers": [
+      "journey",
+      "trip",
+      "flight"
+     ],
+     "explain": "A journey is the act of going from one place to another.",
+     "id": "mp-b1-fx-6-10"
+    },
+    {
+     "type": "gap",
+     "prompt": "___ in another country can be difficult at first. (live)",
+     "answers": [
+      "Living"
+     ],
+     "explain": "Use the -ing form as the subject of a sentence.",
+     "id": "mp-b1-fx-6-11"
+    },
+    {
+     "type": "gap",
+     "prompt": "I love to ___ and see new places. (verb)",
+     "answers": [
+      "travel",
+      "travel"
+     ],
+     "explain": "As a verb, travel means to go to places.",
+     "id": "mp-b1-fx-6-12"
+    },
+    {
+     "type": "translate",
+     "prompt": "Vamos a hacer un presupuesto para el viaje.",
+     "answers": [
+      "We are going to make a budget for the trip.",
+      "We're going to make a budget for the trip.",
+      "Let's make a budget for the trip."
+     ],
+     "explain": "We say make a budget.",
+     "id": "mp-b1-fx-6-13"
+    },
+    {
+     "type": "choice",
+     "prompt": "I have a passport, but my sister doesn't have ___.",
+     "options": [
+      "it",
+      "one",
+      "a one"
+     ],
+     "answer": 1,
+     "explain": "One replaces the noun passport.",
+     "id": "mp-b1-fx-6-14"
+    },
+    {
+     "type": "choice",
+     "prompt": "After a month abroad, Ana was ___ and called her mom every day.",
+     "options": [
+      "nostalgic of home",
+      "sad house",
+      "homesick"
+     ],
+     "answer": 2,
+     "explain": "Homesick means you miss your home.",
+     "id": "mp-b1-fx-6-15"
+    },
+    {
+     "type": "translate",
+     "prompt": "El viaje a Canadá fue muy caro.",
+     "answers": [
+      "The trip to Canada was very expensive.",
+      "The trip to Canada was really expensive.",
+      "The trip to Canada was too expensive."
+     ],
+     "explain": "Use trip for one specific journey.",
+     "id": "mp-b1-fx-6-16"
+    },
+    {
+     "type": "fix",
+     "prompt": "I prefer hotels or some Airbnb.",
+     "answers": [
+      "I prefer hotels or Airbnbs."
+     ],
+     "explain": "Use plural nouns without some for general ideas.",
+     "id": "mp-b1-fx-6-17"
+    },
+    {
+     "type": "choice",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "I like some hotels or some Airbnb.",
+      "I like hotels or Airbnbs.",
+      "I like hotel or Airbnb."
+     ],
+     "answer": 1,
+     "explain": "Use plural nouns without some for general ideas.",
+     "id": "mp-b1-fx-6-18"
+    },
+    {
+     "type": "fix",
+     "prompt": "They want to move to USA.",
+     "answers": [
+      "They want to move to the USA."
+     ],
+     "explain": "Use the with USA.",
+     "id": "mp-b1-fx-6-19"
+    },
+    {
+     "type": "gap",
+     "prompt": "Let's ___ a budget before the trip. (make or do?)",
+     "answers": [
+      "make"
+     ],
+     "explain": "We say make a budget.",
+     "id": "mp-b1-fx-6-20"
+    },
+    {
+     "type": "choice",
+     "prompt": "___ in another country is a big change.",
+     "options": [
+      "Live",
+      "Living",
+      "To living"
+     ],
+     "answer": 1,
+     "explain": "Use the -ing form as the subject.",
+     "id": "mp-b1-fx-6-21"
+    },
+    {
+     "type": "choice",
+     "prompt": "I need to ___ a budget for my vacation.",
+     "options": [
+      "make",
+      "do",
+      "put"
+     ],
+     "answer": 0,
+     "explain": "We say make a budget.",
+     "id": "mp-b1-fx-6-22"
+    },
+    {
+     "type": "gap",
+     "prompt": "Many students go ___ to learn English. (in another country)",
+     "answers": [
+      "abroad"
+     ],
+     "explain": "Abroad means in or to another country.",
+     "id": "mp-b1-fx-6-23"
+    },
+    {
+     "type": "translate",
+     "prompt": "Mi hermana quiere vivir en Estados Unidos.",
+     "answers": [
+      "My sister wants to live in the USA.",
+      "My sister wants to live in the US.",
+      "My sister wants to live in the United States."
+     ],
+     "explain": "Use the with USA.",
+     "id": "mp-b1-fx-6-24"
+    },
+    {
+     "type": "gap",
+     "prompt": "Some people prefer hotels or ___. (Airbnb, plural)",
+     "answers": [
+      "Airbnbs"
+     ],
+     "explain": "Use plural nouns without some for general ideas.",
+     "id": "mp-b1-fx-6-25"
+    },
+    {
+     "type": "fix",
+     "prompt": "I don't have a hotel, so I need to book a hotel.",
+     "answers": [
+      "I don't have a hotel, so I need to book one.",
+      "I do not have a hotel, so I need to book one."
+     ],
+     "explain": "Use one to avoid repeating hotel.",
+     "id": "mp-b1-fx-6-26"
+    },
+    {
+     "type": "gap",
+     "prompt": "Maybe ___ abroad is a good idea for me. (study, -ing form)",
+     "answers": [
+      "studying"
+     ],
+     "explain": "Use -ing as the subject after maybe.",
+     "id": "mp-b1-fx-6-27"
+    },
+    {
+     "type": "gap",
+     "prompt": "She wants to study in ___ UK.",
+     "answers": [
+      "the"
+     ],
+     "explain": "Use the with UK.",
+     "id": "mp-b1-fx-6-28"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "living",
+      "Maybe",
+      "abroad",
+      "good",
+      "is",
+      "idea",
+      "a"
+     ],
+     "answers": [
+      "Maybe living abroad is a good idea."
+     ],
+     "explain": "Living is the subject of the sentence.",
+     "id": "mp-b1-fx-6-29"
+    },
+    {
+     "type": "fix",
+     "prompt": "The travel to Cancun was very long.",
+     "answers": [
+      "The trip to Cancun was very long.",
+      "The journey to Cancun was very long."
+     ],
+     "explain": "Use trip for one specific journey.",
+     "id": "mp-b1-fx-6-30"
+    },
+    {
+     "type": "gap",
+     "prompt": "I write ___ to my family every night. (message, plural)",
+     "answers": [
+      "messages"
+     ],
+     "explain": "Use the plural without some for a general habit.",
+     "id": "mp-b1-fx-6-31"
+    },
+    {
+     "type": "choice",
+     "prompt": "She loves ___. She has visited ten countries.",
+     "options": [
+      "to trip",
+      "travelling",
+      "the travel"
+     ],
+     "answer": 1,
+     "explain": "Travelling is the activity of going to places.",
+     "id": "mp-b1-fx-6-32"
+    },
+    {
+     "type": "fix",
+     "prompt": "Maybe in a small town is better for my kids.",
+     "answers": [
+      "Maybe living in a small town is better for my kids."
+     ],
+     "explain": "A sentence needs a subject; use living.",
+     "id": "mp-b1-fx-6-33"
+    },
+    {
+     "type": "gap",
+     "prompt": "We visited ___ Netherlands last year.",
+     "answers": [
+      "the"
+     ],
+     "explain": "Use the with the Netherlands.",
+     "id": "mp-b1-fx-6-34"
+    },
+    {
+     "type": "gap",
+     "prompt": "We had a great ___ to Cancun last summer. (trip or travel?)",
+     "answers": [
+      "trip"
+     ],
+     "explain": "A trip is one specific journey; travel is the general activity.",
+     "id": "mp-b1-fx-6-35"
+    },
+    {
+     "type": "gap",
+     "prompt": "My bag is broken. I need a new ___ for the trip. (pronoun)",
+     "answers": [
+      "one"
+     ],
+     "explain": "Use one to avoid repeating a noun.",
+     "id": "mp-b1-fx-6-36"
+    },
+    {
+     "type": "choice",
+     "prompt": "Our ___ to Oaxaca was short but great.",
+     "options": [
+      "trip",
+      "travel",
+      "travelling"
+     ],
+     "answer": 0,
+     "explain": "A trip is one specific journey; travel is the general activity.",
+     "id": "mp-b1-fx-6-37"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "trip",
+      "was",
+      "The",
+      "amazing",
+      "to",
+      "Spain"
+     ],
+     "answers": [
+      "The trip to Spain was amazing."
+     ],
+     "explain": "Trip is the noun for one journey.",
+     "id": "mp-b1-fx-6-38"
+    },
+    {
+     "type": "gap",
+     "prompt": "I want to ___ a hotel near the beach.",
+     "answers": [
+      "book",
+      "reserve"
+     ],
+     "explain": "Book a hotel means to reserve a room.",
+     "id": "mp-b1-fx-6-39"
+    },
+    {
+     "type": "translate",
+     "prompt": "Necesito un pasaporte nuevo. ¿Dónde puedo sacar uno?",
+     "answers": [
+      "I need a new passport. Where can I get one?",
+      "I need a new passport. Where can I apply for one?"
+     ],
+     "explain": "One replaces the noun passport.",
+     "id": "mp-b1-fx-6-40"
+    }
+   ]
+  },
+  {
+   "id": "mp-b1-fx-7",
+   "level": "B1",
+   "group": "Fix your mistakes",
+   "title": "Like is not gustar: I liked it, the thing I liked most",
+   "intro": "In English, the person who feels is the subject: I liked my neighborhood, not \"my neighborhood liked me\". Use like, love, enjoy and hate with a person + verb.",
+   "watch": [
+    {
+     "wrong": "My neighborhood like me.",
+     "right": "I liked my neighborhood.",
+     "why": "The person who feels is the subject, and the thing is the object."
+    },
+    {
+     "wrong": "The thing that most like me.",
+     "right": "The thing I liked most.",
+     "why": "Say I liked it most. Do not copy the Spanish order."
+    },
+    {
+     "wrong": "She doesn't likes pizza.",
+     "right": "She doesn't like pizza.",
+     "why": "After doesn't / didn't use the base verb."
+    }
+   ],
+   "items": [
+    {
+     "type": "translate",
+     "prompt": "Me gustaba mi barrio.",
+     "answers": [
+      "I liked my neighborhood.",
+      "I used to like my neighborhood.",
+      "I loved my neighborhood.",
+      "I liked my neighbourhood.",
+      "I loved my neighbourhood.",
+      "I used to like my neighbourhood."
+     ],
+     "explain": "The person who feels is the subject: I liked it.",
+     "id": "mp-b1-fx-7-1"
+    },
+    {
+     "type": "gap",
+     "prompt": "I ___ my neighborhood when I was a child. (like)",
+     "answers": [
+      "liked"
+     ],
+     "explain": "The person who feels is the subject: I liked it.",
+     "id": "mp-b1-fx-7-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "You want to say: \"Me gustaba mi barrio.\" Which sentence is correct?",
+     "options": [
+      "My neighborhood like me.",
+      "I liked my neighborhood.",
+      "Me liked my neighborhood."
+     ],
+     "answer": 1,
+     "explain": "The person who feels is the subject: I liked it.",
+     "id": "mp-b1-fx-7-3"
+    },
+    {
+     "type": "gap",
+     "prompt": "She ___ living in a big city, so she moved. (negative, like)",
+     "answers": [
+      "didn't like",
+      "did not like"
+     ],
+     "explain": "Use didn't + like for the past negative.",
+     "id": "mp-b1-fx-7-4"
+    },
+    {
+     "type": "fix",
+     "prompt": "My neighborhood like me when I was a child.",
+     "answers": [
+      "I liked my neighborhood when I was a child."
+     ],
+     "explain": "The person who feels is the subject: I liked it.",
+     "id": "mp-b1-fx-7-5"
+    },
+    {
+     "type": "gap",
+     "prompt": "What I ___ most about my job is my team. (like, present)",
+     "answers": [
+      "like"
+     ],
+     "explain": "What I like most about… is… ",
+     "id": "mp-b1-fx-7-6"
+    },
+    {
+     "type": "choice",
+     "prompt": "The thing I ___ most about the trip was the beach.",
+     "options": [
+      "liked",
+      "liked me",
+      "was liked"
+     ],
+     "answer": 0,
+     "explain": "The person who feels is the subject: I liked it.",
+     "id": "mp-b1-fx-7-7"
+    },
+    {
+     "type": "gap",
+     "prompt": "My favorite ___ about this city is the food.",
+     "answers": [
+      "thing"
+     ],
+     "explain": "Say \"favorite thing about\", not \"of\".",
+     "id": "mp-b1-fx-7-8"
+    },
+    {
+     "type": "fix",
+     "prompt": "The thing that most like me about Cancún is the beach.",
+     "answers": [
+      "The thing I like most about Cancún is the beach.",
+      "The thing that I like most about Cancún is the beach.",
+      "What I like most about Cancún is the beach."
+     ],
+     "explain": "The person is the subject: I like it most.",
+     "id": "mp-b1-fx-7-9"
+    },
+    {
+     "type": "gap",
+     "prompt": "___ you like spicy food?",
+     "answers": [
+      "Do"
+     ],
+     "explain": "Questions in the present use Do / Does + subject + like.",
+     "id": "mp-b1-fx-7-10"
+    },
+    {
+     "type": "translate",
+     "prompt": "Lo que más me gustó del viaje fue la comida.",
+     "answers": [
+      "What I liked most about the trip was the food.",
+      "The thing I liked most about the trip was the food.",
+      "The thing that I liked most about the trip was the food."
+     ],
+     "explain": "The person who feels is the subject: I liked it.",
+     "id": "mp-b1-fx-7-11"
+    },
+    {
+     "type": "gap",
+     "prompt": "We ___ walking on the beach last summer. (enjoy)",
+     "answers": [
+      "enjoyed"
+     ],
+     "explain": "Enjoy is followed by the -ing form.",
+     "id": "mp-b1-fx-7-12"
+    },
+    {
+     "type": "choice",
+     "prompt": "She ___ spicy food.",
+     "options": [
+      "doesn't likes",
+      "doesn't like",
+      "don't like"
+     ],
+     "answer": 1,
+     "explain": "After doesn't use the base verb: like.",
+     "id": "mp-b1-fx-7-13"
+    },
+    {
+     "type": "gap",
+     "prompt": "I'd ___ a cup of coffee, please.",
+     "answers": [
+      "like"
+     ],
+     "explain": "I'd like = I would like. It is a polite way to ask for something.",
+     "id": "mp-b1-fx-7-14"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "my",
+      "liked",
+      "I",
+      "old",
+      "neighborhood",
+      "a",
+      "lot."
+     ],
+     "answers": [
+      "I liked my old neighborhood a lot."
+     ],
+     "explain": "The person who feels is the subject: I liked it.",
+     "id": "mp-b1-fx-7-15"
+    },
+    {
+     "type": "fix",
+     "prompt": "She doesn't likes her new job.",
+     "answers": [
+      "She doesn't like her new job.",
+      "She does not like her new job."
+     ],
+     "explain": "After doesn't use the base verb: like.",
+     "id": "mp-b1-fx-7-16"
+    },
+    {
+     "type": "gap",
+     "prompt": "He ___ waiting in long lines. (hate, present)",
+     "answers": [
+      "hates"
+     ],
+     "explain": "Add -s with he / she / it.",
+     "id": "mp-b1-fx-7-17"
+    },
+    {
+     "type": "choice",
+     "prompt": "Which sentence is more polite in a restaurant?",
+     "options": [
+      "I like a coffee, please.",
+      "I'd like a coffee, please.",
+      "Give me a coffee."
+     ],
+     "answer": 1,
+     "explain": "I'd like is polite. I like means you enjoy it.",
+     "id": "mp-b1-fx-7-18"
+    },
+    {
+     "type": "translate",
+     "prompt": "A mi hermana no le gusta la música fuerte.",
+     "answers": [
+      "My sister doesn't like loud music.",
+      "My sister does not like loud music."
+     ],
+     "explain": "The person who feels is the subject: My sister doesn't like…",
+     "id": "mp-b1-fx-7-19"
+    },
+    {
+     "type": "gap",
+     "prompt": "My sister ___ cooking for her friends. (love)",
+     "answers": [
+      "loves"
+     ],
+     "explain": "Add -s with he / she / it. Love is followed by -ing.",
+     "id": "mp-b1-fx-7-20"
+    },
+    {
+     "type": "fix",
+     "prompt": "Do you liked the movie?",
+     "answers": [
+      "Did you like the movie?"
+     ],
+     "explain": "Use Did + base verb for a past question.",
+     "id": "mp-b1-fx-7-21"
+    },
+    {
+     "type": "gap",
+     "prompt": "I ___ the hotel because it was too noisy. (negative, like)",
+     "answers": [
+      "didn't like",
+      "did not like"
+     ],
+     "explain": "Use didn't + like for the past negative.",
+     "id": "mp-b1-fx-7-22"
+    },
+    {
+     "type": "choice",
+     "prompt": "Last year my brother ___ his job.",
+     "options": [
+      "didn't liked",
+      "didn't like",
+      "not liked"
+     ],
+     "answer": 1,
+     "explain": "After didn't use the base verb: like.",
+     "id": "mp-b1-fx-7-23"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "I",
+      "like",
+      "most",
+      "What",
+      "about",
+      "my",
+      "job",
+      "is",
+      "the",
+      "schedule."
+     ],
+     "answers": [
+      "What I like most about my job is the schedule."
+     ],
+     "explain": "What I like most about… is…",
+     "id": "mp-b1-fx-7-24"
+    },
+    {
+     "type": "gap",
+     "prompt": "The thing I liked ___ about the trip was the food.",
+     "answers": [
+      "most"
+     ],
+     "explain": "Use most at the end: the thing I liked most.",
+     "id": "mp-b1-fx-7-25"
+    },
+    {
+     "type": "translate",
+     "prompt": "¿Te gusta tu trabajo nuevo?",
+     "answers": [
+      "Do you like your new job?"
+     ],
+     "explain": "Questions in the present use Do + subject + like.",
+     "id": "mp-b1-fx-7-26"
+    },
+    {
+     "type": "fix",
+     "prompt": "I like to going to concerts with my friends.",
+     "answers": [
+      "I like going to concerts with my friends.",
+      "I like to go to concerts with my friends."
+     ],
+     "explain": "Use like + -ing, or like + to + base verb.",
+     "id": "mp-b1-fx-7-27"
+    },
+    {
+     "type": "gap",
+     "prompt": "They ___ like traveling by bus. (negative)",
+     "answers": [
+      "don't",
+      "do not"
+     ],
+     "explain": "Use don't with they.",
+     "id": "mp-b1-fx-7-28"
+    },
+    {
+     "type": "choice",
+     "prompt": "A: Do you like jazz? B: Yes, ___.",
+     "options": [
+      "I like",
+      "I do",
+      "I am"
+     ],
+     "answer": 1,
+     "explain": "Short answers repeat do / does.",
+     "id": "mp-b1-fx-7-29"
+    },
+    {
+     "type": "gap",
+     "prompt": "Would you ___ to try this dish?",
+     "answers": [
+      "like"
+     ],
+     "explain": "Would you like to… is a polite offer.",
+     "id": "mp-b1-fx-7-30"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "favorite",
+      "My",
+      "thing",
+      "about",
+      "traveling",
+      "is",
+      "the",
+      "food."
+     ],
+     "answers": [
+      "My favorite thing about traveling is the food."
+     ],
+     "explain": "Say \"favorite thing about\".",
+     "id": "mp-b1-fx-7-31"
+    },
+    {
+     "type": "gap",
+     "prompt": "My neighbors ___ listening to loud music at night. (hate)",
+     "answers": [
+      "hate"
+     ],
+     "explain": "Hate can be followed by -ing.",
+     "id": "mp-b1-fx-7-32"
+    },
+    {
+     "type": "fix",
+     "prompt": "I like a table for two, please.",
+     "answers": [
+      "I'd like a table for two, please.",
+      "I would like a table for two, please."
+     ],
+     "explain": "Use I'd like to ask politely for something.",
+     "id": "mp-b1-fx-7-33"
+    },
+    {
+     "type": "choice",
+     "prompt": "My parents enjoy ___ in the garden.",
+     "options": [
+      "work",
+      "working",
+      "to work"
+     ],
+     "answer": 1,
+     "explain": "Enjoy is followed by the -ing form.",
+     "id": "mp-b1-fx-7-34"
+    },
+    {
+     "type": "translate",
+     "prompt": "Nos encantó la ciudad.",
+     "answers": [
+      "We loved the city.",
+      "We really liked the city.",
+      "We liked the city a lot.",
+      "We loved the town."
+     ],
+     "explain": "Love and like are used with the person who feels as subject.",
+     "id": "mp-b1-fx-7-35"
+    },
+    {
+     "type": "gap",
+     "prompt": "What ___ you like most about your old neighborhood? (past)",
+     "answers": [
+      "did"
+     ],
+     "explain": "Use did for a past question.",
+     "id": "mp-b1-fx-7-36"
+    },
+    {
+     "type": "choice",
+     "prompt": "What I like most about my city ___ the food.",
+     "options": [
+      "are",
+      "is",
+      "do"
+     ],
+     "answer": 1,
+     "explain": "After What I like most about… use is.",
+     "id": "mp-b1-fx-7-37"
+    },
+    {
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "words": [
+      "Did",
+      "enjoy",
+      "you",
+      "in",
+      "that",
+      "living",
+      "city?"
+     ],
+     "answers": [
+      "Did you enjoy living in that city?"
+     ],
+     "explain": "Enjoy is followed by the -ing form.",
+     "id": "mp-b1-fx-7-38"
+    },
+    {
+     "type": "fix",
+     "prompt": "My favorite thing of this city is the music.",
+     "answers": [
+      "My favorite thing about this city is the music."
+     ],
+     "explain": "Say \"favorite thing about\", not \"of\".",
+     "id": "mp-b1-fx-7-39"
+    },
+    {
+     "type": "gap",
+     "prompt": "My boss doesn't ___ it when we arrive late. (like)",
+     "answers": [
+      "like"
+     ],
+     "explain": "After doesn't use the base verb: like.",
+     "id": "mp-b1-fx-7-40"
+    }
+   ]
   }
  ]
 }
