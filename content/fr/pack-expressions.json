@@ -1,0 +1,2492 @@
+{
+ "id": "expressions",
+ "title": "Expresiones idiomáticas",
+ "desc": "Frases hechas francesas y su equivalente mexicano.",
+ "intro": "Aprende cada expresión como un bloque: su sentido casi nunca es la suma de las palabras. Lee las tarjetas, mira el ejemplo y luego practica.",
+ "sets": [
+  {
+   "id": "ex-a2-1",
+   "level": "A2",
+   "title": "El verbo avoir: sensaciones y necesidades",
+   "intro": "Muchas sensaciones que en español usan «tener» también usan avoir en francés, pero no siempre coinciden. Aprende la frase completa, sin artículo.",
+   "learn": [
+    {
+     "id": "ex-a2-1-w1",
+     "en": "avoir faim",
+     "es": "tener hambre",
+     "def": "Sin artículo: j'ai faim.",
+     "example": "J'ai faim, on mange ?"
+    },
+    {
+     "id": "ex-a2-1-w2",
+     "en": "avoir soif",
+     "es": "tener sed",
+     "def": "Se usa con avoir, nunca con être.",
+     "example": "Tu as soif ? Voici de l'eau."
+    },
+    {
+     "id": "ex-a2-1-w3",
+     "en": "avoir sommeil",
+     "es": "tener sueño",
+     "def": "Ganas de dormir.",
+     "example": "Le bébé a sommeil."
+    },
+    {
+     "id": "ex-a2-1-w4",
+     "en": "avoir chaud",
+     "es": "tener calor",
+     "def": "Lo que siente una persona. Para el clima se usa il fait chaud.",
+     "example": "J'ai chaud avec ce pull."
+    },
+    {
+     "id": "ex-a2-1-w5",
+     "en": "avoir froid",
+     "es": "tener frío",
+     "def": "Lo que siente una persona.",
+     "example": "Nous avons froid ici."
+    },
+    {
+     "id": "ex-a2-1-w6",
+     "en": "avoir peur de",
+     "es": "tener miedo de",
+     "def": "Va seguido de de + nombre o infinitivo.",
+     "example": "Elle a peur des chiens."
+    },
+    {
+     "id": "ex-a2-1-w7",
+     "en": "avoir envie de",
+     "es": "tener ganas de; antojársele a uno",
+     "def": "Deseo de algo o de hacer algo.",
+     "example": "J'ai envie d'une glace."
+    },
+    {
+     "id": "ex-a2-1-w8",
+     "en": "avoir besoin de",
+     "es": "necesitar",
+     "def": "Va seguido de de.",
+     "example": "J'ai besoin d'aide."
+    },
+    {
+     "id": "ex-a2-1-w9",
+     "en": "avoir mal à",
+     "es": "dolerle a uno",
+     "def": "Se indica la parte del cuerpo con à, au o aux.",
+     "example": "Il a mal à la tête."
+    },
+    {
+     "id": "ex-a2-1-w10",
+     "en": "avoir l'air",
+     "es": "verse, parecer",
+     "def": "Apariencia de alguien o algo.",
+     "example": "Tu as l'air fatigué."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-a2-1-1",
+     "type": "gap",
+     "prompt": "Il est midi et je n'ai rien mangé : j'ai ___.",
+     "answers": [
+      "faim"
+     ],
+     "explain": "Tener hambre es avoir faim."
+    },
+    {
+     "id": "ex-a2-1-2",
+     "type": "gap",
+     "prompt": "Il fait 35 degrés, les enfants ont très ___. (tienen calor)",
+     "answers": [
+      "chaud"
+     ],
+     "explain": "Tener calor es avoir chaud."
+    },
+    {
+     "id": "ex-a2-1-3",
+     "type": "gap",
+     "prompt": "Je suis enrhumé et j'ai ___ à la gorge.",
+     "answers": [
+      "mal"
+     ],
+     "explain": "Avoir mal à indica dolor."
+    },
+    {
+     "id": "ex-a2-1-4",
+     "type": "gap",
+     "prompt": "Tu as l'___ content aujourd'hui !",
+     "answers": [
+      "air"
+     ],
+     "explain": "Avoir l'air significa verse o parecer."
+    },
+    {
+     "id": "ex-a2-1-5",
+     "type": "gap",
+     "prompt": "Elle a peur ___ araignées. (de + les)",
+     "answers": [
+      "des"
+     ],
+     "explain": "De + les se contrae en des."
+    },
+    {
+     "id": "ex-a2-1-6",
+     "type": "choice",
+     "prompt": "Il est minuit et Léo bâille sans arrêt. Il a…",
+     "options": [
+      "soif",
+      "sommeil",
+      "faim"
+     ],
+     "answer": 1,
+     "explain": "Bostezar indica que tiene sueño."
+    },
+    {
+     "id": "ex-a2-1-7",
+     "type": "choice",
+     "prompt": "J'___ d'un stylo pour signer.",
+     "options": [
+      "ai peur",
+      "ai l'air",
+      "ai besoin"
+     ],
+     "answer": 2,
+     "explain": "Avoir besoin de significa necesitar."
+    },
+    {
+     "id": "ex-a2-1-8",
+     "type": "fix",
+     "prompt": "Je suis très faim.",
+     "answers": [
+      "J'ai très faim."
+     ],
+     "explain": "El hambre se expresa con avoir, no con être."
+    },
+    {
+     "id": "ex-a2-1-9",
+     "type": "fix",
+     "prompt": "J'ai mal de tête depuis ce matin.",
+     "answers": [
+      "J'ai mal à la tête depuis ce matin."
+     ],
+     "explain": "Se dice avoir mal à la tête."
+    },
+    {
+     "id": "ex-a2-1-10",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "d'une",
+      "J'ai",
+      "glace",
+      "envie"
+     ],
+     "answers": [
+      "J'ai envie d'une glace"
+     ],
+     "explain": "Avoir envie de: antojo o ganas."
+    },
+    {
+     "id": "ex-a2-1-11",
+     "type": "translate",
+     "prompt": "Tengo sed.",
+     "answers": [
+      "J'ai soif."
+     ],
+     "explain": "Sed: avoir soif."
+    },
+    {
+     "id": "ex-a2-1-12",
+     "type": "translate",
+     "prompt": "¿Tienes frío?",
+     "answers": [
+      "Tu as froid ?",
+      "As-tu froid ?",
+      "Est-ce que tu as froid ?",
+      "Avez-vous froid ?",
+      "Vous avez froid ?",
+      "Est-ce que vous avez froid ?"
+     ],
+     "explain": "Frío de una persona: avoir froid."
+    }
+   ]
+  },
+  {
+   "id": "ex-a2-2",
+   "level": "A2",
+   "title": "Frases para la vida diaria",
+   "intro": "Frases hechas que se escuchan todo el día: para responder, despedirte, desear algo o quitar importancia a un problema.",
+   "learn": [
+    {
+     "id": "ex-a2-2-w1",
+     "en": "ça marche",
+     "es": "va, sale",
+     "def": "Sirve para aceptar una propuesta.",
+     "example": "On se voit à huit heures ? Ça marche !"
+    },
+    {
+     "id": "ex-a2-2-w2",
+     "en": "ce n'est pas grave",
+     "es": "no pasa nada",
+     "def": "Para quitar importancia a un error.",
+     "example": "Tu es en retard ? Ce n'est pas grave."
+    },
+    {
+     "id": "ex-a2-2-w3",
+     "en": "de rien",
+     "es": "de nada",
+     "def": "Respuesta informal a merci.",
+     "example": "Merci ! De rien."
+    },
+    {
+     "id": "ex-a2-2-w4",
+     "en": "bon courage",
+     "es": "ánimo, que te sea leve",
+     "def": "Se dice antes de una tarea difícil o una jornada larga.",
+     "example": "Tu travailles ce soir ? Bon courage !"
+    },
+    {
+     "id": "ex-a2-2-w5",
+     "en": "tout de suite",
+     "es": "ahorita mismo, enseguida",
+     "def": "Inmediatamente.",
+     "example": "J'arrive tout de suite."
+    },
+    {
+     "id": "ex-a2-2-w6",
+     "en": "à tout à l'heure",
+     "es": "al rato nos vemos",
+     "def": "Despedida cuando se verán el mismo día.",
+     "example": "Je sors. À tout à l'heure !"
+    },
+    {
+     "id": "ex-a2-2-w7",
+     "en": "ça dépend",
+     "es": "depende",
+     "def": "Respuesta cuando no hay un sí o un no fijo.",
+     "example": "Tu cuisines souvent ? Ça dépend."
+    },
+    {
+     "id": "ex-a2-2-w8",
+     "en": "avec plaisir",
+     "es": "con mucho gusto",
+     "def": "Para aceptar una invitación.",
+     "example": "Un café ? Avec plaisir !"
+    },
+    {
+     "id": "ex-a2-2-w9",
+     "en": "tant pis",
+     "es": "ni modo",
+     "def": "Resignación ante algo que no se puede cambiar.",
+     "example": "Il n'y a plus de pain ? Tant pis."
+    },
+    {
+     "id": "ex-a2-2-w10",
+     "en": "tant mieux",
+     "es": "qué bueno",
+     "def": "Alegría por una buena noticia.",
+     "example": "Tu vas mieux ? Tant mieux !"
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-a2-2-1",
+     "type": "gap",
+     "prompt": "Pardon, j'ai oublié ton livre. — Ce n'est pas ___.",
+     "answers": [
+      "grave"
+     ],
+     "explain": "Ce n'est pas grave: no pasa nada."
+    },
+    {
+     "id": "ex-a2-2-2",
+     "type": "gap",
+     "prompt": "Le magasin est fermé ? Tant ___, on reviendra demain. (ni modo)",
+     "answers": [
+      "pis"
+     ],
+     "explain": "Tant pis expresa resignación."
+    },
+    {
+     "id": "ex-a2-2-3",
+     "type": "gap",
+     "prompt": "Tu as réussi ? Tant ___ ! (qué bueno)",
+     "answers": [
+      "mieux"
+     ],
+     "explain": "Tant mieux celebra una buena noticia."
+    },
+    {
+     "id": "ex-a2-2-4",
+     "type": "gap",
+     "prompt": "Attends, je viens tout de ___.",
+     "answers": [
+      "suite"
+     ],
+     "explain": "Tout de suite significa enseguida."
+    },
+    {
+     "id": "ex-a2-2-5",
+     "type": "gap",
+     "prompt": "Tu as trois examens demain ? Bon ___ !",
+     "answers": [
+      "courage"
+     ],
+     "explain": "Bon courage anima ante algo difícil."
+    },
+    {
+     "id": "ex-a2-2-6",
+     "type": "choice",
+     "prompt": "Merci beaucoup pour ton aide ! — …",
+     "options": [
+      "De rien.",
+      "Tant pis.",
+      "Ça dépend."
+     ],
+     "answer": 0,
+     "explain": "De rien responde a un agradecimiento."
+    },
+    {
+     "id": "ex-a2-2-7",
+     "type": "choice",
+     "prompt": "Tu veux venir dîner samedi ? — …",
+     "options": [
+      "Ce n'est pas grave.",
+      "Avec plaisir !",
+      "À tout à l'heure."
+     ],
+     "answer": 1,
+     "explain": "Avec plaisir acepta una invitación."
+    },
+    {
+     "id": "ex-a2-2-8",
+     "type": "fix",
+     "prompt": "Je reviens tout de suit.",
+     "answers": [
+      "Je reviens tout de suite."
+     ],
+     "explain": "La expresión termina en suite, con e."
+    },
+    {
+     "id": "ex-a2-2-9",
+     "type": "fix",
+     "prompt": "Ce n'est pas de grave.",
+     "answers": [
+      "Ce n'est pas grave."
+     ],
+     "explain": "Grave va directo, sin de."
+    },
+    {
+     "id": "ex-a2-2-10",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "à",
+      "l'heure",
+      "tout",
+      "À"
+     ],
+     "answers": [
+      "À tout à l'heure"
+     ],
+     "explain": "Despedida para verse más tarde."
+    },
+    {
+     "id": "ex-a2-2-11",
+     "type": "translate",
+     "prompt": "Depende del precio.",
+     "answers": [
+      "Ça dépend du prix.",
+      "Cela dépend du prix."
+     ],
+     "explain": "Depender de: dépendre de."
+    },
+    {
+     "id": "ex-a2-2-12",
+     "type": "translate",
+     "prompt": "No pasa nada.",
+     "answers": [
+      "Ce n'est pas grave.",
+      "C'est pas grave.",
+      "Il n'y a pas de mal."
+     ],
+     "explain": "Fórmula habitual para quitar importancia."
+    }
+   ]
+  },
+  {
+   "id": "ex-b1-1",
+   "level": "B1",
+   "title": "Expresiones con animales",
+   "intro": "El francés compara con animales igual que el español, pero no siempre elige el mismo: el hambre es de lobo y el frío, de pato.",
+   "learn": [
+    {
+     "id": "ex-b1-1-w1",
+     "en": "avoir une faim de loup",
+     "es": "tener un hambre de perro",
+     "def": "Tener muchísima hambre.",
+     "example": "Après le sport, j'ai une faim de loup."
+    },
+    {
+     "id": "ex-b1-1-w2",
+     "en": "il fait un froid de canard",
+     "es": "hace un frío de los mil demonios",
+     "def": "Frío muy intenso.",
+     "example": "Mets ton manteau, il fait un froid de canard."
+    },
+    {
+     "id": "ex-b1-1-w3",
+     "en": "poser un lapin à quelqu'un",
+     "es": "dejar plantado a alguien",
+     "def": "No llegar a una cita sin avisar.",
+     "example": "Il m'a posé un lapin hier soir."
+    },
+    {
+     "id": "ex-b1-1-w4",
+     "en": "avoir un chat dans la gorge",
+     "es": "tener carraspera",
+     "def": "No poder hablar con claridad.",
+     "example": "Excusez-moi, j'ai un chat dans la gorge."
+    },
+    {
+     "id": "ex-b1-1-w5",
+     "en": "donner sa langue au chat",
+     "es": "darse por vencido (en una adivinanza)",
+     "def": "Admitir que no se sabe la respuesta.",
+     "example": "Je ne trouve pas, je donne ma langue au chat."
+    },
+    {
+     "id": "ex-b1-1-w6",
+     "en": "être têtu comme une mule",
+     "es": "ser terco como una mula",
+     "def": "Muy obstinado.",
+     "example": "Mon frère est têtu comme une mule."
+    },
+    {
+     "id": "ex-b1-1-w7",
+     "en": "avoir la chair de poule",
+     "es": "ponerse la piel chinita",
+     "def": "Por frío, miedo o emoción.",
+     "example": "Cette chanson me donne la chair de poule."
+    },
+    {
+     "id": "ex-b1-1-w8",
+     "en": "quand les poules auront des dents",
+     "es": "cuando las ranas críen pelo",
+     "def": "Algo que nunca va a pasar.",
+     "example": "Il rangera sa chambre quand les poules auront des dents."
+    },
+    {
+     "id": "ex-b1-1-w9",
+     "en": "revenir à ses moutons",
+     "es": "volver al tema",
+     "def": "Regresar al asunto principal.",
+     "example": "Bon, revenons à nos moutons."
+    },
+    {
+     "id": "ex-b1-1-w10",
+     "en": "appeler un chat un chat",
+     "es": "llamar al pan, pan y al vino, vino",
+     "def": "Hablar sin rodeos.",
+     "example": "Appelons un chat un chat : c'est un échec."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-b1-1-1",
+     "type": "gap",
+     "prompt": "Je n'ai rien mangé depuis ce matin, j'ai une faim de ___ !",
+     "answers": [
+      "loup"
+     ],
+     "explain": "En francés el hambre es de lobo."
+    },
+    {
+     "id": "ex-b1-1-2",
+     "type": "gap",
+     "prompt": "Il fait un froid de ___ ce matin.",
+     "answers": [
+      "canard"
+     ],
+     "explain": "El frío intenso es de pato."
+    },
+    {
+     "id": "ex-b1-1-3",
+     "type": "gap",
+     "prompt": "Nous avons attendu Marc une heure : il nous a posé un ___.",
+     "answers": [
+      "lapin"
+     ],
+     "explain": "Poser un lapin: dejar plantado."
+    },
+    {
+     "id": "ex-b1-1-4",
+     "type": "gap",
+     "prompt": "Je ne connais pas la réponse, je donne ma ___ au chat.",
+     "answers": [
+      "langue"
+     ],
+     "explain": "Es rendirse ante una adivinanza."
+    },
+    {
+     "id": "ex-b1-1-5",
+     "type": "gap",
+     "prompt": "Ce film d'horreur m'a donné la chair de ___.",
+     "answers": [
+      "poule"
+     ],
+     "explain": "Equivale a la piel chinita."
+    },
+    {
+     "id": "ex-b1-1-6",
+     "type": "choice",
+     "prompt": "La réunion s'est éloignée du sujet. Le chef dit : « … »",
+     "options": [
+      "Appelons un chat un chat.",
+      "Il fait un froid de canard.",
+      "Revenons à nos moutons."
+     ],
+     "answer": 2,
+     "explain": "Revenir à ses moutons: volver al tema."
+    },
+    {
+     "id": "ex-b1-1-7",
+     "type": "choice",
+     "prompt": "« Avoir un chat dans la gorge » veut dire…",
+     "options": [
+      "avoir la voix enrouée",
+      "avoir très faim",
+      "garder un secret"
+     ],
+     "answer": 0,
+     "explain": "Es tener carraspera."
+    },
+    {
+     "id": "ex-b1-1-8",
+     "type": "fix",
+     "prompt": "Hier, Julie m'a mis un lapin : je l'ai attendue en vain.",
+     "answers": [
+      "Hier, Julie m'a posé un lapin : je l'ai attendue en vain."
+     ],
+     "explain": "El verbo de la expresión es poser."
+    },
+    {
+     "id": "ex-b1-1-9",
+     "type": "fix",
+     "prompt": "Mon père est têtu comme un mule.",
+     "answers": [
+      "Mon père est têtu comme une mule."
+     ],
+     "explain": "Mule es femenino: une mule."
+    },
+    {
+     "id": "ex-b1-1-10",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "auront",
+      "poules",
+      "dents",
+      "des",
+      "Quand",
+      "les"
+     ],
+     "answers": [
+      "Quand les poules auront des dents"
+     ],
+     "explain": "Expresa que algo nunca ocurrirá."
+    },
+    {
+     "id": "ex-b1-1-11",
+     "type": "translate",
+     "prompt": "Tengo un hambre de perro.",
+     "answers": [
+      "J'ai une faim de loup."
+     ],
+     "explain": "El equivalente francés usa loup."
+    },
+    {
+     "id": "ex-b1-1-12",
+     "type": "translate",
+     "prompt": "Mi abuelo es terco como una mula.",
+     "answers": [
+      "Mon grand-père est têtu comme une mule."
+     ],
+     "explain": "La comparación es igual en ambos idiomas."
+    }
+   ]
+  },
+  {
+   "id": "ex-b1-2",
+   "level": "B1",
+   "title": "El cuerpo en sentido figurado",
+   "intro": "La mano, el pie, la cabeza y el corazón sirven para decir que ayudas, que algo es caro o que estás harto.",
+   "learn": [
+    {
+     "id": "ex-b1-2-w1",
+     "en": "donner un coup de main",
+     "es": "echar una mano",
+     "def": "Ayudar en algo concreto.",
+     "example": "Tu peux me donner un coup de main ?"
+    },
+    {
+     "id": "ex-b1-2-w2",
+     "en": "casser les pieds à quelqu'un",
+     "es": "dar lata a alguien",
+     "def": "Molestar mucho (coloquial).",
+     "example": "Arrête, tu me casses les pieds !"
+    },
+    {
+     "id": "ex-b1-2-w3",
+     "en": "coûter les yeux de la tête",
+     "es": "costar un ojo de la cara",
+     "def": "Ser carísimo.",
+     "example": "Ce sac coûte les yeux de la tête."
+    },
+    {
+     "id": "ex-b1-2-w4",
+     "en": "en avoir plein le dos",
+     "es": "estar hasta la coronilla",
+     "def": "Estar harto (coloquial).",
+     "example": "J'en ai plein le dos de ces bouchons."
+    },
+    {
+     "id": "ex-b1-2-w5",
+     "en": "avoir un poil dans la main",
+     "es": "ser muy flojo",
+     "def": "Ser tan perezoso que no se trabaja.",
+     "example": "Il ne fait rien, il a un poil dans la main."
+    },
+    {
+     "id": "ex-b1-2-w6",
+     "en": "avoir la tête dans les nuages",
+     "es": "andar en las nubes",
+     "def": "Estar distraído.",
+     "example": "Tu as la tête dans les nuages aujourd'hui."
+    },
+    {
+     "id": "ex-b1-2-w7",
+     "en": "avoir le cœur sur la main",
+     "es": "tener un corazón de oro",
+     "def": "Ser muy generoso.",
+     "example": "Ta tante a le cœur sur la main."
+    },
+    {
+     "id": "ex-b1-2-w8",
+     "en": "mettre les pieds dans le plat",
+     "es": "meter la pata",
+     "def": "Tocar sin tacto un tema delicado.",
+     "example": "Il a parlé du divorce : il a mis les pieds dans le plat."
+    },
+    {
+     "id": "ex-b1-2-w9",
+     "en": "faire la tête",
+     "es": "poner mala cara, estar de trompa",
+     "def": "Mostrar enojo sin hablar.",
+     "example": "Elle fait la tête depuis ce matin."
+    },
+    {
+     "id": "ex-b1-2-w10",
+     "en": "avoir la grosse tête",
+     "es": "tener los humos subidos",
+     "def": "Creerse muy importante.",
+     "example": "Depuis son succès, il a la grosse tête."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-b1-2-1",
+     "type": "gap",
+     "prompt": "Je déménage samedi ; tu peux me donner un coup de ___ ?",
+     "answers": [
+      "main"
+     ],
+     "explain": "Un coup de main es una ayuda."
+    },
+    {
+     "id": "ex-b1-2-2",
+     "type": "gap",
+     "prompt": "Cette voiture coûte les ___ de la tête.",
+     "answers": [
+      "yeux"
+     ],
+     "explain": "Equivale a un ojo de la cara, pero en plural."
+    },
+    {
+     "id": "ex-b1-2-3",
+     "type": "gap",
+     "prompt": "Lucas ne travaille jamais, il a un ___ dans la main.",
+     "answers": [
+      "poil"
+     ],
+     "explain": "Imagen de alguien que no usa las manos."
+    },
+    {
+     "id": "ex-b1-2-4",
+     "type": "gap",
+     "prompt": "J'en ai plein le ___ de ce bruit ! (espalda)",
+     "answers": [
+      "dos"
+     ],
+     "explain": "En avoir plein le dos: estar harto."
+    },
+    {
+     "id": "ex-b1-2-5",
+     "type": "gap",
+     "prompt": "Elle donne tout aux autres, elle a le ___ sur la main.",
+     "answers": [
+      "cœur",
+      "coeur"
+     ],
+     "explain": "Indica gran generosidad."
+    },
+    {
+     "id": "ex-b1-2-6",
+     "type": "choice",
+     "prompt": "Paul rêve pendant la réunion. Il a la tête…",
+     "options": [
+      "dans les nuages",
+      "sur la main",
+      "dans le plat"
+     ],
+     "answer": 0,
+     "explain": "Estar en las nubes es estar distraído."
+    },
+    {
+     "id": "ex-b1-2-7",
+     "type": "choice",
+     "prompt": "« Elle fait la tête » veut dire…",
+     "options": [
+      "elle réfléchit",
+      "elle boude",
+      "elle se coiffe"
+     ],
+     "answer": 1,
+     "explain": "Faire la tête es mostrarse enfadado."
+    },
+    {
+     "id": "ex-b1-2-8",
+     "type": "fix",
+     "prompt": "Ce manteau coûte un œil de la figure.",
+     "answers": [
+      "Ce manteau coûte les yeux de la tête."
+     ],
+     "explain": "No se calca del español: les yeux de la tête."
+    },
+    {
+     "id": "ex-b1-2-9",
+     "type": "fix",
+     "prompt": "Mon voisin me casse le pied avec sa musique.",
+     "answers": [
+      "Mon voisin me casse les pieds avec sa musique."
+     ],
+     "explain": "La expresión va en plural."
+    },
+    {
+     "id": "ex-b1-2-10",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "as",
+      "dans",
+      "mis",
+      "le",
+      "plat",
+      "pieds",
+      "Tu",
+      "les"
+     ],
+     "answers": [
+      "Tu as mis les pieds dans le plat"
+     ],
+     "explain": "Significa que metiste la pata."
+    },
+    {
+     "id": "ex-b1-2-11",
+     "type": "translate",
+     "prompt": "¿Me echas una mano?",
+     "answers": [
+      "Tu me donnes un coup de main ?",
+      "Peux-tu me donner un coup de main ?",
+      "Tu peux me donner un coup de main ?",
+      "Est-ce que tu peux me donner un coup de main ?",
+      "Vous me donnez un coup de main ?",
+      "Pouvez-vous me donner un coup de main ?"
+     ],
+     "explain": "Echar una mano: donner un coup de main."
+    },
+    {
+     "id": "ex-b1-2-12",
+     "type": "translate",
+     "prompt": "Siempre anda en las nubes.",
+     "answers": [
+      "Il a toujours la tête dans les nuages.",
+      "Elle a toujours la tête dans les nuages.",
+      "Il est toujours dans les nuages.",
+      "Elle est toujours dans les nuages.",
+      "Il est toujours dans la lune.",
+      "Elle est toujours dans la lune."
+     ],
+     "explain": "Distraído: la tête dans les nuages."
+    }
+   ]
+  },
+  {
+   "id": "ex-b1-3",
+   "level": "B1",
+   "title": "Comida y cocina en las expresiones",
+   "intro": "En francés la comida da para hablar de dinero, de facilidad, de desmayos y de enojo.",
+   "learn": [
+    {
+     "id": "ex-b1-3-w1",
+     "en": "c'est du gâteau",
+     "es": "es pan comido",
+     "def": "Algo muy fácil.",
+     "example": "L'exercice ? C'est du gâteau."
+    },
+    {
+     "id": "ex-b1-3-w2",
+     "en": "tomber dans les pommes",
+     "es": "desmayarse",
+     "def": "Perder el conocimiento (familiar).",
+     "example": "Il faisait si chaud qu'elle est tombée dans les pommes."
+    },
+    {
+     "id": "ex-b1-3-w3",
+     "en": "raconter des salades",
+     "es": "contar cuentos, inventar",
+     "def": "Decir mentiras.",
+     "example": "Arrête de me raconter des salades."
+    },
+    {
+     "id": "ex-b1-3-w4",
+     "en": "mettre son grain de sel",
+     "es": "meter su cuchara",
+     "def": "Opinar sin que se lo pidan.",
+     "example": "Il faut toujours qu'il mette son grain de sel."
+    },
+    {
+     "id": "ex-b1-3-w5",
+     "en": "avoir la pêche",
+     "es": "andar con muchas pilas",
+     "def": "Tener mucha energía.",
+     "example": "Ce matin, j'ai la pêche !"
+    },
+    {
+     "id": "ex-b1-3-w6",
+     "en": "mettre du beurre dans les épinards",
+     "es": "ganar un dinerito extra",
+     "def": "Mejorar los ingresos.",
+     "example": "Ce petit travail met du beurre dans les épinards."
+    },
+    {
+     "id": "ex-b1-3-w7",
+     "en": "ce n'est pas mes oignons",
+     "es": "no es asunto mío",
+     "def": "No meterse en lo ajeno (familiar).",
+     "example": "Leur dispute, ce n'est pas mes oignons."
+    },
+    {
+     "id": "ex-b1-3-w8",
+     "en": "les carottes sont cuites",
+     "es": "ya valió",
+     "def": "Ya no hay remedio.",
+     "example": "Le train est parti, les carottes sont cuites."
+    },
+    {
+     "id": "ex-b1-3-w9",
+     "en": "être rouge comme une tomate",
+     "es": "ponerse como jitomate",
+     "def": "Sonrojarse mucho.",
+     "example": "Il est devenu rouge comme une tomate."
+    },
+    {
+     "id": "ex-b1-3-w10",
+     "en": "couper la poire en deux",
+     "es": "partir la diferencia",
+     "def": "Llegar a un acuerdo a la mitad.",
+     "example": "Tu veux dix, je propose six : coupons la poire en deux."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-b1-3-1",
+     "type": "gap",
+     "prompt": "Ne t'inquiète pas, ce test, c'est du ___ !",
+     "answers": [
+      "gâteau"
+     ],
+     "explain": "Equivale a pan comido."
+    },
+    {
+     "id": "ex-b1-3-2",
+     "type": "gap",
+     "prompt": "Elle n'avait rien mangé et elle est tombée dans les ___.",
+     "answers": [
+      "pommes"
+     ],
+     "explain": "Significa desmayarse."
+    },
+    {
+     "id": "ex-b1-3-3",
+     "type": "gap",
+     "prompt": "Ce n'est pas vrai, tu me racontes des ___ !",
+     "answers": [
+      "salades"
+     ],
+     "explain": "Raconter des salades: inventar cuentos."
+    },
+    {
+     "id": "ex-b1-3-4",
+     "type": "gap",
+     "prompt": "J'ai dormi dix heures, aujourd'hui j'ai la ___ ! (un fruto: energía)",
+     "answers": [
+      "pêche",
+      "frite",
+      "banane",
+      "patate"
+     ],
+     "explain": "Avoir la pêche es tener muchas pilas."
+    },
+    {
+     "id": "ex-b1-3-5",
+     "type": "gap",
+     "prompt": "Occupe-toi de tes ___ ! (verdura)",
+     "answers": [
+      "oignons"
+     ],
+     "explain": "S'occuper de ses oignons: no meterse en lo ajeno."
+    },
+    {
+     "id": "ex-b1-3-6",
+     "type": "choice",
+     "prompt": "Deux amis ne sont pas d'accord sur le prix. Ils décident de…",
+     "options": [
+      "couper la poire en deux",
+      "raconter des salades",
+      "tomber dans les pommes"
+     ],
+     "answer": 0,
+     "explain": "Es partir la diferencia."
+    },
+    {
+     "id": "ex-b1-3-7",
+     "type": "choice",
+     "prompt": "Il donne des cours le samedi pour…",
+     "options": [
+      "mettre son grain de sel",
+      "mettre du beurre dans les épinards",
+      "mettre les pieds dans le plat"
+     ],
+     "answer": 1,
+     "explain": "Es ganar un ingreso extra."
+    },
+    {
+     "id": "ex-b1-3-8",
+     "type": "fix",
+     "prompt": "Mon oncle doit toujours mettre sa grain de sel.",
+     "answers": [
+      "Mon oncle doit toujours mettre son grain de sel."
+     ],
+     "explain": "Grain es masculino: son grain."
+    },
+    {
+     "id": "ex-b1-3-9",
+     "type": "fix",
+     "prompt": "Il est rouge comme un tomate.",
+     "answers": [
+      "Il est rouge comme une tomate."
+     ],
+     "explain": "Tomate es femenino en francés."
+    },
+    {
+     "id": "ex-b1-3-10",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "cuites",
+      "carottes",
+      "sont",
+      "Les"
+     ],
+     "answers": [
+      "Les carottes sont cuites"
+     ],
+     "explain": "Significa que ya no hay remedio."
+    },
+    {
+     "id": "ex-b1-3-11",
+     "type": "translate",
+     "prompt": "Es pan comido.",
+     "answers": [
+      "C'est du gâteau.",
+      "C'est simple comme bonjour."
+     ],
+     "explain": "El francés habla de pastel, no de pan."
+    },
+    {
+     "id": "ex-b1-3-12",
+     "type": "translate",
+     "prompt": "No es asunto mío.",
+     "answers": [
+      "Ce n'est pas mes oignons.",
+      "Ce ne sont pas mes oignons.",
+      "C'est pas mes oignons.",
+      "Ce n'est pas mon affaire.",
+      "Ça ne me regarde pas.",
+      "Cela ne me regarde pas."
+     ],
+     "explain": "Familiar: ce n'est pas mes oignons."
+    }
+   ]
+  },
+  {
+   "id": "ex-b2-1",
+   "level": "B2",
+   "title": "Trabajo y estudios",
+   "intro": "Frases hechas para hablar de esfuerzo, de ascensos, de retrasos y de la vida en la oficina.",
+   "learn": [
+    {
+     "id": "ex-b2-1-w1",
+     "en": "avoir du pain sur la planche",
+     "es": "tener mucha chamba",
+     "def": "Tener mucho trabajo por delante.",
+     "example": "Avec ce dossier, on a du pain sur la planche."
+    },
+    {
+     "id": "ex-b2-1-w2",
+     "en": "mettre les bouchées doubles",
+     "es": "meterle el acelerador",
+     "def": "Trabajar el doble para terminar.",
+     "example": "Il faut mettre les bouchées doubles avant vendredi."
+    },
+    {
+     "id": "ex-b2-1-w3",
+     "en": "faire la grasse matinée",
+     "es": "levantarse tarde",
+     "def": "Dormir hasta tarde por gusto.",
+     "example": "Le dimanche, je fais la grasse matinée."
+    },
+    {
+     "id": "ex-b2-1-w4",
+     "en": "être débordé",
+     "es": "estar hasta el tope",
+     "def": "No darse abasto.",
+     "example": "Désolé, je suis débordé cette semaine."
+    },
+    {
+     "id": "ex-b2-1-w5",
+     "en": "poser un jour de congé",
+     "es": "pedir un día",
+     "def": "Solicitar un día libre.",
+     "example": "J'ai posé un jour de congé lundi."
+    },
+    {
+     "id": "ex-b2-1-w6",
+     "en": "se serrer les coudes",
+     "es": "hacer equipo, apoyarse",
+     "def": "Ayudarse entre todos.",
+     "example": "Dans l'équipe, on se serre les coudes."
+    },
+    {
+     "id": "ex-b2-1-w7",
+     "en": "tirer son épingle du jeu",
+     "es": "salir bien librado",
+     "def": "Arreglárselas bien en una situación difícil.",
+     "example": "Malgré la crise, elle tire son épingle du jeu."
+    },
+    {
+     "id": "ex-b2-1-w8",
+     "en": "remettre quelque chose à plus tard",
+     "es": "dejar algo para después",
+     "def": "Posponer.",
+     "example": "Il remet toujours tout à plus tard."
+    },
+    {
+     "id": "ex-b2-1-w9",
+     "en": "sécher un cours",
+     "es": "irse de pinta",
+     "def": "Faltar a clase a propósito.",
+     "example": "Ils ont séché le cours de maths."
+    },
+    {
+     "id": "ex-b2-1-w10",
+     "en": "baisser les bras",
+     "es": "tirar la toalla",
+     "def": "Rendirse.",
+     "example": "Ne baisse pas les bras maintenant."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-b2-1-1",
+     "type": "gap",
+     "prompt": "On a trois rapports à rendre : on a du pain sur la ___.",
+     "answers": [
+      "planche"
+     ],
+     "explain": "Indica mucho trabajo pendiente."
+    },
+    {
+     "id": "ex-b2-1-2",
+     "type": "gap",
+     "prompt": "Pour finir à temps, nous allons mettre les bouchées ___.",
+     "answers": [
+      "doubles"
+     ],
+     "explain": "Es redoblar el esfuerzo."
+    },
+    {
+     "id": "ex-b2-1-3",
+     "type": "gap",
+     "prompt": "Le samedi, j'adore faire la ___ matinée.",
+     "answers": [
+      "grasse"
+     ],
+     "explain": "Faire la grasse matinée: levantarse tarde."
+    },
+    {
+     "id": "ex-b2-1-4",
+     "type": "gap",
+     "prompt": "Courage, ne baisse pas les ___ !",
+     "answers": [
+      "bras"
+     ],
+     "explain": "Baisser les bras: rendirse."
+    },
+    {
+     "id": "ex-b2-1-5",
+     "type": "gap",
+     "prompt": "Quand un collègue a un problème, on se serre les ___. (codos)",
+     "answers": [
+      "coudes"
+     ],
+     "explain": "Significa apoyarse mutuamente."
+    },
+    {
+     "id": "ex-b2-1-6",
+     "type": "choice",
+     "prompt": "Des élèves ne sont pas allés en classe exprès. Ils ont … le cours.",
+     "options": [
+      "séché",
+      "posé",
+      "serré"
+     ],
+     "answer": 0,
+     "explain": "Sécher un cours: irse de pinta."
+    },
+    {
+     "id": "ex-b2-1-7",
+     "type": "choice",
+     "prompt": "« Je suis débordé » signifie…",
+     "options": [
+      "je m'ennuie",
+      "j'ai trop de travail",
+      "je suis en vacances"
+     ],
+     "answer": 1,
+     "explain": "Débordé: rebasado de trabajo."
+    },
+    {
+     "id": "ex-b2-1-8",
+     "type": "fix",
+     "prompt": "J'ai posé une jour de congé lundi.",
+     "answers": [
+      "J'ai posé un jour de congé lundi."
+     ],
+     "explain": "Jour es masculino: un jour de congé."
+    },
+    {
+     "id": "ex-b2-1-9",
+     "type": "fix",
+     "prompt": "Il ne faut pas remettre tout pour plus tard.",
+     "answers": [
+      "Il ne faut pas tout remettre à plus tard.",
+      "Il ne faut pas remettre tout à plus tard."
+     ],
+     "explain": "Posponer es remettre à plus tard."
+    },
+    {
+     "id": "ex-b2-1-10",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "du",
+      "son",
+      "épingle",
+      "jeu",
+      "Elle",
+      "tire"
+     ],
+     "answers": [
+      "Elle tire son épingle du jeu"
+     ],
+     "explain": "Salir bien librado."
+    },
+    {
+     "id": "ex-b2-1-11",
+     "type": "translate",
+     "prompt": "No tires la toalla.",
+     "answers": [
+      "Ne baisse pas les bras.",
+      "Ne baissez pas les bras.",
+      "Ne jette pas l'éponge.",
+      "Ne jetez pas l'éponge."
+     ],
+     "explain": "Se dice baisser les bras o jeter l'éponge."
+    },
+    {
+     "id": "ex-b2-1-12",
+     "type": "translate",
+     "prompt": "Tenemos mucha chamba.",
+     "answers": [
+      "Nous avons du pain sur la planche.",
+      "On a du pain sur la planche.",
+      "Nous avons beaucoup de boulot.",
+      "On a beaucoup de boulot.",
+      "Nous avons beaucoup de travail.",
+      "On a beaucoup de travail."
+     ],
+     "explain": "Imagen francesa: pan en la tabla."
+    }
+   ]
+  },
+  {
+   "id": "ex-b2-2",
+   "level": "B2",
+   "title": "Dinero y consumo",
+   "intro": "Para hablar de gangas, de apuros a fin de mes y de gastar sin medida.",
+   "learn": [
+    {
+     "id": "ex-b2-2-w1",
+     "en": "jeter l'argent par les fenêtres",
+     "es": "tirar la casa por la ventana; derrochar",
+     "def": "Gastar sin necesidad.",
+     "example": "Encore un téléphone ? Tu jettes l'argent par les fenêtres."
+    },
+    {
+     "id": "ex-b2-2-w2",
+     "en": "joindre les deux bouts",
+     "es": "llegar a fin de mes",
+     "def": "Que alcance el dinero.",
+     "example": "Avec ce salaire, il a du mal à joindre les deux bouts."
+    },
+    {
+     "id": "ex-b2-2-w3",
+     "en": "être fauché",
+     "es": "andar bruja",
+     "def": "No tener dinero (familiar).",
+     "example": "Je ne sors pas, je suis fauché."
+    },
+    {
+     "id": "ex-b2-2-w4",
+     "en": "coûter une fortune",
+     "es": "costar un dineral",
+     "def": "Ser muy caro.",
+     "example": "La réparation coûte une fortune."
+    },
+    {
+     "id": "ex-b2-2-w5",
+     "en": "faire une bonne affaire",
+     "es": "encontrar una ganga",
+     "def": "Comprar algo a muy buen precio.",
+     "example": "À ce prix, tu as fait une bonne affaire."
+    },
+    {
+     "id": "ex-b2-2-w6",
+     "en": "se faire avoir",
+     "es": "que te vean la cara",
+     "def": "Ser engañado.",
+     "example": "Cinquante euros ? Tu t'es fait avoir !"
+    },
+    {
+     "id": "ex-b2-2-w7",
+     "en": "mettre de l'argent de côté",
+     "es": "guardar dinero",
+     "def": "Ahorrar.",
+     "example": "Je mets de l'argent de côté pour voyager."
+    },
+    {
+     "id": "ex-b2-2-w8",
+     "en": "payer rubis sur l'ongle",
+     "es": "pagar al contado y puntual",
+     "def": "Pagar de inmediato todo lo debido.",
+     "example": "Il a payé la facture rubis sur l'ongle."
+    },
+    {
+     "id": "ex-b2-2-w9",
+     "en": "rouler sur l'or",
+     "es": "nadar en dinero",
+     "def": "Ser muy rico.",
+     "example": "Ils vivent bien, mais ils ne roulent pas sur l'or."
+    },
+    {
+     "id": "ex-b2-2-w10",
+     "en": "les prix flambent",
+     "es": "los precios están por las nubes",
+     "def": "Los precios suben muy rápido.",
+     "example": "En été, les prix flambent sur la côte."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-b2-2-1",
+     "type": "gap",
+     "prompt": "Avec deux enfants et un petit salaire, on a du mal à joindre les deux ___.",
+     "answers": [
+      "bouts"
+     ],
+     "explain": "Joindre les deux bouts: llegar a fin de mes."
+    },
+    {
+     "id": "ex-b2-2-2",
+     "type": "gap",
+     "prompt": "Il dépense tout en gadgets, il jette l'argent par les ___.",
+     "answers": [
+      "fenêtres"
+     ],
+     "explain": "Significa derrochar."
+    },
+    {
+     "id": "ex-b2-2-3",
+     "type": "gap",
+     "prompt": "Je ne peux pas venir au restaurant, je suis ___ ce mois-ci. (sin dinero, adjetivo familiar)",
+     "answers": [
+      "fauché",
+      "fauchée"
+     ],
+     "explain": "Être fauché: andar bruja."
+    },
+    {
+     "id": "ex-b2-2-4",
+     "type": "gap",
+     "prompt": "Chaque mois, je mets un peu d'argent de ___.",
+     "answers": [
+      "côté"
+     ],
+     "explain": "Mettre de côté: ahorrar."
+    },
+    {
+     "id": "ex-b2-2-5",
+     "type": "gap",
+     "prompt": "Ils ont gagné à la loterie, maintenant ils roulent sur l'___.",
+     "answers": [
+      "or"
+     ],
+     "explain": "Rouler sur l'or: nadar en dinero."
+    },
+    {
+     "id": "ex-b2-2-6",
+     "type": "choice",
+     "prompt": "Tu as acheté ce vélo presque neuf pour dix euros ? …",
+     "options": [
+      "Tu as fait une bonne affaire !",
+      "Tu t'es fait avoir !",
+      "Tu roules sur l'or !"
+     ],
+     "answer": 0,
+     "explain": "Un precio muy bajo es una ganga."
+    },
+    {
+     "id": "ex-b2-2-7",
+     "type": "choice",
+     "prompt": "On lui a vendu un faux billet de concert. Il s'est…",
+     "options": [
+      "serré les coudes",
+      "fait avoir",
+      "mis de côté"
+     ],
+     "answer": 1,
+     "explain": "Se faire avoir: caer en un engaño."
+    },
+    {
+     "id": "ex-b2-2-8",
+     "type": "fix",
+     "prompt": "Ce voyage coûte un argental.",
+     "answers": [
+      "Ce voyage coûte une fortune."
+     ],
+     "explain": "Para «un dineral» se dice une fortune."
+    },
+    {
+     "id": "ex-b2-2-9",
+     "type": "fix",
+     "prompt": "Elle s'est faite avoir par le vendeur.",
+     "answers": [
+      "Elle s'est fait avoir par le vendeur."
+     ],
+     "explain": "Fait seguido de infinitivo no concuerda."
+    },
+    {
+     "id": "ex-b2-2-10",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "prix",
+      "décembre,",
+      "les",
+      "En",
+      "flambent"
+     ],
+     "answers": [
+      "En décembre, les prix flambent",
+      "Les prix flambent en décembre"
+     ],
+     "explain": "Los precios se disparan."
+    },
+    {
+     "id": "ex-b2-2-11",
+     "type": "translate",
+     "prompt": "Me vieron la cara.",
+     "answers": [
+      "Je me suis fait avoir.",
+      "On m'a eu.",
+      "On m'a eue."
+     ],
+     "explain": "Se faire avoir: ser engañado."
+    },
+    {
+     "id": "ex-b2-2-12",
+     "type": "translate",
+     "prompt": "Es difícil llegar a fin de mes.",
+     "answers": [
+      "Il est difficile de joindre les deux bouts.",
+      "C'est difficile de joindre les deux bouts.",
+      "Il est dur de joindre les deux bouts.",
+      "C'est dur de joindre les deux bouts."
+     ],
+     "explain": "La imagen es juntar los dos extremos."
+    }
+   ]
+  },
+  {
+   "id": "ex-b2-3",
+   "level": "B2",
+   "title": "Emociones y carácter",
+   "intro": "Expresiones para decir que alguien se enoja, se ilusiona, pierde la paciencia o está en las nubes de felicidad.",
+   "learn": [
+    {
+     "id": "ex-b2-3-w1",
+     "en": "péter les plombs",
+     "es": "perder los estribos",
+     "def": "Perder el control (familiar).",
+     "example": "Après deux heures d'attente, il a pété les plombs."
+    },
+    {
+     "id": "ex-b2-3-w2",
+     "en": "être aux anges",
+     "es": "estar en las nubes de felicidad",
+     "def": "Estar encantado.",
+     "example": "Avec son nouveau chiot, elle est aux anges."
+    },
+    {
+     "id": "ex-b2-3-w3",
+     "en": "avoir le cafard",
+     "es": "andar de bajón",
+     "def": "Sentirse triste o melancólico.",
+     "example": "Le dimanche soir, j'ai le cafard."
+    },
+    {
+     "id": "ex-b2-3-w4",
+     "en": "se faire du souci",
+     "es": "preocuparse",
+     "def": "Estar inquieto por algo o alguien.",
+     "example": "Ne te fais pas de souci pour moi."
+    },
+    {
+     "id": "ex-b2-3-w5",
+     "en": "prendre la mouche",
+     "es": "ofenderse por nada",
+     "def": "Enojarse de golpe por algo sin importancia.",
+     "example": "Il prend la mouche à la moindre remarque."
+    },
+    {
+     "id": "ex-b2-3-w6",
+     "en": "garder son sang-froid",
+     "es": "mantener la calma",
+     "def": "No perder el control.",
+     "example": "Le pilote a gardé son sang-froid."
+    },
+    {
+     "id": "ex-b2-3-w7",
+     "en": "en avoir marre",
+     "es": "estar harto",
+     "def": "Ya no soportar algo (familiar).",
+     "example": "J'en ai marre de la pluie."
+    },
+    {
+     "id": "ex-b2-3-w8",
+     "en": "être de mauvais poil",
+     "es": "estar de malas",
+     "def": "Tener mal humor (familiar).",
+     "example": "Ne lui parle pas, il est de mauvais poil."
+    },
+    {
+     "id": "ex-b2-3-w9",
+     "en": "se faire des idées",
+     "es": "hacerse ilusiones; imaginar cosas",
+     "def": "Creer algo que no es real.",
+     "example": "Elle ne t'aime pas, tu te fais des idées."
+    },
+    {
+     "id": "ex-b2-3-w10",
+     "en": "avoir la trouille",
+     "es": "tener pavor",
+     "def": "Tener mucho miedo (familiar).",
+     "example": "J'ai la trouille avant de parler en public."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-b2-3-1",
+     "type": "gap",
+     "prompt": "Elle a obtenu la bourse : elle est aux ___.",
+     "answers": [
+      "anges"
+     ],
+     "explain": "Être aux anges: estar encantado."
+    },
+    {
+     "id": "ex-b2-3-2",
+     "type": "gap",
+     "prompt": "Depuis son départ, j'ai le ___. (insecto: tristeza)",
+     "answers": [
+      "cafard"
+     ],
+     "explain": "Avoir le cafard: andar de bajón."
+    },
+    {
+     "id": "ex-b2-3-3",
+     "type": "gap",
+     "prompt": "Malgré l'incendie, le gardien a gardé son ___-froid.",
+     "answers": [
+      "sang"
+     ],
+     "explain": "Sang-froid es sangre fría, calma."
+    },
+    {
+     "id": "ex-b2-3-4",
+     "type": "gap",
+     "prompt": "J'en ai ___ de répéter la même chose ! (harto, palabra familiar)",
+     "answers": [
+      "marre",
+      "assez"
+     ],
+     "explain": "En avoir marre o assez: estar harto."
+    },
+    {
+     "id": "ex-b2-3-5",
+     "type": "gap",
+     "prompt": "Il a mal dormi, il est de mauvais ___ ce matin.",
+     "answers": [
+      "poil",
+      "humeur"
+     ],
+     "explain": "Être de mauvais poil: estar de malas."
+    },
+    {
+     "id": "ex-b2-3-6",
+     "type": "choice",
+     "prompt": "Son ordinateur a encore planté et il a tout jeté par terre : il a…",
+     "options": [
+      "gardé son sang-froid",
+      "été aux anges",
+      "pété les plombs"
+     ],
+     "answer": 2,
+     "explain": "Péter les plombs: perder los estribos."
+    },
+    {
+     "id": "ex-b2-3-7",
+     "type": "choice",
+     "prompt": "« Il prend vite la mouche » signifie qu'il…",
+     "options": [
+      "se vexe facilement",
+      "travaille vite",
+      "chasse les insectes"
+     ],
+     "answer": 0,
+     "explain": "Es alguien susceptible."
+    },
+    {
+     "id": "ex-b2-3-8",
+     "type": "fix",
+     "prompt": "Ne te fais pas souci, tout va bien.",
+     "answers": [
+      "Ne te fais pas de souci, tout va bien."
+     ],
+     "explain": "La expresión es se faire du souci; en negativa, de souci."
+    },
+    {
+     "id": "ex-b2-3-9",
+     "type": "fix",
+     "prompt": "J'en ai marre avec ce bruit.",
+     "answers": [
+      "J'en ai marre de ce bruit."
+     ],
+     "explain": "En avoir marre se construye con de."
+    },
+    {
+     "id": "ex-b2-3-10",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "idées",
+      "des",
+      "fais",
+      "Tu",
+      "te"
+     ],
+     "answers": [
+      "Tu te fais des idées"
+     ],
+     "explain": "Te estás imaginando cosas."
+    },
+    {
+     "id": "ex-b2-3-11",
+     "type": "translate",
+     "prompt": "Estoy harto del tráfico.",
+     "answers": [
+      "J'en ai marre des embouteillages.",
+      "J'en ai assez des embouteillages.",
+      "J'en ai marre de la circulation.",
+      "J'en ai assez de la circulation."
+     ],
+     "explain": "En avoir marre de + nombre."
+    },
+    {
+     "id": "ex-b2-3-12",
+     "type": "translate",
+     "prompt": "No te preocupes por nosotros.",
+     "answers": [
+      "Ne te fais pas de souci pour nous.",
+      "Ne t'inquiète pas pour nous.",
+      "Ne vous faites pas de souci pour nous.",
+      "Ne vous inquiétez pas pour nous."
+     ],
+     "explain": "Se faire du souci pour: preocuparse por."
+    }
+   ]
+  },
+  {
+   "id": "ex-c1-1",
+   "level": "C1",
+   "title": "Comunicación y conflicto",
+   "intro": "Giros para hablar de indirectas, malentendidos, secretos y discusiones con un registro natural.",
+   "learn": [
+    {
+     "id": "ex-c1-1-w1",
+     "en": "tourner autour du pot",
+     "es": "andarse por las ramas",
+     "def": "No ir al grano.",
+     "example": "Arrête de tourner autour du pot."
+    },
+    {
+     "id": "ex-c1-1-w2",
+     "en": "mettre les points sur les i",
+     "es": "poner los puntos sobre las íes",
+     "def": "Aclarar algo con firmeza.",
+     "example": "Il est temps de mettre les points sur les i."
+    },
+    {
+     "id": "ex-c1-1-w3",
+     "en": "couper les cheveux en quatre",
+     "es": "buscarle tres pies al gato",
+     "def": "Complicar con detalles excesivos.",
+     "example": "Ne coupons pas les cheveux en quatre."
+    },
+    {
+     "id": "ex-c1-1-w4",
+     "en": "vendre la mèche",
+     "es": "soltar la sopa",
+     "def": "Revelar un secreto.",
+     "example": "Qui a vendu la mèche ?"
+    },
+    {
+     "id": "ex-c1-1-w5",
+     "en": "un dialogue de sourds",
+     "es": "un diálogo de sordos",
+     "def": "Conversación en la que nadie escucha.",
+     "example": "La négociation a tourné au dialogue de sourds."
+    },
+    {
+     "id": "ex-c1-1-w6",
+     "en": "faire la sourde oreille",
+     "es": "hacerse de oídos sordos",
+     "def": "Fingir que no se oye.",
+     "example": "La direction fait la sourde oreille."
+    },
+    {
+     "id": "ex-c1-1-w7",
+     "en": "jeter de l'huile sur le feu",
+     "es": "echar leña al fuego",
+     "def": "Empeorar un conflicto.",
+     "example": "Sa remarque a jeté de l'huile sur le feu."
+    },
+    {
+     "id": "ex-c1-1-w8",
+     "en": "avoir une dent contre quelqu'un",
+     "es": "traer entre ojos a alguien",
+     "def": "Guardar rencor.",
+     "example": "Il a une dent contre son ancien patron."
+    },
+    {
+     "id": "ex-c1-1-w9",
+     "en": "passer l'éponge",
+     "es": "hacer borrón y cuenta nueva",
+     "def": "Perdonar y olvidar.",
+     "example": "Passons l'éponge sur cette histoire."
+    },
+    {
+     "id": "ex-c1-1-w10",
+     "en": "tirer les vers du nez",
+     "es": "sacarle la sopa a alguien",
+     "def": "Lograr que alguien hable.",
+     "example": "Il a fallu lui tirer les vers du nez."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-c1-1-1",
+     "type": "gap",
+     "prompt": "Dis-moi la vérité au lieu de tourner autour du ___.",
+     "answers": [
+      "pot"
+     ],
+     "explain": "Es andarse por las ramas."
+    },
+    {
+     "id": "ex-c1-1-2",
+     "type": "gap",
+     "prompt": "La fête devait être une surprise, mais quelqu'un a vendu la ___.",
+     "answers": [
+      "mèche"
+     ],
+     "explain": "Vendre la mèche: soltar la sopa."
+    },
+    {
+     "id": "ex-c1-1-3",
+     "type": "gap",
+     "prompt": "Les habitants protestent, mais la mairie fait la sourde ___.",
+     "answers": [
+      "oreille"
+     ],
+     "explain": "Ignorar a propósito."
+    },
+    {
+     "id": "ex-c1-1-4",
+     "type": "gap",
+     "prompt": "Allez, oublions tout cela et passons l'___.",
+     "answers": [
+      "éponge"
+     ],
+     "explain": "Passer l'éponge: perdonar."
+    },
+    {
+     "id": "ex-c1-1-5",
+     "type": "gap",
+     "prompt": "Depuis cette dispute, elle a une ___ contre moi.",
+     "answers": [
+      "dent"
+     ],
+     "explain": "Avoir une dent contre: guardar rencor."
+    },
+    {
+     "id": "ex-c1-1-6",
+     "type": "choice",
+     "prompt": "En pleine dispute, il rappelle une vieille erreur de son frère. Il…",
+     "options": [
+      "passe l'éponge",
+      "jette de l'huile sur le feu",
+      "vend la mèche"
+     ],
+     "answer": 1,
+     "explain": "Agrava el conflicto."
+    },
+    {
+     "id": "ex-c1-1-7",
+     "type": "choice",
+     "prompt": "Il ne voulait rien raconter ; j'ai dû lui…",
+     "options": [
+      "couper les cheveux en quatre",
+      "faire la sourde oreille",
+      "tirer les vers du nez"
+     ],
+     "answer": 2,
+     "explain": "Sacar información con insistencia."
+    },
+    {
+     "id": "ex-c1-1-8",
+     "type": "fix",
+     "prompt": "Ne coupe pas le cheveu en quatre, la règle est simple.",
+     "answers": [
+      "Ne coupe pas les cheveux en quatre, la règle est simple."
+     ],
+     "explain": "La expresión usa el plural les cheveux."
+    },
+    {
+     "id": "ex-c1-1-9",
+     "type": "fix",
+     "prompt": "Il faut mettre les points sur les is.",
+     "answers": [
+      "Il faut mettre les points sur les i."
+     ],
+     "explain": "Los nombres de las letras no llevan s en plural."
+    },
+    {
+     "id": "ex-c1-1-10",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "un",
+      "de",
+      "dialogue",
+      "sourds",
+      "C'est"
+     ],
+     "answers": [
+      "C'est un dialogue de sourds"
+     ],
+     "explain": "Nadie escucha a nadie."
+    },
+    {
+     "id": "ex-c1-1-11",
+     "type": "translate",
+     "prompt": "No eches leña al fuego.",
+     "answers": [
+      "Ne jette pas d'huile sur le feu.",
+      "Ne jetez pas d'huile sur le feu."
+     ],
+     "explain": "En negativa, de l'huile pasa a d'huile."
+    },
+    {
+     "id": "ex-c1-1-12",
+     "type": "translate",
+     "prompt": "Deja de andarte por las ramas.",
+     "answers": [
+      "Arrête de tourner autour du pot.",
+      "Arrêtez de tourner autour du pot.",
+      "Cesse de tourner autour du pot.",
+      "Cessez de tourner autour du pot."
+     ],
+     "explain": "Arrêter de + infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "ex-c1-2",
+   "level": "C1",
+   "title": "Riesgo, decisiones y resultados",
+   "intro": "Expresiones útiles para argumentar: arriesgarse, precipitarse, apostar o fracasar.",
+   "learn": [
+    {
+     "id": "ex-c1-2-w1",
+     "en": "mettre la charrue avant les bœufs",
+     "es": "empezar la casa por el tejado",
+     "def": "Hacer las cosas en orden inverso.",
+     "example": "Choisir le nom avant le projet, c'est mettre la charrue avant les bœufs."
+    },
+    {
+     "id": "ex-c1-2-w2",
+     "en": "vendre la peau de l'ours avant de l'avoir tué",
+     "es": "hacer cuentas alegres",
+     "def": "Contar con algo que aún no se tiene.",
+     "example": "Ne vendons pas la peau de l'ours avant de l'avoir tué."
+    },
+    {
+     "id": "ex-c1-2-w3",
+     "en": "jouer avec le feu",
+     "es": "jugar con fuego",
+     "def": "Exponerse a un peligro.",
+     "example": "En conduisant ainsi, tu joues avec le feu."
+    },
+    {
+     "id": "ex-c1-2-w4",
+     "en": "se jeter à l'eau",
+     "es": "aventarse",
+     "def": "Atreverse por fin.",
+     "example": "Après des mois d'hésitation, je me suis jeté à l'eau."
+    },
+    {
+     "id": "ex-c1-2-w5",
+     "en": "mettre tous ses œufs dans le même panier",
+     "es": "poner todos los huevos en la misma canasta",
+     "def": "Arriesgar todo en una sola opción.",
+     "example": "Diversifie : ne mets pas tous tes œufs dans le même panier."
+    },
+    {
+     "id": "ex-c1-2-w6",
+     "en": "tomber à l'eau",
+     "es": "venirse abajo",
+     "def": "Cancelarse o fracasar un plan.",
+     "example": "Notre voyage est tombé à l'eau."
+    },
+    {
+     "id": "ex-c1-2-w7",
+     "en": "trancher la question",
+     "es": "zanjar el asunto",
+     "def": "Decidir de forma definitiva.",
+     "example": "Le directeur a tranché la question."
+    },
+    {
+     "id": "ex-c1-2-w8",
+     "en": "peser le pour et le contre",
+     "es": "sopesar los pros y los contras",
+     "def": "Analizar antes de decidir.",
+     "example": "J'ai besoin de peser le pour et le contre."
+    },
+    {
+     "id": "ex-c1-2-w9",
+     "en": "au pied levé",
+     "es": "al vapor, sin preparación",
+     "def": "De improviso.",
+     "example": "Elle a remplacé le conférencier au pied levé."
+    },
+    {
+     "id": "ex-c1-2-w10",
+     "en": "faire d'une pierre deux coups",
+     "es": "matar dos pájaros de un tiro",
+     "def": "Lograr dos cosas con una acción.",
+     "example": "En allant à vélo, je fais d'une pierre deux coups."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-c1-2-1",
+     "type": "gap",
+     "prompt": "Embaucher avant d'avoir des clients, c'est mettre la charrue avant les ___.",
+     "answers": [
+      "bœufs",
+      "boeufs"
+     ],
+     "explain": "Es invertir el orden lógico."
+    },
+    {
+     "id": "ex-c1-2-2",
+     "type": "gap",
+     "prompt": "Tu n'as pas encore signé : ne vends pas la peau de l'___ avant de l'avoir tué.",
+     "answers": [
+      "ours"
+     ],
+     "explain": "No contar con lo que aún no se tiene."
+    },
+    {
+     "id": "ex-c1-2-3",
+     "type": "gap",
+     "prompt": "À cause de la grève, notre projet est tombé à l'___.",
+     "answers": [
+      "eau"
+     ],
+     "explain": "Tomber à l'eau: venirse abajo."
+    },
+    {
+     "id": "ex-c1-2-4",
+     "type": "gap",
+     "prompt": "Avant de répondre, je veux peser le pour et le ___.",
+     "answers": [
+      "contre"
+     ],
+     "explain": "Sopesar pros y contras."
+    },
+    {
+     "id": "ex-c1-2-5",
+     "type": "gap",
+     "prompt": "J'ai remplacé mon collègue au pied ___, sans préparation.",
+     "answers": [
+      "levé"
+     ],
+     "explain": "Au pied levé: de improviso."
+    },
+    {
+     "id": "ex-c1-2-6",
+     "type": "choice",
+     "prompt": "Il hésitait à monter sur scène, puis il s'est…",
+     "options": [
+      "tombé à l'eau",
+      "mis au pied levé",
+      "jeté à l'eau"
+     ],
+     "answer": 2,
+     "explain": "Se jeter à l'eau: atreverse."
+    },
+    {
+     "id": "ex-c1-2-7",
+     "type": "choice",
+     "prompt": "Je livre le colis et je vois ma sœur en même temps : je fais…",
+     "options": [
+      "d'une pierre deux coups",
+      "la sourde oreille",
+      "la grasse matinée"
+     ],
+     "answer": 0,
+     "explain": "Dos objetivos con una sola acción."
+    },
+    {
+     "id": "ex-c1-2-8",
+     "type": "fix",
+     "prompt": "Il met toutes ses œufs dans le même panier.",
+     "answers": [
+      "Il met tous ses œufs dans le même panier."
+     ],
+     "explain": "Œuf es masculino: tous ses œufs."
+    },
+    {
+     "id": "ex-c1-2-9",
+     "type": "fix",
+     "prompt": "J'ai fait d'une pierre deux coupes.",
+     "answers": [
+      "J'ai fait d'une pierre deux coups."
+     ],
+     "explain": "Coup es golpe; coupe es copa o corte."
+    },
+    {
+     "id": "ex-c1-2-10",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Tu",
+      "feu",
+      "avec",
+      "le",
+      "joues"
+     ],
+     "answers": [
+      "Tu joues avec le feu"
+     ],
+     "explain": "Exponerse a un peligro."
+    },
+    {
+     "id": "ex-c1-2-11",
+     "type": "translate",
+     "prompt": "El plan se vino abajo.",
+     "answers": [
+      "Le projet est tombé à l'eau.",
+      "Le plan est tombé à l'eau."
+     ],
+     "explain": "Tomber à l'eau se conjuga con être."
+    },
+    {
+     "id": "ex-c1-2-12",
+     "type": "translate",
+     "prompt": "Tenemos que zanjar el asunto.",
+     "answers": [
+      "Nous devons trancher la question.",
+      "On doit trancher la question.",
+      "Il faut trancher la question.",
+      "Il nous faut trancher la question."
+     ],
+     "explain": "Trancher: decidir de forma tajante."
+    }
+   ]
+  },
+  {
+   "id": "ex-c2-1",
+   "level": "C2",
+   "title": "Imágenes literarias y de prensa",
+   "intro": "Locuciones de registro cuidado, frecuentes en editoriales, discursos y ensayos.",
+   "learn": [
+    {
+     "id": "ex-c2-1-w1",
+     "en": "une épée de Damoclès",
+     "es": "una espada de Damocles",
+     "def": "Amenaza constante.",
+     "example": "La dette reste une épée de Damoclès pour le pays."
+    },
+    {
+     "id": "ex-c2-1-w2",
+     "en": "le talon d'Achille",
+     "es": "el talón de Aquiles",
+     "def": "Punto débil.",
+     "example": "La logistique est le talon d'Achille de l'entreprise."
+    },
+    {
+     "id": "ex-c2-1-w3",
+     "en": "un secret de Polichinelle",
+     "es": "un secreto a voces",
+     "def": "Algo que todos saben.",
+     "example": "Sa démission est un secret de Polichinelle."
+    },
+    {
+     "id": "ex-c2-1-w4",
+     "en": "franchir le Rubicon",
+     "es": "cruzar el Rubicón",
+     "def": "Tomar una decisión sin retorno.",
+     "example": "En publiant ce texte, il a franchi le Rubicon."
+    },
+    {
+     "id": "ex-c2-1-w5",
+     "en": "tirer les marrons du feu",
+     "es": "sacar provecho del esfuerzo ajeno",
+     "def": "En el uso actual, beneficiarse de una situación que otros arriesgan.",
+     "example": "Les intermédiaires tirent les marrons du feu."
+    },
+    {
+     "id": "ex-c2-1-w6",
+     "en": "battre en brèche",
+     "es": "rebatir, echar por tierra",
+     "def": "Atacar con eficacia una idea.",
+     "example": "Cette étude bat en brèche une idée reçue."
+    },
+    {
+     "id": "ex-c2-1-w7",
+     "en": "faire long feu",
+     "es": "no durar o fracasar",
+     "def": "Un proyecto que no llega a nada o dura poco.",
+     "example": "Cette alliance a fait long feu."
+    },
+    {
+     "id": "ex-c2-1-w8",
+     "en": "à l'aune de",
+     "es": "a la luz de, según el criterio de",
+     "def": "Con respecto a una medida de juicio.",
+     "example": "Il faut juger la réforme à l'aune de ses effets."
+    },
+    {
+     "id": "ex-c2-1-w9",
+     "en": "sous les fourches Caudines",
+     "es": "pasar por el aro",
+     "def": "Aceptar condiciones humillantes.",
+     "example": "Ils ont dû passer sous les fourches Caudines des créanciers."
+    },
+    {
+     "id": "ex-c2-1-w10",
+     "en": "un pavé dans la mare",
+     "es": "un escándalo que sacude las aguas",
+     "def": "Revelación o declaración que causa revuelo.",
+     "example": "Son rapport est un pavé dans la mare."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-c2-1-1",
+     "type": "gap",
+     "prompt": "Le chômage reste le ___ d'Achille de ce gouvernement.",
+     "answers": [
+      "talon"
+     ],
+     "explain": "El talón de Aquiles es el punto débil."
+    },
+    {
+     "id": "ex-c2-1-2",
+     "type": "gap",
+     "prompt": "Cette menace de fermeture est une épée de ___ sur l'usine.",
+     "answers": [
+      "Damoclès"
+     ],
+     "explain": "Amenaza que pende constantemente."
+    },
+    {
+     "id": "ex-c2-1-3",
+     "type": "gap",
+     "prompt": "Leur liaison est un secret de ___ : tout le monde la connaît.",
+     "answers": [
+      "Polichinelle"
+     ],
+     "explain": "Equivale a secreto a voces."
+    },
+    {
+     "id": "ex-c2-1-4",
+     "type": "gap",
+     "prompt": "Ces nouvelles données battent en ___ la théorie officielle.",
+     "answers": [
+      "brèche"
+     ],
+     "explain": "Battre en brèche: rebatir."
+    },
+    {
+     "id": "ex-c2-1-5",
+     "type": "gap",
+     "prompt": "Il faut évaluer chaque mesure à l'___ de son coût réel.",
+     "answers": [
+      "aune"
+     ],
+     "explain": "À l'aune de: según el criterio de."
+    },
+    {
+     "id": "ex-c2-1-6",
+     "type": "choice",
+     "prompt": "La déclaration inattendue du ministre a provoqué un scandale. C'est…",
+     "options": [
+      "un secret de Polichinelle",
+      "un pavé dans la mare",
+      "un talon d'Achille"
+     ],
+     "answer": 1,
+     "explain": "Un adoquín en el charco: causa revuelo."
+    },
+    {
+     "id": "ex-c2-1-7",
+     "type": "choice",
+     "prompt": "Après cette annonce, aucun retour en arrière n'est possible : il a…",
+     "options": [
+      "fait long feu",
+      "tiré les marrons du feu",
+      "franchi le Rubicon"
+     ],
+     "answer": 2,
+     "explain": "Decisión irreversible."
+    },
+    {
+     "id": "ex-c2-1-8",
+     "type": "fix",
+     "prompt": "Le pays a une épée de Damoclès sur le tête.",
+     "answers": [
+      "Le pays a une épée de Damoclès sur la tête.",
+      "Le pays a une épée de Damoclès au-dessus de la tête."
+     ],
+     "explain": "Tête es femenino en francés."
+    },
+    {
+     "id": "ex-c2-1-9",
+     "type": "fix",
+     "prompt": "Cette union a fait longue feu.",
+     "answers": [
+      "Cette union a fait long feu."
+     ],
+     "explain": "Feu es masculino: long feu."
+    },
+    {
+     "id": "ex-c2-1-10",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "C'est",
+      "pavé",
+      "un",
+      "mare",
+      "la",
+      "dans"
+     ],
+     "answers": [
+      "C'est un pavé dans la mare"
+     ],
+     "explain": "Algo que sacude las aguas."
+    },
+    {
+     "id": "ex-c2-1-11",
+     "type": "translate",
+     "prompt": "Es un secreto a voces.",
+     "answers": [
+      "C'est un secret de Polichinelle."
+     ],
+     "explain": "Polichinela no sabe guardar secretos."
+    },
+    {
+     "id": "ex-c2-1-12",
+     "type": "translate",
+     "prompt": "La memoria es su talón de Aquiles.",
+     "answers": [
+      "La mémoire est son talon d'Achille."
+     ],
+     "explain": "El posesivo concuerda con talon, masculino."
+    }
+   ]
+  },
+  {
+   "id": "ex-c2-2",
+   "level": "C2",
+   "title": "Registro familiar y giros idiomáticos finos",
+   "intro": "Expresiones coloquiales y matizadas que distinguen a quien domina el idioma. Reconócelas y cuida el contexto al usarlas.",
+   "learn": [
+    {
+     "id": "ex-c2-2-w1",
+     "en": "il n'y a pas de quoi fouetter un chat",
+     "es": "no es para tanto",
+     "def": "El asunto carece de gravedad.",
+     "example": "Une petite erreur : il n'y a pas de quoi fouetter un chat."
+    },
+    {
+     "id": "ex-c2-2-w2",
+     "en": "noyer le poisson",
+     "es": "marear la perdiz",
+     "def": "Desviar el tema con vaguedades.",
+     "example": "Au lieu de répondre, il noie le poisson."
+    },
+    {
+     "id": "ex-c2-2-w3",
+     "en": "revenir bredouille",
+     "es": "regresar con las manos vacías",
+     "def": "Volver sin haber conseguido nada.",
+     "example": "Nous sommes revenus bredouilles de la brocante."
+    },
+    {
+     "id": "ex-c2-2-w4",
+     "en": "en faire tout un fromage",
+     "es": "hacer una tormenta en un vaso de agua",
+     "def": "Exagerar la importancia de algo.",
+     "example": "Ne va pas en faire tout un fromage."
+    },
+    {
+     "id": "ex-c2-2-w5",
+     "en": "tomber des nues",
+     "es": "caerse de la nube; quedarse helado",
+     "def": "Sorprenderse enormemente.",
+     "example": "Quand je l'ai appris, je suis tombé des nues."
+    },
+    {
+     "id": "ex-c2-2-w6",
+     "en": "ne pas y aller par quatre chemins",
+     "es": "no andarse con rodeos",
+     "def": "Actuar o hablar de forma directa.",
+     "example": "Elle n'y va pas par quatre chemins."
+    },
+    {
+     "id": "ex-c2-2-w7",
+     "en": "avoir d'autres chats à fouetter",
+     "es": "tener cosas más importantes que hacer",
+     "def": "No poder ocuparse de nimiedades.",
+     "example": "Laisse-moi, j'ai d'autres chats à fouetter."
+    },
+    {
+     "id": "ex-c2-2-w8",
+     "en": "être dans de beaux draps",
+     "es": "estar metido en un lío",
+     "def": "Encontrarse en una situación comprometida.",
+     "example": "Si le patron l'apprend, nous voilà dans de beaux draps."
+    },
+    {
+     "id": "ex-c2-2-w9",
+     "en": "se mettre le doigt dans l'œil",
+     "es": "estar muy equivocado",
+     "def": "Equivocarse por completo (familiar).",
+     "example": "Si tu crois ça, tu te mets le doigt dans l'œil."
+    },
+    {
+     "id": "ex-c2-2-w10",
+     "en": "c'est la goutte d'eau qui fait déborder le vase",
+     "es": "es la gota que derramó el vaso",
+     "def": "Lo que agota la paciencia.",
+     "example": "Ce retard, c'est la goutte d'eau qui fait déborder le vase."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-c2-2-1",
+     "type": "gap",
+     "prompt": "Le député évite la question et noie le ___.",
+     "answers": [
+      "poisson"
+     ],
+     "explain": "Noyer le poisson: marear la perdiz."
+    },
+    {
+     "id": "ex-c2-2-2",
+     "type": "gap",
+     "prompt": "Les pêcheurs sont revenus ___ : pas une seule prise.",
+     "answers": [
+      "bredouilles"
+     ],
+     "explain": "Bredouille concuerda en plural."
+    },
+    {
+     "id": "ex-c2-2-3",
+     "type": "gap",
+     "prompt": "En apprenant leur mariage, je suis tombé des ___.",
+     "answers": [
+      "nues"
+     ],
+     "explain": "Tomber des nues: sorprenderse muchísimo."
+    },
+    {
+     "id": "ex-c2-2-4",
+     "type": "gap",
+     "prompt": "J'ai perdu les clés de la voiture prêtée : me voilà dans de beaux ___ !",
+     "answers": [
+      "draps"
+     ],
+     "explain": "Estar en un lío."
+    },
+    {
+     "id": "ex-c2-2-5",
+     "type": "gap",
+     "prompt": "Une rayure minuscule, et il en fait tout un ___ ! (lácteo)",
+     "answers": [
+      "fromage",
+      "plat"
+     ],
+     "explain": "Exagerar algo sin importancia."
+    },
+    {
+     "id": "ex-c2-2-6",
+     "type": "choice",
+     "prompt": "Tu penses qu'il va te rembourser ? …",
+     "options": [
+      "Tu te mets le doigt dans l'œil !",
+      "Tu es dans de beaux draps !",
+      "Tu reviens bredouille !"
+     ],
+     "answer": 0,
+     "explain": "Significa que estás muy equivocado."
+    },
+    {
+     "id": "ex-c2-2-7",
+     "type": "choice",
+     "prompt": "« Il n'y a pas de quoi fouetter un chat » veut dire…",
+     "options": [
+      "il faut punir quelqu'un",
+      "ce n'est pas bien grave",
+      "on manque de temps"
+     ],
+     "answer": 1,
+     "explain": "No es para tanto."
+    },
+    {
+     "id": "ex-c2-2-8",
+     "type": "fix",
+     "prompt": "C'est la goutte d'eau qui fait déborder le verre.",
+     "answers": [
+      "C'est la goutte d'eau qui fait déborder le vase."
+     ],
+     "explain": "En francés se desborda le vase, no el vaso de beber."
+    },
+    {
+     "id": "ex-c2-2-9",
+     "type": "fix",
+     "prompt": "La directrice ne va pas par quatre chemins.",
+     "answers": [
+      "La directrice n'y va pas par quatre chemins."
+     ],
+     "explain": "La expresión requiere el pronombre y."
+    },
+    {
+     "id": "ex-c2-2-10",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "chats",
+      "à",
+      "J'ai",
+      "fouetter",
+      "d'autres"
+     ],
+     "answers": [
+      "J'ai d'autres chats à fouetter"
+     ],
+     "explain": "Tener asuntos más importantes."
+    },
+    {
+     "id": "ex-c2-2-11",
+     "type": "translate",
+     "prompt": "No es para tanto.",
+     "answers": [
+      "Il n'y a pas de quoi fouetter un chat.",
+      "Il n'y a pas de quoi en faire un drame.",
+      "Il n'y a pas de quoi en faire tout un fromage.",
+      "Il n'y a pas de quoi en faire un plat."
+     ],
+     "explain": "Hay varias fórmulas equivalentes."
+    },
+    {
+     "id": "ex-c2-2-12",
+     "type": "translate",
+     "prompt": "Me quedé helado con la noticia.",
+     "answers": [
+      "Je suis tombé des nues en apprenant la nouvelle.",
+      "Je suis tombée des nues en apprenant la nouvelle.",
+      "La nouvelle m'a glacé.",
+      "La nouvelle m'a glacée."
+     ],
+     "explain": "Tomber des nues: quedarse atónito."
+    }
+   ]
+  }
+ ]
+}

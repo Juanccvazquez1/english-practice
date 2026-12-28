@@ -1,0 +1,2407 @@
+{
+ "id": "accents",
+ "title": "Acentos del francés",
+ "desc": "Francia, Quebec, Bélgica y Suiza: diálogos, léxico y dictados.",
+ "intro": "El francés suena distinto según el lugar. Escucha cada diálogo, aprende las palabras propias de cada variedad y comprueba lo que entendiste con preguntas y dictados.",
+ "sets": [
+  {
+   "id": "ac-b1-1",
+   "level": "B1",
+   "group": "Français de France",
+   "title": "En la panadería del barrio",
+   "intro": "Una clienta habitual conversa con el panadero antes de irse de fin de semana. Fíjate en cómo se acortan las frases al hablar.",
+   "accent": "Français de France",
+   "lang": "fr-FR",
+   "notes": [
+    "La R se pronuncia en la garganta, suave: « merci », « bonjour ».",
+    "Al hablar suele desaparecer el « ne »: « j'ai pas » en vez de « je n'ai pas ».",
+    "La e muda se salta a menudo: « la semaine » suena como « la s'maine ».",
+    "Los números 70 y 90 son « soixante-dix » y « quatre-vingt-dix »."
+   ],
+   "lines": [
+    {
+     "who": "Karim",
+     "text": "Bonjour, madame Leroy ! Comme d'habitude, une baguette bien cuite ?"
+    },
+    {
+     "who": "Julie",
+     "text": "Oui, et deux pains au chocolat, s'il vous plaît."
+    },
+    {
+     "who": "Karim",
+     "text": "Voilà. Vous ne travaillez pas aujourd'hui ?"
+    },
+    {
+     "who": "Julie",
+     "text": "Non, je fais le pont. J'ai posé mon vendredi."
+    },
+    {
+     "who": "Karim",
+     "text": "La chance ! Moi, je bosse tout le week-end."
+    },
+    {
+     "who": "Julie",
+     "text": "Du coup, vous prenez vos vacances quand ?"
+    },
+    {
+     "who": "Karim",
+     "text": "En août, comme tout le monde. On va chez ma sœur, en Bretagne."
+    },
+    {
+     "who": "Julie",
+     "text": "Sympa ! J'ai pas encore réservé, moi."
+    },
+    {
+     "who": "Karim",
+     "text": "Faut pas trop traîner, les prix montent vite."
+    },
+    {
+     "who": "Julie",
+     "text": "Vous avez raison. Ça fait combien ?"
+    },
+    {
+     "who": "Karim",
+     "text": "Quatre euros soixante-dix. Vous pouvez payer sans contact."
+    },
+    {
+     "who": "Julie",
+     "text": "Ça marche. Bonne journée !"
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-b1-1-w1",
+     "en": "faire le pont",
+     "es": "hacer puente",
+     "def": "Tomarse el día que queda entre un festivo y el fin de semana.",
+     "example": "Cette année, je fais le pont en mai."
+    },
+    {
+     "id": "ac-b1-1-w2",
+     "en": "bosser",
+     "es": "chambear",
+     "def": "Manera familiar de decir « travailler ».",
+     "example": "Je bosse même le samedi."
+    },
+    {
+     "id": "ac-b1-1-w3",
+     "en": "du coup",
+     "es": "entonces, así que",
+     "def": "Conector muy frecuente en la conversación en Francia.",
+     "example": "Il pleut, du coup on reste ici."
+    },
+    {
+     "id": "ac-b1-1-w4",
+     "en": "ça marche",
+     "es": "va, sale",
+     "def": "Sirve para aceptar o confirmar algo.",
+     "example": "À huit heures ? Ça marche."
+    },
+    {
+     "id": "ac-b1-1-w5",
+     "en": "un pain au chocolat",
+     "es": "un pan con chocolate",
+     "def": "Pan de hojaldre relleno de chocolate.",
+     "example": "Je prends un pain au chocolat."
+    },
+    {
+     "id": "ac-b1-1-w6",
+     "en": "comme d'habitude",
+     "es": "como siempre",
+     "def": "Lo que se hace o se pide normalmente.",
+     "example": "Un café, comme d'habitude."
+    },
+    {
+     "id": "ac-b1-1-w7",
+     "en": "traîner",
+     "es": "tardarse, andar de lento",
+     "def": "Dejar pasar el tiempo sin hacer algo.",
+     "example": "Ne traîne pas, on est en retard."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-b1-1-1",
+     "type": "choice",
+     "prompt": "Pourquoi Julie ne travaille-t-elle pas aujourd'hui ?",
+     "options": [
+      "Elle a perdu son travail.",
+      "Elle fait le pont.",
+      "Elle est malade."
+     ],
+     "answer": 1,
+     "explain": "Ella dice que hace puente y que pidió libre el viernes."
+    },
+    {
+     "id": "ac-b1-1-2",
+     "type": "choice",
+     "prompt": "Où Karim va-t-il passer ses vacances ?",
+     "options": [
+      "En Espagne, à l'hôtel",
+      "En Bretagne, chez sa sœur",
+      "En Provence, chez ses parents"
+     ],
+     "answer": 1,
+     "explain": "Karim va a casa de su hermana en Bretaña."
+    },
+    {
+     "id": "ac-b1-1-3",
+     "type": "choice",
+     "prompt": "Qu'est-ce que Julie n'a pas encore fait ?",
+     "options": [
+      "Elle n'a pas encore payé son loyer.",
+      "Elle n'a pas encore déjeuné.",
+      "Elle n'a pas encore réservé."
+     ],
+     "answer": 2,
+     "explain": "Dice « j'ai pas encore réservé »."
+    },
+    {
+     "id": "ac-b1-1-4",
+     "type": "gap",
+     "prompt": "Karim dit qu'il ne faut pas trop ___, parce que les prix montent vite.",
+     "answers": [
+      "traîner"
+     ],
+     "explain": "« Traîner » significa tardarse demasiado."
+    },
+    {
+     "id": "ac-b1-1-5",
+     "type": "dictation",
+     "text": "Non, je fais le pont.",
+     "answers": [
+      "Non, je fais le pont."
+     ],
+     "lang": "fr-FR",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-b1-1-6",
+     "type": "dictation",
+     "text": "En août, comme tout le monde.",
+     "answers": [
+      "En août, comme tout le monde."
+     ],
+     "lang": "fr-FR",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-b1-1-7",
+     "type": "dictation",
+     "text": "Quatre euros soixante-dix.",
+     "answers": [
+      "Quatre euros soixante-dix.",
+      "4 euros 70",
+      "4,70 euros",
+      "4 euros soixante-dix"
+     ],
+     "lang": "fr-FR",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    }
+   ]
+  },
+  {
+   "id": "ac-b2-1",
+   "level": "B2",
+   "group": "Français de France",
+   "title": "Reunión de vecinos",
+   "intro": "Dos vecinos de un edificio comentan la última junta de propietarios. Aparece vocabulario de la vida en un departamento en Francia.",
+   "accent": "Français de France",
+   "lang": "fr-FR",
+   "notes": [
+    "Entonación que sube al final del grupo de palabras, antes de la pausa.",
+    "« Ouais » sustituye a menudo a « oui » entre conocidos.",
+    "« Il y a » se reduce a « y a ».",
+    "Muchos hablantes pronuncian igual « brin » y « brun »."
+   ],
+   "lines": [
+    {
+     "who": "Nadia",
+     "text": "T'es pas venu à la réunion de copropriété hier soir ?"
+    },
+    {
+     "who": "Hugo",
+     "text": "Non, j'avais la flemme. Y a eu du nouveau ?"
+    },
+    {
+     "who": "Nadia",
+     "text": "Ouais, le syndic veut refaire la façade au printemps."
+    },
+    {
+     "who": "Hugo",
+     "text": "Encore des travaux ! Et ça va nous coûter combien ?"
+    },
+    {
+     "who": "Nadia",
+     "text": "Autour de deux mille euros par appartement, payables en trois fois."
+    },
+    {
+     "who": "Hugo",
+     "text": "C'est pas donné. On a voté ?"
+    },
+    {
+     "who": "Nadia",
+     "text": "Pas encore. On attend un deuxième devis avant de décider."
+    },
+    {
+     "who": "Hugo",
+     "text": "Tant mieux. Et pour l'ascenseur, ils ont dit quelque chose ?"
+    },
+    {
+     "who": "Nadia",
+     "text": "La gardienne dit qu'il sera réparé lundi, mais j'y crois moyen."
+    },
+    {
+     "who": "Hugo",
+     "text": "Six étages à pied avec les courses, c'est vraiment relou."
+    },
+    {
+     "who": "Nadia",
+     "text": "La prochaine fois, viens râler à la réunion, ça servira à quelque chose."
+    },
+    {
+     "who": "Hugo",
+     "text": "D'accord, je viendrai, promis."
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-b2-1-w1",
+     "en": "la copropriété",
+     "es": "el condominio",
+     "def": "Conjunto de propietarios de un edificio.",
+     "example": "La réunion de copropriété commence à dix-neuf heures."
+    },
+    {
+     "id": "ac-b2-1-w2",
+     "en": "le syndic",
+     "es": "la administración del edificio",
+     "def": "Persona o empresa que administra un edificio en copropiedad.",
+     "example": "J'ai appelé le syndic."
+    },
+    {
+     "id": "ac-b2-1-w3",
+     "en": "un devis",
+     "es": "un presupuesto, una cotización",
+     "def": "Cálculo del precio antes de hacer un trabajo.",
+     "example": "Le plombier m'a envoyé un devis."
+    },
+    {
+     "id": "ac-b2-1-w4",
+     "en": "avoir la flemme",
+     "es": "tener flojera",
+     "def": "Expresión familiar: no tener ganas de hacer esfuerzo.",
+     "example": "J'ai la flemme de cuisiner."
+    },
+    {
+     "id": "ac-b2-1-w5",
+     "en": "relou",
+     "es": "pesado, castroso",
+     "def": "« Lourd » en verlan (sílabas al revés); familiar.",
+     "example": "Ce voisin est relou."
+    },
+    {
+     "id": "ac-b2-1-w6",
+     "en": "râler",
+     "es": "quejarse, renegar",
+     "def": "Protestar, muchas veces por costumbre.",
+     "example": "Il râle tous les matins."
+    },
+    {
+     "id": "ac-b2-1-w7",
+     "en": "c'est pas donné",
+     "es": "no es nada barato",
+     "def": "Manera indirecta de decir que algo es caro.",
+     "example": "Ce manteau, c'est pas donné !"
+    },
+    {
+     "id": "ac-b2-1-w8",
+     "en": "la gardienne",
+     "es": "la conserje, la portera",
+     "def": "Mujer encargada de cuidar un edificio.",
+     "example": "La gardienne a gardé mon colis."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-b2-1-1",
+     "type": "choice",
+     "prompt": "Qu'est-ce que le syndic veut faire au printemps ?",
+     "options": [
+      "Vendre le local à vélos",
+      "Refaire la façade",
+      "Changer les fenêtres"
+     ],
+     "answer": 1,
+     "explain": "Nadia explica que quieren rehacer la fachada."
+    },
+    {
+     "id": "ac-b2-1-2",
+     "type": "choice",
+     "prompt": "Pourquoi n'a-t-on pas encore voté ?",
+     "options": [
+      "Il n'y avait personne à la réunion.",
+      "On attend un deuxième devis.",
+      "La gardienne était absente."
+     ],
+     "answer": 1,
+     "explain": "Primero quieren una segunda cotización."
+    },
+    {
+     "id": "ac-b2-1-3",
+     "type": "choice",
+     "prompt": "Qu'est-ce que Nadia pense de la réparation de l'ascenseur ?",
+     "options": [
+      "Elle est sûre qu'elle aura lieu lundi.",
+      "Elle pense qu'elle est déjà faite.",
+      "Elle doute qu'elle ait lieu lundi."
+     ],
+     "answer": 2,
+     "explain": "« J'y crois moyen » significa que no lo cree mucho."
+    },
+    {
+     "id": "ac-b2-1-4",
+     "type": "gap",
+     "prompt": "Hugo n'est pas allé à la réunion parce qu'il avait la ___.",
+     "answers": [
+      "flemme"
+     ],
+     "explain": "« Avoir la flemme » es tener flojera."
+    },
+    {
+     "id": "ac-b2-1-5",
+     "type": "dictation",
+     "text": "T'es pas venu à la réunion de copropriété hier soir ?",
+     "answers": [
+      "T'es pas venu à la réunion de copropriété hier soir ?"
+     ],
+     "lang": "fr-FR",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-b2-1-6",
+     "type": "dictation",
+     "text": "On attend un deuxième devis avant de décider.",
+     "answers": [
+      "On attend un deuxième devis avant de décider.",
+      "On attend un 2e devis avant de décider."
+     ],
+     "lang": "fr-FR",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-b2-1-7",
+     "type": "dictation",
+     "text": "D'accord, je viendrai, promis.",
+     "answers": [
+      "D'accord, je viendrai, promis."
+     ],
+     "lang": "fr-FR",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    }
+   ]
+  },
+  {
+   "id": "ac-c1-1",
+   "level": "C1",
+   "group": "Français de France",
+   "title": "Después de la presentación",
+   "intro": "Dos colegas evalúan una presentación ante un cliente. Se mezclan el registro profesional y el familiar.",
+   "accent": "Français de France",
+   "lang": "fr-FR",
+   "notes": [
+    "El « ne » casi siempre se omite en la conversación informal.",
+    "« Je suis » puede sonar como « chuis » y « je sais pas » como « chépa ».",
+    "El verlan (« chelou » = louche) es común en el habla familiar.",
+    "El acento tónico cae en la última sílaba del grupo, no de cada palabra."
+   ],
+   "lines": [
+    {
+     "who": "Sami",
+     "text": "Franchement, chuis crevé. Cette présentation m'a achevé."
+    },
+    {
+     "who": "Claire",
+     "text": "Tu t'en es super bien sorti, pourtant. Le client avait l'air conquis."
+    },
+    {
+     "who": "Sami",
+     "text": "Tu trouves ? J'ai eu un trou au moment d'aborder le budget."
+    },
+    {
+     "who": "Claire",
+     "text": "Personne n'a rien remarqué, je t'assure. Tu as rebondi tout de suite."
+    },
+    {
+     "who": "Sami",
+     "text": "Par contre, le directeur a posé une question un peu chelou sur les délais."
+    },
+    {
+     "who": "Claire",
+     "text": "C'est sa façon de tâter le terrain. Il fait le coup à tout le monde."
+    },
+    {
+     "who": "Sami",
+     "text": "N'empêche, si on prend du retard, c'est moi qui vais trinquer."
+    },
+    {
+     "who": "Claire",
+     "text": "Arrête de te prendre la tête. On a prévu une marge de trois semaines."
+    },
+    {
+     "who": "Sami",
+     "text": "Mouais. Faudra quand même que je peaufine le calendrier."
+    },
+    {
+     "who": "Claire",
+     "text": "On verra ça à tête reposée lundi. Là, on va boire un verre."
+    },
+    {
+     "who": "Sami",
+     "text": "Ça, c'est pas de refus. Mais je file à vingt heures, j'ai mon train."
+    },
+    {
+     "who": "Claire",
+     "text": "Ça roule. C'est moi qui invite."
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-c1-1-w1",
+     "en": "être crevé",
+     "es": "estar molido",
+     "def": "Expresión familiar: estar muy cansado.",
+     "example": "Après le match, j'étais crevé."
+    },
+    {
+     "id": "ac-c1-1-w2",
+     "en": "avoir un trou",
+     "es": "quedarse en blanco",
+     "def": "Olvidar de pronto lo que se iba a decir.",
+     "example": "J'ai eu un trou pendant mon discours."
+    },
+    {
+     "id": "ac-c1-1-w3",
+     "en": "tâter le terrain",
+     "es": "tantear el terreno",
+     "def": "Sondear la situación antes de actuar.",
+     "example": "Je l'appelle pour tâter le terrain."
+    },
+    {
+     "id": "ac-c1-1-w4",
+     "en": "trinquer",
+     "es": "pagar los platos rotos",
+     "def": "En sentido familiar, sufrir las consecuencias (también: brindar).",
+     "example": "C'est toujours moi qui trinque."
+    },
+    {
+     "id": "ac-c1-1-w5",
+     "en": "se prendre la tête",
+     "es": "complicarse, darle vueltas",
+     "def": "Preocuparse demasiado por algo.",
+     "example": "Ne te prends pas la tête pour ça."
+    },
+    {
+     "id": "ac-c1-1-w6",
+     "en": "peaufiner",
+     "es": "afinar, pulir",
+     "def": "Cuidar los últimos detalles de un trabajo.",
+     "example": "Je peaufine mon rapport."
+    },
+    {
+     "id": "ac-c1-1-w7",
+     "en": "chelou",
+     "es": "raro, sospechoso",
+     "def": "« Louche » en verlan; familiar.",
+     "example": "Ce message est chelou."
+    },
+    {
+     "id": "ac-c1-1-w8",
+     "en": "à tête reposée",
+     "es": "con la cabeza fría",
+     "def": "Con calma, después de descansar.",
+     "example": "On en reparlera à tête reposée."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-c1-1-1",
+     "type": "choice",
+     "prompt": "Qu'est-ce qui inquiète Sami à propos du directeur ?",
+     "options": [
+      "Sa question sur les délais",
+      "Son départ avant la fin",
+      "Son silence pendant la présentation"
+     ],
+     "answer": 0,
+     "explain": "El director hizo una pregunta rara sobre los plazos."
+    },
+    {
+     "id": "ac-c1-1-2",
+     "type": "choice",
+     "prompt": "Comment Claire interprète-t-elle cette question ?",
+     "options": [
+      "Comme un refus clair du projet",
+      "Comme une erreur de la part du directeur",
+      "Comme une façon habituelle de tâter le terrain"
+     ],
+     "answer": 2,
+     "explain": "Según Claire, así tantea a todos."
+    },
+    {
+     "id": "ac-c1-1-3",
+     "type": "choice",
+     "prompt": "Pourquoi Sami doit-il partir à vingt heures ?",
+     "options": [
+      "Il a rendez-vous avec le client.",
+      "Il doit finir le calendrier.",
+      "Il a son train."
+     ],
+     "answer": 2,
+     "explain": "Dice « j'ai mon train »."
+    },
+    {
+     "id": "ac-c1-1-4",
+     "type": "gap",
+     "prompt": "Claire rappelle qu'ils ont prévu une ___ de trois semaines.",
+     "answers": [
+      "marge"
+     ],
+     "explain": "Una « marge » es un margen de tiempo."
+    },
+    {
+     "id": "ac-c1-1-5",
+     "type": "dictation",
+     "text": "Personne n'a rien remarqué, je t'assure.",
+     "answers": [
+      "Personne n'a rien remarqué, je t'assure."
+     ],
+     "lang": "fr-FR",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-c1-1-6",
+     "type": "dictation",
+     "text": "Arrête de te prendre la tête.",
+     "answers": [
+      "Arrête de te prendre la tête."
+     ],
+     "lang": "fr-FR",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-c1-1-7",
+     "type": "dictation",
+     "text": "On verra ça à tête reposée lundi.",
+     "answers": [
+      "On verra ça à tête reposée lundi."
+     ],
+     "lang": "fr-FR",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    }
+   ]
+  },
+  {
+   "id": "ac-b1-2",
+   "level": "B1",
+   "group": "Français du Québec",
+   "title": "Fin de semana de compras",
+   "intro": "Dos amigas de Montreal planean qué hacer el sábado. Escucha las palabras propias de Quebec para comidas, ropa y compras.",
+   "accent": "Français du Québec",
+   "lang": "fr-CA",
+   "notes": [
+    "La t y la d antes de i o u suenan casi como « ts » y « dz »: « tu », « lundi ».",
+    "Las comidas son « déjeuner » (desayuno), « dîner » (comida) y « souper » (cena).",
+    "La partícula « tu » marca preguntas informales: « Tu viens-tu ? ».",
+    "Las vocales largas tienden a diptongarse: « père », « neige »."
+   ],
+   "lines": [
+    {
+     "who": "Mélanie",
+     "text": "Salut, Sophie ! Qu'est-ce que tu fais en fin de semaine ?"
+    },
+    {
+     "who": "Sophie",
+     "text": "Samedi, je vais magasiner au centre-ville. Ça te tente-tu ?"
+    },
+    {
+     "who": "Mélanie",
+     "text": "Mets-en ! J'ai besoin d'une tuque et de bonnes mitaines."
+    },
+    {
+     "who": "Sophie",
+     "text": "C'est vrai qu'il commence à faire frette."
+    },
+    {
+     "who": "Mélanie",
+     "text": "On se rejoint à quelle heure ?"
+    },
+    {
+     "who": "Sophie",
+     "text": "Vers midi. On pourrait dîner ensemble avant."
+    },
+    {
+     "who": "Mélanie",
+     "text": "Parfait. Tu viens-tu en char ?"
+    },
+    {
+     "who": "Sophie",
+     "text": "Non, en métro. Le stationnement coûte trop cher."
+    },
+    {
+     "who": "Mélanie",
+     "text": "Bonne idée. Texte-moi sur mon cellulaire quand tu arrives."
+    },
+    {
+     "who": "Sophie",
+     "text": "Correct. Merci de m'accompagner !"
+    },
+    {
+     "who": "Mélanie",
+     "text": "Bienvenue ! À samedi."
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-b1-2-w1",
+     "en": "la fin de semaine",
+     "es": "el fin de semana",
+     "def": "En Quebec se usa en lugar de « le week-end ».",
+     "example": "Bonne fin de semaine !"
+    },
+    {
+     "id": "ac-b1-2-w2",
+     "en": "magasiner",
+     "es": "ir de compras",
+     "def": "Recorrer tiendas para comprar.",
+     "example": "J'aime magasiner en décembre."
+    },
+    {
+     "id": "ac-b1-2-w3",
+     "en": "une tuque",
+     "es": "un gorro",
+     "def": "Gorro de lana para el invierno.",
+     "example": "Mets ta tuque avant de sortir."
+    },
+    {
+     "id": "ac-b1-2-w4",
+     "en": "faire frette",
+     "es": "hacer un frío tremendo",
+     "def": "Expresión familiar quebequense para el frío intenso.",
+     "example": "Il fait frette ce matin."
+    },
+    {
+     "id": "ac-b1-2-w5",
+     "en": "un char",
+     "es": "un coche",
+     "def": "Palabra familiar para « voiture ».",
+     "example": "Mon char est en panne."
+    },
+    {
+     "id": "ac-b1-2-w6",
+     "en": "un cellulaire",
+     "es": "un celular",
+     "def": "El teléfono móvil.",
+     "example": "J'ai oublié mon cellulaire."
+    },
+    {
+     "id": "ac-b1-2-w7",
+     "en": "Bienvenue",
+     "es": "de nada",
+     "def": "Respuesta habitual a « merci ».",
+     "example": "Merci ! — Bienvenue !"
+    },
+    {
+     "id": "ac-b1-2-w8",
+     "en": "Mets-en !",
+     "es": "¡claro que sí!, ¡ni lo digas!",
+     "def": "Forma familiar de asentir con entusiasmo.",
+     "example": "C'est beau, hein ? — Mets-en !"
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-b1-2-1",
+     "type": "choice",
+     "prompt": "Que veut acheter Mélanie ?",
+     "options": [
+      "Un manteau et des bottes",
+      "Un cellulaire",
+      "Une tuque et des mitaines"
+     ],
+     "answer": 2,
+     "explain": "Necesita un gorro y unos mitones."
+    },
+    {
+     "id": "ac-b1-2-2",
+     "type": "choice",
+     "prompt": "Quand les deux amies vont-elles dîner ?",
+     "options": [
+      "Le soir, après le cinéma",
+      "Le matin, très tôt",
+      "Le midi, avant de magasiner"
+     ],
+     "answer": 2,
+     "explain": "En Quebec « dîner » es la comida del mediodía."
+    },
+    {
+     "id": "ac-b1-2-3",
+     "type": "choice",
+     "prompt": "Pourquoi Sophie prend-elle le métro ?",
+     "options": [
+      "Le stationnement coûte trop cher.",
+      "Son char est en panne.",
+      "Elle n'a pas de permis."
+     ],
+     "answer": 0,
+     "explain": "Dice que el estacionamiento es muy caro."
+    },
+    {
+     "id": "ac-b1-2-4",
+     "type": "gap",
+     "prompt": "Au Québec, pour répondre à « merci », Mélanie dit « ___ ».",
+     "answers": [
+      "bienvenue"
+     ],
+     "explain": "En Quebec « bienvenue » significa « de nada »."
+    },
+    {
+     "id": "ac-b1-2-5",
+     "type": "dictation",
+     "text": "Qu'est-ce que tu fais en fin de semaine ?",
+     "answers": [
+      "Qu'est-ce que tu fais en fin de semaine ?"
+     ],
+     "lang": "fr-CA",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-b1-2-6",
+     "type": "dictation",
+     "text": "C'est vrai qu'il commence à faire frette.",
+     "answers": [
+      "C'est vrai qu'il commence à faire frette."
+     ],
+     "lang": "fr-CA",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-b1-2-7",
+     "type": "dictation",
+     "text": "Non, en métro.",
+     "answers": [
+      "Non, en métro."
+     ],
+     "lang": "fr-CA",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    }
+   ]
+  },
+  {
+   "id": "ac-b2-2",
+   "level": "B2",
+   "group": "Français du Québec",
+   "title": "El nuevo empleo",
+   "intro": "Dos primos hablan del primer mes en un trabajo en la ciudad de Quebec. Fíjate en los anglicismos y en las palabras oficiales como « courriel ».",
+   "accent": "Français du Québec",
+   "lang": "fr-CA",
+   "notes": [
+    "Quebec conserva la diferencia entre « brin » y « brun ».",
+    "La i, la u y la ou se abren en sílaba cerrada: « vite », « jupe ».",
+    "« Là » se repite al final de las frases para dar énfasis.",
+    "Conviven « la job » (familiar) con términos franceses como « courriel »."
+   ],
+   "lines": [
+    {
+     "who": "Olivier",
+     "text": "Puis, comment ça se passe à ta nouvelle job ?"
+    },
+    {
+     "who": "Gabriel",
+     "text": "Pas pire pantoute ! Mon équipe est vraiment fine."
+    },
+    {
+     "who": "Olivier",
+     "text": "Tant mieux. Tu travailles-tu au bureau tous les jours ?"
+    },
+    {
+     "who": "Gabriel",
+     "text": "Non, trois jours par semaine. Le reste, je fais du télétravail."
+    },
+    {
+     "who": "Olivier",
+     "text": "Et ton horaire, c'est correct ?"
+    },
+    {
+     "who": "Gabriel",
+     "text": "Oui, sauf le lundi. J'ai une centaine de courriels à lire, là."
+    },
+    {
+     "who": "Olivier",
+     "text": "Ouf ! Moi, je capoterais."
+    },
+    {
+     "who": "Gabriel",
+     "text": "Au début, je capotais un peu, mais ma patronne m'a donné un coup de main."
+    },
+    {
+     "who": "Olivier",
+     "text": "Vas-tu fêter ça avec nous autres à soir ?"
+    },
+    {
+     "who": "Gabriel",
+     "text": "Certain ! Je passe au dépanneur chercher de la liqueur."
+    },
+    {
+     "who": "Olivier",
+     "text": "Prends aussi des croustilles, on n'en a plus."
+    },
+    {
+     "who": "Gabriel",
+     "text": "Correct, je serai là tantôt."
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-b2-2-w1",
+     "en": "la job",
+     "es": "la chamba",
+     "def": "Forma familiar de decir « emploi »; en Quebec es femenino.",
+     "example": "Elle aime sa nouvelle job."
+    },
+    {
+     "id": "ac-b2-2-w2",
+     "en": "pas pire pantoute",
+     "es": "nada mal",
+     "def": "« Pas mal du tout »; « pantoute » significa « en absoluto ».",
+     "example": "Ton souper est pas pire pantoute."
+    },
+    {
+     "id": "ac-b2-2-w3",
+     "en": "fin, fine",
+     "es": "amable, buena onda",
+     "def": "Dicho de una persona, significa gentil.",
+     "example": "Ta voisine est bien fine."
+    },
+    {
+     "id": "ac-b2-2-w4",
+     "en": "un courriel",
+     "es": "un correo electrónico",
+     "def": "Término francés usado de forma oficial en Quebec.",
+     "example": "Je t'envoie un courriel."
+    },
+    {
+     "id": "ac-b2-2-w5",
+     "en": "capoter",
+     "es": "volverse loco, alucinar",
+     "def": "Perder la calma, por estrés o por entusiasmo.",
+     "example": "Je capote avec tout ce travail."
+    },
+    {
+     "id": "ac-b2-2-w6",
+     "en": "un dépanneur",
+     "es": "una tiendita de la esquina",
+     "def": "Pequeño comercio abierto muchas horas.",
+     "example": "Le dépanneur ferme à onze heures."
+    },
+    {
+     "id": "ac-b2-2-w7",
+     "en": "la liqueur",
+     "es": "el refresco",
+     "def": "Bebida gaseosa sin alcohol.",
+     "example": "Veux-tu une liqueur ?"
+    },
+    {
+     "id": "ac-b2-2-w8",
+     "en": "des croustilles",
+     "es": "papas fritas de bolsa",
+     "def": "Lo que en Francia llaman « chips ».",
+     "example": "J'ai acheté des croustilles."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-b2-2-1",
+     "type": "choice",
+     "prompt": "Combien de jours par semaine Gabriel va-t-il au bureau ?",
+     "options": [
+      "Cinq",
+      "Deux",
+      "Trois"
+     ],
+     "answer": 2,
+     "explain": "Va tres días; el resto trabaja desde casa."
+    },
+    {
+     "id": "ac-b2-2-2",
+     "type": "choice",
+     "prompt": "Qui a aidé Gabriel au début ?",
+     "options": [
+      "Son cousin Olivier",
+      "Un voisin",
+      "Sa patronne"
+     ],
+     "answer": 2,
+     "explain": "Su jefa le echó una mano."
+    },
+    {
+     "id": "ac-b2-2-3",
+     "type": "choice",
+     "prompt": "Que va faire Gabriel avant de rejoindre Olivier ?",
+     "options": [
+      "Passer au dépanneur",
+      "Retourner au bureau",
+      "Lire ses courriels"
+     ],
+     "answer": 0,
+     "explain": "Irá a la tiendita por refrescos."
+    },
+    {
+     "id": "ac-b2-2-4",
+     "type": "gap",
+     "prompt": "Au Québec, un message électronique est un ___.",
+     "answers": [
+      "courriel"
+     ],
+     "explain": "« Courriel » es el término quebequense para correo electrónico."
+    },
+    {
+     "id": "ac-b2-2-5",
+     "type": "dictation",
+     "text": "Puis, comment ça se passe à ta nouvelle job ?",
+     "answers": [
+      "Puis, comment ça se passe à ta nouvelle job ?"
+     ],
+     "lang": "fr-CA",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-b2-2-6",
+     "type": "dictation",
+     "text": "Le reste, je fais du télétravail.",
+     "answers": [
+      "Le reste, je fais du télétravail."
+     ],
+     "lang": "fr-CA",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-b2-2-7",
+     "type": "dictation",
+     "text": "Prends aussi des croustilles, on n'en a plus.",
+     "answers": [
+      "Prends aussi des croustilles, on n'en a plus."
+     ],
+     "lang": "fr-CA",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    }
+   ]
+  },
+  {
+   "id": "ac-c1-2",
+   "level": "C1",
+   "group": "Français du Québec",
+   "title": "Buscar departamento en julio",
+   "intro": "Dos amigos comentan las dificultades de mudarse en Montreal, donde muchos contratos terminan el primero de julio. El diálogo usa modismos muy quebequenses.",
+   "accent": "Français du Québec",
+   "lang": "fr-CA",
+   "notes": [
+    "« Chu » puede sustituir a « je suis » y « chez pas » a « je ne sais pas ».",
+    "La negación pierde el « ne » y puede reforzarse con « pantoute ».",
+    "La partícula « tu » se usa incluso en exclamaciones: « C'est-tu beau ! ».",
+    "La R final y las vocales largas tienen un timbre muy característico."
+   ],
+   "lines": [
+    {
+     "who": "Alexis",
+     "text": "T'as-tu fini par trouver un logement pour le premier juillet ?"
+    },
+    {
+     "who": "Rosalie",
+     "text": "Pantoute. Chu à boutte, j'en ai visité une douzaine."
+    },
+    {
+     "who": "Alexis",
+     "text": "C'est quoi qui cloche ? Les prix ?"
+    },
+    {
+     "who": "Rosalie",
+     "text": "Les loyers ont tellement monté que ça n'a plus d'allure."
+    },
+    {
+     "who": "Alexis",
+     "text": "Pis le quatre et demie près du marché ?"
+    },
+    {
+     "who": "Rosalie",
+     "text": "Le propriétaire demandait les yeux de la tête, pis c'était même pas chauffé."
+    },
+    {
+     "who": "Alexis",
+     "text": "Lâche pas la patate, il va ben finir par s'en libérer un."
+    },
+    {
+     "who": "Rosalie",
+     "text": "J'ai pas le choix, mon bail finit dans deux mois."
+    },
+    {
+     "who": "Alexis",
+     "text": "Au pire, tu peux venir rester chez nous le temps de te revirer de bord."
+    },
+    {
+     "who": "Rosalie",
+     "text": "T'es vraiment fin. J'espère ne pas en avoir besoin."
+    },
+    {
+     "who": "Alexis",
+     "text": "Ça me dérange pas, tant que tu fais la vaisselle."
+    },
+    {
+     "who": "Rosalie",
+     "text": "Marché conclu !"
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-c1-2-w1",
+     "en": "être à boutte",
+     "es": "estar hasta el tope",
+     "def": "Estar agotado o harto.",
+     "example": "Je suis à boutte de cette situation."
+    },
+    {
+     "id": "ac-c1-2-w2",
+     "en": "ça n'a plus d'allure",
+     "es": "ya no tiene sentido",
+     "def": "Algo absurdo o exagerado.",
+     "example": "Des prix pareils, ça n'a pas d'allure."
+    },
+    {
+     "id": "ac-c1-2-w3",
+     "en": "un quatre et demie",
+     "es": "un departamento de tres piezas y baño",
+     "def": "En Quebec se cuentan las piezas; el baño vale media.",
+     "example": "Ils louent un quatre et demie."
+    },
+    {
+     "id": "ac-c1-2-w4",
+     "en": "coûter les yeux de la tête",
+     "es": "costar un ojo de la cara",
+     "def": "Ser carísimo.",
+     "example": "Ce char coûte les yeux de la tête."
+    },
+    {
+     "id": "ac-c1-2-w5",
+     "en": "lâche pas la patate",
+     "es": "no te rindas",
+     "def": "Expresión para animar a alguien a perseverar.",
+     "example": "L'examen approche, lâche pas la patate !"
+    },
+    {
+     "id": "ac-c1-2-w6",
+     "en": "un bail",
+     "es": "un contrato de arrendamiento",
+     "def": "Contrato de alquiler de una vivienda.",
+     "example": "J'ai signé mon bail hier."
+    },
+    {
+     "id": "ac-c1-2-w7",
+     "en": "se revirer de bord",
+     "es": "reorganizarse, salir del apuro",
+     "def": "Encontrar una solución ante un problema.",
+     "example": "Laisse-moi le temps de me revirer de bord."
+    },
+    {
+     "id": "ac-c1-2-w8",
+     "en": "pis",
+     "es": "y, y luego",
+     "def": "Forma oral de « puis », usada como « et ».",
+     "example": "Je soupe pis je me couche."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-c1-2-1",
+     "type": "choice",
+     "prompt": "Pourquoi Rosalie est-elle découragée ?",
+     "options": [
+      "Elle vient de perdre son emploi.",
+      "Son propriétaire a vendu l'immeuble hier.",
+      "Elle ne trouve pas de logement malgré de nombreuses visites."
+     ],
+     "answer": 2,
+     "explain": "Ha visitado una docena sin éxito."
+    },
+    {
+     "id": "ac-c1-2-2",
+     "type": "choice",
+     "prompt": "Quel était le problème du quatre et demie près du marché ?",
+     "options": [
+      "Il coûtait très cher et n'était pas chauffé.",
+      "Il était trop loin du métro.",
+      "Il était déjà loué."
+     ],
+     "answer": 0,
+     "explain": "Era carísimo y no incluía calefacción."
+    },
+    {
+     "id": "ac-c1-2-3",
+     "type": "choice",
+     "prompt": "Que propose Alexis en dernier recours ?",
+     "options": [
+      "De lui prêter de l'argent",
+      "D'héberger Rosalie temporairement",
+      "De parler au propriétaire"
+     ],
+     "answer": 1,
+     "explain": "Le ofrece quedarse en su casa un tiempo."
+    },
+    {
+     "id": "ac-c1-2-4",
+     "type": "gap",
+     "prompt": "Rosalie doit se dépêcher parce que son ___ finit dans deux mois.",
+     "answers": [
+      "bail"
+     ],
+     "explain": "El « bail » es el contrato de arrendamiento."
+    },
+    {
+     "id": "ac-c1-2-5",
+     "type": "dictation",
+     "text": "Les loyers ont tellement monté que ça n'a plus d'allure.",
+     "answers": [
+      "Les loyers ont tellement monté que ça n'a plus d'allure."
+     ],
+     "lang": "fr-CA",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-c1-2-6",
+     "type": "dictation",
+     "text": "J'ai pas le choix, mon bail finit dans deux mois.",
+     "answers": [
+      "J'ai pas le choix, mon bail finit dans deux mois.",
+      "J'ai pas le choix, mon bail finit dans 2 mois."
+     ],
+     "lang": "fr-CA",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-c1-2-7",
+     "type": "dictation",
+     "text": "T'es vraiment fin.",
+     "answers": [
+      "T'es vraiment fin."
+     ],
+     "lang": "fr-CA",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    }
+   ]
+  },
+  {
+   "id": "ac-b1-3",
+   "level": "B1",
+   "group": "Français de Belgique",
+   "title": "Un café en Bruselas",
+   "intro": "Dos compañeros de estudios quedan en un café mientras llueve. Escucha los números y algunas palabras típicas de Bélgica.",
+   "accent": "Français de Belgique",
+   "lang": "fr-BE",
+   "notes": [
+    "Se dice « septante » (70) y « nonante » (90).",
+    "La w suele sonar como /w/: « wagon », « wallon ».",
+    "« Huit » puede sonar parecido a « ouite ».",
+    "La diferencia de duración de las vocales se conserva más: « ami » / « amie »."
+   ],
+   "lines": [
+    {
+     "who": "Thomas",
+     "text": "Salut, Manon ! Tu es toute mouillée."
+    },
+    {
+     "who": "Manon",
+     "text": "Ne m'en parle pas, il drache depuis ce matin."
+    },
+    {
+     "who": "Thomas",
+     "text": "Assieds-toi. Tu sais fermer la porte, s'il te plaît ?"
+    },
+    {
+     "who": "Manon",
+     "text": "Voilà. Tu as déjà commandé ?"
+    },
+    {
+     "who": "Thomas",
+     "text": "Pas encore. Moi, je prends un café et une couque au chocolat."
+    },
+    {
+     "who": "Manon",
+     "text": "Pour moi, un chocolat chaud. Ça coûte combien ?"
+    },
+    {
+     "who": "Thomas",
+     "text": "Trois euros septante, je crois."
+    },
+    {
+     "who": "Manon",
+     "text": "Ça va. Tu as les notes du cours d'hier ?"
+    },
+    {
+     "who": "Thomas",
+     "text": "Oui, elles sont dans ma farde, à mon kot."
+    },
+    {
+     "who": "Manon",
+     "text": "Tu peux m'envoyer une photo sur mon GSM ?"
+    },
+    {
+     "who": "Thomas",
+     "text": "Bien sûr, je le ferai ce soir après le souper."
+    },
+    {
+     "who": "Manon",
+     "text": "Merci beaucoup. À tantôt !"
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-b1-3-w1",
+     "en": "drache",
+     "es": "llover a cántaros",
+     "def": "Del verbo « dracher »: caer una lluvia fuerte.",
+     "example": "Prends ton parapluie, il drache."
+    },
+    {
+     "id": "ac-b1-3-w2",
+     "en": "savoir (+ infinitif)",
+     "es": "poder (hacer algo)",
+     "def": "En Bélgica se usa a menudo donde en Francia se diría « pouvoir ».",
+     "example": "Tu sais me passer le sel ?"
+    },
+    {
+     "id": "ac-b1-3-w3",
+     "en": "une couque",
+     "es": "un pan dulce",
+     "def": "Pieza de pan dulce de panadería.",
+     "example": "J'ai acheté une couque à la boulangerie."
+    },
+    {
+     "id": "ac-b1-3-w4",
+     "en": "septante",
+     "es": "setenta",
+     "def": "Número 70 en Bélgica y Suiza.",
+     "example": "Ma grand-mère a septante ans."
+    },
+    {
+     "id": "ac-b1-3-w5",
+     "en": "une farde",
+     "es": "una carpeta",
+     "def": "Carpeta para guardar hojas.",
+     "example": "Range la feuille dans ta farde."
+    },
+    {
+     "id": "ac-b1-3-w6",
+     "en": "un kot",
+     "es": "un cuarto de estudiante",
+     "def": "Habitación que alquila un estudiante.",
+     "example": "Mon kot est près de l'université."
+    },
+    {
+     "id": "ac-b1-3-w7",
+     "en": "un GSM",
+     "es": "un celular",
+     "def": "El teléfono móvil.",
+     "example": "Mon GSM n'a plus de batterie."
+    },
+    {
+     "id": "ac-b1-3-w8",
+     "en": "à tantôt",
+     "es": "al rato nos vemos",
+     "def": "Despedida cuando se volverá a ver a alguien el mismo día.",
+     "example": "Je file, à tantôt !"
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-b1-3-1",
+     "type": "choice",
+     "prompt": "Quel temps fait-il ?",
+     "options": [
+      "Il neige.",
+      "Il fait très chaud.",
+      "Il pleut très fort."
+     ],
+     "answer": 2,
+     "explain": "« Il drache » significa que llueve a cántaros."
+    },
+    {
+     "id": "ac-b1-3-2",
+     "type": "choice",
+     "prompt": "Que commande Thomas ?",
+     "options": [
+      "Un thé et une gaufre",
+      "Un café et une couque au chocolat",
+      "Un chocolat chaud"
+     ],
+     "answer": 1,
+     "explain": "Thomas pide café y un pan de chocolate."
+    },
+    {
+     "id": "ac-b1-3-3",
+     "type": "choice",
+     "prompt": "Où se trouvent les notes de Thomas ?",
+     "options": [
+      "Dans son sac, au café",
+      "Dans sa farde, à son kot",
+      "Chez Manon"
+     ],
+     "answer": 1,
+     "explain": "Están en su carpeta, en su cuarto de estudiante."
+    },
+    {
+     "id": "ac-b1-3-4",
+     "type": "gap",
+     "prompt": "En Belgique, soixante-dix se dit « ___ ».",
+     "answers": [
+      "septante"
+     ],
+     "explain": "« Septante » es 70 en Bélgica."
+    },
+    {
+     "id": "ac-b1-3-5",
+     "type": "dictation",
+     "text": "Ne m'en parle pas, il drache depuis ce matin.",
+     "answers": [
+      "Ne m'en parle pas, il drache depuis ce matin."
+     ],
+     "lang": "fr-BE",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-b1-3-6",
+     "type": "dictation",
+     "text": "Trois euros septante, je crois.",
+     "answers": [
+      "Trois euros septante, je crois.",
+      "3 euros septante, je crois.",
+      "3 euros 70, je crois.",
+      "Trois euros soixante-dix, je crois."
+     ],
+     "lang": "fr-BE",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-b1-3-7",
+     "type": "dictation",
+     "text": "Tu peux m'envoyer une photo sur mon GSM ?",
+     "answers": [
+      "Tu peux m'envoyer une photo sur mon GSM ?"
+     ],
+     "lang": "fr-BE",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    }
+   ]
+  },
+  {
+   "id": "ac-b2-3",
+   "level": "B2",
+   "group": "Français de Belgique",
+   "title": "Trámites en la comuna",
+   "intro": "Una recién llegada pide ayuda a su vecino para registrarse en la administración local en Lieja. Aparecen términos administrativos y cotidianos de Bélgica.",
+   "accent": "Français de Belgique",
+   "lang": "fr-BE",
+   "notes": [
+    "« S'il vous plaît » se usa también al entregar algo a alguien.",
+    "Las consonantes sonoras finales tienden a ensordecerse: « grande » suena casi como « grante ».",
+    "« Une fois » añadido a una petición es un rasgo local, sobre todo en Bruselas.",
+    "Las comidas son « déjeuner », « dîner » y « souper »."
+   ],
+   "lines": [
+    {
+     "who": "Élise",
+     "text": "Excusez-moi, vous savez où je dois aller pour m'inscrire comme habitante ?"
+    },
+    {
+     "who": "Benoît",
+     "text": "À la maison communale, au bout de la rue. Demandez le service population."
+    },
+    {
+     "who": "Élise",
+     "text": "Il faut prendre rendez-vous ?"
+    },
+    {
+     "who": "Benoît",
+     "text": "Oui, sinon vous risquez de faire la file pendant une heure."
+    },
+    {
+     "who": "Élise",
+     "text": "Quels documents est-ce que je dois apporter ?"
+    },
+    {
+     "who": "Benoît",
+     "text": "Votre passeport, votre contrat de bail et quelques photos."
+    },
+    {
+     "who": "Élise",
+     "text": "Et c'est ouvert le samedi ?"
+    },
+    {
+     "who": "Benoît",
+     "text": "Seulement jusqu'à midi. Le bourgmestre a changé les horaires cette année."
+    },
+    {
+     "who": "Élise",
+     "text": "Merci. Je passerai aussi acheter un essuie et des chicons."
+    },
+    {
+     "who": "Benoît",
+     "text": "Il y a une grande surface derrière la gare, avec un parking gratuit."
+    },
+    {
+     "who": "Élise",
+     "text": "Vous êtes bien aimable."
+    },
+    {
+     "who": "Benoît",
+     "text": "Avec plaisir. Si vous avez un problème, sonnez chez moi."
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-b2-3-w1",
+     "en": "la maison communale",
+     "es": "la presidencia municipal",
+     "def": "Edificio de la administración de la comuna.",
+     "example": "La maison communale ferme à midi."
+    },
+    {
+     "id": "ac-b2-3-w2",
+     "en": "le bourgmestre",
+     "es": "el alcalde",
+     "def": "Cargo que en Francia se llama « maire ».",
+     "example": "Le bourgmestre a fait un discours."
+    },
+    {
+     "id": "ac-b2-3-w3",
+     "en": "faire la file",
+     "es": "hacer fila",
+     "def": "En Francia se dice « faire la queue ».",
+     "example": "On a fait la file devant le cinéma."
+    },
+    {
+     "id": "ac-b2-3-w4",
+     "en": "un essuie",
+     "es": "una toalla o un trapo",
+     "def": "Paño para secar.",
+     "example": "Prends un essuie pour la piscine."
+    },
+    {
+     "id": "ac-b2-3-w5",
+     "en": "des chicons",
+     "es": "endivias",
+     "def": "Verdura muy común en la cocina belga.",
+     "example": "Ce soir, on mange des chicons au gratin."
+    },
+    {
+     "id": "ac-b2-3-w6",
+     "en": "le service population",
+     "es": "la oficina de registro civil",
+     "def": "Oficina que registra a los habitantes.",
+     "example": "Le service population est au rez-de-chaussée."
+    },
+    {
+     "id": "ac-b2-3-w7",
+     "en": "une grande surface",
+     "es": "un supermercado grande",
+     "def": "Tienda de grandes dimensiones.",
+     "example": "La grande surface ouvre à huit heures."
+    },
+    {
+     "id": "ac-b2-3-w8",
+     "en": "Avec plaisir",
+     "es": "con mucho gusto",
+     "def": "Respuesta cortés a un agradecimiento.",
+     "example": "Merci ! — Avec plaisir."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-b2-3-1",
+     "type": "choice",
+     "prompt": "Pourquoi vaut-il mieux prendre rendez-vous ?",
+     "options": [
+      "Pour payer moins cher",
+      "Pour ne pas faire la file longtemps",
+      "Pour rencontrer le bourgmestre"
+     ],
+     "answer": 1,
+     "explain": "Sin cita puede esperar una hora."
+    },
+    {
+     "id": "ac-b2-3-2",
+     "type": "choice",
+     "prompt": "Quel document Benoît ne mentionne-t-il pas ?",
+     "options": [
+      "Le passeport",
+      "Le permis de conduire",
+      "Le contrat de bail"
+     ],
+     "answer": 1,
+     "explain": "Pide pasaporte, contrato y fotos."
+    },
+    {
+     "id": "ac-b2-3-3",
+     "type": "choice",
+     "prompt": "Quand la maison communale ferme-t-elle le samedi ?",
+     "options": [
+      "À midi",
+      "Elle reste fermée toute la journée.",
+      "À dix-sept heures"
+     ],
+     "answer": 0,
+     "explain": "Abre solo hasta el mediodía."
+    },
+    {
+     "id": "ac-b2-3-4",
+     "type": "gap",
+     "prompt": "En Belgique, le maire s'appelle le ___.",
+     "answers": [
+      "bourgmestre"
+     ],
+     "explain": "« Bourgmestre » es el alcalde en Bélgica."
+    },
+    {
+     "id": "ac-b2-3-5",
+     "type": "dictation",
+     "text": "Il faut prendre rendez-vous ?",
+     "answers": [
+      "Il faut prendre rendez-vous ?"
+     ],
+     "lang": "fr-BE",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-b2-3-6",
+     "type": "dictation",
+     "text": "Votre passeport, votre contrat de bail et quelques photos.",
+     "answers": [
+      "Votre passeport, votre contrat de bail et quelques photos."
+     ],
+     "lang": "fr-BE",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-b2-3-7",
+     "type": "dictation",
+     "text": "Si vous avez un problème, sonnez chez moi.",
+     "answers": [
+      "Si vous avez un problème, sonnez chez moi."
+     ],
+     "lang": "fr-BE",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    }
+   ]
+  },
+  {
+   "id": "ac-c1-3",
+   "level": "C1",
+   "group": "Français de Belgique",
+   "title": "Debate sobre la movilidad",
+   "intro": "Dos colegas discuten un nuevo plan de circulación en Namur. Observa giros belgas como « non, peut-être » y la manera de argumentar.",
+   "accent": "Français de Belgique",
+   "lang": "fr-BE",
+   "notes": [
+    "« Non, peut-être ! » es una respuesta irónica que significa « ¡claro que sí! ».",
+    "« Savoir » expresa a menudo posibilidad: « je ne sais pas venir ».",
+    "Se dice « nonante » para 90.",
+    "La entonación suele ser más pausada y con vocales largas marcadas."
+   ],
+   "lines": [
+    {
+     "who": "Vincent",
+     "text": "Tu as vu le nouveau plan de circulation ? Je ne sais plus entrer dans le centre."
+    },
+    {
+     "who": "Aline",
+     "text": "Tu exagères. Tu peux toujours te garer au parking près de la gare."
+    },
+    {
+     "who": "Vincent",
+     "text": "Et marcher vingt minutes sous la drache avec mes dossiers ?"
+    },
+    {
+     "who": "Aline",
+     "text": "Il y a une navette toutes les dix minutes. Les rues sont enfin respirables."
+    },
+    {
+     "who": "Vincent",
+     "text": "Les commerçants, eux, ne sont pas du même avis."
+    },
+    {
+     "who": "Aline",
+     "text": "Certains se plaignent, mais nonante clients sur cent viennent à pied ou en bus."
+    },
+    {
+     "who": "Vincent",
+     "text": "D'où tu tiens ce chiffre ? Ça m'a l'air fort optimiste."
+    },
+    {
+     "who": "Aline",
+     "text": "D'une enquête de la commune. Il faudrait quand même laisser au plan le temps de faire ses preuves."
+    },
+    {
+     "who": "Vincent",
+     "text": "Admettons. Mais on aurait dû consulter les habitants avant."
+    },
+    {
+     "who": "Aline",
+     "text": "Là, je te rejoins. La communication a été franchement bâclée."
+    },
+    {
+     "who": "Vincent",
+     "text": "Ah, tu vois que tu sais être d'accord avec moi !"
+    },
+    {
+     "who": "Aline",
+     "text": "Non, peut-être ! Une fois par an, ça m'arrive."
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-c1-3-w1",
+     "en": "Non, peut-être !",
+     "es": "¡claro que sí!",
+     "def": "Respuesta irónica belga que afirma.",
+     "example": "Tu viens à la fête ? — Non, peut-être !"
+    },
+    {
+     "id": "ac-c1-3-w2",
+     "en": "la drache",
+     "es": "el aguacero",
+     "def": "Lluvia muy fuerte.",
+     "example": "On a pris la drache en sortant."
+    },
+    {
+     "id": "ac-c1-3-w3",
+     "en": "une navette",
+     "es": "un autobús de enlace",
+     "def": "Transporte que va y viene entre dos puntos.",
+     "example": "La navette part de la gare."
+    },
+    {
+     "id": "ac-c1-3-w4",
+     "en": "faire ses preuves",
+     "es": "demostrar su eficacia",
+     "def": "Mostrar con el tiempo que algo funciona.",
+     "example": "Cette méthode a fait ses preuves."
+    },
+    {
+     "id": "ac-c1-3-w5",
+     "en": "bâcler",
+     "es": "hacer a las carreras",
+     "def": "Hacer algo deprisa y mal.",
+     "example": "Il a bâclé son travail."
+    },
+    {
+     "id": "ac-c1-3-w6",
+     "en": "je te rejoins",
+     "es": "estoy de acuerdo contigo",
+     "def": "Fórmula para coincidir con una opinión.",
+     "example": "Sur ce point, je te rejoins."
+    },
+    {
+     "id": "ac-c1-3-w7",
+     "en": "nonante",
+     "es": "noventa",
+     "def": "Número 90 en Bélgica y Suiza.",
+     "example": "La facture est de nonante euros."
+    },
+    {
+     "id": "ac-c1-3-w8",
+     "en": "fort",
+     "es": "muy, bastante",
+     "def": "Como adverbio, intensifica un adjetivo.",
+     "example": "C'est fort intéressant."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-c1-3-1",
+     "type": "choice",
+     "prompt": "Quelle critique Vincent fait-il au début ?",
+     "options": [
+      "Il ne peut plus accéder au centre comme avant.",
+      "La gare a été déplacée.",
+      "Les bus sont trop chers."
+     ],
+     "answer": 0,
+     "explain": "Dice que ya no puede entrar al centro."
+    },
+    {
+     "id": "ac-c1-3-2",
+     "type": "choice",
+     "prompt": "Sur quoi Aline est-elle d'accord avec Vincent ?",
+     "options": [
+      "La communication a été mal faite.",
+      "Le plan doit être abandonné.",
+      "Les rues sont plus polluées."
+     ],
+     "answer": 0,
+     "explain": "Coincide en que se comunicó mal."
+    },
+    {
+     "id": "ac-c1-3-3",
+     "type": "choice",
+     "prompt": "Que signifie ici « Non, peut-être ! » ?",
+     "options": [
+      "Bien sûr que oui",
+      "Je ne sais pas encore",
+      "Absolument pas"
+     ],
+     "answer": 0,
+     "explain": "Es una afirmación irónica belga."
+    },
+    {
+     "id": "ac-c1-3-4",
+     "type": "gap",
+     "prompt": "Selon Aline, il faut laisser au plan le temps de faire ses ___.",
+     "answers": [
+      "preuves"
+     ],
+     "explain": "« Faire ses preuves » es demostrar que funciona."
+    },
+    {
+     "id": "ac-c1-3-5",
+     "type": "dictation",
+     "text": "Les commerçants, eux, ne sont pas du même avis.",
+     "answers": [
+      "Les commerçants, eux, ne sont pas du même avis."
+     ],
+     "lang": "fr-BE",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-c1-3-6",
+     "type": "dictation",
+     "text": "Mais on aurait dû consulter les habitants avant.",
+     "answers": [
+      "Mais on aurait dû consulter les habitants avant."
+     ],
+     "lang": "fr-BE",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-c1-3-7",
+     "type": "dictation",
+     "text": "La communication a été franchement bâclée.",
+     "answers": [
+      "La communication a été franchement bâclée."
+     ],
+     "lang": "fr-BE",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    }
+   ]
+  },
+  {
+   "id": "ac-b1-4",
+   "level": "B1",
+   "group": "Français de Suisse",
+   "title": "En el mercado de Lausana",
+   "intro": "Un cliente compra fruta y queso en un mercado. Escucha los números suizos y algunas expresiones propias.",
+   "accent": "Français de Suisse",
+   "lang": "fr-CH",
+   "notes": [
+    "Se dice « septante », « nonante » y, en varias regiones como Vaud, « huitante » (80).",
+    "El ritmo suele ser más lento que en París.",
+    "Se distinguen por la duración « ami » y « amie ».",
+    "Las comidas son « déjeuner », « dîner » y « souper »."
+   ],
+   "lines": [
+    {
+     "who": "Lucie",
+     "text": "Adieu, Marc ! Qu'est-ce qu'il te faut aujourd'hui ?"
+    },
+    {
+     "who": "Marc",
+     "text": "Un kilo de pommes et un morceau de gruyère, s'il te plaît."
+    },
+    {
+     "who": "Lucie",
+     "text": "Les pommes sont en action cette semaine."
+    },
+    {
+     "who": "Marc",
+     "text": "Tant mieux ! Mets-en deux kilos, alors."
+    },
+    {
+     "who": "Lucie",
+     "text": "Tu veux un cornet pour les porter ?"
+    },
+    {
+     "who": "Marc",
+     "text": "Oui, je veux bien. J'ai oublié mon sac."
+    },
+    {
+     "who": "Lucie",
+     "text": "Voilà. Ça fait huitante centimes de plus que la semaine passée, pour le fromage."
+    },
+    {
+     "who": "Marc",
+     "text": "Ce n'est pas grave. Je peux payer par carte ?"
+    },
+    {
+     "who": "Lucie",
+     "text": "Non, seulement en espèces. Il y a un bancomat au coin."
+    },
+    {
+     "who": "Marc",
+     "text": "J'ai un billet de vingt francs, ça joue ?"
+    },
+    {
+     "who": "Lucie",
+     "text": "Ça joue très bien. Merci et bonne journée !"
+    },
+    {
+     "who": "Marc",
+     "text": "Service ! À la semaine prochaine."
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-b1-4-w1",
+     "en": "Adieu",
+     "es": "hola (entre conocidos)",
+     "def": "En la Suiza francófona puede usarse como saludo informal, además de despedida.",
+     "example": "Adieu, comment ça va ?"
+    },
+    {
+     "id": "ac-b1-4-w2",
+     "en": "en action",
+     "es": "en oferta",
+     "def": "Producto con precio rebajado.",
+     "example": "Le café est en action."
+    },
+    {
+     "id": "ac-b1-4-w3",
+     "en": "un cornet",
+     "es": "una bolsa",
+     "def": "Bolsa de plástico o papel.",
+     "example": "Vous voulez un cornet ?"
+    },
+    {
+     "id": "ac-b1-4-w4",
+     "en": "huitante",
+     "es": "ochenta",
+     "def": "Número 80 en varias regiones de Suiza.",
+     "example": "Il a huitante ans."
+    },
+    {
+     "id": "ac-b1-4-w5",
+     "en": "un bancomat",
+     "es": "un cajero automático",
+     "def": "Máquina para sacar dinero.",
+     "example": "Le bancomat est en panne."
+    },
+    {
+     "id": "ac-b1-4-w6",
+     "en": "ça joue",
+     "es": "está bien, funciona",
+     "def": "Expresión para confirmar que algo conviene.",
+     "example": "Demain à midi, ça joue ?"
+    },
+    {
+     "id": "ac-b1-4-w7",
+     "en": "Service !",
+     "es": "¡de nada!",
+     "def": "Respuesta a un agradecimiento.",
+     "example": "Merci pour ton aide ! — Service !"
+    },
+    {
+     "id": "ac-b1-4-w8",
+     "en": "des espèces",
+     "es": "efectivo",
+     "def": "Dinero en billetes y monedas.",
+     "example": "Je paie en espèces."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-b1-4-1",
+     "type": "choice",
+     "prompt": "Pourquoi Marc prend-il deux kilos de pommes ?",
+     "options": [
+      "Il prépare une fête.",
+      "Lucie n'a plus de poires.",
+      "Elles sont en action."
+     ],
+     "answer": 2,
+     "explain": "Están en oferta."
+    },
+    {
+     "id": "ac-b1-4-2",
+     "type": "choice",
+     "prompt": "Comment Marc peut-il payer ?",
+     "options": [
+      "Par carte",
+      "En espèces seulement",
+      "Avec son GSM"
+     ],
+     "answer": 1,
+     "explain": "Solo se acepta efectivo."
+    },
+    {
+     "id": "ac-b1-4-3",
+     "type": "choice",
+     "prompt": "Pourquoi Marc a-t-il besoin d'un cornet ?",
+     "options": [
+      "Il veut une glace.",
+      "Son sac est plein de fromage.",
+      "Il a oublié son sac."
+     ],
+     "answer": 2,
+     "explain": "Aquí « cornet » es una bolsa, y él olvidó la suya."
+    },
+    {
+     "id": "ac-b1-4-4",
+     "type": "gap",
+     "prompt": "Pour retirer de l'argent, Marc peut aller au ___ au coin.",
+     "answers": [
+      "bancomat"
+     ],
+     "explain": "El « bancomat » es el cajero automático."
+    },
+    {
+     "id": "ac-b1-4-5",
+     "type": "dictation",
+     "text": "Les pommes sont en action cette semaine.",
+     "answers": [
+      "Les pommes sont en action cette semaine."
+     ],
+     "lang": "fr-CH",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-b1-4-6",
+     "type": "dictation",
+     "text": "Tu veux un cornet pour les porter ?",
+     "answers": [
+      "Tu veux un cornet pour les porter ?"
+     ],
+     "lang": "fr-CH",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-b1-4-7",
+     "type": "dictation",
+     "text": "J'ai un billet de vingt francs, ça joue ?",
+     "answers": [
+      "J'ai un billet de vingt francs, ça joue ?",
+      "J'ai un billet de 20 francs, ça joue ?"
+     ],
+     "lang": "fr-CH",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    }
+   ]
+  },
+  {
+   "id": "ac-b2-4",
+   "level": "B2",
+   "group": "Français de Suisse",
+   "title": "Excursión a la montaña",
+   "intro": "Dos amigas de Ginebra organizan una caminata. Aparecen palabras suizas para objetos cotidianos y para el mal tiempo.",
+   "accent": "Français de Suisse",
+   "lang": "fr-CH",
+   "notes": [
+    "Se usan « septante » y « nonante »; en Ginebra el 80 es « quatre-vingts ».",
+    "La distinción entre la o cerrada de « peau » y la abierta de « pot » es muy clara.",
+    "Algunas palabras vienen del alemán o de hablas locales: « poutzer », « roiller ».",
+    "La entonación puede alargar la penúltima sílaba."
+   ],
+   "lines": [
+    {
+     "who": "Céline",
+     "text": "Toujours partante pour la randonnée de dimanche ?"
+    },
+    {
+     "who": "Laura",
+     "text": "Bien sûr, à condition qu'il ne roille pas comme la dernière fois."
+    },
+    {
+     "who": "Céline",
+     "text": "La météo annonce du soleil, mais prends quand même une jaquette."
+    },
+    {
+     "who": "Laura",
+     "text": "D'accord. On part à quelle heure ?"
+    },
+    {
+     "who": "Céline",
+     "text": "Le train est à sept heures dix. Les billets font septante francs pour nous deux."
+    },
+    {
+     "who": "Laura",
+     "text": "Ça va, c'est raisonnable. Et pour le dîner ?"
+    },
+    {
+     "who": "Céline",
+     "text": "On pique-nique au sommet. Je m'occupe du pain et de la viande séchée."
+    },
+    {
+     "who": "Laura",
+     "text": "Moi, j'apporte le chocolat et un linge pour s'asseoir."
+    },
+    {
+     "who": "Céline",
+     "text": "Attention dans la descente, il y a des racines et on s'encouble facilement."
+    },
+    {
+     "who": "Laura",
+     "text": "Je mettrai mes bonnes chaussures, pas mes baskets."
+    },
+    {
+     "who": "Céline",
+     "text": "Et après, on poutze nos souliers chez moi avant de souper."
+    },
+    {
+     "who": "Laura",
+     "text": "Ça marche. J'ai déjà hâte !"
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-b2-4-w1",
+     "en": "roiller",
+     "es": "llover a cántaros",
+     "def": "Verbo de la Suiza francófona para la lluvia fuerte.",
+     "example": "Il roille depuis hier."
+    },
+    {
+     "id": "ac-b2-4-w2",
+     "en": "une jaquette",
+     "es": "un suéter o chamarra ligera",
+     "def": "Prenda abierta que se pone encima.",
+     "example": "Prends ta jaquette, il fait frais."
+    },
+    {
+     "id": "ac-b2-4-w3",
+     "en": "un linge",
+     "es": "una toalla",
+     "def": "En Suiza designa la toalla.",
+     "example": "J'ai un linge dans mon sac."
+    },
+    {
+     "id": "ac-b2-4-w4",
+     "en": "s'encoubler",
+     "es": "tropezarse",
+     "def": "Chocar el pie con algo.",
+     "example": "Je me suis encoublé dans le tapis."
+    },
+    {
+     "id": "ac-b2-4-w5",
+     "en": "poutzer",
+     "es": "limpiar a fondo",
+     "def": "Del alemán; uso familiar.",
+     "example": "Samedi, je poutze l'appartement."
+    },
+    {
+     "id": "ac-b2-4-w6",
+     "en": "des souliers",
+     "es": "zapatos",
+     "def": "Palabra corriente en Suiza para el calzado.",
+     "example": "Mes souliers sont mouillés."
+    },
+    {
+     "id": "ac-b2-4-w7",
+     "en": "la viande séchée",
+     "es": "la carne seca",
+     "def": "Especialidad de los Alpes suizos.",
+     "example": "On a mangé de la viande séchée."
+    },
+    {
+     "id": "ac-b2-4-w8",
+     "en": "être partant",
+     "es": "apuntarse",
+     "def": "Estar dispuesto a participar.",
+     "example": "Qui est partant pour une balade ?"
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-b2-4-1",
+     "type": "choice",
+     "prompt": "À quelle heure part le train ?",
+     "options": [
+      "À sept heures dix",
+      "À neuf heures",
+      "À midi"
+     ],
+     "answer": 0,
+     "explain": "Céline dice que el tren sale a las siete y diez."
+    },
+    {
+     "id": "ac-b2-4-2",
+     "type": "choice",
+     "prompt": "Qu'est-ce que Laura apporte ?",
+     "options": [
+      "Du chocolat et un linge",
+      "Des pommes et de l'eau",
+      "Du pain et de la viande séchée"
+     ],
+     "answer": 0,
+     "explain": "Laura lleva chocolate y una toalla."
+    },
+    {
+     "id": "ac-b2-4-3",
+     "type": "choice",
+     "prompt": "De quoi faut-il se méfier dans la descente ?",
+     "options": [
+      "De la neige",
+      "Des racines",
+      "Des vaches"
+     ],
+     "answer": 1,
+     "explain": "Con las raíces es fácil tropezar."
+    },
+    {
+     "id": "ac-b2-4-4",
+     "type": "gap",
+     "prompt": "Céline prévient qu'avec les racines, on s'___ facilement.",
+     "answers": [
+      "encouble"
+     ],
+     "explain": "« S'encoubler » es tropezarse."
+    },
+    {
+     "id": "ac-b2-4-5",
+     "type": "dictation",
+     "text": "Toujours partante pour la randonnée de dimanche ?",
+     "answers": [
+      "Toujours partante pour la randonnée de dimanche ?"
+     ],
+     "lang": "fr-CH",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-b2-4-6",
+     "type": "dictation",
+     "text": "On pique-nique au sommet.",
+     "answers": [
+      "On pique-nique au sommet.",
+      "On piquenique au sommet."
+     ],
+     "lang": "fr-CH",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-b2-4-7",
+     "type": "dictation",
+     "text": "Je mettrai mes bonnes chaussures, pas mes baskets.",
+     "answers": [
+      "Je mettrai mes bonnes chaussures, pas mes baskets."
+     ],
+     "lang": "fr-CH",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    }
+   ]
+  },
+  {
+   "id": "ac-c1-4",
+   "level": "C1",
+   "group": "Français de Suisse",
+   "title": "Antes de la votación",
+   "intro": "Dos colegas de Friburgo discuten una votación sobre transporte público. Suiza vota a menudo temas concretos, y el diálogo mezcla argumentación y modismos.",
+   "accent": "Français de Suisse",
+   "lang": "fr-CH",
+   "notes": [
+    "En Friburgo y Vaud se oye « huitante » junto a « septante » y « nonante ».",
+    "Las vocales largas se marcan: la « é » de « allée » suena más larga que la de « allé ».",
+    "« Déçu en bien » significa sorprendido gratamente.",
+    "El ritmo pausado deja oír claramente cada sílaba."
+   ],
+   "lines": [
+    {
+     "who": "Nicolas",
+     "text": "Tu as déjà renvoyé ton bulletin pour la votation de dimanche ?"
+    },
+    {
+     "who": "Sandra",
+     "text": "Pas encore. J'hésite à propos des transports gratuits pour les jeunes."
+    },
+    {
+     "who": "Nicolas",
+     "text": "Moi, je suis plutôt pour. Ça enlèverait des voitures de la route."
+    },
+    {
+     "who": "Sandra",
+     "text": "En théorie, oui. Mais qui va passer à la caisse ? La commune est déjà serrée."
+    },
+    {
+     "who": "Nicolas",
+     "text": "On parle de huitante francs par habitant et par année, ce n'est pas la mer à boire."
+    },
+    {
+     "who": "Sandra",
+     "text": "Il n'y a pas le feu au lac, j'ai jusqu'à samedi pour me décider."
+    },
+    {
+     "who": "Nicolas",
+     "text": "Tu devrais lire la brochure. J'ai été déçu en bien, elle est assez claire."
+    },
+    {
+     "who": "Sandra",
+     "text": "Je l'ai feuilletée. Les arguments des opposants tiennent aussi la route."
+    },
+    {
+     "who": "Nicolas",
+     "text": "Certes, pourtant ils ne proposent aucune solution de rechange."
+    },
+    {
+     "who": "Sandra",
+     "text": "C'est bien ce qui me chiffonne. Critiquer sans rien proposer, c'est facile."
+    },
+    {
+     "who": "Nicolas",
+     "text": "Alors on en reparle vendredi, autour d'un verre ?"
+    },
+    {
+     "who": "Sandra",
+     "text": "Volontiers. D'ici là, j'aurai tranché."
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-c1-4-w1",
+     "en": "une votation",
+     "es": "una consulta popular",
+     "def": "Voto de los ciudadanos sobre un tema concreto en Suiza.",
+     "example": "La votation a lieu dimanche."
+    },
+    {
+     "id": "ac-c1-4-w2",
+     "en": "il n'y a pas le feu au lac",
+     "es": "no hay prisa",
+     "def": "Expresión para pedir calma.",
+     "example": "Attends, il n'y a pas le feu au lac."
+    },
+    {
+     "id": "ac-c1-4-w3",
+     "en": "déçu en bien",
+     "es": "gratamente sorprendido",
+     "def": "Cuando algo resulta mejor de lo esperado.",
+     "example": "Le film ? J'ai été déçu en bien."
+    },
+    {
+     "id": "ac-c1-4-w4",
+     "en": "passer à la caisse",
+     "es": "pagar la cuenta",
+     "def": "Tener que asumir el costo.",
+     "example": "Ce sont les contribuables qui passeront à la caisse."
+    },
+    {
+     "id": "ac-c1-4-w5",
+     "en": "ce n'est pas la mer à boire",
+     "es": "no es para tanto",
+     "def": "No es tan difícil ni tan grande.",
+     "example": "Dix pages, ce n'est pas la mer à boire."
+    },
+    {
+     "id": "ac-c1-4-w6",
+     "en": "tenir la route",
+     "es": "tener fundamento",
+     "def": "Dicho de un argumento, ser sólido.",
+     "example": "Ton explication tient la route."
+    },
+    {
+     "id": "ac-c1-4-w7",
+     "en": "ça me chiffonne",
+     "es": "me inquieta, no me cuadra",
+     "def": "Algo que causa duda o molestia.",
+     "example": "Un détail me chiffonne."
+    },
+    {
+     "id": "ac-c1-4-w8",
+     "en": "trancher",
+     "es": "decidirse",
+     "def": "Tomar una decisión firme.",
+     "example": "Il faut trancher aujourd'hui."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-c1-4-1",
+     "type": "choice",
+     "prompt": "Sur quoi porte l'hésitation de Sandra ?",
+     "options": [
+      "La fermeture d'une gare",
+      "Le prix des parkings",
+      "Les transports gratuits pour les jeunes"
+     ],
+     "answer": 2,
+     "explain": "Duda sobre el transporte gratuito para jóvenes."
+    },
+    {
+     "id": "ac-c1-4-2",
+     "type": "choice",
+     "prompt": "Quel reproche Nicolas fait-il aux opposants ?",
+     "options": [
+      "Ils veulent augmenter les billets.",
+      "Ils n'ont pas publié de brochure.",
+      "Ils ne proposent aucune solution de rechange."
+     ],
+     "answer": 2,
+     "explain": "No ofrecen alternativa."
+    },
+    {
+     "id": "ac-c1-4-3",
+     "type": "choice",
+     "prompt": "Que veut dire Nicolas par « J'ai été déçu en bien » ?",
+     "options": [
+      "Il n'a pas reçu la brochure.",
+      "La brochure est très décevante.",
+      "La brochure est meilleure que prévu."
+     ],
+     "answer": 2,
+     "explain": "Es una grata sorpresa."
+    },
+    {
+     "id": "ac-c1-4-4",
+     "type": "gap",
+     "prompt": "Sandra n'est pas pressée : « Il n'y a pas le feu au ___ ».",
+     "answers": [
+      "lac"
+     ],
+     "explain": "La expresión significa que no hay prisa."
+    },
+    {
+     "id": "ac-c1-4-5",
+     "type": "dictation",
+     "text": "Tu devrais lire la brochure.",
+     "answers": [
+      "Tu devrais lire la brochure."
+     ],
+     "lang": "fr-CH",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-c1-4-6",
+     "type": "dictation",
+     "text": "Les arguments des opposants tiennent aussi la route.",
+     "answers": [
+      "Les arguments des opposants tiennent aussi la route."
+     ],
+     "lang": "fr-CH",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    },
+    {
+     "id": "ac-c1-4-7",
+     "type": "dictation",
+     "text": "D'ici là, j'aurai tranché.",
+     "answers": [
+      "D'ici là, j'aurai tranché."
+     ],
+     "lang": "fr-CH",
+     "explain": "Frase del diálogo; escribe lo que oyes, con sus acentos y apóstrofos."
+    }
+   ]
+  }
+ ]
+}

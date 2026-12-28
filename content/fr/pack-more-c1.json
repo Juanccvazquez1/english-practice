@@ -1,0 +1,5959 @@
+{
+ "id": "more-c1",
+ "title": "Más práctica · C1",
+ "desc": "Ejercicios extra de cada unidad de C1.",
+ "home": "c1",
+ "intro": "Un tema por cada parte de la unidad. Cada práctica trae TODOS los ejercicios del tema: primero los que fallaste, luego los nuevos.",
+ "sets": [
+  {
+   "id": "mp-fr-c1-01-1",
+   "level": "C1",
+   "group": "Unidad 1 · Nuances",
+   "title": "El subjonctif passé",
+   "intro": "Se forma con avoir o être en subjuntivo presente más el participio. Indica una acción ya terminada respecto del verbo principal.",
+   "watch": [
+    {
+     "wrong": "Je suis désolé que tu as attendu.",
+     "right": "Je suis désolé que tu aies attendu.",
+     "why": "Tras una expresión de emoción va subjuntivo."
+    },
+    {
+     "wrong": "Il se peut qu'elle ait sorti.",
+     "right": "Il se peut qu'elle soit sortie.",
+     "why": "Sortir (sin objeto directo) se conjuga con être y concuerda."
+    },
+    {
+     "wrong": "Bien que nous avons prévenu tout le monde, la salle est vide.",
+     "right": "Bien que nous ayons prévenu tout le monde, la salle est vide.",
+     "why": "Bien que exige subjuntivo."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-01-1-1",
+     "type": "gap",
+     "prompt": "Je suis navré que vous ___ (attendre, subj. passé) si longtemps au guichet.",
+     "answers": [
+      "ayez attendu"
+     ],
+     "explain": "Emoción + acción terminada: subjonctif passé con avoir."
+    },
+    {
+     "id": "mp-fr-c1-01-1-2",
+     "type": "gap",
+     "prompt": "Il est regrettable que la mairie n'ait pas ___ (consulter, participio) les riverains.",
+     "answers": [
+      "consulté"
+     ],
+     "explain": "No concuerda porque el objeto va después del verbo."
+    },
+    {
+     "id": "mp-fr-c1-01-1-3",
+     "type": "gap",
+     "prompt": "Je ne crois pas qu'elles ___ (arriver, subj. passé) avant la fermeture hier soir.",
+     "answers": [
+      "soient arrivées"
+     ],
+     "explain": "Arriver usa être y el participio concuerda en femenino plural."
+    },
+    {
+     "id": "mp-fr-c1-01-1-4",
+     "type": "gap",
+     "prompt": "Ravi que tu ___ (pouvoir, subj. passé) te libérer pour mon anniversaire !",
+     "answers": [
+      "aies pu"
+     ],
+     "explain": "Pouvoir: aies pu."
+    },
+    {
+     "id": "mp-fr-c1-01-1-5",
+     "type": "gap",
+     "prompt": "C'est le plus beau concert auquel nous ___ (assister, subj. passé).",
+     "answers": [
+      "ayons assisté"
+     ],
+     "explain": "Tras un superlativo suele ir subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-01-1-6",
+     "type": "gap",
+     "prompt": "Il faut que tu ___ (terminer, subj. passé) ce dossier avant vendredi soir.",
+     "answers": [
+      "aies terminé"
+     ],
+     "explain": "Acción que debe quedar acabada antes de un momento."
+    },
+    {
+     "id": "mp-fr-c1-01-1-7",
+     "type": "gap",
+     "prompt": "Qu'un tel tableau ___ (disparaître, subj. passé) sans laisser de trace, voilà qui m'intrigue.",
+     "answers": [
+      "ait disparu"
+     ],
+     "explain": "Que al inicio de la frase pide subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-01-1-8",
+     "type": "gap",
+     "prompt": "Elle a filé sans que personne s'en ___ (s'apercevoir, subj. passé).",
+     "answers": [
+      "soit aperçu"
+     ],
+     "explain": "Verbo pronominal: être en subjuntivo; sans que lo exige."
+    },
+    {
+     "id": "mp-fr-c1-01-1-9",
+     "type": "gap",
+     "prompt": "Nous sommes heureux que vous ___ (naître, subj. passé) dans cette ville, madame Roux, et d'y fêter vos cent ans.",
+     "answers": [
+      "soyez née"
+     ],
+     "explain": "Naître usa être; el participio concuerda con madame Roux."
+    },
+    {
+     "id": "mp-fr-c1-01-1-10",
+     "type": "choice",
+     "prompt": "Je m'étonne qu'il n'___ rien remarqué de la coupure d'eau.",
+     "options": [
+      "aura",
+      "ait",
+      "a"
+     ],
+     "answer": 1,
+     "explain": "Tras s'étonner que va subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-01-1-11",
+     "type": "choice",
+     "prompt": "Quelle phrase est correcte ?",
+     "options": [
+      "Dommage que nous soyons partis si tôt.",
+      "Dommage que nous ayons partis si tôt.",
+      "Dommage que nous sommes partis si tôt.",
+      "Dommage que nous avons parti si tôt."
+     ],
+     "answer": 0,
+     "explain": "Partir usa être y dommage que exige subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-01-1-12",
+     "type": "choice",
+     "prompt": "« Je doute qu'ils aient signé. » L'action de signer est :",
+     "options": [
+      "habituelle et répétée",
+      "antérieure ou achevée au moment du doute",
+      "forcément future et lointaine"
+     ],
+     "answer": 1,
+     "explain": "El subjonctif passé expresa acción terminada."
+    },
+    {
+     "id": "mp-fr-c1-01-1-13",
+     "type": "choice",
+     "prompt": "Bien qu'elle ___ tard, elle a tenu à rappeler tout le monde.",
+     "options": [
+      "ait rentré",
+      "est rentrée",
+      "soit rentré",
+      "soit rentrée"
+     ],
+     "answer": 3,
+     "explain": "Rentrer sin objeto usa être y concuerda."
+    },
+    {
+     "id": "mp-fr-c1-01-1-14",
+     "type": "fix",
+     "prompt": "Je suis surprise que vous avez déménagé sans me le dire.",
+     "answers": [
+      "Je suis surprise que vous ayez déménagé sans me le dire."
+     ],
+     "explain": "Emoción + que: subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-01-1-15",
+     "type": "fix",
+     "prompt": "Il est possible qu'ils aient allés à la mauvaise adresse.",
+     "answers": [
+      "Il est possible qu'ils soient allés à la mauvaise adresse."
+     ],
+     "explain": "Aller se conjuga con être."
+    },
+    {
+     "id": "mp-fr-c1-01-1-16",
+     "type": "fix",
+     "prompt": "Je regrette que la pièce qu'il a écrite n'ait pas été joué.",
+     "answers": [
+      "Je regrette que la pièce qu'il a écrite n'ait pas été jouée."
+     ],
+     "explain": "En pasiva el participio concuerda con la pièce."
+    },
+    {
+     "id": "mp-fr-c1-01-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vraiment",
+      "je",
+      "le",
+      "aient",
+      "contrat",
+      "doute",
+      "lu",
+      "qu'ils"
+     ],
+     "answers": [
+      "Je doute qu'ils aient vraiment lu le contrat."
+     ],
+     "explain": "El adverbio va entre el auxiliar y el participio."
+    },
+    {
+     "id": "mp-fr-c1-01-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "dommage",
+      "fin",
+      "vu",
+      "tu",
+      "que",
+      "n'aies",
+      "est",
+      "il",
+      "la",
+      "pas"
+     ],
+     "answers": [
+      "Il est dommage que tu n'aies pas vu la fin."
+     ],
+     "explain": "La negación rodea al auxiliar: n'aies pas vu."
+    },
+    {
+     "id": "mp-fr-c1-01-1-19",
+     "type": "translate",
+     "prompt": "Me alegra que hayas venido.",
+     "answers": [
+      "Je suis content que tu sois venu.",
+      "Je suis contente que tu sois venu.",
+      "Je suis content que tu sois venue.",
+      "Je suis contente que tu sois venue.",
+      "Je suis heureux que tu sois venu.",
+      "Je suis heureuse que tu sois venue.",
+      "Je suis heureux que tu sois venue.",
+      "Je suis heureuse que tu sois venu.",
+      "Je suis ravi que tu sois venu.",
+      "Je suis ravie que tu sois venue.",
+      "Je suis ravi que tu sois venue.",
+      "Je suis ravie que tu sois venu.",
+      "Ça me fait plaisir que tu sois venu.",
+      "Ça me fait plaisir que tu sois venue."
+     ],
+     "explain": "Venir usa être: que tu sois venu(e)."
+    },
+    {
+     "id": "mp-fr-c1-01-1-20",
+     "type": "translate",
+     "prompt": "Puede que ellos hayan olvidado la cita.",
+     "answers": [
+      "Il se peut qu'ils aient oublié le rendez-vous.",
+      "Il est possible qu'ils aient oublié le rendez-vous.",
+      "Il se peut qu'ils aient oublié leur rendez-vous.",
+      "Il est possible qu'ils aient oublié leur rendez-vous."
+     ],
+     "explain": "Il se peut que + subjonctif passé."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-01-2",
+   "level": "C1",
+   "group": "Unidad 1 · Nuances",
+   "title": "Modalizar: posibilidad, apariencia y duda",
+   "intro": "Modalizar es mostrar cuánto crees lo que dices. Cada expresión pide un modo, y el condicional sirve para información no confirmada.",
+   "watch": [
+    {
+     "wrong": "Peut-être que il viendra.",
+     "right": "Peut-être qu'il viendra.",
+     "why": "Que se elide ante il."
+    },
+    {
+     "wrong": "Il est peu probable qu'il viendra.",
+     "right": "Il est peu probable qu'il vienne.",
+     "why": "Lo poco probable pide subjuntivo."
+    },
+    {
+     "wrong": "Il se peut qu'il vient ce soir.",
+     "right": "Il se peut qu'il vienne ce soir.",
+     "why": "Il se peut que pide subjuntivo."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-01-2-1",
+     "type": "gap",
+     "prompt": "Il se pourrait que le musée ___ (fermer, présent) ses portes en janvier.",
+     "answers": [
+      "ferme"
+     ],
+     "explain": "Il se pourrait que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-01-2-2",
+     "type": "gap",
+     "prompt": "Il me semble que la boulangerie ___ (ouvrir, présent) à sept heures.",
+     "answers": [
+      "ouvre"
+     ],
+     "explain": "Il me semble que + indicativo."
+    },
+    {
+     "id": "mp-fr-c1-01-2-3",
+     "type": "gap",
+     "prompt": "Selon des témoins, le conducteur ___ (perdre, conditionnel passé) le contrôle de son véhicule.",
+     "answers": [
+      "aurait perdu"
+     ],
+     "explain": "Condicional pasado: hecho pasado no confirmado."
+    },
+    {
+     "id": "mp-fr-c1-01-2-4",
+     "type": "gap",
+     "prompt": "D'après certaines rumeurs, l'entreprise ___ (supprimer, conditionnel présent) deux cents postes l'an prochain.",
+     "answers": [
+      "supprimerait"
+     ],
+     "explain": "Condicional presente: anuncio no confirmado."
+    },
+    {
+     "id": "mp-fr-c1-01-2-5",
+     "type": "gap",
+     "prompt": "Sans doute ___-vous déjà entendu cette histoire. (avoir, presente, inversión)",
+     "answers": [
+      "avez"
+     ],
+     "explain": "Sans doute al inicio puede llevar inversión sujeto-verbo."
+    },
+    {
+     "id": "mp-fr-c1-01-2-6",
+     "type": "gap",
+     "prompt": "Peut-être ___ le courrier s'est perdu en route.",
+     "answers": [
+      "que"
+     ],
+     "explain": "Peut-être que + orden normal."
+    },
+    {
+     "id": "mp-fr-c1-01-2-7",
+     "type": "gap",
+     "prompt": "Il est possible que le vol ___ (avoir, présent) du retard.",
+     "answers": [
+      "ait"
+     ],
+     "explain": "Il est possible que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-01-2-8",
+     "type": "gap",
+     "prompt": "On dirait qu'il ___ (aller, présent) pleuvoir : le ciel est tout noir.",
+     "answers": [
+      "va"
+     ],
+     "explain": "On dirait que + indicativo."
+    },
+    {
+     "id": "mp-fr-c1-01-2-9",
+     "type": "gap",
+     "prompt": "Il n'est pas impossible que nous ___ (devoir, présent) recommencer depuis le début.",
+     "answers": [
+      "devions"
+     ],
+     "explain": "Posibilidad: subjuntivo (que nous devions)."
+    },
+    {
+     "id": "mp-fr-c1-01-2-10",
+     "type": "choice",
+     "prompt": "Laquelle présente l'information comme non vérifiée ?",
+     "options": [
+      "Le chanteur serait hospitalisé à Lyon.",
+      "Le chanteur est hospitalisé à Lyon.",
+      "Le chanteur sera hospitalisé à Lyon.",
+      "Le chanteur a été hospitalisé à Lyon."
+     ],
+     "answer": 0,
+     "explain": "El condicional marca reserva sobre la información."
+    },
+    {
+     "id": "mp-fr-c1-01-2-11",
+     "type": "choice",
+     "prompt": "« Elle a dû oublier » signifie ici :",
+     "options": [
+      "Elle a probablement oublié.",
+      "Elle doit de l'argent.",
+      "Elle était obligée d'oublier."
+     ],
+     "answer": 0,
+     "explain": "Devoir puede expresar probabilidad."
+    },
+    {
+     "id": "mp-fr-c1-01-2-12",
+     "type": "choice",
+     "prompt": "Il paraît que les loyers ___ encore.",
+     "options": [
+      "aillent augmenter",
+      "vont augmenter",
+      "allant augmenter"
+     ],
+     "answer": 1,
+     "explain": "Il paraît que + indicativo."
+    },
+    {
+     "id": "mp-fr-c1-01-2-13",
+     "type": "choice",
+     "prompt": "Quelle expression exprime la possibilité la plus faible ?",
+     "options": [
+      "Il y a de grandes chances que…",
+      "Tout porte à croire que…",
+      "Il est peu probable que…",
+      "Il est fort probable que…"
+     ],
+     "answer": 2,
+     "explain": "Peu probable indica poca posibilidad."
+    },
+    {
+     "id": "mp-fr-c1-01-2-14",
+     "type": "fix",
+     "prompt": "Il se peut que le magasin est fermé le lundi.",
+     "answers": [
+      "Il se peut que le magasin soit fermé le lundi."
+     ],
+     "explain": "Il se peut que exige subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-01-2-15",
+     "type": "fix",
+     "prompt": "Peut-être qu'ait-il raison.",
+     "answers": [
+      "Peut-être qu'il a raison.",
+      "Peut-être a-t-il raison."
+     ],
+     "explain": "Peut-être que lleva orden normal e indicativo."
+    },
+    {
+     "id": "mp-fr-c1-01-2-16",
+     "type": "fix",
+     "prompt": "Il me semble que tu sois un peu pâle.",
+     "answers": [
+      "Il me semble que tu es un peu pâle."
+     ],
+     "explain": "Il me semble que afirmativo pide indicativo."
+    },
+    {
+     "id": "mp-fr-c1-01-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "parti",
+      "que",
+      "soit",
+      "peut",
+      "train",
+      "se",
+      "le",
+      "déjà",
+      "il"
+     ],
+     "answers": [
+      "Il se peut que le train soit déjà parti."
+     ],
+     "explain": "Il se peut que + subjonctif passé para algo ya ocurrido."
+    },
+    {
+     "id": "mp-fr-c1-01-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "a-t-elle",
+      "préféré",
+      "elle",
+      "rester",
+      "doute",
+      "chez",
+      "sans"
+     ],
+     "answers": [
+      "Sans doute a-t-elle préféré rester chez elle."
+     ],
+     "explain": "Con inversión, sans doute encabeza la frase."
+    },
+    {
+     "id": "mp-fr-c1-01-2-19",
+     "type": "translate",
+     "prompt": "Al parecer, los vecinos se mudaron.",
+     "answers": [
+      "Apparemment, les voisins ont déménagé.",
+      "Il paraît que les voisins ont déménagé.",
+      "Il semblerait que les voisins aient déménagé.",
+      "Il semble que les voisins aient déménagé.",
+      "Les voisins ont apparemment déménagé.",
+      "Les voisins auraient déménagé."
+     ],
+     "explain": "Apparemment o il paraît que marcan apariencia."
+    },
+    {
+     "id": "mp-fr-c1-01-2-20",
+     "type": "translate",
+     "prompt": "Quizá me equivoco.",
+     "answers": [
+      "Peut-être que je me trompe.",
+      "Je me trompe peut-être.",
+      "Peut-être me trompé-je.",
+      "Il se peut que je me trompe.",
+      "Il est possible que je me trompe."
+     ],
+     "explain": "Peut-être que + indicativo."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-01-3",
+   "level": "C1",
+   "group": "Unidad 1 · Nuances",
+   "title": "Certeza: indicativo o subjuntivo",
+   "intro": "Lo que presentas como real o muy probable va en indicativo; lo dudoso o solo posible, en subjuntivo. Fíjate también en las palabras para matizar.",
+   "watch": [
+    {
+     "wrong": "Je pense qu'il soit honnête.",
+     "right": "Je pense qu'il est honnête.",
+     "why": "Penser en afirmativo pide indicativo."
+    },
+    {
+     "wrong": "Éventuellement, il a fini par accepter.",
+     "right": "Finalement, il a fini par accepter.",
+     "why": "Éventuellement significa «llegado el caso», no «finalmente»."
+    },
+    {
+     "wrong": "Je doute que tu as raison.",
+     "right": "Je doute que tu aies raison.",
+     "why": "Douter que pide subjuntivo."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-01-3-1",
+     "type": "gap",
+     "prompt": "Il est indéniable que les loyers ___ (augmenter, passé composé) depuis dix ans.",
+     "answers": [
+      "ont augmenté"
+     ],
+     "explain": "Certeza: indicativo."
+    },
+    {
+     "id": "mp-fr-c1-01-3-2",
+     "type": "gap",
+     "prompt": "Je ne suis pas convaincu que cette réforme ___ (être, présent) utile.",
+     "answers": [
+      "soit"
+     ],
+     "explain": "Duda: subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-01-3-3",
+     "type": "gap",
+     "prompt": "Il est douteux que les travaux ___ (finir, présent) avant l'été.",
+     "answers": [
+      "finissent"
+     ],
+     "explain": "Il est douteux que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-01-3-4",
+     "type": "gap",
+     "prompt": "Nul ne conteste que l'eau ___ (devenir, présent) une ressource rare.",
+     "answers": [
+      "devient",
+      "devienne"
+     ],
+     "explain": "Nadie lo discute: indicativo, aunque el subjuntivo también se admite."
+    },
+    {
+     "id": "mp-fr-c1-01-3-5",
+     "type": "gap",
+     "prompt": "Je suis persuadée que tu ___ (réussir, futur simple) cet entretien.",
+     "answers": [
+      "réussiras"
+     ],
+     "explain": "Convicción: indicativo futuro."
+    },
+    {
+     "id": "mp-fr-c1-01-3-6",
+     "type": "gap",
+     "prompt": "Penses-tu vraiment qu'il ___ (vouloir, présent) nous tromper ?",
+     "answers": [
+      "veuille",
+      "veut"
+     ],
+     "explain": "En pregunta con inversión o duda puede ir subjuntivo; en habla corriente, indicativo."
+    },
+    {
+     "id": "mp-fr-c1-01-3-7",
+     "type": "gap",
+     "prompt": "Un prix bas n'est pas ___ synonyme de mauvaise qualité. (= necesariamente)",
+     "answers": [
+      "forcément",
+      "nécessairement"
+     ],
+     "explain": "Pas forcément = no necesariamente."
+    },
+    {
+     "id": "mp-fr-c1-01-3-8",
+     "type": "gap",
+     "prompt": "Dans une certaine ___, je partage votre inquiétude.",
+     "answers": [
+      "mesure"
+     ],
+     "explain": "Dans une certaine mesure = en cierta medida."
+    },
+    {
+     "id": "mp-fr-c1-01-3-9",
+     "type": "gap",
+     "prompt": "Les chiffres sont encourageants ; il ne faut pas crier victoire pour ___. (= por ello, sin embargo)",
+     "answers": [
+      "autant"
+     ],
+     "explain": "Pour autant = por eso, con todo."
+    },
+    {
+     "id": "mp-fr-c1-01-3-10",
+     "type": "choice",
+     "prompt": "Il est certain que cette décision ___ des conséquences.",
+     "options": [
+      "aurait eu soin",
+      "ait",
+      "aie",
+      "aura"
+     ],
+     "answer": 3,
+     "explain": "Il est certain que + indicativo."
+    },
+    {
+     "id": "mp-fr-c1-01-3-11",
+     "type": "choice",
+     "prompt": "Je ne pense pas que ce ___ une bonne idée.",
+     "options": [
+      "soit",
+      "serait-il",
+      "est-il",
+      "sera"
+     ],
+     "answer": 0,
+     "explain": "Opinión negada: subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-01-3-12",
+     "type": "choice",
+     "prompt": "« On pourra éventuellement ajouter une séance » signifie :",
+     "options": [
+      "On ajoutera peut-être une séance, si besoin.",
+      "On ajoutera finalement une séance.",
+      "On ajoute régulièrement une séance."
+     ],
+     "answer": 0,
+     "explain": "Éventuellement = llegado el caso."
+    },
+    {
+     "id": "mp-fr-c1-01-3-13",
+     "type": "choice",
+     "prompt": "Quelle expression exige le subjonctif ?",
+     "options": [
+      "Il est évident que…",
+      "Il est vrai que…",
+      "Je suis sûr que…",
+      "Il est exclu que…"
+     ],
+     "answer": 3,
+     "explain": "Il est exclu que niega la posibilidad: subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-01-3-14",
+     "type": "fix",
+     "prompt": "Il est évident que la situation soit grave.",
+     "answers": [
+      "Il est évident que la situation est grave."
+     ],
+     "explain": "Evidencia: indicativo."
+    },
+    {
+     "id": "mp-fr-c1-01-3-15",
+     "type": "fix",
+     "prompt": "Je ne suis pas sûr qu'il peut venir demain.",
+     "answers": [
+      "Je ne suis pas sûr qu'il puisse venir demain.",
+      "Je ne suis pas sûre qu'il puisse venir demain."
+     ],
+     "explain": "La falta de seguridad pide subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-01-3-16",
+     "type": "fix",
+     "prompt": "Il est probable qu'elle soit d'accord, vous verrez.",
+     "answers": [
+      "Il est probable qu'elle sera d'accord, vous verrez.",
+      "Il est probable qu'elle est d'accord, vous verrez."
+     ],
+     "explain": "Lo probable va en indicativo."
+    },
+    {
+     "id": "mp-fr-c1-01-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "convaincre",
+      "ne",
+      "suffise",
+      "que",
+      "pas",
+      "à",
+      "je",
+      "cela",
+      "crois",
+      "le"
+     ],
+     "answers": [
+      "Je ne crois pas que cela suffise à le convaincre."
+     ],
+     "explain": "No creer que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-01-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vraisemblable",
+      "ce",
+      "témoin",
+      "peu",
+      "inventé",
+      "que",
+      "tout",
+      "il",
+      "ait",
+      "est"
+     ],
+     "answers": [
+      "Il est peu vraisemblable que ce témoin ait tout inventé."
+     ],
+     "explain": "Poco verosímil: subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-01-3-19",
+     "type": "translate",
+     "prompt": "Estoy seguro de que tienes razón.",
+     "answers": [
+      "Je suis sûr que tu as raison.",
+      "Je suis sûre que tu as raison.",
+      "Je suis certain que tu as raison.",
+      "Je suis certaine que tu as raison.",
+      "Je suis sûr que vous avez raison.",
+      "Je suis sûre que vous avez raison.",
+      "Je suis certain que vous avez raison.",
+      "Je suis certaine que vous avez raison."
+     ],
+     "explain": "Certeza: indicativo."
+    },
+    {
+     "id": "mp-fr-c1-01-3-20",
+     "type": "translate",
+     "prompt": "No es seguro que la tienda abra mañana.",
+     "answers": [
+      "Il n'est pas sûr que le magasin ouvre demain.",
+      "Il n'est pas certain que le magasin ouvre demain.",
+      "Il n'est pas sûr que la boutique ouvre demain.",
+      "Il n'est pas certain que la boutique ouvre demain.",
+      "Ce n'est pas sûr que le magasin ouvre demain.",
+      "Ce n'est pas sûr que la boutique ouvre demain."
+     ],
+     "explain": "Il n'est pas sûr que + subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-02-1",
+   "level": "C1",
+   "group": "Unidad 2 · Registres",
+   "title": "Del familiar al courant",
+   "intro": "El francés informal pierde el «ne», usa «on» por «nous» y tiene léxico propio. Reconócelo y pásalo al registro estándar.",
+   "watch": [
+    {
+     "wrong": "Dans un rapport : Y a des problèmes.",
+     "right": "Il y a des problèmes.",
+     "why": "En un escrito no se omite il."
+    },
+    {
+     "wrong": "On allons au ciné.",
+     "right": "On va au ciné.",
+     "why": "On siempre se conjuga en tercera persona del singular."
+    },
+    {
+     "wrong": "Ma bagnole est en panne, Monsieur le Directeur.",
+     "right": "Ma voiture est en panne, Monsieur le Directeur.",
+     "why": "No mezcles léxico familiar con trato formal."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-02-1-1",
+     "type": "gap",
+     "prompt": "Familier : « J'ai rien compris. » Courant : « Je ___ ai rien compris. »",
+     "answers": [
+      "n'"
+     ],
+     "explain": "En courant se restituye la negación ne, elidida ante vocal."
+    },
+    {
+     "id": "mp-fr-c1-02-1-2",
+     "type": "gap",
+     "prompt": "Familier : « Faut pas s'inquiéter. » Courant : « ___ ne faut pas s'inquiéter. »",
+     "answers": [
+      "Il"
+     ],
+     "explain": "El sujeto impersonal il se recupera."
+    },
+    {
+     "id": "mp-fr-c1-02-1-3",
+     "type": "gap",
+     "prompt": "Familier : « T'as un stylo ? » Courant : « Est-ce que ___ as un stylo ? »",
+     "answers": [
+      "tu"
+     ],
+     "explain": "T'as es la contracción oral de tu as."
+    },
+    {
+     "id": "mp-fr-c1-02-1-4",
+     "type": "gap",
+     "prompt": "Familier : « un boulot sympa ». Courant : « un ___ sympa ».",
+     "answers": [
+      "travail",
+      "emploi"
+     ],
+     "explain": "Boulot = trabajo."
+    },
+    {
+     "id": "mp-fr-c1-02-1-5",
+     "type": "gap",
+     "prompt": "Familier : « Il est crevé. » Courant : « Il est très ___. »",
+     "answers": [
+      "fatigué"
+     ],
+     "explain": "Crevé = muy cansado."
+    },
+    {
+     "id": "mp-fr-c1-02-1-6",
+     "type": "gap",
+     "prompt": "Familier : « J'ai plus de fric. » Courant : « Je n'ai plus d'___. »",
+     "answers": [
+      "argent"
+     ],
+     "explain": "Fric = dinero."
+    },
+    {
+     "id": "mp-fr-c1-02-1-7",
+     "type": "gap",
+     "prompt": "Familier : « des fringues ». Courant : « des ___ ».",
+     "answers": [
+      "vêtements",
+      "habits"
+     ],
+     "explain": "Fringues = ropa."
+    },
+    {
+     "id": "mp-fr-c1-02-1-8",
+     "type": "gap",
+     "prompt": "Familier : « On a bouffé chez eux. » Courant : « On a ___ chez eux. »",
+     "answers": [
+      "mangé",
+      "dîné",
+      "déjeuné"
+     ],
+     "explain": "Bouffer = comer."
+    },
+    {
+     "id": "mp-fr-c1-02-1-9",
+     "type": "gap",
+     "prompt": "Familier : « C'est qui, ce type ? » Courant : « Qui est cet ___ ? »",
+     "answers": [
+      "homme"
+     ],
+     "explain": "Type = hombre, sujeto."
+    },
+    {
+     "id": "mp-fr-c1-02-1-10",
+     "type": "choice",
+     "prompt": "« Laisse tomber, c'est pas grave. » En courant :",
+     "options": [
+      "Je te prie de ne point vous inquiéter.",
+      "Fais-le tomber, ce n'est pas lourd.",
+      "N'y pense plus, ce n'est pas grave."
+     ],
+     "answer": 2,
+     "explain": "Laisse tomber = olvídalo."
+    },
+    {
+     "id": "mp-fr-c1-02-1-11",
+     "type": "choice",
+     "prompt": "Quelle phrase convient dans un courriel à une directrice ?",
+     "options": [
+      "Je pourrai pas venir, désolé.",
+      "Je ne pourrai malheureusement pas être présent.",
+      "Impossible de me pointer, j'ai un truc."
+     ],
+     "answer": 1,
+     "explain": "Un correo formal conserva ne y léxico neutro."
+    },
+    {
+     "id": "mp-fr-c1-02-1-12",
+     "type": "choice",
+     "prompt": "« Il s'est tiré » signifie :",
+     "options": [
+      "Il s'est étiré.",
+      "Il s'est blessé avec une arme.",
+      "Il est parti."
+     ],
+     "answer": 2,
+     "explain": "Se tirer = irse (fam.)."
+    },
+    {
+     "id": "mp-fr-c1-02-1-13",
+     "type": "choice",
+     "prompt": "Laquelle contient une dislocation typique de l'oral ?",
+     "options": [
+      "Où se trouve votre frère ?",
+      "Où est ton frère ?",
+      "Ton frère, il est où ?"
+     ],
+     "answer": 2,
+     "explain": "Repetir el sujeto con un pronombre es rasgo oral."
+    },
+    {
+     "id": "mp-fr-c1-02-1-14",
+     "type": "fix",
+     "prompt": "Courant écrit : On sommes très contents de votre visite.",
+     "answers": [
+      "On est très contents de votre visite.",
+      "Nous sommes très contents de votre visite."
+     ],
+     "explain": "On lleva verbo en singular."
+    },
+    {
+     "id": "mp-fr-c1-02-1-15",
+     "type": "fix",
+     "prompt": "Courant écrit : Nous on a pas reçu le colis.",
+     "answers": [
+      "Nous n'avons pas reçu le colis.",
+      "On n'a pas reçu le colis."
+     ],
+     "explain": "En courant escrito se evita la dislocación y se conserva ne."
+    },
+    {
+     "id": "mp-fr-c1-02-1-16",
+     "type": "fix",
+     "prompt": "Courant écrit : Y a plus de pain.",
+     "answers": [
+      "Il n'y a plus de pain."
+     ],
+     "explain": "Se recuperan il y ne."
+    },
+    {
+     "id": "mp-fr-c1-02-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "veut",
+      "qu'il",
+      "sais",
+      "pas",
+      "ne",
+      "ce",
+      "je"
+     ],
+     "answers": [
+      "Je ne sais pas ce qu'il veut."
+     ],
+     "explain": "En courant se usa ce que en la pregunta indirecta."
+    },
+    {
+     "id": "mp-fr-c1-02-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "jamais",
+      "nous",
+      "n'avons",
+      "cette",
+      "histoire",
+      "entendu",
+      "de",
+      "parler"
+     ],
+     "answers": [
+      "Nous n'avons jamais entendu parler de cette histoire."
+     ],
+     "explain": "Ne… jamais rodea al auxiliar."
+    },
+    {
+     "id": "mp-fr-c1-02-1-19",
+     "type": "translate",
+     "prompt": "(familiar) No entiendo nada.",
+     "answers": [
+      "J'comprends rien.",
+      "Je comprends rien.",
+      "J'comprends que dalle.",
+      "Je comprends que dalle.",
+      "Je pige rien.",
+      "Je pige que dalle.",
+      "J'pige rien."
+     ],
+     "explain": "En familiar se omite ne."
+    },
+    {
+     "id": "mp-fr-c1-02-1-20",
+     "type": "translate",
+     "prompt": "(courant) No tengo ganas de trabajar.",
+     "answers": [
+      "Je n'ai pas envie de travailler."
+     ],
+     "explain": "En courant se conserva ne."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-02-2",
+   "level": "C1",
+   "group": "Unidad 2 · Registres",
+   "title": "Preguntar en tres registros",
+   "intro": "La misma pregunta puede hacerse con entonación (familiar), con est-ce que (courant) o con inversión (soutenu).",
+   "watch": [
+    {
+     "wrong": "Où est-ce que vas-tu ?",
+     "right": "Où est-ce que tu vas ? / Où vas-tu ?",
+     "why": "No se combinan est-ce que e inversión."
+    },
+    {
+     "wrong": "Parle-il anglais ?",
+     "right": "Parle-t-il anglais ?",
+     "why": "Entre vocal e il/elle se añade -t-."
+    },
+    {
+     "wrong": "Vient Marie ?",
+     "right": "Marie vient-elle ?",
+     "why": "Con sujeto nominal se usa inversión compleja."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-02-2-1",
+     "type": "gap",
+     "prompt": "Quand arrivera-___-elle ?",
+     "answers": [
+      "t"
+     ],
+     "explain": "La -t- evita el choque de vocales."
+    },
+    {
+     "id": "mp-fr-c1-02-2-2",
+     "type": "gap",
+     "prompt": "Vos parents sont-___ rentrés de voyage ?",
+     "answers": [
+      "ils"
+     ],
+     "explain": "Inversión compleja: sujeto nominal + pronombre."
+    },
+    {
+     "id": "mp-fr-c1-02-2-3",
+     "type": "gap",
+     "prompt": "Madame Caron a-t-___ reçu notre invitation ?",
+     "answers": [
+      "elle"
+     ],
+     "explain": "El pronombre retoma a Madame Caron."
+    },
+    {
+     "id": "mp-fr-c1-02-2-4",
+     "type": "gap",
+     "prompt": "Familier : « Tu pars où ? » Courant : « Où ___ tu pars ? »",
+     "answers": [
+      "est-ce que"
+     ],
+     "explain": "Courant: palabra interrogativa + est-ce que."
+    },
+    {
+     "id": "mp-fr-c1-02-2-5",
+     "type": "gap",
+     "prompt": "___-vous m'indiquer la sortie, s'il vous plaît ? (pouvoir, condicional, muy cortés)",
+     "answers": [
+      "Pourriez"
+     ],
+     "explain": "El condicional suaviza la petición."
+    },
+    {
+     "id": "mp-fr-c1-02-2-6",
+     "type": "gap",
+     "prompt": "Qu'est-ce ___ vous a retenu si longtemps ?",
+     "answers": [
+      "qui"
+     ],
+     "explain": "Qu'est-ce qui pregunta por el sujeto cosa."
+    },
+    {
+     "id": "mp-fr-c1-02-2-7",
+     "type": "gap",
+     "prompt": "Qu'est-ce ___ tu fabriques dans le garage ?",
+     "answers": [
+      "que"
+     ],
+     "explain": "Qu'est-ce que pregunta por el objeto."
+    },
+    {
+     "id": "mp-fr-c1-02-2-8",
+     "type": "gap",
+     "prompt": "En quoi ___-je vous être utile ? (pouvoir, forma soutenue en -s)",
+     "answers": [
+      "puis"
+     ],
+     "explain": "Con inversión se usa puis-je."
+    },
+    {
+     "id": "mp-fr-c1-02-2-9",
+     "type": "gap",
+     "prompt": "Familier : « Tu as combien d'enfants ? » Soutenu : « Combien d'enfants ___-vous ? » (avoir)",
+     "answers": [
+      "avez"
+     ],
+     "explain": "Inversión sujeto-verbo."
+    },
+    {
+     "id": "mp-fr-c1-02-2-10",
+     "type": "choice",
+     "prompt": "La version soutenue de « Il habite où ? » est :",
+     "options": [
+      "Où habite-t-il ?",
+      "Où est-ce qu'il habite ?",
+      "Il habite à quel endroit, lui ?"
+     ],
+     "answer": 0,
+     "explain": "Soutenu: inversión."
+    },
+    {
+     "id": "mp-fr-c1-02-2-11",
+     "type": "choice",
+     "prompt": "La version courante de « Pourquoi tu ris ? » est :",
+     "options": [
+      "Pourquoi ris-tu donc ?",
+      "Tu ris pour quoi, toi ?",
+      "Pourquoi est-ce que tu ris ?"
+     ],
+     "answer": 2,
+     "explain": "Courant: est-ce que."
+    },
+    {
+     "id": "mp-fr-c1-02-2-12",
+     "type": "choice",
+     "prompt": "Quelle question est familière ?",
+     "options": [
+      "Qui êtes-vous ?",
+      "Qui est-ce que vous êtes ?",
+      "Vous êtes qui ?"
+     ],
+     "answer": 2,
+     "explain": "El interrogativo después del verbo sin inversión es familiar."
+    },
+    {
+     "id": "mp-fr-c1-02-2-13",
+     "type": "choice",
+     "prompt": "Quelle question est correcte ?",
+     "options": [
+      "Peut le directeur nous recevoir ?",
+      "Le directeur nous peut-il recevoir ?",
+      "Le directeur peut-il nous recevoir ?",
+      "Est-ce que le directeur peut-il nous recevoir ?"
+     ],
+     "answer": 2,
+     "explain": "Inversión compleja: sujeto + verbo-pronombre."
+    },
+    {
+     "id": "mp-fr-c1-02-2-14",
+     "type": "fix",
+     "prompt": "Pourquoi est-ce que partez-vous déjà ?",
+     "answers": [
+      "Pourquoi est-ce que vous partez déjà ?",
+      "Pourquoi partez-vous déjà ?"
+     ],
+     "explain": "O est-ce que o inversión, no ambos."
+    },
+    {
+     "id": "mp-fr-c1-02-2-15",
+     "type": "fix",
+     "prompt": "Chante-elle toujours dans cette chorale ?",
+     "answers": [
+      "Chante-t-elle toujours dans cette chorale ?"
+     ],
+     "explain": "Falta la -t- eufónica."
+    },
+    {
+     "id": "mp-fr-c1-02-2-16",
+     "type": "fix",
+     "prompt": "Viennent vos amis ce soir ?",
+     "answers": [
+      "Vos amis viennent-ils ce soir ?"
+     ],
+     "explain": "Un sujeto nominal requiere inversión compleja."
+    },
+    {
+     "id": "mp-fr-c1-02-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "paraît-elle",
+      "cette",
+      "proposition",
+      "vous",
+      "raisonnable"
+     ],
+     "answers": [
+      "Cette proposition vous paraît-elle raisonnable ?"
+     ],
+     "explain": "Sujeto nominal y después verbo-pronombre."
+    },
+    {
+     "id": "mp-fr-c1-02-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "que",
+      "trouvé",
+      "comment",
+      "notre",
+      "adresse",
+      "as",
+      "tu",
+      "est-ce"
+     ],
+     "answers": [
+      "Comment est-ce que tu as trouvé notre adresse ?"
+     ],
+     "explain": "Palabra interrogativa + est-ce que + sujeto + verbo."
+    },
+    {
+     "id": "mp-fr-c1-02-2-19",
+     "type": "translate",
+     "prompt": "(formal) ¿Desea usted un café?",
+     "answers": [
+      "Désirez-vous un café ?",
+      "Souhaitez-vous un café ?",
+      "Voulez-vous un café ?",
+      "Voudriez-vous un café ?",
+      "Souhaiteriez-vous un café ?",
+      "Désireriez-vous un café ?",
+      "Prendrez-vous un café ?",
+      "Prendriez-vous un café ?"
+     ],
+     "explain": "Formal: inversión con vous."
+    },
+    {
+     "id": "mp-fr-c1-02-2-20",
+     "type": "translate",
+     "prompt": "(courant) ¿Cuándo vuelves? (con est-ce que)",
+     "answers": [
+      "Quand est-ce que tu reviens ?",
+      "Quand est-ce que tu rentres ?",
+      "Quand est-ce que vous revenez ?",
+      "Quand est-ce que vous rentrez ?"
+     ],
+     "explain": "Quand est-ce que + orden normal."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-02-3",
+   "level": "C1",
+   "group": "Unidad 2 · Registres",
+   "title": "El registro soutenu",
+   "intro": "En cartas y discursos aparecen el ne sin pas, el ne explétif (que no niega), veuillez y fórmulas de cortesía.",
+   "watch": [
+    {
+     "wrong": "Veuillez à agréer mes salutations.",
+     "right": "Veuillez agréer mes salutations.",
+     "why": "Veuillez va directamente con infinitivo."
+    },
+    {
+     "wrong": "Pouvez-vous veuillez patienter ?",
+     "right": "Veuillez patienter.",
+     "why": "Veuillez ya es la petición; no se combina con pouvoir."
+    },
+    {
+     "wrong": "Avant qu'il ne parte pas, saluez-le.",
+     "right": "Avant qu'il ne parte, saluez-le.",
+     "why": "El ne explétif no se combina con pas."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-02-3-1",
+     "type": "gap",
+     "prompt": "___ trouver ci-joint les documents demandés. (vouloir, imperativo formal)",
+     "answers": [
+      "Veuillez"
+     ],
+     "explain": "Veuillez + infinitivo pide algo con cortesía."
+    },
+    {
+     "id": "mp-fr-c1-02-3-2",
+     "type": "gap",
+     "prompt": "Je vous prie d'___, Madame, l'expression de mes salutations distinguées.",
+     "answers": [
+      "agréer"
+     ],
+     "explain": "Fórmula fija de despedida."
+    },
+    {
+     "id": "mp-fr-c1-02-3-3",
+     "type": "gap",
+     "prompt": "Nous ne ___ accepter de telles conditions. (pouvoir, presente, nous)",
+     "answers": [
+      "pouvons"
+     ],
+     "explain": "En registro cuidado pouvoir se niega solo con ne."
+    },
+    {
+     "id": "mp-fr-c1-02-3-4",
+     "type": "gap",
+     "prompt": "Il ne cesse ___ répéter les mêmes reproches.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Cesser de + infinitivo, sin pas."
+    },
+    {
+     "id": "mp-fr-c1-02-3-5",
+     "type": "gap",
+     "prompt": "Je crains qu'il ___ soit déjà trop tard. (partícula que no niega)",
+     "answers": [
+      "ne"
+     ],
+     "explain": "Ne explétif tras un verbo de temor."
+    },
+    {
+     "id": "mp-fr-c1-02-3-6",
+     "type": "gap",
+     "prompt": "La situation est plus grave que je ___ le pensais. (partícula que no niega)",
+     "answers": [
+      "ne"
+     ],
+     "explain": "Ne explétif en comparaciones."
+    },
+    {
+     "id": "mp-fr-c1-02-3-7",
+     "type": "gap",
+     "prompt": "Je ne ___ vous dire combien votre geste m'a touché. (savoir, condicional = no podría)",
+     "answers": [
+      "saurais"
+     ],
+     "explain": "Je ne saurais = no podría."
+    },
+    {
+     "id": "mp-fr-c1-02-3-8",
+     "type": "gap",
+     "prompt": "Nous avons l'honneur de vous ___ part de notre décision.",
+     "answers": [
+      "faire"
+     ],
+     "explain": "Faire part de = comunicar."
+    },
+    {
+     "id": "mp-fr-c1-02-3-9",
+     "type": "gap",
+     "prompt": "Dans l'attente de votre réponse, je vous prie de croire ___ ma haute considération.",
+     "answers": [
+      "à"
+     ],
+     "explain": "Je vous prie de croire à… es una fórmula de cierre."
+    },
+    {
+     "id": "mp-fr-c1-02-3-10",
+     "type": "choice",
+     "prompt": "Quelle formule termine une lettre officielle ?",
+     "options": [
+      "Bisous et à bientôt.",
+      "Allez, à plus !",
+      "Veuillez agréer mes salutations distinguées."
+     ],
+     "answer": 2,
+     "explain": "Fórmula formal de despedida."
+    },
+    {
+     "id": "mp-fr-c1-02-3-11",
+     "type": "choice",
+     "prompt": "« Je n'ose vous déranger » signifie :",
+     "options": [
+      "Je n'ose pas vous déranger.",
+      "Je n'ai plus à vous déranger.",
+      "J'ose vous déranger."
+     ],
+     "answer": 0,
+     "explain": "Ne solo basta para negar con oser."
+    },
+    {
+     "id": "mp-fr-c1-02-3-12",
+     "type": "choice",
+     "prompt": "Dans « Sortez avant qu'on ne ferme », le mot « ne » :",
+     "options": [
+      "signifie « jamais »",
+      "n'a pas de valeur négative",
+      "nie le verbe fermer"
+     ],
+     "answer": 1,
+     "explain": "Es un ne explétif."
+    },
+    {
+     "id": "mp-fr-c1-02-3-13",
+     "type": "choice",
+     "prompt": "L'équivalent soutenu de « demander » dans une requête officielle est :",
+     "options": [
+      "solliciter",
+      "réclamer un truc",
+      "taper"
+     ],
+     "answer": 0,
+     "explain": "Solliciter es el verbo cuidado."
+    },
+    {
+     "id": "mp-fr-c1-02-3-14",
+     "type": "fix",
+     "prompt": "Veuillez de patienter dans le hall.",
+     "answers": [
+      "Veuillez patienter dans le hall."
+     ],
+     "explain": "Veuillez no lleva preposición."
+    },
+    {
+     "id": "mp-fr-c1-02-3-15",
+     "type": "fix",
+     "prompt": "Puis-je vous demander de bien vouloir m'excusez ?",
+     "answers": [
+      "Puis-je vous demander de bien vouloir m'excuser ?"
+     ],
+     "explain": "Tras vouloir va infinitivo."
+    },
+    {
+     "id": "mp-fr-c1-02-3-16",
+     "type": "fix",
+     "prompt": "Je vous prie bien vouloir confirmer votre présence.",
+     "answers": [
+      "Je vous prie de bien vouloir confirmer votre présence."
+     ],
+     "explain": "Prier quelqu'un de + infinitivo."
+    },
+    {
+     "id": "mp-fr-c1-02-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "répondre",
+      "vouloir",
+      "reconnaissant",
+      "de",
+      "je",
+      "bien",
+      "serais",
+      "vous",
+      "me"
+     ],
+     "answers": [
+      "Je vous serais reconnaissant de bien vouloir me répondre."
+     ],
+     "explain": "Je vous serais reconnaissant de… pide con cortesía."
+    },
+    {
+     "id": "mp-fr-c1-02-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "nous",
+      "trop",
+      "prudence",
+      "recommander",
+      "la",
+      "ne",
+      "vous",
+      "saurions"
+     ],
+     "answers": [
+      "Nous ne saurions trop vous recommander la prudence."
+     ],
+     "explain": "Ne saurions trop = no podemos sino insistir."
+    },
+    {
+     "id": "mp-fr-c1-02-3-19",
+     "type": "translate",
+     "prompt": "(formal) Tenga a bien firmar este documento.",
+     "answers": [
+      "Veuillez signer ce document.",
+      "Veuillez bien signer ce document.",
+      "Veuillez signer le présent document.",
+      "Je vous prie de bien vouloir signer ce document.",
+      "Je vous prie de signer ce document.",
+      "Merci de bien vouloir signer ce document."
+     ],
+     "explain": "Veuillez + infinitivo."
+    },
+    {
+     "id": "mp-fr-c1-02-3-20",
+     "type": "translate",
+     "prompt": "(formal) Le ruego que disculpe este retraso.",
+     "answers": [
+      "Je vous prie d'excuser ce retard.",
+      "Je vous prie de bien vouloir excuser ce retard.",
+      "Veuillez excuser ce retard.",
+      "Veuillez m'excuser pour ce retard.",
+      "Je vous prie de m'excuser pour ce retard.",
+      "Je vous prie de bien vouloir m'excuser pour ce retard."
+     ],
+     "explain": "Je vous prie de + infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-03-1",
+   "level": "C1",
+   "group": "Unidad 3 · Convaincre",
+   "title": "Conceder y refutar",
+   "intro": "Primero reconoces lo válido del otro argumento y luego lo superas. Quel que, quoi que y si… que piden subjuntivo.",
+   "watch": [
+    {
+     "wrong": "Quelque soit ton avis, je pars.",
+     "right": "Quel que soit ton avis, je pars.",
+     "why": "Antes del verbo être se escribe en dos palabras: quel que."
+    },
+    {
+     "wrong": "Quoique tu fasses, je te soutiens.",
+     "right": "Quoi que tu fasses, je te soutiens.",
+     "why": "«Hagas lo que hagas» es quoi que; quoique significa «aunque»."
+    },
+    {
+     "wrong": "Malgré que le prix est élevé, il achète.",
+     "right": "Bien que le prix soit élevé, il achète.",
+     "why": "Bien que + subjuntivo es la forma cuidada."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-03-1-1",
+     "type": "gap",
+     "prompt": "Quelles que ___ (être) vos raisons, ce retard reste gênant.",
+     "answers": [
+      "soient"
+     ],
+     "explain": "Quel que concuerda y va con subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-03-1-2",
+     "type": "gap",
+     "prompt": "___ que soit le temps, la fête aura lieu dehors.",
+     "answers": [
+      "Quel"
+     ],
+     "explain": "Concuerda con le temps (masculino singular)."
+    },
+    {
+     "id": "mp-fr-c1-03-1-3",
+     "type": "gap",
+     "prompt": "Quoi que vous ___ (dire), je maintiens ma position.",
+     "answers": [
+      "disiez"
+     ],
+     "explain": "Quoi que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-03-1-4",
+     "type": "gap",
+     "prompt": "Où que tu ___ (aller), envoie-nous des nouvelles.",
+     "answers": [
+      "ailles"
+     ],
+     "explain": "Où que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-03-1-5",
+     "type": "gap",
+     "prompt": "Si habile ___ cet avocat soit, il ne pourra pas nier les faits.",
+     "answers": [
+      "que"
+     ],
+     "explain": "Si + adjetivo + que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-03-1-6",
+     "type": "gap",
+     "prompt": "Certes, la méthode est lente ; ___, elle est très sûre. (= sin embargo)",
+     "answers": [
+      "néanmoins",
+      "cependant",
+      "pourtant",
+      "toutefois"
+     ],
+     "explain": "Certes concede y el conector siguiente refuta."
+    },
+    {
+     "id": "mp-fr-c1-03-1-7",
+     "type": "gap",
+     "prompt": "Vous avez ___ protester, le règlement ne changera pas. (= por más que proteste)",
+     "answers": [
+      "beau"
+     ],
+     "explain": "Avoir beau + infinitivo."
+    },
+    {
+     "id": "mp-fr-c1-03-1-8",
+     "type": "gap",
+     "prompt": "Il est vrai que le vélo est lent ; il n'en ___ pas moins pratique. (demeurer, presente)",
+     "answers": [
+      "demeure"
+     ],
+     "explain": "Il n'en demeure pas moins = no deja de ser."
+    },
+    {
+     "id": "mp-fr-c1-03-1-9",
+     "type": "gap",
+     "prompt": "Bien que ce quartier ___ (paraître) calme, les loyers y flambent.",
+     "answers": [
+      "paraisse"
+     ],
+     "explain": "Bien que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-03-1-10",
+     "type": "choice",
+     "prompt": "___ riche qu'il soit, il vit très simplement.",
+     "options": [
+      "Comme",
+      "Tant",
+      "Quel",
+      "Si"
+     ],
+     "answer": 3,
+     "explain": "Si + adjetivo + que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-03-1-11",
+     "type": "choice",
+     "prompt": "Quoique ___ fatiguée, elle a tenu à intervenir.",
+     "options": [
+      "très",
+      "ce que",
+      "que"
+     ],
+     "answer": 0,
+     "explain": "Quoique puede ir ante un adjetivo y significa «aunque»."
+    },
+    {
+     "id": "mp-fr-c1-03-1-12",
+     "type": "choice",
+     "prompt": "Qui que vous ___, merci de montrer votre billet.",
+     "options": [
+      "êtes",
+      "serez",
+      "soyez"
+     ],
+     "answer": 2,
+     "explain": "Qui que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-03-1-13",
+     "type": "choice",
+     "prompt": "Dans « J'ai beau chercher, je ne trouve rien », on exprime :",
+     "options": [
+      "une cause",
+      "un but",
+      "un effort sans résultat"
+     ],
+     "answer": 2,
+     "explain": "Avoir beau = por más que."
+    },
+    {
+     "id": "mp-fr-c1-03-1-14",
+     "type": "fix",
+     "prompt": "Quoi qu'il fait, son chef n'est jamais satisfait.",
+     "answers": [
+      "Quoi qu'il fasse, son chef n'est jamais satisfait."
+     ],
+     "explain": "Quoi que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-03-1-15",
+     "type": "fix",
+     "prompt": "Elle a beau à travailler, les dettes s'accumulent.",
+     "answers": [
+      "Elle a beau travailler, les dettes s'accumulent."
+     ],
+     "explain": "Avoir beau va directo con infinitivo."
+    },
+    {
+     "id": "mp-fr-c1-03-1-16",
+     "type": "fix",
+     "prompt": "Quel que soit les difficultés, nous tiendrons.",
+     "answers": [
+      "Quelles que soient les difficultés, nous tiendrons."
+     ],
+     "explain": "Quel que concuerda con les difficultés."
+    },
+    {
+     "id": "mp-fr-c1-03-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "côtés",
+      "nous",
+      "à",
+      "vos",
+      "arrive",
+      "resterons",
+      "qu'il",
+      "quoi"
+     ],
+     "answers": [
+      "Quoi qu'il arrive, nous resterons à vos côtés.",
+      "Nous resterons à vos côtés quoi qu'il arrive."
+     ],
+     "explain": "Quoi qu'il arrive = pase lo que pase."
+    },
+    {
+     "id": "mp-fr-c1-03-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ma",
+      "avez",
+      "non",
+      "beau",
+      "vous",
+      "réponse",
+      "insister",
+      "reste"
+     ],
+     "answers": [
+      "Vous avez beau insister, ma réponse reste non.",
+      "Ma réponse reste non, vous avez beau insister."
+     ],
+     "explain": "Avoir beau + infinitivo."
+    },
+    {
+     "id": "mp-fr-c1-03-1-19",
+     "type": "translate",
+     "prompt": "Por caro que sea, vale la pena.",
+     "answers": [
+      "Si cher qu'il soit, ça vaut la peine.",
+      "Aussi cher qu'il soit, ça vaut la peine.",
+      "Si cher que ce soit, ça vaut la peine.",
+      "Aussi cher que ce soit, ça vaut la peine.",
+      "Même si c'est cher, ça vaut la peine.",
+      "Si cher soit-il, cela en vaut la peine.",
+      "Si cher qu'il soit, cela vaut la peine."
+     ],
+     "explain": "Si… que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-03-1-20",
+     "type": "translate",
+     "prompt": "Hagas lo que hagas, avísame.",
+     "answers": [
+      "Quoi que tu fasses, préviens-moi.",
+      "Quoi que tu fasses, avertis-moi.",
+      "Quoi que vous fassiez, prévenez-moi.",
+      "Quoi que vous fassiez, avertissez-moi.",
+      "Quoi que tu fasses, dis-le-moi."
+     ],
+     "explain": "Quoi que + subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-03-2",
+   "level": "C1",
+   "group": "Unidad 3 · Convaincre",
+   "title": "Preguntas retóricas e inversión",
+   "intro": "Una pregunta retórica empuja al lector a la conclusión. Tras aussi, sans doute, peut-être o encore al inicio se suele invertir sujeto y verbo.",
+   "watch": [
+    {
+     "wrong": "Pourquoi se plaindre-t-on ?",
+     "right": "Pourquoi se plaindre ?",
+     "why": "Con infinitivo no hay sujeto."
+    },
+    {
+     "wrong": "À quoi bon de discuter ?",
+     "right": "À quoi bon discuter ?",
+     "why": "À quoi bon va sin preposición."
+    },
+    {
+     "wrong": "Aussi nous devons agir. (= por eso)",
+     "right": "Aussi devons-nous agir.",
+     "why": "Aussi consecutivo pide inversión."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-03-2-1",
+     "type": "gap",
+     "prompt": "À quoi ___ protester si personne n'écoute ?",
+     "answers": [
+      "bon"
+     ],
+     "explain": "À quoi bon = para qué."
+    },
+    {
+     "id": "mp-fr-c1-03-2-2",
+     "type": "gap",
+     "prompt": "N'est-___ pas évident que la ville a besoin d'arbres ?",
+     "answers": [
+      "il"
+     ],
+     "explain": "Pregunta negativa retórica."
+    },
+    {
+     "id": "mp-fr-c1-03-2-3",
+     "type": "gap",
+     "prompt": "Qui ___ (pouvoir, condicional) rester insensible à une telle détresse ?",
+     "answers": [
+      "pourrait"
+     ],
+     "explain": "Qui + condicional: nadie podría."
+    },
+    {
+     "id": "mp-fr-c1-03-2-4",
+     "type": "gap",
+     "prompt": "Comment ne pas ___ (voir, infinitivo) que la mesure a échoué ?",
+     "answers": [
+      "voir"
+     ],
+     "explain": "Comment ne pas + infinitivo afirma algo evidente."
+    },
+    {
+     "id": "mp-fr-c1-03-2-5",
+     "type": "gap",
+     "prompt": "Le budget est limité ; aussi faut-___ choisir.",
+     "answers": [
+      "il"
+     ],
+     "explain": "Aussi (= por eso) + inversión."
+    },
+    {
+     "id": "mp-fr-c1-03-2-6",
+     "type": "gap",
+     "prompt": "Peut-être serait-___ temps de revoir nos priorités.",
+     "answers": [
+      "il"
+     ],
+     "explain": "Peut-être al inicio con inversión."
+    },
+    {
+     "id": "mp-fr-c1-03-2-7",
+     "type": "gap",
+     "prompt": "Encore ___-on savoir de quoi l'on parle. (devoir, presente)",
+     "answers": [
+      "doit"
+     ],
+     "explain": "Encore doit-on = aún hay que."
+    },
+    {
+     "id": "mp-fr-c1-03-2-8",
+     "type": "gap",
+     "prompt": "Pourquoi ___ (attendre, infinitivo) une catastrophe pour réagir ?",
+     "answers": [
+      "attendre"
+     ],
+     "explain": "Pourquoi + infinitivo."
+    },
+    {
+     "id": "mp-fr-c1-03-2-9",
+     "type": "gap",
+     "prompt": "N'avons-___ pas tous un jour regretté notre silence ? (nosotros)",
+     "answers": [
+      "nous"
+     ],
+     "explain": "Inversión con nous."
+    },
+    {
+     "id": "mp-fr-c1-03-2-10",
+     "type": "choice",
+     "prompt": "« Qui n'a jamais menti ? » signifie :",
+     "options": [
+      "Personne n'a jamais menti.",
+      "Je cherche la personne qui n'a pas menti.",
+      "Tout le monde a déjà menti."
+     ],
+     "answer": 2,
+     "explain": "La pregunta retórica afirma lo contrario."
+    },
+    {
+     "id": "mp-fr-c1-03-2-11",
+     "type": "choice",
+     "prompt": "« À quoi bon ? » exprime :",
+     "options": [
+      "le sentiment que c'est inutile",
+      "une demande de précision sur le goût",
+      "un grand enthousiasme"
+     ],
+     "answer": 0,
+     "explain": "Cuestiona la utilidad."
+    },
+    {
+     "id": "mp-fr-c1-03-2-12",
+     "type": "choice",
+     "prompt": "Quelle phrase contient une inversion après un adverbe ?",
+     "options": [
+      "Avez-vous raison ?",
+      "Vous avez sans doute raison.",
+      "Sans doute avez-vous raison."
+     ],
+     "answer": 2,
+     "explain": "El adverbio inicial provoca la inversión."
+    },
+    {
+     "id": "mp-fr-c1-03-2-13",
+     "type": "choice",
+     "prompt": "« Encore faut-il le prouver » sert à :",
+     "options": [
+      "confirmer sans condition",
+      "annoncer un exemple",
+      "émettre une réserve"
+     ],
+     "answer": 2,
+     "explain": "Encore faut-il añade una condición."
+    },
+    {
+     "id": "mp-fr-c1-03-2-14",
+     "type": "fix",
+     "prompt": "À quoi bon de se fâcher pour si peu ?",
+     "answers": [
+      "À quoi bon se fâcher pour si peu ?"
+     ],
+     "explain": "À quoi bon + infinitivo sin de."
+    },
+    {
+     "id": "mp-fr-c1-03-2-15",
+     "type": "fix",
+     "prompt": "Ne est-il pas urgent de réagir ?",
+     "answers": [
+      "N'est-il pas urgent de réagir ?"
+     ],
+     "explain": "Ne se elide ante vocal."
+    },
+    {
+     "id": "mp-fr-c1-03-2-16",
+     "type": "fix",
+     "prompt": "Peut-être faudrait-elle une autre solution.",
+     "answers": [
+      "Peut-être faudrait-il une autre solution."
+     ],
+     "explain": "Falloir es impersonal: solo admite il."
+    },
+    {
+     "id": "mp-fr-c1-03-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "oserait",
+      "qui",
+      "va",
+      "prétendre",
+      "tout",
+      "bien",
+      "que"
+     ],
+     "answers": [
+      "Qui oserait prétendre que tout va bien ?"
+     ],
+     "explain": "Qui + condicional = nadie se atrevería."
+    },
+    {
+     "id": "mp-fr-c1-03-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "comment",
+      "fermer",
+      "les",
+      "sur",
+      "faits",
+      "pourrions-nous",
+      "yeux",
+      "ces"
+     ],
+     "answers": [
+      "Comment pourrions-nous fermer les yeux sur ces faits ?"
+     ],
+     "explain": "Comment + inversión en tono retórico."
+    },
+    {
+     "id": "mp-fr-c1-03-2-19",
+     "type": "translate",
+     "prompt": "¿Para qué mentir?",
+     "answers": [
+      "À quoi bon mentir ?",
+      "Pourquoi mentir ?",
+      "À quoi ça sert de mentir ?",
+      "À quoi sert de mentir ?"
+     ],
+     "explain": "À quoi bon + infinitivo."
+    },
+    {
+     "id": "mp-fr-c1-03-2-20",
+     "type": "translate",
+     "prompt": "¿No es hora de actuar?",
+     "answers": [
+      "N'est-il pas temps d'agir ?",
+      "N'est-il pas l'heure d'agir ?",
+      "N'est-ce pas le moment d'agir ?",
+      "Est-ce qu'il n'est pas temps d'agir ?",
+      "Il n'est pas temps d'agir ?"
+     ],
+     "explain": "N'est-il pas temps de… es un llamado."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-03-3",
+   "level": "C1",
+   "group": "Unidad 3 · Convaincre",
+   "title": "Refutar causas y dar ejemplos",
+   "intro": "Se rechaza una explicación (ce n'est pas que…, non parce que…) y se propone otra, apoyada con ejemplos y vocabulario de argumentación.",
+   "watch": [
+    {
+     "wrong": "Ce n'est pas que je ne veux pas.",
+     "right": "Ce n'est pas que je ne veuille pas.",
+     "why": "Ce n'est pas que pide subjuntivo."
+    },
+    {
+     "wrong": "Cet exemple appuie à ma thèse.",
+     "right": "Cet exemple appuie ma thèse.",
+     "why": "Appuyer lleva objeto directo."
+    },
+    {
+     "wrong": "Il m'a convaincu à venir.",
+     "right": "Il m'a convaincu de venir.",
+     "why": "Convaincre quelqu'un de + infinitivo."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-03-3-1",
+     "type": "gap",
+     "prompt": "Ce n'est pas qu'elle ___ (être) paresseuse, c'est qu'elle est débordée.",
+     "answers": [
+      "soit"
+     ],
+     "explain": "Ce n'est pas que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-03-3-2",
+     "type": "gap",
+     "prompt": "Il a échoué, non par manque de talent, ___ faute de temps.",
+     "answers": [
+      "mais"
+     ],
+     "explain": "Non… mais corrige la causa."
+    },
+    {
+     "id": "mp-fr-c1-03-3-3",
+     "type": "gap",
+     "prompt": "___ titre d'exemple, citons les jardins partagés.",
+     "answers": [
+      "À"
+     ],
+     "explain": "À titre d'exemple = a modo de ejemplo."
+    },
+    {
+     "id": "mp-fr-c1-03-3-4",
+     "type": "gap",
+     "prompt": "Prenons le ___ d'une petite commune de montagne.",
+     "answers": [
+      "cas",
+      "exemple"
+     ],
+     "explain": "Prenons le cas de = tomemos el caso de."
+    },
+    {
+     "id": "mp-fr-c1-03-3-5",
+     "type": "gap",
+     "prompt": "La décision est d'autant plus surprenante ___ personne ne l'avait demandée.",
+     "answers": [
+      "que"
+     ],
+     "explain": "D'autant plus… que = tanto más… porque."
+    },
+    {
+     "id": "mp-fr-c1-03-3-6",
+     "type": "gap",
+     "prompt": "On m'___ sans doute que cela coûte trop cher. (objecter, futur)",
+     "answers": [
+      "objectera"
+     ],
+     "explain": "On m'objectera que anticipa la crítica."
+    },
+    {
+     "id": "mp-fr-c1-03-3-7",
+     "type": "gap",
+     "prompt": "Vous affirmez que les jeunes ne lisent plus. Or, il n'en est ___.",
+     "answers": [
+      "rien"
+     ],
+     "explain": "Il n'en est rien = no es así."
+    },
+    {
+     "id": "mp-fr-c1-03-3-8",
+     "type": "gap",
+     "prompt": "À supposer que ce chiffre ___ (être) exact, que prouve-t-il ?",
+     "answers": [
+      "soit"
+     ],
+     "explain": "À supposer que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-03-3-9",
+     "type": "gap",
+     "prompt": "Ces résultats viennent ___ l'appui de notre thèse.",
+     "answers": [
+      "à"
+     ],
+     "explain": "Venir à l'appui de = respaldar."
+    },
+    {
+     "id": "mp-fr-c1-03-3-10",
+     "type": "choice",
+     "prompt": "Un cas qui contredit une règle générale est un :",
+     "options": [
+      "contre-exemple",
+      "préambule",
+      "plaidoyer"
+     ],
+     "answer": 0,
+     "explain": "Contre-exemple = contraejemplo."
+    },
+    {
+     "id": "mp-fr-c1-03-3-11",
+     "type": "choice",
+     "prompt": "« Réfuter un argument », c'est :",
+     "options": [
+      "le répéter avec force",
+      "démontrer qu'il est faux",
+      "le remettre à plus tard"
+     ],
+     "answer": 1,
+     "explain": "Réfuter = refutar."
+    },
+    {
+     "id": "mp-fr-c1-03-3-12",
+     "type": "choice",
+     "prompt": "Un plaidoyer est :",
+     "options": [
+      "un résumé neutre",
+      "une plainte contre un voisin",
+      "un discours qui défend une cause"
+     ],
+     "answer": 2,
+     "explain": "Plaidoyer = alegato a favor."
+    },
+    {
+     "id": "mp-fr-c1-03-3-13",
+     "type": "choice",
+     "prompt": "Il refuse, non qu'il ___ peur, mais par principe.",
+     "options": [
+      "ait",
+      "a",
+      "aura"
+     ],
+     "answer": 0,
+     "explain": "Non que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-03-3-14",
+     "type": "fix",
+     "prompt": "Ce n'est pas que le film est mauvais, c'est qu'il est trop long.",
+     "answers": [
+      "Ce n'est pas que le film soit mauvais, c'est qu'il est trop long."
+     ],
+     "explain": "Ce n'est pas que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-03-3-15",
+     "type": "fix",
+     "prompt": "Elle m'a dissuadé à vendre ma maison.",
+     "answers": [
+      "Elle m'a dissuadé de vendre ma maison.",
+      "Elle m'a dissuadée de vendre ma maison."
+     ],
+     "explain": "Dissuader de + infinitivo."
+    },
+    {
+     "id": "mp-fr-c1-03-3-16",
+     "type": "fix",
+     "prompt": "Ses arguments ne tiennent pas de la route.",
+     "answers": [
+      "Ses arguments ne tiennent pas la route."
+     ],
+     "explain": "Tenir la route = sostenerse."
+    },
+    {
+     "id": "mp-fr-c1-03-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "une",
+      "ne",
+      "d'un",
+      "règle",
+      "cas",
+      "tirer",
+      "seul",
+      "on",
+      "saurait"
+     ],
+     "answers": [
+      "On ne saurait tirer une règle d'un seul cas."
+     ],
+     "explain": "Un caso aislado no basta."
+    },
+    {
+     "id": "mp-fr-c1-03-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "par",
+      "propos",
+      "exemple",
+      "d'illustrer",
+      "mon",
+      "permettez-moi",
+      "un"
+     ],
+     "answers": [
+      "Permettez-moi d'illustrer mon propos par un exemple."
+     ],
+     "explain": "Illustrer son propos = ejemplificar lo dicho."
+    },
+    {
+     "id": "mp-fr-c1-03-3-19",
+     "type": "translate",
+     "prompt": "Tomemos un ejemplo concreto.",
+     "answers": [
+      "Prenons un exemple concret.",
+      "Prenons un cas concret."
+     ],
+     "explain": "Imperativo en nous."
+    },
+    {
+     "id": "mp-fr-c1-03-3-20",
+     "type": "translate",
+     "prompt": "No es que no me guste, es que no tengo tiempo.",
+     "answers": [
+      "Ce n'est pas que ça ne me plaise pas, c'est que je n'ai pas le temps.",
+      "Ce n'est pas que cela ne me plaise pas, c'est que je n'ai pas le temps.",
+      "Ce n'est pas que je n'aime pas ça, c'est que je n'ai pas le temps.",
+      "Ce n'est pas que je n'aime pas cela, c'est que je n'ai pas le temps."
+     ],
+     "explain": "Ce n'est pas que + subjuntivo, c'est que + indicativo."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-04-1",
+   "level": "C1",
+   "group": "Unidad 4 · Science et éthique",
+   "title": "Construcciones impersonales",
+   "intro": "El sujeto il no se refiere a nadie. Se usan mucho en textos científicos y argumentativos.",
+   "watch": [
+    {
+     "wrong": "Ce livre s'agit de la génétique.",
+     "right": "Il s'agit de génétique dans ce livre.",
+     "why": "Il s'agit solo admite el sujeto impersonal il."
+    },
+    {
+     "wrong": "Il faut que on vérifie.",
+     "right": "Il faut qu'on vérifie.",
+     "why": "Que se elide ante on."
+    },
+    {
+     "wrong": "Il est important à relire.",
+     "right": "Il est important de relire.",
+     "why": "Il est + adjetivo + de + infinitivo."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-04-1-1",
+     "type": "gap",
+     "prompt": "Il s'___ moins d'interdire que d'encadrer.",
+     "answers": [
+      "agit"
+     ],
+     "explain": "Il s'agit de = se trata de."
+    },
+    {
+     "id": "mp-fr-c1-04-1-2",
+     "type": "gap",
+     "prompt": "Il ___ de vérifier ces données avant toute publication. (convenir, condicional)",
+     "answers": [
+      "conviendrait"
+     ],
+     "explain": "Condicional para sugerir con prudencia."
+    },
+    {
+     "id": "mp-fr-c1-04-1-3",
+     "type": "gap",
+     "prompt": "Il est urgent que les autorités ___ (prendre) des mesures.",
+     "answers": [
+      "prennent"
+     ],
+     "explain": "Urgencia: subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-04-1-4",
+     "type": "gap",
+     "prompt": "Il est probable que les essais ___ (reprendre, futur simple) au printemps.",
+     "answers": [
+      "reprendront"
+     ],
+     "explain": "Probabilidad: indicativo."
+    },
+    {
+     "id": "mp-fr-c1-04-1-5",
+     "type": "gap",
+     "prompt": "Il est difficile ___ prévoir les effets à long terme.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Il est + adjetivo + de."
+    },
+    {
+     "id": "mp-fr-c1-04-1-6",
+     "type": "gap",
+     "prompt": "Les effets à long terme sont difficiles ___ prévoir.",
+     "answers": [
+      "à"
+     ],
+     "explain": "Con sujeto real, adjetivo + à."
+    },
+    {
+     "id": "mp-fr-c1-04-1-7",
+     "type": "gap",
+     "prompt": "Il ___ à craindre que ces fichiers ne soient revendus. (être, presente)",
+     "answers": [
+      "est"
+     ],
+     "explain": "Il est à craindre = es de temer."
+    },
+    {
+     "id": "mp-fr-c1-04-1-8",
+     "type": "gap",
+     "prompt": "Il ___ de soi que le patient peut refuser. (aller, presente)",
+     "answers": [
+      "va"
+     ],
+     "explain": "Il va de soi = ni que decir tiene."
+    },
+    {
+     "id": "mp-fr-c1-04-1-9",
+     "type": "gap",
+     "prompt": "Il ne ___ pas d'informer : encore faut-il être compris. (suffire, presente)",
+     "answers": [
+      "suffit"
+     ],
+     "explain": "Il ne suffit pas de = no basta."
+    },
+    {
+     "id": "mp-fr-c1-04-1-10",
+     "type": "choice",
+     "prompt": "Il importe que chacun ___ ses droits.",
+     "options": [
+      "connaisse",
+      "connaîtra",
+      "connaît"
+     ],
+     "answer": 0,
+     "explain": "Il importe que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-04-1-11",
+     "type": "choice",
+     "prompt": "« Il n'en reste pas moins que » signifie :",
+     "options": [
+      "il est donc faux que",
+      "cela n'empêche pas que",
+      "il ne reste plus rien"
+     ],
+     "answer": 1,
+     "explain": "Introduce una objeción que se mantiene."
+    },
+    {
+     "id": "mp-fr-c1-04-1-12",
+     "type": "choice",
+     "prompt": "___ que les résultats sont fragiles.",
+     "options": [
+      "Il s'agit",
+      "Il apparaît",
+      "Il convient"
+     ],
+     "answer": 1,
+     "explain": "Il apparaît que = resulta que."
+    },
+    {
+     "id": "mp-fr-c1-04-1-13",
+     "type": "choice",
+     "prompt": "Il se peut que l'échantillon ___ trop petit.",
+     "options": [
+      "est",
+      "sera",
+      "soit"
+     ],
+     "answer": 2,
+     "explain": "Posibilidad: subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-04-1-14",
+     "type": "fix",
+     "prompt": "Cette étude s'agit du sommeil des enfants.",
+     "answers": [
+      "Cette étude porte sur le sommeil des enfants.",
+      "Dans cette étude, il s'agit du sommeil des enfants.",
+      "Cette étude traite du sommeil des enfants."
+     ],
+     "explain": "Il s'agit no admite un sujeto nominal."
+    },
+    {
+     "id": "mp-fr-c1-04-1-15",
+     "type": "fix",
+     "prompt": "Il convient à rester vigilant.",
+     "answers": [
+      "Il convient de rester vigilant."
+     ],
+     "explain": "Il convient de + infinitivo."
+    },
+    {
+     "id": "mp-fr-c1-04-1-16",
+     "type": "fix",
+     "prompt": "Il est indispensable que le protocole est respecté.",
+     "answers": [
+      "Il est indispensable que le protocole soit respecté."
+     ],
+     "explain": "Necesidad: subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-04-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "contrôlera",
+      "il",
+      "à",
+      "savoir",
+      "qui",
+      "ces",
+      "reste",
+      "données"
+     ],
+     "answers": [
+      "Il reste à savoir qui contrôlera ces données."
+     ],
+     "explain": "Il reste à savoir = falta por saber."
+    },
+    {
+     "id": "mp-fr-c1-04-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "prudence",
+      "pas",
+      "n'est",
+      "à",
+      "de",
+      "il",
+      "la",
+      "renoncer",
+      "question"
+     ],
+     "answers": [
+      "Il n'est pas question de renoncer à la prudence."
+     ],
+     "explain": "Il n'est pas question de = ni hablar de."
+    },
+    {
+     "id": "mp-fr-c1-04-1-19",
+     "type": "translate",
+     "prompt": "Basta con leer el informe.",
+     "answers": [
+      "Il suffit de lire le rapport.",
+      "Il suffit de lire le compte rendu."
+     ],
+     "explain": "Il suffit de + infinitivo."
+    },
+    {
+     "id": "mp-fr-c1-04-1-20",
+     "type": "translate",
+     "prompt": "Es importante que los médicos expliquen los riesgos.",
+     "answers": [
+      "Il est important que les médecins expliquent les risques.",
+      "Il importe que les médecins expliquent les risques.",
+      "C'est important que les médecins expliquent les risques."
+     ],
+     "explain": "Importancia: subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-04-2",
+   "level": "C1",
+   "group": "Unidad 4 · Science et éthique",
+   "title": "Nominalización",
+   "intro": "Convertir un verbo o un adjetivo en sustantivo vuelve el texto más denso y formal. Aprende cada sustantivo con su género.",
+   "watch": [
+    {
+     "wrong": "La développement du vaccin.",
+     "right": "Le développement du vaccin.",
+     "why": "Los sustantivos en -ment son masculinos."
+    },
+    {
+     "wrong": "Le découverte du gène.",
+     "right": "La découverte du gène.",
+     "why": "Découverte es femenino."
+    },
+    {
+     "wrong": "La recherche a permis la augmentation des soins.",
+     "right": "La recherche a permis l'augmentation des soins.",
+     "why": "La se elide ante vocal."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-04-2-1",
+     "type": "gap",
+     "prompt": "On analyse les résultats. → L'___ des résultats.",
+     "answers": [
+      "analyse"
+     ],
+     "explain": "Analyse es femenino."
+    },
+    {
+     "id": "mp-fr-c1-04-2-2",
+     "type": "gap",
+     "prompt": "On supprime des postes. → La ___ de postes.",
+     "answers": [
+      "suppression"
+     ],
+     "explain": "Supprimer → la suppression."
+    },
+    {
+     "id": "mp-fr-c1-04-2-3",
+     "type": "gap",
+     "prompt": "Les prix augmentent. → L'___ des prix.",
+     "answers": [
+      "augmentation",
+      "hausse"
+     ],
+     "explain": "Augmenter → l'augmentation."
+    },
+    {
+     "id": "mp-fr-c1-04-2-4",
+     "type": "gap",
+     "prompt": "On traite les malades. → Le ___ des malades.",
+     "answers": [
+      "traitement"
+     ],
+     "explain": "Traiter → le traitement."
+    },
+    {
+     "id": "mp-fr-c1-04-2-5",
+     "type": "gap",
+     "prompt": "Les données sont confidentielles. → La ___ des données.",
+     "answers": [
+      "confidentialité"
+     ],
+     "explain": "Adjetivo → sustantivo en -ité (f.)."
+    },
+    {
+     "id": "mp-fr-c1-04-2-6",
+     "type": "gap",
+     "prompt": "La méthode est efficace. → L'___ de la méthode.",
+     "answers": [
+      "efficacité"
+     ],
+     "explain": "Efficace → l'efficacité."
+    },
+    {
+     "id": "mp-fr-c1-04-2-7",
+     "type": "gap",
+     "prompt": "Le médecin est responsable. → La ___ du médecin.",
+     "answers": [
+      "responsabilité"
+     ],
+     "explain": "Responsable → la responsabilité."
+    },
+    {
+     "id": "mp-fr-c1-04-2-8",
+     "type": "gap",
+     "prompt": "On interdit la vente d'organes. → L'___ de la vente d'organes.",
+     "answers": [
+      "interdiction"
+     ],
+     "explain": "Interdire → l'interdiction."
+    },
+    {
+     "id": "mp-fr-c1-04-2-9",
+     "type": "gap",
+     "prompt": "On protège les mineurs. → La ___ des mineurs.",
+     "answers": [
+      "protection"
+     ],
+     "explain": "Protéger → la protection."
+    },
+    {
+     "id": "mp-fr-c1-04-2-10",
+     "type": "choice",
+     "prompt": "Quel nom correspond à « croître » ?",
+     "options": [
+      "la croyance",
+      "la croisade",
+      "la croissance"
+     ],
+     "answer": 2,
+     "explain": "Croître → la croissance."
+    },
+    {
+     "id": "mp-fr-c1-04-2-11",
+     "type": "choice",
+     "prompt": "Quel nom est masculin ?",
+     "options": [
+      "la signature",
+      "la fermeture",
+      "la lecture",
+      "le stockage"
+     ],
+     "answer": 3,
+     "explain": "Los sustantivos en -age suelen ser masculinos."
+    },
+    {
+     "id": "mp-fr-c1-04-2-12",
+     "type": "choice",
+     "prompt": "« On a lancé le satellite » devient :",
+     "options": [
+      "Le lancement du satellite a eu lieu.",
+      "La lançage du satellite a eu lieu.",
+      "Le lance du satellite a eu lieu."
+     ],
+     "answer": 0,
+     "explain": "Lancer → le lancement."
+    },
+    {
+     "id": "mp-fr-c1-04-2-13",
+     "type": "choice",
+     "prompt": "Quel nom correspond à « choisir » ?",
+     "options": [
+      "la choisissance",
+      "le choix",
+      "la chose"
+     ],
+     "answer": 1,
+     "explain": "Choisir → le choix."
+    },
+    {
+     "id": "mp-fr-c1-04-2-14",
+     "type": "fix",
+     "prompt": "La traitement des données pose problème.",
+     "answers": [
+      "Le traitement des données pose problème."
+     ],
+     "explain": "Traitement es masculino."
+    },
+    {
+     "id": "mp-fr-c1-04-2-15",
+     "type": "fix",
+     "prompt": "Le fiabilité de ce test reste à prouver.",
+     "answers": [
+      "La fiabilité de ce test reste à prouver."
+     ],
+     "explain": "Los sustantivos en -ité son femeninos."
+    },
+    {
+     "id": "mp-fr-c1-04-2-16",
+     "type": "fix",
+     "prompt": "Le prolongation de la vie soulève des questions.",
+     "answers": [
+      "La prolongation de la vie soulève des questions.",
+      "Le prolongement de la vie soulève des questions."
+     ],
+     "explain": "Prolongation es femenino."
+    },
+    {
+     "id": "mp-fr-c1-04-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "abeilles",
+      "de",
+      "disparition",
+      "nombreux",
+      "chercheurs",
+      "la",
+      "inquiète",
+      "des"
+     ],
+     "answers": [
+      "La disparition des abeilles inquiète de nombreux chercheurs."
+     ],
+     "explain": "La nominalización encabeza la frase."
+    },
+    {
+     "id": "mp-fr-c1-04-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "de",
+      "l'absence",
+      "illégal",
+      "consentement",
+      "essai",
+      "cet",
+      "rend"
+     ],
+     "answers": [
+      "L'absence de consentement rend cet essai illégal."
+     ],
+     "explain": "Sustantivo en lugar de «porque no consintieron»."
+    },
+    {
+     "id": "mp-fr-c1-04-2-19",
+     "type": "translate",
+     "prompt": "El desarrollo de la inteligencia artificial es rápido.",
+     "answers": [
+      "Le développement de l'intelligence artificielle est rapide.",
+      "L'essor de l'intelligence artificielle est rapide."
+     ],
+     "explain": "Développement es masculino."
+    },
+    {
+     "id": "mp-fr-c1-04-2-20",
+     "type": "translate",
+     "prompt": "El descubrimiento de este gen cambió la medicina.",
+     "answers": [
+      "La découverte de ce gène a changé la médecine.",
+      "La découverte de ce gène a transformé la médecine.",
+      "La découverte de ce gène a bouleversé la médecine."
+     ],
+     "explain": "Découverte es femenino."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-04-3",
+   "level": "C1",
+   "group": "Unidad 4 · Science et éthique",
+   "title": "Decir sin nombrar al agente",
+   "intro": "Además de la pasiva con être, se usan on, los pronominales de sentido pasivo y se voir o se faire + infinitivo.",
+   "watch": [
+    {
+     "wrong": "Il a été demandé de signer par le patient.",
+     "right": "On a demandé au patient de signer.",
+     "why": "Demander à quelqu'un: esa persona no puede ser sujeto pasivo."
+    },
+    {
+     "wrong": "Ce mot se prononce-t-on ainsi.",
+     "right": "Ce mot se prononce ainsi.",
+     "why": "El pronominal pasivo no se combina con on."
+    },
+    {
+     "wrong": "Elle s'est vue refusée un prêt.",
+     "right": "Elle s'est vu refuser un prêt.",
+     "why": "Se voir + infinitivo."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-04-3-1",
+     "type": "gap",
+     "prompt": "Ce médicament ne ___ (se vendre, presente) que sur ordonnance.",
+     "answers": [
+      "se vend"
+     ],
+     "explain": "Pronominal de sentido pasivo."
+    },
+    {
+     "id": "mp-fr-c1-04-3-2",
+     "type": "gap",
+     "prompt": "___ ignore encore l'origine exacte de la maladie.",
+     "answers": [
+      "On"
+     ],
+     "explain": "On = agente indefinido."
+    },
+    {
+     "id": "mp-fr-c1-04-3-3",
+     "type": "gap",
+     "prompt": "Les chercheurs se sont vu ___ (accorder) de nouveaux crédits.",
+     "answers": [
+      "accorder"
+     ],
+     "explain": "Se voir + infinitivo."
+    },
+    {
+     "id": "mp-fr-c1-04-3-4",
+     "type": "gap",
+     "prompt": "On a opéré le patient hier. → Le patient ___ (être, passé composé) opéré hier.",
+     "answers": [
+      "a été"
+     ],
+     "explain": "Pasiva: être en passé composé + participio."
+    },
+    {
+     "id": "mp-fr-c1-04-3-5",
+     "type": "gap",
+     "prompt": "Les organes ne ___ (devoir, presente) pas être vendus.",
+     "answers": [
+      "doivent"
+     ],
+     "explain": "Pasiva con verbo modal."
+    },
+    {
+     "id": "mp-fr-c1-04-3-6",
+     "type": "gap",
+     "prompt": "Ce phénomène ___ (s'expliquer, presente) facilement.",
+     "answers": [
+      "s'explique"
+     ],
+     "explain": "= se explica."
+    },
+    {
+     "id": "mp-fr-c1-04-3-7",
+     "type": "gap",
+     "prompt": "Il s'est ___ voler toutes ses données. (faire)",
+     "answers": [
+      "fait"
+     ],
+     "explain": "Se faire + infinitivo: fait invariable."
+    },
+    {
+     "id": "mp-fr-c1-04-3-8",
+     "type": "gap",
+     "prompt": "Une telle erreur est susceptible ___ se reproduire.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Susceptible de + infinitivo."
+    },
+    {
+     "id": "mp-fr-c1-04-3-9",
+     "type": "gap",
+     "prompt": "Ces échantillons doivent ___ conservés au froid.",
+     "answers": [
+      "être"
+     ],
+     "explain": "Modal + être + participio."
+    },
+    {
+     "id": "mp-fr-c1-04-3-10",
+     "type": "choice",
+     "prompt": "Quelle phrase est correcte ?",
+     "options": [
+      "Les familles ont informé par on.",
+      "On a été informées les familles.",
+      "On a informé les familles."
+     ],
+     "answer": 2,
+     "explain": "On es sujeto activo de sentido indefinido."
+    },
+    {
+     "id": "mp-fr-c1-04-3-11",
+     "type": "choice",
+     "prompt": "« Il s'est vu décerner un prix » signifie :",
+     "options": [
+      "Il a regardé une remise de prix.",
+      "Il a décerné un prix à quelqu'un.",
+      "On lui a décerné un prix."
+     ],
+     "answer": 2,
+     "explain": "El sujeto recibe la acción."
+    },
+    {
+     "id": "mp-fr-c1-04-3-12",
+     "type": "choice",
+     "prompt": "Les fichiers ___ automatiquement chaque nuit.",
+     "options": [
+      "sauvegardent eux",
+      "se sauvegardent",
+      "se sauvegarde"
+     ],
+     "answer": 1,
+     "explain": "Pronominal pasivo concordado en plural."
+    },
+    {
+     "id": "mp-fr-c1-04-3-13",
+     "type": "choice",
+     "prompt": "La découverte a été saluée ___ toute la communauté scientifique.",
+     "options": [
+      "par",
+      "de la part à",
+      "avec de"
+     ],
+     "answer": 0,
+     "explain": "El agente se introduce con par."
+    },
+    {
+     "id": "mp-fr-c1-04-3-14",
+     "type": "fix",
+     "prompt": "Les patients sont permis de sortir.",
+     "answers": [
+      "Les patients ont la permission de sortir.",
+      "On permet aux patients de sortir.",
+      "Les patients ont le droit de sortir.",
+      "Il est permis aux patients de sortir."
+     ],
+     "explain": "Permettre à quelqu'un: no admite esa pasiva."
+    },
+    {
+     "id": "mp-fr-c1-04-3-15",
+     "type": "fix",
+     "prompt": "Ces résultats se sont publiés par une équipe suisse.",
+     "answers": [
+      "Ces résultats ont été publiés par une équipe suisse."
+     ],
+     "explain": "Con agente expreso se usa la pasiva con être."
+    },
+    {
+     "id": "mp-fr-c1-04-3-16",
+     "type": "fix",
+     "prompt": "La loi a été voté l'an dernier.",
+     "answers": [
+      "La loi a été votée l'an dernier."
+     ],
+     "explain": "En pasiva el participio concuerda con el sujeto."
+    },
+    {
+     "id": "mp-fr-c1-04-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "volontaires",
+      "se",
+      "vu",
+      "remettre",
+      "les",
+      "questionnaire",
+      "sont",
+      "un"
+     ],
+     "answers": [
+      "Les volontaires se sont vu remettre un questionnaire."
+     ],
+     "explain": "Se voir remettre = recibir."
+    },
+    {
+     "id": "mp-fr-c1-04-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "légère",
+      "ne",
+      "ce",
+      "de",
+      "prend",
+      "pas",
+      "se",
+      "type",
+      "la",
+      "décision",
+      "à"
+     ],
+     "answers": [
+      "Ce type de décision ne se prend pas à la légère."
+     ],
+     "explain": "Pronominal pasivo negado."
+    },
+    {
+     "id": "mp-fr-c1-04-3-19",
+     "type": "translate",
+     "prompt": "Aquí se habla francés.",
+     "answers": [
+      "Ici, on parle français.",
+      "On parle français ici.",
+      "Ici, le français se parle."
+     ],
+     "explain": "On traduce el «se» impersonal."
+    },
+    {
+     "id": "mp-fr-c1-04-3-20",
+     "type": "translate",
+     "prompt": "A la paciente le negaron el tratamiento.",
+     "answers": [
+      "On a refusé le traitement à la patiente.",
+      "La patiente s'est vu refuser le traitement.",
+      "La patiente s'est vu refuser son traitement.",
+      "On a refusé son traitement à la patiente."
+     ],
+     "explain": "On o se voir + infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-05-1",
+   "level": "C1",
+   "group": "Unidad 5 · Récits",
+   "title": "Passé simple: regulares e irregulares",
+   "intro": "Es el pasado del relato escrito. Fíjate en la familia de vocal: -a (verbos en -er), -i, -u e -in.",
+   "watch": [
+    {
+     "wrong": "Il alluma la lampe et prena un livre.",
+     "right": "Il alluma la lampe et prit un livre.",
+     "why": "prendre es irregular: il prit."
+    },
+    {
+     "wrong": "Ils chantèrrent toute la soirée.",
+     "right": "Ils chantèrent toute la soirée.",
+     "why": "La terminación es -èrent, con una sola r."
+    },
+    {
+     "wrong": "Nous finimes avant la nuit.",
+     "right": "Nous finîmes avant la nuit.",
+     "why": "En nous y vous lleva circunflejo."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-05-1-1",
+     "type": "gap",
+     "prompt": "Le capitaine ___ (donner, passé simple) l'ordre de lever l'ancre.",
+     "answers": [
+      "donna"
+     ],
+     "explain": "-er en 3.ª singular: -a."
+    },
+    {
+     "id": "mp-fr-c1-05-1-2",
+     "type": "gap",
+     "prompt": "Les deux sœurs ___ (quitter, passé simple) le village sans se retourner.",
+     "answers": [
+      "quittèrent"
+     ],
+     "explain": "-er en 3.ª plural: -èrent."
+    },
+    {
+     "id": "mp-fr-c1-05-1-3",
+     "type": "gap",
+     "prompt": "À minuit, l'horloge ___ (sonner, passé simple) douze coups.",
+     "answers": [
+      "sonna"
+     ],
+     "explain": "Verbo regular en -er."
+    },
+    {
+     "id": "mp-fr-c1-05-1-4",
+     "type": "gap",
+     "prompt": "Le jeune peintre ___ (vendre, passé simple) son premier tableau à un inconnu.",
+     "answers": [
+      "vendit"
+     ],
+     "explain": "-re regular: -it."
+    },
+    {
+     "id": "mp-fr-c1-05-1-5",
+     "type": "gap",
+     "prompt": "Les voyageurs ___ (dormir, passé simple) dans une grange abandonnée.",
+     "answers": [
+      "dormirent"
+     ],
+     "explain": "dormir sigue la familia en -i-."
+    },
+    {
+     "id": "mp-fr-c1-05-1-6",
+     "type": "gap",
+     "prompt": "Ma grand-mère imaginaire ___ (faire, passé simple) alors un geste étrange.",
+     "answers": [
+      "fit"
+     ],
+     "explain": "faire: il / elle fit."
+    },
+    {
+     "id": "mp-fr-c1-05-1-7",
+     "type": "gap",
+     "prompt": "Les soldats ___ (devoir, passé simple) reculer jusqu'au fleuve.",
+     "answers": [
+      "durent"
+     ],
+     "explain": "devoir: ils durent."
+    },
+    {
+     "id": "mp-fr-c1-05-1-8",
+     "type": "gap",
+     "prompt": "Le lendemain, ils ___ (voir, passé simple) les premières montagnes.",
+     "answers": [
+      "virent"
+     ],
+     "explain": "voir: ils virent."
+    },
+    {
+     "id": "mp-fr-c1-05-1-9",
+     "type": "gap",
+     "prompt": "Elle ___ (mettre, passé simple) la clé dans sa poche et sortit.",
+     "answers": [
+      "mit"
+     ],
+     "explain": "mettre: elle mit."
+    },
+    {
+     "id": "mp-fr-c1-05-1-10",
+     "type": "choice",
+     "prompt": "Le prince ___ roi à la mort de son père.",
+     "options": [
+      "devena",
+      "devint",
+      "deveni"
+     ],
+     "answer": 1,
+     "explain": "devenir sigue a venir: il devint."
+    },
+    {
+     "id": "mp-fr-c1-05-1-11",
+     "type": "choice",
+     "prompt": "Les villageois ___ patience pendant tout l'hiver.",
+     "options": [
+      "eurent",
+      "avirent",
+      "avèrent"
+     ],
+     "answer": 0,
+     "explain": "avoir: ils eurent."
+    },
+    {
+     "id": "mp-fr-c1-05-1-12",
+     "type": "choice",
+     "prompt": "« Je ne reviendrai jamais », ___-elle avant de partir.",
+     "options": [
+      "dit",
+      "disit",
+      "disa"
+     ],
+     "answer": 0,
+     "explain": "dire: elle dit."
+    },
+    {
+     "id": "mp-fr-c1-05-1-13",
+     "type": "choice",
+     "prompt": "Le passé simple s'emploie surtout :",
+     "options": [
+      "dans le récit écrit",
+      "dans la conversation quotidienne",
+      "dans les messages entre amis"
+     ],
+     "answer": 0,
+     "explain": "Es propio de la lengua escrita narrativa."
+    },
+    {
+     "id": "mp-fr-c1-05-1-14",
+     "type": "fix",
+     "prompt": "Le vieux marin ouvra son coffre avec précaution.",
+     "answers": [
+      "Le vieux marin ouvrit son coffre avec précaution."
+     ],
+     "explain": "ouvrir en passé simple: il ouvrit."
+    },
+    {
+     "id": "mp-fr-c1-05-1-15",
+     "type": "fix",
+     "prompt": "Soudain, les lumières s'éteindirent.",
+     "answers": [
+      "Soudain, les lumières s'éteignirent."
+     ],
+     "explain": "éteindre: ils éteignirent."
+    },
+    {
+     "id": "mp-fr-c1-05-1-16",
+     "type": "fix",
+     "prompt": "Quand la cloche sonna, les enfants couririrent dehors.",
+     "answers": [
+      "Quand la cloche sonna, les enfants coururent dehors."
+     ],
+     "explain": "courir: ils coururent."
+    },
+    {
+     "id": "mp-fr-c1-05-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "à",
+      "facteur",
+      "trois",
+      "la",
+      "porte",
+      "frappa",
+      "fois",
+      "Le"
+     ],
+     "answers": [
+      "Le facteur frappa trois fois à la porte"
+     ],
+     "explain": "Sujeto + verbo en passé simple + complementos."
+    },
+    {
+     "id": "mp-fr-c1-05-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "croire",
+      "Personne",
+      "voulut",
+      "étrange",
+      "ne",
+      "son",
+      "histoire"
+     ],
+     "answers": [
+      "Personne ne voulut croire son étrange histoire"
+     ],
+     "explain": "Personne ne + verbo + infinitivo."
+    },
+    {
+     "id": "mp-fr-c1-05-1-19",
+     "type": "translate",
+     "prompt": "El rey tomó su espada y salió.",
+     "answers": [
+      "Le roi prit son épée et sortit.",
+      "Le roi prit son épée et il sortit."
+     ],
+     "explain": "prit y sortit: passé simple."
+    },
+    {
+     "id": "mp-fr-c1-05-1-20",
+     "type": "translate",
+     "prompt": "Ellos fueron felices durante muchos años.",
+     "answers": [
+      "Ils furent heureux pendant de nombreuses années.",
+      "Ils furent heureux pendant des années.",
+      "Ils furent heureux durant de nombreuses années.",
+      "Ils furent heureux pendant plusieurs années.",
+      "Ils furent heureux pendant beaucoup d'années.",
+      "Ils furent heureux durant des années."
+     ],
+     "explain": "être: ils furent."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-05-2",
+   "level": "C1",
+   "group": "Unidad 5 · Récits",
+   "title": "El passé antérieur",
+   "intro": "Marca una acción terminada justo antes de otra en passé simple. Se forma con avoir o être en passé simple más el participio.",
+   "watch": [
+    {
+     "wrong": "Dès qu'il avait parlé, tous se levèrent.",
+     "right": "Dès qu'il eut parlé, tous se levèrent.",
+     "why": "Con el passé simple en la principal se usa el passé antérieur."
+    },
+    {
+     "wrong": "Quand elle eut arrivée, il sourit.",
+     "right": "Quand elle fut arrivée, il sourit.",
+     "why": "arriver se conjuga con être."
+    },
+    {
+     "wrong": "À peine il eut fini qu'on frappa.",
+     "right": "À peine eut-il fini qu'on frappa.",
+     "why": "À peine al inicio pide inversión."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-05-2-1",
+     "type": "gap",
+     "prompt": "Dès que le rideau ___ (tomber, passé antérieur), le public applaudit.",
+     "answers": [
+      "fut tombé"
+     ],
+     "explain": "tomber con être."
+    },
+    {
+     "id": "mp-fr-c1-05-2-2",
+     "type": "gap",
+     "prompt": "Quand elle ___ (lire, passé antérieur) la lettre, elle la déchira.",
+     "answers": [
+      "eut lu"
+     ],
+     "explain": "lire con avoir: eut lu."
+    },
+    {
+     "id": "mp-fr-c1-05-2-3",
+     "type": "gap",
+     "prompt": "Lorsqu'ils ___ (boire, passé antérieur) leur café, ils se remirent en route.",
+     "answers": [
+      "eurent bu"
+     ],
+     "explain": "boire: eurent bu."
+    },
+    {
+     "id": "mp-fr-c1-05-2-4",
+     "type": "gap",
+     "prompt": "Aussitôt que la reine ___ (entrer, passé antérieur), les gardes s'inclinèrent.",
+     "answers": [
+      "fut entrée"
+     ],
+     "explain": "Con être el participio concuerda."
+    },
+    {
+     "id": "mp-fr-c1-05-2-5",
+     "type": "gap",
+     "prompt": "Après que les enfants ___ (s'endormir, passé antérieur), le père sortit sans bruit.",
+     "answers": [
+      "se furent endormis"
+     ],
+     "explain": "Pronominal con être en plural."
+    },
+    {
+     "id": "mp-fr-c1-05-2-6",
+     "type": "gap",
+     "prompt": "Dès que nous ___ (comprendre, passé antérieur) le danger, nous prîmes la fuite.",
+     "answers": [
+      "eûmes compris"
+     ],
+     "explain": "nous eûmes + participio."
+    },
+    {
+     "id": "mp-fr-c1-05-2-7",
+     "type": "gap",
+     "prompt": "À peine ___-elle arrivée que le téléphone retentit.",
+     "answers": [
+      "fut"
+     ],
+     "explain": "À peine pide inversión del auxiliar."
+    },
+    {
+     "id": "mp-fr-c1-05-2-8",
+     "type": "gap",
+     "prompt": "Quand il ___ (éteindre, passé antérieur) la bougie, l'obscurité envahit la chambre.",
+     "answers": [
+      "eut éteint"
+     ],
+     "explain": "éteindre: participio éteint."
+    },
+    {
+     "id": "mp-fr-c1-05-2-9",
+     "type": "gap",
+     "prompt": "Lorsque les derniers invités ___ (partir, passé antérieur), elle put enfin se reposer.",
+     "answers": [
+      "furent partis"
+     ],
+     "explain": "partir con être, plural."
+    },
+    {
+     "id": "mp-fr-c1-05-2-10",
+     "type": "choice",
+     "prompt": "Quand il ___ son repas, il alluma sa pipe.",
+     "options": [
+      "a terminé",
+      "eut terminé",
+      "avait terminé"
+     ],
+     "answer": 1,
+     "explain": "Anterioridad inmediata en un relato en passé simple."
+    },
+    {
+     "id": "mp-fr-c1-05-2-11",
+     "type": "choice",
+     "prompt": "Dès qu'elles ___ de la gare, la pluie se mit à tomber.",
+     "options": [
+      "furent sortis",
+      "eurent sorti",
+      "furent sorties"
+     ],
+     "answer": 2,
+     "explain": "sortir sin objeto lleva être y concuerda."
+    },
+    {
+     "id": "mp-fr-c1-05-2-12",
+     "type": "choice",
+     "prompt": "« Aussitôt que le navire eut quitté le port, la tempête éclata. » Que s'est-il passé en premier ?",
+     "options": [
+      "Le départ du navire",
+      "Les deux à un an d'écart",
+      "La tempête"
+     ],
+     "answer": 0,
+     "explain": "El passé antérieur indica lo que ocurrió primero."
+    },
+    {
+     "id": "mp-fr-c1-05-2-13",
+     "type": "choice",
+     "prompt": "Lorsqu'il ___ la vérité, il pâlit.",
+     "options": [
+      "eût apprendre",
+      "fut appris",
+      "eut appris"
+     ],
+     "answer": 2,
+     "explain": "apprendre con avoir: eut appris."
+    },
+    {
+     "id": "mp-fr-c1-05-2-14",
+     "type": "fix",
+     "prompt": "Quand il eut monté au grenier, il trouva la malle.",
+     "answers": [
+      "Quand il fut monté au grenier, il trouva la malle."
+     ],
+     "explain": "monter sin objeto usa être."
+    },
+    {
+     "id": "mp-fr-c1-05-2-15",
+     "type": "fix",
+     "prompt": "Dès qu'ils eurent se levés, la séance commença.",
+     "answers": [
+      "Dès qu'ils se furent levés, la séance commença."
+     ],
+     "explain": "Los pronominales usan être."
+    },
+    {
+     "id": "mp-fr-c1-05-2-16",
+     "type": "fix",
+     "prompt": "Lorsqu'elle eut écrivé la dernière ligne, elle soupira.",
+     "answers": [
+      "Lorsqu'elle eut écrit la dernière ligne, elle soupira."
+     ],
+     "explain": "El participio de écrire es écrit."
+    },
+    {
+     "id": "mp-fr-c1-05-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "il",
+      "sa",
+      "eut",
+      "reconnu",
+      "Dès",
+      "voix",
+      "porte",
+      "la",
+      "ouvrit",
+      "qu'il"
+     ],
+     "answers": [
+      "Dès qu'il eut reconnu sa voix il ouvrit la porte",
+      "Il ouvrit la porte dès qu'il eut reconnu sa voix."
+     ],
+     "explain": "Primero la subordinada con passé antérieur."
+    },
+    {
+     "id": "mp-fr-c1-05-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "fut",
+      "tombée",
+      "silencieux",
+      "nuit",
+      "la",
+      "le",
+      "Quand",
+      "devint",
+      "village"
+     ],
+     "answers": [
+      "Quand la nuit fut tombée le village devint silencieux",
+      "Le village devint silencieux quand la nuit fut tombée."
+     ],
+     "explain": "Acción previa y luego consecuencia."
+    },
+    {
+     "id": "mp-fr-c1-05-2-19",
+     "type": "translate",
+     "prompt": "En cuanto él hubo salido, ella cerró la puerta.",
+     "answers": [
+      "Dès qu'il fut sorti, elle ferma la porte.",
+      "Aussitôt qu'il fut sorti, elle ferma la porte.",
+      "Dès qu'il fut parti, elle ferma la porte.",
+      "Aussitôt qu'il fut parti, elle ferma la porte."
+     ],
+     "explain": "sortir con être: fut sorti."
+    },
+    {
+     "id": "mp-fr-c1-05-2-20",
+     "type": "translate",
+     "prompt": "Cuando hubieron comido, se durmieron.",
+     "answers": [
+      "Quand ils eurent mangé, ils s'endormirent.",
+      "Lorsqu'ils eurent mangé, ils s'endormirent.",
+      "Quand elles eurent mangé, elles s'endormirent.",
+      "Lorsqu'elles eurent mangé, elles s'endormirent."
+     ],
+     "explain": "eurent mangé antecede a s'endormirent."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-05-3",
+   "level": "C1",
+   "group": "Unidad 5 · Récits",
+   "title": "Elementos del relato y ambiente",
+   "intro": "Palabras para hablar de narrador, trama y desenlace, y para crear tiempo, atmósfera y suspenso.",
+   "watch": [
+    {
+     "wrong": "L'auteur de cette histoire dit « je » car il est le personnage.",
+     "right": "Le narrateur de cette histoire dit « je » car il est un personnage.",
+     "why": "El autor escribe; el narrador cuenta desde dentro del texto."
+    },
+    {
+     "wrong": "La nouvelle est une roman très court.",
+     "right": "La nouvelle est un récit très court.",
+     "why": "roman es masculino y no es lo mismo que nouvelle."
+    },
+    {
+     "wrong": "Il s'est enfui de soudain.",
+     "right": "Il s'est enfui soudain.",
+     "why": "soudain no lleva preposición."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-05-3-1",
+     "type": "gap",
+     "prompt": "Elle a écrit le livre : c'est son ___. (quien escribe)",
+     "answers": [
+      "auteur",
+      "autrice",
+      "auteure"
+     ],
+     "explain": "El auteur es la persona real que escribe."
+    },
+    {
+     "id": "mp-fr-c1-05-3-2",
+     "type": "gap",
+     "prompt": "L'enchaînement des événements d'un roman s'appelle l'___.",
+     "answers": [
+      "intrigue"
+     ],
+     "explain": "intrigue significa trama."
+    },
+    {
+     "id": "mp-fr-c1-05-3-3",
+     "type": "gap",
+     "prompt": "Un changement brutal et imprévu dans l'histoire est un ___.",
+     "answers": [
+      "rebondissement",
+      "coup de théâtre"
+     ],
+     "explain": "Un giro de la trama."
+    },
+    {
+     "id": "mp-fr-c1-05-3-4",
+     "type": "gap",
+     "prompt": "La première lumière du jour, c'est l'___.",
+     "answers": [
+      "aube"
+     ],
+     "explain": "aube es el alba."
+    },
+    {
+     "id": "mp-fr-c1-05-3-5",
+     "type": "gap",
+     "prompt": "Le moment où le jour baisse, le soir, s'appelle le ___.",
+     "answers": [
+      "crépuscule"
+     ],
+     "explain": "crépuscule es el ocaso."
+    },
+    {
+     "id": "mp-fr-c1-05-3-6",
+     "type": "gap",
+     "prompt": "Une faible ___ brillait au fond de la cave. (resplandor)",
+     "answers": [
+      "lueur"
+     ],
+     "explain": "lueur: luz débil."
+    },
+    {
+     "id": "mp-fr-c1-05-3-7",
+     "type": "gap",
+     "prompt": "Le chat ___ (guetter, imparfait) la souris depuis une heure.",
+     "answers": [
+      "guettait"
+     ],
+     "explain": "guetter: acechar."
+    },
+    {
+     "id": "mp-fr-c1-05-3-8",
+     "type": "gap",
+     "prompt": "« Ne fais pas de bruit », ___ (chuchoter, passé simple) -t-il.",
+     "answers": [
+      "chuchota"
+     ],
+     "explain": "chuchoter: susurrar."
+    },
+    {
+     "id": "mp-fr-c1-05-3-9",
+     "type": "gap",
+     "prompt": "Le héros ___ (demeurer, passé simple) immobile devant la tombe.",
+     "answers": [
+      "demeura"
+     ],
+     "explain": "demeurer: permanecer."
+    },
+    {
+     "id": "mp-fr-c1-05-3-10",
+     "type": "choice",
+     "prompt": "Un narrateur qui ne sait que ce qu'il voit adopte un point de vue ___.",
+     "options": [
+      "omniscient",
+      "total",
+      "externe"
+     ],
+     "answer": 2,
+     "explain": "El punto de vista externo solo observa."
+    },
+    {
+     "id": "mp-fr-c1-05-3-11",
+     "type": "choice",
+     "prompt": "« Jadis » signifie :",
+     "options": [
+      "jamais",
+      "demain",
+      "autrefois"
+     ],
+     "answer": 2,
+     "explain": "jadis: antaño."
+    },
+    {
+     "id": "mp-fr-c1-05-3-12",
+     "type": "choice",
+     "prompt": "La « chute » d'une nouvelle est :",
+     "options": [
+      "son titre",
+      "son premier paragraphe",
+      "sa fin surprenante"
+     ],
+     "answer": 2,
+     "explain": "Es el remate final."
+    },
+    {
+     "id": "mp-fr-c1-05-3-13",
+     "type": "choice",
+     "prompt": "« Désormais » veut dire :",
+     "options": [
+      "à partir de maintenant",
+      "par hasard",
+      "autrefois"
+     ],
+     "answer": 0,
+     "explain": "désormais: en adelante."
+    },
+    {
+     "id": "mp-fr-c1-05-3-14",
+     "type": "fix",
+     "prompt": "La héros de ce conte est une jeune bergère.",
+     "answers": [
+      "L'héroïne de ce conte est une jeune bergère."
+     ],
+     "explain": "El femenino es l'héroïne."
+    },
+    {
+     "id": "mp-fr-c1-05-3-15",
+     "type": "fix",
+     "prompt": "Le histoire se passe au Moyen Âge.",
+     "answers": [
+      "L'histoire se passe au Moyen Âge."
+     ],
+     "explain": "La h muda exige elisión."
+    },
+    {
+     "id": "mp-fr-c1-05-3-16",
+     "type": "fix",
+     "prompt": "Le roman raconte un retour dans arrière sur son enfance.",
+     "answers": [
+      "Le roman raconte un retour en arrière sur son enfance."
+     ],
+     "explain": "La expresión es retour en arrière."
+    },
+    {
+     "id": "mp-fr-c1-05-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "seuil",
+      "surgit",
+      "au",
+      "inconnu",
+      "maison",
+      "de",
+      "la",
+      "Un"
+     ],
+     "answers": [
+      "Un inconnu surgit au seuil de la maison",
+      "Au seuil de la maison surgit un inconnu."
+     ],
+     "explain": "surgir au seuil: aparecer en el umbral."
+    },
+    {
+     "id": "mp-fr-c1-05-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "de",
+      "dénouement",
+      "très",
+      "ambigu",
+      "ce",
+      "reste",
+      "Le",
+      "récit"
+     ],
+     "answers": [
+      "Le dénouement de ce récit reste très ambigu"
+     ],
+     "explain": "Sujeto + rester + adjetivo."
+    },
+    {
+     "id": "mp-fr-c1-05-3-19",
+     "type": "translate",
+     "prompt": "El desenlace es inesperado.",
+     "answers": [
+      "Le dénouement est inattendu.",
+      "La fin est inattendue.",
+      "Le dénouement est imprévu.",
+      "La fin est imprévue."
+     ],
+     "explain": "dénouement: desenlace."
+    },
+    {
+     "id": "mp-fr-c1-05-3-20",
+     "type": "translate",
+     "prompt": "El ladrón huyó al amanecer.",
+     "answers": [
+      "Le voleur s'enfuit à l'aube.",
+      "Le voleur s'est enfui à l'aube.",
+      "Le voleur prit la fuite à l'aube.",
+      "Le voleur a pris la fuite à l'aube."
+     ],
+     "explain": "s'enfuir: huir."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-06-1",
+   "level": "C1",
+   "group": "Unidad 6 · Écrits professionnels",
+   "title": "Conectores lógicos en informes",
+   "intro": "El conector muestra la relación exacta entre dos ideas: adición, oposición, causa, consecuencia o precisión.",
+   "watch": [
+    {
+     "wrong": "Malgré que les coûts montent, on continue.",
+     "right": "Bien que les coûts montent, on continue.",
+     "why": "En registro cuidado se usa bien que + subjuntivo."
+    },
+    {
+     "wrong": "En revanche de ces chiffres, nous hésitons.",
+     "right": "Au vu de ces chiffres, nous hésitons.",
+     "why": "en revanche no lleva complemento con de."
+    },
+    {
+     "wrong": "Par conséquence, la réunion est annulée.",
+     "right": "Par conséquent, la réunion est annulée.",
+     "why": "La locución es par conséquent."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-06-1-1",
+     "type": "gap",
+     "prompt": "Le projet est ambitieux; ___, il reste finançable. (sin embargo, empieza por n)",
+     "answers": [
+      "néanmoins"
+     ],
+     "explain": "néanmoins introduce una oposición."
+    },
+    {
+     "id": "mp-fr-c1-06-1-2",
+     "type": "gap",
+     "prompt": "Ce logiciel est lent; de ___, sa licence coûte cher. (además)",
+     "answers": [
+      "surcroît",
+      "plus"
+     ],
+     "explain": "de surcroît añade un argumento."
+    },
+    {
+     "id": "mp-fr-c1-06-1-3",
+     "type": "gap",
+     "prompt": "Les effectifs stagnent; par ___, les commandes augmentent. (por otra parte)",
+     "answers": [
+      "ailleurs",
+      "contre"
+     ],
+     "explain": "par ailleurs / par contre enlazan una segunda información."
+    },
+    {
+     "id": "mp-fr-c1-06-1-4",
+     "type": "gap",
+     "prompt": "___ donné la situation, la direction gèle les embauches.",
+     "answers": [
+      "Étant"
+     ],
+     "explain": "étant donné: dado."
+    },
+    {
+     "id": "mp-fr-c1-06-1-5",
+     "type": "gap",
+     "prompt": "En ___ de travaux, l'accueil sera fermé lundi. (a causa de)",
+     "answers": [
+      "raison"
+     ],
+     "explain": "en raison de expresa la causa."
+    },
+    {
+     "id": "mp-fr-c1-06-1-6",
+     "type": "gap",
+     "prompt": "Le serveur est tombé en panne, de ___ que personne n'a pu travailler.",
+     "answers": [
+      "sorte"
+     ],
+     "explain": "de sorte que: de modo que."
+    },
+    {
+     "id": "mp-fr-c1-06-1-7",
+     "type": "gap",
+     "prompt": "Les délais sont tenus, à l'___ de la livraison de mars. (con excepción)",
+     "answers": [
+      "exception"
+     ],
+     "explain": "à l'exception de: excepto."
+    },
+    {
+     "id": "mp-fr-c1-06-1-8",
+     "type": "gap",
+     "prompt": "___ les efforts de l'équipe, l'objectif n'a pas été atteint. (a pesar de)",
+     "answers": [
+      "Malgré"
+     ],
+     "explain": "malgré + sustantivo."
+    },
+    {
+     "id": "mp-fr-c1-06-1-9",
+     "type": "gap",
+     "prompt": "Le budget est voté; ___ lors, les travaux peuvent démarrer. (desde ese momento)",
+     "answers": [
+      "dès"
+     ],
+     "explain": "dès lors: por lo tanto, desde entonces."
+    },
+    {
+     "id": "mp-fr-c1-06-1-10",
+     "type": "choice",
+     "prompt": "La demande baisse, ___ les prix restent élevés.",
+     "options": [
+      "afin que",
+      "pour peu que",
+      "alors que"
+     ],
+     "answer": 2,
+     "explain": "alors que marca contraste."
+    },
+    {
+     "id": "mp-fr-c1-06-1-11",
+     "type": "choice",
+     "prompt": "Nous envoyons ce message ___ vous soyez informés.",
+     "options": [
+      "parce que",
+      "alors que",
+      "afin que"
+     ],
+     "answer": 2,
+     "explain": "afin que + subjuntivo expresa finalidad."
+    },
+    {
+     "id": "mp-fr-c1-06-1-12",
+     "type": "choice",
+     "prompt": "« Toutefois » sert à introduire :",
+     "options": [
+      "une réserve",
+      "une cause",
+      "un exemple"
+     ],
+     "answer": 0,
+     "explain": "toutefois: no obstante."
+    },
+    {
+     "id": "mp-fr-c1-06-1-13",
+     "type": "choice",
+     "prompt": "La locution « qui plus est » sert à :",
+     "options": [
+      "exprimer une condition",
+      "ajouter un argument plus fort",
+      "annoncer une conclusion"
+     ],
+     "answer": 1,
+     "explain": "Equivale a «y lo que es más»."
+    },
+    {
+     "id": "mp-fr-c1-06-1-14",
+     "type": "fix",
+     "prompt": "Grâce à la grève, le colis est en retard.",
+     "answers": [
+      "À cause de la grève, le colis est en retard.",
+      "En raison de la grève, le colis est en retard."
+     ],
+     "explain": "grâce à es para causas positivas."
+    },
+    {
+     "id": "mp-fr-c1-06-1-15",
+     "type": "fix",
+     "prompt": "Bien que le devis est élevé, nous signons.",
+     "answers": [
+      "Bien que le devis soit élevé, nous signons."
+     ],
+     "explain": "bien que pide subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-06-1-16",
+     "type": "fix",
+     "prompt": "Malgré de ce problème, le site fonctionne.",
+     "answers": [
+      "Malgré ce problème, le site fonctionne.",
+      "En dépit de ce problème, le site fonctionne."
+     ],
+     "explain": "Ante un sustantivo se usa malgré o en dépit de."
+    },
+    {
+     "id": "mp-fr-c1-06-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "nettement",
+      "qualité",
+      "En",
+      "revanche",
+      "la",
+      "du",
+      "service",
+      "progresse"
+     ],
+     "answers": [
+      "En revanche la qualité du service progresse nettement"
+     ],
+     "explain": "El conector abre la oración."
+    },
+    {
+     "id": "mp-fr-c1-06-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "la",
+      "faute",
+      "Nous",
+      "de",
+      "reportons",
+      "séance",
+      "participants"
+     ],
+     "answers": [
+      "Nous reportons la séance faute de participants",
+      "Faute de participants, nous reportons la séance."
+     ],
+     "explain": "faute de: por falta de."
+    },
+    {
+     "id": "mp-fr-c1-06-1-19",
+     "type": "translate",
+     "prompt": "Sin embargo, los resultados son alentadores.",
+     "answers": [
+      "Cependant, les résultats sont encourageants.",
+      "Néanmoins, les résultats sont encourageants.",
+      "Toutefois, les résultats sont encourageants.",
+      "Pourtant, les résultats sont encourageants."
+     ],
+     "explain": "Varios conectores de oposición son válidos."
+    },
+    {
+     "id": "mp-fr-c1-06-1-20",
+     "type": "translate",
+     "prompt": "Además, el plazo es demasiado corto.",
+     "answers": [
+      "De plus, le délai est trop court.",
+      "En outre, le délai est trop court.",
+      "De surcroît, le délai est trop court.",
+      "Par ailleurs, le délai est trop court."
+     ],
+     "explain": "le délai: el plazo."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-06-2",
+   "level": "C1",
+   "group": "Unidad 6 · Écrits professionnels",
+   "title": "Condensar y atribuir en una síntesis",
+   "intro": "Nominaliza para ser conciso y atribuye cada postura con verbos neutros, selon, d'après o el condicional de rumor.",
+   "watch": [
+    {
+     "wrong": "Selon à le maire, le chantier avance.",
+     "right": "Selon le maire, le chantier avance.",
+     "why": "selon va sin preposición."
+    },
+    {
+     "wrong": "La réducement des délais est prioritaire.",
+     "right": "La réduction des délais est prioritaire.",
+     "why": "El sustantivo de réduire es la réduction."
+    },
+    {
+     "wrong": "Il explique que l'équipe serait prête, c'est certain.",
+     "right": "Il explique que l'équipe est prête, c'est certain.",
+     "why": "El condicional de rumor indica duda, no certeza."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-06-2-1",
+     "type": "gap",
+     "prompt": "Dès la ___ de votre commande, nous préparons le colis. (confirmer → sustantivo)",
+     "answers": [
+      "confirmation"
+     ],
+     "explain": "confirmer da la confirmation."
+    },
+    {
+     "id": "mp-fr-c1-06-2-2",
+     "type": "gap",
+     "prompt": "L'___ des tarifs inquiète les clients. (augmenter → sustantivo)",
+     "answers": [
+      "augmentation"
+     ],
+     "explain": "augmenter da l'augmentation."
+    },
+    {
+     "id": "mp-fr-c1-06-2-3",
+     "type": "gap",
+     "prompt": "La ___ du nouveau logiciel prendra un mois. (installer → sustantivo)",
+     "answers": [
+      "installation",
+      "mise en place"
+     ],
+     "explain": "installer da l'installation."
+    },
+    {
+     "id": "mp-fr-c1-06-2-4",
+     "type": "gap",
+     "prompt": "Après le ___ des candidatures, trois personnes seront reçues. (trier → sustantivo)",
+     "answers": [
+      "tri"
+     ],
+     "explain": "trier da le tri."
+    },
+    {
+     "id": "mp-fr-c1-06-2-5",
+     "type": "gap",
+     "prompt": "La ___ du contrat interviendra en janvier. (signer → sustantivo)",
+     "answers": [
+      "signature"
+     ],
+     "explain": "signer da la signature."
+    },
+    {
+     "id": "mp-fr-c1-06-2-6",
+     "type": "gap",
+     "prompt": "___ le syndicat, les horaires seraient modifiés.",
+     "answers": [
+      "Selon",
+      "D'après"
+     ],
+     "explain": "selon y d'après atribuyen la información."
+    },
+    {
+     "id": "mp-fr-c1-06-2-7",
+     "type": "gap",
+     "prompt": "D'après la presse, le groupe ___ (supprimer, condicional presente) cent postes.",
+     "answers": [
+      "supprimerait"
+     ],
+     "explain": "Condicional de rumor."
+    },
+    {
+     "id": "mp-fr-c1-06-2-8",
+     "type": "gap",
+     "prompt": "Elle a affirmé que le bilan ___ (être, imparfait) excellent.",
+     "answers": [
+      "était"
+     ],
+     "explain": "Concordancia en pasado."
+    },
+    {
+     "id": "mp-fr-c1-06-2-9",
+     "type": "gap",
+     "prompt": "Il a promis qu'il ___ (envoyer, futuro en el pasado) le rapport vendredi.",
+     "answers": [
+      "enverrait"
+     ],
+     "explain": "envoyer: enverrait."
+    },
+    {
+     "id": "mp-fr-c1-06-2-10",
+     "type": "choice",
+     "prompt": "L'auteur ___ que le télétravail isole les salariés.",
+     "options": [
+      "demande à",
+      "se plaint de",
+      "souligne"
+     ],
+     "answer": 2,
+     "explain": "souligner: subrayar, neutro."
+    },
+    {
+     "id": "mp-fr-c1-06-2-11",
+     "type": "choice",
+     "prompt": "Les experts ___ une hausse du salaire minimum.",
+     "options": [
+      "informent de",
+      "prétendent à",
+      "préconisent"
+     ],
+     "answer": 2,
+     "explain": "préconiser: recomendar."
+    },
+    {
+     "id": "mp-fr-c1-06-2-12",
+     "type": "choice",
+     "prompt": "Dans un compte rendu neutre, quelle formule faut-il éviter ?",
+     "options": [
+      "À mon avis, …",
+      "Le rapport indique que…",
+      "Selon l'auteur, …"
+     ],
+     "answer": 0,
+     "explain": "La síntesis reporta sin opinar."
+    },
+    {
+     "id": "mp-fr-c1-06-2-13",
+     "type": "choice",
+     "prompt": "La formulation la plus concise de « quand le dossier aura été validé » est :",
+     "options": [
+      "quand validation du dossier",
+      "après avoir le dossier valide",
+      "après validation du dossier"
+     ],
+     "answer": 2,
+     "explain": "après + sustantivo sin artículo."
+    },
+    {
+     "id": "mp-fr-c1-06-2-14",
+     "type": "fix",
+     "prompt": "La directrice a fait valoir de que le coût est faible.",
+     "answers": [
+      "La directrice a fait valoir que le coût est faible."
+     ],
+     "explain": "faire valoir se construye directo con que."
+    },
+    {
+     "id": "mp-fr-c1-06-2-15",
+     "type": "fix",
+     "prompt": "Il a été procédé à l'embauchement de deux personnes.",
+     "answers": [
+      "Il a été procédé à l'embauche de deux personnes."
+     ],
+     "explain": "El sustantivo usual es l'embauche."
+    },
+    {
+     "id": "mp-fr-c1-06-2-16",
+     "type": "fix",
+     "prompt": "Selon de la responsable, tout est en ordre.",
+     "answers": [
+      "Selon la responsable, tout est en ordre."
+     ],
+     "explain": "selon no lleva de."
+    },
+    {
+     "id": "mp-fr-c1-06-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "La",
+      "mars",
+      "aurait",
+      "fermeture",
+      "magasin",
+      "lieu",
+      "du",
+      "en"
+     ],
+     "answers": [
+      "La fermeture du magasin aurait lieu en mars"
+     ],
+     "explain": "Condicional de rumor con avoir lieu."
+    },
+    {
+     "id": "mp-fr-c1-06-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Les",
+      "des",
+      "réclament",
+      "une",
+      "répartition",
+      "meilleure",
+      "tâches",
+      "salariés"
+     ],
+     "answers": [
+      "Les salariés réclament une meilleure répartition des tâches"
+     ],
+     "explain": "Sujeto + verbo + complemento nominalizado."
+    },
+    {
+     "id": "mp-fr-c1-06-2-19",
+     "type": "translate",
+     "prompt": "Según el informe, las ventas han aumentado.",
+     "answers": [
+      "Selon le rapport, les ventes ont augmenté.",
+      "D'après le rapport, les ventes ont augmenté."
+     ],
+     "explain": "selon / d'après."
+    },
+    {
+     "id": "mp-fr-c1-06-2-20",
+     "type": "translate",
+     "prompt": "El director subraya que el proyecto es urgente.",
+     "answers": [
+      "Le directeur souligne que le projet est urgent."
+     ],
+     "explain": "souligner que + indicativo."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-06-3",
+   "level": "C1",
+   "group": "Unidad 6 · Écrits professionnels",
+   "title": "Correos, reuniones y proyectos",
+   "intro": "Fórmulas del correo formal y vocabulario de reuniones, presupuestos y plazos.",
+   "watch": [
+    {
+     "wrong": "Veuillez trouver le fichier en pièce jointée.",
+     "right": "Veuillez trouver le fichier en pièce jointe.",
+     "why": "La locución es pièce jointe."
+    },
+    {
+     "wrong": "J'attends de votre réponse.",
+     "right": "J'attends votre réponse.",
+     "why": "attendre lleva objeto directo."
+    },
+    {
+     "wrong": "Nous devons prendre en compte de ces coûts.",
+     "right": "Nous devons tenir compte de ces coûts.",
+     "why": "Se dice tenir compte de o prendre en compte sin de."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-06-3-1",
+     "type": "gap",
+     "prompt": "Comme ___ à votre appel, je vous envoie nos tarifs.",
+     "answers": [
+      "suite"
+     ],
+     "explain": "comme suite à: en seguimiento de."
+    },
+    {
+     "id": "mp-fr-c1-06-3-2",
+     "type": "gap",
+     "prompt": "Je fais ___ à votre message du 3 mai.",
+     "answers": [
+      "suite"
+     ],
+     "explain": "faire suite à un mensaje."
+    },
+    {
+     "id": "mp-fr-c1-06-3-3",
+     "type": "gap",
+     "prompt": "Nous avons le ___ de vous informer que le stock est épuisé. (pesar)",
+     "answers": [
+      "regret"
+     ],
+     "explain": "avoir le regret de: lamentar."
+    },
+    {
+     "id": "mp-fr-c1-06-3-4",
+     "type": "gap",
+     "prompt": "Veuillez agréer, Monsieur, l'expression de mes salutations ___. (distinguidas)",
+     "answers": [
+      "distinguées"
+     ],
+     "explain": "Fórmula de despedida."
+    },
+    {
+     "id": "mp-fr-c1-06-3-5",
+     "type": "gap",
+     "prompt": "Le premier point à l'___ du jour concerne le budget.",
+     "answers": [
+      "ordre"
+     ],
+     "explain": "ordre du jour: orden del día."
+    },
+    {
+     "id": "mp-fr-c1-06-3-6",
+     "type": "gap",
+     "prompt": "Sans réponse, nous vous enverrons une ___. (recordatorio)",
+     "answers": [
+      "relance"
+     ],
+     "explain": "relance: mensaje de seguimiento."
+    },
+    {
+     "id": "mp-fr-c1-06-3-7",
+     "type": "gap",
+     "prompt": "Le client a jugé le ___ trop élevé. (cotización)",
+     "answers": [
+      "devis"
+     ],
+     "explain": "devis: presupuesto de un proveedor."
+    },
+    {
+     "id": "mp-fr-c1-06-3-8",
+     "type": "gap",
+     "prompt": "Les exigences du projet figurent dans le cahier des ___.",
+     "answers": [
+      "charges"
+     ],
+     "explain": "cahier des charges: pliego de condiciones."
+    },
+    {
+     "id": "mp-fr-c1-06-3-9",
+     "type": "gap",
+     "prompt": "Les ___ dépassent les dépenses cette année. (ingresos)",
+     "answers": [
+      "recettes"
+     ],
+     "explain": "les recettes: ingresos."
+    },
+    {
+     "id": "mp-fr-c1-06-3-10",
+     "type": "choice",
+     "prompt": "« Reporter une réunion » signifie :",
+     "options": [
+      "l'annuler définitivement",
+      "en faire le compte rendu",
+      "la remettre à plus tard"
+     ],
+     "answer": 2,
+     "explain": "reporter: aplazar."
+    },
+    {
+     "id": "mp-fr-c1-06-3-11",
+     "type": "choice",
+     "prompt": "« Entériner une décision » veut dire :",
+     "options": [
+      "l'oublier",
+      "la contester",
+      "la confirmer officiellement"
+     ],
+     "answer": 2,
+     "explain": "entériner: ratificar."
+    },
+    {
+     "id": "mp-fr-c1-06-3-12",
+     "type": "choice",
+     "prompt": "Pour ___ manque de personnel, on engage un intérimaire.",
+     "options": [
+      "pallier le",
+      "pallier au",
+      "palier à"
+     ],
+     "answer": 0,
+     "explain": "pallier es transitivo: pallier le manque, sin à."
+    },
+    {
+     "id": "mp-fr-c1-06-3-13",
+     "type": "choice",
+     "prompt": "« Requérir » est un synonyme soutenu de :",
+     "options": [
+      "refuser",
+      "exiger",
+      "reporter"
+     ],
+     "answer": 1,
+     "explain": "requérir: requerir, exigir."
+    },
+    {
+     "id": "mp-fr-c1-06-3-14",
+     "type": "fix",
+     "prompt": "Pourriez-vous m'envoyer la facture à plus vite ?",
+     "answers": [
+      "Pourriez-vous m'envoyer la facture au plus vite ?",
+      "Pourriez-vous m'envoyer la facture le plus vite possible ?"
+     ],
+     "explain": "La locución es au plus vite."
+    },
+    {
+     "id": "mp-fr-c1-06-3-15",
+     "type": "fix",
+     "prompt": "Je vous prie de trouver ci-jointe le compte rendu.",
+     "answers": [
+      "Je vous prie de trouver ci-joint le compte rendu."
+     ],
+     "explain": "Antepuesto, ci-joint es invariable."
+    },
+    {
+     "id": "mp-fr-c1-06-3-16",
+     "type": "fix",
+     "prompt": "Nous restons à votre disposition pour tout renseignement complémentaires.",
+     "answers": [
+      "Nous restons à votre disposition pour tout renseignement complémentaire."
+     ],
+     "explain": "tout renseignement va en singular."
+    },
+    {
+     "id": "mp-fr-c1-06-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "rapide",
+      "votre",
+      "remercions",
+      "vous",
+      "réponse",
+      "Nous",
+      "de"
+     ],
+     "answers": [
+      "Nous vous remercions de votre réponse rapide"
+     ],
+     "explain": "remercier quelqu'un de quelque chose."
+    },
+    {
+     "id": "mp-fr-c1-06-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "œuvre",
+      "sera",
+      "prochainement",
+      "nouvelle",
+      "mise",
+      "organisation",
+      "La",
+      "en"
+     ],
+     "answers": [
+      "La nouvelle organisation sera mise en œuvre prochainement",
+      "La nouvelle organisation sera prochainement mise en œuvre."
+     ],
+     "explain": "mettre en œuvre en voz pasiva."
+    },
+    {
+     "id": "mp-fr-c1-06-3-19",
+     "type": "translate",
+     "prompt": "Quedo en espera de su respuesta.",
+     "answers": [
+      "Dans l'attente de votre réponse.",
+      "Je reste dans l'attente de votre réponse.",
+      "Dans l'attente de votre retour.",
+      "Je reste dans l'attente de votre retour.",
+      "J'attends votre réponse."
+     ],
+     "explain": "Dans l'attente de es la fórmula habitual."
+    },
+    {
+     "id": "mp-fr-c1-06-3-20",
+     "type": "translate",
+     "prompt": "No podemos respetar el plazo.",
+     "answers": [
+      "Nous ne pouvons pas respecter le délai.",
+      "Nous ne pouvons pas respecter l'échéance.",
+      "On ne peut pas respecter le délai.",
+      "Nous ne pouvons respecter le délai."
+     ],
+     "explain": "le délai / l'échéance: plazo."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-07-1",
+   "level": "C1",
+   "group": "Unidad 7 · Expressions et images",
+   "title": "Colocaciones: el verbo correcto",
+   "intro": "Muchas parejas de verbo y sustantivo no coinciden con el español. Apréndelas como un bloque.",
+   "watch": [
+    {
+     "wrong": "Je vais faire une question.",
+     "right": "Je vais poser une question.",
+     "why": "Las preguntas se «ponen»: poser une question."
+    },
+    {
+     "wrong": "Il faut prendre attention.",
+     "right": "Il faut faire attention.",
+     "why": "Se dice faire attention."
+    },
+    {
+     "wrong": "Elle a donné un examen hier.",
+     "right": "Elle a passé un examen hier.",
+     "why": "El alumno passe un examen."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-07-1-1",
+     "type": "gap",
+     "prompt": "Les étudiants doivent ___ attention aux consignes.",
+     "answers": [
+      "faire",
+      "prêter"
+     ],
+     "explain": "faire attention / prêter attention."
+    },
+    {
+     "id": "mp-fr-c1-07-1-2",
+     "type": "gap",
+     "prompt": "Ce soir, mes voisins ___ (donner, futur proche) une fête.",
+     "answers": [
+      "vont donner",
+      "vont faire",
+      "vont organiser"
+     ],
+     "explain": "donner une fête es correcto."
+    },
+    {
+     "id": "mp-fr-c1-07-1-3",
+     "type": "gap",
+     "prompt": "Le candidat a ___ un discours émouvant. (pronunciar, participio)",
+     "answers": [
+      "prononcé",
+      "tenu",
+      "fait"
+     ],
+     "explain": "prononcer / tenir / faire un discours."
+    },
+    {
+     "id": "mp-fr-c1-07-1-4",
+     "type": "gap",
+     "prompt": "Chaque matin, mon père ___ (prendre, présent) son petit-déjeuner à sept heures.",
+     "answers": [
+      "prend"
+     ],
+     "explain": "Se dice prendre le petit-déjeuner."
+    },
+    {
+     "id": "mp-fr-c1-07-1-5",
+     "type": "gap",
+     "prompt": "Cette découverte joue un ___ essentiel en médecine.",
+     "answers": [
+      "rôle"
+     ],
+     "explain": "jouer un rôle: desempeñar un papel."
+    },
+    {
+     "id": "mp-fr-c1-07-1-6",
+     "type": "gap",
+     "prompt": "Il a ___ un effort considérable pour arriver à l'heure.",
+     "answers": [
+      "fait",
+      "fourni",
+      "consenti"
+     ],
+     "explain": "faire un effort."
+    },
+    {
+     "id": "mp-fr-c1-07-1-7",
+     "type": "gap",
+     "prompt": "Nous devons ___ face à une situation inédite.",
+     "answers": [
+      "faire"
+     ],
+     "explain": "faire face à: afrontar."
+    },
+    {
+     "id": "mp-fr-c1-07-1-8",
+     "type": "gap",
+     "prompt": "Mon frère a ___ une promesse à ses parents.",
+     "answers": [
+      "fait"
+     ],
+     "explain": "faire une promesse."
+    },
+    {
+     "id": "mp-fr-c1-07-1-9",
+     "type": "gap",
+     "prompt": "Les deux pays ont ___ un accord après trois ans de négociations.",
+     "answers": [
+      "conclu",
+      "signé",
+      "passé",
+      "trouvé"
+     ],
+     "explain": "conclure un accord."
+    },
+    {
+     "id": "mp-fr-c1-07-1-10",
+     "type": "choice",
+     "prompt": "Elle ___ une grande importance à la ponctualité.",
+     "options": [
+      "accorde",
+      "fait",
+      "met de"
+     ],
+     "answer": 0,
+     "explain": "accorder de l'importance à."
+    },
+    {
+     "id": "mp-fr-c1-07-1-11",
+     "type": "choice",
+     "prompt": "Ce film m'a beaucoup marqué : il m'a ___ envie de voyager.",
+     "options": [
+      "fait",
+      "mis",
+      "donné"
+     ],
+     "answer": 2,
+     "explain": "donner envie de."
+    },
+    {
+     "id": "mp-fr-c1-07-1-12",
+     "type": "choice",
+     "prompt": "« Poser sa candidature » signifie :",
+     "options": [
+      "retirer son nom",
+      "postuler à un emploi",
+      "refuser une offre"
+     ],
+     "answer": 1,
+     "explain": "Presentarse como candidato."
+    },
+    {
+     "id": "mp-fr-c1-07-1-13",
+     "type": "choice",
+     "prompt": "Dans un registre soigné, quel verbe accompagne « une erreur » ?",
+     "options": [
+      "donner",
+      "commettre",
+      "produire"
+     ],
+     "answer": 1,
+     "explain": "commettre / faire une erreur."
+    },
+    {
+     "id": "mp-fr-c1-07-1-14",
+     "type": "fix",
+     "prompt": "Nous avons fait une promenade et après j'ai pris une sieste.",
+     "answers": [
+      "Nous avons fait une promenade et après j'ai fait une sieste.",
+      "Nous avons fait une promenade et après j'ai fait la sieste."
+     ],
+     "explain": "La siesta se «hace»: faire la sieste."
+    },
+    {
+     "id": "mp-fr-c1-07-1-15",
+     "type": "fix",
+     "prompt": "Le maire a pris la parole et a fait une question au public.",
+     "answers": [
+      "Le maire a pris la parole et a posé une question au public."
+     ],
+     "explain": "poser une question."
+    },
+    {
+     "id": "mp-fr-c1-07-1-16",
+     "type": "fix",
+     "prompt": "J'ai tombé amoureux de cette ville.",
+     "answers": [
+      "Je suis tombé amoureux de cette ville."
+     ],
+     "explain": "tomber amoureux va con être."
+    },
+    {
+     "id": "mp-fr-c1-07-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vient",
+      "personnes",
+      "aux",
+      "Cette",
+      "aide",
+      "âgées",
+      "association",
+      "en"
+     ],
+     "answers": [
+      "Cette association vient en aide aux personnes âgées"
+     ],
+     "explain": "venir en aide à: socorrer."
+    },
+    {
+     "id": "mp-fr-c1-07-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "cette",
+      "doit",
+      "de",
+      "leçons",
+      "Le",
+      "les",
+      "crise",
+      "gouvernement",
+      "tirer"
+     ],
+     "answers": [
+      "Le gouvernement doit tirer les leçons de cette crise"
+     ],
+     "explain": "tirer les leçons de."
+    },
+    {
+     "id": "mp-fr-c1-07-1-19",
+     "type": "translate",
+     "prompt": "Tengo que tomar una ducha antes de salir.",
+     "answers": [
+      "Je dois prendre une douche avant de sortir.",
+      "Il faut que je prenne une douche avant de sortir."
+     ],
+     "explain": "prendre une douche."
+    },
+    {
+     "id": "mp-fr-c1-07-1-20",
+     "type": "translate",
+     "prompt": "Ella me hizo un cumplido.",
+     "answers": [
+      "Elle m'a fait un compliment."
+     ],
+     "explain": "faire un compliment."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-07-2",
+   "level": "C1",
+   "group": "Unidad 7 · Expressions et images",
+   "title": "Expresiones idiomáticas en su forma fija",
+   "intro": "No se traducen palabra por palabra: el verbo se conjuga y lo demás queda igual.",
+   "watch": [
+    {
+     "wrong": "Il m'a posé un conejo.",
+     "right": "Il m'a posé un lapin.",
+     "why": "La imagen francesa usa lapin y siempre en francés."
+    },
+    {
+     "wrong": "Ça coûte un œil de la figure.",
+     "right": "Ça coûte les yeux de la tête.",
+     "why": "La forma fija es les yeux de la tête."
+    },
+    {
+     "wrong": "Il pleut des chats et des cordes.",
+     "right": "Il pleut des cordes.",
+     "why": "No se mezclan expresiones de otros idiomas."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-07-2-1",
+     "type": "gap",
+     "prompt": "Ce problème de maths, je l'ai résolu les doigts dans le ___.",
+     "answers": [
+      "nez"
+     ],
+     "explain": "Muy fácilmente."
+    },
+    {
+     "id": "mp-fr-c1-07-2-2",
+     "type": "gap",
+     "prompt": "Arrête de me casser les ___ avec tes questions !",
+     "answers": [
+      "pieds",
+      "oreilles"
+     ],
+     "explain": "Fastidiar (familiar)."
+    },
+    {
+     "id": "mp-fr-c1-07-2-3",
+     "type": "gap",
+     "prompt": "Le dimanche, on adore faire la ___ matinée.",
+     "answers": [
+      "grasse"
+     ],
+     "explain": "Levantarse tarde."
+    },
+    {
+     "id": "mp-fr-c1-07-2-4",
+     "type": "gap",
+     "prompt": "Allez, devine ! Tu donnes ta ___ au chat ?",
+     "answers": [
+      "langue"
+     ],
+     "explain": "Rendirse ante una adivinanza."
+    },
+    {
+     "id": "mp-fr-c1-07-2-5",
+     "type": "gap",
+     "prompt": "Depuis son voyage, Lucie ne pense qu'à ça : elle a la tête dans les ___.",
+     "answers": [
+      "nuages",
+      "étoiles"
+     ],
+     "explain": "Estar en las nubes."
+    },
+    {
+     "id": "mp-fr-c1-07-2-6",
+     "type": "gap",
+     "prompt": "N'en fais pas tout un ___ : ce n'est qu'une tache. (drama, con fromage)",
+     "answers": [
+      "fromage"
+     ],
+     "explain": "En faire tout un fromage: ahogarse en un vaso de agua."
+    },
+    {
+     "id": "mp-fr-c1-07-2-7",
+     "type": "gap",
+     "prompt": "Il ne faut pas vendre la peau de l'___ avant de l'avoir tué.",
+     "answers": [
+      "ours"
+     ],
+     "explain": "No cantar victoria antes de tiempo."
+    },
+    {
+     "id": "mp-fr-c1-07-2-8",
+     "type": "gap",
+     "prompt": "Elle n'a pas sa langue dans sa ___ : elle dit tout ce qu'elle pense.",
+     "answers": [
+      "poche"
+     ],
+     "explain": "No tener pelos en la lengua."
+    },
+    {
+     "id": "mp-fr-c1-07-2-9",
+     "type": "gap",
+     "prompt": "J'ai d'autres ___ à fouetter que tes histoires ! (animales)",
+     "answers": [
+      "chats"
+     ],
+     "explain": "Tener cosas más importantes que hacer."
+    },
+    {
+     "id": "mp-fr-c1-07-2-10",
+     "type": "choice",
+     "prompt": "« Avoir un poil dans la main » veut dire :",
+     "options": [
+      "être très habile",
+      "avoir de la chance",
+      "être très paresseux"
+     ],
+     "answer": 2,
+     "explain": "Ser muy flojo."
+    },
+    {
+     "id": "mp-fr-c1-07-2-11",
+     "type": "choice",
+     "prompt": "« Tomber dans les pommes » veut dire :",
+     "options": [
+      "cueillir des fruits",
+      "s'évanouir",
+      "tomber amoureux"
+     ],
+     "answer": 1,
+     "explain": "Desmayarse."
+    },
+    {
+     "id": "mp-fr-c1-07-2-12",
+     "type": "choice",
+     "prompt": "Quand on dit « c'est la goutte d'eau qui fait déborder le vase », on parle :",
+     "options": [
+      "d'une inondation réelle",
+      "du détail qui fait perdre patience",
+      "d'une petite économie"
+     ],
+     "answer": 1,
+     "explain": "La gota que derrama el vaso."
+    },
+    {
+     "id": "mp-fr-c1-07-2-13",
+     "type": "choice",
+     "prompt": "« Poser un lapin » à quelqu'un signifie :",
+     "options": [
+      "lui poser une question difficile",
+      "lui offrir un animal",
+      "ne pas venir à un rendez-vous"
+     ],
+     "answer": 2,
+     "explain": "Dejar plantado."
+    },
+    {
+     "id": "mp-fr-c1-07-2-14",
+     "type": "fix",
+     "prompt": "Ce voyage nous a coûté les yeux de tête.",
+     "answers": [
+      "Ce voyage nous a coûté les yeux de la tête."
+     ],
+     "explain": "La forma fija lleva el artículo."
+    },
+    {
+     "id": "mp-fr-c1-07-2-15",
+     "type": "fix",
+     "prompt": "Il fait un froid de chien canard.",
+     "answers": [
+      "Il fait un froid de canard."
+     ],
+     "explain": "La expresión es un froid de canard."
+    },
+    {
+     "id": "mp-fr-c1-07-2-16",
+     "type": "fix",
+     "prompt": "Mon voisin m'a donné un coup de la main.",
+     "answers": [
+      "Mon voisin m'a donné un coup de main."
+     ],
+     "explain": "Sin artículo: un coup de main."
+    },
+    {
+     "id": "mp-fr-c1-07-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "la",
+      "charrue",
+      "ne",
+      "faut",
+      "bœufs",
+      "les",
+      "pas",
+      "mettre",
+      "avant",
+      "Il"
+     ],
+     "answers": [
+      "Il ne faut pas mettre la charrue avant les bœufs"
+     ],
+     "explain": "No empezar la casa por el tejado."
+    },
+    {
+     "id": "mp-fr-c1-07-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "la",
+      "vraiment",
+      "verte",
+      "Mon",
+      "a",
+      "main",
+      "grand-père"
+     ],
+     "answers": [
+      "Mon grand-père a vraiment la main verte"
+     ],
+     "explain": "Tener buena mano para las plantas."
+    },
+    {
+     "id": "mp-fr-c1-07-2-19",
+     "type": "translate",
+     "prompt": "No me des lata.",
+     "answers": [
+      "Ne me casse pas les pieds.",
+      "Arrête de me casser les pieds.",
+      "Ne me cassez pas les pieds.",
+      "Arrêtez de me casser les pieds."
+     ],
+     "explain": "casser les pieds: fastidiar."
+    },
+    {
+     "id": "mp-fr-c1-07-2-20",
+     "type": "translate",
+     "prompt": "Fue pan comido.",
+     "answers": [
+      "C'était du gâteau.",
+      "C'était simple comme bonjour.",
+      "Ça a été du gâteau.",
+      "C'était les doigts dans le nez."
+     ],
+     "explain": "c'est du gâteau: es facilísimo."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-07-3",
+   "level": "C1",
+   "group": "Unidad 7 · Expressions et images",
+   "title": "Metáforas y estados de ánimo",
+   "intro": "Temperatura, agua, color y cuerpo sirven para expresar emociones e ideas abstractas.",
+   "watch": [
+    {
+     "wrong": "Je suis très content, je suis aux ángeles.",
+     "right": "Je suis aux anges.",
+     "why": "Se usa anges y sin très."
+    },
+    {
+     "wrong": "Il m'a fait une réception chaude.",
+     "right": "Il m'a réservé un accueil chaleureux.",
+     "why": "chaleureux es la imagen para lo cordial."
+    },
+    {
+     "wrong": "J'ai la peau de poule.",
+     "right": "J'ai la chair de poule.",
+     "why": "La expresión usa chair, no peau."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-07-3-1",
+     "type": "gap",
+     "prompt": "Après la défaite, les joueurs avaient le moral à ___.",
+     "answers": [
+      "zéro"
+     ],
+     "explain": "Ánimo por los suelos."
+    },
+    {
+     "id": "mp-fr-c1-07-3-2",
+     "type": "gap",
+     "prompt": "Elle a vu rouge et la moutarde lui est montée au ___.",
+     "answers": [
+      "nez"
+     ],
+     "explain": "Enojarse de golpe."
+    },
+    {
+     "id": "mp-fr-c1-07-3-3",
+     "type": "gap",
+     "prompt": "Depuis l'annonce, l'entreprise traverse une zone de ___. (turbulencias)",
+     "answers": [
+      "turbulences"
+     ],
+     "explain": "Imagen del vuelo para las crisis."
+    },
+    {
+     "id": "mp-fr-c1-07-3-4",
+     "type": "gap",
+     "prompt": "Son regard ___ m'a fait comprendre que je dérangeais. (helado)",
+     "answers": [
+      "glacial"
+     ],
+     "explain": "Temperatura para la frialdad."
+    },
+    {
+     "id": "mp-fr-c1-07-3-5",
+     "type": "gap",
+     "prompt": "Les idées nouvelles ont fini par germer et porter leurs ___.",
+     "answers": [
+      "fruits"
+     ],
+     "explain": "porter ses fruits: dar resultado."
+    },
+    {
+     "id": "mp-fr-c1-07-3-6",
+     "type": "gap",
+     "prompt": "Ce discours a mis le feu aux ___ : la dispute a éclaté. (pólvora)",
+     "answers": [
+      "poudres"
+     ],
+     "explain": "mettre le feu aux poudres: detonar un conflicto."
+    },
+    {
+     "id": "mp-fr-c1-07-3-7",
+     "type": "gap",
+     "prompt": "Quand il parle de sa fille, il a des ___ dans les yeux. (estrellas)",
+     "answers": [
+      "étoiles"
+     ],
+     "explain": "Ojos brillantes de ilusión."
+    },
+    {
+     "id": "mp-fr-c1-07-3-8",
+     "type": "gap",
+     "prompt": "Depuis ce matin, je broie du ___ : rien ne me fait sourire. (color)",
+     "answers": [
+      "noir"
+     ],
+     "explain": "broyer du noir: ver todo negro."
+    },
+    {
+     "id": "mp-fr-c1-07-3-9",
+     "type": "gap",
+     "prompt": "Ses remarques ont jeté un ___ sur la réunion. (frío)",
+     "answers": [
+      "froid"
+     ],
+     "explain": "jeter un froid: enfriar el ambiente."
+    },
+    {
+     "id": "mp-fr-c1-07-3-10",
+     "type": "choice",
+     "prompt": "« Être aux anges » signifie :",
+     "options": [
+      "être ravi",
+      "être fatigué",
+      "être religieux"
+     ],
+     "answer": 0,
+     "explain": "Estar encantado."
+    },
+    {
+     "id": "mp-fr-c1-07-3-11",
+     "type": "choice",
+     "prompt": "« J'ai la boule au ventre » exprime :",
+     "options": [
+      "la joie",
+      "l'angoisse",
+      "la faim"
+     ],
+     "answer": 1,
+     "explain": "Nudo en el estómago."
+    },
+    {
+     "id": "mp-fr-c1-07-3-12",
+     "type": "choice",
+     "prompt": "« Avoir la pêche » veut dire :",
+     "options": [
+      "être de mauvaise humeur",
+      "avoir envie de fruits",
+      "être plein d'énergie"
+     ],
+     "answer": 2,
+     "explain": "Andar con mucha energía."
+    },
+    {
+     "id": "mp-fr-c1-07-3-13",
+     "type": "choice",
+     "prompt": "Un « accueil glacial » est un accueil :",
+     "options": [
+      "organisé en hiver",
+      "très froid et hostile",
+      "très enthousiaste"
+     ],
+     "answer": 1,
+     "explain": "Indica rechazo o frialdad."
+    },
+    {
+     "id": "mp-fr-c1-07-3-14",
+     "type": "fix",
+     "prompt": "Elle est dans les nubes pendant les réunions.",
+     "answers": [
+      "Elle est dans la lune pendant les réunions.",
+      "Elle est dans les nuages pendant les réunions."
+     ],
+     "explain": "En francés se dice être dans la lune."
+    },
+    {
+     "id": "mp-fr-c1-07-3-15",
+     "type": "fix",
+     "prompt": "Il a gardé sa sang-froid jusqu'au bout.",
+     "answers": [
+      "Il a gardé son sang-froid jusqu'au bout."
+     ],
+     "explain": "sang es masculino."
+    },
+    {
+     "id": "mp-fr-c1-07-3-16",
+     "type": "fix",
+     "prompt": "J'en ai jusqu'au-dessus de la tête de ce bruit.",
+     "answers": [
+      "J'en ai par-dessus la tête de ce bruit."
+     ],
+     "explain": "La locución es par-dessus la tête."
+    },
+    {
+     "id": "mp-fr-c1-07-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "humaine",
+      "chaleur",
+      "Une",
+      "a",
+      "envahi",
+      "la",
+      "vague",
+      "salle",
+      "de"
+     ],
+     "answers": [
+      "Une vague de chaleur humaine a envahi la salle"
+     ],
+     "explain": "vague como imagen de agua."
+    },
+    {
+     "id": "mp-fr-c1-07-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "le",
+      "Son",
+      "resté",
+      "m'est",
+      "mot",
+      "cœur",
+      "sur"
+     ],
+     "answers": [
+      "Son mot m'est resté sur le cœur"
+     ],
+     "explain": "rester sur le cœur: quedarse con el resentimiento."
+    },
+    {
+     "id": "mp-fr-c1-07-3-19",
+     "type": "translate",
+     "prompt": "Se me puso la piel de gallina.",
+     "answers": [
+      "J'ai eu la chair de poule.",
+      "Ça m'a donné la chair de poule.",
+      "J'en ai eu la chair de poule."
+     ],
+     "explain": "avoir la chair de poule."
+    },
+    {
+     "id": "mp-fr-c1-07-3-20",
+     "type": "translate",
+     "prompt": "Estoy hasta el gorro.",
+     "answers": [
+      "J'en ai par-dessus la tête.",
+      "J'en ai ras le bol.",
+      "J'en ai assez.",
+      "J'en ai marre."
+     ],
+     "explain": "en avoir par-dessus la tête."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-08-1",
+   "level": "C1",
+   "group": "Unidad 8 · Enjeux contemporains",
+   "title": "Plan dialéctico, introducción y conclusión",
+   "intro": "Presenta el tema, formula una problemática, anuncia el plan y cierra con balance y apertura.",
+   "watch": [
+    {
+     "wrong": "On se demande si est-ce que la loi suffit.",
+     "right": "On se demande si la loi suffit.",
+     "why": "La pregunta indirecta usa solo si."
+    },
+    {
+     "wrong": "Nous allons voir en premier lieu et après les limites.",
+     "right": "Nous verrons d'abord les avantages, puis les limites.",
+     "why": "El anuncio del plan usa d'abord…, puis…"
+    },
+    {
+     "wrong": "Pour conclure, on peut à dire que non.",
+     "right": "Pour conclure, on peut dire que non.",
+     "why": "pouvoir va seguido de infinitivo sin preposición."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-08-1-1",
+     "type": "gap",
+     "prompt": "La première partie d'un plan dialectique s'appelle la ___.",
+     "answers": [
+      "thèse"
+     ],
+     "explain": "thèse, antithèse, synthèse."
+    },
+    {
+     "id": "mp-fr-c1-08-1-2",
+     "type": "gap",
+     "prompt": "La dernière partie, qui dépasse l'opposition, est la ___.",
+     "answers": [
+      "synthèse"
+     ],
+     "explain": "La synthèse supera la oposición."
+    },
+    {
+     "id": "mp-fr-c1-08-1-3",
+     "type": "gap",
+     "prompt": "La question centrale à laquelle le texte répond est la ___.",
+     "answers": [
+      "problématique"
+     ],
+     "explain": "Es el problema que guía el ensayo."
+    },
+    {
+     "id": "mp-fr-c1-08-1-4",
+     "type": "gap",
+     "prompt": "La première phrase, qui attire le lecteur, est l'___. (gancho)",
+     "answers": [
+      "accroche"
+     ],
+     "explain": "l'accroche abre la introducción."
+    },
+    {
+     "id": "mp-fr-c1-08-1-5",
+     "type": "gap",
+     "prompt": "Nous étudierons d'abord les faits, ___ les conséquences, et enfin les solutions.",
+     "answers": [
+      "puis",
+      "ensuite"
+     ],
+     "explain": "Conectores de secuencia del plan."
+    },
+    {
+     "id": "mp-fr-c1-08-1-6",
+     "type": "gap",
+     "prompt": "En ___, le télétravail n'est ni un remède ni une menace. (en resumen, empieza por d)",
+     "answers": [
+      "définitive"
+     ],
+     "explain": "en définitive: en definitiva."
+    },
+    {
+     "id": "mp-fr-c1-08-1-7",
+     "type": "gap",
+     "prompt": "Reste à ___ comment financer une telle réforme. (saber)",
+     "answers": [
+      "savoir"
+     ],
+     "explain": "Reste à savoir: apertura."
+    },
+    {
+     "id": "mp-fr-c1-08-1-8",
+     "type": "gap",
+     "prompt": "On peut dès lors s'interroger ___ l'efficacité de ces mesures.",
+     "answers": [
+      "sur"
+     ],
+     "explain": "s'interroger sur."
+    },
+    {
+     "id": "mp-fr-c1-08-1-9",
+     "type": "gap",
+     "prompt": "Cette analyse nous amène à nous demander dans quelle mesure l'État ___ (devoir, présent) intervenir.",
+     "answers": [
+      "doit"
+     ],
+     "explain": "Pregunta indirecta con indicativo."
+    },
+    {
+     "id": "mp-fr-c1-08-1-10",
+     "type": "choice",
+     "prompt": "Dans une introduction, on ne doit pas encore :",
+     "options": [
+      "poser la problématique",
+      "donner la réponse définitive",
+      "annoncer le plan"
+     ],
+     "answer": 1,
+     "explain": "La respuesta va en la conclusión."
+    },
+    {
+     "id": "mp-fr-c1-08-1-11",
+     "type": "choice",
+     "prompt": "L'« ouverture » d'une conclusion sert à :",
+     "options": [
+      "répéter l'accroche",
+      "ajouter un argument oublié",
+      "élargir la réflexion"
+     ],
+     "answer": 2,
+     "explain": "Abre hacia un tema más amplio."
+    },
+    {
+     "id": "mp-fr-c1-08-1-12",
+     "type": "choice",
+     "prompt": "Pour annoncer la troisième partie, on écrit :",
+     "options": [
+      "Certes, rien ne prouve que…",
+      "Enfin, nous montrerons que…",
+      "D'emblée, nous concluons que…"
+     ],
+     "answer": 1,
+     "explain": "Enfin ordena la última etapa."
+    },
+    {
+     "id": "mp-fr-c1-08-1-13",
+     "type": "choice",
+     "prompt": "Dans un plan dialectique, l'antithèse sert à :",
+     "options": [
+      "présenter le sujet",
+      "répéter la thèse",
+      "montrer les limites de la thèse"
+     ],
+     "answer": 2,
+     "explain": "La antítesis muestra los límites."
+    },
+    {
+     "id": "mp-fr-c1-08-1-14",
+     "type": "fix",
+     "prompt": "Dans un premier temps, nous allons à présenter le contexte.",
+     "answers": [
+      "Dans un premier temps, nous allons présenter le contexte."
+     ],
+     "explain": "Futuro próximo sin à."
+    },
+    {
+     "id": "mp-fr-c1-08-1-15",
+     "type": "fix",
+     "prompt": "Cet essai pose la question de le logement étudiant.",
+     "answers": [
+      "Cet essai pose la question du logement étudiant."
+     ],
+     "explain": "de + le se contrae en du."
+    },
+    {
+     "id": "mp-fr-c1-08-1-16",
+     "type": "fix",
+     "prompt": "En conclusion, on peut affirmer de que le débat continue.",
+     "answers": [
+      "En conclusion, on peut affirmer que le débat continue."
+     ],
+     "explain": "affirmer que, sin de."
+    },
+    {
+     "id": "mp-fr-c1-08-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "du",
+      "Il",
+      "d'abord",
+      "de",
+      "convient",
+      "définir",
+      "sujet",
+      "les",
+      "termes"
+     ],
+     "answers": [
+      "Il convient d'abord de définir les termes du sujet"
+     ],
+     "explain": "Il convient de + infinitivo."
+    },
+    {
+     "id": "mp-fr-c1-08-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "approfondi",
+      "Cette",
+      "mérite",
+      "examen",
+      "question",
+      "plus",
+      "un"
+     ],
+     "answers": [
+      "Cette question mérite un examen plus approfondi"
+     ],
+     "explain": "mériter + sustantivo."
+    },
+    {
+     "id": "mp-fr-c1-08-1-19",
+     "type": "translate",
+     "prompt": "Primero veremos las causas del problema.",
+     "answers": [
+      "Nous verrons d'abord les causes du problème.",
+      "D'abord, nous verrons les causes du problème.",
+      "Nous examinerons d'abord les causes du problème.",
+      "D'abord, nous examinerons les causes du problème."
+     ],
+     "explain": "Anuncio del plan en futuro."
+    },
+    {
+     "id": "mp-fr-c1-08-1-20",
+     "type": "translate",
+     "prompt": "En conclusión, no existe una solución única.",
+     "answers": [
+      "En conclusion, il n'existe pas de solution unique.",
+      "En conclusion, il n'y a pas de solution unique.",
+      "En définitive, il n'existe pas de solution unique.",
+      "Pour conclure, il n'existe pas de solution unique.",
+      "En conclusion, il n'existe pas une solution unique."
+     ],
+     "explain": "il n'existe pas de."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-08-2",
+   "level": "C1",
+   "group": "Unidad 8 · Enjeux contemporains",
+   "title": "Conceder y refutar",
+   "intro": "Reconoce la objeción antes de rebatirla: certes…, mais; si + adjetivo + que; quel que soit; on ne saurait nier.",
+   "watch": [
+    {
+     "wrong": "Quoi que la mesure soit utile, elle coûte cher.",
+     "right": "Quoique la mesure soit utile, elle coûte cher.",
+     "why": "quoique (aunque) se escribe en una palabra."
+    },
+    {
+     "wrong": "Si utile que est ce projet, il divise.",
+     "right": "Si utile que soit ce projet, il divise.",
+     "why": "si… que pide subjuntivo."
+    },
+    {
+     "wrong": "Certes le chiffre baisse, mais que le problème reste.",
+     "right": "Certes, le chiffre baisse, mais le problème reste.",
+     "why": "Tras mais no se añade que."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-08-2-1",
+     "type": "gap",
+     "prompt": "Aussi surprenant que cela ___ (paraître, subjonctif), la réforme a été acceptée.",
+     "answers": [
+      "paraisse"
+     ],
+     "explain": "aussi… que concesivo pide subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-08-2-2",
+     "type": "gap",
+     "prompt": "Quels que ___ (être) les obstacles, l'association continuera.",
+     "answers": [
+      "soient"
+     ],
+     "explain": "Concuerda con les obstacles."
+    },
+    {
+     "id": "mp-fr-c1-08-2-3",
+     "type": "gap",
+     "prompt": "Quelle que ___ (être) votre opinion, écoutez la mienne.",
+     "answers": [
+      "soit"
+     ],
+     "explain": "quel que soit + nombre singular."
+    },
+    {
+     "id": "mp-fr-c1-08-2-4",
+     "type": "gap",
+     "prompt": "___ que soient ses défauts, ce système protège les plus faibles.",
+     "answers": [
+      "Quels"
+     ],
+     "explain": "défauts es masculino plural."
+    },
+    {
+     "id": "mp-fr-c1-08-2-5",
+     "type": "gap",
+     "prompt": "Bien qu'on ___ (faire) des progrès, l'égalité reste lointaine.",
+     "answers": [
+      "fasse"
+     ],
+     "explain": "bien que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-08-2-6",
+     "type": "gap",
+     "prompt": "Encore que l'argument ___ (avoir) du poids, il ne convainc pas tout le monde.",
+     "answers": [
+      "ait"
+     ],
+     "explain": "encore que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-08-2-7",
+     "type": "gap",
+     "prompt": "L'idée est séduisante ; il n'en ___ pas moins qu'elle est coûteuse.",
+     "answers": [
+      "reste",
+      "demeure"
+     ],
+     "explain": "il n'en reste pas moins que: no deja de ser cierto."
+    },
+    {
+     "id": "mp-fr-c1-08-2-8",
+     "type": "gap",
+     "prompt": "On ne saurait ___ (contester) l'utilité des bibliothèques.",
+     "answers": [
+      "contester"
+     ],
+     "explain": "on ne saurait + infinitivo."
+    },
+    {
+     "id": "mp-fr-c1-08-2-9",
+     "type": "gap",
+     "prompt": "Quoi qu'on ___ (dire), les chiffres sont clairs.",
+     "answers": [
+      "dise"
+     ],
+     "explain": "quoi que: digan lo que digan."
+    },
+    {
+     "id": "mp-fr-c1-08-2-10",
+     "type": "choice",
+     "prompt": "___, les transports gratuits séduisent ; mais qui les paiera ?",
+     "options": [
+      "Car",
+      "Certes",
+      "Donc"
+     ],
+     "answer": 1,
+     "explain": "certes concede antes de objetar."
+    },
+    {
+     "id": "mp-fr-c1-08-2-11",
+     "type": "choice",
+     "prompt": "___ intéressante que soit la proposition, elle arrive trop tard.",
+     "options": [
+      "Tant",
+      "Très",
+      "Si"
+     ],
+     "answer": 2,
+     "explain": "si + adjetivo + que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-08-2-12",
+     "type": "choice",
+     "prompt": "« Cet argument ne résiste pas à l'examen » sert à :",
+     "options": [
+      "réfuter",
+      "concéder",
+      "introduire un exemple"
+     ],
+     "answer": 0,
+     "explain": "Es una fórmula de refutación."
+    },
+    {
+     "id": "mp-fr-c1-08-2-13",
+     "type": "choice",
+     "prompt": "Après « il est vrai que », on emploie normalement :",
+     "options": [
+      "l'indicatif",
+      "l'impératif",
+      "le subjonctif"
+     ],
+     "answer": 0,
+     "explain": "Expresa una certeza."
+    },
+    {
+     "id": "mp-fr-c1-08-2-14",
+     "type": "fix",
+     "prompt": "Même si la loi soit votée, rien ne changera vite.",
+     "answers": [
+      "Même si la loi est votée, rien ne changera vite."
+     ],
+     "explain": "même si va con indicativo."
+    },
+    {
+     "id": "mp-fr-c1-08-2-15",
+     "type": "fix",
+     "prompt": "Malgré que la ville est riche, la précarité persiste.",
+     "answers": [
+      "Bien que la ville soit riche, la précarité persiste.",
+      "Quoique la ville soit riche, la précarité persiste."
+     ],
+     "explain": "Usa bien que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-08-2-16",
+     "type": "fix",
+     "prompt": "Pour autant qu'on le sait, personne n'a protesté.",
+     "answers": [
+      "Pour autant qu'on le sache, personne n'a protesté."
+     ],
+     "explain": "pour autant que + subjuntivo."
+    },
+    {
+     "id": "mp-fr-c1-08-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "modèle",
+      "limites",
+      "d'admettre",
+      "que",
+      "montre",
+      "est",
+      "ce",
+      "ses",
+      "Force"
+     ],
+     "answers": [
+      "Force est d'admettre que ce modèle montre ses limites"
+     ],
+     "explain": "Fórmula fija para admitir un hecho."
+    },
+    {
+     "id": "mp-fr-c1-08-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "saurait",
+      "de",
+      "ce",
+      "ne",
+      "nier",
+      "l'importance",
+      "débat",
+      "On"
+     ],
+     "answers": [
+      "On ne saurait nier l'importance de ce débat"
+     ],
+     "explain": "Sin pas tras on ne saurait."
+    },
+    {
+     "id": "mp-fr-c1-08-2-19",
+     "type": "translate",
+     "prompt": "Es cierto que el internet informa, pero también engaña.",
+     "answers": [
+      "Certes, internet informe, mais il trompe aussi.",
+      "Il est vrai qu'internet informe, mais il trompe aussi.",
+      "Certes, l'internet informe, mais il trompe aussi.",
+      "Certes, Internet informe, mais il peut aussi tromper."
+     ],
+     "explain": "certes…, mais…"
+    },
+    {
+     "id": "mp-fr-c1-08-2-20",
+     "type": "translate",
+     "prompt": "Por muy rico que sea un país, no está a salvo de la pobreza.",
+     "answers": [
+      "Si riche que soit un pays, il n'est pas à l'abri de la pauvreté.",
+      "Aussi riche que soit un pays, il n'est pas à l'abri de la pauvreté."
+     ],
+     "explain": "si/aussi… que + subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-c1-08-3",
+   "level": "C1",
+   "group": "Unidad 8 · Enjeux contemporains",
+   "title": "Temas de sociedad",
+   "intro": "Vocabulario para hablar de desigualdad, precariedad, envejecimiento, medio ambiente y solidaridad.",
+   "watch": [
+    {
+     "wrong": "La inégalité augmente.",
+     "right": "L'inégalité augmente.",
+     "why": "Ante vocal el artículo se elide."
+    },
+    {
+     "wrong": "La envieillissement de la population pose un défi.",
+     "right": "Le vieillissement de la population pose un défi.",
+     "why": "La palabra es le vieillissement, masculino."
+    },
+    {
+     "wrong": "Les gens a peu de pouvoir de achat.",
+     "right": "Les gens ont peu de pouvoir d'achat.",
+     "why": "gens es plural y de se elide."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-c1-08-3-1",
+     "type": "gap",
+     "prompt": "Vivre sans revenu stable ni logement sûr, c'est vivre dans la ___.",
+     "answers": [
+      "précarité"
+     ],
+     "explain": "précarité: precariedad."
+    },
+    {
+     "id": "mp-fr-c1-08-3-2",
+     "type": "gap",
+     "prompt": "Quand les enfants vivent mieux que leurs parents, on parle de mobilité ___.",
+     "answers": [
+      "sociale",
+      "ascendante"
+     ],
+     "explain": "Movilidad social."
+    },
+    {
+     "id": "mp-fr-c1-08-3-3",
+     "type": "gap",
+     "prompt": "Consommer moins d'énergie par choix, c'est pratiquer la ___.",
+     "answers": [
+      "sobriété"
+     ],
+     "explain": "sobriété: consumo moderado."
+    },
+    {
+     "id": "mp-fr-c1-08-3-4",
+     "type": "gap",
+     "prompt": "Aider spontanément ses voisins est un geste de ___.",
+     "answers": [
+      "solidarité"
+     ],
+     "explain": "solidarité: solidaridad."
+    },
+    {
+     "id": "mp-fr-c1-08-3-5",
+     "type": "gap",
+     "prompt": "L'___ entre les femmes et les hommes au travail n'a pas disparu. (desigualdad)",
+     "answers": [
+      "inégalité",
+      "écart",
+      "disparité"
+     ],
+     "explain": "inégalité / disparité / écart."
+    },
+    {
+     "id": "mp-fr-c1-08-3-6",
+     "type": "gap",
+     "prompt": "Les retraités sont plus nombreux : la population ___ (vieillir, présent).",
+     "answers": [
+      "vieillit"
+     ],
+     "explain": "vieillir se conjuga como finir."
+    },
+    {
+     "id": "mp-fr-c1-08-3-7",
+     "type": "gap",
+     "prompt": "Le ___ de chômage a légèrement diminué.",
+     "answers": [
+      "taux"
+     ],
+     "explain": "le taux: la tasa."
+    },
+    {
+     "id": "mp-fr-c1-08-3-8",
+     "type": "gap",
+     "prompt": "Dans les campagnes, de nombreux services publics ___ (disparaître, présent).",
+     "answers": [
+      "disparaissent"
+     ],
+     "explain": "disparaître: ils disparaissent."
+    },
+    {
+     "id": "mp-fr-c1-08-3-9",
+     "type": "gap",
+     "prompt": "Il faut lutter contre l'___ des personnes âgées qui vivent seules. (aislamiento)",
+     "answers": [
+      "isolement"
+     ],
+     "explain": "isolement: aislamiento."
+    },
+    {
+     "id": "mp-fr-c1-08-3-10",
+     "type": "choice",
+     "prompt": "Une personne « démunie » est une personne qui :",
+     "options": [
+      "manque de ressources",
+      "dirige une association",
+      "possède beaucoup"
+     ],
+     "answer": 0,
+     "explain": "démuni: desamparado."
+    },
+    {
+     "id": "mp-fr-c1-08-3-11",
+     "type": "choice",
+     "prompt": "« L'essor » d'une activité, c'est :",
+     "options": [
+      "sa disparition",
+      "son interdiction",
+      "son développement rapide"
+     ],
+     "answer": 2,
+     "explain": "essor: auge."
+    },
+    {
+     "id": "mp-fr-c1-08-3-12",
+     "type": "choice",
+     "prompt": "Le « bénévole » est quelqu'un qui :",
+     "options": [
+      "cherche un emploi",
+      "travaille sans être payé",
+      "reçoit une aide de l'État"
+     ],
+     "answer": 1,
+     "explain": "Voluntario."
+    },
+    {
+     "id": "mp-fr-c1-08-3-13",
+     "type": "choice",
+     "prompt": "La « fracture numérique » désigne :",
+     "options": [
+      "la panne d'un ordinateur",
+      "l'inégalité d'accès aux technologies",
+      "la vente en ligne"
+     ],
+     "answer": 1,
+     "explain": "Brecha digital."
+    },
+    {
+     "id": "mp-fr-c1-08-3-14",
+     "type": "fix",
+     "prompt": "Les citoyennes et les citoyens doivent participer à la démocracie.",
+     "answers": [
+      "Les citoyennes et les citoyens doivent participer à la démocratie."
+     ],
+     "explain": "Se escribe démocratie, con t."
+    },
+    {
+     "id": "mp-fr-c1-08-3-15",
+     "type": "fix",
+     "prompt": "La plupart des jeunes s'inquiète pour l'environnement.",
+     "answers": [
+      "La plupart des jeunes s'inquiètent pour l'environnement."
+     ],
+     "explain": "la plupart des + plural pide verbo en plural."
+    },
+    {
+     "id": "mp-fr-c1-08-3-16",
+     "type": "fix",
+     "prompt": "Le gouvernement veut augmenter le pouvoir de achat.",
+     "answers": [
+      "Le gouvernement veut augmenter le pouvoir d'achat."
+     ],
+     "explain": "de se elide ante vocal."
+    },
+    {
+     "id": "mp-fr-c1-08-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "coût",
+      "Le",
+      "lourdement",
+      "ménages",
+      "jeunes",
+      "les",
+      "pèse",
+      "logement",
+      "sur",
+      "du"
+     ],
+     "answers": [
+      "Le coût du logement pèse lourdement sur les jeunes ménages"
+     ],
+     "explain": "peser sur: afectar, gravar."
+    },
+    {
+     "id": "mp-fr-c1-08-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "des",
+      "associations",
+      "Ces",
+      "tissent",
+      "les",
+      "entre",
+      "liens",
+      "générations"
+     ],
+     "answers": [
+      "Ces associations tissent des liens entre les générations"
+     ],
+     "explain": "tisser des liens: crear vínculos."
+    },
+    {
+     "id": "mp-fr-c1-08-3-19",
+     "type": "translate",
+     "prompt": "La pobreza afecta a muchas familias.",
+     "answers": [
+      "La pauvreté touche beaucoup de familles.",
+      "La pauvreté touche de nombreuses familles.",
+      "La pauvreté affecte beaucoup de familles.",
+      "La pauvreté affecte de nombreuses familles.",
+      "La pauvreté frappe de nombreuses familles."
+     ],
+     "explain": "toucher: afectar."
+    },
+    {
+     "id": "mp-fr-c1-08-3-20",
+     "type": "translate",
+     "prompt": "Debemos proteger el medio ambiente.",
+     "answers": [
+      "Nous devons protéger l'environnement.",
+      "On doit protéger l'environnement.",
+      "Il faut protéger l'environnement."
+     ],
+     "explain": "l'environnement."
+    }
+   ]
+  }
+ ]
+}

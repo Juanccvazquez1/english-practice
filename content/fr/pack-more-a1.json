@@ -1,0 +1,7159 @@
+{
+ "id": "more-a1",
+ "title": "Más práctica · A1",
+ "desc": "Ejercicios extra de cada unidad de A1.",
+ "home": "a1",
+ "intro": "Un tema por cada parte de la unidad. Cada práctica trae TODOS los ejercicios del tema: primero los que fallaste, luego los nuevos.",
+ "sets": [
+  {
+   "id": "mp-fr-a1-01-1",
+   "level": "A1",
+   "group": "Unidad 1 · Bonjour !",
+   "title": "El verbo être y los pronombres sujeto",
+   "intro": "Être sirve para decir quién eres, de dónde eres y dónde estás. En francés el sujeto no se omite; tu es informal y vous es formal o plural.",
+   "watch": [
+    {
+     "wrong": "Suis étudiant.",
+     "right": "Je suis étudiant.",
+     "why": "El sujeto es obligatorio."
+    },
+    {
+     "wrong": "Tu êtes prêt ?",
+     "right": "Tu es prêt ?",
+     "why": "Con tu la forma es es; êtes va con vous."
+    },
+    {
+     "wrong": "Nous somme ici.",
+     "right": "Nous sommes ici.",
+     "why": "La forma de nous termina en -s."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-01-1-1",
+     "type": "gap",
+     "prompt": "Je ___ (être) professeur.",
+     "answers": [
+      "suis"
+     ],
+     "explain": "Con je: suis."
+    },
+    {
+     "id": "mp-fr-a1-01-1-2",
+     "type": "gap",
+     "prompt": "Tu ___ (être) très sympathique.",
+     "answers": [
+      "es"
+     ],
+     "explain": "Con tu: es."
+    },
+    {
+     "id": "mp-fr-a1-01-1-3",
+     "type": "gap",
+     "prompt": "Mon ami Lucas ___ (être) en classe.",
+     "answers": [
+      "est"
+     ],
+     "explain": "Un nombre en singular usa est."
+    },
+    {
+     "id": "mp-fr-a1-01-1-4",
+     "type": "gap",
+     "prompt": "Nous ___ (être) à Marseille.",
+     "answers": [
+      "sommes"
+     ],
+     "explain": "Con nous: sommes."
+    },
+    {
+     "id": "mp-fr-a1-01-1-5",
+     "type": "gap",
+     "prompt": "Vous ___ (être) le nouveau directeur ?",
+     "answers": [
+      "êtes"
+     ],
+     "explain": "Con vous: êtes."
+    },
+    {
+     "id": "mp-fr-a1-01-1-6",
+     "type": "gap",
+     "prompt": "Sarah et Manon ___ (être) à la maison.",
+     "answers": [
+      "sont"
+     ],
+     "explain": "Dos personas: sont."
+    },
+    {
+     "id": "mp-fr-a1-01-1-7",
+     "type": "gap",
+     "prompt": "Voici Julien. ___ est journaliste.",
+     "answers": [
+      "Il"
+     ],
+     "explain": "Julien es hombre: il."
+    },
+    {
+     "id": "mp-fr-a1-01-1-8",
+     "type": "gap",
+     "prompt": "Voici Camille et Louise. ___ sont dentistes.",
+     "answers": [
+      "Elles"
+     ],
+     "explain": "Grupo solo femenino: elles."
+    },
+    {
+     "id": "mp-fr-a1-01-1-9",
+     "type": "gap",
+     "prompt": "Toi et moi, ___ sommes dans la même classe.",
+     "answers": [
+      "nous"
+     ],
+     "explain": "Toi et moi equivale a nous."
+    },
+    {
+     "id": "mp-fr-a1-01-1-10",
+     "type": "choice",
+     "prompt": "Saludas al director de tu escuela: « ___ êtes monsieur Girard ? »",
+     "options": [
+      "Tu",
+      "Vous",
+      "Il"
+     ],
+     "answer": 1,
+     "explain": "A un desconocido o superior se le trata de vous."
+    },
+    {
+     "id": "mp-fr-a1-01-1-11",
+     "type": "choice",
+     "prompt": "Hablas con tu hermanito: « ___ es où ? »",
+     "options": [
+      "Elle",
+      "Tu",
+      "Vous"
+     ],
+     "answer": 1,
+     "explain": "En familia se usa tu, y es va con tu."
+    },
+    {
+     "id": "mp-fr-a1-01-1-12",
+     "type": "choice",
+     "prompt": "Paul et Marie ___ en vacances.",
+     "options": [
+      "sont",
+      "est",
+      "êtes"
+     ],
+     "answer": 0,
+     "explain": "Sujeto plural: sont."
+    },
+    {
+     "id": "mp-fr-a1-01-1-13",
+     "type": "choice",
+     "prompt": "En lenguaje coloquial, « On est prêts » significa…",
+     "options": [
+      "Estamos listos",
+      "Ellos están listos",
+      "Ustedes están listos"
+     ],
+     "answer": 0,
+     "explain": "On equivale a nosotros en la conversación."
+    },
+    {
+     "id": "mp-fr-a1-01-1-14",
+     "type": "fix",
+     "prompt": "Suis de Guadalajara.",
+     "answers": [
+      "Je suis de Guadalajara."
+     ],
+     "explain": "El francés necesita el sujeto."
+    },
+    {
+     "id": "mp-fr-a1-01-1-15",
+     "type": "fix",
+     "prompt": "Vous es très gentil.",
+     "answers": [
+      "Vous êtes très gentil.",
+      "Tu es très gentil."
+     ],
+     "explain": "Vous va con êtes."
+    },
+    {
+     "id": "mp-fr-a1-01-1-16",
+     "type": "fix",
+     "prompt": "Les garçons est dans la classe.",
+     "answers": [
+      "Les garçons sont dans la classe."
+     ],
+     "explain": "Sujeto plural: sont."
+    },
+    {
+     "id": "mp-fr-a1-01-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "pas",
+      "sommes",
+      "ne",
+      "retard",
+      "en",
+      "Nous"
+     ],
+     "answers": [
+      "Nous ne sommes pas en retard."
+     ],
+     "explain": "Ne y pas rodean al verbo."
+    },
+    {
+     "id": "mp-fr-a1-01-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Elle",
+      "à",
+      "la",
+      "n'est",
+      "maison",
+      "pas"
+     ],
+     "answers": [
+      "Elle n'est pas à la maison."
+     ],
+     "explain": "Ante vocal, ne se vuelve n'."
+    },
+    {
+     "id": "mp-fr-a1-01-1-19",
+     "type": "translate",
+     "prompt": "Nosotros estamos en clase.",
+     "answers": [
+      "Nous sommes en classe.",
+      "On est en classe.",
+      "Nous sommes en cours.",
+      "On est en cours."
+     ],
+     "explain": "Nous sommes o, coloquialmente, on est."
+    },
+    {
+     "id": "mp-fr-a1-01-1-20",
+     "type": "translate",
+     "prompt": "¿Estás listo?",
+     "answers": [
+      "Tu es prêt ?",
+      "Es-tu prêt ?",
+      "Est-ce que tu es prêt ?",
+      "Tu es prête ?",
+      "Es-tu prête ?",
+      "Est-ce que tu es prête ?",
+      "Vous êtes prêt ?",
+      "Êtes-vous prêt ?",
+      "Est-ce que vous êtes prêt ?",
+      "Vous êtes prête ?",
+      "Êtes-vous prête ?",
+      "Est-ce que vous êtes prête ?"
+     ],
+     "explain": "Estar listo se dice être prêt."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-01-2",
+   "level": "A1",
+   "group": "Unidad 1 · Bonjour !",
+   "title": "Saludos, presentaciones y s'appeler",
+   "intro": "Para presentarte usa s'appeler, un verbo que lleva pronombre: je m'appelle. Elige el saludo según la hora y la confianza.",
+   "watch": [
+    {
+     "wrong": "Je appelle Diego.",
+     "right": "Je m'appelle Diego.",
+     "why": "Falta el pronombre me, que se elide ante vocal."
+    },
+    {
+     "wrong": "Tu s'appelles comment ?",
+     "right": "Tu t'appelles comment ?",
+     "why": "Con tu el pronombre es te (t')."
+    },
+    {
+     "wrong": "Bonne nuit ! (al llegar a cenar)",
+     "right": "Bonsoir !",
+     "why": "Bonne nuit solo es para irse a dormir."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-01-2-1",
+     "type": "gap",
+     "prompt": "Je ___ (s'appeler) Valentina.",
+     "answers": [
+      "m'appelle"
+     ],
+     "explain": "Con je: m'appelle."
+    },
+    {
+     "id": "mp-fr-a1-01-2-2",
+     "type": "gap",
+     "prompt": "Et toi, tu ___ (s'appeler) comment ?",
+     "answers": [
+      "t'appelles"
+     ],
+     "explain": "Con tu: t'appelles."
+    },
+    {
+     "id": "mp-fr-a1-01-2-3",
+     "type": "gap",
+     "prompt": "La professeure ___ (s'appeler) madame Roux.",
+     "answers": [
+      "s'appelle"
+     ],
+     "explain": "Con la tercera persona: s'appelle."
+    },
+    {
+     "id": "mp-fr-a1-01-2-4",
+     "type": "gap",
+     "prompt": "Mes deux voisines ___ (s'appeler) Anne et Lise.",
+     "answers": [
+      "s'appellent"
+     ],
+     "explain": "Con elles: s'appellent."
+    },
+    {
+     "id": "mp-fr-a1-01-2-5",
+     "type": "gap",
+     "prompt": "Nous nous ___ (appeler) Ortiz.",
+     "answers": [
+      "appelons"
+     ],
+     "explain": "Con nous se escribe con una sola l."
+    },
+    {
+     "id": "mp-fr-a1-01-2-6",
+     "type": "gap",
+     "prompt": "Comment vous vous ___ (appeler), monsieur ?",
+     "answers": [
+      "appelez"
+     ],
+     "explain": "Con vous: appelez."
+    },
+    {
+     "id": "mp-fr-a1-01-2-7",
+     "type": "gap",
+     "prompt": "Bonjour, je suis Nicolas. — ___ ! (encantado)",
+     "answers": [
+      "Enchanté",
+      "Enchantée"
+     ],
+     "explain": "Enchanté(e) equivale a mucho gusto."
+    },
+    {
+     "id": "mp-fr-a1-01-2-8",
+     "type": "gap",
+     "prompt": "Comment ___-vous, madame ? (formal: ¿cómo está?)",
+     "answers": [
+      "allez"
+     ],
+     "explain": "Comment allez-vous ? es el saludo formal."
+    },
+    {
+     "id": "mp-fr-a1-01-2-9",
+     "type": "gap",
+     "prompt": "Merci pour le café ! — De ___ ! (de nada)",
+     "answers": [
+      "rien"
+     ],
+     "explain": "De rien significa de nada."
+    },
+    {
+     "id": "mp-fr-a1-01-2-10",
+     "type": "choice",
+     "prompt": "Al despedirte de un compañero que verás más tarde hoy, dices:",
+     "options": [
+      "Bonne nuit !",
+      "À plus tard !",
+      "À demain !"
+     ],
+     "answer": 1,
+     "explain": "À plus tard es hasta más tarde."
+    },
+    {
+     "id": "mp-fr-a1-01-2-11",
+     "type": "choice",
+     "prompt": "Chocas sin querer con una señora. Le dices:",
+     "options": [
+      "Pardon !",
+      "De rien !",
+      "Salut !"
+     ],
+     "answer": 0,
+     "explain": "Pardon sirve para disculparse."
+    },
+    {
+     "id": "mp-fr-a1-01-2-12",
+     "type": "choice",
+     "prompt": "Para preguntar cómo se escribe un nombre dices:",
+     "options": [
+      "Comment ça va ?",
+      "Tu es d'où ?",
+      "Ça s'écrit comment ?"
+     ],
+     "answer": 2,
+     "explain": "S'écrire significa escribirse."
+    },
+    {
+     "id": "mp-fr-a1-01-2-13",
+     "type": "choice",
+     "prompt": "A un amigo le preguntas de dónde es:",
+     "options": [
+      "Tu vas bien ?",
+      "Tu es d'où ?",
+      "Tu es qui ?"
+     ],
+     "answer": 1,
+     "explain": "D'où significa de dónde."
+    },
+    {
+     "id": "mp-fr-a1-01-2-14",
+     "type": "fix",
+     "prompt": "Je appelle Ricardo.",
+     "answers": [
+      "Je m'appelle Ricardo."
+     ],
+     "explain": "S'appeler necesita su pronombre: m'."
+    },
+    {
+     "id": "mp-fr-a1-01-2-15",
+     "type": "fix",
+     "prompt": "Il m'appelle Bruno. (él se llama Bruno)",
+     "answers": [
+      "Il s'appelle Bruno."
+     ],
+     "explain": "Con il el pronombre es se (s')."
+    },
+    {
+     "id": "mp-fr-a1-01-2-16",
+     "type": "fix",
+     "prompt": "Comment t'appelles vous ?",
+     "answers": [
+      "Comment vous appelez-vous ?",
+      "Comment vous vous appelez ?",
+      "Vous vous appelez comment ?",
+      "Comment tu t'appelles ?",
+      "Tu t'appelles comment ?"
+     ],
+     "explain": "Pronombre y verbo deben concordar."
+    },
+    {
+     "id": "mp-fr-a1-01-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "que",
+      "Comment",
+      "tu",
+      "t'appelles",
+      "est-ce"
+     ],
+     "answers": [
+      "Comment est-ce que tu t'appelles ?"
+     ],
+     "explain": "Con est-ce que no se invierte el sujeto."
+    },
+    {
+     "id": "mp-fr-a1-01-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "merci",
+      "très",
+      "Je",
+      "vais",
+      "bien"
+     ],
+     "answers": [
+      "Je vais très bien merci.",
+      "Merci, je vais très bien."
+     ],
+     "explain": "Je vais bien es la respuesta a ça va."
+    },
+    {
+     "id": "mp-fr-a1-01-2-19",
+     "type": "translate",
+     "prompt": "Buenas noches, señora. (al llegar)",
+     "answers": [
+      "Bonsoir, madame."
+     ],
+     "explain": "Bonsoir se usa al saludar en la tarde o noche."
+    },
+    {
+     "id": "mp-fr-a1-01-2-20",
+     "type": "translate",
+     "prompt": "Me llamo Fernanda, ¿y usted?",
+     "answers": [
+      "Je m'appelle Fernanda, et vous ?",
+      "Moi, je m'appelle Fernanda, et vous ?"
+     ],
+     "explain": "Et vous ? devuelve la pregunta con cortesía."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-01-3",
+   "level": "A1",
+   "group": "Unidad 1 · Bonjour !",
+   "title": "Nacionalidades en masculino y femenino",
+   "intro": "El adjetivo de nacionalidad concuerda con la persona: casi siempre se añade -e en femenino y -s en plural. Se escribe con minúscula.",
+   "watch": [
+    {
+     "wrong": "Elle est Mexicaine.",
+     "right": "Elle est mexicaine.",
+     "why": "El adjetivo de nacionalidad va en minúscula."
+    },
+    {
+     "wrong": "Elle est italien.",
+     "right": "Elle est italienne.",
+     "why": "Las terminadas en -ien hacen -ienne."
+    },
+    {
+     "wrong": "Elle est belgee.",
+     "right": "Elle est belge.",
+     "why": "Si ya termina en -e, no cambia."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-01-3-1",
+     "type": "gap",
+     "prompt": "Diego est de Mexico : il est ___.",
+     "answers": [
+      "mexicain"
+     ],
+     "explain": "Masculino: mexicain."
+    },
+    {
+     "id": "mp-fr-a1-01-3-2",
+     "type": "gap",
+     "prompt": "Claire est de Paris : elle est ___.",
+     "answers": [
+      "française",
+      "parisienne"
+     ],
+     "explain": "Femenino: française."
+    },
+    {
+     "id": "mp-fr-a1-01-3-3",
+     "type": "gap",
+     "prompt": "Giulia est de Rome : elle est ___.",
+     "answers": [
+      "italienne",
+      "romaine"
+     ],
+     "explain": "Italien hace italienne."
+    },
+    {
+     "id": "mp-fr-a1-01-3-4",
+     "type": "gap",
+     "prompt": "Oliver est de Toronto : il est ___. (país: le Canada)",
+     "answers": [
+      "canadien"
+     ],
+     "explain": "Masculino: canadien."
+    },
+    {
+     "id": "mp-fr-a1-01-3-5",
+     "type": "gap",
+     "prompt": "Carmen et Pilar sont de Madrid : elles sont ___.",
+     "answers": [
+      "espagnoles",
+      "madrilènes"
+     ],
+     "explain": "Femenino plural: espagnoles."
+    },
+    {
+     "id": "mp-fr-a1-01-3-6",
+     "type": "gap",
+     "prompt": "Louis et Arthur sont de Bruxelles : ils sont ___. (país: la Belgique)",
+     "answers": [
+      "belges",
+      "bruxellois"
+     ],
+     "explain": "Plural: belges."
+    },
+    {
+     "id": "mp-fr-a1-01-3-7",
+     "type": "gap",
+     "prompt": "John est de Londres : il est ___. (inglés)",
+     "answers": [
+      "anglais"
+     ],
+     "explain": "Inglés se dice anglais."
+    },
+    {
+     "id": "mp-fr-a1-01-3-8",
+     "type": "gap",
+     "prompt": "Emily est de Londres : elle est ___. (inglesa)",
+     "answers": [
+      "anglaise"
+     ],
+     "explain": "Anglais + e."
+    },
+    {
+     "id": "mp-fr-a1-01-3-9",
+     "type": "gap",
+     "prompt": "Hans est de Berlin : il est ___. (alemán)",
+     "answers": [
+      "allemand"
+     ],
+     "explain": "Alemán: allemand."
+    },
+    {
+     "id": "mp-fr-a1-01-3-10",
+     "type": "choice",
+     "prompt": "Greta est de Munich : elle est…",
+     "options": [
+      "allemande",
+      "allemands",
+      "allemand"
+     ],
+     "answer": 0,
+     "explain": "Femenino: se añade -e."
+    },
+    {
+     "id": "mp-fr-a1-01-3-11",
+     "type": "choice",
+     "prompt": "Mes parents sont de Puebla : ils sont…",
+     "options": [
+      "mexicains",
+      "mexicaines",
+      "mexicaine"
+     ],
+     "answer": 0,
+     "explain": "Grupo mixto: masculino plural."
+    },
+    {
+     "id": "mp-fr-a1-01-3-12",
+     "type": "choice",
+     "prompt": "¿Cuál es el femenino de « américain »?",
+     "options": [
+      "américaine",
+      "américainne",
+      "américaines"
+     ],
+     "answer": 0,
+     "explain": "Basta añadir -e."
+    },
+    {
+     "id": "mp-fr-a1-01-3-13",
+     "type": "choice",
+     "prompt": "En « française », la s ___.",
+     "options": [
+      "suena como sh",
+      "suena como z",
+      "es muda"
+     ],
+     "answer": 1,
+     "explain": "La -e final hace sonar la consonante, aquí como z."
+    },
+    {
+     "id": "mp-fr-a1-01-3-14",
+     "type": "fix",
+     "prompt": "Lucie est canadien.",
+     "answers": [
+      "Lucie est canadienne."
+     ],
+     "explain": "Femenino de canadien: canadienne."
+    },
+    {
+     "id": "mp-fr-a1-01-3-15",
+     "type": "fix",
+     "prompt": "Ma sœur et moi, nous sommes mexicain.",
+     "answers": [
+      "Ma sœur et moi, nous sommes mexicaines.",
+      "Ma sœur et moi, nous sommes mexicains."
+     ],
+     "explain": "Con nous el adjetivo va en plural."
+    },
+    {
+     "id": "mp-fr-a1-01-3-16",
+     "type": "fix",
+     "prompt": "Sofía et Renata sont colombiens.",
+     "answers": [
+      "Sofía et Renata sont colombiennes."
+     ],
+     "explain": "Dos mujeres: femenino plural."
+    },
+    {
+     "id": "mp-fr-a1-01-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "professeur",
+      "n'est",
+      "Mon",
+      "pas",
+      "anglais"
+     ],
+     "answers": [
+      "Mon professeur n'est pas anglais."
+     ],
+     "explain": "Ne… pas rodea al verbo est."
+    },
+    {
+     "id": "mp-fr-a1-01-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "que",
+      "américaine",
+      "vous",
+      "Est-ce",
+      "êtes"
+     ],
+     "answers": [
+      "Est-ce que vous êtes américaine ?"
+     ],
+     "explain": "Est-ce que se coloca antes del sujeto."
+    },
+    {
+     "id": "mp-fr-a1-01-3-19",
+     "type": "translate",
+     "prompt": "Ella es española.",
+     "answers": [
+      "Elle est espagnole."
+     ],
+     "explain": "Femenino: espagnole."
+    },
+    {
+     "id": "mp-fr-a1-01-3-20",
+     "type": "translate",
+     "prompt": "Nosotros no somos franceses.",
+     "answers": [
+      "Nous ne sommes pas français.",
+      "Nous ne sommes pas françaises.",
+      "On n'est pas français.",
+      "On n'est pas françaises."
+     ],
+     "explain": "Français no cambia en masculino plural."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-02-1",
+   "level": "A1",
+   "group": "Unidad 2 · Ma famille",
+   "title": "Avoir y la edad",
+   "intro": "Avoir significa tener. La edad se expresa con avoir y la palabra ans, que no puede faltar.",
+   "watch": [
+    {
+     "wrong": "Je suis vingt ans.",
+     "right": "J'ai vingt ans.",
+     "why": "La edad se dice con avoir."
+    },
+    {
+     "wrong": "J'ai trente.",
+     "right": "J'ai trente ans.",
+     "why": "No se omite la palabra ans."
+    },
+    {
+     "wrong": "Ils sont deux chiens.",
+     "right": "Ils ont deux chiens.",
+     "why": "Tener se dice avoir; no confundas ont con sont."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-02-1-1",
+     "type": "gap",
+     "prompt": "J'___ (avoir) un petit appartement.",
+     "answers": [
+      "ai"
+     ],
+     "explain": "Con je: j'ai."
+    },
+    {
+     "id": "mp-fr-a1-02-1-2",
+     "type": "gap",
+     "prompt": "Est-ce que tu ___ (avoir) un vélo ?",
+     "answers": [
+      "as"
+     ],
+     "explain": "Con tu: as."
+    },
+    {
+     "id": "mp-fr-a1-02-1-3",
+     "type": "gap",
+     "prompt": "Ma voisine ___ (avoir) trois chats.",
+     "answers": [
+      "a"
+     ],
+     "explain": "Con la tercera persona singular: a."
+    },
+    {
+     "id": "mp-fr-a1-02-1-4",
+     "type": "gap",
+     "prompt": "Nous ___ (avoir) des amis à Lille.",
+     "answers": [
+      "avons"
+     ],
+     "explain": "Con nous: avons."
+    },
+    {
+     "id": "mp-fr-a1-02-1-5",
+     "type": "gap",
+     "prompt": "Vous ___ (avoir) une belle famille.",
+     "answers": [
+      "avez"
+     ],
+     "explain": "Con vous: avez."
+    },
+    {
+     "id": "mp-fr-a1-02-1-6",
+     "type": "gap",
+     "prompt": "Les enfants ___ (avoir) un lapin blanc.",
+     "answers": [
+      "ont"
+     ],
+     "explain": "Con ils: ont."
+    },
+    {
+     "id": "mp-fr-a1-02-1-7",
+     "type": "gap",
+     "prompt": "Mon père a 45 ans : il a quarante-___ ans.",
+     "answers": [
+      "cinq"
+     ],
+     "explain": "45 es quarante-cinq."
+    },
+    {
+     "id": "mp-fr-a1-02-1-8",
+     "type": "gap",
+     "prompt": "Ma tante a 31 ans : elle a trente ___ ans.",
+     "answers": [
+      "et un"
+     ],
+     "explain": "En 31 se usa et un."
+    },
+    {
+     "id": "mp-fr-a1-02-1-9",
+     "type": "gap",
+     "prompt": "Mon oncle a 62 ans : il a ___-deux ans.",
+     "answers": [
+      "soixante"
+     ],
+     "explain": "60 es soixante."
+    },
+    {
+     "id": "mp-fr-a1-02-1-10",
+     "type": "choice",
+     "prompt": "Para preguntar la edad a un amigo dices:",
+     "options": [
+      "Tu as combien d'année ?",
+      "Tu as quel âge ?",
+      "Tu es quel âge ?"
+     ],
+     "answer": 1,
+     "explain": "Se pregunta con avoir y quel âge."
+    },
+    {
+     "id": "mp-fr-a1-02-1-11",
+     "type": "choice",
+     "prompt": "Cinquante-quatre es…",
+     "options": [
+      "54",
+      "45",
+      "44"
+     ],
+     "answer": 0,
+     "explain": "Cinquante es 50."
+    },
+    {
+     "id": "mp-fr-a1-02-1-12",
+     "type": "choice",
+     "prompt": "Ana et Luis ___ dix-neuf ans.",
+     "options": [
+      "ont",
+      "sont",
+      "avons"
+     ],
+     "answer": 0,
+     "explain": "Edad con avoir: ont."
+    },
+    {
+     "id": "mp-fr-a1-02-1-13",
+     "type": "choice",
+     "prompt": "« Elle a un an » significa…",
+     "options": [
+      "Está sola",
+      "Tiene un año",
+      "Es el primer año"
+     ],
+     "answer": 1,
+     "explain": "Un an es un año."
+    },
+    {
+     "id": "mp-fr-a1-02-1-14",
+     "type": "fix",
+     "prompt": "Mon fils est six ans.",
+     "answers": [
+      "Mon fils a six ans."
+     ],
+     "explain": "La edad se dice con avoir."
+    },
+    {
+     "id": "mp-fr-a1-02-1-15",
+     "type": "fix",
+     "prompt": "J'ai quarante et deux ans.",
+     "answers": [
+      "J'ai quarante-deux ans."
+     ],
+     "explain": "Et solo se usa con un: quarante et un."
+    },
+    {
+     "id": "mp-fr-a1-02-1-16",
+     "type": "fix",
+     "prompt": "Nous avons trente an.",
+     "answers": [
+      "Nous avons trente ans."
+     ],
+     "explain": "An lleva -s en plural."
+    },
+    {
+     "id": "mp-fr-a1-02-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "un",
+      "avez",
+      "vous",
+      "chien",
+      "Est-ce",
+      "que"
+     ],
+     "answers": [
+      "Est-ce que vous avez un chien ?"
+     ],
+     "explain": "Est-ce que va antes del sujeto."
+    },
+    {
+     "id": "mp-fr-a1-02-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ans",
+      "a",
+      "grand",
+      "Mon",
+      "vingt-trois",
+      "frère"
+     ],
+     "answers": [
+      "Mon grand frère a vingt-trois ans."
+     ],
+     "explain": "El orden es sujeto, verbo y edad."
+    },
+    {
+     "id": "mp-fr-a1-02-1-19",
+     "type": "translate",
+     "prompt": "Tengo cincuenta años.",
+     "answers": [
+      "J'ai cinquante ans.",
+      "Moi, j'ai cinquante ans."
+     ],
+     "explain": "J'ai + número + ans."
+    },
+    {
+     "id": "mp-fr-a1-02-1-20",
+     "type": "translate",
+     "prompt": "Tenemos dos gatos pequeños.",
+     "answers": [
+      "Nous avons deux petits chats.",
+      "On a deux petits chats."
+     ],
+     "explain": "Petit va antes del sustantivo."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-02-2",
+   "level": "A1",
+   "group": "Unidad 2 · Ma famille",
+   "title": "Artículos y género",
+   "intro": "Todo sustantivo francés es masculino o femenino: apréndelo con su artículo. En plural se usan les y des.",
+   "watch": [
+    {
+     "wrong": "la garçon",
+     "right": "le garçon",
+     "why": "Garçon es masculino."
+    },
+    {
+     "wrong": "le oncle",
+     "right": "l'oncle",
+     "why": "Ante vocal, le y la se vuelven l'."
+    },
+    {
+     "wrong": "un sœur",
+     "right": "une sœur",
+     "why": "Sœur es femenino: une."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-02-2-1",
+     "type": "gap",
+     "prompt": "___ grand-mère de Léo est très drôle. (artículo definido)",
+     "answers": [
+      "La"
+     ],
+     "explain": "Grand-mère es femenino: la."
+    },
+    {
+     "id": "mp-fr-a1-02-2-2",
+     "type": "gap",
+     "prompt": "___ mari de Sophie est anglais. (artículo definido)",
+     "answers": [
+      "Le"
+     ],
+     "explain": "Mari es masculino: le."
+    },
+    {
+     "id": "mp-fr-a1-02-2-3",
+     "type": "gap",
+     "prompt": "___ enfants de monsieur Dubois sont gentils. (artículo definido)",
+     "answers": [
+      "Les"
+     ],
+     "explain": "Plural: les."
+    },
+    {
+     "id": "mp-fr-a1-02-2-4",
+     "type": "gap",
+     "prompt": "___ amie de Nora est italienne. (artículo definido)",
+     "answers": [
+      "L'"
+     ],
+     "explain": "Ante vocal: l'."
+    },
+    {
+     "id": "mp-fr-a1-02-2-5",
+     "type": "gap",
+     "prompt": "Paul a ___ fille. (artículo indefinido)",
+     "answers": [
+      "une"
+     ],
+     "explain": "Fille es femenino: une."
+    },
+    {
+     "id": "mp-fr-a1-02-2-6",
+     "type": "gap",
+     "prompt": "Nous avons ___ cousin à Nice. (artículo indefinido)",
+     "answers": [
+      "un"
+     ],
+     "explain": "Cousin es masculino: un."
+    },
+    {
+     "id": "mp-fr-a1-02-2-7",
+     "type": "gap",
+     "prompt": "Elle a ___ oiseaux dans sa chambre. (artículo indefinido)",
+     "answers": [
+      "des"
+     ],
+     "explain": "Plural indefinido: des."
+    },
+    {
+     "id": "mp-fr-a1-02-2-8",
+     "type": "gap",
+     "prompt": "Voici ___ tante de Marie. (artículo definido)",
+     "answers": [
+      "la"
+     ],
+     "explain": "Tante es femenino."
+    },
+    {
+     "id": "mp-fr-a1-02-2-9",
+     "type": "gap",
+     "prompt": "Tu as ___ poisson rouge ? (artículo indefinido)",
+     "answers": [
+      "un"
+     ],
+     "explain": "Poisson es masculino."
+    },
+    {
+     "id": "mp-fr-a1-02-2-10",
+     "type": "choice",
+     "prompt": "¿Qué artículo lleva « voiture » (coche)?",
+     "options": [
+      "la",
+      "le",
+      "l'"
+     ],
+     "answer": 0,
+     "explain": "En francés voiture es femenino."
+    },
+    {
+     "id": "mp-fr-a1-02-2-11",
+     "type": "choice",
+     "prompt": "¿Qué artículo lleva « lait » (leche)?",
+     "options": [
+      "le",
+      "les",
+      "la"
+     ],
+     "answer": 0,
+     "explain": "En francés lait es masculino."
+    },
+    {
+     "id": "mp-fr-a1-02-2-12",
+     "type": "choice",
+     "prompt": "¿Qué palabra es femenina?",
+     "options": [
+      "le chien",
+      "le père",
+      "la mer"
+     ],
+     "answer": 2,
+     "explain": "Mer es femenino, al revés que mar."
+    },
+    {
+     "id": "mp-fr-a1-02-2-13",
+     "type": "choice",
+     "prompt": "El plural de « le fils » es…",
+     "options": [
+      "le fils",
+      "les filses",
+      "les fils"
+     ],
+     "answer": 2,
+     "explain": "Fils no cambia; el artículo marca el plural."
+    },
+    {
+     "id": "mp-fr-a1-02-2-14",
+     "type": "fix",
+     "prompt": "Le mère de Kevin est française.",
+     "answers": [
+      "La mère de Kevin est française."
+     ],
+     "explain": "Mère es femenino: la."
+    },
+    {
+     "id": "mp-fr-a1-02-2-15",
+     "type": "fix",
+     "prompt": "J'ai une frère.",
+     "answers": [
+      "J'ai un frère."
+     ],
+     "explain": "Frère es masculino: un."
+    },
+    {
+     "id": "mp-fr-a1-02-2-16",
+     "type": "fix",
+     "prompt": "Les animal de Jules sont petits.",
+     "answers": [
+      "Les animaux de Jules sont petits."
+     ],
+     "explain": "El plural de animal es animaux."
+    },
+    {
+     "id": "mp-fr-a1-02-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ami",
+      "jeune",
+      "mon",
+      "La",
+      "est",
+      "sœur",
+      "de"
+     ],
+     "answers": [
+      "La sœur de mon ami est jeune."
+     ],
+     "explain": "El parentesco se expresa con de."
+    },
+    {
+     "id": "mp-fr-a1-02-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "un",
+      "Les",
+      "chat",
+      "de",
+      "ont",
+      "parents",
+      "Clara"
+     ],
+     "answers": [
+      "Les parents de Clara ont un chat."
+     ],
+     "explain": "Sujeto, verbo y complemento."
+    },
+    {
+     "id": "mp-fr-a1-02-2-19",
+     "type": "translate",
+     "prompt": "El hermano de Emma tiene un perro.",
+     "answers": [
+      "Le frère d'Emma a un chien.",
+      "Le frère de Emma a un chien."
+     ],
+     "explain": "Ante vocal, de se vuelve d'."
+    },
+    {
+     "id": "mp-fr-a1-02-2-20",
+     "type": "translate",
+     "prompt": "La leche está en la mesa.",
+     "answers": [
+      "Le lait est sur la table."
+     ],
+     "explain": "Lait es masculino y table femenino."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-02-3",
+   "level": "A1",
+   "group": "Unidad 2 · Ma famille",
+   "title": "Posesivos y la familia",
+   "intro": "El posesivo concuerda con lo poseído, no con el dueño: son frère puede ser el hermano de él o de ella. Ante vocal se usa mon, ton, son.",
+   "watch": [
+    {
+     "wrong": "ma amie",
+     "right": "mon amie",
+     "why": "Ante vocal, el femenino usa mon."
+    },
+    {
+     "wrong": "sa parents",
+     "right": "ses parents",
+     "why": "Con un plural se usa ses."
+    },
+    {
+     "wrong": "leur enfants",
+     "right": "leurs enfants",
+     "why": "Si lo poseído es plural: leurs."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-02-3-1",
+     "type": "gap",
+     "prompt": "J'ai un fils. ___ fils a quatre ans.",
+     "answers": [
+      "Mon"
+     ],
+     "explain": "Masculino de yo: mon."
+    },
+    {
+     "id": "mp-fr-a1-02-3-2",
+     "type": "gap",
+     "prompt": "Tu as une tante à Nantes. ___ tante est gentille ?",
+     "answers": [
+      "Ta"
+     ],
+     "explain": "Femenino de tú: ta."
+    },
+    {
+     "id": "mp-fr-a1-02-3-3",
+     "type": "gap",
+     "prompt": "Hugo a une mère anglaise. ___ mère s'appelle Jane.",
+     "answers": [
+      "Sa"
+     ],
+     "explain": "Mère es femenino: sa."
+    },
+    {
+     "id": "mp-fr-a1-02-3-4",
+     "type": "gap",
+     "prompt": "Lucie a un grand-père. ___ grand-père est très âgé.",
+     "answers": [
+      "Son"
+     ],
+     "explain": "El género lo marca grand-père: son."
+    },
+    {
+     "id": "mp-fr-a1-02-3-5",
+     "type": "gap",
+     "prompt": "J'ai des cousines. ___ cousines sont drôles.",
+     "answers": [
+      "Mes"
+     ],
+     "explain": "Plural de yo: mes."
+    },
+    {
+     "id": "mp-fr-a1-02-3-6",
+     "type": "gap",
+     "prompt": "Nous avons une fille. ___ fille est petite.",
+     "answers": [
+      "Notre"
+     ],
+     "explain": "De nosotros en singular: notre."
+    },
+    {
+     "id": "mp-fr-a1-02-3-7",
+     "type": "gap",
+     "prompt": "Monsieur et madame Roy ont des enfants. ___ enfants sont grands.",
+     "answers": [
+      "Leurs"
+     ],
+     "explain": "Varios dueños y varios poseídos: leurs."
+    },
+    {
+     "id": "mp-fr-a1-02-3-8",
+     "type": "gap",
+     "prompt": "Vous avez un chien ? ___ chien est très beau !",
+     "answers": [
+      "Votre"
+     ],
+     "explain": "De usted: votre."
+    },
+    {
+     "id": "mp-fr-a1-02-3-9",
+     "type": "gap",
+     "prompt": "Tu as une amie belge ? ___ amie s'appelle comment ?",
+     "answers": [
+      "Ton"
+     ],
+     "explain": "Ante vocal se usa ton."
+    },
+    {
+     "id": "mp-fr-a1-02-3-10",
+     "type": "choice",
+     "prompt": "Voici Marc et ___ femme.",
+     "options": [
+      "son",
+      "ses",
+      "sa"
+     ],
+     "answer": 2,
+     "explain": "Femme es femenino: sa."
+    },
+    {
+     "id": "mp-fr-a1-02-3-11",
+     "type": "choice",
+     "prompt": "Le frère de ma mère est mon…",
+     "options": [
+      "oncle",
+      "grand-père",
+      "cousin"
+     ],
+     "answer": 0,
+     "explain": "El tío es oncle."
+    },
+    {
+     "id": "mp-fr-a1-02-3-12",
+     "type": "choice",
+     "prompt": "La fille de mes parents (no soy yo) est ma…",
+     "options": [
+      "sœur",
+      "cousine",
+      "tante"
+     ],
+     "answer": 0,
+     "explain": "La hija de tus padres es tu hermana."
+    },
+    {
+     "id": "mp-fr-a1-02-3-13",
+     "type": "choice",
+     "prompt": "« C'est leur maison » significa…",
+     "options": [
+      "Es la casa de usted",
+      "Es la casa de ellos",
+      "Es mi casa"
+     ],
+     "answer": 1,
+     "explain": "Leur es de ellos o de ellas."
+    },
+    {
+     "id": "mp-fr-a1-02-3-14",
+     "type": "fix",
+     "prompt": "Sa parents sont à Toulon.",
+     "answers": [
+      "Ses parents sont à Toulon."
+     ],
+     "explain": "Parents es plural: ses."
+    },
+    {
+     "id": "mp-fr-a1-02-3-15",
+     "type": "fix",
+     "prompt": "C'est ma école.",
+     "answers": [
+      "C'est mon école."
+     ],
+     "explain": "Ante vocal se usa mon."
+    },
+    {
+     "id": "mp-fr-a1-02-3-16",
+     "type": "fix",
+     "prompt": "Nos grand-mère a un chat.",
+     "answers": [
+      "Notre grand-mère a un chat."
+     ],
+     "explain": "Con un singular se usa notre."
+    },
+    {
+     "id": "mp-fr-a1-02-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "là",
+      "frères",
+      "sont",
+      "tes",
+      "que",
+      "Est-ce"
+     ],
+     "answers": [
+      "Est-ce que tes frères sont là ?"
+     ],
+     "explain": "Frères es plural: tes."
+    },
+    {
+     "id": "mp-fr-a1-02-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "avec",
+      "ses",
+      "habite",
+      "Mon",
+      "parents",
+      "cousin"
+     ],
+     "answers": [
+      "Mon cousin habite avec ses parents."
+     ],
+     "explain": "El posesivo va antes del sustantivo."
+    },
+    {
+     "id": "mp-fr-a1-02-3-19",
+     "type": "translate",
+     "prompt": "Mi hermana y su marido tienen un hijo.",
+     "answers": [
+      "Ma sœur et son mari ont un fils.",
+      "Ma sœur et son mari ont un enfant."
+     ],
+     "explain": "Son mari porque mari es masculino."
+    },
+    {
+     "id": "mp-fr-a1-02-3-20",
+     "type": "translate",
+     "prompt": "¿Dónde están tus padres?",
+     "answers": [
+      "Où sont tes parents ?",
+      "Tes parents sont où ?",
+      "Où sont vos parents ?",
+      "Vos parents sont où ?",
+      "Où est-ce que tes parents sont ?",
+      "Où est-ce que sont tes parents ?",
+      "Où est-ce que vos parents sont ?"
+     ],
+     "explain": "Parents es plural: tes o vos."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-03-1",
+   "level": "A1",
+   "group": "Unidad 3 · Ma journée",
+   "title": "Presente de los verbos en -er",
+   "intro": "Quita -er y añade -e, -es, -e, -ons, -ez, -ent. Las terminaciones -e, -es y -ent no se pronuncian.",
+   "watch": [
+    {
+     "wrong": "Je aime le café.",
+     "right": "J'aime le café.",
+     "why": "Je se elide ante vocal."
+    },
+    {
+     "wrong": "Tu chante bien.",
+     "right": "Tu chantes bien.",
+     "why": "Con tu se añade -es."
+    },
+    {
+     "wrong": "Je suis travaillant.",
+     "right": "Je travaille.",
+     "why": "El presente francés no usa être + gerundio."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-03-1-1",
+     "type": "gap",
+     "prompt": "Je ___ (chercher) mes clés.",
+     "answers": [
+      "cherche"
+     ],
+     "explain": "Con je: -e."
+    },
+    {
+     "id": "mp-fr-a1-03-1-2",
+     "type": "gap",
+     "prompt": "Tu ___ (porter) un sac très lourd.",
+     "answers": [
+      "portes"
+     ],
+     "explain": "Con tu: -es."
+    },
+    {
+     "id": "mp-fr-a1-03-1-3",
+     "type": "gap",
+     "prompt": "Mon voisin ___ (chanter) sous la douche.",
+     "answers": [
+      "chante"
+     ],
+     "explain": "Con il: -e."
+    },
+    {
+     "id": "mp-fr-a1-03-1-4",
+     "type": "gap",
+     "prompt": "Nous ___ (préparer) le dîner.",
+     "answers": [
+      "préparons"
+     ],
+     "explain": "Con nous: -ons."
+    },
+    {
+     "id": "mp-fr-a1-03-1-5",
+     "type": "gap",
+     "prompt": "Vous ___ (travailler) le samedi ?",
+     "answers": [
+      "travaillez"
+     ],
+     "explain": "Con vous: -ez."
+    },
+    {
+     "id": "mp-fr-a1-03-1-6",
+     "type": "gap",
+     "prompt": "Les étudiants ___ (écouter) le professeur.",
+     "answers": [
+      "écoutent"
+     ],
+     "explain": "Con ils: -ent."
+    },
+    {
+     "id": "mp-fr-a1-03-1-7",
+     "type": "gap",
+     "prompt": "Nous ___ (voyager) en train.",
+     "answers": [
+      "voyageons"
+     ],
+     "explain": "Los verbos en -ger conservan la e."
+    },
+    {
+     "id": "mp-fr-a1-03-1-8",
+     "type": "gap",
+     "prompt": "J'___ (adorer) le chocolat.",
+     "answers": [
+      "adore"
+     ],
+     "explain": "Je se elide: j'adore."
+    },
+    {
+     "id": "mp-fr-a1-03-1-9",
+     "type": "gap",
+     "prompt": "Ma sœur ___ (jouer) avec le chat.",
+     "answers": [
+      "joue"
+     ],
+     "explain": "Con una persona: -e."
+    },
+    {
+     "id": "mp-fr-a1-03-1-10",
+     "type": "choice",
+     "prompt": "Les filles ___ dans le salon.",
+     "options": [
+      "dansent",
+      "dansons",
+      "danses"
+     ],
+     "answer": 0,
+     "explain": "Sujeto plural: -ent."
+    },
+    {
+     "id": "mp-fr-a1-03-1-11",
+     "type": "choice",
+     "prompt": "Nous ___ le cours à huit heures.",
+     "options": [
+      "commencons",
+      "commencez",
+      "commençons"
+     ],
+     "answer": 2,
+     "explain": "La ç mantiene el sonido s."
+    },
+    {
+     "id": "mp-fr-a1-03-1-12",
+     "type": "choice",
+     "prompt": "¿Cuál de estas formas suena distinta de « je parle »?",
+     "options": [
+      "vous parlez",
+      "tu parles",
+      "ils parlent"
+     ],
+     "answer": 0,
+     "explain": "-ez sí se pronuncia."
+    },
+    {
+     "id": "mp-fr-a1-03-1-13",
+     "type": "choice",
+     "prompt": "« Je cuisine » puede significar…",
+     "options": [
+      "Voy a cocinar siempre",
+      "Estoy cocinando",
+      "Cociné"
+     ],
+     "answer": 1,
+     "explain": "El presente cubre también el estoy haciendo."
+    },
+    {
+     "id": "mp-fr-a1-03-1-14",
+     "type": "fix",
+     "prompt": "Vous parlons très vite.",
+     "answers": [
+      "Vous parlez très vite.",
+      "Nous parlons très vite."
+     ],
+     "explain": "Sujeto y terminación deben concordar."
+    },
+    {
+     "id": "mp-fr-a1-03-1-15",
+     "type": "fix",
+     "prompt": "Je habite avec mes grands-parents.",
+     "answers": [
+      "J'habite avec mes grands-parents."
+     ],
+     "explain": "H muda: je se elide."
+    },
+    {
+     "id": "mp-fr-a1-03-1-16",
+     "type": "fix",
+     "prompt": "Mes parents regarde un film.",
+     "answers": [
+      "Mes parents regardent un film."
+     ],
+     "explain": "Sujeto plural: -ent."
+    },
+    {
+     "id": "mp-fr-a1-03-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "pas",
+      "ne",
+      "la",
+      "mangent",
+      "maison",
+      "à",
+      "Ils"
+     ],
+     "answers": [
+      "Ils ne mangent pas à la maison."
+     ],
+     "explain": "Ne… pas rodea al verbo."
+    },
+    {
+     "id": "mp-fr-a1-03-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "aimes",
+      "danser",
+      "Est-ce",
+      "tu",
+      "que"
+     ],
+     "answers": [
+      "Est-ce que tu aimes danser ?"
+     ],
+     "explain": "Tras aimer, el segundo verbo va en infinitivo."
+    },
+    {
+     "id": "mp-fr-a1-03-1-19",
+     "type": "translate",
+     "prompt": "Estudiamos francés por la noche.",
+     "answers": [
+      "Nous étudions le français le soir.",
+      "Nous étudions le français la nuit.",
+      "On étudie le français le soir.",
+      "On étudie le français la nuit.",
+      "Le soir, nous étudions le français.",
+      "Le soir, on étudie le français."
+     ],
+     "explain": "Le soir significa por la noche."
+    },
+    {
+     "id": "mp-fr-a1-03-1-20",
+     "type": "translate",
+     "prompt": "Ella no habla inglés.",
+     "answers": [
+      "Elle ne parle pas anglais.",
+      "Elle ne parle pas l'anglais."
+     ],
+     "explain": "Tras parler el artículo suele omitirse."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-03-2",
+   "level": "A1",
+   "group": "Unidad 3 · Ma journée",
+   "title": "Verbos pronominales de la rutina",
+   "intro": "Llevan un pronombre que cambia con el sujeto: me, te, se, nous, vous, se. En negación, ne va antes del pronombre.",
+   "watch": [
+    {
+     "wrong": "Je lève à six heures.",
+     "right": "Je me lève à six heures.",
+     "why": "No olvides el pronombre."
+    },
+    {
+     "wrong": "Je me ne couche pas tard.",
+     "right": "Je ne me couche pas tard.",
+     "why": "Ne va antes del pronombre."
+    },
+    {
+     "wrong": "Nous se réveillons tôt.",
+     "right": "Nous nous réveillons tôt.",
+     "why": "Con nous el pronombre es nous."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-03-2-1",
+     "type": "gap",
+     "prompt": "Je ___ (se réveiller) à six heures.",
+     "answers": [
+      "me réveille"
+     ],
+     "explain": "Con je: me."
+    },
+    {
+     "id": "mp-fr-a1-03-2-2",
+     "type": "gap",
+     "prompt": "Tu ___ (se doucher) avant le petit-déjeuner ?",
+     "answers": [
+      "te douches"
+     ],
+     "explain": "Con tu: te."
+    },
+    {
+     "id": "mp-fr-a1-03-2-3",
+     "type": "gap",
+     "prompt": "Mon fils ___ (s'habiller) tout seul.",
+     "answers": [
+      "s'habille"
+     ],
+     "explain": "Ante vocal, se se vuelve s'."
+    },
+    {
+     "id": "mp-fr-a1-03-2-4",
+     "type": "gap",
+     "prompt": "Nous ___ (se coucher) à onze heures.",
+     "answers": [
+      "nous couchons"
+     ],
+     "explain": "Con nous el pronombre se repite."
+    },
+    {
+     "id": "mp-fr-a1-03-2-5",
+     "type": "gap",
+     "prompt": "Vous ___ (se reposer) après le travail ?",
+     "answers": [
+      "vous reposez"
+     ],
+     "explain": "Con vous el pronombre es vous."
+    },
+    {
+     "id": "mp-fr-a1-03-2-6",
+     "type": "gap",
+     "prompt": "Les bébés ___ (se réveiller) la nuit.",
+     "answers": [
+      "se réveillent"
+     ],
+     "explain": "Con ils: se."
+    },
+    {
+     "id": "mp-fr-a1-03-2-7",
+     "type": "gap",
+     "prompt": "Le samedi, je ___ (se lever) tard.",
+     "answers": [
+      "me lève"
+     ],
+     "explain": "Se lever lleva acento grave: lève."
+    },
+    {
+     "id": "mp-fr-a1-03-2-8",
+     "type": "gap",
+     "prompt": "Vous ___ (se lever) à quelle heure ?",
+     "answers": [
+      "vous levez"
+     ],
+     "explain": "Con vous, levez va sin acento."
+    },
+    {
+     "id": "mp-fr-a1-03-2-9",
+     "type": "gap",
+     "prompt": "Ma mère ne ___ (se coucher) pas avant minuit.",
+     "answers": [
+      "se couche"
+     ],
+     "explain": "Ne va antes de se."
+    },
+    {
+     "id": "mp-fr-a1-03-2-10",
+     "type": "choice",
+     "prompt": "Tu ___ habilles vite !",
+     "options": [
+      "t'",
+      "te",
+      "s'"
+     ],
+     "answer": 0,
+     "explain": "Ante h muda, te se vuelve t'."
+    },
+    {
+     "id": "mp-fr-a1-03-2-11",
+     "type": "choice",
+     "prompt": "Nous ___ à sept heures.",
+     "options": [
+      "nous lèvons",
+      "nous levons",
+      "se levons"
+     ],
+     "answer": 1,
+     "explain": "Con nous no hay acento en levons."
+    },
+    {
+     "id": "mp-fr-a1-03-2-12",
+     "type": "choice",
+     "prompt": "« Elle se repose » significa…",
+     "options": [
+      "Ella descansa",
+      "Ella se levanta",
+      "Ella regresa"
+     ],
+     "answer": 0,
+     "explain": "Se reposer es descansar."
+    },
+    {
+     "id": "mp-fr-a1-03-2-13",
+     "type": "choice",
+     "prompt": "Primero te despiertas; en francés eso es…",
+     "options": [
+      "se doucher",
+      "se réveiller",
+      "se coucher"
+     ],
+     "answer": 1,
+     "explain": "Se réveiller es despertarse."
+    },
+    {
+     "id": "mp-fr-a1-03-2-14",
+     "type": "fix",
+     "prompt": "Il se douche pas le soir.",
+     "answers": [
+      "Il ne se douche pas le soir."
+     ],
+     "explain": "La negación escrita necesita ne."
+    },
+    {
+     "id": "mp-fr-a1-03-2-15",
+     "type": "fix",
+     "prompt": "Mes enfants se couche à neuf heures.",
+     "answers": [
+      "Mes enfants se couchent à neuf heures."
+     ],
+     "explain": "Sujeto plural: -ent."
+    },
+    {
+     "id": "mp-fr-a1-03-2-16",
+     "type": "fix",
+     "prompt": "Tu se lèves très tôt.",
+     "answers": [
+      "Tu te lèves très tôt."
+     ],
+     "explain": "Con tu el pronombre es te."
+    },
+    {
+     "id": "mp-fr-a1-03-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ne",
+      "m'habille",
+      "vite",
+      "très",
+      "Je",
+      "pas"
+     ],
+     "answers": [
+      "Je ne m'habille pas très vite."
+     ],
+     "explain": "Ne va antes del pronombre m'."
+    },
+    {
+     "id": "mp-fr-a1-03-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vous",
+      "que",
+      "vous",
+      "Est-ce",
+      "tôt",
+      "réveillez"
+     ],
+     "answers": [
+      "Est-ce que vous vous réveillez tôt ?"
+     ],
+     "explain": "El primer vous es sujeto y el segundo pronombre."
+    },
+    {
+     "id": "mp-fr-a1-03-2-19",
+     "type": "translate",
+     "prompt": "Me ducho por la noche.",
+     "answers": [
+      "Je me douche le soir.",
+      "Je me douche la nuit.",
+      "Le soir, je me douche."
+     ],
+     "explain": "Se doucher es pronominal."
+    },
+    {
+     "id": "mp-fr-a1-03-2-20",
+     "type": "translate",
+     "prompt": "¿A qué hora te acuestas?",
+     "answers": [
+      "À quelle heure tu te couches ?",
+      "À quelle heure te couches-tu ?",
+      "À quelle heure est-ce que tu te couches ?",
+      "Tu te couches à quelle heure ?",
+      "À quelle heure vous couchez-vous ?",
+      "À quelle heure est-ce que vous vous couchez ?",
+      "Vous vous couchez à quelle heure ?",
+      "À quelle heure vous vous couchez ?"
+     ],
+     "explain": "La preposición à encabeza la pregunta."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-03-3",
+   "level": "A1",
+   "group": "Unidad 3 · Ma journée",
+   "title": "La hora, los días y la frecuencia",
+   "intro": "Se dice la hora con Il est… heure(s). Los adverbios de frecuencia van después del verbo, y ne… jamais no lleva pas.",
+   "watch": [
+    {
+     "wrong": "Sont les deux.",
+     "right": "Il est deux heures.",
+     "why": "La hora siempre usa il est."
+    },
+    {
+     "wrong": "Je ne mange pas jamais ici.",
+     "right": "Je ne mange jamais ici.",
+     "why": "Jamais sustituye a pas."
+    },
+    {
+     "wrong": "Je souvent marche.",
+     "right": "Je marche souvent.",
+     "why": "El adverbio va después del verbo."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-03-3-1",
+     "type": "gap",
+     "prompt": "7:00 → Il est sept ___.",
+     "answers": [
+      "heures"
+     ],
+     "explain": "Heures en plural desde las dos."
+    },
+    {
+     "id": "mp-fr-a1-03-3-2",
+     "type": "gap",
+     "prompt": "9:30 → Il est neuf heures et ___.",
+     "answers": [
+      "demie"
+     ],
+     "explain": "Y media: et demie."
+    },
+    {
+     "id": "mp-fr-a1-03-3-3",
+     "type": "gap",
+     "prompt": "4:15 → Il est quatre heures et ___.",
+     "answers": [
+      "quart"
+     ],
+     "explain": "Y cuarto: et quart."
+    },
+    {
+     "id": "mp-fr-a1-03-3-4",
+     "type": "gap",
+     "prompt": "10:45 → Il est onze heures moins le ___.",
+     "answers": [
+      "quart"
+     ],
+     "explain": "Cuarto para las once: moins le quart."
+    },
+    {
+     "id": "mp-fr-a1-03-3-5",
+     "type": "gap",
+     "prompt": "00:00 → Il est ___.",
+     "answers": [
+      "minuit"
+     ],
+     "explain": "Las doce de la noche: minuit."
+    },
+    {
+     "id": "mp-fr-a1-03-3-6",
+     "type": "gap",
+     "prompt": "Le cours commence ___ dix heures.",
+     "answers": [
+      "à"
+     ],
+     "explain": "A una hora se expresa con à."
+    },
+    {
+     "id": "mp-fr-a1-03-3-7",
+     "type": "gap",
+     "prompt": "Quelle ___ est-il ?",
+     "answers": [
+      "heure"
+     ],
+     "explain": "Para preguntar la hora: quelle heure."
+    },
+    {
+     "id": "mp-fr-a1-03-3-8",
+     "type": "gap",
+     "prompt": "Le jour après mardi, c'est ___.",
+     "answers": [
+      "mercredi"
+     ],
+     "explain": "Miércoles: mercredi."
+    },
+    {
+     "id": "mp-fr-a1-03-3-9",
+     "type": "gap",
+     "prompt": "Je ne bois ___ de café le soir. (nunca)",
+     "answers": [
+      "jamais"
+     ],
+     "explain": "Ne… jamais significa nunca."
+    },
+    {
+     "id": "mp-fr-a1-03-3-10",
+     "type": "choice",
+     "prompt": "5:50 se dice…",
+     "options": [
+      "cinq heures moins dix",
+      "six heures et dix",
+      "six heures moins dix"
+     ],
+     "answer": 2,
+     "explain": "Se resta de la hora siguiente."
+    },
+    {
+     "id": "mp-fr-a1-03-3-11",
+     "type": "choice",
+     "prompt": "¿Cuál indica mayor frecuencia?",
+     "options": [
+      "rarement",
+      "parfois",
+      "toujours"
+     ],
+     "answer": 2,
+     "explain": "Toujours es siempre."
+    },
+    {
+     "id": "mp-fr-a1-03-3-12",
+     "type": "choice",
+     "prompt": "« Le mardi, je nage » significa…",
+     "options": [
+      "El martes pasado nadé",
+      "Este martes nado",
+      "Todos los martes nado"
+     ],
+     "answer": 2,
+     "explain": "El artículo le indica hábito."
+    },
+    {
+     "id": "mp-fr-a1-03-3-13",
+     "type": "choice",
+     "prompt": "El día antes de vendredi es…",
+     "options": [
+      "mardi",
+      "jeudi",
+      "samedi"
+     ],
+     "answer": 1,
+     "explain": "Jueves: jeudi."
+    },
+    {
+     "id": "mp-fr-a1-03-3-14",
+     "type": "fix",
+     "prompt": "Il est une heures.",
+     "answers": [
+      "Il est une heure."
+     ],
+     "explain": "Con une, heure va en singular."
+    },
+    {
+     "id": "mp-fr-a1-03-3-15",
+     "type": "fix",
+     "prompt": "Je toujours prends le bus.",
+     "answers": [
+      "Je prends toujours le bus."
+     ],
+     "explain": "El adverbio va después del verbo."
+    },
+    {
+     "id": "mp-fr-a1-03-3-16",
+     "type": "fix",
+     "prompt": "Nous ne chantons pas jamais.",
+     "answers": [
+      "Nous ne chantons jamais."
+     ],
+     "explain": "Jamais no se combina con pas."
+    },
+    {
+     "id": "mp-fr-a1-03-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "est",
+      "heures",
+      "huit",
+      "et",
+      "quart",
+      "Il"
+     ],
+     "answers": [
+      "Il est huit heures et quart."
+     ],
+     "explain": "Primero la hora y luego et quart."
+    },
+    {
+     "id": "mp-fr-a1-03-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "souvent",
+      "rentre",
+      "père",
+      "très",
+      "tard",
+      "Mon"
+     ],
+     "answers": [
+      "Mon père rentre souvent très tard."
+     ],
+     "explain": "Souvent va después del verbo."
+    },
+    {
+     "id": "mp-fr-a1-03-3-19",
+     "type": "translate",
+     "prompt": "Es mediodía.",
+     "answers": [
+      "Il est midi."
+     ],
+     "explain": "Midi no lleva heures."
+    },
+    {
+     "id": "mp-fr-a1-03-3-20",
+     "type": "translate",
+     "prompt": "A veces trabajo el domingo.",
+     "answers": [
+      "Je travaille parfois le dimanche.",
+      "Parfois, je travaille le dimanche.",
+      "Parfois je travaille le dimanche.",
+      "Je travaille quelquefois le dimanche.",
+      "Quelquefois, je travaille le dimanche."
+     ],
+     "explain": "Parfois es a veces."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-04-1",
+   "level": "A1",
+   "group": "Unidad 4 · En ville",
+   "title": "Il y a, lugares y números hasta 100",
+   "intro": "Il y a significa hay y no cambia en plural. En negación, un, une y des se vuelven de.",
+   "watch": [
+    {
+     "wrong": "Ils y a deux banques.",
+     "right": "Il y a deux banques.",
+     "why": "Il y a es invariable."
+    },
+    {
+     "wrong": "Il n'y a pas un parc.",
+     "right": "Il n'y a pas de parc.",
+     "why": "Tras la negación se usa de."
+    },
+    {
+     "wrong": "quatre-vingts-cinq",
+     "right": "quatre-vingt-cinq",
+     "why": "Vingt pierde la -s si le sigue otro número."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-04-1-1",
+     "type": "gap",
+     "prompt": "Dans mon quartier, il y a ___ bibliothèque. (artículo indefinido)",
+     "answers": [
+      "une"
+     ],
+     "explain": "Bibliothèque es femenino."
+    },
+    {
+     "id": "mp-fr-a1-04-1-2",
+     "type": "gap",
+     "prompt": "Près de l'hôtel, il y a ___ musée. (artículo indefinido)",
+     "answers": [
+      "un"
+     ],
+     "explain": "Musée es masculino."
+    },
+    {
+     "id": "mp-fr-a1-04-1-3",
+     "type": "gap",
+     "prompt": "Dans le centre, il y a ___ magasins. (artículo indefinido)",
+     "answers": [
+      "des"
+     ],
+     "explain": "Plural: des."
+    },
+    {
+     "id": "mp-fr-a1-04-1-4",
+     "type": "gap",
+     "prompt": "Il n'y a pas ___ parc dans ce village.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Negación: pas de."
+    },
+    {
+     "id": "mp-fr-a1-04-1-5",
+     "type": "gap",
+     "prompt": "Il n'y a pas ___ église ici.",
+     "answers": [
+      "d'"
+     ],
+     "explain": "Ante vocal: d'."
+    },
+    {
+     "id": "mp-fr-a1-04-1-6",
+     "type": "gap",
+     "prompt": "Est-ce qu'il y ___ une poste dans la rue ?",
+     "answers": [
+      "a"
+     ],
+     "explain": "La expresión es il y a."
+    },
+    {
+     "id": "mp-fr-a1-04-1-7",
+     "type": "gap",
+     "prompt": "Je cherche un médicament. Où est la ___ ?",
+     "answers": [
+      "pharmacie"
+     ],
+     "explain": "Las medicinas se compran en la pharmacie."
+    },
+    {
+     "id": "mp-fr-a1-04-1-8",
+     "type": "gap",
+     "prompt": "Pour voir le maire, je vais à la ___.",
+     "answers": [
+      "mairie"
+     ],
+     "explain": "La mairie es el ayuntamiento."
+    },
+    {
+     "id": "mp-fr-a1-04-1-9",
+     "type": "gap",
+     "prompt": "78 → soixante-dix-___",
+     "answers": [
+      "huit"
+     ],
+     "explain": "78 es sesenta más dieciocho."
+    },
+    {
+     "id": "mp-fr-a1-04-1-10",
+     "type": "choice",
+     "prompt": "¿Cómo se dice 71?",
+     "options": [
+      "soixante et onze",
+      "septante-dix",
+      "soixante-un"
+     ],
+     "answer": 0,
+     "explain": "En Francia 70 es soixante-dix."
+    },
+    {
+     "id": "mp-fr-a1-04-1-11",
+     "type": "choice",
+     "prompt": "Quatre-vingt-quinze es…",
+     "options": [
+      "95",
+      "420",
+      "85"
+     ],
+     "answer": 0,
+     "explain": "Ochenta más quince."
+    },
+    {
+     "id": "mp-fr-a1-04-1-12",
+     "type": "choice",
+     "prompt": "« La librairie » es…",
+     "options": [
+      "una biblioteca",
+      "una papelera",
+      "una librería"
+     ],
+     "answer": 2,
+     "explain": "Es un faux ami: biblioteca es bibliothèque."
+    },
+    {
+     "id": "mp-fr-a1-04-1-13",
+     "type": "choice",
+     "prompt": "Para preguntar si hay un hotel cerca dices:",
+     "options": [
+      "Est-ce qu'ils ont un hôtel près d'ici ?",
+      "Est-ce qu'il y a un hôtel près d'ici ?",
+      "Est-ce qu'il est un hôtel près d'ici ?"
+     ],
+     "answer": 1,
+     "explain": "Hay se dice il y a."
+    },
+    {
+     "id": "mp-fr-a1-04-1-14",
+     "type": "fix",
+     "prompt": "Il y a pas de boulangerie ici.",
+     "answers": [
+      "Il n'y a pas de boulangerie ici."
+     ],
+     "explain": "La negación escrita necesita n'."
+    },
+    {
+     "id": "mp-fr-a1-04-1-15",
+     "type": "fix",
+     "prompt": "Ils y a trois écoles dans la ville.",
+     "answers": [
+      "Il y a trois écoles dans la ville."
+     ],
+     "explain": "Il y a no cambia en plural."
+    },
+    {
+     "id": "mp-fr-a1-04-1-16",
+     "type": "fix",
+     "prompt": "Il n'y a pas une banque dans le village.",
+     "answers": [
+      "Il n'y a pas de banque dans le village."
+     ],
+     "explain": "Tras pas, une se vuelve de."
+    },
+    {
+     "id": "mp-fr-a1-04-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ici",
+      "arrêt",
+      "bus",
+      "de",
+      "Il",
+      "a",
+      "y",
+      "un"
+     ],
+     "answers": [
+      "Il y a un arrêt de bus ici.",
+      "Ici, il y a un arrêt de bus."
+     ],
+     "explain": "Il y a va antes de lo que hay."
+    },
+    {
+     "id": "mp-fr-a1-04-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "qu'il",
+      "a",
+      "y",
+      "sur",
+      "Qu'est-ce",
+      "la",
+      "place"
+     ],
+     "answers": [
+      "Qu'est-ce qu'il y a sur la place ?"
+     ],
+     "explain": "Qu'est-ce qu'il y a significa qué hay."
+    },
+    {
+     "id": "mp-fr-a1-04-1-19",
+     "type": "translate",
+     "prompt": "Hay dos museos en mi ciudad.",
+     "answers": [
+      "Il y a deux musées dans ma ville.",
+      "Dans ma ville, il y a deux musées."
+     ],
+     "explain": "Ville es femenino: ma ville."
+    },
+    {
+     "id": "mp-fr-a1-04-1-20",
+     "type": "translate",
+     "prompt": "No hay supermercado en mi calle.",
+     "answers": [
+      "Il n'y a pas de supermarché dans ma rue.",
+      "Dans ma rue, il n'y a pas de supermarché."
+     ],
+     "explain": "Pas de + sustantivo."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-04-2",
+   "level": "A1",
+   "group": "Unidad 4 · En ville",
+   "title": "El verbo aller y au, à la, à l', aux",
+   "intro": "Aller significa ir: vais, vas, va, allons, allez, vont. La preposición à se contrae con le (au) y con les (aux).",
+   "watch": [
+    {
+     "wrong": "Je vais à le parc.",
+     "right": "Je vais au parc.",
+     "why": "À + le siempre da au."
+    },
+    {
+     "wrong": "Je vais à la école.",
+     "right": "Je vais à l'école.",
+     "why": "Ante vocal se usa à l'."
+    },
+    {
+     "wrong": "Ils allent à la gare.",
+     "right": "Ils vont à la gare.",
+     "why": "Aller es irregular."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-04-2-1",
+     "type": "gap",
+     "prompt": "Ce soir, je ___ (aller) chez mes parents.",
+     "answers": [
+      "vais"
+     ],
+     "explain": "Con je: vais."
+    },
+    {
+     "id": "mp-fr-a1-04-2-2",
+     "type": "gap",
+     "prompt": "Est-ce que tu ___ (aller) à la piscine ?",
+     "answers": [
+      "vas"
+     ],
+     "explain": "Con tu: vas."
+    },
+    {
+     "id": "mp-fr-a1-04-2-3",
+     "type": "gap",
+     "prompt": "Mon oncle ___ (aller) à la banque le lundi.",
+     "answers": [
+      "va"
+     ],
+     "explain": "Con il: va."
+    },
+    {
+     "id": "mp-fr-a1-04-2-4",
+     "type": "gap",
+     "prompt": "Nous ___ (aller) au restaurant à midi.",
+     "answers": [
+      "allons"
+     ],
+     "explain": "Con nous: allons."
+    },
+    {
+     "id": "mp-fr-a1-04-2-5",
+     "type": "gap",
+     "prompt": "Vous ___ (aller) où, mesdames ?",
+     "answers": [
+      "allez"
+     ],
+     "explain": "Con vous: allez."
+    },
+    {
+     "id": "mp-fr-a1-04-2-6",
+     "type": "gap",
+     "prompt": "Mes voisins ___ (aller) au marché en bus.",
+     "answers": [
+      "vont"
+     ],
+     "explain": "Con ils: vont."
+    },
+    {
+     "id": "mp-fr-a1-04-2-7",
+     "type": "gap",
+     "prompt": "Elle va ___ bibliothèque. (à + artículo)",
+     "answers": [
+      "à la"
+     ],
+     "explain": "Femenino: à la."
+    },
+    {
+     "id": "mp-fr-a1-04-2-8",
+     "type": "gap",
+     "prompt": "Nous allons ___ théâtre. (à + artículo)",
+     "answers": [
+      "au"
+     ],
+     "explain": "À + le = au."
+    },
+    {
+     "id": "mp-fr-a1-04-2-9",
+     "type": "gap",
+     "prompt": "Le professeur parle ___ élèves. (à + les)",
+     "answers": [
+      "aux"
+     ],
+     "explain": "À + les = aux."
+    },
+    {
+     "id": "mp-fr-a1-04-2-10",
+     "type": "choice",
+     "prompt": "Je vais ___ aéroport.",
+     "options": [
+      "à la",
+      "au",
+      "à l'"
+     ],
+     "answer": 2,
+     "explain": "Ante vocal: à l'."
+    },
+    {
+     "id": "mp-fr-a1-04-2-11",
+     "type": "choice",
+     "prompt": "Les enfants vont ___ stade.",
+     "options": [
+      "au",
+      "aux",
+      "à la"
+     ],
+     "answer": 0,
+     "explain": "Stade es masculino singular."
+    },
+    {
+     "id": "mp-fr-a1-04-2-12",
+     "type": "choice",
+     "prompt": "Tu vas ___ poste ?",
+     "options": [
+      "à la",
+      "à l'",
+      "au"
+     ],
+     "answer": 0,
+     "explain": "Poste (correo) es femenino."
+    },
+    {
+     "id": "mp-fr-a1-04-2-13",
+     "type": "choice",
+     "prompt": "« Comment tu vas à l'université ? » — Respuesta adecuada:",
+     "options": [
+      "À midi.",
+      "À côté.",
+      "À vélo."
+     ],
+     "answer": 2,
+     "explain": "Comment pregunta el medio."
+    },
+    {
+     "id": "mp-fr-a1-04-2-14",
+     "type": "fix",
+     "prompt": "Mon frère va à le gymnase.",
+     "answers": [
+      "Mon frère va au gymnase."
+     ],
+     "explain": "À + le = au."
+    },
+    {
+     "id": "mp-fr-a1-04-2-15",
+     "type": "fix",
+     "prompt": "Nous allons à les magasins.",
+     "answers": [
+      "Nous allons aux magasins."
+     ],
+     "explain": "À + les = aux."
+    },
+    {
+     "id": "mp-fr-a1-04-2-16",
+     "type": "fix",
+     "prompt": "Tu va à la mairie ?",
+     "answers": [
+      "Tu vas à la mairie ?"
+     ],
+     "explain": "Con tu: vas."
+    },
+    {
+     "id": "mp-fr-a1-04-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "au",
+      "bureau",
+      "Je",
+      "ne",
+      "vais",
+      "pas",
+      "aujourd'hui"
+     ],
+     "answers": [
+      "Je ne vais pas au bureau aujourd'hui.",
+      "Aujourd'hui, je ne vais pas au bureau."
+     ],
+     "explain": "Ne… pas rodea a vais."
+    },
+    {
+     "id": "mp-fr-a1-04-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "à",
+      "allez",
+      "l'hôtel",
+      "que",
+      "vous",
+      "Est-ce"
+     ],
+     "answers": [
+      "Est-ce que vous allez à l'hôtel ?"
+     ],
+     "explain": "À l' se usa ante h muda."
+    },
+    {
+     "id": "mp-fr-a1-04-2-19",
+     "type": "translate",
+     "prompt": "Vamos a la escuela a pie.",
+     "answers": [
+      "Nous allons à l'école à pied.",
+      "On va à l'école à pied."
+     ],
+     "explain": "Ir a pie: aller à pied."
+    },
+    {
+     "id": "mp-fr-a1-04-2-20",
+     "type": "translate",
+     "prompt": "Ellas van al cine el sábado.",
+     "answers": [
+      "Elles vont au cinéma le samedi.",
+      "Elles vont au cinéma samedi.",
+      "Le samedi, elles vont au cinéma.",
+      "Samedi, elles vont au cinéma."
+     ],
+     "explain": "Au cinéma = à + le cinéma."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-04-3",
+   "level": "A1",
+   "group": "Unidad 4 · En ville",
+   "title": "Preposiciones de lugar e indicaciones",
+   "intro": "Sitúa lugares con devant, derrière, à côté de, en face de, près de, loin de. Para indicar el camino usa el imperativo sin sujeto.",
+   "watch": [
+    {
+     "wrong": "à côté de le parc",
+     "right": "à côté du parc",
+     "why": "De + le = du."
+    },
+    {
+     "wrong": "Vous tournez à droite ! (orden)",
+     "right": "Tournez à droite !",
+     "why": "El imperativo no lleva sujeto."
+    },
+    {
+     "wrong": "Tournes à gauche.",
+     "right": "Tourne à gauche.",
+     "why": "En -er, el imperativo de tu pierde la -s."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-04-3-1",
+     "type": "gap",
+     "prompt": "La boulangerie est à côté ___ marché. (de + le)",
+     "answers": [
+      "du"
+     ],
+     "explain": "De + le = du."
+    },
+    {
+     "id": "mp-fr-a1-04-3-2",
+     "type": "gap",
+     "prompt": "L'école est près ___ gare. (de + artículo)",
+     "answers": [
+      "de la"
+     ],
+     "explain": "De la no se contrae."
+    },
+    {
+     "id": "mp-fr-a1-04-3-3",
+     "type": "gap",
+     "prompt": "Ma maison est loin ___ université. (de + artículo)",
+     "answers": [
+      "de l'"
+     ],
+     "explain": "Ante vocal: de l'."
+    },
+    {
+     "id": "mp-fr-a1-04-3-4",
+     "type": "gap",
+     "prompt": "La mairie est en face ___ jardins. (de + les)",
+     "answers": [
+      "des"
+     ],
+     "explain": "De + les = des."
+    },
+    {
+     "id": "mp-fr-a1-04-3-5",
+     "type": "gap",
+     "prompt": "Le contraire de « devant », c'est ___.",
+     "answers": [
+      "derrière"
+     ],
+     "explain": "Detrás: derrière."
+    },
+    {
+     "id": "mp-fr-a1-04-3-6",
+     "type": "gap",
+     "prompt": "Le contraire de « loin de », c'est ___ de.",
+     "answers": [
+      "près",
+      "pres"
+     ],
+     "explain": "Cerca de: près de."
+    },
+    {
+     "id": "mp-fr-a1-04-3-7",
+     "type": "gap",
+     "prompt": "La clé est ___ la table. (sobre)",
+     "answers": [
+      "sur"
+     ],
+     "explain": "Sobre: sur."
+    },
+    {
+     "id": "mp-fr-a1-04-3-8",
+     "type": "gap",
+     "prompt": "Monsieur, ___ (traverser) le pont, s'il vous plaît.",
+     "answers": [
+      "traversez"
+     ],
+     "explain": "Con vous: -ez."
+    },
+    {
+     "id": "mp-fr-a1-04-3-9",
+     "type": "gap",
+     "prompt": "Julie, ___ (continuer) jusqu'à la place.",
+     "answers": [
+      "continue"
+     ],
+     "explain": "Imperativo de tu sin -s."
+    },
+    {
+     "id": "mp-fr-a1-04-3-10",
+     "type": "choice",
+     "prompt": "« Allez tout droit » significa…",
+     "options": [
+      "Gire a la derecha",
+      "Regrese",
+      "Siga derecho"
+     ],
+     "answer": 2,
+     "explain": "Tout droit es derecho; à droite es a la derecha."
+    },
+    {
+     "id": "mp-fr-a1-04-3-11",
+     "type": "choice",
+     "prompt": "El café está en medio de dos bancos: « Le café est ___ les deux banques. »",
+     "options": [
+      "derrière",
+      "sous",
+      "entre"
+     ],
+     "answer": 2,
+     "explain": "Entre significa entre."
+    },
+    {
+     "id": "mp-fr-a1-04-3-12",
+     "type": "choice",
+     "prompt": "A un amigo le dices que tome la primera calle:",
+     "options": [
+      "Prends la première rue.",
+      "Prenez la première rue.",
+      "Tu prendre la première rue."
+     ],
+     "answer": 0,
+     "explain": "Imperativo de tu: prends."
+    },
+    {
+     "id": "mp-fr-a1-04-3-13",
+     "type": "choice",
+     "prompt": "« La deuxième rue à gauche » es…",
+     "options": [
+      "la última calle a la izquierda",
+      "la segunda calle a la izquierda",
+      "la segunda calle a la derecha"
+     ],
+     "answer": 1,
+     "explain": "Gauche es izquierda."
+    },
+    {
+     "id": "mp-fr-a1-04-3-14",
+     "type": "fix",
+     "prompt": "La pharmacie est à côté de le cinéma.",
+     "answers": [
+      "La pharmacie est à côté du cinéma."
+     ],
+     "explain": "De + le = du."
+    },
+    {
+     "id": "mp-fr-a1-04-3-15",
+     "type": "fix",
+     "prompt": "Le parking est derrière de l'hôtel.",
+     "answers": [
+      "Le parking est derrière l'hôtel."
+     ],
+     "explain": "Derrière no lleva de."
+    },
+    {
+     "id": "mp-fr-a1-04-3-16",
+     "type": "fix",
+     "prompt": "Paul, continues tout droit !",
+     "answers": [
+      "Paul, continue tout droit !"
+     ],
+     "explain": "El imperativo de tu en -er no lleva -s."
+    },
+    {
+     "id": "mp-fr-a1-04-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "pas",
+      "à",
+      "gauche",
+      "Ne",
+      "ici",
+      "tournez"
+     ],
+     "answers": [
+      "Ne tournez pas à gauche ici."
+     ],
+     "explain": "Ne… pas rodea al imperativo."
+    },
+    {
+     "id": "mp-fr-a1-04-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "face",
+      "La",
+      "en",
+      "du",
+      "banque",
+      "est",
+      "supermarché"
+     ],
+     "answers": [
+      "La banque est en face du supermarché."
+     ],
+     "explain": "En face de + le = en face du."
+    },
+    {
+     "id": "mp-fr-a1-04-3-19",
+     "type": "translate",
+     "prompt": "Gire a la derecha, señora.",
+     "answers": [
+      "Tournez à droite, madame.",
+      "Madame, tournez à droite."
+     ],
+     "explain": "Con desconocidos se usa vous."
+    },
+    {
+     "id": "mp-fr-a1-04-3-20",
+     "type": "translate",
+     "prompt": "La estación está lejos del centro.",
+     "answers": [
+      "La gare est loin du centre.",
+      "La gare est loin du centre-ville."
+     ],
+     "explain": "Loin de + le = loin du."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-05-1",
+   "level": "A1",
+   "group": "Unidad 5 · Au marché",
+   "title": "Partitivos: du, de la, de l', des",
+   "intro": "Usa du, de la, de l' y des para cantidades no precisas. Con aimer, adorer y détester usa le, la, les.",
+   "watch": [
+    {
+     "wrong": "Je bois de eau.",
+     "right": "Je bois de l'eau.",
+     "why": "Ante vocal se usa de l'."
+    },
+    {
+     "wrong": "J'adore du fromage.",
+     "right": "J'adore le fromage.",
+     "why": "Con verbos de gusto va el artículo definido."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-05-1-1",
+     "type": "gap",
+     "prompt": "Au dîner, nous mangeons ___ soupe. (partitivo)",
+     "answers": [
+      "de la"
+     ],
+     "explain": "Soupe es femenino: de la."
+    },
+    {
+     "id": "mp-fr-a1-05-1-2",
+     "type": "gap",
+     "prompt": "Dans mon sandwich, il y a ___ jambon. (partitivo)",
+     "answers": [
+      "du"
+     ],
+     "explain": "Jambon es masculino: du."
+    },
+    {
+     "id": "mp-fr-a1-05-1-3",
+     "type": "gap",
+     "prompt": "Après le sport, je bois ___ eau fraîche. (partitivo)",
+     "answers": [
+      "de l'"
+     ],
+     "explain": "Ante vocal se usa de l'."
+    },
+    {
+     "id": "mp-fr-a1-05-1-4",
+     "type": "gap",
+     "prompt": "Pour la salade, il faut ___ oignons. (partitivo)",
+     "answers": [
+      "des"
+     ],
+     "explain": "Plural: des."
+    },
+    {
+     "id": "mp-fr-a1-05-1-5",
+     "type": "gap",
+     "prompt": "Sur la tartine, elle met ___ confiture. (partitivo)",
+     "answers": [
+      "de la"
+     ],
+     "explain": "Confiture es femenino."
+    },
+    {
+     "id": "mp-fr-a1-05-1-6",
+     "type": "gap",
+     "prompt": "Dans le café, papa met ___ lait. (partitivo)",
+     "answers": [
+      "du"
+     ],
+     "explain": "Lait es masculino: du."
+    },
+    {
+     "id": "mp-fr-a1-05-1-7",
+     "type": "gap",
+     "prompt": "Vous prenez ___ huile dans la salade? (partitivo)",
+     "answers": [
+      "de l'"
+     ],
+     "explain": "Huile empieza con h muda: de l'."
+    },
+    {
+     "id": "mp-fr-a1-05-1-8",
+     "type": "gap",
+     "prompt": "Au goûter, les enfants mangent ___ biscuits. (partitivo)",
+     "answers": [
+      "des"
+     ],
+     "explain": "Biscuits está en plural."
+    },
+    {
+     "id": "mp-fr-a1-05-1-9",
+     "type": "gap",
+     "prompt": "Mon frère adore ___ chocolat. (artículo)",
+     "answers": [
+      "le"
+     ],
+     "explain": "Con adorer se usa el artículo definido."
+    },
+    {
+     "id": "mp-fr-a1-05-1-10",
+     "type": "choice",
+     "prompt": "Tu veux ___ crème avec les fraises?",
+     "explain": "Crème es femenino: de la.",
+     "options": [
+      "des",
+      "de la",
+      "du"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-fr-a1-05-1-11",
+     "type": "choice",
+     "prompt": "Au petit-déjeuner, Lucie boit ___ jus de pomme.",
+     "explain": "Jus es masculino.",
+     "options": [
+      "des",
+      "du",
+      "de la"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-fr-a1-05-1-12",
+     "type": "choice",
+     "prompt": "Nous détestons ___ épinards.",
+     "explain": "Con détester va le, la, les.",
+     "options": [
+      "les",
+      "de l'",
+      "des"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-fr-a1-05-1-13",
+     "type": "choice",
+     "prompt": "¿Cuál frase es correcta?",
+     "explain": "Ante vocal: de l'.",
+     "options": [
+      "Il mange de l'ananas.",
+      "Il mange du ananas.",
+      "Il mange de la ananas."
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-fr-a1-05-1-14",
+     "type": "fix",
+     "prompt": "Je bois de la café le matin.",
+     "answers": [
+      "Je bois du café le matin.",
+      "Le matin, je bois du café."
+     ],
+     "explain": "Café es masculino: du."
+    },
+    {
+     "id": "mp-fr-a1-05-1-15",
+     "type": "fix",
+     "prompt": "Nous mangeons pain avec le fromage.",
+     "answers": [
+      "Nous mangeons du pain avec le fromage.",
+      "Nous mangeons du pain avec du fromage."
+     ],
+     "explain": "En francés no se puede omitir el partitivo."
+    },
+    {
+     "id": "mp-fr-a1-05-1-16",
+     "type": "fix",
+     "prompt": "J'aime de la glace.",
+     "answers": [
+      "J'aime la glace."
+     ],
+     "explain": "Con aimer se usa el artículo definido."
+    },
+    {
+     "id": "mp-fr-a1-05-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "du",
+      "avec",
+      "poulet",
+      "elle",
+      "riz",
+      "du",
+      "mange"
+     ],
+     "answers": [
+      "Elle mange du riz avec du poulet.",
+      "Elle mange du poulet avec du riz."
+     ],
+     "explain": "Du va antes de cada alimento masculino."
+    },
+    {
+     "id": "mp-fr-a1-05-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "l'eau",
+      "de",
+      "buvons",
+      "à",
+      "nous",
+      "table"
+     ],
+     "answers": [
+      "Nous buvons de l'eau à table.",
+      "À table, nous buvons de l'eau."
+     ],
+     "explain": "De l'eau: partitivo ante vocal."
+    },
+    {
+     "id": "mp-fr-a1-05-1-19",
+     "type": "translate",
+     "prompt": "Como carne y verduras.",
+     "answers": [
+      "Je mange de la viande et des légumes.",
+      "Je mange de la viande et des légumes"
+     ],
+     "explain": "Cada alimento lleva su partitivo."
+    },
+    {
+     "id": "mp-fr-a1-05-1-20",
+     "type": "translate",
+     "prompt": "¿Quieres leche?",
+     "answers": [
+      "Tu veux du lait?",
+      "Est-ce que tu veux du lait?",
+      "Veux-tu du lait?",
+      "Vous voulez du lait?",
+      "Est-ce que vous voulez du lait?",
+      "Voulez-vous du lait?"
+     ],
+     "explain": "Lait es masculino: du lait."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-05-2",
+   "level": "A1",
+   "group": "Unidad 5 · Au marché",
+   "title": "La negación y pas de",
+   "intro": "Ne y pas rodean al verbo. Después de la negación, un, une, du, de la y des pasan a de o d'.",
+   "watch": [
+    {
+     "wrong": "Je ne mange pas du riz.",
+     "right": "Je ne mange pas de riz.",
+     "why": "Du pasa a de tras la negación."
+    },
+    {
+     "wrong": "Je n'aime pas de café.",
+     "right": "Je n'aime pas le café.",
+     "why": "El artículo definido no cambia."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-05-2-1",
+     "type": "gap",
+     "prompt": "Je bois du thé, mais je ne bois pas ___ café.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Tras la negación: pas de."
+    },
+    {
+     "id": "mp-fr-a1-05-2-2",
+     "type": "gap",
+     "prompt": "Il y a du sel, mais il n'y a pas ___ huile.",
+     "answers": [
+      "d'"
+     ],
+     "explain": "Ante vocal o h muda: d'."
+    },
+    {
+     "id": "mp-fr-a1-05-2-3",
+     "type": "gap",
+     "prompt": "Paul ne mange ___ de viande.",
+     "answers": [
+      "pas"
+     ],
+     "explain": "La negación es ne… pas."
+    },
+    {
+     "id": "mp-fr-a1-05-2-4",
+     "type": "gap",
+     "prompt": "Je ___ aime pas les oignons. (ne)",
+     "answers": [
+      "n'"
+     ],
+     "explain": "Ne se vuelve n' ante vocal."
+    },
+    {
+     "id": "mp-fr-a1-05-2-5",
+     "type": "gap",
+     "prompt": "Nous n'achetons pas ___ bananes aujourd'hui.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Des pasa a de en negativo."
+    },
+    {
+     "id": "mp-fr-a1-05-2-6",
+     "type": "gap",
+     "prompt": "Elle n'aime pas ___ soupe. (artículo)",
+     "answers": [
+      "la"
+     ],
+     "explain": "Con aimer el artículo definido no cambia."
+    },
+    {
+     "id": "mp-fr-a1-05-2-7",
+     "type": "gap",
+     "prompt": "Ce n'est pas ___ beurre, c'est de la margarine. (partitivo)",
+     "answers": [
+      "du"
+     ],
+     "explain": "Con être el partitivo no cambia."
+    },
+    {
+     "id": "mp-fr-a1-05-2-8",
+     "type": "gap",
+     "prompt": "Tu veux une orange? — Non, merci, je ne veux pas ___ orange.",
+     "answers": [
+      "d'"
+     ],
+     "explain": "Un, une pasan a d' ante vocal."
+    },
+    {
+     "id": "mp-fr-a1-05-2-9",
+     "type": "gap",
+     "prompt": "Tu ___ manges pas ta soupe?",
+     "answers": [
+      "ne"
+     ],
+     "explain": "Ne va antes del verbo."
+    },
+    {
+     "id": "mp-fr-a1-05-2-10",
+     "type": "choice",
+     "prompt": "Je n'ai pas ___ argent.",
+     "explain": "Negación ante vocal: d'.",
+     "options": [
+      "de",
+      "de l'",
+      "d'"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-fr-a1-05-2-11",
+     "type": "choice",
+     "prompt": "Mon père ne mange pas ___ poisson.",
+     "explain": "Du pasa a de en negativo.",
+     "options": [
+      "de",
+      "du",
+      "des"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-fr-a1-05-2-12",
+     "type": "choice",
+     "prompt": "Ils n'aiment pas ___ lait.",
+     "explain": "Con aimer se conserva le.",
+     "options": [
+      "de",
+      "le",
+      "du"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-fr-a1-05-2-13",
+     "type": "choice",
+     "prompt": "¿Cuál frase es correcta?",
+     "explain": "Pas de sustituye al partitivo.",
+     "options": [
+      "Il n'y a pas du pain.",
+      "Il n'y a pas de pain.",
+      "Il y a ne pas de pain."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-fr-a1-05-2-14",
+     "type": "fix",
+     "prompt": "Nous ne buvons pas des sodas.",
+     "answers": [
+      "Nous ne buvons pas de sodas.",
+      "Nous ne buvons pas de soda."
+     ],
+     "explain": "Tras pas: de."
+    },
+    {
+     "id": "mp-fr-a1-05-2-15",
+     "type": "fix",
+     "prompt": "Je mange pas ne de fromage.",
+     "answers": [
+      "Je ne mange pas de fromage."
+     ],
+     "explain": "El orden es ne + verbo + pas."
+    },
+    {
+     "id": "mp-fr-a1-05-2-16",
+     "type": "fix",
+     "prompt": "Ce n'est pas de sucre, c'est du sel.",
+     "answers": [
+      "Ce n'est pas du sucre, c'est du sel."
+     ],
+     "explain": "Con être no se cambia el partitivo."
+    },
+    {
+     "id": "mp-fr-a1-05-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "de",
+      "je",
+      "ne",
+      "dessert",
+      "pas",
+      "veux"
+     ],
+     "answers": [
+      "Je ne veux pas de dessert."
+     ],
+     "explain": "Ne y pas rodean al verbo."
+    },
+    {
+     "id": "mp-fr-a1-05-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "pas",
+      "hiver",
+      "fraises",
+      "de",
+      "en",
+      "n'achète",
+      "elle"
+     ],
+     "answers": [
+      "Elle n'achète pas de fraises en hiver.",
+      "En hiver, elle n'achète pas de fraises."
+     ],
+     "explain": "N' ante vocal y de tras pas."
+    },
+    {
+     "id": "mp-fr-a1-05-2-19",
+     "type": "translate",
+     "prompt": "No como huevos.",
+     "answers": [
+      "Je ne mange pas d'œufs.",
+      "Je ne mange pas d'oeufs."
+     ],
+     "explain": "Des pasa a d' en negativo."
+    },
+    {
+     "id": "mp-fr-a1-05-2-20",
+     "type": "translate",
+     "prompt": "No hay tomates.",
+     "answers": [
+      "Il n'y a pas de tomates."
+     ],
+     "explain": "Il n'y a pas de + sustantivo."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-05-3",
+   "level": "A1",
+   "group": "Unidad 5 · Au marché",
+   "title": "En el mercado: cantidades y compras",
+   "intro": "Expresa cantidades con de, pide con je voudrais y conjuga acheter, manger y boire.",
+   "watch": [
+    {
+     "wrong": "un kilo des carottes",
+     "right": "un kilo de carottes",
+     "why": "Tras una cantidad va solo de."
+    },
+    {
+     "wrong": "Vous boivez du thé?",
+     "right": "Vous buvez du thé?",
+     "why": "La forma de vous es buvez."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-05-3-1",
+     "type": "gap",
+     "prompt": "Je voudrais un kilo ___ oignons, s'il vous plaît.",
+     "answers": [
+      "d'"
+     ],
+     "explain": "Cantidad + de; ante vocal, d'."
+    },
+    {
+     "id": "mp-fr-a1-05-3-2",
+     "type": "gap",
+     "prompt": "Il y a assez ___ pain pour ce soir.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Assez de + sustantivo."
+    },
+    {
+     "id": "mp-fr-a1-05-3-3",
+     "type": "gap",
+     "prompt": "Cette soupe a trop ___ sel.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Trop de = demasiado."
+    },
+    {
+     "id": "mp-fr-a1-05-3-4",
+     "type": "gap",
+     "prompt": "Je prends une ___ de jambon. (rebanada)",
+     "answers": [
+      "tranche"
+     ],
+     "explain": "Une tranche de = una rebanada de."
+    },
+    {
+     "id": "mp-fr-a1-05-3-5",
+     "type": "gap",
+     "prompt": "Maman achète un ___ de riz. (paquete)",
+     "answers": [
+      "paquet"
+     ],
+     "explain": "Un paquet de = un paquete de."
+    },
+    {
+     "id": "mp-fr-a1-05-3-6",
+     "type": "gap",
+     "prompt": "Nous ___ (manger) beaucoup de salade.",
+     "answers": [
+      "mangeons"
+     ],
+     "explain": "Manger conserva la e: mangeons."
+    },
+    {
+     "id": "mp-fr-a1-05-3-7",
+     "type": "gap",
+     "prompt": "Vous ___ (acheter) des légumes au marché?",
+     "answers": [
+      "achetez"
+     ],
+     "explain": "Con vous no lleva acento: achetez."
+    },
+    {
+     "id": "mp-fr-a1-05-3-8",
+     "type": "gap",
+     "prompt": "Les enfants ___ (boire) un verre de lait.",
+     "answers": [
+      "boivent"
+     ],
+     "explain": "Ils boivent."
+    },
+    {
+     "id": "mp-fr-a1-05-3-9",
+     "type": "gap",
+     "prompt": "Tu ___ (acheter) une douzaine d'œufs.",
+     "answers": [
+      "achètes"
+     ],
+     "explain": "Achètes lleva è."
+    },
+    {
+     "id": "mp-fr-a1-05-3-10",
+     "type": "choice",
+     "prompt": "Vous désirez une ___ de lait?",
+     "explain": "La leche se vende en botella.",
+     "options": [
+      "tranche",
+      "douzaine",
+      "bouteille"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-fr-a1-05-3-11",
+     "type": "choice",
+     "prompt": "Le kilo de fraises coûte six euros. C'est ___!",
+     "explain": "Cher = caro.",
+     "options": [
+      "assez",
+      "monnaie",
+      "cher"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-fr-a1-05-3-12",
+     "type": "choice",
+     "prompt": "Le vendeur demande: « Vous désirez? » Tu réponds:",
+     "explain": "Je voudrais sirve para pedir.",
+     "options": [
+      "Voilà la monnaie.",
+      "Ça fait deux euros.",
+      "Je voudrais des carottes."
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-fr-a1-05-3-13",
+     "type": "choice",
+     "prompt": "Il est rouge et on le met dans la salade. C'est…",
+     "explain": "La tomate = el jitomate.",
+     "options": [
+      "le riz",
+      "le beurre",
+      "la tomate"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-fr-a1-05-3-14",
+     "type": "fix",
+     "prompt": "Je voudrais un peu du sucre.",
+     "answers": [
+      "Je voudrais un peu de sucre."
+     ],
+     "explain": "Un peu de, sin artículo."
+    },
+    {
+     "id": "mp-fr-a1-05-3-15",
+     "type": "fix",
+     "prompt": "Nous mangons des pommes.",
+     "answers": [
+      "Nous mangeons des pommes."
+     ],
+     "explain": "Manger con nous: mangeons."
+    },
+    {
+     "id": "mp-fr-a1-05-3-16",
+     "type": "fix",
+     "prompt": "Il y a très de fruits au marché.",
+     "answers": [
+      "Il y a beaucoup de fruits au marché.",
+      "Au marché, il y a beaucoup de fruits.",
+      "Il y a trop de fruits au marché."
+     ],
+     "explain": "Très no se usa con sustantivos."
+    },
+    {
+     "id": "mp-fr-a1-05-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "douzaine",
+      "d'œufs",
+      "une",
+      "je",
+      "voudrais"
+     ],
+     "answers": [
+      "Je voudrais une douzaine d'œufs."
+     ],
+     "explain": "Une douzaine de + sustantivo."
+    },
+    {
+     "id": "mp-fr-a1-05-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "le",
+      "combien",
+      "coûte",
+      "de",
+      "kilo",
+      "pommes"
+     ],
+     "answers": [
+      "Combien coûte le kilo de pommes?",
+      "Le kilo de pommes coûte combien?"
+     ],
+     "explain": "Combien coûte = cuánto cuesta."
+    },
+    {
+     "id": "mp-fr-a1-05-3-19",
+     "type": "translate",
+     "prompt": "Quisiera una botella de agua.",
+     "answers": [
+      "Je voudrais une bouteille d'eau.",
+      "Je voudrais une bouteille d'eau, s'il vous plaît."
+     ],
+     "explain": "Une bouteille d'eau."
+    },
+    {
+     "id": "mp-fr-a1-05-3-20",
+     "type": "translate",
+     "prompt": "Son doce euros.",
+     "answers": [
+      "Ça fait douze euros.",
+      "Ça fait 12 euros.",
+      "Cela fait douze euros.",
+      "C'est douze euros."
+     ],
+     "explain": "Ça fait + precio."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-06-1",
+   "level": "A1",
+   "group": "Unidad 6 · Le temps libre",
+   "title": "Faire y jouer: deportes e instrumentos",
+   "intro": "Conjuga faire y elige entre jouer à (juegos y deportes), jouer de (instrumentos) y faire de (actividades).",
+   "watch": [
+    {
+     "wrong": "Vous faisez de la danse?",
+     "right": "Vous faites de la danse?",
+     "why": "Faire es irregular."
+    },
+    {
+     "wrong": "Je joue du football.",
+     "right": "Je joue au football.",
+     "why": "Deportes de equipo: jouer à."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-06-1-1",
+     "type": "gap",
+     "prompt": "Le dimanche, je ___ (faire) du ski.",
+     "answers": [
+      "fais"
+     ],
+     "explain": "Je fais."
+    },
+    {
+     "id": "mp-fr-a1-06-1-2",
+     "type": "gap",
+     "prompt": "Est-ce que tu ___ (faire) de la danse?",
+     "answers": [
+      "fais"
+     ],
+     "explain": "Tu fais."
+    },
+    {
+     "id": "mp-fr-a1-06-1-3",
+     "type": "gap",
+     "prompt": "Nous ___ (faire) de la randonnée en été.",
+     "answers": [
+      "faisons"
+     ],
+     "explain": "Nous faisons."
+    },
+    {
+     "id": "mp-fr-a1-06-1-4",
+     "type": "gap",
+     "prompt": "Vous ___ (faire) la cuisine très bien.",
+     "answers": [
+      "faites"
+     ],
+     "explain": "Vous faites es irregular."
+    },
+    {
+     "id": "mp-fr-a1-06-1-5",
+     "type": "gap",
+     "prompt": "Mes cousines ___ (faire) de la gymnastique.",
+     "answers": [
+      "font"
+     ],
+     "explain": "Ils / elles font."
+    },
+    {
+     "id": "mp-fr-a1-06-1-6",
+     "type": "gap",
+     "prompt": "Après l'école, Hugo joue ___ basket.",
+     "answers": [
+      "au"
+     ],
+     "explain": "à + le = au."
+    },
+    {
+     "id": "mp-fr-a1-06-1-7",
+     "type": "gap",
+     "prompt": "Ma tante joue ___ violon. (instrumento)",
+     "answers": [
+      "du"
+     ],
+     "explain": "Instrumentos: jouer de; de + le = du."
+    },
+    {
+     "id": "mp-fr-a1-06-1-8",
+     "type": "gap",
+     "prompt": "Le soir, mes grands-parents jouent ___ échecs.",
+     "answers": [
+      "aux"
+     ],
+     "explain": "à + les = aux."
+    },
+    {
+     "id": "mp-fr-a1-06-1-9",
+     "type": "gap",
+     "prompt": "Samedi, on fait ___ vélo dans la forêt. (partitivo)",
+     "answers": [
+      "du"
+     ],
+     "explain": "Faire du vélo."
+    },
+    {
+     "id": "mp-fr-a1-06-1-10",
+     "type": "choice",
+     "prompt": "Léa joue ___ flûte.",
+     "explain": "Con instrumentos: jouer de.",
+     "options": [
+      "de la",
+      "à la",
+      "au"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-fr-a1-06-1-11",
+     "type": "choice",
+     "prompt": "Mon oncle joue ___ pétanque.",
+     "explain": "Con juegos: jouer à; pétanque es femenino.",
+     "options": [
+      "de la",
+      "à la",
+      "au"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-fr-a1-06-1-12",
+     "type": "choice",
+     "prompt": "Je ne fais pas ___ natation.",
+     "explain": "En negativo: faire de.",
+     "options": [
+      "du",
+      "de la",
+      "de"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-fr-a1-06-1-13",
+     "type": "choice",
+     "prompt": "Pour nager, je vais à la…",
+     "explain": "On nage à la piscine.",
+     "options": [
+      "piscine",
+      "guitare",
+      "randonnée"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-fr-a1-06-1-14",
+     "type": "fix",
+     "prompt": "Ils jouent de le tennis le lundi.",
+     "answers": [
+      "Ils jouent au tennis le lundi.",
+      "Le lundi, ils jouent au tennis."
+     ],
+     "explain": "Deportes: jouer à; à + le = au."
+    },
+    {
+     "id": "mp-fr-a1-06-1-15",
+     "type": "fix",
+     "prompt": "Elle joue à la guitare.",
+     "answers": [
+      "Elle joue de la guitare."
+     ],
+     "explain": "Instrumentos: jouer de."
+    },
+    {
+     "id": "mp-fr-a1-06-1-16",
+     "type": "fix",
+     "prompt": "Nous faisont du ski.",
+     "answers": [
+      "Nous faisons du ski."
+     ],
+     "explain": "La forma de nous es faisons."
+    },
+    {
+     "id": "mp-fr-a1-06-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "frère",
+      "fait",
+      "de",
+      "l'escalade",
+      "le",
+      "mon",
+      "mardi"
+     ],
+     "answers": [
+      "Mon frère fait de l'escalade le mardi.",
+      "Le mardi, mon frère fait de l'escalade."
+     ],
+     "explain": "Faire de l' + actividad con vocal."
+    },
+    {
+     "id": "mp-fr-a1-06-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "jouez",
+      "est-ce",
+      "que",
+      "vous",
+      "aux",
+      "cartes"
+     ],
+     "answers": [
+      "Est-ce que vous jouez aux cartes?"
+     ],
+     "explain": "Aux = à + les."
+    },
+    {
+     "id": "mp-fr-a1-06-1-19",
+     "type": "translate",
+     "prompt": "Mi papá hace las compras.",
+     "answers": [
+      "Mon père fait les courses.",
+      "Mon papa fait les courses.",
+      "Papa fait les courses."
+     ],
+     "explain": "Faire les courses = hacer las compras."
+    },
+    {
+     "id": "mp-fr-a1-06-1-20",
+     "type": "translate",
+     "prompt": "Toco el piano.",
+     "answers": [
+      "Je joue du piano."
+     ],
+     "explain": "Jouer du + instrumento."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-06-2",
+   "level": "A1",
+   "group": "Unidad 6 · Le temps libre",
+   "title": "Gustos y reacciones",
+   "intro": "Aimer, adorer, détester y préférer llevan el artículo definido o un infinitivo. Reacciona con moi aussi, moi non plus o moi si.",
+   "watch": [
+    {
+     "wrong": "J'aime des chats.",
+     "right": "J'aime les chats.",
+     "why": "Los gustos generales llevan le, la, les."
+    },
+    {
+     "wrong": "Je n'aime pas ça. — Moi aussi.",
+     "right": "Je n'aime pas ça. — Moi non plus.",
+     "why": "Ante una negación: moi non plus."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-06-2-1",
+     "type": "gap",
+     "prompt": "J'___ (aimer) les films comiques.",
+     "answers": [
+      "aime"
+     ],
+     "explain": "J'aime."
+    },
+    {
+     "id": "mp-fr-a1-06-2-2",
+     "type": "gap",
+     "prompt": "Tu ___ (adorer) les jeux vidéo, non?",
+     "answers": [
+      "adores"
+     ],
+     "explain": "Tu adores."
+    },
+    {
+     "id": "mp-fr-a1-06-2-3",
+     "type": "gap",
+     "prompt": "Nous ___ (détester) la pluie.",
+     "answers": [
+      "détestons"
+     ],
+     "explain": "Nous détestons."
+    },
+    {
+     "id": "mp-fr-a1-06-2-4",
+     "type": "gap",
+     "prompt": "Vous ___ (préférer) le théâtre ou le cinéma?",
+     "answers": [
+      "préférez"
+     ],
+     "explain": "Vous préférez, con é en ambas sílabas."
+    },
+    {
+     "id": "mp-fr-a1-06-2-5",
+     "type": "gap",
+     "prompt": "Clara adore ___ danse. (artículo)",
+     "answers": [
+      "la"
+     ],
+     "explain": "Gustos con artículo definido."
+    },
+    {
+     "id": "mp-fr-a1-06-2-6",
+     "type": "gap",
+     "prompt": "Mes voisins aiment ___ animaux. (artículo)",
+     "answers": [
+      "les"
+     ],
+     "explain": "Plural: les."
+    },
+    {
+     "id": "mp-fr-a1-06-2-7",
+     "type": "gap",
+     "prompt": "Il aime ___ (cantar) sous la douche.",
+     "answers": [
+      "chanter"
+     ],
+     "explain": "Aimer + infinitivo."
+    },
+    {
+     "id": "mp-fr-a1-06-2-8",
+     "type": "gap",
+     "prompt": "J'adore dessiner. — Moi ___ ! (yo también)",
+     "answers": [
+      "aussi"
+     ],
+     "explain": "Moi aussi responde a una afirmación."
+    },
+    {
+     "id": "mp-fr-a1-06-2-9",
+     "type": "gap",
+     "prompt": "Je n'aime pas courir. — Moi non ___. (yo tampoco)",
+     "answers": [
+      "plus"
+     ],
+     "explain": "Moi non plus."
+    },
+    {
+     "id": "mp-fr-a1-06-2-10",
+     "type": "choice",
+     "prompt": "Je déteste le froid. (Tú estás de acuerdo.)",
+     "explain": "La frase no lleva negación: moi aussi.",
+     "options": [
+      "Moi aussi.",
+      "Moi non plus.",
+      "Moi si."
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-fr-a1-06-2-11",
+     "type": "choice",
+     "prompt": "Tu n'aimes pas lire? — ___, j'adore ça!",
+     "explain": "Si contradice una pregunta negativa.",
+     "options": [
+      "Si",
+      "Non",
+      "Oui"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-fr-a1-06-2-12",
+     "type": "choice",
+     "prompt": "¿Cuál expresa más gusto?",
+     "explain": "Adorer es el más intenso.",
+     "options": [
+      "Je n'aime pas nager.",
+      "J'adore nager.",
+      "J'aime bien nager."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-fr-a1-06-2-13",
+     "type": "choice",
+     "prompt": "Ce jeu est très amusant: c'est ___!",
+     "explain": "Génial = genial.",
+     "options": [
+      "nul",
+      "sombre",
+      "génial"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-fr-a1-06-2-14",
+     "type": "fix",
+     "prompt": "Me gusta beaucoup voyager.",
+     "answers": [
+      "J'aime beaucoup voyager.",
+      "J'adore voyager."
+     ],
+     "explain": "En francés la persona es el sujeto de aimer."
+    },
+    {
+     "id": "mp-fr-a1-06-2-15",
+     "type": "fix",
+     "prompt": "Nous adorons de chanter.",
+     "answers": [
+      "Nous adorons chanter."
+     ],
+     "explain": "Adorer + infinitivo, sin preposición."
+    },
+    {
+     "id": "mp-fr-a1-06-2-16",
+     "type": "fix",
+     "prompt": "J'aime beaucoup musique.",
+     "answers": [
+      "J'aime beaucoup la musique."
+     ],
+     "explain": "Falta el artículo definido."
+    },
+    {
+     "id": "mp-fr-a1-06-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "la",
+      "films",
+      "à",
+      "regarder",
+      "des",
+      "préfère",
+      "maison",
+      "je"
+     ],
+     "answers": [
+      "Je préfère regarder des films à la maison.",
+      "À la maison, je préfère regarder des films."
+     ],
+     "explain": "Préférer + infinitivo."
+    },
+    {
+     "id": "mp-fr-a1-06-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "mon",
+      "ski",
+      "tout",
+      "ami",
+      "du",
+      "pas",
+      "n'aime",
+      "le"
+     ],
+     "answers": [
+      "Mon ami n'aime pas du tout le ski."
+     ],
+     "explain": "Pas du tout = para nada."
+    },
+    {
+     "id": "mp-fr-a1-06-2-19",
+     "type": "translate",
+     "prompt": "Nos encanta bailar.",
+     "answers": [
+      "Nous adorons danser.",
+      "On adore danser."
+     ],
+     "explain": "Adorer + infinitivo."
+    },
+    {
+     "id": "mp-fr-a1-06-2-20",
+     "type": "translate",
+     "prompt": "Odio el ajedrez.",
+     "answers": [
+      "Je déteste les échecs."
+     ],
+     "explain": "Les échecs va en plural."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-06-3",
+   "level": "A1",
+   "group": "Unidad 6 · Le temps libre",
+   "title": "Hacer preguntas",
+   "intro": "Pregunta con entonación o con est-ce que, y con qu'est-ce que, où, quand, comment, pourquoi y avec qui.",
+   "watch": [
+    {
+     "wrong": "Est-ce que aimes-tu le sport?",
+     "right": "Est-ce que tu aimes le sport?",
+     "why": "No se invierte tras est-ce que."
+    },
+    {
+     "wrong": "Qu'est-ce tu fais?",
+     "right": "Qu'est-ce que tu fais?",
+     "why": "La fórmula completa incluye que."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-06-3-1",
+     "type": "gap",
+     "prompt": "___-ce que vous faites du sport?",
+     "answers": [
+      "Est"
+     ],
+     "explain": "Est-ce que introduce la pregunta."
+    },
+    {
+     "id": "mp-fr-a1-06-3-2",
+     "type": "gap",
+     "prompt": "Qu'___-ce que tu dessines?",
+     "answers": [
+      "est"
+     ],
+     "explain": "Qu'est-ce que = qué."
+    },
+    {
+     "id": "mp-fr-a1-06-3-3",
+     "type": "gap",
+     "prompt": "___ est-ce que tu habites? — À Puebla.",
+     "answers": [
+      "Où"
+     ],
+     "explain": "Où = dónde."
+    },
+    {
+     "id": "mp-fr-a1-06-3-4",
+     "type": "gap",
+     "prompt": "___ est-ce que le match commence? — À huit heures.",
+     "answers": [
+      "Quand"
+     ],
+     "explain": "Quand = cuándo."
+    },
+    {
+     "id": "mp-fr-a1-06-3-5",
+     "type": "gap",
+     "prompt": "___ est-ce que tu rentres chez toi? — En bus.",
+     "answers": [
+      "Comment"
+     ],
+     "explain": "Comment = cómo."
+    },
+    {
+     "id": "mp-fr-a1-06-3-6",
+     "type": "gap",
+     "prompt": "Avec ___ est-ce que tu danses? — Avec ma cousine.",
+     "answers": [
+      "qui"
+     ],
+     "explain": "Avec qui = con quién."
+    },
+    {
+     "id": "mp-fr-a1-06-3-7",
+     "type": "gap",
+     "prompt": "___ est-ce que tu apprends le français? — Parce que j'adore voyager.",
+     "answers": [
+      "Pourquoi"
+     ],
+     "explain": "Pourquoi = por qué."
+    },
+    {
+     "id": "mp-fr-a1-06-3-8",
+     "type": "gap",
+     "prompt": "Pourquoi tu cours? — ___ que j'aime ça.",
+     "answers": [
+      "Parce"
+     ],
+     "explain": "Parce que = porque."
+    },
+    {
+     "id": "mp-fr-a1-06-3-9",
+     "type": "gap",
+     "prompt": "Qu'est-ce ___ ils font le soir?",
+     "answers": [
+      "qu'"
+     ],
+     "explain": "Ante vocal: qu'."
+    },
+    {
+     "id": "mp-fr-a1-06-3-10",
+     "type": "choice",
+     "prompt": "¿Qué pregunta corresponde a « Ils regardent un film. »?",
+     "explain": "La respuesta indica una actividad.",
+     "options": [
+      "Où est-ce qu'ils vont?",
+      "Quand est-ce qu'ils arrivent?",
+      "Qu'est-ce qu'ils font?"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-fr-a1-06-3-11",
+     "type": "choice",
+     "prompt": "___ est ton passe-temps préféré?",
+     "explain": "Passe-temps es masculino: quel.",
+     "options": [
+      "Quel",
+      "Qu'est-ce que",
+      "Quelle"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-fr-a1-06-3-12",
+     "type": "choice",
+     "prompt": "¿Qué respuesta corresponde a « Où est-ce que tu joues? »?",
+     "explain": "Où pregunta por un lugar.",
+     "options": [
+      "Au stade.",
+      "Avec Nina.",
+      "Le jeudi."
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-fr-a1-06-3-13",
+     "type": "choice",
+     "prompt": "¿Cuál pregunta es correcta?",
+     "explain": "Tras est-ce que va sujeto + verbo.",
+     "options": [
+      "Est-ce que tu chantes?",
+      "Est-ce tu que chantes?",
+      "Est-ce que chantes-tu?"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-fr-a1-06-3-14",
+     "type": "fix",
+     "prompt": "Où est-ce que fais-tu du vélo?",
+     "answers": [
+      "Où est-ce que tu fais du vélo?",
+      "Où fais-tu du vélo?"
+     ],
+     "explain": "Con est-ce que no se invierte."
+    },
+    {
+     "id": "mp-fr-a1-06-3-15",
+     "type": "fix",
+     "prompt": "Qu'est-ce tu aimes?",
+     "answers": [
+      "Qu'est-ce que tu aimes?"
+     ],
+     "explain": "Falta que."
+    },
+    {
+     "id": "mp-fr-a1-06-3-16",
+     "type": "fix",
+     "prompt": "Porque est-ce que tu pleures?",
+     "answers": [
+      "Pourquoi est-ce que tu pleures?",
+      "Pourquoi tu pleures?",
+      "Pourquoi pleures-tu?"
+     ],
+     "explain": "Preguntar: pourquoi; responder: parce que."
+    },
+    {
+     "id": "mp-fr-a1-06-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "est-ce",
+      "cinéma",
+      "que",
+      "quand",
+      "vous",
+      "allez",
+      "au"
+     ],
+     "answers": [
+      "Quand est-ce que vous allez au cinéma?"
+     ],
+     "explain": "Palabra interrogativa + est-ce que + sujeto + verbo."
+    },
+    {
+     "id": "mp-fr-a1-06-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "tu",
+      "que",
+      "fais",
+      "avec",
+      "est-ce",
+      "courses",
+      "les",
+      "qui"
+     ],
+     "answers": [
+      "Avec qui est-ce que tu fais les courses?"
+     ],
+     "explain": "La preposición va al principio."
+    },
+    {
+     "id": "mp-fr-a1-06-3-19",
+     "type": "translate",
+     "prompt": "¿Dónde juegas al tenis?",
+     "answers": [
+      "Où est-ce que tu joues au tennis?",
+      "Tu joues au tennis où?",
+      "Où joues-tu au tennis?",
+      "Où tu joues au tennis?",
+      "Où est-ce que vous jouez au tennis?",
+      "Où jouez-vous au tennis?",
+      "Vous jouez au tennis où?"
+     ],
+     "explain": "Où est-ce que + sujeto + verbo."
+    },
+    {
+     "id": "mp-fr-a1-06-3-20",
+     "type": "translate",
+     "prompt": "¿Te gusta viajar?",
+     "answers": [
+      "Tu aimes voyager?",
+      "Est-ce que tu aimes voyager?",
+      "Aimes-tu voyager?",
+      "Est-ce que vous aimez voyager?",
+      "Vous aimez voyager?",
+      "Aimez-vous voyager?"
+     ],
+     "explain": "La persona es el sujeto de aimer."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-07-1",
+   "level": "A1",
+   "group": "Unidad 7 · Chez moi",
+   "title": "Adjetivos: concordancia y posición",
+   "intro": "El adjetivo concuerda en género y número. La mayoría va después del sustantivo; grand, petit, joli, beau y otros van antes.",
+   "watch": [
+    {
+     "wrong": "La porte est blanc.",
+     "right": "La porte est blanche.",
+     "why": "Femenino de blanc: blanche."
+    },
+    {
+     "wrong": "une rouge lampe",
+     "right": "une lampe rouge",
+     "why": "Los colores van después."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-07-1-1",
+     "type": "gap",
+     "prompt": "Ma table est ___ (rond).",
+     "answers": [
+      "ronde"
+     ],
+     "explain": "Table es femenino: ronde."
+    },
+    {
+     "id": "mp-fr-a1-07-1-2",
+     "type": "gap",
+     "prompt": "Les fauteuils sont ___ (gris).",
+     "answers": [
+      "gris"
+     ],
+     "explain": "Gris ya termina en -s: no cambia en masculino plural."
+    },
+    {
+     "id": "mp-fr-a1-07-1-3",
+     "type": "gap",
+     "prompt": "La salle de bains est ___ (blanc).",
+     "answers": [
+      "blanche"
+     ],
+     "explain": "Blanc → blanche."
+    },
+    {
+     "id": "mp-fr-a1-07-1-4",
+     "type": "gap",
+     "prompt": "Mes étagères sont ___ (noir).",
+     "answers": [
+      "noires"
+     ],
+     "explain": "Femenino plural: -es."
+    },
+    {
+     "id": "mp-fr-a1-07-1-5",
+     "type": "gap",
+     "prompt": "Cette chambre est très ___ (sombre).",
+     "answers": [
+      "sombre"
+     ],
+     "explain": "Ya termina en -e: no cambia."
+    },
+    {
+     "id": "mp-fr-a1-07-1-6",
+     "type": "gap",
+     "prompt": "La lampe est ___ (neuf).",
+     "answers": [
+      "neuve"
+     ],
+     "explain": "Neuf → neuve."
+    },
+    {
+     "id": "mp-fr-a1-07-1-7",
+     "type": "gap",
+     "prompt": "Les murs de la cuisine sont ___ (bleu).",
+     "answers": [
+      "bleus"
+     ],
+     "explain": "Masculino plural: bleus."
+    },
+    {
+     "id": "mp-fr-a1-07-1-8",
+     "type": "gap",
+     "prompt": "Ma nouvelle armoire est ___ (violet).",
+     "answers": [
+      "violette"
+     ],
+     "explain": "Violet → violette."
+    },
+    {
+     "id": "mp-fr-a1-07-1-9",
+     "type": "gap",
+     "prompt": "Leur maison est ___ (ancien).",
+     "answers": [
+      "ancienne"
+     ],
+     "explain": "Ancien → ancienne."
+    },
+    {
+     "id": "mp-fr-a1-07-1-10",
+     "type": "choice",
+     "prompt": "Nous avons des rideaux ___.",
+     "explain": "Marron es invariable.",
+     "options": [
+      "marron",
+      "marronne",
+      "marrons"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-fr-a1-07-1-11",
+     "type": "choice",
+     "prompt": "La cuisine est petite et très ___.",
+     "explain": "Femenino de -eux: -euse.",
+     "options": [
+      "lumineux",
+      "lumineuse",
+      "lumineuses"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-fr-a1-07-1-12",
+     "type": "choice",
+     "prompt": "¿Cuál frase es correcta?",
+     "explain": "Grand va antes y concuerda.",
+     "options": [
+      "J'ai une grand maison.",
+      "J'ai une grande maison.",
+      "J'ai une maison grande."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-fr-a1-07-1-13",
+     "type": "choice",
+     "prompt": "¿Cuál frase es correcta?",
+     "explain": "La mayoría de adjetivos van después.",
+     "options": [
+      "C'est un canapé confortable.",
+      "C'est un canapé confortabl.",
+      "C'est un confortable canapé rouge petit."
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-fr-a1-07-1-14",
+     "type": "fix",
+     "prompt": "Il y a une rouge chaise.",
+     "answers": [
+      "Il y a une chaise rouge."
+     ],
+     "explain": "Los colores van después del sustantivo."
+    },
+    {
+     "id": "mp-fr-a1-07-1-15",
+     "type": "fix",
+     "prompt": "Les portes sont vert.",
+     "answers": [
+      "Les portes sont vertes."
+     ],
+     "explain": "Femenino plural: vertes."
+    },
+    {
+     "id": "mp-fr-a1-07-1-16",
+     "type": "fix",
+     "prompt": "J'habite dans un appartement petit.",
+     "answers": [
+      "J'habite dans un petit appartement."
+     ],
+     "explain": "Petit va antes del sustantivo."
+    },
+    {
+     "id": "mp-fr-a1-07-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "avons",
+      "nous",
+      "verte",
+      "jolie",
+      "table",
+      "une"
+     ],
+     "answers": [
+      "Nous avons une jolie table verte."
+     ],
+     "explain": "Joli antes; el color después."
+    },
+    {
+     "id": "mp-fr-a1-07-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "grand",
+      "chambre",
+      "la",
+      "un",
+      "dans",
+      "a",
+      "il",
+      "miroir",
+      "y"
+     ],
+     "answers": [
+      "Il y a un grand miroir dans la chambre.",
+      "Dans la chambre, il y a un grand miroir."
+     ],
+     "explain": "Grand va antes del sustantivo."
+    },
+    {
+     "id": "mp-fr-a1-07-1-19",
+     "type": "translate",
+     "prompt": "La casa es vieja y bonita.",
+     "answers": [
+      "La maison est vieille et jolie.",
+      "La maison est vieille et belle."
+     ],
+     "explain": "Los dos adjetivos en femenino."
+    },
+    {
+     "id": "mp-fr-a1-07-1-20",
+     "type": "translate",
+     "prompt": "Tengo una cama cómoda.",
+     "answers": [
+      "J'ai un lit confortable."
+     ],
+     "explain": "Confortable va después."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-07-2",
+   "level": "A1",
+   "group": "Unidad 7 · Chez moi",
+   "title": "ce, cet, cette, ces y beau, nouveau, vieux",
+   "intro": "Señala con ce, cet, cette y ces. Ante un masculino con vocal o h muda usa cet, bel, nouvel y vieil.",
+   "watch": [
+    {
+     "wrong": "ce hôtel",
+     "right": "cet hôtel",
+     "why": "Ante h muda: cet."
+    },
+    {
+     "wrong": "un nouveau appartement",
+     "right": "un nouvel appartement",
+     "why": "Ante vocal: nouvel."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-07-2-1",
+     "type": "gap",
+     "prompt": "___ canapé est très joli. (este)",
+     "answers": [
+      "Ce"
+     ],
+     "explain": "Masculino con consonante: ce."
+    },
+    {
+     "id": "mp-fr-a1-07-2-2",
+     "type": "gap",
+     "prompt": "___ appartement est trop cher. (este)",
+     "answers": [
+      "Cet"
+     ],
+     "explain": "Masculino con vocal: cet."
+    },
+    {
+     "id": "mp-fr-a1-07-2-3",
+     "type": "gap",
+     "prompt": "___ chambre est très claire. (esta)",
+     "answers": [
+      "Cette"
+     ],
+     "explain": "Femenino: cette."
+    },
+    {
+     "id": "mp-fr-a1-07-2-4",
+     "type": "gap",
+     "prompt": "___ fenêtres sont sales. (estas)",
+     "answers": [
+      "Ces"
+     ],
+     "explain": "Plural: ces."
+    },
+    {
+     "id": "mp-fr-a1-07-2-5",
+     "type": "gap",
+     "prompt": "Regarde ___ immeuble! (ese)",
+     "answers": [
+      "cet"
+     ],
+     "explain": "Immeuble empieza con vocal: cet."
+    },
+    {
+     "id": "mp-fr-a1-07-2-6",
+     "type": "gap",
+     "prompt": "Mon voisin a un ___ (beau) jardin.",
+     "answers": [
+      "beau"
+     ],
+     "explain": "Ante consonante: beau."
+    },
+    {
+     "id": "mp-fr-a1-07-2-7",
+     "type": "gap",
+     "prompt": "C'est un très ___ (beau) hôtel.",
+     "answers": [
+      "bel"
+     ],
+     "explain": "Ante h muda: bel."
+    },
+    {
+     "id": "mp-fr-a1-07-2-8",
+     "type": "gap",
+     "prompt": "J'ai un ___ (nouveau) ordinateur sur mon bureau.",
+     "answers": [
+      "nouvel"
+     ],
+     "explain": "Ante vocal: nouvel."
+    },
+    {
+     "id": "mp-fr-a1-07-2-9",
+     "type": "gap",
+     "prompt": "Il y a de ___ (vieux) maisons dans ce village.",
+     "answers": [
+      "vieilles"
+     ],
+     "explain": "Femenino plural: vieilles."
+    },
+    {
+     "id": "mp-fr-a1-07-2-10",
+     "type": "choice",
+     "prompt": "Paul achète un ___ fauteuil.",
+     "explain": "Fauteuil empieza con consonante.",
+     "options": [
+      "nouveau",
+      "nouvel",
+      "nouvelle"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-fr-a1-07-2-11",
+     "type": "choice",
+     "prompt": "C'est un ___ escalier en bois.",
+     "explain": "Ante vocal: vieil.",
+     "options": [
+      "vieil",
+      "vieux",
+      "vieille"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-fr-a1-07-2-12",
+     "type": "choice",
+     "prompt": "Elle a de très ___ rideaux.",
+     "explain": "Masculino plural: beaux.",
+     "options": [
+      "bels",
+      "beaux",
+      "belles"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-fr-a1-07-2-13",
+     "type": "choice",
+     "prompt": "___ étagère est neuve.",
+     "explain": "Étagère es femenino.",
+     "options": [
+      "Cette",
+      "Ce",
+      "Cet"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-fr-a1-07-2-14",
+     "type": "fix",
+     "prompt": "Ce armoire est lourde.",
+     "answers": [
+      "Cette armoire est lourde."
+     ],
+     "explain": "Armoire es femenino: cette."
+    },
+    {
+     "id": "mp-fr-a1-07-2-15",
+     "type": "fix",
+     "prompt": "Regarde ce escalier!",
+     "answers": [
+      "Regarde cet escalier!"
+     ],
+     "explain": "Masculino ante vocal: cet."
+    },
+    {
+     "id": "mp-fr-a1-07-2-16",
+     "type": "fix",
+     "prompt": "Nous cherchons un beau appartement.",
+     "answers": [
+      "Nous cherchons un bel appartement."
+     ],
+     "explain": "Ante vocal: bel."
+    },
+    {
+     "id": "mp-fr-a1-07-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "homme",
+      "habite",
+      "ici",
+      "vieil",
+      "ce"
+     ],
+     "answers": [
+      "Ce vieil homme habite ici."
+     ],
+     "explain": "Vieil ante h muda."
+    },
+    {
+     "id": "mp-fr-a1-07-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "nouvelles",
+      "sont",
+      "ces",
+      "confortables",
+      "chaises"
+     ],
+     "answers": [
+      "Ces nouvelles chaises sont confortables."
+     ],
+     "explain": "Demostrativo + adjetivo + sustantivo."
+    },
+    {
+     "id": "mp-fr-a1-07-2-19",
+     "type": "translate",
+     "prompt": "Este espejo es nuevo.",
+     "answers": [
+      "Ce miroir est neuf.",
+      "Ce miroir est nouveau."
+     ],
+     "explain": "Ce + sustantivo masculino."
+    },
+    {
+     "id": "mp-fr-a1-07-2-20",
+     "type": "translate",
+     "prompt": "Es una cocina nueva.",
+     "answers": [
+      "C'est une nouvelle cuisine.",
+      "C'est une cuisine neuve."
+     ],
+     "explain": "Nouvelle va antes; neuve, después."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-07-3",
+   "level": "A1",
+   "group": "Unidad 7 · Chez moi",
+   "title": "La casa, los muebles y la ubicación",
+   "intro": "Nombra las partes de la casa y los muebles, y di dónde están con sur, sous, dans, à côté de y en face de.",
+   "watch": [
+    {
+     "wrong": "à côté de le mur",
+     "right": "à côté du mur",
+     "why": "de + le = du."
+    },
+    {
+     "wrong": "Je suis en la cuisine.",
+     "right": "Je suis dans la cuisine.",
+     "why": "Dentro de un cuarto: dans."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-07-3-1",
+     "type": "gap",
+     "prompt": "Je prépare un gâteau dans le ___. (horno)",
+     "answers": [
+      "four"
+     ],
+     "explain": "Le four = el horno."
+    },
+    {
+     "id": "mp-fr-a1-07-3-2",
+     "type": "gap",
+     "prompt": "Le jus d'orange est dans le ___. (refrigerador)",
+     "answers": [
+      "frigo"
+     ],
+     "explain": "Le frigo = el refrigerador."
+    },
+    {
+     "id": "mp-fr-a1-07-3-3",
+     "type": "gap",
+     "prompt": "Je fais mes devoirs à mon ___. (escritorio)",
+     "answers": [
+      "bureau"
+     ],
+     "explain": "Le bureau = el escritorio."
+    },
+    {
+     "id": "mp-fr-a1-07-3-4",
+     "type": "gap",
+     "prompt": "Le chien dort sur le ___. (tapete)",
+     "answers": [
+      "tapis"
+     ],
+     "explain": "Le tapis = el tapete."
+    },
+    {
+     "id": "mp-fr-a1-07-3-5",
+     "type": "gap",
+     "prompt": "Ferme le ___, s'il te plaît. (cortina)",
+     "answers": [
+      "rideau"
+     ],
+     "explain": "Le rideau = la cortina."
+    },
+    {
+     "id": "mp-fr-a1-07-3-6",
+     "type": "gap",
+     "prompt": "Mes livres sont sur l'___. (repisa)",
+     "answers": [
+      "étagère"
+     ],
+     "explain": "L'étagère = el estante."
+    },
+    {
+     "id": "mp-fr-a1-07-3-7",
+     "type": "gap",
+     "prompt": "La chaise est à côté ___ lit.",
+     "answers": [
+      "du"
+     ],
+     "explain": "à côté de + le = du."
+    },
+    {
+     "id": "mp-fr-a1-07-3-8",
+     "type": "gap",
+     "prompt": "Le garage est à gauche ___ la maison. (preposición)",
+     "answers": [
+      "de"
+     ],
+     "explain": "À gauche de = a la izquierda de."
+    },
+    {
+     "id": "mp-fr-a1-07-3-9",
+     "type": "gap",
+     "prompt": "La boulangerie est en face ___ immeuble. (de + l')",
+     "answers": [
+      "de l'"
+     ],
+     "explain": "En face de l'immeuble."
+    },
+    {
+     "id": "mp-fr-a1-07-3-10",
+     "type": "choice",
+     "prompt": "Je regarde la télé avec ma famille dans le…",
+     "explain": "Le salon = la sala.",
+     "options": [
+      "salon",
+      "four",
+      "balcon"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-fr-a1-07-3-11",
+     "type": "choice",
+     "prompt": "Nous n'avons pas d'ascenseur: nous prenons l'…",
+     "explain": "L'escalier = la escalera.",
+     "options": [
+      "étagère",
+      "armoire",
+      "escalier"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-fr-a1-07-3-12",
+     "type": "choice",
+     "prompt": "Ma chambre n'est pas en haut: elle est au…",
+     "explain": "Rez-de-chaussée = planta baja.",
+     "options": [
+      "premier étage",
+      "rez-de-chaussée",
+      "balcon"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-fr-a1-07-3-13",
+     "type": "choice",
+     "prompt": "Je regarde mon visage dans le…",
+     "explain": "Le miroir = el espejo.",
+     "options": [
+      "mur",
+      "rideau",
+      "miroir"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-fr-a1-07-3-14",
+     "type": "fix",
+     "prompt": "Les clés sont en la table.",
+     "answers": [
+      "Les clés sont sur la table."
+     ],
+     "explain": "Sobre = sur."
+    },
+    {
+     "id": "mp-fr-a1-07-3-15",
+     "type": "fix",
+     "prompt": "La lampe est à côté de le canapé.",
+     "answers": [
+      "La lampe est à côté du canapé."
+     ],
+     "explain": "de + le = du."
+    },
+    {
+     "id": "mp-fr-a1-07-3-16",
+     "type": "fix",
+     "prompt": "J'habite à le deuxième étage.",
+     "answers": [
+      "J'habite au deuxième étage."
+     ],
+     "explain": "à + le = au."
+    },
+    {
+     "id": "mp-fr-a1-07-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "chaussures",
+      "lit",
+      "le",
+      "sont",
+      "les",
+      "sous"
+     ],
+     "answers": [
+      "Les chaussures sont sous le lit."
+     ],
+     "explain": "Sous = debajo de."
+    },
+    {
+     "id": "mp-fr-a1-07-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "y",
+      "chez",
+      "il",
+      "un",
+      "balcon",
+      "moi,",
+      "a",
+      "petit"
+     ],
+     "answers": [
+      "Chez moi, il y a un petit balcon.",
+      "Il y a un petit balcon chez moi."
+     ],
+     "explain": "Chez moi = en mi casa."
+    },
+    {
+     "id": "mp-fr-a1-07-3-19",
+     "type": "translate",
+     "prompt": "El gato está en la cocina.",
+     "answers": [
+      "Le chat est dans la cuisine.",
+      "La chatte est dans la cuisine."
+     ],
+     "explain": "Dans = en, dentro de."
+    },
+    {
+     "id": "mp-fr-a1-07-3-20",
+     "type": "translate",
+     "prompt": "Vivimos en un departamento.",
+     "answers": [
+      "Nous habitons dans un appartement.",
+      "On habite dans un appartement.",
+      "Nous vivons dans un appartement.",
+      "On vit dans un appartement.",
+      "Nous habitons un appartement."
+     ],
+     "explain": "Habiter dans = vivir en."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-08-1",
+   "level": "A1",
+   "group": "Unidad 8 · Les vêtements",
+   "title": "Verbos en -ir como finir y choisir",
+   "intro": "Muchos verbos en -ir terminan en -is, -is, -it, -issons, -issez, -issent. En plural aparece siempre -iss-.",
+   "watch": [
+    {
+     "wrong": "Ils finient tard.",
+     "right": "Ils finissent tard.",
+     "why": "En plural se añade -iss- antes de la terminación."
+    },
+    {
+     "wrong": "Tu choisit ce sac.",
+     "right": "Tu choisis ce sac.",
+     "why": "Con tu la terminación es -is."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-08-1-1",
+     "type": "gap",
+     "prompt": "À midi, je ___ (finir) mon travail.",
+     "answers": [
+      "finis"
+     ],
+     "explain": "je + -is."
+    },
+    {
+     "id": "mp-fr-a1-08-1-2",
+     "type": "gap",
+     "prompt": "Ma mère ___ (choisir) un cadeau pour papa.",
+     "answers": [
+      "choisit"
+     ],
+     "explain": "elle + -it."
+    },
+    {
+     "id": "mp-fr-a1-08-1-3",
+     "type": "gap",
+     "prompt": "Nous ___ (choisir) un manteau pour l'hiver.",
+     "answers": [
+      "choisissons"
+     ],
+     "explain": "nous + -issons."
+    },
+    {
+     "id": "mp-fr-a1-08-1-4",
+     "type": "gap",
+     "prompt": "Vous ___ (finir) vos courses à quelle heure ?",
+     "answers": [
+      "finissez"
+     ],
+     "explain": "vous + -issez."
+    },
+    {
+     "id": "mp-fr-a1-08-1-5",
+     "type": "gap",
+     "prompt": "Les enfants ___ (grandir) très vite.",
+     "answers": [
+      "grandissent"
+     ],
+     "explain": "ils + -issent."
+    },
+    {
+     "id": "mp-fr-a1-08-1-6",
+     "type": "gap",
+     "prompt": "Tu ___ (réfléchir) avant de répondre.",
+     "answers": [
+      "réfléchis"
+     ],
+     "explain": "tu + -is."
+    },
+    {
+     "id": "mp-fr-a1-08-1-7",
+     "type": "gap",
+     "prompt": "Le cours ___ (finir) à dix-huit heures.",
+     "answers": [
+      "finit"
+     ],
+     "explain": "Le cours equivale a il: -it."
+    },
+    {
+     "id": "mp-fr-a1-08-1-8",
+     "type": "gap",
+     "prompt": "Quand on me regarde, je ___ (rougir).",
+     "answers": [
+      "rougis"
+     ],
+     "explain": "rougir sigue el modelo de finir."
+    },
+    {
+     "id": "mp-fr-a1-08-1-9",
+     "type": "gap",
+     "prompt": "Mes cousines ___ (choisir) toujours des couleurs vives.",
+     "answers": [
+      "choisissent"
+     ],
+     "explain": "ellas: -issent."
+    },
+    {
+     "id": "mp-fr-a1-08-1-10",
+     "type": "choice",
+     "prompt": "Nous ___ la soupe et le dessert. (terminar)",
+     "options": [
+      "finisons",
+      "finissons",
+      "finons"
+     ],
+     "answer": 1,
+     "explain": "nous finissons, con doble s."
+    },
+    {
+     "id": "mp-fr-a1-08-1-11",
+     "type": "choice",
+     "prompt": "Quelle forme est correcte ?",
+     "options": [
+      "Elles choisient.",
+      "Elles choisissent.",
+      "Elles choisent."
+     ],
+     "answer": 1,
+     "explain": "El plural lleva -iss-."
+    },
+    {
+     "id": "mp-fr-a1-08-1-12",
+     "type": "choice",
+     "prompt": "Paul et toi, vous ___ quel pantalon ?",
+     "options": [
+      "choisissez",
+      "choisissons",
+      "choisissent"
+     ],
+     "answer": 0,
+     "explain": "Paul et toi = vous."
+    },
+    {
+     "id": "mp-fr-a1-08-1-13",
+     "type": "choice",
+     "prompt": "Sophie ___ son livre ce soir.",
+     "options": [
+      "finis",
+      "finit",
+      "finie"
+     ],
+     "answer": 1,
+     "explain": "elle: -it."
+    },
+    {
+     "id": "mp-fr-a1-08-1-14",
+     "type": "fix",
+     "prompt": "Nous finons le repas à deux heures.",
+     "answers": [
+      "Nous finissons le repas à deux heures."
+     ],
+     "explain": "Falta -iss-."
+    },
+    {
+     "id": "mp-fr-a1-08-1-15",
+     "type": "fix",
+     "prompt": "Il choisis une cravate rouge.",
+     "answers": [
+      "Il choisit une cravate rouge."
+     ],
+     "explain": "Con il se escribe -it."
+    },
+    {
+     "id": "mp-fr-a1-08-1-16",
+     "type": "fix",
+     "prompt": "Nous choisissez des couleurs claires.",
+     "answers": [
+      "Nous choisissons des couleurs claires."
+     ],
+     "explain": "Con nous: choisissons."
+    },
+    {
+     "id": "mp-fr-a1-08-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "devoirs",
+      "soir",
+      "tes",
+      "finis",
+      "ce",
+      "Tu"
+     ],
+     "answers": [
+      "Tu finis tes devoirs ce soir",
+      "Ce soir tu finis tes devoirs"
+     ],
+     "explain": "Sujeto + verbo + complemento."
+    },
+    {
+     "id": "mp-fr-a1-08-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Vous",
+      "choisissez",
+      "écharpe",
+      "une",
+      "belle"
+     ],
+     "answers": [
+      "Vous choisissez une belle écharpe"
+     ],
+     "explain": "belle va antes del sustantivo."
+    },
+    {
+     "id": "mp-fr-a1-08-1-19",
+     "type": "translate",
+     "prompt": "Elijo la falda azul.",
+     "answers": [
+      "Je choisis la jupe bleue."
+     ],
+     "explain": "choisir: je choisis."
+    },
+    {
+     "id": "mp-fr-a1-08-1-20",
+     "type": "translate",
+     "prompt": "Terminamos a las cinco.",
+     "answers": [
+      "Nous finissons à cinq heures.",
+      "On finit à cinq heures.",
+      "Nous finissons à 5 heures.",
+      "On finit à 5 heures."
+     ],
+     "explain": "nous finissons u on finit."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-08-2",
+   "level": "A1",
+   "group": "Unidad 8 · Les vêtements",
+   "title": "Prendre, mettre, vouloir y pouvoir",
+   "intro": "Son verbos irregulares muy usados para vestirse y comprar. Después de vouloir y pouvoir va el infinitivo sin preposición.",
+   "watch": [
+    {
+     "wrong": "Vous prendez ce pull ?",
+     "right": "Vous prenez ce pull ?",
+     "why": "En nous y vous desaparece la d."
+    },
+    {
+     "wrong": "Je peux de payer ici ?",
+     "right": "Je peux payer ici ?",
+     "why": "pouvoir va directo con el infinitivo."
+    },
+    {
+     "wrong": "Ils voulont une veste.",
+     "right": "Ils veulent une veste.",
+     "why": "La forma de ils es veulent."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-08-2-1",
+     "type": "gap",
+     "prompt": "Il fait froid, je ___ (mettre) mon écharpe.",
+     "answers": [
+      "mets"
+     ],
+     "explain": "je mets."
+    },
+    {
+     "id": "mp-fr-a1-08-2-2",
+     "type": "gap",
+     "prompt": "Madame, vous ___ (prendre) la robe verte ?",
+     "answers": [
+      "prenez"
+     ],
+     "explain": "vous prenez, sin d."
+    },
+    {
+     "id": "mp-fr-a1-08-2-3",
+     "type": "gap",
+     "prompt": "Mon grand-père ___ (mettre) toujours un chapeau.",
+     "answers": [
+      "met"
+     ],
+     "explain": "il met."
+    },
+    {
+     "id": "mp-fr-a1-08-2-4",
+     "type": "gap",
+     "prompt": "Nous ___ (mettre) nos gants pour sortir.",
+     "answers": [
+      "mettons"
+     ],
+     "explain": "nous mettons, con doble t."
+    },
+    {
+     "id": "mp-fr-a1-08-2-5",
+     "type": "gap",
+     "prompt": "Les filles ___ (vouloir) des baskets blanches.",
+     "answers": [
+      "veulent"
+     ],
+     "explain": "elles veulent."
+    },
+    {
+     "id": "mp-fr-a1-08-2-6",
+     "type": "gap",
+     "prompt": "Tu ___ (pouvoir) porter mon sac, s'il te plaît ?",
+     "answers": [
+      "peux"
+     ],
+     "explain": "tu peux."
+    },
+    {
+     "id": "mp-fr-a1-08-2-7",
+     "type": "gap",
+     "prompt": "Je ___ (prendre) un parapluie, il pleut.",
+     "answers": [
+      "prends"
+     ],
+     "explain": "je prends."
+    },
+    {
+     "id": "mp-fr-a1-08-2-8",
+     "type": "gap",
+     "prompt": "Lucas ne ___ (pouvoir) pas venir au magasin.",
+     "answers": [
+      "peut"
+     ],
+     "explain": "il peut."
+    },
+    {
+     "id": "mp-fr-a1-08-2-9",
+     "type": "gap",
+     "prompt": "Nous ___ (vouloir) essayer ces chaussures.",
+     "answers": [
+      "voulons"
+     ],
+     "explain": "nous voulons."
+    },
+    {
+     "id": "mp-fr-a1-08-2-10",
+     "type": "choice",
+     "prompt": "Ils ___ le métro pour aller aux soldes.",
+     "options": [
+      "prennent",
+      "prenent",
+      "prendent"
+     ],
+     "answer": 0,
+     "explain": "prennent lleva doble n."
+    },
+    {
+     "id": "mp-fr-a1-08-2-11",
+     "type": "choice",
+     "prompt": "En la tienda, la forma más amable de pedir es:",
+     "options": [
+      "Je veux une chemise.",
+      "Je voudrais une chemise, s'il vous plaît.",
+      "Donnez une chemise."
+     ],
+     "answer": 1,
+     "explain": "je voudrais es cortés."
+    },
+    {
+     "id": "mp-fr-a1-08-2-12",
+     "type": "choice",
+     "prompt": "Est-ce que nous ___ payer par carte ?",
+     "options": [
+      "pouvons",
+      "pouvez",
+      "peuvent"
+     ],
+     "answer": 0,
+     "explain": "nous pouvons."
+    },
+    {
+     "id": "mp-fr-a1-08-2-13",
+     "type": "choice",
+     "prompt": "Elle ___ une jupe pour la fête.",
+     "options": [
+      "met",
+      "mets",
+      "mettre"
+     ],
+     "answer": 0,
+     "explain": "elle met."
+    },
+    {
+     "id": "mp-fr-a1-08-2-14",
+     "type": "fix",
+     "prompt": "Tu veut ce blouson ?",
+     "answers": [
+      "Tu veux ce blouson ?"
+     ],
+     "explain": "Con tu se escribe veux."
+    },
+    {
+     "id": "mp-fr-a1-08-2-15",
+     "type": "fix",
+     "prompt": "Elles mettons des robes en été.",
+     "answers": [
+      "Elles mettent des robes en été."
+     ],
+     "explain": "ellas: mettent."
+    },
+    {
+     "id": "mp-fr-a1-08-2-16",
+     "type": "fix",
+     "prompt": "Je me mets mes chaussettes.",
+     "answers": [
+      "Je mets mes chaussettes."
+     ],
+     "explain": "Para ponerse ropa no se usa me."
+    },
+    {
+     "id": "mp-fr-a1-08-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ce",
+      "voudrais",
+      "Je",
+      "manteau",
+      "essayer"
+     ],
+     "answers": [
+      "Je voudrais essayer ce manteau"
+     ],
+     "explain": "Condicional de cortesía + infinitivo."
+    },
+    {
+     "id": "mp-fr-a1-08-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "cravate",
+      "la",
+      "Nous",
+      "pas",
+      "ne",
+      "prenons"
+     ],
+     "answers": [
+      "Nous ne prenons pas la cravate"
+     ],
+     "explain": "ne ... pas rodea al verbo."
+    },
+    {
+     "id": "mp-fr-a1-08-2-19",
+     "type": "translate",
+     "prompt": "¿Puedo probarme esta camisa?",
+     "answers": [
+      "Est-ce que je peux essayer cette chemise ?",
+      "Je peux essayer cette chemise ?",
+      "Puis-je essayer cette chemise ?"
+     ],
+     "explain": "essayer no necesita pronombre."
+    },
+    {
+     "id": "mp-fr-a1-08-2-20",
+     "type": "translate",
+     "prompt": "Me pongo un suéter.",
+     "answers": [
+      "Je mets un pull."
+     ],
+     "explain": "mettre = ponerse ropa."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-08-3",
+   "level": "A1",
+   "group": "Unidad 8 · Les vêtements",
+   "title": "Comparar ropa y hablar en la tienda",
+   "intro": "Usa plus, moins o aussi + adjetivo + que para comparar. En la tienda se habla de la talla (la taille) y del número de calzado (la pointure).",
+   "watch": [
+    {
+     "wrong": "Ce sac est plus petit de l'autre.",
+     "right": "Ce sac est plus petit que l'autre.",
+     "why": "Las comparaciones usan que."
+    },
+    {
+     "wrong": "Ces bottes sont plus bonnes.",
+     "right": "Ces bottes sont meilleures.",
+     "why": "bon tiene la forma meilleur."
+    },
+    {
+     "wrong": "La robe est moins cher.",
+     "right": "La robe est moins chère.",
+     "why": "El adjetivo concuerda con robe."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-08-3-1",
+     "type": "gap",
+     "prompt": "Le manteau coûte 90 euros et la veste 60. Le manteau est ___ cher que la veste.",
+     "answers": [
+      "plus"
+     ],
+     "explain": "90 es más que 60."
+    },
+    {
+     "id": "mp-fr-a1-08-3-2",
+     "type": "gap",
+     "prompt": "Le short est ___ long que le pantalon.",
+     "answers": [
+      "moins"
+     ],
+     "explain": "Un short es menos largo."
+    },
+    {
+     "id": "mp-fr-a1-08-3-3",
+     "type": "gap",
+     "prompt": "Léa mesure 1,65 m et Inès aussi. Léa est ___ grande qu'Inès.",
+     "answers": [
+      "aussi"
+     ],
+     "explain": "Igualdad: aussi ... que."
+    },
+    {
+     "id": "mp-fr-a1-08-3-4",
+     "type": "gap",
+     "prompt": "Cette ceinture est plus jolie ___ l'autre.",
+     "answers": [
+      "que"
+     ],
+     "explain": "El segundo término va con que."
+    },
+    {
+     "id": "mp-fr-a1-08-3-5",
+     "type": "gap",
+     "prompt": "Ce jean est bon, mais l'autre est ___ (mejor).",
+     "answers": [
+      "meilleur"
+     ],
+     "explain": "bon → meilleur."
+    },
+    {
+     "id": "mp-fr-a1-08-3-6",
+     "type": "gap",
+     "prompt": "Les gants sont moins ___ (cher) que les bottes.",
+     "answers": [
+      "chers"
+     ],
+     "explain": "Masculino plural."
+    },
+    {
+     "id": "mp-fr-a1-08-3-7",
+     "type": "gap",
+     "prompt": "Ma jupe est plus ___ (court) que ta robe.",
+     "answers": [
+      "courte"
+     ],
+     "explain": "Femenino: courte."
+    },
+    {
+     "id": "mp-fr-a1-08-3-8",
+     "type": "gap",
+     "prompt": "Je fais du 38 : c'est ma ___. (talla de ropa)",
+     "answers": [
+      "taille"
+     ],
+     "explain": "la taille = la talla."
+    },
+    {
+     "id": "mp-fr-a1-08-3-9",
+     "type": "gap",
+     "prompt": "Pour les chaussures, quelle est votre ___ ? (número de calzado)",
+     "answers": [
+      "pointure"
+     ],
+     "explain": "la pointure es para zapatos."
+    },
+    {
+     "id": "mp-fr-a1-08-3-10",
+     "type": "choice",
+     "prompt": "Pour payer, on va à la ___.",
+     "options": [
+      "caisse",
+      "taille",
+      "cabine"
+     ],
+     "answer": 0,
+     "explain": "la caisse = la caja."
+    },
+    {
+     "id": "mp-fr-a1-08-3-11",
+     "type": "choice",
+     "prompt": "Pour essayer un pantalon, on va dans la ___.",
+     "options": [
+      "pointure",
+      "cabine d'essayage",
+      "caisse"
+     ],
+     "answer": 1,
+     "explain": "cabine d'essayage = probador."
+    },
+    {
+     "id": "mp-fr-a1-08-3-12",
+     "type": "choice",
+     "prompt": "Le vendeur demande : « Je peux vous aider ? » Vous regardez seulement. Vous répondez :",
+     "options": [
+      "C'est combien ?",
+      "Non merci, je regarde.",
+      "Oui, je le prends."
+     ],
+     "answer": 1,
+     "explain": "je regarde = solo estoy viendo."
+    },
+    {
+     "id": "mp-fr-a1-08-3-13",
+     "type": "choice",
+     "prompt": "Une chemise à 15 euros et une à 40 euros. La chemise à 15 euros est ___.",
+     "options": [
+      "moins chère",
+      "aussi chère",
+      "plus chère"
+     ],
+     "answer": 0,
+     "explain": "Cuesta menos; chemise es femenino."
+    },
+    {
+     "id": "mp-fr-a1-08-3-14",
+     "type": "fix",
+     "prompt": "Ton pull est aussi chaud comme mon manteau.",
+     "answers": [
+      "Ton pull est aussi chaud que mon manteau."
+     ],
+     "explain": "aussi ... que, no comme."
+    },
+    {
+     "id": "mp-fr-a1-08-3-15",
+     "type": "fix",
+     "prompt": "Ces baskets sont plus bonnes que les bottes.",
+     "answers": [
+      "Ces baskets sont meilleures que les bottes."
+     ],
+     "explain": "No se dice plus bon."
+    },
+    {
+     "id": "mp-fr-a1-08-3-16",
+     "type": "fix",
+     "prompt": "La casquette est moins chère de le chapeau.",
+     "answers": [
+      "La casquette est moins chère que le chapeau."
+     ],
+     "explain": "Se compara con que."
+    },
+    {
+     "id": "mp-fr-a1-08-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "La",
+      "noire",
+      "grande",
+      "trop",
+      "veste",
+      "est"
+     ],
+     "answers": [
+      "La veste noire est trop grande"
+     ],
+     "explain": "trop va antes del adjetivo."
+    },
+    {
+     "id": "mp-fr-a1-08-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "moins",
+      "que",
+      "le",
+      "pantalon",
+      "est",
+      "jean",
+      "Ce",
+      "cher"
+     ],
+     "answers": [
+      "Ce pantalon est moins cher que le jean",
+      "Le jean est moins cher que ce pantalon"
+     ],
+     "explain": "moins + adjetivo + que."
+    },
+    {
+     "id": "mp-fr-a1-08-3-19",
+     "type": "translate",
+     "prompt": "Esta falda es más bonita que el vestido.",
+     "answers": [
+      "Cette jupe est plus jolie que la robe.",
+      "Cette jupe est plus belle que la robe."
+     ],
+     "explain": "plus ... que."
+    },
+    {
+     "id": "mp-fr-a1-08-3-20",
+     "type": "translate",
+     "prompt": "¿Cuánto cuesta este abrigo?",
+     "answers": [
+      "Combien coûte ce manteau ?",
+      "Ce manteau coûte combien ?",
+      "C'est combien, ce manteau ?",
+      "Il coûte combien, ce manteau ?",
+      "Combien est-ce que ce manteau coûte ?"
+     ],
+     "explain": "coûter = costar."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-09-1",
+   "level": "A1",
+   "group": "Unidad 9 · Mes projets",
+   "title": "Futuro próximo: aller + infinitivo",
+   "intro": "Para contar planes usa aller en presente + infinitivo, sin preposición. La negación rodea a aller.",
+   "watch": [
+    {
+     "wrong": "Nous allons à dîner.",
+     "right": "Nous allons dîner.",
+     "why": "No hay à entre aller y el infinitivo."
+    },
+    {
+     "wrong": "Tu ne vas rester pas.",
+     "right": "Tu ne vas pas rester.",
+     "why": "ne ... pas rodea a aller."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-09-1-1",
+     "type": "gap",
+     "prompt": "Ce week-end, je ___ (aller) ranger ma chambre.",
+     "answers": [
+      "vais"
+     ],
+     "explain": "je vais."
+    },
+    {
+     "id": "mp-fr-a1-09-1-2",
+     "type": "gap",
+     "prompt": "En mars, Hugo ___ (aller) changer de travail.",
+     "answers": [
+      "va"
+     ],
+     "explain": "il va."
+    },
+    {
+     "id": "mp-fr-a1-09-1-3",
+     "type": "gap",
+     "prompt": "Nous ___ (aller) louer une maison près de la mer.",
+     "answers": [
+      "allons"
+     ],
+     "explain": "nous allons."
+    },
+    {
+     "id": "mp-fr-a1-09-1-4",
+     "type": "gap",
+     "prompt": "Est-ce que vous ___ (aller) rester à Paris cet été ?",
+     "answers": [
+      "allez"
+     ],
+     "explain": "vous allez."
+    },
+    {
+     "id": "mp-fr-a1-09-1-5",
+     "type": "gap",
+     "prompt": "Les voisins ___ (aller) vendre leur voiture.",
+     "answers": [
+      "vont"
+     ],
+     "explain": "ils vont."
+    },
+    {
+     "id": "mp-fr-a1-09-1-6",
+     "type": "gap",
+     "prompt": "Tu ___ (aller) adorer ce film.",
+     "answers": [
+      "vas"
+     ],
+     "explain": "tu vas."
+    },
+    {
+     "id": "mp-fr-a1-09-1-7",
+     "type": "gap",
+     "prompt": "Demain, je vais ___ lever à six heures. (se lever)",
+     "answers": [
+      "me"
+     ],
+     "explain": "El pronombre concuerda con je."
+    },
+    {
+     "id": "mp-fr-a1-09-1-8",
+     "type": "gap",
+     "prompt": "Samedi, tu vas ___ promener au parc ? (se promener)",
+     "answers": [
+      "te"
+     ],
+     "explain": "tu → te."
+    },
+    {
+     "id": "mp-fr-a1-09-1-9",
+     "type": "gap",
+     "prompt": "Ils vont ___ coucher tôt ce soir. (se coucher)",
+     "answers": [
+      "se"
+     ],
+     "explain": "ils → se."
+    },
+    {
+     "id": "mp-fr-a1-09-1-10",
+     "type": "choice",
+     "prompt": "¿Cuál frase habla de un plan futuro?",
+     "options": [
+      "Je cuisine tous les soirs.",
+      "Je vais cuisiner ce soir.",
+      "Je viens de cuisiner."
+     ],
+     "answer": 1,
+     "explain": "aller + infinitivo = futuro próximo."
+    },
+    {
+     "id": "mp-fr-a1-09-1-11",
+     "type": "choice",
+     "prompt": "Choisis la négation correcte.",
+     "options": [
+      "Elle va ne pas pas téléphoner.",
+      "Elle ne va pas téléphoner.",
+      "Elle ne va téléphoner pas."
+     ],
+     "answer": 1,
+     "explain": "ne va pas + infinitivo."
+    },
+    {
+     "id": "mp-fr-a1-09-1-12",
+     "type": "choice",
+     "prompt": "Mon frère et moi, nous allons ___ un gâteau.",
+     "options": [
+      "préparé",
+      "préparer",
+      "préparons"
+     ],
+     "answer": 1,
+     "explain": "Después de aller va el infinitivo."
+    },
+    {
+     "id": "mp-fr-a1-09-1-13",
+     "type": "choice",
+     "prompt": "Vous allez ___ reposer pendant les vacances.",
+     "options": [
+      "se",
+      "nous",
+      "vous"
+     ],
+     "answer": 2,
+     "explain": "vous → vous reposer."
+    },
+    {
+     "id": "mp-fr-a1-09-1-14",
+     "type": "fix",
+     "prompt": "Je vais de acheter un billet.",
+     "answers": [
+      "Je vais acheter un billet."
+     ],
+     "explain": "Sin preposición."
+    },
+    {
+     "id": "mp-fr-a1-09-1-15",
+     "type": "fix",
+     "prompt": "On va regardons un match.",
+     "answers": [
+      "On va regarder un match."
+     ],
+     "explain": "El segundo verbo va en infinitivo."
+    },
+    {
+     "id": "mp-fr-a1-09-1-16",
+     "type": "fix",
+     "prompt": "Nous nous allons baigner à la plage.",
+     "answers": [
+      "Nous allons nous baigner à la plage."
+     ],
+     "explain": "El pronombre va antes del infinitivo."
+    },
+    {
+     "id": "mp-fr-a1-09-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "que",
+      "Qu'est-ce",
+      "tu",
+      "demain",
+      "vas",
+      "faire"
+     ],
+     "answers": [
+      "Qu'est-ce que tu vas faire demain",
+      "Demain qu'est-ce que tu vas faire"
+     ],
+     "explain": "Pregunta con qu'est-ce que."
+    },
+    {
+     "id": "mp-fr-a1-09-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vont",
+      "Mes",
+      "amis",
+      "ne",
+      "danser",
+      "pas"
+     ],
+     "answers": [
+      "Mes amis ne vont pas danser"
+     ],
+     "explain": "ne ... pas rodea a vont."
+    },
+    {
+     "id": "mp-fr-a1-09-1-19",
+     "type": "translate",
+     "prompt": "Voy a llamar a mi madre.",
+     "answers": [
+      "Je vais appeler ma mère.",
+      "Je vais téléphoner à ma mère.",
+      "Je vais appeler ma maman.",
+      "Je vais téléphoner à ma maman."
+     ],
+     "explain": "aller + infinitivo, sin à."
+    },
+    {
+     "id": "mp-fr-a1-09-1-20",
+     "type": "translate",
+     "prompt": "No vamos a trabajar el sábado.",
+     "answers": [
+      "Nous n'allons pas travailler samedi.",
+      "On ne va pas travailler samedi.",
+      "Nous n'allons pas travailler le samedi.",
+      "On ne va pas travailler le samedi."
+     ],
+     "explain": "n'allons pas + infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-09-2",
+   "level": "A1",
+   "group": "Unidad 9 · Mes projets",
+   "title": "Pasado reciente: venir de + infinitivo",
+   "intro": "Para decir que algo acaba de pasar usa venir en presente + de + infinitivo. Ante vocal o h muda, de se vuelve d'.",
+   "watch": [
+    {
+     "wrong": "J'acabe de rentrer.",
+     "right": "Je viens de rentrer.",
+     "why": "«Acabar de» se dice venir de."
+    },
+    {
+     "wrong": "Il vient de ouvrir.",
+     "right": "Il vient d'ouvrir.",
+     "why": "de se apostrofa ante vocal."
+    },
+    {
+     "wrong": "Nous venons finir.",
+     "right": "Nous venons de finir.",
+     "why": "Sin de, significa venir a hacer algo."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-09-2-1",
+     "type": "gap",
+     "prompt": "Je ___ (venir) de prendre une douche.",
+     "answers": [
+      "viens"
+     ],
+     "explain": "je viens."
+    },
+    {
+     "id": "mp-fr-a1-09-2-2",
+     "type": "gap",
+     "prompt": "Ma sœur ___ (venir) de trouver un appartement.",
+     "answers": [
+      "vient"
+     ],
+     "explain": "elle vient."
+    },
+    {
+     "id": "mp-fr-a1-09-2-3",
+     "type": "gap",
+     "prompt": "Nous ___ (venir) de voir le directeur.",
+     "answers": [
+      "venons"
+     ],
+     "explain": "nous venons."
+    },
+    {
+     "id": "mp-fr-a1-09-2-4",
+     "type": "gap",
+     "prompt": "Vous ___ (venir) de rater le bus !",
+     "answers": [
+      "venez"
+     ],
+     "explain": "vous venez."
+    },
+    {
+     "id": "mp-fr-a1-09-2-5",
+     "type": "gap",
+     "prompt": "Mes grands-parents ___ (venir) de téléphoner.",
+     "answers": [
+      "viennent"
+     ],
+     "explain": "ils viennent, con doble n."
+    },
+    {
+     "id": "mp-fr-a1-09-2-6",
+     "type": "gap",
+     "prompt": "Tu ___ (venir) de te réveiller ?",
+     "answers": [
+      "viens"
+     ],
+     "explain": "tu viens."
+    },
+    {
+     "id": "mp-fr-a1-09-2-7",
+     "type": "gap",
+     "prompt": "Le film vient ___ commencer.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Ante consonante: de."
+    },
+    {
+     "id": "mp-fr-a1-09-2-8",
+     "type": "gap",
+     "prompt": "Le magasin vient ___ ouvrir.",
+     "answers": [
+      "d'"
+     ],
+     "explain": "Ante vocal: d'."
+    },
+    {
+     "id": "mp-fr-a1-09-2-9",
+     "type": "gap",
+     "prompt": "On vient de ___ installer dans ce quartier. (s'installer)",
+     "answers": [
+      "s'"
+     ],
+     "explain": "on → s' ante vocal."
+    },
+    {
+     "id": "mp-fr-a1-09-2-10",
+     "type": "choice",
+     "prompt": "« Je viens de déjeuner » significa:",
+     "options": [
+      "Vengo a comer.",
+      "Acabo de comer.",
+      "Voy a comer."
+     ],
+     "answer": 1,
+     "explain": "venir de = acabar de."
+    },
+    {
+     "id": "mp-fr-a1-09-2-11",
+     "type": "choice",
+     "prompt": "L'avion vient ___ à Lyon.",
+     "options": [
+      "d'arriver",
+      "à arriver",
+      "de arriver"
+     ],
+     "answer": 0,
+     "explain": "d' ante vocal."
+    },
+    {
+     "id": "mp-fr-a1-09-2-12",
+     "type": "choice",
+     "prompt": "Il est encore tout mouillé : il ___ nager.",
+     "options": [
+      "vient de",
+      "vient à",
+      "va"
+     ],
+     "answer": 0,
+     "explain": "Acaba de nadar."
+    },
+    {
+     "id": "mp-fr-a1-09-2-13",
+     "type": "choice",
+     "prompt": "Les invités sont à la porte : ils ___ arriver.",
+     "options": [
+      "viennent d'",
+      "viennent de",
+      "vient d'"
+     ],
+     "answer": 0,
+     "explain": "Plural y vocal: viennent d'."
+    },
+    {
+     "id": "mp-fr-a1-09-2-14",
+     "type": "fix",
+     "prompt": "Elle acabe de partir.",
+     "answers": [
+      "Elle vient de partir."
+     ],
+     "explain": "acabe no existe en francés."
+    },
+    {
+     "id": "mp-fr-a1-09-2-15",
+     "type": "fix",
+     "prompt": "Nous venons de acheter un canapé.",
+     "answers": [
+      "Nous venons d'acheter un canapé."
+     ],
+     "explain": "d' ante vocal."
+    },
+    {
+     "id": "mp-fr-a1-09-2-16",
+     "type": "fix",
+     "prompt": "Ils viennent de mangent.",
+     "answers": [
+      "Ils viennent de manger."
+     ],
+     "explain": "Después de de va el infinitivo."
+    },
+    {
+     "id": "mp-fr-a1-09-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "professeur",
+      "Le",
+      "sortir",
+      "vient",
+      "de"
+     ],
+     "answers": [
+      "Le professeur vient de sortir"
+     ],
+     "explain": "venir de + infinitivo."
+    },
+    {
+     "id": "mp-fr-a1-09-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ton",
+      "de",
+      "viens",
+      "message",
+      "Je",
+      "recevoir"
+     ],
+     "answers": [
+      "Je viens de recevoir ton message"
+     ],
+     "explain": "Sujeto + venir de + infinitivo."
+    },
+    {
+     "id": "mp-fr-a1-09-2-19",
+     "type": "translate",
+     "prompt": "Acabamos de terminar.",
+     "answers": [
+      "Nous venons de finir.",
+      "Nous venons de terminer.",
+      "On vient de finir.",
+      "On vient de terminer."
+     ],
+     "explain": "nous venons de."
+    },
+    {
+     "id": "mp-fr-a1-09-2-20",
+     "type": "translate",
+     "prompt": "Ella acaba de salir del trabajo.",
+     "answers": [
+      "Elle vient de sortir du travail.",
+      "Elle vient de quitter le travail.",
+      "Elle vient de quitter son travail."
+     ],
+     "explain": "de + le = du."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-09-3",
+   "level": "A1",
+   "group": "Unidad 9 · Mes projets",
+   "title": "Fechas, estaciones y clima",
+   "intro": "La fecha se dice le + número + mes. Para el clima se usa il: il fait, il pleut, il neige, il y a.",
+   "watch": [
+    {
+     "wrong": "Nous sommes le 8 de septembre.",
+     "right": "Nous sommes le 8 septembre.",
+     "why": "No va de entre el número y el mes."
+    },
+    {
+     "wrong": "Il est froid aujourd'hui.",
+     "right": "Il fait froid aujourd'hui.",
+     "why": "El clima se expresa con faire."
+    },
+    {
+     "wrong": "en le printemps",
+     "right": "au printemps",
+     "why": "Solo printemps lleva au."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-09-3-1",
+     "type": "gap",
+     "prompt": "Les feuilles tombent ___ automne.",
+     "answers": [
+      "en"
+     ],
+     "explain": "en automne."
+    },
+    {
+     "id": "mp-fr-a1-09-3-2",
+     "type": "gap",
+     "prompt": "Les oiseaux chantent ___ printemps.",
+     "answers": [
+      "au"
+     ],
+     "explain": "au printemps."
+    },
+    {
+     "id": "mp-fr-a1-09-3-3",
+     "type": "gap",
+     "prompt": "Il fait très froid ___ hiver.",
+     "answers": [
+      "en"
+     ],
+     "explain": "en hiver."
+    },
+    {
+     "id": "mp-fr-a1-09-3-4",
+     "type": "gap",
+     "prompt": "La fête nationale française est ___ 14 juillet.",
+     "answers": [
+      "le"
+     ],
+     "explain": "le + número."
+    },
+    {
+     "id": "mp-fr-a1-09-3-5",
+     "type": "gap",
+     "prompt": "Le premier mois de l'année est ___.",
+     "answers": [
+      "janvier"
+     ],
+     "explain": "Los meses van en minúscula."
+    },
+    {
+     "id": "mp-fr-a1-09-3-6",
+     "type": "gap",
+     "prompt": "Le mois après juillet est ___.",
+     "answers": [
+      "août"
+     ],
+     "explain": "août = agosto."
+    },
+    {
+     "id": "mp-fr-a1-09-3-7",
+     "type": "gap",
+     "prompt": "Il ___ du vent sur la plage. (haber)",
+     "answers": [
+      "y a"
+     ],
+     "explain": "il y a du vent."
+    },
+    {
+     "id": "mp-fr-a1-09-3-8",
+     "type": "gap",
+     "prompt": "Regarde ! Il ___ (neiger) !",
+     "answers": [
+      "neige"
+     ],
+     "explain": "il neige."
+    },
+    {
+     "id": "mp-fr-a1-09-3-9",
+     "type": "gap",
+     "prompt": "J'ai ___, je vais mettre un pull. (frío)",
+     "answers": [
+      "froid"
+     ],
+     "explain": "Con personas: avoir froid."
+    },
+    {
+     "id": "mp-fr-a1-09-3-10",
+     "type": "choice",
+     "prompt": "Il y a des éclairs et du tonnerre : c'est ___.",
+     "options": [
+      "la neige",
+      "un nuage",
+      "un orage"
+     ],
+     "answer": 2,
+     "explain": "l'orage = la tormenta."
+    },
+    {
+     "id": "mp-fr-a1-09-3-11",
+     "type": "choice",
+     "prompt": "Pour le 1er mai, on dit :",
+     "options": [
+      "le premier mai",
+      "le un mai",
+      "le une mai"
+     ],
+     "answer": 0,
+     "explain": "El día 1 usa ordinal."
+    },
+    {
+     "id": "mp-fr-a1-09-3-12",
+     "type": "choice",
+     "prompt": "¿Cómo preguntas qué tiempo hace?",
+     "options": [
+      "Quel temps fait-il ?",
+      "Quelle est la date ?",
+      "Quelle heure est-il ?"
+     ],
+     "answer": 0,
+     "explain": "Quel temps fait-il ?"
+    },
+    {
+     "id": "mp-fr-a1-09-3-13",
+     "type": "choice",
+     "prompt": "Le ciel est bleu et il y a du soleil : il fait ___.",
+     "options": [
+      "beau",
+      "mauvais",
+      "froid"
+     ],
+     "answer": 0,
+     "explain": "il fait beau = buen tiempo."
+    },
+    {
+     "id": "mp-fr-a1-09-3-14",
+     "type": "fix",
+     "prompt": "Mon frère est né en le mois de juin.",
+     "answers": [
+      "Mon frère est né au mois de juin.",
+      "Mon frère est né en juin."
+     ],
+     "explain": "au mois de juin o en juin."
+    },
+    {
+     "id": "mp-fr-a1-09-3-15",
+     "type": "fix",
+     "prompt": "Il fait de la pluie ce soir.",
+     "answers": [
+      "Il pleut ce soir.",
+      "Il y a de la pluie ce soir."
+     ],
+     "explain": "Para llover: il pleut."
+    },
+    {
+     "id": "mp-fr-a1-09-3-16",
+     "type": "fix",
+     "prompt": "On est le 21 de mars.",
+     "answers": [
+      "On est le 21 mars."
+     ],
+     "explain": "Sin de."
+    },
+    {
+     "id": "mp-fr-a1-09-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "a",
+      "Il",
+      "beaucoup",
+      "nuages",
+      "aujourd'hui",
+      "de",
+      "y"
+     ],
+     "answers": [
+      "Il y a beaucoup de nuages aujourd'hui",
+      "Aujourd'hui il y a beaucoup de nuages"
+     ],
+     "explain": "beaucoup de + sustantivo."
+    },
+    {
+     "id": "mp-fr-a1-09-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "fait",
+      "été",
+      "En",
+      "très",
+      "il",
+      "chaud"
+     ],
+     "answers": [
+      "En été il fait très chaud",
+      "Il fait très chaud en été"
+     ],
+     "explain": "estación + il fait."
+    },
+    {
+     "id": "mp-fr-a1-09-3-19",
+     "type": "translate",
+     "prompt": "Hoy hace mal tiempo.",
+     "answers": [
+      "Aujourd'hui, il fait mauvais.",
+      "Il fait mauvais aujourd'hui.",
+      "Aujourd'hui, il fait mauvais temps.",
+      "Il fait mauvais temps aujourd'hui."
+     ],
+     "explain": "il fait mauvais."
+    },
+    {
+     "id": "mp-fr-a1-09-3-20",
+     "type": "translate",
+     "prompt": "Mi cumpleaños es el 10 de octubre.",
+     "answers": [
+      "Mon anniversaire est le 10 octobre.",
+      "Mon anniversaire, c'est le 10 octobre.",
+      "Mon anniversaire est le dix octobre.",
+      "Mon anniversaire, c'est le dix octobre."
+     ],
+     "explain": "le + número + mes."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-10-1",
+   "level": "A1",
+   "group": "Unidad 10 · Le week-end dernier",
+   "title": "Passé composé con participios regulares",
+   "intro": "Se forma con avoir en presente + participio: -er → -é, -ir → -i, -re → -u. Con avoir el participio no concuerda con el sujeto.",
+   "watch": [
+    {
+     "wrong": "Nous avons mangés.",
+     "right": "Nous avons mangé.",
+     "why": "Con avoir el participio no cambia según el sujeto."
+    },
+    {
+     "wrong": "Il a finé.",
+     "right": "Il a fini.",
+     "why": "Los verbos en -ir hacen el participio en -i."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-10-1-1",
+     "type": "gap",
+     "prompt": "Hier soir, j'___ téléphoné à Julie.",
+     "answers": [
+      "ai"
+     ],
+     "explain": "j'ai."
+    },
+    {
+     "id": "mp-fr-a1-10-1-2",
+     "type": "gap",
+     "prompt": "Tu ___ écouté la radio ce matin.",
+     "answers": [
+      "as"
+     ],
+     "explain": "tu as."
+    },
+    {
+     "id": "mp-fr-a1-10-1-3",
+     "type": "gap",
+     "prompt": "Mon père ___ (préparer) le dîner hier.",
+     "answers": [
+      "a préparé"
+     ],
+     "explain": "il a + -é."
+    },
+    {
+     "id": "mp-fr-a1-10-1-4",
+     "type": "gap",
+     "prompt": "Nous ___ (jouer) aux cartes dimanche.",
+     "answers": [
+      "avons joué"
+     ],
+     "explain": "nous avons + -é."
+    },
+    {
+     "id": "mp-fr-a1-10-1-5",
+     "type": "gap",
+     "prompt": "Vous ___ (visiter) le château samedi ?",
+     "answers": [
+      "avez visité"
+     ],
+     "explain": "vous avez + -é."
+    },
+    {
+     "id": "mp-fr-a1-10-1-6",
+     "type": "gap",
+     "prompt": "Les élèves ___ (finir) l'exercice.",
+     "answers": [
+      "ont fini"
+     ],
+     "explain": "-ir → -i."
+    },
+    {
+     "id": "mp-fr-a1-10-1-7",
+     "type": "gap",
+     "prompt": "J'ai ___ (dormir) dix heures.",
+     "answers": [
+      "dormi"
+     ],
+     "explain": "dormir → dormi."
+    },
+    {
+     "id": "mp-fr-a1-10-1-8",
+     "type": "gap",
+     "prompt": "Elle a ___ (perdre) ses clés.",
+     "answers": [
+      "perdu"
+     ],
+     "explain": "-re → -u."
+    },
+    {
+     "id": "mp-fr-a1-10-1-9",
+     "type": "gap",
+     "prompt": "Ils ont ___ (vendre) leur vieux canapé.",
+     "answers": [
+      "vendu"
+     ],
+     "explain": "vendre → vendu."
+    },
+    {
+     "id": "mp-fr-a1-10-1-10",
+     "type": "choice",
+     "prompt": "Hier, ma voisine ___ toute la journée.",
+     "options": [
+      "a travailler",
+      "a travaillé",
+      "a travaillée"
+     ],
+     "answer": 1,
+     "explain": "a + participio sin concordancia."
+    },
+    {
+     "id": "mp-fr-a1-10-1-11",
+     "type": "choice",
+     "prompt": "Participe passé de « répondre » :",
+     "options": [
+      "répondi",
+      "répondé",
+      "répondu"
+     ],
+     "answer": 2,
+     "explain": "-re → -u."
+    },
+    {
+     "id": "mp-fr-a1-10-1-12",
+     "type": "choice",
+     "prompt": "Participe passé de « choisir » :",
+     "options": [
+      "choisi",
+      "choisu",
+      "choisé"
+     ],
+     "answer": 0,
+     "explain": "-ir → -i."
+    },
+    {
+     "id": "mp-fr-a1-10-1-13",
+     "type": "choice",
+     "prompt": "Nous ___ un taxi devant la gare.",
+     "options": [
+      "avons attendus",
+      "sommes attendu",
+      "avons attendu"
+     ],
+     "answer": 2,
+     "explain": "attendre usa avoir."
+    },
+    {
+     "id": "mp-fr-a1-10-1-14",
+     "type": "fix",
+     "prompt": "J'ai cuisinée une soupe.",
+     "answers": [
+      "J'ai cuisiné une soupe."
+     ],
+     "explain": "Con avoir no concuerda con el sujeto."
+    },
+    {
+     "id": "mp-fr-a1-10-1-15",
+     "type": "fix",
+     "prompt": "Tu as écouter ce disque.",
+     "answers": [
+      "Tu as écouté ce disque."
+     ],
+     "explain": "Participio en -é, no infinitivo."
+    },
+    {
+     "id": "mp-fr-a1-10-1-16",
+     "type": "fix",
+     "prompt": "Nous avons finissé à midi.",
+     "answers": [
+      "Nous avons fini à midi."
+     ],
+     "explain": "El participio de finir es fini."
+    },
+    {
+     "id": "mp-fr-a1-10-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ses",
+      "invité",
+      "amis",
+      "samedi",
+      "Léa",
+      "a"
+     ],
+     "answers": [
+      "Léa a invité ses amis samedi",
+      "Samedi Léa a invité ses amis"
+     ],
+     "explain": "Auxiliar + participio."
+    },
+    {
+     "id": "mp-fr-a1-10-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "dans",
+      "ont",
+      "enfants",
+      "le",
+      "Les",
+      "jardin",
+      "joué"
+     ],
+     "answers": [
+      "Les enfants ont joué dans le jardin",
+      "Dans le jardin les enfants ont joué"
+     ],
+     "explain": "ont + joué."
+    },
+    {
+     "id": "mp-fr-a1-10-1-19",
+     "type": "translate",
+     "prompt": "Vi la tele anoche.",
+     "answers": [
+      "J'ai regardé la télé hier soir.",
+      "Hier soir, j'ai regardé la télé.",
+      "J'ai regardé la télévision hier soir.",
+      "Hier soir, j'ai regardé la télévision."
+     ],
+     "explain": "hier soir = anoche."
+    },
+    {
+     "id": "mp-fr-a1-10-1-20",
+     "type": "translate",
+     "prompt": "Trabajamos el sábado pasado.",
+     "answers": [
+      "Nous avons travaillé samedi dernier.",
+      "Samedi dernier, nous avons travaillé.",
+      "On a travaillé samedi dernier.",
+      "Samedi dernier, on a travaillé."
+     ],
+     "explain": "samedi dernier."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-10-2",
+   "level": "A1",
+   "group": "Unidad 10 · Le week-end dernier",
+   "title": "Participios irregulares frecuentes",
+   "intro": "Hay participios que conviene memorizar: fait, pris, vu, eu, été, bu, lu, mis, pu, voulu. Todos estos usan avoir.",
+   "watch": [
+    {
+     "wrong": "J'ai voyé ce film.",
+     "right": "J'ai vu ce film.",
+     "why": "El participio de voir es vu."
+    },
+    {
+     "wrong": "Il a mettu son manteau.",
+     "right": "Il a mis son manteau.",
+     "why": "El participio de mettre es mis."
+    },
+    {
+     "wrong": "Nous sommes été à Nice.",
+     "right": "Nous avons été à Nice.",
+     "why": "été se conjuga con avoir."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-10-2-1",
+     "type": "gap",
+     "prompt": "Qu'est-ce que tu as ___ (faire) dimanche ?",
+     "answers": [
+      "fait"
+     ],
+     "explain": "faire → fait."
+    },
+    {
+     "id": "mp-fr-a1-10-2-2",
+     "type": "gap",
+     "prompt": "J'ai ___ (prendre) le train de huit heures.",
+     "answers": [
+      "pris"
+     ],
+     "explain": "prendre → pris."
+    },
+    {
+     "id": "mp-fr-a1-10-2-3",
+     "type": "gap",
+     "prompt": "Nous avons ___ (voir) la tour Eiffel.",
+     "answers": [
+      "vu"
+     ],
+     "explain": "voir → vu."
+    },
+    {
+     "id": "mp-fr-a1-10-2-4",
+     "type": "gap",
+     "prompt": "Il a ___ (boire) deux cafés ce matin.",
+     "answers": [
+      "bu"
+     ],
+     "explain": "boire → bu."
+    },
+    {
+     "id": "mp-fr-a1-10-2-5",
+     "type": "gap",
+     "prompt": "Elle a ___ (lire) tout le journal.",
+     "answers": [
+      "lu"
+     ],
+     "explain": "lire → lu."
+    },
+    {
+     "id": "mp-fr-a1-10-2-6",
+     "type": "gap",
+     "prompt": "Tu as ___ (mettre) la table ?",
+     "answers": [
+      "mis"
+     ],
+     "explain": "mettre → mis."
+    },
+    {
+     "id": "mp-fr-a1-10-2-7",
+     "type": "gap",
+     "prompt": "Ils n'ont pas ___ (pouvoir) entrer au musée.",
+     "answers": [
+      "pu"
+     ],
+     "explain": "pouvoir → pu."
+    },
+    {
+     "id": "mp-fr-a1-10-2-8",
+     "type": "gap",
+     "prompt": "Vous avez ___ (vouloir) partir tôt.",
+     "answers": [
+      "voulu"
+     ],
+     "explain": "vouloir → voulu."
+    },
+    {
+     "id": "mp-fr-a1-10-2-9",
+     "type": "gap",
+     "prompt": "La semaine dernière, j'ai ___ (avoir) la grippe.",
+     "answers": [
+      "eu"
+     ],
+     "explain": "avoir → eu."
+    },
+    {
+     "id": "mp-fr-a1-10-2-10",
+     "type": "choice",
+     "prompt": "Participe passé de « être » :",
+     "options": [
+      "êtu",
+      "été",
+      "eu"
+     ],
+     "answer": 1,
+     "explain": "être → été."
+    },
+    {
+     "id": "mp-fr-a1-10-2-11",
+     "type": "choice",
+     "prompt": "Hier, nous ___ très occupés.",
+     "options": [
+      "avons étés",
+      "sommes été",
+      "avons été"
+     ],
+     "answer": 2,
+     "explain": "été usa avoir y no cambia."
+    },
+    {
+     "id": "mp-fr-a1-10-2-12",
+     "type": "choice",
+     "prompt": "Participe passé de « comprendre » :",
+     "options": [
+      "comprené",
+      "compris",
+      "comprendu"
+     ],
+     "answer": 1,
+     "explain": "Sigue el modelo de prendre."
+    },
+    {
+     "id": "mp-fr-a1-10-2-13",
+     "type": "choice",
+     "prompt": "Les touristes ___ beaucoup de photos.",
+     "options": [
+      "ont prises",
+      "ont pris",
+      "ont prendu"
+     ],
+     "answer": 1,
+     "explain": "ils ont pris."
+    },
+    {
+     "id": "mp-fr-a1-10-2-14",
+     "type": "fix",
+     "prompt": "J'ai prendu un taxi.",
+     "answers": [
+      "J'ai pris un taxi."
+     ],
+     "explain": "prendre → pris."
+    },
+    {
+     "id": "mp-fr-a1-10-2-15",
+     "type": "fix",
+     "prompt": "Elle a buvé un jus d'orange.",
+     "answers": [
+      "Elle a bu un jus d'orange."
+     ],
+     "explain": "boire → bu."
+    },
+    {
+     "id": "mp-fr-a1-10-2-16",
+     "type": "fix",
+     "prompt": "On a faisé du vélo.",
+     "answers": [
+      "On a fait du vélo."
+     ],
+     "explain": "faire → fait."
+    },
+    {
+     "id": "mp-fr-a1-10-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "le",
+      "a",
+      "ménage",
+      "frère",
+      "fait",
+      "Mon"
+     ],
+     "answers": [
+      "Mon frère a fait le ménage"
+     ],
+     "explain": "a + fait."
+    },
+    {
+     "id": "mp-fr-a1-10-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Nous",
+      "avons",
+      "bon",
+      "un",
+      "roman",
+      "lu"
+     ],
+     "answers": [
+      "Nous avons lu un bon roman"
+     ],
+     "explain": "bon va antes del sustantivo."
+    },
+    {
+     "id": "mp-fr-a1-10-2-19",
+     "type": "translate",
+     "prompt": "Hice las compras esta mañana.",
+     "answers": [
+      "J'ai fait les courses ce matin.",
+      "Ce matin, j'ai fait les courses."
+     ],
+     "explain": "faire les courses."
+    },
+    {
+     "id": "mp-fr-a1-10-2-20",
+     "type": "translate",
+     "prompt": "Vieron una película ayer.",
+     "answers": [
+      "Ils ont vu un film hier.",
+      "Hier, ils ont vu un film.",
+      "Elles ont vu un film hier.",
+      "Hier, elles ont vu un film."
+     ],
+     "explain": "voir → vu."
+    }
+   ]
+  },
+  {
+   "id": "mp-fr-a1-10-3",
+   "level": "A1",
+   "group": "Unidad 10 · Le week-end dernier",
+   "title": "Negación, preguntas y marcadores del pasado",
+   "intro": "En pasado, ne ... pas rodea solo al auxiliar. Para decir «hace» + tiempo se usa il y a antes de la cantidad.",
+   "watch": [
+    {
+     "wrong": "Tu n'as regardé pas.",
+     "right": "Tu n'as pas regardé.",
+     "why": "pas va justo después del auxiliar."
+    },
+    {
+     "wrong": "J'ai appelé trois jours il y a.",
+     "right": "J'ai appelé il y a trois jours.",
+     "why": "il y a va antes de la cantidad."
+    },
+    {
+     "wrong": "l'année dernier",
+     "right": "l'année dernière",
+     "why": "année es femenino."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-fr-a1-10-3-1",
+     "type": "gap",
+     "prompt": "Nous n'avons ___ compris la question. (no)",
+     "answers": [
+      "pas"
+     ],
+     "explain": "ne ... pas."
+    },
+    {
+     "id": "mp-fr-a1-10-3-2",
+     "type": "gap",
+     "prompt": "Je n'ai ___ visité le Canada. (nunca)",
+     "answers": [
+      "jamais"
+     ],
+     "explain": "ne ... jamais."
+    },
+    {
+     "id": "mp-fr-a1-10-3-3",
+     "type": "gap",
+     "prompt": "Il n'a ___ mangé ce matin. (nada)",
+     "answers": [
+      "rien"
+     ],
+     "explain": "ne ... rien."
+    },
+    {
+     "id": "mp-fr-a1-10-3-4",
+     "type": "gap",
+     "prompt": "Tu n'as pas pris ___ photos ?",
+     "answers": [
+      "de"
+     ],
+     "explain": "Tras la negación: de."
+    },
+    {
+     "id": "mp-fr-a1-10-3-5",
+     "type": "gap",
+     "prompt": "J'ai commencé le cours ___ un mois. (hace)",
+     "answers": [
+      "il y a"
+     ],
+     "explain": "il y a + tiempo."
+    },
+    {
+     "id": "mp-fr-a1-10-3-6",
+     "type": "gap",
+     "prompt": "L'année ___, nous avons changé de maison. (pasada)",
+     "answers": [
+      "dernière"
+     ],
+     "explain": "année es femenino."
+    },
+    {
+     "id": "mp-fr-a1-10-3-7",
+     "type": "gap",
+     "prompt": "Le week-end ___, j'ai beaucoup dormi. (pasado)",
+     "answers": [
+      "dernier"
+     ],
+     "explain": "week-end es masculino."
+    },
+    {
+     "id": "mp-fr-a1-10-3-8",
+     "type": "gap",
+     "prompt": "___ soir, on a mangé une pizza. (anoche: la palabra antes de «soir»)",
+     "answers": [
+      "Hier"
+     ],
+     "explain": "hier soir = anoche."
+    },
+    {
+     "id": "mp-fr-a1-10-3-9",
+     "type": "gap",
+     "prompt": "___-ce que vous avez bien dormi ?",
+     "answers": [
+      "Est"
+     ],
+     "explain": "Est-ce que forma preguntas."
+    },
+    {
+     "id": "mp-fr-a1-10-3-10",
+     "type": "choice",
+     "prompt": "Choisis la phrase correcte.",
+     "options": [
+      "Je n'ai pas lu ce livre.",
+      "Je n'ai lu pas ce livre.",
+      "Je pas ai lu ce livre."
+     ],
+     "answer": 0,
+     "explain": "ne + auxiliar + pas + participio."
+    },
+    {
+     "id": "mp-fr-a1-10-3-11",
+     "type": "choice",
+     "prompt": "Si hoy es 10, « avant-hier » es el día:",
+     "options": [
+      "9",
+      "8",
+      "12"
+     ],
+     "answer": 1,
+     "explain": "avant-hier = antier."
+    },
+    {
+     "id": "mp-fr-a1-10-3-12",
+     "type": "choice",
+     "prompt": "Qu'est-ce que vous avez fait hier ? — ___",
+     "options": [
+      "Je fais du sport demain.",
+      "Je vais faire du sport.",
+      "J'ai fait du sport."
+     ],
+     "answer": 2,
+     "explain": "Se responde en pasado."
+    },
+    {
+     "id": "mp-fr-a1-10-3-13",
+     "type": "choice",
+     "prompt": "Pour dire « hace dos semanas » :",
+     "options": [
+      "il y a deux semaines",
+      "fait deux semaines",
+      "deux semaines il y a"
+     ],
+     "answer": 0,
+     "explain": "il y a + tiempo."
+    },
+    {
+     "id": "mp-fr-a1-10-3-14",
+     "type": "fix",
+     "prompt": "Elle n'a téléphoné pas hier.",
+     "answers": [
+      "Elle n'a pas téléphoné hier."
+     ],
+     "explain": "pas va después de a."
+    },
+    {
+     "id": "mp-fr-a1-10-3-15",
+     "type": "fix",
+     "prompt": "Je n'ai pas bu du lait.",
+     "answers": [
+      "Je n'ai pas bu de lait."
+     ],
+     "explain": "Con negación, el partitivo pasa a de."
+    },
+    {
+     "id": "mp-fr-a1-10-3-16",
+     "type": "fix",
+     "prompt": "Nous avons déménagé fait un an.",
+     "answers": [
+      "Nous avons déménagé il y a un an."
+     ],
+     "explain": "«Hace» = il y a."
+    },
+    {
+     "id": "mp-fr-a1-10-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "lunettes",
+      "tu",
+      "mes",
+      "que",
+      "vu",
+      "as",
+      "Est-ce"
+     ],
+     "answers": [
+      "Est-ce que tu as vu mes lunettes"
+     ],
+     "explain": "Est-ce que + sujeto + verbo."
+    },
+    {
+     "id": "mp-fr-a1-10-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "marché",
+      "au",
+      "rien",
+      "acheté",
+      "n'ont",
+      "Ils"
+     ],
+     "answers": [
+      "Ils n'ont rien acheté au marché",
+      "Au marché ils n'ont rien acheté"
+     ],
+     "explain": "ne ... rien rodea al auxiliar."
+    },
+    {
+     "id": "mp-fr-a1-10-3-19",
+     "type": "translate",
+     "prompt": "No trabajé ayer.",
+     "answers": [
+      "Je n'ai pas travaillé hier.",
+      "Hier, je n'ai pas travaillé."
+     ],
+     "explain": "n'ai pas + participio."
+    },
+    {
+     "id": "mp-fr-a1-10-3-20",
+     "type": "translate",
+     "prompt": "Llamé a Paul hace una hora.",
+     "answers": [
+      "J'ai appelé Paul il y a une heure.",
+      "J'ai téléphoné à Paul il y a une heure.",
+      "Il y a une heure, j'ai appelé Paul.",
+      "Il y a une heure, j'ai téléphoné à Paul."
+     ],
+     "explain": "il y a une heure."
+    }
+   ]
+  }
+ ]
+}

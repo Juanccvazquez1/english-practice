@@ -1,0 +1,2521 @@
+{
+ "id": "fauxamis",
+ "title": "Falsos amigos",
+ "desc": "Palabras francesas que se parecen al español pero significan otra cosa.",
+ "intro": "Muchas palabras francesas parecen españolas y no lo son. Lee la advertencia de cada una y aprende cómo decir en francés lo que la palabra parecida te hacía creer. Después practica con los ejercicios.",
+ "sets": [
+  {
+   "id": "fa-a1-1",
+   "level": "A1",
+   "title": "Los primeros tropiezos",
+   "intro": "Palabras muy comunes que parecen españolas pero significan otra cosa. Lee cada advertencia antes de practicar.",
+   "learn": [
+    {
+     "id": "fa-a1-1-w1",
+     "en": "la librairie",
+     "es": "la librería (tienda)",
+     "def": "No es la biblioteca: es la tienda de libros. Biblioteca = la bibliothèque.",
+     "example": "J'achète un roman à la librairie."
+    },
+    {
+     "id": "fa-a1-1-w2",
+     "en": "la carte",
+     "es": "la carta (menú), el mapa, la tarjeta",
+     "def": "No es la carta que se envía por correo: esa es la lettre.",
+     "example": "La carte du restaurant est courte."
+    },
+    {
+     "id": "fa-a1-1-w3",
+     "en": "rester",
+     "es": "quedarse",
+     "def": "No es restar: significa quedarse. Restar = soustraire.",
+     "example": "Je reste à la maison ce soir."
+    },
+    {
+     "id": "fa-a1-1-w4",
+     "en": "la tasse",
+     "es": "la taza",
+     "def": "No es la tasa (impuesto o porcentaje): es la taza. Tasa = le taux.",
+     "example": "Une tasse de café, s'il vous plaît."
+    },
+    {
+     "id": "fa-a1-1-w5",
+     "en": "large",
+     "es": "ancho",
+     "def": "No es largo: significa ancho. Largo = long.",
+     "example": "La rue est très large."
+    },
+    {
+     "id": "fa-a1-1-w6",
+     "en": "le vase",
+     "es": "el florero",
+     "def": "No es el vaso para beber: es el florero. Vaso = le verre.",
+     "example": "Les fleurs sont dans le vase."
+    },
+    {
+     "id": "fa-a1-1-w7",
+     "en": "attendre",
+     "es": "esperar",
+     "def": "No es atender: significa esperar. Atender a un cliente = servir un client.",
+     "example": "J'attends le bus."
+    },
+    {
+     "id": "fa-a1-1-w8",
+     "en": "entendre",
+     "es": "oír",
+     "def": "No es entender: significa oír. Entender = comprendre.",
+     "example": "J'entends de la musique."
+    },
+    {
+     "id": "fa-a1-1-w9",
+     "en": "sale",
+     "es": "sucio",
+     "def": "No es la sala ni el verbo salir: significa sucio. La sala = la salle.",
+     "example": "Mes chaussures sont sales."
+    },
+    {
+     "id": "fa-a1-1-w10",
+     "en": "le sol",
+     "es": "el suelo, el piso",
+     "def": "No es el sol del cielo: es el suelo. El sol = le soleil.",
+     "example": "Le chat dort sur le sol."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-a1-1-1",
+     "type": "gap",
+     "prompt": "J'achète un livre à la ___ près de chez moi. (tienda de libros)",
+     "answers": [
+      "librairie"
+     ],
+     "explain": "La librairie vende libros; la bibliothèque los presta."
+    },
+    {
+     "id": "fa-a1-1-2",
+     "type": "gap",
+     "prompt": "Aujourd'hui, je ___ à la maison. (quedarse)",
+     "answers": [
+      "reste"
+     ],
+     "explain": "Rester significa quedarse."
+    },
+    {
+     "id": "fa-a1-1-3",
+     "type": "gap",
+     "prompt": "Une ___ de thé, s'il te plaît. (taza)",
+     "answers": [
+      "tasse"
+     ],
+     "explain": "La tasse es la taza."
+    },
+    {
+     "id": "fa-a1-1-4",
+     "type": "gap",
+     "prompt": "Les roses sont dans le ___ bleu. (florero)",
+     "answers": [
+      "vase"
+     ],
+     "explain": "Le vase es el florero."
+    },
+    {
+     "id": "fa-a1-1-5",
+     "type": "gap",
+     "prompt": "Nous ___ le train depuis dix minutes. (esperar)",
+     "answers": [
+      "attendons"
+     ],
+     "explain": "Attendre significa esperar."
+    },
+    {
+     "id": "fa-a1-1-6",
+     "type": "choice",
+     "prompt": "Il y a du bruit : j'___ un chien.",
+     "options": [
+      "attends",
+      "entends",
+      "comprends"
+     ],
+     "answer": 1,
+     "explain": "Entendre es oír."
+    },
+    {
+     "id": "fa-a1-1-7",
+     "type": "choice",
+     "prompt": "« La rue est large » significa que la calle es…",
+     "options": [
+      "vieja",
+      "ancha",
+      "larga"
+     ],
+     "answer": 1,
+     "explain": "Large = ancho."
+    },
+    {
+     "id": "fa-a1-1-8",
+     "type": "choice",
+     "prompt": "Para beber agua necesito un ___.",
+     "options": [
+      "vase",
+      "sol",
+      "verre"
+     ],
+     "answer": 2,
+     "explain": "El vaso para beber es le verre."
+    },
+    {
+     "id": "fa-a1-1-9",
+     "type": "fix",
+     "prompt": "J'étudie à la librairie de l'université.",
+     "answers": [
+      "J'étudie à la bibliothèque de l'université."
+     ],
+     "explain": "Para estudiar se va a la bibliothèque."
+    },
+    {
+     "id": "fa-a1-1-10",
+     "type": "fix",
+     "prompt": "Parle plus fort, je ne t'attends pas bien.",
+     "answers": [
+      "Parle plus fort, je ne t'entends pas bien."
+     ],
+     "explain": "Oír = entendre; attendre es esperar."
+    },
+    {
+     "id": "fa-a1-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "assis",
+      "sol",
+      "le",
+      "chat",
+      "Le",
+      "sur",
+      "est"
+     ],
+     "answers": [
+      "Le chat est assis sur le sol."
+     ],
+     "explain": "Le sol es el suelo."
+    },
+    {
+     "id": "fa-a1-1-12",
+     "type": "translate",
+     "prompt": "Mis zapatos están sucios.",
+     "answers": [
+      "Mes chaussures sont sales."
+     ],
+     "explain": "Sale significa sucio."
+    }
+   ]
+  },
+  {
+   "id": "fa-a2-1",
+   "level": "A2",
+   "title": "En casa y en la ciudad",
+   "intro": "Nombres de lugares y objetos que confunden mucho a quienes hablan español.",
+   "learn": [
+    {
+     "id": "fa-a2-1-w1",
+     "en": "le bureau",
+     "es": "la oficina, el escritorio",
+     "def": "No es un burro ni solo un buró de noche: es la oficina o el escritorio. El buró = la table de nuit.",
+     "example": "Mon bureau est au troisième étage."
+    },
+    {
+     "id": "fa-a2-1-w2",
+     "en": "le magasin",
+     "es": "la tienda",
+     "def": "No es un almacén de depósito: en general es una tienda. Bodega de mercancía = un entrepôt.",
+     "example": "Le magasin ferme à vingt heures."
+    },
+    {
+     "id": "fa-a2-1-w3",
+     "en": "la cave",
+     "es": "el sótano, la cava",
+     "def": "No es una cueva: es el sótano de una casa. Cueva = la grotte.",
+     "example": "Nous gardons le vin à la cave."
+    },
+    {
+     "id": "fa-a2-1-w4",
+     "en": "la pièce",
+     "es": "el cuarto, la moneda, la obra de teatro",
+     "def": "No es solo una pieza: puede ser un cuarto de la casa, una moneda o una obra de teatro.",
+     "example": "L'appartement a trois pièces."
+    },
+    {
+     "id": "fa-a2-1-w5",
+     "en": "le car",
+     "es": "el autobús foráneo",
+     "def": "No es un carro: es un autobús de larga distancia. Carro (auto) = la voiture.",
+     "example": "Le car pour Lyon part à midi."
+    },
+    {
+     "id": "fa-a2-1-w6",
+     "en": "le timbre",
+     "es": "la estampilla",
+     "def": "No es el timbre de la puerta: es la estampilla. Timbre de la puerta = la sonnette.",
+     "example": "Il faut un timbre pour cette lettre."
+    },
+    {
+     "id": "fa-a2-1-w7",
+     "en": "la nappe",
+     "es": "el mantel",
+     "def": "No es una siesta ni una nuca: es el mantel. Siesta = la sieste.",
+     "example": "La nappe blanche est sur la table."
+    },
+    {
+     "id": "fa-a2-1-w8",
+     "en": "le tapis",
+     "es": "la alfombra, el tapete",
+     "def": "No es un tapiz colgado en la pared: es la alfombra o tapete. Tapiz = la tapisserie.",
+     "example": "Le chien dort sur le tapis."
+    },
+    {
+     "id": "fa-a2-1-w9",
+     "en": "la chambre",
+     "es": "la recámara",
+     "def": "No es una cámara para tomar fotos: es la recámara. Cámara = l'appareil photo.",
+     "example": "Ma chambre est petite mais calme."
+    },
+    {
+     "id": "fa-a2-1-w10",
+     "en": "le store",
+     "es": "la persiana",
+     "def": "No es una tienda (como en inglés): es la persiana.",
+     "example": "Baisse le store, il y a trop de soleil."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-a2-1-1",
+     "type": "gap",
+     "prompt": "Je travaille dans un ___ au centre-ville. (oficina)",
+     "answers": [
+      "bureau"
+     ],
+     "explain": "Le bureau es la oficina."
+    },
+    {
+     "id": "fa-a2-1-2",
+     "type": "gap",
+     "prompt": "Le ___ pour Toulouse part à huit heures. (autobús foráneo)",
+     "answers": [
+      "car"
+     ],
+     "explain": "Le car es un autobús de larga distancia."
+    },
+    {
+     "id": "fa-a2-1-3",
+     "type": "gap",
+     "prompt": "Colle un ___ sur l'enveloppe. (estampilla)",
+     "answers": [
+      "timbre"
+     ],
+     "explain": "Le timbre es la estampilla."
+    },
+    {
+     "id": "fa-a2-1-4",
+     "type": "gap",
+     "prompt": "Mets la ___ sur la table avant le dîner. (mantel)",
+     "answers": [
+      "nappe"
+     ],
+     "explain": "La nappe es el mantel."
+    },
+    {
+     "id": "fa-a2-1-5",
+     "type": "gap",
+     "prompt": "Notre appartement a quatre ___. (cuartos)",
+     "answers": [
+      "pièces"
+     ],
+     "explain": "Une pièce es un cuarto de la casa."
+    },
+    {
+     "id": "fa-a2-1-6",
+     "type": "choice",
+     "prompt": "Les bouteilles de vin sont à la ___.",
+     "options": [
+      "cave",
+      "chambre",
+      "grotte"
+     ],
+     "answer": 0,
+     "explain": "La cave es el sótano."
+    },
+    {
+     "id": "fa-a2-1-7",
+     "type": "choice",
+     "prompt": "Quelqu'un arrive : j'entends la ___.",
+     "options": [
+      "nappe",
+      "cave",
+      "sonnette"
+     ],
+     "answer": 2,
+     "explain": "El timbre de la puerta es la sonnette."
+    },
+    {
+     "id": "fa-a2-1-8",
+     "type": "fix",
+     "prompt": "Nous dormons dans la caméra des parents.",
+     "answers": [
+      "Nous dormons dans la chambre des parents."
+     ],
+     "explain": "Recámara = chambre; una caméra graba video."
+    },
+    {
+     "id": "fa-a2-1-9",
+     "type": "fix",
+     "prompt": "J'ai garé mon car devant la maison.",
+     "answers": [
+      "J'ai garé ma voiture devant la maison."
+     ],
+     "explain": "El auto es la voiture; le car es un autobús."
+    },
+    {
+     "id": "fa-a2-1-10",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "magasin",
+      "ouvre",
+      "heures",
+      "à",
+      "neuf",
+      "Le"
+     ],
+     "answers": [
+      "Le magasin ouvre à neuf heures."
+     ],
+     "explain": "Le magasin es la tienda."
+    },
+    {
+     "id": "fa-a2-1-11",
+     "type": "translate",
+     "prompt": "Hay una alfombra en mi recámara.",
+     "answers": [
+      "Il y a un tapis dans ma chambre.",
+      "Il y a un tapis dans ma chambre à coucher."
+     ],
+     "explain": "Le tapis es la alfombra y la chambre la recámara."
+    },
+    {
+     "id": "fa-a2-1-12",
+     "type": "translate",
+     "prompt": "Baja la persiana, por favor.",
+     "answers": [
+      "Baisse le store, s'il te plaît.",
+      "Baissez le store, s'il vous plaît.",
+      "S'il te plaît, baisse le store.",
+      "S'il vous plaît, baissez le store."
+     ],
+     "explain": "Le store es la persiana."
+    }
+   ]
+  },
+  {
+   "id": "fa-a2-2",
+   "level": "A2",
+   "title": "Verbos que engañan",
+   "intro": "Verbos muy usados que se parecen a verbos españoles, pero piden otra traducción.",
+   "learn": [
+    {
+     "id": "fa-a2-2-w1",
+     "en": "demander",
+     "es": "pedir, preguntar",
+     "def": "No es demandar ante un juez: es pedir o preguntar. Demandar = poursuivre en justice.",
+     "example": "Je vais demander l'addition."
+    },
+    {
+     "id": "fa-a2-2-w2",
+     "en": "quitter",
+     "es": "dejar, salir de (un lugar)",
+     "def": "No es quitar: es dejar un lugar o a una persona. Quitar = enlever.",
+     "example": "Il quitte le bureau à six heures."
+    },
+    {
+     "id": "fa-a2-2-w3",
+     "en": "embrasser",
+     "es": "besar",
+     "def": "No es abrazar: hoy significa besar. Abrazar = serrer dans ses bras.",
+     "example": "Elle embrasse sa fille."
+    },
+    {
+     "id": "fa-a2-2-w4",
+     "en": "regarder",
+     "es": "mirar, ver",
+     "def": "No es guardar: significa mirar. Guardar = ranger / garder.",
+     "example": "Nous regardons un film."
+    },
+    {
+     "id": "fa-a2-2-w5",
+     "en": "apporter",
+     "es": "traer, llevar (algo a alguien)",
+     "def": "No es solo aportar: en lo cotidiano es traer algo. Aportar dinero = contribuer.",
+     "example": "Tu peux apporter le dessert ?"
+    },
+    {
+     "id": "fa-a2-2-w6",
+     "en": "marcher",
+     "es": "caminar, funcionar",
+     "def": "No es marcharse: es caminar o funcionar. Irse = partir / s'en aller.",
+     "example": "La télé ne marche pas."
+    },
+    {
+     "id": "fa-a2-2-w7",
+     "en": "tirer",
+     "es": "jalar",
+     "def": "No es tirar a la basura: es jalar (o disparar). Tirar algo = jeter.",
+     "example": "Il faut tirer la porte."
+    },
+    {
+     "id": "fa-a2-2-w8",
+     "en": "subir",
+     "es": "sufrir, padecer",
+     "def": "No es subir: es sufrir o padecer. Subir = monter.",
+     "example": "La ville a subi une tempête."
+    },
+    {
+     "id": "fa-a2-2-w9",
+     "en": "salir",
+     "es": "ensuciar",
+     "def": "No es salir: significa ensuciar. Salir = sortir.",
+     "example": "Attention, tu vas salir ta chemise."
+    },
+    {
+     "id": "fa-a2-2-w10",
+     "en": "porter",
+     "es": "llevar puesto, cargar",
+     "def": "No es portarse: es llevar puesto o cargar. Portarse bien = bien se conduire.",
+     "example": "Elle porte une robe verte."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-a2-2-1",
+     "type": "gap",
+     "prompt": "Tu peux ___ ton chemin à ce monsieur. (preguntar)",
+     "answers": [
+      "demander"
+     ],
+     "explain": "Demander también es preguntar."
+    },
+    {
+     "id": "fa-a2-2-2",
+     "type": "gap",
+     "prompt": "Le soir, je ___ une série avec mon frère. (ver, mirar)",
+     "answers": [
+      "regarde"
+     ],
+     "explain": "Regarder es mirar."
+    },
+    {
+     "id": "fa-a2-2-3",
+     "type": "gap",
+     "prompt": "Il faut ___ la porte pour l'ouvrir. (jalar)",
+     "answers": [
+      "tirer"
+     ],
+     "explain": "Tirer es jalar."
+    },
+    {
+     "id": "fa-a2-2-4",
+     "type": "gap",
+     "prompt": "Samedi, j'___ un gâteau à ta fête. (llevo)",
+     "answers": [
+      "apporte"
+     ],
+     "explain": "Apporter es llevar o traer algo."
+    },
+    {
+     "id": "fa-a2-2-5",
+     "type": "gap",
+     "prompt": "Mon téléphone ne ___ plus. (funcionar)",
+     "answers": [
+      "marche"
+     ],
+     "explain": "Marcher también significa funcionar."
+    },
+    {
+     "id": "fa-a2-2-6",
+     "type": "choice",
+     "prompt": "« Le père embrasse son bébé » significa que el papá…",
+     "options": [
+      "lo deja",
+      "lo regaña",
+      "lo besa"
+     ],
+     "answer": 2,
+     "explain": "Embrasser = besar."
+    },
+    {
+     "id": "fa-a2-2-7",
+     "type": "choice",
+     "prompt": "Pour aller au deuxième étage, il faut ___.",
+     "options": [
+      "monter",
+      "subir",
+      "salir"
+     ],
+     "answer": 0,
+     "explain": "Subir es monter."
+    },
+    {
+     "id": "fa-a2-2-8",
+     "type": "choice",
+     "prompt": "Les papiers sont vieux, je vais les ___.",
+     "options": [
+      "tirer",
+      "quitter",
+      "jeter"
+     ],
+     "answer": 2,
+     "explain": "Tirar a la basura = jeter."
+    },
+    {
+     "id": "fa-a2-2-9",
+     "type": "fix",
+     "prompt": "Je salis de la maison à huit heures.",
+     "answers": [
+      "Je sors de la maison à huit heures.",
+      "Je pars de la maison à huit heures.",
+      "Je quitte la maison à huit heures."
+     ],
+     "explain": "Salir = sortir; salir en francés es ensuciar."
+    },
+    {
+     "id": "fa-a2-2-10",
+     "type": "fix",
+     "prompt": "Enfin, il faut quitter tes chaussures mouillées.",
+     "answers": [
+      "Enfin, il faut enlever tes chaussures mouillées.",
+      "Enfin, il faut retirer tes chaussures mouillées."
+     ],
+     "explain": "Quitar ropa o zapatos = enlever."
+    },
+    {
+     "id": "fa-a2-2-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "aujourd'hui",
+      "un",
+      "manteau",
+      "porte",
+      "noir",
+      "Elle"
+     ],
+     "answers": [
+      "Elle porte un manteau noir aujourd'hui."
+     ],
+     "explain": "Porter es llevar puesto."
+    },
+    {
+     "id": "fa-a2-2-12",
+     "type": "translate",
+     "prompt": "Dejo la oficina a las seis.",
+     "answers": [
+      "Je quitte le bureau à six heures.",
+      "Je quitte le bureau à 6 heures.",
+      "Je quitte le bureau à 18 heures.",
+      "Je quitte le bureau à dix-huit heures."
+     ],
+     "explain": "Dejar un lugar = quitter."
+    }
+   ]
+  },
+  {
+   "id": "fa-b1-1",
+   "level": "B1",
+   "title": "En la mesa",
+   "intro": "En la cocina y en el restaurante abundan las trampas: fruta, grasas, cuentas y conservadores.",
+   "learn": [
+    {
+     "id": "fa-b1-1-w1",
+     "en": "le raisin",
+     "es": "la uva",
+     "def": "No es la pasa: es la uva fresca. Pasa = le raisin sec.",
+     "example": "Le raisin est très sucré cet automne."
+    },
+    {
+     "id": "fa-b1-1-w2",
+     "en": "la prune",
+     "es": "la ciruela",
+     "def": "No es la ciruela pasa ni una multa solamente: es la ciruela fresca. Ciruela pasa = le pruneau.",
+     "example": "Elle fait de la confiture de prunes."
+    },
+    {
+     "id": "fa-b1-1-w3",
+     "en": "l'entrée (f.)",
+     "es": "la entrada, el primer platillo",
+     "def": "No es el plato fuerte (como «entrée» en inglés de EE. UU.): es el primer platillo.",
+     "example": "En entrée, je prends une soupe."
+    },
+    {
+     "id": "fa-b1-1-w4",
+     "en": "le beurre",
+     "es": "la mantequilla",
+     "def": "No es un burro (âne): es la mantequilla.",
+     "example": "Ajoute un peu de beurre dans la poêle."
+    },
+    {
+     "id": "fa-b1-1-w5",
+     "en": "la glace",
+     "es": "el helado, el hielo, el espejo",
+     "def": "No es un glaseado solamente: es helado, hielo o espejo.",
+     "example": "Une glace à la vanille, s'il vous plaît."
+    },
+    {
+     "id": "fa-b1-1-w6",
+     "en": "l'addition (f.)",
+     "es": "la cuenta",
+     "def": "En el restaurante no es una suma escolar: es la cuenta.",
+     "example": "L'addition, s'il vous plaît."
+    },
+    {
+     "id": "fa-b1-1-w7",
+     "en": "le régime",
+     "es": "la dieta",
+     "def": "No es solo un régimen político: en lo cotidiano es una dieta.",
+     "example": "Je suis au régime depuis lundi."
+    },
+    {
+     "id": "fa-b1-1-w8",
+     "en": "le préservatif",
+     "es": "el condón",
+     "def": "No es un conservador de alimentos: es el condón. Conservador = le conservateur.",
+     "example": "La pharmacie vend des préservatifs."
+    },
+    {
+     "id": "fa-b1-1-w9",
+     "en": "le légume",
+     "es": "la verdura",
+     "def": "No es solo la legumbre (lentejas, frijoles): es cualquier verdura. Legumbre seca = la légumineuse.",
+     "example": "La carotte est un légume."
+    },
+    {
+     "id": "fa-b1-1-w10",
+     "en": "la pâte",
+     "es": "la masa, la pasta para untar",
+     "def": "No es la pata de un animal: es la masa. Pata = la patte. Los fideos son les pâtes.",
+     "example": "Laisse reposer la pâte une heure."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-b1-1-1",
+     "type": "gap",
+     "prompt": "En automne, on récolte le ___ pour faire du vin. (uva)",
+     "answers": [
+      "raisin"
+     ],
+     "explain": "Le raisin es la uva."
+    },
+    {
+     "id": "fa-b1-1-2",
+     "type": "gap",
+     "prompt": "En ___, nous avons pris une salade, puis du poisson. (primer platillo)",
+     "answers": [
+      "entrée"
+     ],
+     "explain": "L'entrée va antes del plato fuerte."
+    },
+    {
+     "id": "fa-b1-1-3",
+     "type": "gap",
+     "prompt": "On a fini : pouvez-vous nous apporter l'___ ? (la cuenta)",
+     "answers": [
+      "addition"
+     ],
+     "explain": "L'addition es la cuenta."
+    },
+    {
+     "id": "fa-b1-1-4",
+     "type": "gap",
+     "prompt": "Je tartine du ___ sur mon pain. (mantequilla)",
+     "answers": [
+      "beurre"
+     ],
+     "explain": "Le beurre es la mantequilla."
+    },
+    {
+     "id": "fa-b1-1-5",
+     "type": "gap",
+     "prompt": "Ce yaourt est sans colorant ni ___. (conservador, singular)",
+     "answers": [
+      "conservateur"
+     ],
+     "explain": "El conservador de alimentos es le conservateur."
+    },
+    {
+     "id": "fa-b1-1-6",
+     "type": "choice",
+     "prompt": "La courgette est un ___.",
+     "options": [
+      "fruit sec",
+      "préservatif",
+      "légume"
+     ],
+     "answer": 2,
+     "explain": "Légume = verdura."
+    },
+    {
+     "id": "fa-b1-1-7",
+     "type": "choice",
+     "prompt": "« Des raisins secs » son…",
+     "options": [
+      "pasas",
+      "uvas verdes",
+      "ciruelas"
+     ],
+     "answer": 0,
+     "explain": "Raisin sec = pasa."
+    },
+    {
+     "id": "fa-b1-1-8",
+     "type": "choice",
+     "prompt": "Le médecin m'a mis au ___ : plus de sucre.",
+     "options": [
+      "légume",
+      "régime",
+      "raisin"
+     ],
+     "answer": 1,
+     "explain": "Être au régime = estar a dieta."
+    },
+    {
+     "id": "fa-b1-1-9",
+     "type": "fix",
+     "prompt": "Cette confiture contient des préservatifs artificiels.",
+     "answers": [
+      "Cette confiture contient des conservateurs artificiels."
+     ],
+     "explain": "Préservatif es condón."
+    },
+    {
+     "id": "fa-b1-1-10",
+     "type": "fix",
+     "prompt": "Le chien m'a donné sa pâte.",
+     "answers": [
+      "Le chien m'a donné la patte.",
+      "Le chien m'a donné sa patte."
+     ],
+     "explain": "La pata es la patte; la pâte es la masa."
+    },
+    {
+     "id": "fa-b1-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "une",
+      "chocolat",
+      "glace",
+      "voudrais",
+      "au",
+      "Je"
+     ],
+     "answers": [
+      "Je voudrais une glace au chocolat."
+     ],
+     "explain": "La glace aquí es el helado."
+    },
+    {
+     "id": "fa-b1-1-12",
+     "type": "translate",
+     "prompt": "La cuenta, por favor.",
+     "answers": [
+      "L'addition, s'il vous plaît.",
+      "L'addition, s'il te plaît.",
+      "L'addition, je vous prie."
+     ],
+     "explain": "La cuenta del restaurante es l'addition."
+    }
+   ]
+  },
+  {
+   "id": "fa-b1-2",
+   "level": "B1",
+   "title": "Personas y estados de ánimo",
+   "intro": "Adjetivos para describir a alguien: un error aquí puede causar momentos incómodos.",
+   "learn": [
+    {
+     "id": "fa-b1-2-w1",
+     "en": "sensible",
+     "es": "sensible",
+     "def": "Cuidado: en francés significa sensible (que siente mucho), no sensato. Sensato = sensé, raisonnable.",
+     "example": "C'est un enfant très sensible."
+    },
+    {
+     "id": "fa-b1-2-w2",
+     "en": "constipé",
+     "es": "estreñido",
+     "def": "No es constipado o resfriado: significa estreñido. Estar resfriado = être enrhumé.",
+     "example": "Il mange des fibres car il est constipé."
+    },
+    {
+     "id": "fa-b1-2-w3",
+     "en": "enceinte",
+     "es": "embarazada",
+     "def": "No es «encinta» adhesiva ni un recinto aquí: como adjetivo es embarazada.",
+     "example": "Ma sœur est enceinte de cinq mois."
+    },
+    {
+     "id": "fa-b1-2-w4",
+     "en": "excité",
+     "es": "alterado, sobreexcitado",
+     "def": "Ojo: puede tener sentido sexual. Para «emocionado» usa avoir hâte o être enthousiaste.",
+     "example": "Les enfants sont très excités ce soir."
+    },
+    {
+     "id": "fa-b1-2-w5",
+     "en": "fier",
+     "es": "orgulloso",
+     "def": "No es fiero: significa orgulloso. Fiero = féroce.",
+     "example": "Je suis fier de toi."
+    },
+    {
+     "id": "fa-b1-2-w6",
+     "en": "gros",
+     "es": "gordo, grande",
+     "def": "No es solo grueso: se usa para gordo o voluminoso y puede ofender. Grueso (espesor) = épais.",
+     "example": "Il porte un gros sac."
+    },
+    {
+     "id": "fa-b1-2-w7",
+     "en": "pressé",
+     "es": "apurado, con prisa",
+     "def": "No es preso: significa que tiene prisa. Preso = prisonnier.",
+     "example": "Désolé, je suis pressé."
+    },
+    {
+     "id": "fa-b1-2-w8",
+     "en": "gentil",
+     "es": "amable",
+     "def": "No es gentil en el sentido de «pagano» ni «gallardo»: es amable o bueno.",
+     "example": "Tu es vraiment gentil."
+    },
+    {
+     "id": "fa-b1-2-w9",
+     "en": "débile",
+     "es": "idiota, tonto",
+     "def": "No es débil: es un insulto, «tonto». Débil = faible.",
+     "example": "Ce jeu est complètement débile."
+    },
+    {
+     "id": "fa-b1-2-w10",
+     "en": "sensé",
+     "es": "sensato",
+     "def": "No confundir con censé (se supone que): sensé es sensato.",
+     "example": "C'est une décision sensée."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-b1-2-1",
+     "type": "gap",
+     "prompt": "J'ai le nez bouché et je tousse : je suis ___. (resfriado, masculino)",
+     "answers": [
+      "enrhumé"
+     ],
+     "explain": "Resfriado = enrhumé, no constipé."
+    },
+    {
+     "id": "fa-b1-2-2",
+     "type": "gap",
+     "prompt": "Ses parents sont très ___ de ses résultats. (orgullosos)",
+     "answers": [
+      "fiers"
+     ],
+     "explain": "Fier significa orgulloso."
+    },
+    {
+     "id": "fa-b1-2-3",
+     "type": "gap",
+     "prompt": "Je ne peux pas rester, je suis ___. (con prisa, masculino)",
+     "answers": [
+      "pressé"
+     ],
+     "explain": "Être pressé = tener prisa."
+    },
+    {
+     "id": "fa-b1-2-4",
+     "type": "gap",
+     "prompt": "Après sa maladie, elle est encore très ___. (débil)",
+     "answers": [
+      "faible"
+     ],
+     "explain": "Débil = faible; débile es un insulto."
+    },
+    {
+     "id": "fa-b1-2-5",
+     "type": "gap",
+     "prompt": "Ma cousine attend un bébé : elle est ___. (embarazada)",
+     "answers": [
+      "enceinte"
+     ],
+     "explain": "Embarazada = enceinte."
+    },
+    {
+     "id": "fa-b1-2-6",
+     "type": "choice",
+     "prompt": "Il pleure devant chaque film triste : il est très ___.",
+     "options": [
+      "sensé",
+      "sensible",
+      "constipé"
+     ],
+     "answer": 1,
+     "explain": "Sensible = que siente mucho."
+    },
+    {
+     "id": "fa-b1-2-7",
+     "type": "choice",
+     "prompt": "« Ce voisin est très gentil » quiere decir que es…",
+     "options": [
+      "pagano",
+      "amable",
+      "elegante"
+     ],
+     "answer": 1,
+     "explain": "Gentil = amable."
+    },
+    {
+     "id": "fa-b1-2-8",
+     "type": "choice",
+     "prompt": "Partir sans argent, ce n'est pas très ___.",
+     "options": [
+      "sensible",
+      "sensé",
+      "fier"
+     ],
+     "answer": 1,
+     "explain": "Sensé = sensato."
+    },
+    {
+     "id": "fa-b1-2-9",
+     "type": "fix",
+     "prompt": "Je suis très excité de vous rencontrer, monsieur le directeur.",
+     "answers": [
+      "J'ai hâte de vous rencontrer, monsieur le directeur.",
+      "Je suis ravi de vous rencontrer, monsieur le directeur.",
+      "Je suis enchanté de vous rencontrer, monsieur le directeur.",
+      "Je suis très heureux de vous rencontrer, monsieur le directeur."
+     ],
+     "explain": "Excité suena inapropiado; usa j'ai hâte o je suis ravi."
+    },
+    {
+     "id": "fa-b1-2-10",
+     "type": "fix",
+     "prompt": "Ce lion est très fier : il attaque tout le monde.",
+     "answers": [
+      "Ce lion est très féroce : il attaque tout le monde."
+     ],
+     "explain": "Fiero = féroce; fier es orgulloso."
+    },
+    {
+     "id": "fa-b1-2-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Mon",
+      "n'est",
+      "frère",
+      "dimanche",
+      "pressé",
+      "le",
+      "jamais"
+     ],
+     "answers": [
+      "Mon frère n'est jamais pressé le dimanche."
+     ],
+     "explain": "Pressé = con prisa."
+    },
+    {
+     "id": "fa-b1-2-12",
+     "type": "translate",
+     "prompt": "Estoy resfriada.",
+     "answers": [
+      "Je suis enrhumée.",
+      "J'ai un rhume.",
+      "J'ai attrapé un rhume."
+     ],
+     "explain": "Constipée significa estreñida."
+    }
+   ]
+  },
+  {
+   "id": "fa-b1-3",
+   "level": "B1",
+   "title": "Escuela y trabajo",
+   "intro": "Del colegio a la oficina: términos que no equivalen a sus gemelos en español.",
+   "learn": [
+    {
+     "id": "fa-b1-3-w1",
+     "en": "le collège",
+     "es": "la secundaria",
+     "def": "No es cualquier colegio ni la universidad: es la secundaria.",
+     "example": "Mon fils entre au collège en septembre."
+    },
+    {
+     "id": "fa-b1-3-w2",
+     "en": "le stage",
+     "es": "las prácticas profesionales",
+     "def": "No es un escenario (como en inglés): es un periodo de prácticas o un taller. Escenario = la scène.",
+     "example": "Je fais un stage dans une banque."
+    },
+    {
+     "id": "fa-b1-3-w3",
+     "en": "passer un examen",
+     "es": "presentar un examen",
+     "def": "No es aprobar: es presentar. Aprobar = réussir.",
+     "example": "Demain, je passe un examen de maths."
+    },
+    {
+     "id": "fa-b1-3-w4",
+     "en": "la note",
+     "es": "la calificación",
+     "def": "En la escuela no es un apunte: es la calificación. Apuntes = les notes (plural).",
+     "example": "J'ai eu une bonne note."
+    },
+    {
+     "id": "fa-b1-3-w5",
+     "en": "la licence",
+     "es": "la licenciatura (grado universitario)",
+     "def": "No es la licencia de manejo: esa es le permis de conduire.",
+     "example": "Elle prépare une licence d'histoire."
+    },
+    {
+     "id": "fa-b1-3-w6",
+     "en": "la formation",
+     "es": "la capacitación, la formación",
+     "def": "Muy usado como «curso de capacitación», no solo formación militar.",
+     "example": "L'entreprise propose une formation gratuite."
+    },
+    {
+     "id": "fa-b1-3-w7",
+     "en": "la carrière",
+     "es": "la trayectoria profesional, la cantera",
+     "def": "No es la carrera universitaria: esa son les études o le cursus.",
+     "example": "Il a fait une longue carrière dans l'édition."
+    },
+    {
+     "id": "fa-b1-3-w8",
+     "en": "la matière",
+     "es": "la materia, la asignatura",
+     "def": "No es pus ni solo materia física: en la escuela es la asignatura.",
+     "example": "Le français est ma matière préférée."
+    },
+    {
+     "id": "fa-b1-3-w9",
+     "en": "assister à",
+     "es": "presenciar, estar presente en",
+     "def": "No es ayudar en este uso: es estar presente. Ayudar = aider.",
+     "example": "J'ai assisté à la réunion."
+    },
+    {
+     "id": "fa-b1-3-w10",
+     "en": "le congé",
+     "es": "el permiso, las vacaciones laborales",
+     "def": "No es congelado ni un adiós solamente: es un permiso o licencia del trabajo.",
+     "example": "Elle est en congé cette semaine."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-b1-3-1",
+     "type": "gap",
+     "prompt": "À douze ans, elle est élève au ___. (secundaria)",
+     "answers": [
+      "collège"
+     ],
+     "explain": "Le collège es la secundaria."
+    },
+    {
+     "id": "fa-b1-3-2",
+     "type": "gap",
+     "prompt": "Cet été, je fais un ___ de deux mois chez un architecte. (prácticas)",
+     "answers": [
+      "stage"
+     ],
+     "explain": "Le stage son las prácticas."
+    },
+    {
+     "id": "fa-b1-3-3",
+     "type": "gap",
+     "prompt": "Pour conduire, il faut le ___ de conduire. (licencia)",
+     "answers": [
+      "permis"
+     ],
+     "explain": "Licencia de manejo = permis de conduire."
+    },
+    {
+     "id": "fa-b1-3-4",
+     "type": "gap",
+     "prompt": "Il ne travaille pas lundi : il a posé un jour de ___. (permiso)",
+     "answers": [
+      "congé"
+     ],
+     "explain": "Le congé es el permiso laboral."
+    },
+    {
+     "id": "fa-b1-3-5",
+     "type": "gap",
+     "prompt": "L'histoire est ma ___ préférée au lycée. (asignatura)",
+     "answers": [
+      "matière"
+     ],
+     "explain": "La matière es la asignatura."
+    },
+    {
+     "id": "fa-b1-3-6",
+     "type": "choice",
+     "prompt": "« J'ai passé mon examen hier » significa que…",
+     "options": [
+      "lo presenté",
+      "lo aprobé seguro",
+      "lo cancelé"
+     ],
+     "answer": 0,
+     "explain": "Passer = presentar."
+    },
+    {
+     "id": "fa-b1-3-7",
+     "type": "choice",
+     "prompt": "Elle a travaillé dur et elle a ___ son examen : 18 sur 20 !",
+     "options": [
+      "réussi",
+      "assisté",
+      "passé à côté de"
+     ],
+     "answer": 0,
+     "explain": "Réussir = aprobar."
+    },
+    {
+     "id": "fa-b1-3-8",
+     "type": "choice",
+     "prompt": "Cet après-midi, il y a une réunion : je dois y ___.",
+     "options": [
+      "aider",
+      "attendre",
+      "assister"
+     ],
+     "answer": 2,
+     "explain": "Asistir a una reunión = assister à."
+    },
+    {
+     "id": "fa-b1-3-9",
+     "type": "fix",
+     "prompt": "Quelle carrière tu étudies à l'université ?",
+     "answers": [
+      "Quelles études tu fais à l'université ?",
+      "Quelles études fais-tu à l'université ?",
+      "Qu'est-ce que tu étudies à l'université ?"
+     ],
+     "explain": "La carrera universitaria = les études."
+    },
+    {
+     "id": "fa-b1-3-10",
+     "type": "fix",
+     "prompt": "Je vais assister ma mère à préparer le repas.",
+     "answers": [
+      "Je vais aider ma mère à préparer le repas."
+     ],
+     "explain": "Ayudar = aider."
+    },
+    {
+     "id": "fa-b1-3-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "la",
+      "hier",
+      "à",
+      "assisté",
+      "Nous",
+      "avons",
+      "conférence"
+     ],
+     "answers": [
+      "Nous avons assisté à la conférence hier."
+     ],
+     "explain": "Assister à = estar presente."
+    },
+    {
+     "id": "fa-b1-3-12",
+     "type": "translate",
+     "prompt": "Tuve una buena calificación en francés.",
+     "answers": [
+      "J'ai eu une bonne note en français.",
+      "J'ai obtenu une bonne note en français."
+     ],
+     "explain": "La calificación es la note."
+    }
+   ]
+  },
+  {
+   "id": "fa-b2-1",
+   "level": "B2",
+   "title": "Verbos con doble fondo",
+   "intro": "Verbos que se entienden al revés si se traducen por el parecido. Fíjate en la construcción.",
+   "learn": [
+    {
+     "id": "fa-b2-1-w1",
+     "en": "prétendre",
+     "es": "afirmar, asegurar",
+     "def": "No es pretender en el sentido de intentar o aspirar: es afirmar (a veces sin razón). Intentar = essayer de.",
+     "example": "Il prétend connaître le ministre."
+    },
+    {
+     "id": "fa-b2-1-w2",
+     "en": "supporter",
+     "es": "soportar, aguantar",
+     "def": "No es apoyar a una persona o causa en la lengua cuidada: es aguantar. Apoyar = soutenir.",
+     "example": "Je ne supporte pas ce bruit."
+    },
+    {
+     "id": "fa-b2-1-w3",
+     "en": "défendre de",
+     "es": "prohibir",
+     "def": "No es solo defender: «défendre de» significa prohibir.",
+     "example": "Je te défends de sortir ce soir."
+    },
+    {
+     "id": "fa-b2-1-w4",
+     "en": "disputer",
+     "es": "regañar (a alguien), jugar (un partido)",
+     "def": "«Disputer quelqu'un» no es discutir con él: es regañarlo. Discutir = se disputer.",
+     "example": "Sa mère l'a disputé."
+    },
+    {
+     "id": "fa-b2-1-w5",
+     "en": "enfermer",
+     "es": "encerrar",
+     "def": "No es enfermar: es encerrar. Enfermarse = tomber malade.",
+     "example": "Il a enfermé le chien dans le garage."
+    },
+    {
+     "id": "fa-b2-1-w6",
+     "en": "entretenir",
+     "es": "dar mantenimiento, conservar",
+     "def": "No es solo entretener: suele ser mantener. Entretener = divertir, distraire.",
+     "example": "Il faut entretenir le jardin."
+    },
+    {
+     "id": "fa-b2-1-w7",
+     "en": "prévenir",
+     "es": "avisar, advertir",
+     "def": "Muy a menudo es avisar, no solo prevenir.",
+     "example": "Préviens-moi quand tu arrives."
+    },
+    {
+     "id": "fa-b2-1-w8",
+     "en": "contrôler",
+     "es": "revisar, verificar",
+     "def": "Con frecuencia es revisar boletos o documentos, no dominar.",
+     "example": "Un agent contrôle les billets."
+    },
+    {
+     "id": "fa-b2-1-w9",
+     "en": "crier",
+     "es": "gritar",
+     "def": "No es criar: es gritar. Criar hijos = élever.",
+     "example": "Arrête de crier !"
+    },
+    {
+     "id": "fa-b2-1-w10",
+     "en": "ennuyer",
+     "es": "aburrir, molestar",
+     "def": "No es enojar: es aburrir o causar molestia. Enojar = fâcher.",
+     "example": "Ce discours m'ennuie."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-b2-1-1",
+     "type": "gap",
+     "prompt": "Mes grands-parents m'ont appris à ne pas ___ à table. (gritar)",
+     "answers": [
+      "crier"
+     ],
+     "explain": "Crier = gritar."
+    },
+    {
+     "id": "fa-b2-1-2",
+     "type": "gap",
+     "prompt": "Il ___ avoir vu un fantôme, mais personne ne le croit. (afirma)",
+     "answers": [
+      "prétend"
+     ],
+     "explain": "Prétendre = afirmar."
+    },
+    {
+     "id": "fa-b2-1-3",
+     "type": "gap",
+     "prompt": "Je ne ___ plus la chaleur de cet appartement. (aguanto)",
+     "answers": [
+      "supporte"
+     ],
+     "explain": "Supporter = aguantar."
+    },
+    {
+     "id": "fa-b2-1-4",
+     "type": "gap",
+     "prompt": "Si tu es en retard, ___-moi par message. (avisa, tú)",
+     "answers": [
+      "préviens"
+     ],
+     "explain": "Prévenir = avisar."
+    },
+    {
+     "id": "fa-b2-1-5",
+     "type": "gap",
+     "prompt": "Tous les six mois, un technicien vient ___ la chaudière. (dar mantenimiento)",
+     "answers": [
+      "entretenir"
+     ],
+     "explain": "Entretenir = dar mantenimiento."
+    },
+    {
+     "id": "fa-b2-1-6",
+     "type": "choice",
+     "prompt": "« Je te défends d'y toucher » significa…",
+     "options": [
+      "te prohíbo tocarlo",
+      "te ayudo a tocarlo",
+      "te protejo si lo tocas"
+     ],
+     "answer": 0,
+     "explain": "Défendre de = prohibir."
+    },
+    {
+     "id": "fa-b2-1-7",
+     "type": "choice",
+     "prompt": "Nous voulons ___ la candidature de Claire.",
+     "options": [
+      "enfermer",
+      "soutenir",
+      "supporter"
+     ],
+     "answer": 1,
+     "explain": "Apoyar = soutenir."
+    },
+    {
+     "id": "fa-b2-1-8",
+     "type": "choice",
+     "prompt": "Trois heures sans rien faire : je m'___.",
+     "options": [
+      "entretiens",
+      "enferme",
+      "ennuie"
+     ],
+     "answer": 2,
+     "explain": "S'ennuyer = aburrirse."
+    },
+    {
+     "id": "fa-b2-1-9",
+     "type": "fix",
+     "prompt": "Mes parents ont crié quatre enfants.",
+     "answers": [
+      "Mes parents ont élevé quatre enfants."
+     ],
+     "explain": "Criar = élever; crier es gritar."
+    },
+    {
+     "id": "fa-b2-1-10",
+     "type": "fix",
+     "prompt": "Si tu sors sans manteau, tu vas t'enfermer.",
+     "answers": [
+      "Si tu sors sans manteau, tu vas tomber malade."
+     ],
+     "explain": "Enfermarse = tomber malade."
+    },
+    {
+     "id": "fa-b2-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "de",
+      "à",
+      "notes",
+      "Ma",
+      "mes",
+      "disputé",
+      "mère",
+      "cause",
+      "m'a"
+     ],
+     "answers": [
+      "Ma mère m'a disputé à cause de mes notes."
+     ],
+     "explain": "Disputer quelqu'un = regañarlo."
+    },
+    {
+     "id": "fa-b2-1-12",
+     "type": "translate",
+     "prompt": "Él pretende saberlo todo, pero no escucha.",
+     "answers": [
+      "Il prétend tout savoir, mais il n'écoute pas.",
+      "Il prétend tout savoir mais il n'écoute personne."
+     ],
+     "explain": "Aquí «pretende» es «asegura»: prétendre."
+    }
+   ]
+  },
+  {
+   "id": "fa-b2-2",
+   "level": "B2",
+   "title": "Sustantivos traicioneros",
+   "intro": "Palabras de la prensa y los trámites que parecen transparentes y no lo son.",
+   "learn": [
+    {
+     "id": "fa-b2-2-w1",
+     "en": "le procès",
+     "es": "el juicio",
+     "def": "No es un proceso en general: es un juicio en tribunales. Proceso = le processus.",
+     "example": "Le procès commence lundi."
+    },
+    {
+     "id": "fa-b2-2-w2",
+     "en": "la location",
+     "es": "la renta, el alquiler",
+     "def": "No es la locación o ubicación: es el alquiler. Ubicación = l'emplacement.",
+     "example": "La location de vélos est ouverte."
+    },
+    {
+     "id": "fa-b2-2-w3",
+     "en": "le délai",
+     "es": "el plazo",
+     "def": "No es un retraso: es el plazo disponible. Retraso = le retard.",
+     "example": "Le délai de livraison est de huit jours."
+    },
+    {
+     "id": "fa-b2-2-w4",
+     "en": "les propos (m.)",
+     "es": "las palabras, las declaraciones",
+     "def": "No son propósitos: son las cosas que alguien dijo. Propósito = le but.",
+     "example": "Ses propos ont choqué le public."
+    },
+    {
+     "id": "fa-b2-2-w5",
+     "en": "le rayon",
+     "es": "el pasillo o departamento de tienda, el rayo, el radio",
+     "def": "En el súper no es un rayo: es el departamento o anaquel.",
+     "example": "Le rayon des jouets est au fond."
+    },
+    {
+     "id": "fa-b2-2-w6",
+     "en": "la gorge",
+     "es": "la garganta",
+     "def": "No es un gorro ni solo una cañada: es la garganta.",
+     "example": "J'ai mal à la gorge."
+    },
+    {
+     "id": "fa-b2-2-w7",
+     "en": "l'occasion (f.)",
+     "es": "la oportunidad, la segunda mano",
+     "def": "«D'occasion» significa usado, de segunda mano.",
+     "example": "J'ai acheté une voiture d'occasion."
+    },
+    {
+     "id": "fa-b2-2-w8",
+     "en": "la figure",
+     "es": "la cara",
+     "def": "No es la figura corporal: coloquialmente es la cara. Silueta = la ligne, la silhouette.",
+     "example": "Lave-toi la figure."
+    },
+    {
+     "id": "fa-b2-2-w9",
+     "en": "le compromis",
+     "es": "el acuerdo con concesiones",
+     "def": "No es un compromiso u obligación: es un arreglo en que ambos ceden. Compromiso (obligación) = l'engagement.",
+     "example": "Ils ont trouvé un compromis."
+    },
+    {
+     "id": "fa-b2-2-w10",
+     "en": "la subvention",
+     "es": "el subsidio",
+     "def": "No es subvención rara: es el subsidio público común. No confundir con subversion.",
+     "example": "L'association reçoit une subvention."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-b2-2-1",
+     "type": "gap",
+     "prompt": "L'accusé attend son ___ en prison. (juicio)",
+     "answers": [
+      "procès"
+     ],
+     "explain": "Le procès = el juicio."
+    },
+    {
+     "id": "fa-b2-2-2",
+     "type": "gap",
+     "prompt": "Nous avons un ___ de trente jours pour répondre. (plazo)",
+     "answers": [
+      "délai"
+     ],
+     "explain": "Le délai = el plazo."
+    },
+    {
+     "id": "fa-b2-2-3",
+     "type": "gap",
+     "prompt": "Le train a vingt minutes de ___. (retraso)",
+     "answers": [
+      "retard"
+     ],
+     "explain": "Retraso = retard."
+    },
+    {
+     "id": "fa-b2-2-4",
+     "type": "gap",
+     "prompt": "Vous trouverez le café au ___ petit-déjeuner. (pasillo, departamento)",
+     "answers": [
+      "rayon"
+     ],
+     "explain": "Le rayon = departamento de la tienda."
+    },
+    {
+     "id": "fa-b2-2-5",
+     "type": "gap",
+     "prompt": "Ce n'est pas un meuble neuf : je l'ai acheté d'___. (segunda mano)",
+     "answers": [
+      "occasion"
+     ],
+     "explain": "D'occasion = usado."
+    },
+    {
+     "id": "fa-b2-2-6",
+     "type": "choice",
+     "prompt": "« Le ministre regrette ses propos » quiere decir que lamenta…",
+     "options": [
+      "sus palabras",
+      "sus propósitos",
+      "sus propiedades"
+     ],
+     "answer": 0,
+     "explain": "Les propos = lo dicho."
+    },
+    {
+     "id": "fa-b2-2-7",
+     "type": "choice",
+     "prompt": "Après des heures de discussion, chacun a cédé un peu : c'est un ___.",
+     "options": [
+      "compromis",
+      "délai",
+      "procès"
+     ],
+     "answer": 0,
+     "explain": "Le compromis = acuerdo con concesiones."
+    },
+    {
+     "id": "fa-b2-2-8",
+     "type": "choice",
+     "prompt": "La ___ d'un appartement à Paris coûte très cher.",
+     "options": [
+      "location",
+      "subvention",
+      "figure"
+     ],
+     "answer": 0,
+     "explain": "La location = la renta."
+    },
+    {
+     "id": "fa-b2-2-9",
+     "type": "fix",
+     "prompt": "L'apprentissage d'une langue est un long procès.",
+     "answers": [
+      "L'apprentissage d'une langue est un long processus."
+     ],
+     "explain": "Proceso = processus."
+    },
+    {
+     "id": "fa-b2-2-10",
+     "type": "fix",
+     "prompt": "J'ai un compromis ce soir, je ne peux pas venir.",
+     "answers": [
+      "J'ai un engagement ce soir, je ne peux pas venir.",
+      "J'ai un empêchement ce soir, je ne peux pas venir."
+     ],
+     "explain": "Un compromiso pendiente = un engagement."
+    },
+    {
+     "id": "fa-b2-2-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "hier",
+      "la",
+      "à",
+      "mal",
+      "très",
+      "Il",
+      "gorge",
+      "a",
+      "depuis"
+     ],
+     "answers": [
+      "Il a très mal à la gorge depuis hier."
+     ],
+     "explain": "La gorge = la garganta."
+    },
+    {
+     "id": "fa-b2-2-12",
+     "type": "translate",
+     "prompt": "El plazo es de ocho días.",
+     "answers": [
+      "Le délai est de huit jours.",
+      "Le délai est de 8 jours."
+     ],
+     "explain": "El plazo = le délai."
+    }
+   ]
+  },
+  {
+   "id": "fa-b2-3",
+   "level": "B2",
+   "title": "Adjetivos, adverbios y conectores",
+   "intro": "Pequeñas palabras que cambian por completo el sentido de una frase.",
+   "learn": [
+    {
+     "id": "fa-b2-3-w1",
+     "en": "éventuellement",
+     "es": "llegado el caso, quizá",
+     "def": "No es finalmente ni tarde o temprano: expresa una posibilidad.",
+     "example": "Je pourrais éventuellement venir samedi."
+    },
+    {
+     "id": "fa-b2-3-w2",
+     "en": "sûrement",
+     "es": "probablemente",
+     "def": "Suele indicar probabilidad, no certeza total. Con certeza = certainement, à coup sûr.",
+     "example": "Il est sûrement déjà parti."
+    },
+    {
+     "id": "fa-b2-3-w3",
+     "en": "formidable",
+     "es": "estupendo",
+     "def": "No es temible: hoy significa estupendo.",
+     "example": "C'est une nouvelle formidable !"
+    },
+    {
+     "id": "fa-b2-3-w4",
+     "en": "ancien",
+     "es": "antiguo; ex (antes del nombre)",
+     "def": "Antes del sustantivo significa «ex»: un ancien élève es un exalumno.",
+     "example": "C'est mon ancien patron."
+    },
+    {
+     "id": "fa-b2-3-w5",
+     "en": "propre",
+     "es": "limpio; propio (antes del nombre)",
+     "def": "Después del sustantivo es limpio; antes, propio.",
+     "example": "J'ai ma propre chambre et elle est propre."
+    },
+    {
+     "id": "fa-b2-3-w6",
+     "en": "rude",
+     "es": "duro, difícil, áspero",
+     "def": "No es exactamente grosero: es duro o áspero. Grosero = grossier, impoli.",
+     "example": "L'hiver a été rude."
+    },
+    {
+     "id": "fa-b2-3-w7",
+     "en": "pourtant",
+     "es": "sin embargo",
+     "def": "¡No es «por tanto»! Indica contraste. Por tanto = donc.",
+     "example": "Il a étudié, pourtant il a échoué."
+    },
+    {
+     "id": "fa-b2-3-w8",
+     "en": "sinon",
+     "es": "si no, de lo contrario",
+     "def": "No es «sino» adversativo: significa de lo contrario. Sino = mais.",
+     "example": "Dépêche-toi, sinon nous serons en retard."
+    },
+    {
+     "id": "fa-b2-3-w9",
+     "en": "justement",
+     "es": "precisamente",
+     "def": "No es «justamente» con idea de justicia: es precisamente.",
+     "example": "Je voulais justement t'appeler."
+    },
+    {
+     "id": "fa-b2-3-w10",
+     "en": "versatile",
+     "es": "voluble, inconstante",
+     "def": "No es versátil (elogio): es alguien que cambia de opinión. Versátil = polyvalent.",
+     "example": "Un public versatile change vite d'avis."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-b2-3-1",
+     "type": "gap",
+     "prompt": "Il pleuvait beaucoup ; ___, elle est sortie sans parapluie. (sin embargo)",
+     "answers": [
+      "pourtant",
+      "cependant",
+      "néanmoins"
+     ],
+     "explain": "Pourtant marca contraste, no consecuencia."
+    },
+    {
+     "id": "fa-b2-3-2",
+     "type": "gap",
+     "prompt": "Mets un pull, ___ tu vas avoir froid. (si no)",
+     "answers": [
+      "sinon"
+     ],
+     "explain": "Sinon = de lo contrario."
+    },
+    {
+     "id": "fa-b2-3-3",
+     "type": "gap",
+     "prompt": "Mon ___ professeur de piano habite maintenant à Lille. (ex)",
+     "answers": [
+      "ancien"
+     ],
+     "explain": "Ancien antes del nombre = ex."
+    },
+    {
+     "id": "fa-b2-3-4",
+     "type": "gap",
+     "prompt": "Cette candidate sait tout faire : elle est très ___. (versátil, femenino)",
+     "answers": [
+      "polyvalente"
+     ],
+     "explain": "Versátil = polyvalent."
+    },
+    {
+     "id": "fa-b2-3-5",
+     "type": "gap",
+     "prompt": "Tiens, je parlais ___ de toi ! (precisamente)",
+     "answers": [
+      "justement"
+     ],
+     "explain": "Justement = precisamente."
+    },
+    {
+     "id": "fa-b2-3-6",
+     "type": "choice",
+     "prompt": "« Je passerai éventuellement » significa que…",
+     "options": [
+      "no pasaré",
+      "pasaré al final sin falta",
+      "quizá pase"
+     ],
+     "answer": 2,
+     "explain": "Éventuellement = tal vez."
+    },
+    {
+     "id": "fa-b2-3-7",
+     "type": "choice",
+     "prompt": "Tu as eu le poste ? C'est ___ !",
+     "options": [
+      "formidable",
+      "versatile",
+      "rude"
+     ],
+     "answer": 0,
+     "explain": "Formidable = estupendo."
+    },
+    {
+     "id": "fa-b2-3-8",
+     "type": "choice",
+     "prompt": "Elle n'a pas répondu, elle est ___ occupée.",
+     "options": [
+      "sûrement",
+      "pourtant",
+      "sinon"
+     ],
+     "answer": 0,
+     "explain": "Sûrement = probablemente."
+    },
+    {
+     "id": "fa-b2-3-9",
+     "type": "fix",
+     "prompt": "Il est malade, pourtant il reste au lit : c'est logique.",
+     "answers": [
+      "Il est malade, donc il reste au lit : c'est logique.",
+      "Il est malade, alors il reste au lit : c'est logique."
+     ],
+     "explain": "Consecuencia = donc."
+    },
+    {
+     "id": "fa-b2-3-10",
+     "type": "fix",
+     "prompt": "Ce n'est pas lundi sinon mardi que nous partons.",
+     "answers": [
+      "Ce n'est pas lundi mais mardi que nous partons."
+     ],
+     "explain": "«Sino» = mais."
+    },
+    {
+     "id": "fa-b2-3-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "sa",
+      "propre",
+      "enfant",
+      "Chaque",
+      "a",
+      "chambre"
+     ],
+     "answers": [
+      "Chaque enfant a sa propre chambre."
+     ],
+     "explain": "Propre antes del nombre = propio."
+    },
+    {
+     "id": "fa-b2-3-12",
+     "type": "translate",
+     "prompt": "Fue un invierno duro.",
+     "answers": [
+      "Ce fut un hiver rude.",
+      "C'était un hiver rude.",
+      "Ç'a été un hiver rude.",
+      "Ça a été un hiver rude.",
+      "C'était un hiver rigoureux."
+     ],
+     "explain": "Rude = duro, difícil."
+    }
+   ]
+  },
+  {
+   "id": "fa-c1-1",
+   "level": "C1",
+   "title": "Trámites, derecho y administración",
+   "intro": "En textos formales, un falso amigo puede cambiar el sentido de un documento entero.",
+   "learn": [
+    {
+     "id": "fa-c1-1-w1",
+     "en": "le préjudice",
+     "es": "el daño, el perjuicio",
+     "def": "No es el prejuicio: es el daño sufrido. Prejuicio = le préjugé.",
+     "example": "La victime demande réparation du préjudice."
+    },
+    {
+     "id": "fa-c1-1-w2",
+     "en": "la démarche",
+     "es": "el trámite, la gestión; la forma de andar",
+     "def": "No es solo una marcha: en administración es un trámite.",
+     "example": "J'ai fait les démarches à la mairie."
+    },
+    {
+     "id": "fa-c1-1-w3",
+     "en": "la caution",
+     "es": "el depósito, la fianza",
+     "def": "No es la cautela: es el depósito en garantía. Cautela = la prudence.",
+     "example": "La caution vous sera rendue à la sortie."
+    },
+    {
+     "id": "fa-c1-1-w4",
+     "en": "la consigne",
+     "es": "la instrucción; la paquetería de equipaje",
+     "def": "No es una consigna política solamente: es una instrucción o la guardería de maletas.",
+     "example": "Respectez les consignes de sécurité."
+    },
+    {
+     "id": "fa-c1-1-w5",
+     "en": "la prime",
+     "es": "el bono; la prima de seguro",
+     "def": "No es una prima de la familia (la cousine): es un bono.",
+     "example": "Les salariés ont reçu une prime."
+    },
+    {
+     "id": "fa-c1-1-w6",
+     "en": "le magistrat",
+     "es": "el juez o fiscal",
+     "def": "No es cualquier magistrado de tribunal superior: incluye jueces y fiscales.",
+     "example": "Le magistrat a ouvert une enquête."
+    },
+    {
+     "id": "fa-c1-1-w7",
+     "en": "l'arrêt (m.)",
+     "es": "la sentencia de un tribunal superior; la parada",
+     "def": "No es un arresto: en derecho es una resolución. Arresto = l'arrestation.",
+     "example": "La cour a rendu son arrêt."
+    },
+    {
+     "id": "fa-c1-1-w8",
+     "en": "la contravention",
+     "es": "la multa, la infracción menor",
+     "def": "No es solo contravención abstracta: es la multa de tránsito corriente.",
+     "example": "J'ai eu une contravention pour stationnement."
+    },
+    {
+     "id": "fa-c1-1-w9",
+     "en": "l'avertissement (m.)",
+     "es": "la advertencia, la amonestación",
+     "def": "No es un aviso publicitario: es una advertencia formal. Anuncio = l'annonce.",
+     "example": "Il a reçu un avertissement de son employeur."
+    },
+    {
+     "id": "fa-c1-1-w10",
+     "en": "la procuration",
+     "es": "el poder notarial o simple",
+     "def": "No es la procuraduría: es la autorización para actuar por otro.",
+     "example": "Elle vote par procuration."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-c1-1-1",
+     "type": "gap",
+     "prompt": "L'entreprise devra indemniser le ___ subi par les riverains. (daño)",
+     "answers": [
+      "préjudice"
+     ],
+     "explain": "Le préjudice = el daño."
+    },
+    {
+     "id": "fa-c1-1-2",
+     "type": "gap",
+     "prompt": "Il faut combattre les ___ contre les étrangers. (prejuicios)",
+     "answers": [
+      "préjugés"
+     ],
+     "explain": "Prejuicio = préjugé."
+    },
+    {
+     "id": "fa-c1-1-3",
+     "type": "gap",
+     "prompt": "Avant d'emménager, le locataire verse une ___ d'un mois. (depósito en garantía)",
+     "answers": [
+      "caution"
+     ],
+     "explain": "La caution = el depósito."
+    },
+    {
+     "id": "fa-c1-1-4",
+     "type": "gap",
+     "prompt": "Absent le jour du vote, mon père m'a donné une ___. (poder)",
+     "answers": [
+      "procuration"
+     ],
+     "explain": "La procuration = el poder."
+    },
+    {
+     "id": "fa-c1-1-5",
+     "type": "gap",
+     "prompt": "En fin d'année, chacun touche une ___ de résultat. (bono)",
+     "answers": [
+      "prime"
+     ],
+     "explain": "La prime = el bono."
+    },
+    {
+     "id": "fa-c1-1-6",
+     "type": "choice",
+     "prompt": "« Entreprendre des démarches » significa…",
+     "options": [
+      "salir a marchar",
+      "tomar precauciones",
+      "hacer trámites"
+     ],
+     "answer": 2,
+     "explain": "Les démarches = trámites."
+    },
+    {
+     "id": "fa-c1-1-7",
+     "type": "choice",
+     "prompt": "Garé sur le trottoir, il a trouvé une ___ sur son pare-brise.",
+     "options": [
+      "caution",
+      "contravention",
+      "consigne"
+     ],
+     "answer": 1,
+     "explain": "La contravention = la multa."
+    },
+    {
+     "id": "fa-c1-1-8",
+     "type": "choice",
+     "prompt": "La Cour de cassation a rendu un ___ très attendu.",
+     "options": [
+      "avertissement",
+      "arrestation",
+      "arrêt"
+     ],
+     "answer": 2,
+     "explain": "Un arrêt = una sentencia."
+    },
+    {
+     "id": "fa-c1-1-9",
+     "type": "fix",
+     "prompt": "La police a procédé à l'arrêt du suspect.",
+     "answers": [
+      "La police a procédé à l'arrestation du suspect."
+     ],
+     "explain": "Arresto = arrestation."
+    },
+    {
+     "id": "fa-c1-1-10",
+     "type": "fix",
+     "prompt": "Traversez avec caution, la chaussée est glissante.",
+     "answers": [
+      "Traversez avec prudence, la chaussée est glissante.",
+      "Traversez avec précaution, la chaussée est glissante."
+     ],
+     "explain": "Cautela = prudence o précaution."
+    },
+    {
+     "id": "fa-c1-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Veuillez",
+      "les",
+      "de",
+      "consignes",
+      "sécurité",
+      "respecter"
+     ],
+     "answers": [
+      "Veuillez respecter les consignes de sécurité."
+     ],
+     "explain": "Les consignes = las instrucciones."
+    },
+    {
+     "id": "fa-c1-1-12",
+     "type": "translate",
+     "prompt": "La víctima sufrió un daño importante.",
+     "answers": [
+      "La victime a subi un préjudice important.",
+      "La victime a subi un préjudice considérable.",
+      "La victime a subi un dommage important."
+     ],
+     "explain": "Daño jurídico = préjudice."
+    }
+   ]
+  },
+  {
+   "id": "fa-c1-2",
+   "level": "C1",
+   "title": "Registro culto",
+   "intro": "Verbos, adjetivos y adverbios frecuentes en la prensa y la correspondencia formal.",
+   "learn": [
+    {
+     "id": "fa-c1-2-w1",
+     "en": "incessamment",
+     "es": "en breve, de un momento a otro",
+     "def": "No es incesantemente: significa muy pronto. Sin cesar = sans cesse.",
+     "example": "Les résultats seront publiés incessamment."
+    },
+    {
+     "id": "fa-c1-2-w2",
+     "en": "sensiblement",
+     "es": "notablemente; más o menos",
+     "def": "No es «sensiblemente» con pena: indica un cambio notable o una equivalencia aproximada.",
+     "example": "Les prix ont sensiblement augmenté."
+    },
+    {
+     "id": "fa-c1-2-w3",
+     "en": "ménager",
+     "es": "tratar con cuidado, administrar con prudencia",
+     "def": "No es manejar: es cuidar o no fatigar. Manejar = gérer, conduire.",
+     "example": "Il faut ménager ses forces."
+    },
+    {
+     "id": "fa-c1-2-w4",
+     "en": "infirmer",
+     "es": "invalidar, desmentir",
+     "def": "No es enfermar: es lo contrario de confirmar.",
+     "example": "Les faits infirment cette hypothèse."
+    },
+    {
+     "id": "fa-c1-2-w5",
+     "en": "affecter",
+     "es": "asignar, destinar; fingir",
+     "def": "Además de afectar, significa asignar un puesto o fondos.",
+     "example": "On l'a affectée au service juridique."
+    },
+    {
+     "id": "fa-c1-2-w6",
+     "en": "vulgariser",
+     "es": "divulgar, hacer accesible",
+     "def": "No es volver vulgar: es explicar para el gran público.",
+     "example": "Elle sait vulgariser la physique."
+    },
+    {
+     "id": "fa-c1-2-w7",
+     "en": "sombrer",
+     "es": "hundirse",
+     "def": "No es sombrear: es hundirse o naufragar.",
+     "example": "Le navire a sombré en pleine nuit."
+    },
+    {
+     "id": "fa-c1-2-w8",
+     "en": "dresser",
+     "es": "levantar, elaborar (una lista), adiestrar",
+     "def": "No es aderezar: es erigir, redactar un inventario o domar.",
+     "example": "Dressons la liste des priorités."
+    },
+    {
+     "id": "fa-c1-2-w9",
+     "en": "fastidieux",
+     "es": "tedioso",
+     "def": "No es fastidioso en el sentido de irritante: es aburrido y repetitivo.",
+     "example": "C'est un travail fastidieux."
+    },
+    {
+     "id": "fa-c1-2-w10",
+     "en": "exprès",
+     "es": "a propósito",
+     "def": "No es expreso (tren o café): es a propósito. Café expreso = un expresso.",
+     "example": "Il ne l'a pas fait exprès."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-c1-2-1",
+     "type": "gap",
+     "prompt": "Pardon, je ne l'ai pas fait ___. (a propósito)",
+     "answers": [
+      "exprès"
+     ],
+     "explain": "Exprès = a propósito."
+    },
+    {
+     "id": "fa-c1-2-2",
+     "type": "gap",
+     "prompt": "La directrice nous recevra ___. (en breve)",
+     "answers": [
+      "incessamment"
+     ],
+     "explain": "Incessamment = muy pronto."
+    },
+    {
+     "id": "fa-c1-2-3",
+     "type": "gap",
+     "prompt": "Il téléphone sans ___, même la nuit. (sin cesar)",
+     "answers": [
+      "cesse"
+     ],
+     "explain": "Sin cesar = sans cesse."
+    },
+    {
+     "id": "fa-c1-2-4",
+     "type": "gap",
+     "prompt": "Recopier ces mille fiches à la main est ___. (tedioso)",
+     "answers": [
+      "fastidieux"
+     ],
+     "explain": "Fastidieux = tedioso."
+    },
+    {
+     "id": "fa-c1-2-5",
+     "type": "gap",
+     "prompt": "Cette émission cherche à ___ la recherche médicale. (divulgar)",
+     "answers": [
+      "vulgariser"
+     ],
+     "explain": "Vulgariser = divulgar."
+    },
+    {
+     "id": "fa-c1-2-6",
+     "type": "choice",
+     "prompt": "« La nouvelle étude infirme la précédente » significa que la…",
+     "options": [
+      "confirma",
+      "contagia",
+      "desmiente"
+     ],
+     "answer": 2,
+     "explain": "Infirmer = invalidar."
+    },
+    {
+     "id": "fa-c1-2-7",
+     "type": "choice",
+     "prompt": "Le budget sera ___ à la rénovation des écoles.",
+     "options": [
+      "affecté",
+      "ménagé",
+      "sombré"
+     ],
+     "answer": 0,
+     "explain": "Affecter = destinar."
+    },
+    {
+     "id": "fa-c1-2-8",
+     "type": "choice",
+     "prompt": "Blessé au genou, le joueur doit ___ sa jambe.",
+     "options": [
+      "ménager",
+      "dresser",
+      "infirmer"
+     ],
+     "answer": 0,
+     "explain": "Ménager = cuidar, no forzar."
+    },
+    {
+     "id": "fa-c1-2-9",
+     "type": "fix",
+     "prompt": "Cette expérience enferme l'hypothèse de départ.",
+     "answers": [
+      "Cette expérience infirme l'hypothèse de départ."
+     ],
+     "explain": "Desmentir = infirmer; enfermer es encerrar."
+    },
+    {
+     "id": "fa-c1-2-10",
+     "type": "fix",
+     "prompt": "Les enfants criaient incessamment pendant tout le voyage.",
+     "answers": [
+      "Les enfants criaient sans cesse pendant tout le voyage.",
+      "Les enfants criaient continuellement pendant tout le voyage.",
+      "Les enfants criaient sans arrêt pendant tout le voyage."
+     ],
+     "explain": "Incessamment significa en breve."
+    },
+    {
+     "id": "fa-c1-2-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Le",
+      "maire",
+      "un",
+      "complet",
+      "dresser",
+      "fait",
+      "inventaire",
+      "a"
+     ],
+     "answers": [
+      "Le maire a fait dresser un inventaire complet."
+     ],
+     "explain": "Dresser un inventaire = elaborarlo."
+    },
+    {
+     "id": "fa-c1-2-12",
+     "type": "translate",
+     "prompt": "Los precios han aumentado notablemente.",
+     "answers": [
+      "Les prix ont sensiblement augmenté.",
+      "Les prix ont augmenté sensiblement.",
+      "Les prix ont considérablement augmenté.",
+      "Les prix ont nettement augmenté."
+     ],
+     "explain": "Sensiblement = notablemente."
+    }
+   ]
+  },
+  {
+   "id": "fa-c2-1",
+   "level": "C2",
+   "title": "Matices de experto",
+   "intro": "Sentidos literarios, institucionales o idiomáticos que engañan incluso a hablantes muy avanzados.",
+   "learn": [
+    {
+     "id": "fa-c2-1-w1",
+     "en": "le forfait",
+     "es": "la tarifa fija, el paquete; la fechoría; la retirada",
+     "def": "No es forfeit sin más: según el contexto es un paquete de precio fijo, un crimen o una retirada.",
+     "example": "J'ai un forfait illimité pour mon téléphone."
+    },
+    {
+     "id": "fa-c2-1-w2",
+     "en": "abuser",
+     "es": "exagerar; engañar",
+     "def": "«Tu abuses» es «te pasas»; «abuser quelqu'un», en lengua culta, es engañarlo.",
+     "example": "Il s'est laissé abuser par les apparences."
+    },
+    {
+     "id": "fa-c2-1-w3",
+     "en": "le lustre",
+     "es": "la lámpara de araña; (pl.) muchísimo tiempo",
+     "def": "«Depuis des lustres» significa desde hace siglos; no tiene que ver con dar lustre.",
+     "example": "Je ne l'ai pas vu depuis des lustres."
+    },
+    {
+     "id": "fa-c2-1-w4",
+     "en": "truculent",
+     "es": "pintoresco, sabroso, jovial",
+     "def": "No es truculento (atroz): describe algo colorido y divertido.",
+     "example": "C'est un personnage truculent."
+    },
+    {
+     "id": "fa-c2-1-w5",
+     "en": "formel",
+     "es": "categórico, tajante",
+     "def": "No es solo formal (de etiqueta): es que no admite duda.",
+     "example": "Le médecin est formel : pas de sport."
+    },
+    {
+     "id": "fa-c2-1-w6",
+     "en": "le scrutin",
+     "es": "la votación",
+     "def": "No es un escrutinio en el sentido de examen minucioso: es la elección o votación. Recuento = le dépouillement.",
+     "example": "Le scrutin aura lieu dimanche."
+    },
+    {
+     "id": "fa-c2-1-w7",
+     "en": "un mémoire",
+     "es": "una tesina, un informe",
+     "def": "En masculino no es la memoria: es un trabajo escrito. La mémoire = la memoria.",
+     "example": "Il rédige un mémoire de master."
+    },
+    {
+     "id": "fa-c2-1-w8",
+     "en": "la prévention",
+     "es": "el prejuicio, la animadversión (culto)",
+     "def": "Además de prevención, en lengua culta es una opinión desfavorable previa.",
+     "example": "Il juge sans prévention."
+    },
+    {
+     "id": "fa-c2-1-w9",
+     "en": "confus",
+     "es": "apenado; confuso",
+     "def": "«Je suis confus» es una disculpa formal: qué pena.",
+     "example": "Je suis confus de vous avoir dérangé."
+    },
+    {
+     "id": "fa-c2-1-w10",
+     "en": "quelconque",
+     "es": "cualquiera; mediocre",
+     "def": "Después del sustantivo puede significar mediocre, sin gracia.",
+     "example": "Le repas était très quelconque."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-c2-1-1",
+     "type": "gap",
+     "prompt": "Nous ne nous sommes pas parlé depuis des ___ ! (muchísimo tiempo)",
+     "answers": [
+      "lustres"
+     ],
+     "explain": "Depuis des lustres = desde hace siglos."
+    },
+    {
+     "id": "fa-c2-1-2",
+     "type": "gap",
+     "prompt": "L'étudiante soutient son ___ en juin. (tesina)",
+     "answers": [
+      "mémoire"
+     ],
+     "explain": "Un mémoire = una tesina."
+    },
+    {
+     "id": "fa-c2-1-3",
+     "type": "gap",
+     "prompt": "Trois semaines avant le ___, les candidats intensifient leur campagne. (votación)",
+     "answers": [
+      "scrutin"
+     ],
+     "explain": "Le scrutin = la votación."
+    },
+    {
+     "id": "fa-c2-1-4",
+     "type": "gap",
+     "prompt": "Les témoins sont ___ : la voiture était bleue. (categóricos)",
+     "answers": [
+      "formels"
+     ],
+     "explain": "Formel = categórico."
+    },
+    {
+     "id": "fa-c2-1-5",
+     "type": "gap",
+     "prompt": "Blessé, le champion a dû déclarer ___ avant la finale. (retirada)",
+     "answers": [
+      "forfait"
+     ],
+     "explain": "Déclarer forfait = retirarse."
+    },
+    {
+     "id": "fa-c2-1-6",
+     "type": "choice",
+     "prompt": "« Je suis confus, madame » expresa…",
+     "options": [
+      "una disculpa",
+      "un reproche",
+      "desorientación médica"
+     ],
+     "answer": 0,
+     "explain": "Confus = apenado."
+    },
+    {
+     "id": "fa-c2-1-7",
+     "type": "choice",
+     "prompt": "Un film « quelconque » est un film…",
+     "options": [
+      "cualquiera que emocione",
+      "obligatorio",
+      "mediocre"
+     ],
+     "answer": 2,
+     "explain": "Quelconque = sin gracia."
+    },
+    {
+     "id": "fa-c2-1-8",
+     "type": "choice",
+     "prompt": "« Un conteur truculent » est un narrateur…",
+     "options": [
+      "cruel et sanglant",
+      "timide et effacé",
+      "pittoresque et haut en couleur"
+     ],
+     "answer": 2,
+     "explain": "Truculent = pintoresco."
+    },
+    {
+     "id": "fa-c2-1-9",
+     "type": "fix",
+     "prompt": "Elle doit rendre sa mémoire de master lundi.",
+     "answers": [
+      "Elle doit rendre son mémoire de master lundi."
+     ],
+     "explain": "La tesina es masculina: un mémoire."
+    },
+    {
+     "id": "fa-c2-1-10",
+     "type": "fix",
+     "prompt": "Deux heures de retard, là tu passes !",
+     "answers": [
+      "Deux heures de retard, là tu abuses !",
+      "Deux heures de retard, là tu exagères !"
+     ],
+     "explain": "«Te pasas» = tu abuses / tu exagères."
+    },
+    {
+     "id": "fa-c2-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "promesses",
+      "abuser",
+      "par",
+      "Elle",
+      "belles",
+      "de",
+      "s'est",
+      "laissé"
+     ],
+     "answers": [
+      "Elle s'est laissé abuser par de belles promesses."
+     ],
+     "explain": "Abuser = engañar."
+    },
+    {
+     "id": "fa-c2-1-12",
+     "type": "translate",
+     "prompt": "El médico es tajante: tiene que descansar.",
+     "answers": [
+      "Le médecin est formel : il doit se reposer.",
+      "Le médecin est formel : elle doit se reposer.",
+      "Le médecin est formel : vous devez vous reposer.",
+      "Le médecin est catégorique : il doit se reposer."
+     ],
+     "explain": "Tajante = formel o catégorique."
+    }
+   ]
+  }
+ ]
+}
