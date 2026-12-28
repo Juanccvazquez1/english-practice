@@ -1,0 +1,1430 @@
+{
+ "id": "fr-b2-01",
+ "level": "B2",
+ "n": 1,
+ "title": "Apprendre",
+ "goals": [
+  "Elegir entre indicativo y subjuntivo al opinar, según la frase sea afirmativa, negativa o una pregunta.",
+  "Expresar certeza, probabilidad, posibilidad y duda.",
+  "Repasar las formas irregulares del subjuntivo presente.",
+  "Hablar del sistema educativo y de cómo aprendes.",
+  "Defender y matizar una opinión en un debate."
+ ],
+ "learn": [
+  {
+   "id": "g-opinion",
+   "kind": "grammar",
+   "title": "Opinión: ¿indicativo o subjuntivo?",
+   "html": "<p>Con verbos de <strong>opinión</strong> en forma <strong>afirmativa</strong> se usa el <strong>indicativo</strong>: presentas algo como real para ti. En <strong>negativa</strong> o en <strong>pregunta con inversión</strong>, la idea queda en duda y suele ir en <strong>subjuntivo</strong>.</p><table><thead><tr><th>Forma</th><th>Modo</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Je pense que…</td><td>indicativo</td><td>Je pense que ce cours est utile.</td></tr><tr><td>Je ne pense pas que…</td><td>subjuntivo</td><td>Je ne pense pas que ce cours soit utile.</td></tr><tr><td>Penses-tu que… ?</td><td>subjuntivo</td><td>Penses-tu que ce cours soit utile ?</td></tr><tr><td>Est-ce que tu penses que… ?</td><td>indicativo (lo más común al hablar)</td><td>Est-ce que tu penses que ce cours est utile ?</td></tr></tbody></table><p>Funcionan igual: <em>croire, trouver, considérer, avoir l'impression</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Je ne crois pas qu'il a raison.",
+     "right": "Je ne crois pas qu'il ait raison.",
+     "why": "Opinión negada: subjuntivo (ait), igual que «no creo que tenga»."
+    },
+    {
+     "wrong": "Je pense que ce soit vrai.",
+     "right": "Je pense que c'est vrai.",
+     "why": "Opinión afirmativa: indicativo, como en español «pienso que es»."
+    }
+   ]
+  },
+  {
+   "id": "g-certitude",
+   "kind": "grammar",
+   "title": "Certeza, probabilidad, duda y posibilidad",
+   "html": "<p>Cuanto más segura es la idea, más indicativo; cuanto más dudosa o solo posible, más subjuntivo.</p><table><thead><tr><th>+ indicativo</th><th>+ subjuntivo</th></tr></thead><tbody><tr><td>il est certain / évident / clair que</td><td>il n'est pas certain que</td></tr><tr><td>je suis sûr(e) que</td><td>je doute que</td></tr><tr><td>il est probable que</td><td>il est possible / peu probable que</td></tr><tr><td>il me semble que</td><td>il semble que</td></tr><tr><td>j'espère que</td><td>je souhaite que</td></tr></tbody></table><p>Ejemplos: <em>Il est probable qu'elle réussira.</em> / <em>Il est possible qu'elle réussisse.</em></p>",
+   "watch": [
+    {
+     "wrong": "J'espère que tu réussisses ton examen.",
+     "right": "J'espère que tu réussiras ton examen.",
+     "why": "Espérer que pide indicativo (normalmente futuro), aunque en español digamos «espero que apruebes»."
+    },
+    {
+     "wrong": "Il est probable qu'il vienne.",
+     "right": "Il est probable qu'il viendra.",
+     "why": "Probable se acerca a la certeza: indicativo. Possible: subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "g-subj-forms",
+   "kind": "grammar",
+   "title": "Subjuntivo presente: repaso de irregulares",
+   "html": "<p>Regulares: raíz de <em>ils</em> en presente + <strong>-e, -es, -e, -ions, -iez, -ent</strong> (ils finissent → que je finisse). Los más usados son irregulares:</p><table><thead><tr><th>Infinitivo</th><th>que je / qu'il</th><th>que nous</th><th>qu'ils</th></tr></thead><tbody><tr><td>être</td><td>sois / soit</td><td>soyons</td><td>soient</td></tr><tr><td>avoir</td><td>aie / ait</td><td>ayons</td><td>aient</td></tr><tr><td>faire</td><td>fasse</td><td>fassions</td><td>fassent</td></tr><tr><td>aller</td><td>aille</td><td>allions</td><td>aillent</td></tr><tr><td>pouvoir</td><td>puisse</td><td>puissions</td><td>puissent</td></tr><tr><td>savoir</td><td>sache</td><td>sachions</td><td>sachent</td></tr><tr><td>apprendre</td><td>apprenne</td><td>apprenions</td><td>apprennent</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Je doute qu'il peut venir.",
+     "right": "Je doute qu'il puisse venir.",
+     "why": "Douter que siempre pide subjuntivo."
+    },
+    {
+     "wrong": "Il faut que nous faisions plus d'efforts.",
+     "right": "Il faut que nous fassions plus d'efforts.",
+     "why": "Faire es irregular: que nous fassions; faisions es imparfait."
+    }
+   ]
+  },
+  {
+   "id": "v-etudes",
+   "kind": "vocab",
+   "title": "El sistema educativo y los estudios",
+   "html": "<p>Palabras para hablar de escuela y universidad. Ojo: <em>le collège</em> es la secundaria y <em>la note</em> es la calificación.</p>",
+   "words": [
+    {
+     "id": "w-college",
+     "en": "le collège",
+     "es": "la secundaria",
+     "example": "Mon frère entre au collège en septembre."
+    },
+    {
+     "id": "w-lycee",
+     "en": "le lycée",
+     "es": "la preparatoria",
+     "example": "Au lycée, j'aimais surtout la philosophie."
+    },
+    {
+     "id": "w-fac",
+     "en": "la fac",
+     "es": "la universidad (coloquial)",
+     "example": "Elle va à la fac en tramway."
+    },
+    {
+     "id": "w-filiere",
+     "en": "la filière",
+     "es": "la carrera, el área de estudios",
+     "example": "Cette filière est très demandée."
+    },
+    {
+     "id": "w-matiere",
+     "en": "la matière",
+     "es": "la materia, la asignatura",
+     "example": "La chimie est ma matière préférée."
+    },
+    {
+     "id": "w-note",
+     "en": "la note",
+     "es": "la calificación",
+     "example": "J'ai eu une bonne note en histoire."
+    },
+    {
+     "id": "w-diplome",
+     "en": "le diplôme",
+     "es": "el título, el diploma",
+     "example": "Il a obtenu son diplôme en juin."
+    },
+    {
+     "id": "w-inscription",
+     "en": "l'inscription (f.)",
+     "es": "la inscripción",
+     "example": "L'inscription se fait en ligne."
+    },
+    {
+     "id": "w-bourse",
+     "en": "la bourse",
+     "es": "la beca",
+     "example": "Elle a obtenu une bourse pour étudier à Lyon."
+    },
+    {
+     "id": "w-stage",
+     "en": "le stage",
+     "es": "las prácticas profesionales",
+     "example": "Je cherche un stage dans un laboratoire."
+    },
+    {
+     "id": "w-cours-magistral",
+     "en": "le cours magistral",
+     "es": "la clase magistral",
+     "example": "Le cours magistral a lieu dans un grand amphi."
+    },
+    {
+     "id": "w-amphi",
+     "en": "l'amphi (m.)",
+     "es": "el auditorio de la universidad",
+     "example": "L'amphi était plein."
+    },
+    {
+     "id": "w-controle",
+     "en": "le contrôle",
+     "es": "el examen parcial",
+     "example": "Nous avons un contrôle vendredi."
+    },
+    {
+     "id": "w-redoubler",
+     "en": "redoubler",
+     "es": "repetir el año",
+     "example": "Il a dû redoubler sa première année."
+    },
+    {
+     "id": "w-reussir",
+     "en": "réussir un examen",
+     "es": "aprobar un examen",
+     "example": "Je veux réussir mon examen."
+    },
+    {
+     "id": "w-passer",
+     "en": "passer un examen",
+     "es": "presentar un examen",
+     "example": "Demain, je passe un examen oral."
+    }
+   ]
+  },
+  {
+   "id": "v-apprendre",
+   "kind": "vocab",
+   "title": "Aprender y enseñar",
+   "html": "<p>Verbos y expresiones del aprendizaje. <em>Apprendre</em> significa tanto «aprender» como «enseñar algo a alguien».</p>",
+   "words": [
+    {
+     "id": "w-apprendre",
+     "en": "apprendre à quelqu'un",
+     "es": "enseñar a alguien",
+     "example": "Mon oncle m'a appris à cuisiner."
+    },
+    {
+     "id": "w-enseigner",
+     "en": "enseigner",
+     "es": "enseñar, dar clases",
+     "example": "Elle enseigne les mathématiques."
+    },
+    {
+     "id": "w-retenir",
+     "en": "retenir",
+     "es": "retener, memorizar",
+     "example": "J'ai du mal à retenir les dates."
+    },
+    {
+     "id": "w-reviser",
+     "en": "réviser",
+     "es": "repasar para un examen",
+     "example": "Je révise tous les soirs."
+    },
+    {
+     "id": "w-approfondir",
+     "en": "approfondir",
+     "es": "profundizar",
+     "example": "J'aimerais approfondir ce sujet."
+    },
+    {
+     "id": "w-lacune",
+     "en": "la lacune",
+     "es": "la laguna de conocimientos",
+     "example": "J'ai des lacunes en grammaire."
+    },
+    {
+     "id": "w-acquis",
+     "en": "les acquis (m.)",
+     "es": "lo ya aprendido",
+     "example": "Ce test permet de vérifier les acquis."
+    },
+    {
+     "id": "w-esprit",
+     "en": "l'esprit critique (m.)",
+     "es": "el pensamiento crítico",
+     "example": "L'école doit développer l'esprit critique."
+    },
+    {
+     "id": "w-autodidacte",
+     "en": "autodidacte",
+     "es": "autodidacta",
+     "example": "Il est autodidacte en informatique."
+    },
+    {
+     "id": "w-assidu",
+     "en": "assidu",
+     "es": "constante, puntual en asistir",
+     "example": "C'est une étudiante très assidue."
+    },
+    {
+     "id": "w-echec",
+     "en": "l'échec (m.)",
+     "es": "el fracaso",
+     "example": "L'échec fait partie de l'apprentissage."
+    },
+    {
+     "id": "w-reussite",
+     "en": "la réussite",
+     "es": "el éxito",
+     "example": "La réussite demande de la patience."
+    },
+    {
+     "id": "w-parcours",
+     "en": "le parcours",
+     "es": "la trayectoria",
+     "example": "Son parcours est original."
+    },
+    {
+     "id": "w-competence",
+     "en": "la compétence",
+     "es": "la competencia, la habilidad",
+     "example": "Parler en public est une compétence utile."
+    }
+   ]
+  },
+  {
+   "id": "e-debat",
+   "kind": "expressions",
+   "title": "Dar, matizar y cuestionar una opinión",
+   "html": "<table><thead><tr><th>Función</th><th>Expresión</th></tr></thead><tbody><tr><td>Opinar</td><td>À mon avis… / D'après moi… / Pour ma part…</td></tr><tr><td>Afirmar con seguridad</td><td>Je suis convaincu(e) que… (+ ind.)</td></tr><tr><td>Dudar</td><td>Je ne suis pas sûr(e) que… (+ subj.)</td></tr><tr><td>Estar de acuerdo</td><td>Je suis tout à fait d'accord.</td></tr><tr><td>Matizar</td><td>Oui, mais ça dépend de…</td></tr><tr><td>Discrepar</td><td>Je ne partage pas cet avis.</td></tr><tr><td>Pedir opinión</td><td>Qu'est-ce que tu en penses ?</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Je suis d'accord avec que c'est difficile.",
+     "right": "Je suis d'accord pour dire que c'est difficile.",
+     "why": "No se traduce literalmente «de acuerdo con que»."
+    },
+    {
+     "wrong": "Pour moi opinion, c'est faux.",
+     "right": "À mon avis, c'est faux.",
+     "why": "«En mi opinión» es à mon avis."
+    }
+   ]
+  },
+  {
+   "id": "s-sons",
+   "kind": "strategy",
+   "title": "Pronunciación: las formas del subjuntivo",
+   "html": "<p>Muchas formas se escriben distinto y suenan igual; la gramática te dice cuál escribir.</p><table><thead><tr><th>Suenan igual</th><th>Sonido aproximado</th></tr></thead><tbody><tr><td>que j'aie, que tu aies, qu'il ait, qu'ils aient</td><td>«é» abierta</td></tr><tr><td>que je sois, qu'il soit, qu'ils soient</td><td>«suá»</td></tr><tr><td>que j'aille, que tu ailles, qu'ils aillent</td><td>«ay»</td></tr><tr><td>que je puisse, qu'ils puissent</td><td>«püís»</td></tr></tbody></table><p>La terminación <strong>-ent</strong> del verbo es muda. En <em>que nous soyons</em> y <em>que vous ayez</em> se oye el sonido «y».</p>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Opinión afirmativa o negada",
+   "instructions": "Escribe el verbo en el modo correcto.",
+   "topic": "g-opinion",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Je pense que cette filière ___ (être) intéressante.",
+     "answers": [
+      "est"
+     ],
+     "explain": "Opinión afirmativa: indicativo."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Je ne pense pas que cette filière ___ (être) faite pour moi.",
+     "answers": [
+      "soit"
+     ],
+     "explain": "Opinión negada: subjuntivo."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Nous croyons qu'il ___ (avoir) du talent.",
+     "answers": [
+      "a"
+     ],
+     "explain": "Croire afirmativo: indicativo."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Je ne crois pas qu'il ___ (avoir) assez de temps.",
+     "answers": [
+      "ait"
+     ],
+     "explain": "Croire negado: subjuntivo."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Penses-tu que les notes ___ (être) vraiment nécessaires ?",
+     "answers": [
+      "soient"
+     ],
+     "explain": "Pregunta con inversión: subjuntivo."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Je trouve que ce professeur ___ (expliquer) très bien.",
+     "answers": [
+      "explique"
+     ],
+     "explain": "Trouver que afirmativo: indicativo."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Elle n'a pas l'impression que ses élèves ___ (comprendre, présent).",
+     "answers": [
+      "comprennent"
+     ],
+     "explain": "Impresión negada: subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Certeza y duda",
+   "instructions": "Elige la forma correcta.",
+   "topic": "g-certitude",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "Il est évident que l'école ___ changer.",
+     "options": [
+      "doit",
+      "doive",
+      "devrait que"
+     ],
+     "answer": 0,
+     "explain": "Évident: certeza, indicativo."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "Il est possible que la réforme ___ l'an prochain.",
+     "options": [
+      "commencera",
+      "commence",
+      "commencé"
+     ],
+     "answer": 1,
+     "explain": "Il est possible que + subjuntivo."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "J'espère que tu ___ une bourse.",
+     "options": [
+      "obtiennes",
+      "obtiendras",
+      "obtenais"
+     ],
+     "answer": 1,
+     "explain": "Espérer que + indicativo (futuro)."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "Je doute que ce contrôle ___ facile.",
+     "options": [
+      "est",
+      "sera",
+      "soit"
+     ],
+     "answer": 2,
+     "explain": "Douter que + subjuntivo."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Il me semble que Karim ___ raison.",
+     "options": [
+      "a",
+      "ait",
+      "ayez"
+     ],
+     "answer": 0,
+     "explain": "Il me semble que + indicativo."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "Il n'est pas certain que nous ___ assister au cours.",
+     "options": [
+      "pouvons",
+      "puissions",
+      "pourrons"
+     ],
+     "answer": 1,
+     "explain": "Certeza negada: subjuntivo."
+    },
+    {
+     "id": "B7",
+     "type": "choice",
+     "prompt": "Je suis sûre qu'elle ___ son examen.",
+     "options": [
+      "réussisse",
+      "réussira",
+      "réussît"
+     ],
+     "answer": 1,
+     "explain": "Sûr(e) que + indicativo."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Formas del subjuntivo",
+   "instructions": "Conjuga en subjuntivo presente.",
+   "topic": "g-subj-forms",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Il faut que tu ___ (aller) à la réunion.",
+     "answers": [
+      "ailles"
+     ],
+     "explain": "Aller: que tu ailles."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Je ne pense pas qu'ils ___ (savoir) la réponse.",
+     "answers": [
+      "sachent"
+     ],
+     "explain": "Savoir: qu'ils sachent."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Il est possible que nous ___ (faire) un stage ensemble.",
+     "answers": [
+      "fassions"
+     ],
+     "explain": "Faire: que nous fassions."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Je doute que vous ___ (avoir) des lacunes.",
+     "answers": [
+      "ayez"
+     ],
+     "explain": "Avoir: que vous ayez."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Il est peu probable qu'elle ___ (pouvoir) venir.",
+     "answers": [
+      "puisse"
+     ],
+     "explain": "Pouvoir: qu'elle puisse."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "Il faut que les élèves ___ (apprendre) à douter.",
+     "answers": [
+      "apprennent"
+     ],
+     "explain": "Apprendre: qu'ils apprennent."
+    },
+    {
+     "id": "C7",
+     "type": "gap",
+     "prompt": "Je souhaite que nous ___ (être) plus autonomes.",
+     "answers": [
+      "soyons"
+     ],
+     "explain": "Être: que nous soyons."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Los estudios",
+   "instructions": "Completa con la palabra adecuada.",
+   "topic": "v-etudes",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Pour payer ses études, Léa a demandé une ___.",
+     "options": [
+      "bourse",
+      "note",
+      "matière"
+     ],
+     "answer": 0,
+     "explain": "La bourse = la beca."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "En France, après le collège, on entre au ___.",
+     "options": [
+      "stage",
+      "lycée",
+      "contrôle"
+     ],
+     "answer": 1,
+     "explain": "Collège y después lycée."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "Demain, je ___ un examen: je ne connais pas encore le résultat.",
+     "options": [
+      "réussis",
+      "passe",
+      "redouble"
+     ],
+     "answer": 1,
+     "explain": "Passer un examen = presentarlo, no aprobarlo."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Le cours a lieu dans le grand ___ de la faculté.",
+     "answers": [
+      "amphi",
+      "amphithéâtre"
+     ],
+     "explain": "L'amphi: auditorio."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "J'ai eu une très bonne ___ à mon devoir: dix-huit sur vingt.",
+     "answers": [
+      "note"
+     ],
+     "explain": "Calificación: la note."
+    },
+    {
+     "id": "D6",
+     "type": "choice",
+     "prompt": "Il n'a pas eu la moyenne; il doit ___ son année.",
+     "options": [
+      "redoubler",
+      "réviser",
+      "inscrire"
+     ],
+     "answer": 0,
+     "explain": "Redoubler = repetir el año."
+    },
+    {
+     "id": "D7",
+     "type": "gap",
+     "prompt": "Pendant son ___ en entreprise, Thomas a beaucoup appris.",
+     "answers": [
+      "stage"
+     ],
+     "explain": "Le stage: prácticas."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Aprender y enseñar",
+   "instructions": "Elige o completa.",
+   "topic": "v-apprendre",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Ma grand-mère m'a ___ à lire.",
+     "options": [
+      "appris",
+      "retenu",
+      "approfondi"
+     ],
+     "answer": 0,
+     "explain": "Apprendre à quelqu'un à = enseñar."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Il n'a jamais suivi de cours: il est ___.",
+     "options": [
+      "assidu",
+      "autodidacte",
+      "magistral"
+     ],
+     "answer": 1,
+     "explain": "Aprende por su cuenta."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "J'ai de grosses ___ (huecos de conocimiento) en géographie.",
+     "answers": [
+      "lacunes"
+     ],
+     "explain": "Les lacunes."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Une étudiante qui ne manque aucun cours est ___.",
+     "options": [
+      "critique",
+      "assidue",
+      "lacunaire"
+     ],
+     "answer": 1,
+     "explain": "Assidu(e): constante."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Avant le contrôle, je dois ___ mes leçons.",
+     "answers": [
+      "réviser"
+     ],
+     "explain": "Réviser = repasar."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "Comparer les sources développe l'esprit ___.",
+     "options": [
+      "assidu",
+      "critique",
+      "magistral"
+     ],
+     "answer": 1,
+     "explain": "L'esprit critique."
+    },
+    {
+     "id": "E7",
+     "type": "gap",
+     "prompt": "Son ___ est atypique: il a d'abord travaillé, puis étudié.",
+     "answers": [
+      "parcours"
+     ],
+     "explain": "Le parcours: trayectoria."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Debatir",
+   "instructions": "Completa las expresiones.",
+   "topic": "e-debat",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "À mon ___, les devoirs sont utiles.",
+     "answers": [
+      "avis"
+     ],
+     "explain": "À mon avis."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Je suis tout à fait d'___ avec toi.",
+     "answers": [
+      "accord"
+     ],
+     "explain": "Être d'accord."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "Je ne ___ pas cet avis.",
+     "options": [
+      "partage",
+      "donne",
+      "suis"
+     ],
+     "answer": 0,
+     "explain": "Partager un avis."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Qu'est-ce que tu ___ penses ?",
+     "answers": [
+      "en"
+     ],
+     "explain": "En sustituye «de eso»."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "Oui, mais ça dépend ___ l'âge des élèves.",
+     "options": [
+      "de",
+      "en",
+      "à"
+     ],
+     "answer": 0,
+     "explain": "Dépendre de."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "Je suis convaincu que la lecture ___ essentielle.",
+     "options": [
+      "soit",
+      "est",
+      "étant"
+     ],
+     "answer": 1,
+     "explain": "Convaincu que + indicativo."
+    },
+    {
+     "id": "F7",
+     "type": "choice",
+     "prompt": "Je ne suis pas sûre que ce ___ la meilleure solution.",
+     "options": [
+      "est",
+      "sera",
+      "soit"
+     ],
+     "answer": 2,
+     "explain": "Duda: subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la oración.",
+   "topic": "g-opinion",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "je",
+      "que",
+      "pense",
+      "ne",
+      "pas",
+      "soit",
+      "ce",
+      "juste"
+     ],
+     "answers": [
+      "Je ne pense pas que ce soit juste"
+     ],
+     "explain": "Negación + que + subjuntivo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "il",
+      "est",
+      "évident",
+      "que",
+      "tu",
+      "as",
+      "raison"
+     ],
+     "answers": [
+      "Il est évident que tu as raison"
+     ],
+     "explain": "Évident que + indicativo."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "j'espère",
+      "tu",
+      "que",
+      "viendras"
+     ],
+     "answers": [
+      "J'espère que tu viendras"
+     ],
+     "explain": "Espérer que + futuro."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "doute",
+      "je",
+      "nous",
+      "que",
+      "finir",
+      "puissions"
+     ],
+     "answers": [
+      "Je doute que nous puissions finir"
+     ],
+     "explain": "Douter que + subjuntivo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "à",
+      "avis",
+      "mon",
+      "l'école",
+      "changer",
+      "doit"
+     ],
+     "answers": [
+      "À mon avis l'école doit changer"
+     ],
+     "explain": "À mon avis + indicativo."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "penses-tu",
+      "soit",
+      "que",
+      "filière",
+      "utile",
+      "cette"
+     ],
+     "answers": [
+      "Penses-tu que cette filière soit utile"
+     ],
+     "explain": "Inversión: subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Escribe en francés.",
+   "topic": "g-certitude",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "No creo que sea difícil.",
+     "answers": [
+      "Je ne crois pas que ce soit difficile.",
+      "Je ne pense pas que ce soit difficile.",
+      "Je ne crois pas que ça soit difficile.",
+      "Je ne pense pas que ça soit difficile."
+     ],
+     "explain": "Opinión negada: que ce soit."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Espero que apruebes tu examen.",
+     "answers": [
+      "J'espère que tu réussiras ton examen.",
+      "J'espère que tu vas réussir ton examen.",
+      "J'espère que tu réussiras à ton examen."
+     ],
+     "explain": "Espérer que + indicativo."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Es posible que ella tenga una beca.",
+     "answers": [
+      "Il est possible qu'elle ait une bourse.",
+      "C'est possible qu'elle ait une bourse."
+     ],
+     "explain": "Possible que + subjuntivo."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Creo que tienes razón.",
+     "answers": [
+      "Je crois que tu as raison.",
+      "Je pense que tu as raison.",
+      "Je crois que vous avez raison.",
+      "Je pense que vous avez raison."
+     ],
+     "explain": "Afirmativo: indicativo."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Dudo que él sepa la respuesta.",
+     "answers": [
+      "Je doute qu'il sache la réponse."
+     ],
+     "explain": "Savoir: qu'il sache."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Mi tío me enseñó a nadar.",
+     "answers": [
+      "Mon oncle m'a appris à nager.",
+      "Mon oncle m'a enseigné à nager."
+     ],
+     "explain": "Apprendre à quelqu'un à + infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Combina todo lo de la unidad.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Je ne trouve pas que ce cours magistral ___ (être) ennuyeux.",
+     "answers": [
+      "soit"
+     ],
+     "explain": "Opinión negada: subjuntivo."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Il est clair que les élèves ___ (avoir) besoin de pauses.",
+     "answers": [
+      "ont"
+     ],
+     "explain": "Clair: indicativo."
+    },
+    {
+     "id": "M3",
+     "type": "fix",
+     "prompt": "J'espère que tu sois heureux à la fac.",
+     "answers": [
+      "J'espère que tu seras heureux à la fac.",
+      "J'espère que tu es heureux à la fac."
+     ],
+     "explain": "Espérer que + indicativo."
+    },
+    {
+     "id": "M4",
+     "type": "fix",
+     "prompt": "Je ne pense pas qu'elle va réussir sans réviser.",
+     "answers": [
+      "Je ne pense pas qu'elle réussisse sans réviser.",
+      "Je ne pense pas qu'elle puisse réussir sans réviser."
+     ],
+     "explain": "Opinión negada: subjuntivo."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "Il est probable que les cours ___ en ligne.",
+     "options": [
+      "continueront",
+      "continuer",
+      "continuassent"
+     ],
+     "answer": 0,
+     "explain": "Probable que + indicativo."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "Il semble que cette méthode ___ efficace.",
+     "options": [
+      "soit",
+      "étant",
+      "être"
+     ],
+     "answer": 0,
+     "explain": "Il semble que + subjuntivo."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Si j'avais plus de temps, j'___ (apprendre) le japonais.",
+     "answers": [
+      "apprendrais"
+     ],
+     "explain": "Repaso: si + imparfait → conditionnel."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "Il dit qu'il ___ (être) en première année.",
+     "answers": [
+      "est"
+     ],
+     "explain": "Repaso: discurso indirecto en presente, indicativo."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "¿Sirven las calificaciones para aprender? Escribe un texto de opinión (180–250 palabras) con una postura clara y un matiz.",
+   "targets": [
+    "opinión + indicativo/subjuntivo",
+    "vocabulario de estudios"
+   ],
+   "checklist": [
+    "Usa al menos dos opiniones afirmativas con indicativo",
+    "Usa al menos dos opiniones negadas o dudas con subjuntivo",
+    "Da un ejemplo concreto",
+    "Incluye un matiz (mais, cependant, ça dépend)",
+    "Termina con una conclusión"
+   ],
+   "model": "Faut-il supprimer les notes à l'école ? La question revient souvent et, à mon avis, elle mérite une réponse nuancée. Je pense que les notes sont utiles parce qu'elles donnent une information rapide. Un élève qui obtient huit sur vingt comprend qu'il a des lacunes et qu'il doit réviser. Il est clair aussi que certains parents suivent mieux le travail de leurs enfants grâce à elles. Cependant, je ne crois pas qu'un chiffre puisse résumer tout un parcours. Au lycée, j'avais de mauvaises notes en anglais, et j'ai cru pendant longtemps que je n'étais pas doué pour les langues. Plus tard, j'ai appris seul avec des séries et des chansons. Je doute donc qu'une note mesure vraiment la curiosité ou la capacité à progresser. Il est possible que la meilleure solution soit un mélange : des notes, mais accompagnées de commentaires précis. Ainsi, l'élève sait ce qu'il a réussi et ce qu'il peut encore améliorer. Je ne pense pas qu'il faille tout changer d'un coup. En revanche, je suis convaincu que l'erreur doit devenir une étape normale de l'apprentissage, et non une raison d'avoir honte."
+  },
+  {
+   "id": "W2",
+   "prompt": "Un amigo duda entre ir a la universidad o aprender un oficio. Escríbele un correo (180–250 palabras) con tu opinión.",
+   "targets": [
+    "espérer / douter",
+    "certeza y posibilidad"
+   ],
+   "checklist": [
+    "Saludo y despedida informales",
+    "Usa j'espère que + indicativo",
+    "Usa il est possible que + subjuntivo",
+    "Usa je ne pense pas que + subjuntivo",
+    "Propón algo concreto"
+   ],
+   "model": "Salut Karim,\n\nJ'ai bien reçu ton message et je comprends que tu hésites. La fac ou une formation de menuisier, ce n'est pas un petit choix ! Je ne pense pas qu'il y ait une seule bonne réponse. Tu es très habile et tu aimes voir le résultat de ton travail, alors je crois que la formation pourrait te plaire. En plus, il est probable que tu trouveras vite un emploi, car les artisans sont recherchés. Mais tu lis énormément et tu adores l'histoire. Il est possible que la théorie te manque après quelques années. Je doute pourtant que tu sois heureux dans un grand amphi, assis toute la journée. Pourquoi ne pas faire un stage de deux semaines dans un atelier ? Ensuite, tu pourrais assister à un cours magistral à l'université. Comme ça, tu comparerais les deux avant de t'inscrire. Il me semble que c'est la façon la plus simple de savoir ce qui te convient. Rien ne t'empêche non plus de changer de voie plus tard : beaucoup de gens reprennent des études à trente ans. J'espère que tu me raconteras comment ça se passe. Je suis sûre que tu vas faire le bon choix.\n\nÀ très bientôt,\nChloé"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Apprendre à trente-cinq ans",
+   "intro": "Lee el artículo sobre una mujer que volvió a estudiar y responde.",
+   "paragraphs": [
+    "Quand Nadia Belkacem a annoncé qu'elle reprenait des études, plusieurs personnes de son entourage ont été surprises. À trente-cinq ans, avec un poste stable dans une agence de voyages et deux enfants, pourquoi retourner sur les bancs de la fac ? « Mon frère m'a dit : je ne pense pas que ce soit raisonnable », raconte-t-elle en souriant. « Moi, je pensais que c'était le bon moment. »",
+    "Nadia voulait devenir orthophoniste, un métier qui demande un diplôme précis. La première année n'a pas été facile. Elle travaillait le matin, suivait les cours magistraux l'après-midi et révisait quand les enfants dormaient. « Dans l'amphi, j'avais l'impression que tout le monde comprenait plus vite que moi. » Elle avait surtout des lacunes en biologie, une matière qu'elle n'avait pas étudiée depuis le lycée. Après un premier contrôle raté, elle a pensé abandonner.",
+    "C'est un groupe de travail qui l'a aidée. Deux étudiants de vingt ans lui ont expliqué leur façon de prendre des notes ; elle, de son côté, leur a appris à organiser un planning. « Je ne crois pas qu'on apprenne seulement avec les professeurs. On apprend énormément avec les autres. » Peu à peu, ses résultats se sont améliorés.",
+    "Selon Marc Lenoir, qui accompagne des adultes en reprise d'études, ce parcours n'a rien d'exceptionnel. « Il est évident que les adultes ont moins de temps libre. En revanche, ils savent généralement pourquoi ils sont là, et cette motivation compte beaucoup. » Il ajoute qu'il n'est pas certain que l'on retienne moins bien à quarante ans qu'à vingt : « La mémoire change, mais l'expérience permet de relier les nouvelles connaissances à des situations réelles. »",
+    "Aujourd'hui, Nadia est en troisième année. Elle fait un stage dans un centre médical deux jours par semaine et elle a obtenu une petite bourse de sa région. Elle reconnaît que la famille a dû s'adapter : son mari s'occupe désormais des repas, et les vacances sont plus courtes. A-t-elle des regrets ? « Aucun. Je doute que j'aie un jour une vie calme, mais j'espère que mes enfants comprendront qu'on a le droit de changer de route. » Puis elle regarde sa montre : un cours commence dans dix minutes.",
+    "Son histoire montre qu'il n'existe pas un âge idéal pour apprendre. Bien sûr, reprendre des études coûte du temps et de l'énergie, et il n'est pas sûr que tout le monde puisse se le permettre. Certaines personnes préfèrent d'ailleurs des cours du soir ou une formation courte. L'essentiel, selon Nadia, est de ne pas rester seul et d'accepter de poser des questions, même quand elles paraissent trop simples."
+   ],
+   "glossary": [
+    {
+     "en": "l'entourage (m.)",
+     "es": "las personas cercanas"
+    },
+    {
+     "en": "les bancs de la fac",
+     "es": "las aulas de la universidad"
+    },
+    {
+     "en": "orthophoniste",
+     "es": "terapeuta de lenguaje"
+    },
+    {
+     "en": "abandonner",
+     "es": "darse por vencido"
+    },
+    {
+     "en": "relier",
+     "es": "relacionar, conectar"
+    },
+    {
+     "en": "désormais",
+     "es": "a partir de ahora, ahora"
+    },
+    {
+     "en": "la route",
+     "es": "el camino"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Nadia travaillait dans une agence de voyages quand elle a repris ses études.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Tenía un puesto estable en una agencia."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Pourquoi Nadia est-elle retournée à la fac ?",
+     "options": [
+      "Pour enseigner la biologie",
+      "Pour devenir orthophoniste",
+      "Parce que son frère le lui a conseillé"
+     ],
+     "answer": 1,
+     "explain": "Quería un oficio que exige diploma."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "En quelle matière avait-elle surtout des lacunes ?",
+     "options": [
+      "En histoire",
+      "En anglais",
+      "En biologie"
+     ],
+     "answer": 2,
+     "explain": "No la estudiaba desde la preparatoria."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Les étudiants plus jeunes l'ont aidée, mais elle ne leur a rien apporté.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Ella les enseñó a organizar un horario."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Selon Marc Lenoir, quel est l'avantage des adultes ?",
+     "options": [
+      "Ils ont plus de temps",
+      "Ils savent pourquoi ils étudient",
+      "Ils ont une meilleure mémoire"
+     ],
+     "answer": 1,
+     "explain": "La motivación cuenta mucho."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Elle a obtenu une petite ___ de sa région.",
+     "answers": [
+      "bourse"
+     ],
+     "explain": "La bourse: beca."
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "No creo que sea razonable.",
+     "answers": [
+      "Je ne pense pas que ce soit raisonnable.",
+      "Je ne crois pas que ce soit raisonnable."
+     ],
+     "explain": "Opinión negada + subjuntivo."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Faut-il interdire les téléphones en cours ?",
+   "intro": "Escucha a una profesora y un estudiante que no están del todo de acuerdo.",
+   "lines": [
+    {
+     "who": "Mme Roux",
+     "voice": "glassy",
+     "text": "Thomas, tu as vu la proposition ? On voudrait interdire les téléphones pendant les cours."
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "Oui, mais je ne pense pas que ce soit la meilleure solution."
+    },
+    {
+     "who": "Mme Roux",
+     "voice": "glassy",
+     "text": "Pourtant, il est évident que les élèves se concentrent mal avec un écran devant eux."
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "C'est vrai pour certains. Mais moi, je prends souvent des photos du tableau pour réviser."
+    },
+    {
+     "who": "Mme Roux",
+     "voice": "glassy",
+     "text": "Je doute que tout le monde photographie seulement le tableau."
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "Vous avez raison. Alors on pourrait les autoriser uniquement pour certaines activités."
+    },
+    {
+     "who": "Mme Roux",
+     "voice": "glassy",
+     "text": "Il est possible que ça marche, à condition que les règles soient très claires."
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "Et je crois que les élèves doivent participer à la discussion."
+    },
+    {
+     "who": "Mme Roux",
+     "voice": "glassy",
+     "text": "Là, je suis tout à fait d'accord. Ils les respecteront mieux s'ils les ont choisies."
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "Est-ce qu'on peut faire un essai pendant un mois ?"
+    },
+    {
+     "who": "Mme Roux",
+     "voice": "glassy",
+     "text": "Pourquoi pas ? J'espère que les résultats nous aideront à décider."
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "Parfait. Je vais préparer un questionnaire pour la classe."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Que propose-t-on au début ?",
+     "options": [
+      "D'acheter des tablettes",
+      "D'interdire les téléphones en cours",
+      "De supprimer les contrôles"
+     ],
+     "answer": 1,
+     "explain": "La propuesta es prohibir los teléfonos."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Pourquoi Thomas utilise-t-il son téléphone ?",
+     "options": [
+      "Pour photographier le tableau",
+      "Pour écouter de la musique",
+      "Pour appeler ses parents"
+     ],
+     "answer": 0,
+     "explain": "Para repasar después."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Mme Roux pense que tous les élèves photographient seulement le tableau.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Ella lo duda."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Sur quel point sont-ils tout à fait d'accord ?",
+     "options": [
+      "Les téléphones sont inutiles",
+      "Les élèves doivent participer à la discussion",
+      "Les règles sont déjà claires"
+     ],
+     "answer": 1,
+     "explain": "Ahí dice estar totalmente de acuerdo."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Ils vont faire un essai pendant un ___.",
+     "answers": [
+      "mois"
+     ],
+     "explain": "Un mes."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Que va préparer Thomas ?",
+     "options": [
+      "Un exposé",
+      "Un examen",
+      "Un questionnaire"
+     ],
+     "answer": 2,
+     "explain": "Un cuestionario para la clase."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Je ne pense pas que ce soit la meilleure solution.",
+     "answers": [
+      "Je ne pense pas que ce soit la meilleure solution."
+     ],
+     "explain": "Ce soit: subjuntivo."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Il est possible que ça marche.",
+     "answers": [
+      "Il est possible que ça marche."
+     ],
+     "explain": "Possible que + subjuntivo."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Les élèves doivent participer à la discussion.",
+     "answers": [
+      "Les élèves doivent participer à la discussion."
+     ],
+     "explain": "Participer à."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "J'espère que les résultats nous aideront.",
+     "answers": [
+      "J'espère que les résultats nous aideront."
+     ],
+     "explain": "Espérer + futuro."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Da tu opinión sobre las tareas en casa: una afirmativa, una negada y un matiz.",
+     "questions": [
+      "Penses-tu que les devoirs à la maison soient utiles ?",
+      "Pourquoi ?"
+     ],
+     "model": "À mon avis, les devoirs sont utiles quand ils sont courts. Je pense qu'ils aident à retenir les leçons. En revanche, je ne crois pas qu'il faille travailler trois heures chaque soir.",
+     "checklist": [
+      "Opinión afirmativa con indicativo",
+      "Opinión negada con subjuntivo",
+      "Un matiz"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Cuenta tu trayectoria de estudios y algo que aprendiste fuera de la escuela.",
+     "questions": [
+      "Quel est ton parcours ?",
+      "Qu'est-ce que tu as appris en dehors de l'école ?"
+     ],
+     "model": "J'ai fait mes études dans une grande ville. J'ai aimé les sciences, même si j'avais des lacunes en chimie. En dehors des cours, mon père m'a appris à réparer un vélo.",
+     "checklist": [
+      "Vocabulario de estudios",
+      "Tiempos del pasado",
+      "Apprendre à quelqu'un"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Habla del futuro de la universidad: algo que esperas, algo que dudas y algo posible.",
+     "questions": [
+      "Comment vois-tu l'université dans vingt ans ?"
+     ],
+     "model": "J'espère que l'université sera moins chère. Je doute que les amphis disparaissent complètement. Il est possible que beaucoup de cours soient en ligne.",
+     "checklist": [
+      "j'espère que + futuro",
+      "je doute que + subjuntivo",
+      "il est possible que + subjuntivo"
+     ]
+    }
+   ],
+   "repeat": [
+    "Je ne pense pas que ce soit vrai.",
+    "Il faut que tu ailles à la fac.",
+    "Je doute qu'ils aient le temps.",
+    "Il est possible que nous soyons en retard.",
+    "J'espère que vous pourrez venir.",
+    "À mon avis, ça dépend des élèves."
+   ]
+  }
+ }
+}

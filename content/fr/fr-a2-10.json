@@ -1,0 +1,1504 @@
+{
+ "id": "fr-a2-10",
+ "level": "A2",
+ "n": 10,
+ "title": "Culture et loisirs",
+ "goals": [
+  "Contar actividades con verbos pronominales en passé composé y hacer la concordancia.",
+  "Distinguir depuis, il y a y pendant.",
+  "Dar tu opinión con je pense que, je trouve que y à mon avis.",
+  "Hablar de cine, teatro, música y libros.",
+  "Preguntar y contar cómo estuvo una salida cultural."
+ ],
+ "learn": [
+  {
+   "id": "g-pronom-pc",
+   "kind": "grammar",
+   "title": "Verbos pronominales en passé composé",
+   "html": "<p>Los pronominales (<em>se lever, s'amuser, se coucher</em>) forman el passé composé con <strong>être</strong>. El pronombre va antes del auxiliar.</p><table><thead><tr><th>Sujeto</th><th>Afirmativo</th><th>Negativo</th></tr></thead><tbody><tr><td>je</td><td>je <strong>me suis</strong> amusé(e)</td><td>je ne me suis pas amusé(e)</td></tr><tr><td>tu</td><td>tu <strong>t'es</strong> amusé(e)</td><td>tu ne t'es pas amusé(e)</td></tr><tr><td>il / elle</td><td>il <strong>s'est</strong> amusé / elle <strong>s'est</strong> amusée</td><td>elle ne s'est pas amusée</td></tr><tr><td>nous</td><td>nous <strong>nous sommes</strong> amusé(e)s</td><td>nous ne nous sommes pas amusé(e)s</td></tr><tr><td>vous</td><td>vous <strong>vous êtes</strong> amusé(e)(s)</td><td>vous ne vous êtes pas amusé(e)(s)</td></tr><tr><td>ils / elles</td><td>ils <strong>se sont</strong> amusés / elles <strong>se sont</strong> amusées</td><td>ils ne se sont pas amusés</td></tr></tbody></table><p>En general el participio concuerda con el sujeto. Excepción útil: si después viene la cosa afectada, no concuerda: <em>Elle s'est lavé les mains.</em></p>",
+   "watch": [
+    {
+     "wrong": "Je m'ai amusé au concert.",
+     "right": "Je me suis amusé au concert.",
+     "why": "Los pronominales usan être, nunca avoir."
+    },
+    {
+     "wrong": "Elle s'est couché tard.",
+     "right": "Elle s'est couchée tard.",
+     "why": "Sujeto femenino: añade -e."
+    },
+    {
+     "wrong": "Nous avons nous promenés.",
+     "right": "Nous nous sommes promenés.",
+     "why": "El pronombre va antes del auxiliar être."
+    },
+    {
+     "wrong": "Je ne suis pas me levé tôt.",
+     "right": "Je ne me suis pas levé tôt.",
+     "why": "La negación rodea pronombre + auxiliar."
+    }
+   ]
+  },
+  {
+   "id": "g-temps",
+   "kind": "grammar",
+   "title": "depuis, il y a, pendant",
+   "html": "<p>Tres palabras para hablar del tiempo.</p><table><thead><tr><th>Expresión</th><th>Sentido</th><th>Tiempo verbal</th><th>Ejemplo</th></tr></thead><tbody><tr><td><strong>depuis</strong></td><td>desde / desde hace (sigue hoy)</td><td>presente</td><td>J'apprends la guitare <strong>depuis</strong> deux ans.</td></tr><tr><td><strong>il y a</strong></td><td>hace (momento terminado)</td><td>passé composé</td><td>J'ai vu ce film <strong>il y a</strong> une semaine.</td></tr><tr><td><strong>pendant</strong></td><td>durante (duración)</td><td>cualquiera</td><td>J'ai lu <strong>pendant</strong> trois heures.</td></tr></tbody></table><p>Preguntas: <em>Depuis quand ? Depuis combien de temps ? Il y a combien de temps ? Pendant combien de temps ?</em></p>",
+   "watch": [
+    {
+     "wrong": "J'ai habité ici depuis cinq ans.",
+     "right": "J'habite ici depuis cinq ans.",
+     "why": "Si sigues viviendo aquí, depuis va con presente."
+    },
+    {
+     "wrong": "Je suis allé au musée il fait deux jours.",
+     "right": "Je suis allé au musée il y a deux jours.",
+     "why": "'Hace dos días' = il y a deux jours."
+    },
+    {
+     "wrong": "Je chante dans une chorale pendant 2020.",
+     "right": "Je chante dans une chorale depuis 2020.",
+     "why": "Desde un punto de partida: depuis."
+    }
+   ]
+  },
+  {
+   "id": "g-opinion",
+   "kind": "grammar",
+   "title": "Dar tu opinión",
+   "html": "<p>Para opinar de forma sencilla usa estas estructuras con el <strong>indicativo</strong>:</p><table><thead><tr><th>Estructura</th><th>Ejemplo</th></tr></thead><tbody><tr><td><strong>Je pense que</strong> + frase</td><td>Je pense que ce film est long.</td></tr><tr><td><strong>Je trouve que</strong> + frase</td><td>Je trouve que l'actrice joue très bien.</td></tr><tr><td><strong>Je trouve</strong> + nombre + adjetivo</td><td>Je trouve ce roman passionnant.</td></tr><tr><td><strong>À mon avis,</strong> + frase</td><td>À mon avis, la musique est trop forte.</td></tr></tbody></table><p><em>Qu'est-ce que tu en penses ? Tu as aimé ?</em> — <em>Je suis d'accord. / Je ne suis pas d'accord.</em></p>",
+   "watch": [
+    {
+     "wrong": "Je pense de que c'est bon.",
+     "right": "Je pense que c'est bon.",
+     "why": "Sin de antes de que."
+    },
+    {
+     "wrong": "Dans mon avis, c'est nul.",
+     "right": "À mon avis, c'est nul.",
+     "why": "La expresión es à mon avis."
+    },
+    {
+     "wrong": "J'accorde avec toi.",
+     "right": "Je suis d'accord avec toi.",
+     "why": "'Estoy de acuerdo' = je suis d'accord."
+    }
+   ]
+  },
+  {
+   "id": "v-cinema",
+   "kind": "vocab",
+   "title": "Cine y teatro",
+   "words": [
+    {
+     "id": "w-film",
+     "en": "le film",
+     "es": "la película",
+     "example": "Ce film dure deux heures."
+    },
+    {
+     "id": "w-seance",
+     "en": "la séance",
+     "es": "la función",
+     "example": "La séance commence à vingt heures."
+    },
+    {
+     "id": "w-place",
+     "en": "la place",
+     "es": "el boleto, el asiento",
+     "example": "J'ai réservé deux places."
+    },
+    {
+     "id": "w-ecran",
+     "en": "l'écran (m.)",
+     "es": "la pantalla",
+     "example": "L'écran est très grand."
+    },
+    {
+     "id": "w-acteur",
+     "en": "l'acteur (m.)",
+     "es": "el actor",
+     "example": "C'est mon acteur préféré."
+    },
+    {
+     "id": "w-actrice",
+     "en": "l'actrice (f.)",
+     "es": "la actriz",
+     "example": "L'actrice est formidable."
+    },
+    {
+     "id": "w-realisateur",
+     "en": "le réalisateur",
+     "es": "el director de cine",
+     "example": "Le réalisateur est belge."
+    },
+    {
+     "id": "w-scenario",
+     "en": "le scénario",
+     "es": "el guion, la trama",
+     "example": "Le scénario est original."
+    },
+    {
+     "id": "w-soustitres",
+     "en": "les sous-titres (m.)",
+     "es": "los subtítulos",
+     "example": "Je regarde le film avec les sous-titres."
+    },
+    {
+     "id": "w-comedie",
+     "en": "la comédie",
+     "es": "la comedia",
+     "example": "J'ai envie de voir une comédie."
+    },
+    {
+     "id": "w-dessin",
+     "en": "le dessin animé",
+     "es": "la caricatura, película animada",
+     "example": "Les enfants adorent ce dessin animé."
+    },
+    {
+     "id": "w-piece",
+     "en": "la pièce de théâtre",
+     "es": "la obra de teatro",
+     "example": "Nous avons vu une pièce de théâtre."
+    },
+    {
+     "id": "w-entracte",
+     "en": "l'entracte (m.)",
+     "es": "el intermedio",
+     "example": "On boit un café à l'entracte."
+    }
+   ]
+  },
+  {
+   "id": "v-musique",
+   "kind": "vocab",
+   "title": "Música y libros",
+   "words": [
+    {
+     "id": "w-chanson",
+     "en": "la chanson",
+     "es": "la canción",
+     "example": "Cette chanson est magnifique."
+    },
+    {
+     "id": "w-chanteur",
+     "en": "le chanteur",
+     "es": "el cantante",
+     "example": "Le chanteur salue le public."
+    },
+    {
+     "id": "w-groupe",
+     "en": "le groupe",
+     "es": "la banda, el grupo",
+     "example": "Ce groupe joue depuis dix ans."
+    },
+    {
+     "id": "w-concert",
+     "en": "le concert",
+     "es": "el concierto",
+     "example": "Le concert a duré trois heures."
+    },
+    {
+     "id": "w-paroles",
+     "en": "les paroles (f.)",
+     "es": "la letra de una canción",
+     "example": "Je ne comprends pas les paroles."
+    },
+    {
+     "id": "w-roman",
+     "en": "le roman",
+     "es": "la novela",
+     "example": "Je lis un roman policier."
+    },
+    {
+     "id": "w-livre",
+     "en": "le livre",
+     "es": "el libro",
+     "example": "Ce livre est passionnant."
+    },
+    {
+     "id": "w-auteur",
+     "en": "l'auteur (m.)",
+     "es": "el autor",
+     "example": "L'auteur est très connu."
+    },
+    {
+     "id": "w-personnage",
+     "en": "le personnage",
+     "es": "el personaje",
+     "example": "Le personnage principal est drôle."
+    },
+    {
+     "id": "w-histoire",
+     "en": "l'histoire (f.)",
+     "es": "la historia",
+     "example": "L'histoire se passe à Marseille."
+    },
+    {
+     "id": "w-bibliotheque",
+     "en": "la bibliothèque",
+     "es": "la biblioteca",
+     "example": "J'emprunte des livres à la bibliothèque."
+    },
+    {
+     "id": "w-librairie",
+     "en": "la librairie",
+     "es": "la librería",
+     "example": "J'ai acheté ce roman dans une librairie."
+    },
+    {
+     "id": "w-bd",
+     "en": "la bande dessinée",
+     "es": "la historieta, el cómic",
+     "example": "Il collectionne les bandes dessinées."
+    }
+   ]
+  },
+  {
+   "id": "v-avis",
+   "kind": "vocab",
+   "title": "Para valorar y salir",
+   "words": [
+    {
+     "id": "w-passionnant",
+     "en": "passionnant, passionnante",
+     "es": "apasionante",
+     "example": "Un documentaire passionnant."
+    },
+    {
+     "id": "w-ennuyeux",
+     "en": "ennuyeux, ennuyeuse",
+     "es": "aburrido, aburrida",
+     "example": "Le début est ennuyeux."
+    },
+    {
+     "id": "w-emouvant",
+     "en": "émouvant, émouvante",
+     "es": "conmovedor",
+     "example": "La fin est très émouvante."
+    },
+    {
+     "id": "w-drole",
+     "en": "drôle",
+     "es": "divertido, gracioso",
+     "example": "Ce spectacle est drôle."
+    },
+    {
+     "id": "w-nul",
+     "en": "nul, nulle",
+     "es": "pésimo",
+     "example": "À mon avis, ce film est nul."
+    },
+    {
+     "id": "w-reussi",
+     "en": "réussi, réussie",
+     "es": "logrado, bien hecho",
+     "example": "La fête est très réussie."
+    },
+    {
+     "id": "w-expo",
+     "en": "l'exposition (f.)",
+     "es": "la exposición",
+     "example": "L'exposition ferme dimanche."
+    },
+    {
+     "id": "w-musee",
+     "en": "le musée",
+     "es": "el museo",
+     "example": "Le musée est gratuit le dimanche."
+    },
+    {
+     "id": "w-spectacle",
+     "en": "le spectacle",
+     "es": "el espectáculo",
+     "example": "Le spectacle finit tard."
+    },
+    {
+     "id": "w-loisirs",
+     "en": "les loisirs (m.)",
+     "es": "el tiempo libre, los pasatiempos",
+     "example": "Quels sont tes loisirs?"
+    },
+    {
+     "id": "w-samuser",
+     "en": "s'amuser",
+     "es": "divertirse",
+     "example": "On s'est bien amusés."
+    },
+    {
+     "id": "w-sennuyer",
+     "en": "s'ennuyer",
+     "es": "aburrirse",
+     "example": "Je me suis ennuyé au théâtre."
+    }
+   ]
+  },
+  {
+   "id": "e-sorties",
+   "kind": "expressions",
+   "title": "Hablar de una salida cultural",
+   "html": "<ul><li><strong>Qu'est-ce que tu as fait ce week-end ?</strong> — ¿Qué hiciste el fin de semana?</li><li><strong>Ça t'a plu ?</strong> — ¿Te gustó?</li><li><strong>Ça m'a beaucoup plu.</strong> — Me gustó mucho.</li><li><strong>C'était super / génial / nul.</strong> — Estuvo genial / pésimo.</li><li><strong>De quoi ça parle ?</strong> — ¿De qué trata?</li><li><strong>Ça parle de...</strong> — Trata de...</li><li><strong>Je te le conseille.</strong> — Te lo recomiendo.</li></ul>"
+  },
+  {
+   "id": "s-homophones",
+   "kind": "strategy",
+   "title": "Ortografía: c'est / s'est, a / à",
+   "html": "<p>Suenan igual, se escriben distinto.</p><table><thead><tr><th>Forma</th><th>Uso</th><th>Ejemplo</th></tr></thead><tbody><tr><td><strong>s'est</strong></td><td>pronominal en passé composé</td><td>Il <strong>s'est</strong> endormi.</td></tr><tr><td><strong>c'est</strong></td><td>esto es</td><td><strong>C'est</strong> un bon film.</td></tr><tr><td><strong>a</strong></td><td>verbo avoir</td><td>Il <strong>a</strong> aimé.</td></tr><tr><td><strong>à</strong></td><td>preposición</td><td>Il va <strong>à</strong> un concert.</td></tr></tbody></table><ul><li>Las terminaciones <em>-é, -ée, -és, -ées</em> suenan igual: la concordancia solo se ve al escribir.</li><li><em>il y a</em> suena casi como /ilja/ al hablar rápido.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Elle c'est amusée.",
+     "right": "Elle s'est amusée.",
+     "why": "Con pronominales se escribe s'est."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Pronominales en passé composé",
+   "instructions": "Completa en passé composé o corrige la oración.",
+   "topic": "g-pronom-pc",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Hier soir, je ___ couché à minuit. (se coucher: pronombre + auxiliar)",
+     "answers": [
+      "me suis"
+     ],
+     "explain": "Je me suis + participio."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Léa s'est ___ (amuser) à la fête.",
+     "answers": [
+      "amusée"
+     ],
+     "explain": "Léa es femenino: -ée."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Les garçons se sont ___ (ennuyer) au musée.",
+     "answers": [
+      "ennuyés"
+     ],
+     "explain": "Masculino plural: -és."
+    },
+    {
+     "id": "A4",
+     "type": "choice",
+     "prompt": "Nous ___ promenés après le film.",
+     "options": [
+      "avons",
+      "nous sommes",
+      "sommes nous"
+     ],
+     "answer": 1,
+     "explain": "Nous nous sommes + participio."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Tu ___ levé à quelle heure ? (se lever: pronombre + auxiliar)",
+     "answers": [
+      "t'es"
+     ],
+     "explain": "Te + es = t'es."
+    },
+    {
+     "id": "A6",
+     "type": "fix",
+     "prompt": "Ils ont se rencontrés au cinéma.",
+     "answers": [
+      "Ils se sont rencontrés au cinéma."
+     ],
+     "explain": "Pronominal: être, y el pronombre antes."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Elle ne s'est pas endormi pendant le spectacle.",
+     "answers": [
+      "Elle ne s'est pas endormie pendant le spectacle."
+     ],
+     "explain": "Sujeto femenino: endormie."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "depuis, il y a, pendant",
+   "instructions": "Completa con depuis, il y a o pendant, o corrige.",
+   "topic": "g-temps",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Je joue du piano ___ cinq ans et je continue.",
+     "answers": [
+      "depuis"
+     ],
+     "explain": "La acción sigue: depuis."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Nous avons visité ce musée ___ deux mois. (hace dos meses)",
+     "answers": [
+      "il y a"
+     ],
+     "explain": "Hace dos meses (terminado): il y a."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Hier, j'ai lu ___ trois heures.",
+     "answers": [
+      "pendant"
+     ],
+     "explain": "Duración: pendant."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "Elle habite à Nice ___ 2019.",
+     "options": [
+      "depuis",
+      "pendant",
+      "il y a"
+     ],
+     "answer": 0,
+     "explain": "Punto de partida: depuis."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Le chanteur a commencé sa carrière ___ dix ans.",
+     "options": [
+      "depuis",
+      "il y a",
+      "pendant"
+     ],
+     "answer": 1,
+     "explain": "Momento en el pasado: il y a."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Il fait du théâtre pendant septembre et il continue.",
+     "answers": [
+      "Il fait du théâtre depuis septembre et il continue."
+     ],
+     "explain": "Sigue haciéndolo: depuis."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "J'ai acheté ce roman il fait une semaine.",
+     "answers": [
+      "J'ai acheté ce roman il y a une semaine."
+     ],
+     "explain": "Hace = il y a."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Dar tu opinión",
+   "instructions": "Completa o corrige.",
+   "topic": "g-opinion",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "___ mon avis, ce roman est trop long.",
+     "answers": [
+      "À"
+     ],
+     "explain": "À mon avis."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Je pense ___ ce groupe est très bon.",
+     "answers": [
+      "que"
+     ],
+     "explain": "Penser que + frase."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Je ___ (trouver, presente) que la fin est triste.",
+     "answers": [
+      "trouve"
+     ],
+     "explain": "Je trouve que."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "___, le scénario n'est pas original.",
+     "options": [
+      "À mon avis",
+      "Dans mon avis",
+      "De mon avis"
+     ],
+     "answer": 0,
+     "explain": "La expresión fija es à mon avis."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "Tu aimes ce film ? — Oui, je le trouve ___.",
+     "options": [
+      "passionnant",
+      "passionnante",
+      "passionnants"
+     ],
+     "answer": 0,
+     "explain": "Concuerda con le film."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Je pense de que l'actrice joue bien.",
+     "answers": [
+      "Je pense que l'actrice joue bien."
+     ],
+     "explain": "Sin de."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Je trouve cette chanson ennuyeux.",
+     "answers": [
+      "Je trouve cette chanson ennuyeuse."
+     ],
+     "explain": "La chanson es femenino."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Cine y teatro",
+   "instructions": "Elige la opción correcta o completa.",
+   "topic": "v-cinema",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Avant d'aller au cinéma, je regarde l'heure de la ___.",
+     "options": [
+      "séance",
+      "librairie",
+      "chanson"
+     ],
+     "answer": 0,
+     "explain": "La función: la séance."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "La personne qui dirige un film est le ___.",
+     "options": [
+      "réalisateur",
+      "personnage",
+      "chanteur"
+     ],
+     "answer": 0,
+     "explain": "Director: réalisateur."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "Au théâtre, la pause s'appelle ___.",
+     "options": [
+      "l'entracte",
+      "l'écran",
+      "le scénario"
+     ],
+     "answer": 0,
+     "explain": "Intermedio: l'entracte."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "Pour comprendre un film étranger, je lis les ___.",
+     "options": [
+      "sous-titres",
+      "paroles",
+      "places"
+     ],
+     "answer": 0,
+     "explain": "Subtítulos."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "J'ai réservé deux ___ pour la séance de vingt heures.",
+     "answers": [
+      "places"
+     ],
+     "explain": "Places: boletos o asientos."
+    },
+    {
+     "id": "D6",
+     "type": "translate",
+     "prompt": "la obra de teatro",
+     "answers": [
+      "la pièce de théâtre"
+     ],
+     "explain": "La pièce es femenino."
+    },
+    {
+     "id": "D7",
+     "type": "translate",
+     "prompt": "una comedia",
+     "answers": [
+      "une comédie"
+     ],
+     "explain": "La comédie es femenino."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Música y libros",
+   "instructions": "Elige la opción correcta o completa.",
+   "topic": "v-musique",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Les mots d'une chanson sont les ___.",
+     "options": [
+      "paroles",
+      "places",
+      "séances"
+     ],
+     "answer": 0,
+     "explain": "La letra: les paroles."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "J'achète un livre à la ___.",
+     "options": [
+      "librairie",
+      "bibliothèque",
+      "séance"
+     ],
+     "answer": 0,
+     "explain": "Librairie vende; bibliothèque presta."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "J'emprunte un roman à la ___.",
+     "options": [
+      "librairie",
+      "bibliothèque",
+      "pièce"
+     ],
+     "answer": 1,
+     "explain": "Prestar: la biblioteca."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Le héros d'un roman est le ___ principal.",
+     "options": [
+      "personnage",
+      "réalisateur",
+      "concert"
+     ],
+     "answer": 0,
+     "explain": "Personaje: personnage."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "La personne qui écrit un livre est l'___.",
+     "answers": [
+      "auteur"
+     ],
+     "explain": "L'auteur."
+    },
+    {
+     "id": "E6",
+     "type": "translate",
+     "prompt": "la canción",
+     "answers": [
+      "la chanson"
+     ],
+     "explain": "La chanson es femenino."
+    },
+    {
+     "id": "E7",
+     "type": "translate",
+     "prompt": "la historieta",
+     "answers": [
+      "la bande dessinée"
+     ],
+     "explain": "Se abrevia BD."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Valorar y salir",
+   "instructions": "Elige la opción correcta o completa.",
+   "topic": "v-avis",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "J'ai dormi pendant tout le film : il était ___.",
+     "options": [
+      "passionnant",
+      "ennuyeux",
+      "émouvant"
+     ],
+     "answer": 1,
+     "explain": "Si dormiste, era aburrido."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "Tout le monde a ri : le spectacle était très ___.",
+     "options": [
+      "drôle",
+      "nul",
+      "ennuyeux"
+     ],
+     "answer": 0,
+     "explain": "Reír: drôle."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "J'ai pleuré à la fin : c'était ___.",
+     "options": [
+      "émouvant",
+      "nul",
+      "gratuit"
+     ],
+     "answer": 0,
+     "explain": "Conmovedor: émouvant."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "On s'est bien ___ (amuser) à la fête.",
+     "answers": [
+      "amusés",
+      "amusé",
+      "amusée",
+      "amusées"
+     ],
+     "explain": "On = nosotros: normalmente amusés."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Nous allons voir une ___ de photos au musée.",
+     "answers": [
+      "exposition"
+     ],
+     "explain": "L'exposition."
+    },
+    {
+     "id": "F6",
+     "type": "translate",
+     "prompt": "Me aburrí.",
+     "answers": [
+      "Je me suis ennuyé.",
+      "Je me suis ennuyée."
+     ],
+     "explain": "S'ennuyer con être."
+    },
+    {
+     "id": "F7",
+     "type": "translate",
+     "prompt": "¿Te gustó?",
+     "answers": [
+      "Ça t'a plu?",
+      "Tu as aimé?",
+      "Est-ce que ça t'a plu?",
+      "Est-ce que tu as aimé?"
+     ],
+     "explain": "Ça t'a plu ? / Tu as aimé ?"
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma oraciones correctas.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "suis",
+      "me",
+      "Je",
+      "bien",
+      "amusé"
+     ],
+     "answers": [
+      "Je me suis bien amusé."
+     ],
+     "explain": "Pronombre + être + adverbio + participio."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "depuis",
+      "Elle",
+      "chante",
+      "ans",
+      "trois"
+     ],
+     "answers": [
+      "Elle chante depuis trois ans."
+     ],
+     "explain": "Presente + depuis."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "pense",
+      "Je",
+      "ce",
+      "que",
+      "est",
+      "film",
+      "drôle"
+     ],
+     "answers": [
+      "Je pense que ce film est drôle."
+     ],
+     "explain": "Je pense que + frase."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "il",
+      "y",
+      "a",
+      "vu",
+      "J'ai",
+      "concert",
+      "un",
+      "une",
+      "semaine"
+     ],
+     "answers": [
+      "J'ai vu un concert il y a une semaine.",
+      "Il y a une semaine, j'ai vu un concert."
+     ],
+     "explain": "Il y a + tiempo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ne",
+      "se",
+      "Ils",
+      "sont",
+      "couchés",
+      "pas",
+      "tôt"
+     ],
+     "answers": [
+      "Ils ne se sont pas couchés tôt."
+     ],
+     "explain": "ne + pronombre + être + pas."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "avis",
+      "mon",
+      "À",
+      "roman",
+      "ce",
+      "est",
+      "passionnant"
+     ],
+     "answers": [
+      "À mon avis, ce roman est passionnant."
+     ],
+     "explain": "À mon avis al inicio."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Escribe en francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Nos divertimos mucho.",
+     "answers": [
+      "Nous nous sommes beaucoup amusés.",
+      "On s'est beaucoup amusés.",
+      "Nous nous sommes beaucoup amusées.",
+      "On s'est beaucoup amusées.",
+      "On s'est beaucoup amusé.",
+      "Nous nous sommes bien amusés.",
+      "On s'est bien amusés.",
+      "Nous nous sommes bien amusées.",
+      "On s'est bien amusées.",
+      "On s'est bien amusé."
+     ],
+     "explain": "Pronominal con être."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Estudio francés desde hace un año.",
+     "answers": [
+      "J'étudie le français depuis un an.",
+      "J'apprends le français depuis un an.",
+      "Depuis un an, j'étudie le français.",
+      "Depuis un an, j'apprends le français."
+     ],
+     "explain": "Presente + depuis."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Vi esta película hace dos días.",
+     "answers": [
+      "J'ai vu ce film il y a deux jours.",
+      "Il y a deux jours, j'ai vu ce film."
+     ],
+     "explain": "Il y a + tiempo."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Creo que es una buena novela.",
+     "answers": [
+      "Je pense que c'est un bon roman.",
+      "Je crois que c'est un bon roman.",
+      "Je trouve que c'est un bon roman."
+     ],
+     "explain": "Le roman es masculino."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Ella se acostó tarde.",
+     "answers": [
+      "Elle s'est couchée tard."
+     ],
+     "explain": "Concordancia femenina."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "En mi opinión, la música es demasiado fuerte.",
+     "answers": [
+      "À mon avis, la musique est trop forte."
+     ],
+     "explain": "Fort concuerda con la musique."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Practica la unidad y temas anteriores del nivel.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Ils se ___ rencontrés à un concert.",
+     "answers": [
+      "sont"
+     ],
+     "explain": "Ils se sont."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Elle attend le bus ___ vingt minutes et il n'est pas là.",
+     "answers": [
+      "depuis"
+     ],
+     "explain": "La espera sigue: depuis."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "C'est le livre ___ je préfère.",
+     "answers": [
+      "que"
+     ],
+     "explain": "Complemento: que (relativo)."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "C'est une salle ___ on passe de vieux films.",
+     "answers": [
+      "où"
+     ],
+     "explain": "Lugar: où."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "Tout les chansons sont belles.",
+     "answers": [
+      "Toutes les chansons sont belles."
+     ],
+     "explain": "Femenino plural: toutes."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "Quand j'étais petit, je ___ des bandes dessinées tous les soirs.",
+     "options": [
+      "lisais",
+      "ai lu",
+      "lirai"
+     ],
+     "answer": 0,
+     "explain": "Hábito pasado: imparfait."
+    },
+    {
+     "id": "M7",
+     "type": "translate",
+     "prompt": "El sábado que viene iré al museo. (futur simple)",
+     "answers": [
+      "Samedi prochain, j'irai au musée.",
+      "J'irai au musée samedi prochain."
+     ],
+     "explain": "Futur simple de aller: j'irai."
+    },
+    {
+     "id": "M8",
+     "type": "fix",
+     "prompt": "Nous avons allés au théâtre.",
+     "answers": [
+      "Nous sommes allés au théâtre."
+     ],
+     "explain": "Aller usa être."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "F1",
+   "prompt": "Cuenta tu última salida cultural: cine, concierto, museo o teatro (60–100 palabras).",
+   "targets": [
+    "passé composé pronominal",
+    "il y a",
+    "opinión"
+   ],
+   "checklist": [
+    "Di cuándo fue con il y a",
+    "Usa al menos un verbo pronominal en passé composé",
+    "Da tu opinión con je trouve que, je pense que o à mon avis",
+    "Describe con al menos dos adjetivos",
+    "Revisa la concordancia del participio"
+   ],
+   "model": "Il y a deux semaines, je suis allé au cinéma avec mon amie Inès. Nous nous sommes retrouvés devant la salle à dix-neuf heures. Le film était une comédie française. Je trouve que les acteurs jouent très bien et que l'histoire est drôle. À mon avis, la fin est un peu longue, mais je ne me suis pas ennuyé. Après la séance, nous nous sommes promenés et nous avons parlé du film. C'était une soirée très réussie."
+  },
+  {
+   "id": "F2",
+   "prompt": "Presenta un libro, un grupo o una serie que te gusta (60–100 palabras).",
+   "targets": [
+    "depuis",
+    "pendant",
+    "qui / que"
+   ],
+   "checklist": [
+    "Usa depuis con presente",
+    "Usa pendant",
+    "Da tu opinión",
+    "Usa qui o que",
+    "Recomienda la obra"
+   ],
+   "model": "J'écoute un groupe de Montréal depuis trois ans. Ce sont quatre musiciens qui chantent en français. Leurs chansons parlent de la ville, de l'amitié et des voyages. Je trouve que les paroles sont très belles. L'été dernier, j'ai vu leur concert : j'ai chanté et dansé pendant deux heures ! La chanson que je préfère est calme et émouvante. Je te conseille d'écouter ce groupe, surtout le soir."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Le club du jeudi",
+   "intro": "Lee sobre un club de lectura y cine y contesta.",
+   "paragraphs": [
+    "Depuis deux ans, Nadia organise un petit club de culture dans la bibliothèque de son quartier. Les membres se retrouvent le premier jeudi du mois, à dix-huit heures trente. Au début, ils étaient cinq. Aujourd'hui, ils sont presque vingt.",
+    "Un mois, tout le monde lit le même roman. Le mois suivant, le groupe regarde un film et discute pendant une heure. Chacun donne son avis, mais il y a une règle : on écoute les autres sans les interrompre. Après la discussion, ceux qui veulent restent pour boire un thé et manger des gâteaux. La bibliothécaire prête aussi les livres gratuitement.",
+    "Jeudi dernier, les membres ont parlé d'un film qui raconte l'histoire d'une vieille chanteuse. Paul s'est ennuyé. À son avis, le scénario est trop lent. Fatou n'est pas d'accord : elle trouve que les images sont magnifiques et que la musique est très émouvante. Elle s'est même mise à chanter !",
+    "Monsieur Roux, qui a soixante-douze ans, ne manque jamais une réunion. « Je me suis inscrit il y a un an, après mon dernier jour de travail, explique-t-il. Avant, je lisais seul. Ici, je me suis fait des amis. » La prochaine fois, le groupe ira voir une exposition de bandes dessinées."
+   ],
+   "glossary": [
+    {
+     "en": "se retrouver",
+     "es": "reunirse"
+    },
+    {
+     "en": "suivant",
+     "es": "siguiente"
+    },
+    {
+     "en": "interrompre",
+     "es": "interrumpir"
+    },
+    {
+     "en": "lent",
+     "es": "lento"
+    },
+    {
+     "en": "se mettre à",
+     "es": "ponerse a"
+    },
+    {
+     "en": "manquer",
+     "es": "faltar a, perderse"
+    },
+    {
+     "en": "s'inscrire",
+     "es": "inscribirse"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Depuis quand existe le club ?",
+     "options": [
+      "Depuis un an",
+      "Depuis deux ans",
+      "Depuis un mois"
+     ],
+     "answer": 1,
+     "explain": "Depuis deux ans."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Les membres se retrouvent tous les jeudis.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Solo el primer jueves del mes."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Qu'est-ce que Paul pense du film ?",
+     "options": [
+      "Il est trop lent.",
+      "La musique est magnifique.",
+      "Il est très drôle."
+     ],
+     "answer": 0,
+     "explain": "El guion le parece lento."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Fatou a aimé la musique du film.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Le parece conmovedora."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "Monsieur Roux s'est inscrit il y a un ___.",
+     "answers": [
+      "an"
+     ],
+     "explain": "Hace un año."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "La prochaine fois, le groupe ira à une exposition.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Irán a ver una exposición de cómics."
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "Aquí hice amigos.",
+     "answers": [
+      "Ici, je me suis fait des amis.",
+      "Je me suis fait des amis ici."
+     ],
+     "explain": "Se faire des amis; fait no concuerda aquí."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Tu as fait quoi ce week-end ?",
+   "intro": "Thomas y Léa hablan de su fin de semana. Escucha y contesta.",
+   "lines": [
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Salut Thomas ! Tu t'es bien amusé ce week-end ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Oui, beaucoup. Samedi, je suis allé à un concert."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Ah bon ? Quel groupe ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Un groupe de Lyon que j'écoute depuis des années."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Et ça t'a plu ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "C'était génial. Ils ont joué pendant deux heures. Je me suis couché à trois heures du matin !"
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Moi, je me suis reposée. J'ai commencé un roman il y a trois jours."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Il parle de quoi ?"
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "D'une jeune femme qui ouvre une librairie au bord de la mer."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Et tu le trouves comment ?"
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "À mon avis, le début est un peu lent, mais le personnage principal est très drôle."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Tu me le prêtes après ?"
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Bien sûr, avec plaisir."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Où est allé Thomas samedi ?",
+     "options": [
+      "Au théâtre",
+      "À un concert",
+      "Au musée"
+     ],
+     "answer": 1,
+     "explain": "A un concierto."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Depuis quand écoute-t-il ce groupe ?",
+     "options": [
+      "Depuis des années",
+      "Depuis trois jours",
+      "Depuis deux heures"
+     ],
+     "answer": 0,
+     "explain": "Desde hace años."
+    },
+    {
+     "id": "L3",
+     "type": "gap",
+     "prompt": "Le concert a duré ___ heures.",
+     "answers": [
+      "deux",
+      "2"
+     ],
+     "explain": "Tocaron dos horas."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Quand Léa a-t-elle commencé son roman ?",
+     "options": [
+      "Il y a trois jours",
+      "Il y a une semaine",
+      "Samedi soir"
+     ],
+     "answer": 0,
+     "explain": "Hace tres días."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Léa trouve le personnage principal drôle.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Lo encuentra muy gracioso."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Léa ne veut pas prêter le livre.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Se lo presta con gusto."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Tu t'es bien amusé ce week-end?",
+     "answers": [
+      "Tu t'es bien amusé ce week-end?"
+     ],
+     "explain": "T'es: te + es."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Je me suis couché à trois heures du matin.",
+     "answers": [
+      "Je me suis couché à trois heures du matin."
+     ],
+     "explain": "Pronominal con être."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "J'ai commencé un roman il y a trois jours.",
+     "answers": [
+      "J'ai commencé un roman il y a trois jours."
+     ],
+     "explain": "Il y a = hace."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "À mon avis, le début est un peu lent.",
+     "answers": [
+      "À mon avis, le début est un peu lent."
+     ],
+     "explain": "À mon avis."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta qué hiciste el fin de semana pasado.",
+     "questions": [
+      "Qu'est-ce que tu as fait ce week-end ?",
+      "Tu t'es bien amusé ?"
+     ],
+     "model": "Samedi, je me suis levé tard. Après, je suis allé au cinéma avec des amis. Nous nous sommes bien amusés.",
+     "checklist": [
+      "Usa dos verbos pronominales en passé composé",
+      "Usa être con ellos",
+      "Di con quién fuiste"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Habla de un pasatiempo y desde cuándo lo practicas.",
+     "questions": [
+      "Quels sont tes loisirs ?",
+      "Depuis combien de temps ?"
+     ],
+     "model": "J'adore la musique. Je joue de la guitare depuis quatre ans. J'ai commencé il y a longtemps, pendant mes études.",
+     "checklist": [
+      "Usa depuis con presente",
+      "Usa il y a o pendant"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Da tu opinión sobre la última película o libro que viste o leíste.",
+     "questions": [
+      "De quoi ça parle ?",
+      "Qu'est-ce que tu en penses ?"
+     ],
+     "model": "C'est un film qui parle d'une famille en vacances. Je trouve qu'il est drôle et émouvant. À mon avis, les acteurs sont excellents.",
+     "checklist": [
+      "Explica de qué trata",
+      "Usa je trouve que o je pense que",
+      "Usa à mon avis"
+     ]
+    }
+   ],
+   "repeat": [
+    "Je me suis bien amusé.",
+    "Elle s'est couchée très tard.",
+    "J'habite ici depuis deux ans.",
+    "J'ai vu ce film il y a une semaine.",
+    "À mon avis, c'est un bon roman.",
+    "Ça m'a beaucoup plu."
+   ]
+  }
+ }
+}

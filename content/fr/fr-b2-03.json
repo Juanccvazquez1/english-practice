@@ -1,0 +1,1391 @@
+{
+ "id": "fr-b2-03",
+ "level": "B2",
+ "n": 3,
+ "title": "Regrets et reproches",
+ "goals": [
+  "Formar el condicional pasado con avoir y être.",
+  "Imaginar un pasado distinto con si + plus-que-parfait.",
+  "Expresar arrepentimiento y reproche con j'aurais dû y tu aurais pu.",
+  "Hablar de compras, garantías, reclamos y dinero.",
+  "Disculparte, consolar y proponer soluciones."
+ ],
+ "learn": [
+  {
+   "id": "g-condpasse",
+   "kind": "grammar",
+   "title": "El condicional pasado",
+   "html": "<p><strong>avoir / être</strong> en condicional presente + <strong>participio</strong>. Equivale a «habría hecho, habría ido». Con <em>être</em> van los mismos verbos que en passé composé, con concordancia.</p><table><thead><tr><th>Sujeto</th><th>avoir: faire</th><th>être: partir</th></tr></thead><tbody><tr><td>je</td><td>j'aurais fait</td><td>je serais parti(e)</td></tr><tr><td>tu</td><td>tu aurais fait</td><td>tu serais parti(e)</td></tr><tr><td>il / elle / on</td><td>il aurait fait</td><td>elle serait partie</td></tr><tr><td>nous</td><td>nous aurions fait</td><td>nous serions parti(e)s</td></tr><tr><td>vous</td><td>vous auriez fait</td><td>vous seriez parti(e)(s)</td></tr><tr><td>ils / elles</td><td>ils auraient fait</td><td>elles seraient parties</td></tr></tbody></table><p>Verbos pronominales: <em>je me serais levé(e)</em>.</p>",
+   "watch": [
+    {
+     "wrong": "J'aurais allé avec toi.",
+     "right": "Je serais allé avec toi.",
+     "why": "Aller usa être, aunque en español siempre sea «habría»."
+    },
+    {
+     "wrong": "J'aurais me trompé.",
+     "right": "Je me serais trompé.",
+     "why": "Los pronominales usan être y el pronombre va antes del auxiliar."
+    }
+   ]
+  },
+  {
+   "id": "g-si",
+   "kind": "grammar",
+   "title": "Si + plus-que-parfait → condicional pasado",
+   "html": "<p>Para imaginar un pasado distinto del que ocurrió.</p><table><thead><tr><th>Condición (si)</th><th>Resultado</th></tr></thead><tbody><tr><td>si + plus-que-parfait</td><td>conditionnel passé</td></tr><tr><td>Si j'avais su,</td><td>je ne serais pas venu.</td></tr><tr><td>Si tu étais parti plus tôt,</td><td>tu aurais eu le train.</td></tr></tbody></table><p>Resultado actual: conditionnel <strong>présent</strong> (<em>Si j'avais économisé, j'aurais une voiture aujourd'hui.</em>). Nunca pongas condicional después de <em>si</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Si j'aurais su, je ne l'aurais pas acheté.",
+     "right": "Si j'avais su, je ne l'aurais pas acheté.",
+     "why": "Después de si va plus-que-parfait, como «si hubiera sabido»."
+    },
+    {
+     "wrong": "Si j'avais de l'argent hier, je l'aurais acheté.",
+     "right": "Si j'avais eu de l'argent hier, je l'aurais acheté.",
+     "why": "El «hubiera tenido» español corresponde a avais eu."
+    }
+   ]
+  },
+  {
+   "id": "g-devoir",
+   "kind": "grammar",
+   "title": "J'aurais dû, tu aurais pu",
+   "html": "<p>Con <strong>devoir</strong> y <strong>pouvoir</strong> en condicional pasado + infinitivo se expresan arrepentimiento y reproche.</p><table><thead><tr><th>Francés</th><th>Español</th><th>Valor</th></tr></thead><tbody><tr><td>J'aurais dû réfléchir.</td><td>Debí / debería haber pensado.</td><td>arrepentimiento</td></tr><tr><td>Je n'aurais pas dû signer.</td><td>No debí firmar.</td><td>arrepentimiento</td></tr><tr><td>Tu aurais pu m'appeler.</td><td>Podrías haberme llamado.</td><td>reproche</td></tr><tr><td>Tu aurais dû comparer les prix.</td><td>Debiste comparar precios.</td><td>reproche</td></tr><tr><td>J'aurais aimé / voulu venir.</td><td>Me hubiera gustado venir.</td><td>deseo no cumplido</td></tr></tbody></table><p>El participio de devoir es <strong>dû</strong> (con acento); <em>du</em> es «de + le».</p>",
+   "watch": [
+    {
+     "wrong": "J'aurais dû d'appeler.",
+     "right": "J'aurais dû appeler.",
+     "why": "Devoir va directo al infinitivo, sin preposición."
+    },
+    {
+     "wrong": "Tu aurais dû avoir appelé.",
+     "right": "Tu aurais dû appeler.",
+     "why": "Después de dû va infinitivo simple."
+    }
+   ]
+  },
+  {
+   "id": "v-conso",
+   "kind": "vocab",
+   "title": "Comprar y consumir",
+   "html": "<p>Vocabulario de compras, garantías y reclamos.</p>",
+   "words": [
+    {
+     "id": "w-achat",
+     "en": "l'achat (m.)",
+     "es": "la compra",
+     "example": "C'était un achat impulsif."
+    },
+    {
+     "id": "w-depense",
+     "en": "la dépense",
+     "es": "el gasto",
+     "example": "Cette dépense n'était pas prévue."
+    },
+    {
+     "id": "w-remboursement",
+     "en": "le remboursement",
+     "es": "el reembolso",
+     "example": "J'ai demandé le remboursement."
+    },
+    {
+     "id": "w-garantie",
+     "en": "la garantie",
+     "es": "la garantía",
+     "example": "La garantie dure deux ans."
+    },
+    {
+     "id": "w-arnaque",
+     "en": "l'arnaque (f.)",
+     "es": "la estafa",
+     "example": "Ce site, c'est une arnaque."
+    },
+    {
+     "id": "w-soldes",
+     "en": "les soldes (m.)",
+     "es": "las rebajas",
+     "example": "J'ai trouvé ce manteau pendant les soldes."
+    },
+    {
+     "id": "w-occasion",
+     "en": "d'occasion",
+     "es": "de segunda mano",
+     "example": "Il a acheté une voiture d'occasion."
+    },
+    {
+     "id": "w-abonnement",
+     "en": "l'abonnement (m.)",
+     "es": "la suscripción",
+     "example": "J'ai oublié de résilier mon abonnement."
+    },
+    {
+     "id": "w-facture",
+     "en": "la facture",
+     "es": "la factura",
+     "example": "La facture est très élevée."
+    },
+    {
+     "id": "w-panne",
+     "en": "la panne",
+     "es": "la avería, la descompostura",
+     "example": "Mon lave-linge est en panne."
+    },
+    {
+     "id": "w-reclamation",
+     "en": "la réclamation",
+     "es": "el reclamo",
+     "example": "Elle a envoyé une réclamation."
+    },
+    {
+     "id": "w-publicite",
+     "en": "la publicité",
+     "es": "la publicidad",
+     "example": "La publicité promettait trop."
+    },
+    {
+     "id": "w-gaspillage",
+     "en": "le gaspillage",
+     "es": "el desperdicio",
+     "example": "Acheter sans besoin, c'est du gaspillage."
+    }
+   ]
+  },
+  {
+   "id": "v-decisions",
+   "kind": "vocab",
+   "title": "Dinero y decisiones",
+   "html": "<p>Para hablar de elecciones que salen bien o mal.</p>",
+   "words": [
+    {
+     "id": "w-economiser",
+     "en": "économiser",
+     "es": "ahorrar",
+     "example": "J'économise pour un voyage."
+    },
+    {
+     "id": "w-economies",
+     "en": "les économies (f.)",
+     "es": "los ahorros",
+     "example": "Il a dépensé toutes ses économies."
+    },
+    {
+     "id": "w-emprunter",
+     "en": "emprunter",
+     "es": "pedir prestado",
+     "example": "J'ai emprunté mille euros à la banque."
+    },
+    {
+     "id": "w-preter",
+     "en": "prêter",
+     "es": "prestar",
+     "example": "Elle m'a prêté sa voiture."
+    },
+    {
+     "id": "w-dette",
+     "en": "la dette",
+     "es": "la deuda",
+     "example": "Il a des dettes."
+    },
+    {
+     "id": "w-regretter",
+     "en": "regretter",
+     "es": "arrepentirse, lamentar",
+     "example": "Je regrette mon choix."
+    },
+    {
+     "id": "w-reflechir",
+     "en": "réfléchir",
+     "es": "pensar, reflexionar",
+     "example": "Prends le temps de réfléchir."
+    },
+    {
+     "id": "w-hesiter",
+     "en": "hésiter",
+     "es": "dudar, titubear",
+     "example": "J'ai hésité avant de signer."
+    },
+    {
+     "id": "w-tromper",
+     "en": "se tromper",
+     "es": "equivocarse",
+     "example": "Je me suis trompé de modèle."
+    },
+    {
+     "id": "w-renoncer",
+     "en": "renoncer à",
+     "es": "renunciar a",
+     "example": "Nous avons renoncé à ce projet."
+    },
+    {
+     "id": "w-negocier",
+     "en": "négocier",
+     "es": "negociar",
+     "example": "On peut négocier le prix."
+    },
+    {
+     "id": "w-risque",
+     "en": "prendre un risque",
+     "es": "correr un riesgo",
+     "example": "Il n'aime pas prendre de risques."
+    }
+   ]
+  },
+  {
+   "id": "e-regrets",
+   "kind": "expressions",
+   "title": "Lamentar, reprochar y responder",
+   "html": "<table><thead><tr><th>Función</th><th>Expresión</th></tr></thead><tbody><tr><td>Lamentar</td><td>Si seulement j'avais… ! / Je regrette de + infinitif passé</td></tr><tr><td>Lamentar</td><td>C'est dommage que + subj.</td></tr><tr><td>Reprochar</td><td>Tu aurais pu… / Qu'est-ce qui t'a pris ?</td></tr><tr><td>Disculparse</td><td>Je suis désolé(e), je n'aurais pas dû.</td></tr><tr><td>Consolar</td><td>Ce n'est pas grave. / Tu ne pouvais pas savoir.</td></tr><tr><td>Aconsejar después</td><td>À ta place, j'aurais…</td></tr></tbody></table><p>Infinitivo pasado: <em>Je regrette d'<strong>avoir acheté</strong> ça.</em></p>",
+   "watch": [
+    {
+     "wrong": "Je regrette d'acheter ça hier.",
+     "right": "Je regrette d'avoir acheté ça hier.",
+     "why": "Algo ya hecho: infinitivo pasado."
+    },
+    {
+     "wrong": "À ta place, j'aurai attendu.",
+     "right": "À ta place, j'aurais attendu.",
+     "why": "Aurai es futuro; para «habría» escribe aurais."
+    }
+   ]
+  },
+  {
+   "id": "s-homophones",
+   "kind": "strategy",
+   "title": "Pronunciación y ortografía: aurai, aurais, dû",
+   "html": "<p>Al hablar muchas formas casi no se distinguen; al escribir, sí.</p><table><thead><tr><th>Forma</th><th>Qué es</th></tr></thead><tbody><tr><td>j'aurai</td><td>futuro: «habré / tendré»</td></tr><tr><td>j'aurais</td><td>condicional: «habría / tendría»</td></tr><tr><td>j'avais</td><td>imparfait: «había / tenía»</td></tr><tr><td>dû</td><td>participio de devoir</td></tr><tr><td>du</td><td>de + le</td></tr></tbody></table><p><em>j'aurais dû</em> se dice de corrido: «yoré dü». La <strong>u</strong> francesa se pronuncia con labios de «u» y lengua de «i».</p>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Condicional pasado",
+   "instructions": "Conjuga en condicional pasado.",
+   "topic": "g-condpasse",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "À ta place, j'___ (attendre) les soldes.",
+     "answers": [
+      "aurais attendu"
+     ],
+     "explain": "Avoir en condicional + participio."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Sans ton aide, nous ___ (perdre) beaucoup d'argent.",
+     "answers": [
+      "aurions perdu"
+     ],
+     "explain": "Nous aurions + participio."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Elle ___ (venir), mais sa voiture était en panne.",
+     "answers": [
+      "serait venue"
+     ],
+     "explain": "Venir con être, femenino."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Ils ___ (vouloir) un remboursement.",
+     "answers": [
+      "auraient voulu"
+     ],
+     "explain": "Ils auraient voulu."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Tu ___ (se tromper, masculino) aussi.",
+     "answers": [
+      "te serais trompé"
+     ],
+     "explain": "Pronominal con être."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Vous ___ (pouvoir) négocier le prix.",
+     "answers": [
+      "auriez pu"
+     ],
+     "explain": "Participio de pouvoir: pu."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Mes sœurs ___ (partir) plus tôt.",
+     "answers": [
+      "seraient parties"
+     ],
+     "explain": "Être: concordancia femenino plural."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Hipótesis en el pasado",
+   "instructions": "Completa con el tiempo correcto.",
+   "topic": "g-si",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Si j'___ (savoir), je n'aurais pas signé.",
+     "answers": [
+      "avais su"
+     ],
+     "explain": "Si + plus-que-parfait."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Si tu avais gardé la facture, on t'___ (rembourser).",
+     "answers": [
+      "aurait remboursé"
+     ],
+     "explain": "Resultado: conditionnel passé."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Si elle ___ (partir) à l'heure, elle aurait eu son train.",
+     "answers": [
+      "était partie"
+     ],
+     "explain": "Plus-que-parfait con être."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "Si nous avions comparé les prix, nous ___ moins.",
+     "options": [
+      "aurions payé",
+      "avions payé",
+      "aurons payé"
+     ],
+     "answer": 0,
+     "explain": "Resultado irreal pasado."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Si vous ___ la garantie, vous n'auriez pas acheté ce modèle.",
+     "options": [
+      "auriez lu",
+      "aviez lu",
+      "lisiez"
+     ],
+     "answer": 1,
+     "explain": "Nunca condicional después de si."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "Si je n'avais pas tout dépensé, j'___ des économies aujourd'hui.",
+     "options": [
+      "aurais",
+      "avais",
+      "aurai"
+     ],
+     "answer": 0,
+     "explain": "Consecuencia actual: conditionnel présent."
+    },
+    {
+     "id": "B7",
+     "type": "gap",
+     "prompt": "Si on ne nous avait pas prévenus, on ___ (tomber) dans l'arnaque.",
+     "answers": [
+      "serait tombé"
+     ],
+     "explain": "Tomber con être."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Devoir y pouvoir",
+   "instructions": "Elige o completa.",
+   "topic": "g-devoir",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "Ma batterie est vide. J'___ la charger hier soir.",
+     "options": [
+      "aurais dû",
+      "devrai",
+      "avais pour"
+     ],
+     "answer": 0,
+     "explain": "Arrepentimiento: j'aurais dû."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "Tu ___ me prévenir ! Je t'ai attendu une heure.",
+     "options": [
+      "pourras",
+      "aurais pu",
+      "avais pouvoir"
+     ],
+     "answer": 1,
+     "explain": "Reproche: tu aurais pu."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Je n'aurais pas ___ (devoir) prêter cet argent.",
+     "answers": [
+      "dû"
+     ],
+     "explain": "Participio dû, con acento."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "Nous n'aurions pas dû ___ si vite.",
+     "options": [
+      "signé",
+      "signer",
+      "de signer"
+     ],
+     "answer": 1,
+     "explain": "Dû + infinitivo."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Vous auriez ___ (pouvoir) demander une garantie.",
+     "answers": [
+      "pu"
+     ],
+     "explain": "Participio de pouvoir."
+    },
+    {
+     "id": "C6",
+     "type": "choice",
+     "prompt": "J'___ venir à ta fête, mais j'étais malade.",
+     "options": [
+      "aurais aimé",
+      "aimerai",
+      "avais aimer"
+     ],
+     "answer": 0,
+     "explain": "Deseo no cumplido."
+    },
+    {
+     "id": "C7",
+     "type": "gap",
+     "prompt": "Elle ___ (devoir, condicional pasado) lire le contrat.",
+     "answers": [
+      "aurait dû"
+     ],
+     "explain": "Elle aurait dû."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Consumo",
+   "instructions": "Elige la palabra.",
+   "topic": "v-conso",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Le site a pris mon argent et n'a rien envoyé: c'est une ___.",
+     "options": [
+      "garantie",
+      "arnaque",
+      "panne"
+     ],
+     "answer": 1,
+     "explain": "Estafa."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "Le téléphone ne marche plus, mais il est encore sous ___.",
+     "options": [
+      "garantie",
+      "facture",
+      "soldes"
+     ],
+     "answer": 0,
+     "explain": "Sous garantie."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "J'ai acheté ce vélo d'___: il avait déjà servi.",
+     "answers": [
+      "occasion"
+     ],
+     "explain": "D'occasion: de segunda mano."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "Le magasin refuse le ___ de mon argent.",
+     "options": [
+      "gaspillage",
+      "achat",
+      "remboursement"
+     ],
+     "answer": 2,
+     "explain": "Reembolso."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Le frigo est en ___ depuis ce matin.",
+     "answers": [
+      "panne"
+     ],
+     "explain": "En panne: descompuesto."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Je paie un ___ de dix euros par mois pour la musique.",
+     "answers": [
+      "abonnement"
+     ],
+     "explain": "Suscripción."
+    },
+    {
+     "id": "D7",
+     "type": "choice",
+     "prompt": "Les manteaux coûtent moitié prix pendant les ___.",
+     "options": [
+      "soldes",
+      "factures",
+      "réclamations"
+     ],
+     "answer": 0,
+     "explain": "Rebajas."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Dinero y decisiones",
+   "instructions": "Elige o completa.",
+   "topic": "v-decisions",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Il me manque cent euros; je vais les ___ à mon frère.",
+     "options": [
+      "prêter",
+      "emprunter",
+      "économiser"
+     ],
+     "answer": 1,
+     "explain": "Emprunter à: pedir prestado a."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Mon frère accepte de me ___ cet argent.",
+     "options": [
+      "prêter",
+      "emprunter",
+      "devoir de"
+     ],
+     "answer": 0,
+     "explain": "Prêter: prestar."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "Il a des ___ (deudas): il doit de l'argent à la banque.",
+     "answers": [
+      "dettes"
+     ],
+     "explain": "Les dettes."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Je me suis ___ (tromper) de taille.",
+     "answers": [
+      "trompé",
+      "trompée"
+     ],
+     "explain": "Se tromper de: equivocarse de."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Faute d'argent, ils ont renoncé ___ voyage.",
+     "options": [
+      "à ce",
+      "de ce",
+      "ce"
+     ],
+     "answer": 0,
+     "explain": "Renoncer à."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Avant de répondre, je dois ___ (pensarlo bien).",
+     "answers": [
+      "réfléchir"
+     ],
+     "explain": "Réfléchir."
+    },
+    {
+     "id": "E7",
+     "type": "gap",
+     "prompt": "Pour acheter une maison, elle ___ (ahorrar, présent) chaque mois.",
+     "answers": [
+      "économise"
+     ],
+     "explain": "Économiser."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Lamentar y reprochar",
+   "instructions": "Completa la expresión.",
+   "topic": "e-regrets",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Si ___ j'avais gardé le ticket !",
+     "answers": [
+      "seulement"
+     ],
+     "explain": "Si seulement: ojalá."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Je regrette d'___ (avoir, infinitivo) acheté ce canapé.",
+     "answers": [
+      "avoir"
+     ],
+     "explain": "Infinitivo pasado: avoir + participio."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "___ ta place, j'aurais attendu.",
+     "options": [
+      "En",
+      "À",
+      "Dans"
+     ],
+     "answer": 1,
+     "explain": "À ta place."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "C'est dommage que tu ne ___ pas venu.",
+     "options": [
+      "sois",
+      "es",
+      "serais"
+     ],
+     "answer": 0,
+     "explain": "C'est dommage que + subjuntivo."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Ce n'est pas ___, tu ne pouvais pas savoir.",
+     "answers": [
+      "grave"
+     ],
+     "explain": "Para consolar."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "Qu'est-ce qui t'a ___ ?",
+     "options": [
+      "pris",
+      "donné",
+      "fait de"
+     ],
+     "answer": 0,
+     "explain": "«¿Qué te dio?»."
+    },
+    {
+     "id": "F7",
+     "type": "gap",
+     "prompt": "Je suis désolée, je n'aurais pas ___.",
+     "answers": [
+      "dû"
+     ],
+     "explain": "Je n'aurais pas dû."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la oración.",
+   "topic": "g-si",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "si",
+      "j'avais",
+      "su",
+      "je",
+      "serais",
+      "venu"
+     ],
+     "answers": [
+      "Si j'avais su je serais venu",
+      "Je serais venu si j'avais su"
+     ],
+     "explain": "Si + plus-que-parfait, conditionnel passé."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "dû",
+      "tu",
+      "réfléchir",
+      "aurais"
+     ],
+     "answers": [
+      "Tu aurais dû réfléchir"
+     ],
+     "explain": "Reproche."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "pu",
+      "aurais",
+      "m'appeler",
+      "tu"
+     ],
+     "answers": [
+      "Tu aurais pu m'appeler"
+     ],
+     "explain": "Pronombre antes del infinitivo."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "n'aurais",
+      "je",
+      "signer",
+      "pas",
+      "dû"
+     ],
+     "answers": [
+      "Je n'aurais pas dû signer"
+     ],
+     "explain": "La negación rodea al auxiliar."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "si",
+      "on",
+      "l'avait",
+      "invitée",
+      "elle",
+      "serait",
+      "venue"
+     ],
+     "answers": [
+      "Si on l'avait invitée elle serait venue",
+      "Elle serait venue si on l'avait invitée"
+     ],
+     "explain": "Participios concordados: invitée, venue."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "aurions",
+      "nous",
+      "payé",
+      "moins"
+     ],
+     "answers": [
+      "Nous aurions payé moins"
+     ],
+     "explain": "Conditionnel passé."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Escribe en francés.",
+   "topic": "g-devoir",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Debí haber ahorrado.",
+     "answers": [
+      "J'aurais dû économiser.",
+      "J'aurais dû mettre de l'argent de côté."
+     ],
+     "explain": "Aurais dû + infinitivo."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Podrías haberme llamado.",
+     "answers": [
+      "Tu aurais pu m'appeler.",
+      "Vous auriez pu m'appeler.",
+      "Tu aurais pu me téléphoner.",
+      "Vous auriez pu me téléphoner."
+     ],
+     "explain": "Aurais pu + infinitivo."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Si hubiera sabido, no lo habría comprado.",
+     "answers": [
+      "Si j'avais su, je ne l'aurais pas acheté.",
+      "Je ne l'aurais pas acheté si j'avais su."
+     ],
+     "explain": "Si + plus-que-parfait."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "En tu lugar, yo habría pedido un reembolso.",
+     "answers": [
+      "À ta place, j'aurais demandé un remboursement.",
+      "À votre place, j'aurais demandé un remboursement."
+     ],
+     "explain": "Condicional pasado."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "No debimos firmar.",
+     "answers": [
+      "Nous n'aurions pas dû signer.",
+      "On n'aurait pas dû signer."
+     ],
+     "explain": "Negación con dû."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Me habría gustado ir.",
+     "answers": [
+      "J'aurais aimé y aller.",
+      "J'aurais aimé aller.",
+      "J'aurais voulu y aller.",
+      "J'aurais bien aimé y aller."
+     ],
+     "explain": "J'aurais aimé."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Incluye temas anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "fix",
+     "prompt": "Si tu aurais demandé, je t'aurais aidé.",
+     "answers": [
+      "Si tu avais demandé, je t'aurais aidé.",
+      "Si tu m'avais demandé, je t'aurais aidé."
+     ],
+     "explain": "Sin condicional después de si."
+    },
+    {
+     "id": "M2",
+     "type": "fix",
+     "prompt": "Nous aurions parti plus tôt.",
+     "answers": [
+      "Nous serions partis plus tôt."
+     ],
+     "explain": "Partir con être."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Si j'avais étudié, j'___ (réussir) le contrôle.",
+     "answers": [
+      "aurais réussi"
+     ],
+     "explain": "Conditionnel passé."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "Tu aurais ___ comparer les offres.",
+     "options": [
+      "du",
+      "dû",
+      "due"
+     ],
+     "answer": 1,
+     "explain": "Dû, participio de devoir."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "La facture ___ (envoyer, passé composé pasivo) hier par le vendeur.",
+     "answers": [
+      "a été envoyée"
+     ],
+     "explain": "Repaso: pasiva con concordancia."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "La maison était entourée ___ arbres.",
+     "options": [
+      "d'",
+      "à des",
+      "de des"
+     ],
+     "answer": 0,
+     "explain": "Repaso: entouré de."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Je ne pense pas que ce soit une arnaque, mais il est possible que je ___ (se tromper).",
+     "answers": [
+      "me trompe"
+     ],
+     "explain": "Repaso: subjuntivo tras possible que."
+    },
+    {
+     "id": "M8",
+     "type": "choice",
+     "prompt": "« Gaspiller » donne le nom ___.",
+     "options": [
+      "la gaspillation",
+      "le gaspillage",
+      "la gaspillure"
+     ],
+     "answer": 1,
+     "explain": "Repaso: nominalización en -age."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Cuenta una compra o decisión de la que te arrepientas (180–250 palabras) y qué habrías hecho de otra forma.",
+   "targets": [
+    "conditionnel passé",
+    "si + plus-que-parfait",
+    "j'aurais dû"
+   ],
+   "checklist": [
+    "Cuenta lo ocurrido en pasado",
+    "Usa j'aurais dû y je n'aurais pas dû",
+    "Al menos dos frases con si + plus-que-parfait",
+    "Vocabulario de consumo",
+    "Termina con lo que aprendiste"
+   ],
+   "model": "L'hiver dernier, j'ai fait un achat que je regrette encore. Une publicité présentait un vélo électrique à moitié prix. L'offre ne durait que deux heures, alors j'ai payé sans réfléchir avec une grande partie de mes économies. Le vélo est arrivé un mois plus tard et, au bout de dix jours, la batterie est tombée en panne. J'ai envoyé plusieurs réclamations, mais personne ne m'a répondu. C'était une arnaque.\n\nJe n'aurais pas dû me presser. Si j'avais lu les avis des autres clients, j'aurais compris que ce site n'était pas sérieux. Si j'avais comparé les prix, j'aurais vu qu'une remise aussi forte était impossible. J'aurais aussi pu aller chez le réparateur de mon quartier, qui vend des vélos d'occasion avec une garantie. Ma sœur m'avait conseillé d'attendre, et j'aurais dû l'écouter.\n\nFinalement, ma banque m'a remboursé une partie de la somme. Depuis cette mésaventure, avant chaque dépense importante, je me donne au moins deux jours pour y penser et pour demander l'avis de quelqu'un. Si un site me dit qu'il faut acheter tout de suite, je ferme la page sans hésiter."
+  },
+  {
+   "id": "W2",
+   "prompt": "Tu amigo canceló tarde un viaje que planearon juntos y perdiste dinero. Escríbele un mensaje (180–250 palabras) con un reproche cortés y una solución.",
+   "targets": [
+    "tu aurais pu / dû",
+    "expresar disgusto y reconciliar"
+   ],
+   "checklist": [
+    "Saludo y despedida",
+    "Dos reproches con tu aurais pu o tu aurais dû",
+    "Una frase con si + plus-que-parfait",
+    "Una expresión para suavizar",
+    "Propón una solución"
+   ],
+   "model": "Salut Thomas,\n\nJ'ai bien lu ton message. Je comprends que ton travail passe avant les vacances, mais je dois t'avouer que je suis un peu déçue. Tu aurais pu me prévenir plus tôt ! Tu connaissais tes horaires depuis deux semaines. Si tu m'avais appelée à ce moment-là, j'aurais pu annuler la réservation sans frais. Maintenant, l'hôtel refuse de rembourser la première nuit et mon billet de train est perdu. Tu aurais dû au moins me dire que tu hésitais.\n\nCela dit, je ne veux pas qu'on se fâche pour ça. Tu ne pouvais pas deviner que ton chef changerait le planning, et moi, j'aurais peut-être dû choisir un tarif flexible. Voici ce que je te propose : on partage la somme perdue, soit quarante euros chacun, et on choisit une nouvelle date en mai. Cette fois, on prendra des billets échangeables. Qu'est-ce que tu en penses ? Si tu préfères, on peut aussi partir seulement un week-end, pas trop loin d'ici, et garder le grand voyage pour l'été, quand ton travail sera plus calme.\n\nRéponds-moi vite, s'il te plaît.\n\nJe t'embrasse,\nLéa"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Trois mille euros et une leçon",
+   "intro": "Lee el testimonio de Julien y responde.",
+   "paragraphs": [
+    "Julien Martin, vingt-huit ans, travaille dans une imprimerie. L'an dernier, il a voulu transformer une vieille camionnette pour voyager l'été. « J'avais économisé pendant trois ans. Je voyais des photos magnifiques sur les réseaux et je me disais que, moi aussi, je pouvais le faire. »",
+    "Il trouve une annonce intéressante : une camionnette d'occasion à trois mille euros. Le vendeur explique qu'une autre personne doit venir le soir même. Julien hésite, puis il paie. Il ne demande ni facture de réparation ni contrôle technique récent. Une semaine plus tard, sur l'autoroute, le moteur s'arrête. Le garagiste est clair : la réparation coûterait plus cher que le véhicule.",
+    "« Sur le moment, j'ai eu honte. Ma compagne aurait pu me dire : je t'avais prévenu. Elle ne l'a pas fait. » En y repensant, Julien voit plusieurs erreurs. « J'aurais dû emmener un mécanicien. Si j'avais pris le temps de vérifier les documents, j'aurais découvert que la voiture avait déjà eu une panne grave. Et je n'aurais pas dû croire qu'il y avait un autre acheteur. »",
+    "Selon Sophie Renaud, conseillère dans une association de consommateurs, ce genre d'histoire est fréquent. La pression du temps pousse à décider trop vite. Elle recommande de ne jamais payer le jour de la première visite et de demander l'avis d'une personne qui n'est pas enthousiaste. « Si les gens attendaient vingt-quatre heures, beaucoup renonceraient à leur achat », affirme-t-elle. Elle précise qu'un recours est parfois possible quand le vendeur a caché un défaut grave, mais que la procédure est longue et qu'il faut des preuves.",
+    "Julien a finalement vendu sa camionnette pour pièces et a récupéré six cents euros. Il n'a pas abandonné son projet. Cette fois, il loue un véhicule quelques jours avant de décider s'il aime vraiment ce type de vacances. « Si je l'avais fait dès le début, j'aurais économisé beaucoup d'argent. Mais au moins, maintenant, je sais poser des questions. »",
+    "Son témoignage a d'ailleurs servi à d'autres. Un collègue de l'imprimerie, qui s'apprêtait à acheter une moto, lui a demandé conseil. Julien l'a accompagné chez le vendeur, a réclamé les factures d'entretien et a proposé de revenir deux jours plus tard. Le vendeur a refusé. Les deux hommes sont repartis sans la moto. Sur le chemin du retour, le collègue était déçu et pensait avoir manqué une bonne affaire. Personne ne saura jamais s'il avait raison, mais il a gardé son argent."
+   ],
+   "glossary": [
+    {
+     "en": "l'imprimerie (f.)",
+     "es": "la imprenta"
+    },
+    {
+     "en": "la camionnette",
+     "es": "la camioneta"
+    },
+    {
+     "en": "le contrôle technique",
+     "es": "la verificación vehicular"
+    },
+    {
+     "en": "la compagne",
+     "es": "la pareja (mujer)"
+    },
+    {
+     "en": "pousser à",
+     "es": "empujar a"
+    },
+    {
+     "en": "le recours",
+     "es": "el recurso legal"
+    },
+    {
+     "en": "pour pièces",
+     "es": "para refacciones"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Julien voulait une camionnette pour livrer les produits de son imprimerie.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "La quería para viajar en verano."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Pourquoi Julien a-t-il payé rapidement ?",
+     "options": [
+      "Le vendeur parlait d'un autre acheteur",
+      "Sa compagne insistait",
+      "Le prix allait augmenter le lendemain"
+     ],
+     "answer": 0,
+     "explain": "Presión del tiempo."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Que s'est-il passé une semaine plus tard ?",
+     "options": [
+      "Il a eu un accident",
+      "Le moteur s'est arrêté",
+      "On lui a volé le véhicule"
+     ],
+     "answer": 1,
+     "explain": "El motor se detuvo en la autopista."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Que conseille Sophie Renaud ?",
+     "options": [
+      "De payer tout de suite",
+      "D'acheter uniquement du neuf",
+      "De ne pas payer le jour de la première visite"
+     ],
+     "answer": 2,
+     "explain": "Esperar antes de pagar."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Julien a abandonné son projet.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Ahora alquila un vehículo para probar."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Il a récupéré six cents ___.",
+     "answers": [
+      "euros"
+     ],
+     "explain": "Seiscientos euros."
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "Debí haber llevado a un mecánico.",
+     "answers": [
+      "J'aurais dû emmener un mécanicien.",
+      "J'aurais dû amener un mécanicien."
+     ],
+     "explain": "Aurais dû + infinitivo."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Le billet perdu",
+   "intro": "Escucha la conversación entre dos hermanos.",
+   "lines": [
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Karim, tu en fais une tête ! Qu'est-ce qui s'est passé ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "J'ai raté mon avion pour Marseille."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Non ! Mais tu avais mis un réveil, au moins ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Oui, mais mon téléphone n'avait plus de batterie. J'aurais dû le charger."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Tu aurais pu me demander de t'appeler."
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Je sais. Si je m'étais levé à cinq heures, j'aurais eu le temps."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Et le billet ? La compagnie ne te rembourse pas ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Non. J'avais choisi le tarif le moins cher. Avec l'autre, j'aurais pu changer de vol."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Combien tu as perdu ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Quatre-vingt-dix euros. Et je dois être à Marseille samedi."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Regarde les trains de vendredi. Il reste peut-être des places."
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Bonne idée. Et cette fois, c'est toi qui me réveilles !"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Qu'est-ce que Karim a raté ?",
+     "options": [
+      "Un train",
+      "Un avion",
+      "Un bus"
+     ],
+     "answer": 1,
+     "explain": "Perdió el vuelo."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Pourquoi le réveil n'a-t-il pas sonné ?",
+     "options": [
+      "Le téléphone n'avait plus de batterie",
+      "Karim ne l'avait pas réglé",
+      "Chloé l'avait éteint"
+     ],
+     "answer": 0,
+     "explain": "Sin batería."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "La compagnie va rembourser le billet.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Era la tarifa más barata."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Combien Karim a-t-il perdu ?",
+     "options": [
+      "19 euros",
+      "80 euros",
+      "90 euros"
+     ],
+     "answer": 2,
+     "explain": "Quatre-vingt-dix."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Karim doit être à Marseille ___.",
+     "answers": [
+      "samedi"
+     ],
+     "explain": "El sábado."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Que propose Chloé ?",
+     "options": [
+      "De prendre la voiture",
+      "De regarder les trains de vendredi",
+      "D'annuler le voyage"
+     ],
+     "answer": 1,
+     "explain": "Ver trenes del viernes."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "J'aurais dû le charger.",
+     "answers": [
+      "J'aurais dû le charger."
+     ],
+     "explain": "Aurais dû + pronombre + infinitivo."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Tu aurais pu me demander de t'appeler.",
+     "answers": [
+      "Tu aurais pu me demander de t'appeler."
+     ],
+     "explain": "Reproche con aurais pu."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Si je m'étais levé à cinq heures, j'aurais eu le temps.",
+     "answers": [
+      "Si je m'étais levé à cinq heures, j'aurais eu le temps."
+     ],
+     "explain": "Pronominal en plus-que-parfait."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "La compagnie ne te rembourse pas.",
+     "answers": [
+      "La compagnie ne te rembourse pas."
+     ],
+     "explain": "Rembourser quelqu'un."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Habla de una decisión que habrías tomado de otra manera.",
+     "questions": [
+      "Qu'est-ce que tu aurais dû faire autrement ?",
+      "Pourquoi ?"
+     ],
+     "model": "J'aurais dû commencer le français plus tôt. Si j'avais commencé à vingt ans, je parlerais mieux aujourd'hui. Je n'aurais pas dû attendre.",
+     "checklist": [
+      "j'aurais dû",
+      "si + plus-que-parfait",
+      "Da una razón"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Un amigo compró algo caro que se descompuso. Hazle un reproche amable y dale ánimos.",
+     "questions": [
+      "Mon nouvel ordinateur est déjà en panne et je n'ai pas de facture. Qu'est-ce que tu en penses ?"
+     ],
+     "model": "Tu aurais dû garder la facture ! À ta place, je chercherais le paiement sur mon compte. Ce n'est pas grave, tu ne pouvais pas savoir qu'il tomberait en panne.",
+     "checklist": [
+      "tu aurais dû o pu",
+      "à ta place",
+      "Una frase para consolar"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Imagina: ¿qué habrías hecho con mil euros de ahorros el año pasado?",
+     "questions": [
+      "Si tu avais eu mille euros de plus, qu'est-ce que tu aurais fait ?"
+     ],
+     "model": "Si j'avais eu mille euros de plus, j'aurais fait un voyage et j'aurais mis le reste de côté.",
+     "checklist": [
+      "si j'avais eu",
+      "Dos verbos en conditionnel passé",
+      "Vocabulario de dinero"
+     ]
+    }
+   ],
+   "repeat": [
+    "J'aurais dû réfléchir.",
+    "Tu aurais pu m'appeler.",
+    "Si j'avais su, je ne serais pas venu.",
+    "Elle serait partie plus tôt.",
+    "Je n'aurais pas dû signer.",
+    "J'aurais bien aimé y aller."
+   ]
+  }
+ }
+}

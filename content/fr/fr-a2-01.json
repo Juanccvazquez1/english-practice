@@ -1,0 +1,1440 @@
+{
+ "id": "fr-a2-01",
+ "level": "A2",
+ "n": 1,
+ "title": "En voyage",
+ "goals": [
+  "Contar un viaje con el passé composé con être.",
+  "Hacer concordar el participio con el sujeto.",
+  "Usar verbos pronominales en pasado (je me suis levé).",
+  "Hablar de transportes, boletos y retrasos.",
+  "Reservar y pedir información en una estación, un aeropuerto o un hotel."
+ ],
+ "learn": [
+  {
+   "id": "g-pc-etre",
+   "kind": "grammar",
+   "title": "El passé composé con être: verbos de movimiento",
+   "html": "<p>El <strong>passé composé</strong> sirve para contar lo que pasó. La mayoría de los verbos usa <em>avoir</em>, pero algunos, sobre todo de movimiento o cambio de estado, usan <strong>être</strong> + participio.</p><table><thead><tr><th>Infinitivo</th><th>Participio</th><th>Ejemplo</th></tr></thead><tbody><tr><td>aller</td><td>allé</td><td>Je suis allé à Lyon.</td></tr><tr><td>venir</td><td>venu</td><td>Il est venu en bus.</td></tr><tr><td>arriver</td><td>arrivé</td><td>Le train est arrivé à midi.</td></tr><tr><td>partir</td><td>parti</td><td>Ils sont partis hier.</td></tr><tr><td>entrer / sortir</td><td>entré / sorti</td><td>Nous sommes sortis tôt.</td></tr><tr><td>monter / descendre</td><td>monté / descendu</td><td>Tu es descendu à Dijon?</td></tr><tr><td>rester</td><td>resté</td><td>On est restés deux jours.</td></tr><tr><td>tomber</td><td>tombé</td><td>Karim est tombé.</td></tr><tr><td>naître / mourir</td><td>né / mort</td><td>Je suis né à Puebla.</td></tr><tr><td>retourner / rentrer</td><td>retourné / rentré</td><td>Elle est rentrée tard.</td></tr></tbody></table><p>Negación: <em>ne</em> y <em>pas</em> rodean a <em>être</em>: <em>Je <strong>ne</strong> suis <strong>pas</strong> parti.</em></p>",
+   "watch": [
+    {
+     "wrong": "J'ai allé à Paris.",
+     "right": "Je suis allé à Paris.",
+     "why": "En español todo lleva \"haber\"; en francés aller usa être."
+    },
+    {
+     "wrong": "Je suis pas ne parti.",
+     "right": "Je ne suis pas parti.",
+     "why": "La negación rodea al auxiliar."
+    },
+    {
+     "wrong": "Nous avons arrivé tard.",
+     "right": "Nous sommes arrivés tard.",
+     "why": "Arriver se conjuga con être."
+    }
+   ]
+  },
+  {
+   "id": "g-accord",
+   "kind": "grammar",
+   "title": "La concordancia del participio",
+   "html": "<p>Con <strong>être</strong>, el participio concuerda con el sujeto, como un adjetivo.</p><table><thead><tr><th>Sujeto</th><th>Terminación</th><th>Ejemplo</th></tr></thead><tbody><tr><td>masculino singular</td><td>—</td><td>Thomas est parti.</td></tr><tr><td>femenino singular</td><td>-e</td><td>Léa est partie.</td></tr><tr><td>masculino o mixto plural</td><td>-s</td><td>Ils sont partis.</td></tr><tr><td>femenino plural</td><td>-es</td><td>Elles sont parties.</td></tr></tbody></table><ul><li>Si <em>je</em> o <em>tu</em> es una mujer: <em>Je suis allée.</em></li><li>Con <em>on</em> = nosotros, lo habitual es concordar: <em>On est partis.</em></li><li>La -e y la -s casi nunca se oyen: <em>allé, allée, allés, allées</em> suenan igual.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Elle est allé à la gare.",
+     "right": "Elle est allée à la gare.",
+     "why": "Sujeto femenino: se añade -e."
+    },
+    {
+     "wrong": "Les filles sont venus.",
+     "right": "Les filles sont venues.",
+     "why": "Femenino plural: -es."
+    },
+    {
+     "wrong": "Elle a voyagée en train.",
+     "right": "Elle a voyagé en train.",
+     "why": "Con avoir, el participio no concuerda con el sujeto."
+    }
+   ]
+  },
+  {
+   "id": "g-pc-pron",
+   "kind": "grammar",
+   "title": "Verbos pronominales en el passé composé",
+   "html": "<p>Todos los verbos pronominales (<em>se lever, se réveiller, se coucher</em>…) usan <strong>être</strong>. El pronombre va antes del auxiliar.</p><table><thead><tr><th>Sujeto</th><th>Se lever</th></tr></thead><tbody><tr><td>je</td><td>je me suis levé(e)</td></tr><tr><td>tu</td><td>tu t'es levé(e)</td></tr><tr><td>il / elle</td><td>il s'est levé / elle s'est levée</td></tr><tr><td>nous</td><td>nous nous sommes levé(e)s</td></tr><tr><td>vous</td><td>vous vous êtes levé(e)(s)</td></tr><tr><td>ils / elles</td><td>ils se sont levés / elles se sont levées</td></tr></tbody></table><p>Negación: <em>Je ne me suis pas réveillé.</em></p>",
+   "watch": [
+    {
+     "wrong": "J'ai me levé tôt.",
+     "right": "Je me suis levé tôt.",
+     "why": "Pronombre + être, nunca avoir."
+    },
+    {
+     "wrong": "Il s'a couché tard.",
+     "right": "Il s'est couché tard.",
+     "why": "Con se se usa est, no a."
+    },
+    {
+     "wrong": "Je me ne suis pas levé.",
+     "right": "Je ne me suis pas levé.",
+     "why": "Ne va antes del pronombre."
+    }
+   ]
+  },
+  {
+   "id": "v-transports",
+   "kind": "vocab",
+   "title": "Los transportes",
+   "words": [
+    {
+     "id": "w-train",
+     "en": "le train",
+     "es": "el tren",
+     "example": "Le train part à huit heures."
+    },
+    {
+     "id": "w-avion",
+     "en": "l'avion (m.)",
+     "es": "el avión",
+     "example": "L'avion est arrivé en retard."
+    },
+    {
+     "id": "w-bus",
+     "en": "le bus",
+     "es": "el autobús urbano",
+     "example": "Je suis venue en bus."
+    },
+    {
+     "id": "w-car",
+     "en": "le car",
+     "es": "el autobús foráneo",
+     "example": "Le car part de la gare."
+    },
+    {
+     "id": "w-voiture",
+     "en": "la voiture",
+     "es": "el coche",
+     "example": "Nous sommes partis en voiture."
+    },
+    {
+     "id": "w-metro",
+     "en": "le métro",
+     "es": "el metro",
+     "example": "Elle a pris le métro."
+    },
+    {
+     "id": "w-velo",
+     "en": "le vélo",
+     "es": "la bicicleta",
+     "example": "Il est allé au travail à vélo."
+    },
+    {
+     "id": "w-bateau",
+     "en": "le bateau",
+     "es": "el barco",
+     "example": "Ils sont rentrés en bateau."
+    },
+    {
+     "id": "w-billet",
+     "en": "le billet",
+     "es": "el boleto",
+     "example": "J'ai acheté un billet pour Nice."
+    },
+    {
+     "id": "w-quai",
+     "en": "le quai",
+     "es": "el andén",
+     "example": "Le train est sur le quai numéro trois."
+    },
+    {
+     "id": "w-voie",
+     "en": "la voie",
+     "es": "la vía",
+     "example": "Le train entre en gare voie deux."
+    },
+    {
+     "id": "w-retard",
+     "en": "le retard",
+     "es": "el retraso",
+     "example": "Le bus a vingt minutes de retard."
+    },
+    {
+     "id": "w-correspondance",
+     "en": "la correspondance",
+     "es": "la conexión, el transbordo",
+     "example": "J'ai une correspondance à Lyon."
+    },
+    {
+     "id": "w-vol",
+     "en": "le vol",
+     "es": "el vuelo",
+     "example": "Notre vol est à midi."
+    },
+    {
+     "id": "w-aller-retour",
+     "en": "un aller-retour",
+     "es": "un boleto de ida y vuelta",
+     "example": "Un aller-retour pour Lille, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "v-voyage",
+   "kind": "vocab",
+   "title": "En el hotel y en el aeropuerto",
+   "words": [
+    {
+     "id": "w-gare",
+     "en": "la gare",
+     "es": "la estación de tren",
+     "example": "La gare est près de l'hôtel."
+    },
+    {
+     "id": "w-aeroport",
+     "en": "l'aéroport (m.)",
+     "es": "el aeropuerto",
+     "example": "Nous sommes arrivés à l'aéroport à six heures."
+    },
+    {
+     "id": "w-reservation",
+     "en": "la réservation",
+     "es": "la reservación",
+     "example": "J'ai une réservation au nom de Lopez."
+    },
+    {
+     "id": "w-chambre",
+     "en": "la chambre double",
+     "es": "la habitación doble",
+     "example": "Je voudrais une chambre double."
+    },
+    {
+     "id": "w-nuit",
+     "en": "la nuit",
+     "es": "la noche",
+     "example": "Nous restons trois nuits."
+    },
+    {
+     "id": "w-cle",
+     "en": "la clé",
+     "es": "la llave",
+     "example": "Voici la clé de votre chambre."
+    },
+    {
+     "id": "w-accueil",
+     "en": "l'accueil (m.)",
+     "es": "la recepción",
+     "example": "Demandez à l'accueil."
+    },
+    {
+     "id": "w-valise",
+     "en": "la valise",
+     "es": "la maleta",
+     "example": "Ma valise n'est pas arrivée."
+    },
+    {
+     "id": "w-sac",
+     "en": "le sac à dos",
+     "es": "la mochila",
+     "example": "Il est parti avec son sac à dos."
+    },
+    {
+     "id": "w-passeport",
+     "en": "le passeport",
+     "es": "el pasaporte",
+     "example": "Votre passeport, s'il vous plaît."
+    },
+    {
+     "id": "w-embarquement",
+     "en": "l'embarquement (m.)",
+     "es": "el abordaje",
+     "example": "L'embarquement commence à dix heures."
+    },
+    {
+     "id": "w-petitdej",
+     "en": "le petit-déjeuner",
+     "es": "el desayuno",
+     "example": "Le petit-déjeuner est compris."
+    },
+    {
+     "id": "w-sejour",
+     "en": "le séjour",
+     "es": "la estancia",
+     "example": "Bon séjour à Marseille!"
+    },
+    {
+     "id": "w-frontiere",
+     "en": "la frontière",
+     "es": "la frontera",
+     "example": "Nous avons passé la frontière en car."
+    }
+   ]
+  },
+  {
+   "id": "e-reserver",
+   "kind": "expressions",
+   "title": "Reservar y viajar",
+   "html": "<table><thead><tr><th>Para…</th><th>Di…</th></tr></thead><tbody><tr><td>comprar un boleto</td><td>Je voudrais un aller simple pour Bordeaux.</td></tr><tr><td>preguntar la hora</td><td>À quelle heure part le prochain train?</td></tr><tr><td>preguntar el andén</td><td>C'est quel quai?</td></tr><tr><td>reservar</td><td>Je voudrais réserver une chambre pour deux nuits.</td></tr><tr><td>llegar al hotel</td><td>J'ai une réservation au nom de…</td></tr><tr><td>preguntar por el desayuno</td><td>Le petit-déjeuner est compris?</td></tr><tr><td>contar un viaje</td><td>Ça s'est bien passé. / On a fait bon voyage.</td></tr><tr><td>desear buen viaje</td><td>Bon voyage! / Bon séjour!</td></tr></tbody></table>"
+  },
+  {
+   "id": "s-liaison",
+   "kind": "strategy",
+   "title": "Pronunciación: liaisons y letras mudas al viajar",
+   "html": "<p>La <strong>liaison</strong> une una consonante final, normalmente muda, con la vocal siguiente.</p><ul><li><em>les‿avions</em>: la s suena como z.</li><li><em>un‿hôtel</em>: la h es muda y la n se une.</li><li><em>nous sommes‿arrivés</em>: la liaison es opcional y la s suena z.</li><li><em>parti / partie / partis / parties</em> suenan igual: la concordancia solo se ve por escrito.</li><li><em>Il est‿allé</em>: se oye una t.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Pronunciar la s de \"ils sont partis\" al final",
+     "right": "partis suena [parti]",
+     "why": "La -s del participio es muda."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Être + participio",
+   "instructions": "Escribe el passé composé del verbo entre paréntesis (auxiliar y participio).",
+   "topic": "g-pc-etre",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Hier, Thomas ___ (aller) à la gare.",
+     "answers": [
+      "est allé"
+     ],
+     "explain": "Aller usa être; il, masculino."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Le train ___ (arriver) à midi.",
+     "answers": [
+      "est arrivé"
+     ],
+     "explain": "Le train: masculino singular."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Mes parents ___ (partir) en Italie.",
+     "answers": [
+      "sont partis"
+     ],
+     "explain": "Plural masculino: -s."
+    },
+    {
+     "id": "A4",
+     "type": "choice",
+     "prompt": "Je ___ né à Mexico.",
+     "options": [
+      "ai",
+      "suis",
+      "es"
+     ],
+     "answer": 1,
+     "explain": "Naître se conjuga con être."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "Nous ___ pris le métro.",
+     "options": [
+      "sommes",
+      "avons",
+      "êtes"
+     ],
+     "answer": 1,
+     "explain": "Prendre usa avoir."
+    },
+    {
+     "id": "A6",
+     "type": "fix",
+     "prompt": "J'ai venu en bus.",
+     "answers": [
+      "Je suis venu en bus.",
+      "Je suis venue en bus."
+     ],
+     "explain": "Venir usa être."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Karim ___ (ne pas sortir) hier soir.",
+     "answers": [
+      "n'est pas sorti"
+     ],
+     "explain": "Ne… pas rodea a être."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "La concordancia",
+   "instructions": "Escribe la forma correcta del participio o elige la opción.",
+   "topic": "g-accord",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Léa est ___ (partir) à sept heures.",
+     "answers": [
+      "partie"
+     ],
+     "explain": "Femenino: -e."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Inès et Chloé sont ___ (rester) à l'hôtel.",
+     "answers": [
+      "restées"
+     ],
+     "explain": "Femenino plural: -es."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Hugo et Chloé sont ___ (entrer) dans la gare.",
+     "answers": [
+      "entrés"
+     ],
+     "explain": "Grupo mixto: -s."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "Ma sœur est ___ du train à Dijon.",
+     "options": [
+      "descendu",
+      "descendue",
+      "descendus"
+     ],
+     "answer": 1,
+     "explain": "Ma sœur: femenino."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Les garçons sont ___ tard.",
+     "options": [
+      "rentré",
+      "rentrées",
+      "rentrés"
+     ],
+     "answer": 2,
+     "explain": "Masculino plural."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Ma mère est allé à l'aéroport.",
+     "answers": [
+      "Ma mère est allée à l'aéroport."
+     ],
+     "explain": "Sujeto femenino."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Elles sont arrivé en avion.",
+     "answers": [
+      "Elles sont arrivées en avion."
+     ],
+     "explain": "Femenino plural: -es."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Verbos pronominales",
+   "instructions": "Completa con el passé composé del verbo pronominal.",
+   "topic": "g-pc-pron",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Thomas ___ (se lever) à cinq heures.",
+     "answers": [
+      "s'est levé"
+     ],
+     "explain": "Se + est."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Léa ___ (se réveiller) en retard.",
+     "answers": [
+      "s'est réveillée"
+     ],
+     "explain": "Femenino: -e."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Les enfants ___ (se coucher) tôt.",
+     "answers": [
+      "se sont couchés"
+     ],
+     "explain": "Plural: se sont + -s."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "Tu ___ bien reposé, Karim?",
+     "options": [
+      "t'es",
+      "t'as",
+      "te es"
+     ],
+     "answer": 0,
+     "explain": "Te + es se escribe t'es."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "Nous ___ promenés au bord de la mer.",
+     "options": [
+      "nous avons",
+      "nous sommes",
+      "sommes nous"
+     ],
+     "answer": 1,
+     "explain": "Pronombre nous + auxiliar sommes."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Je me ai levé très tôt.",
+     "answers": [
+      "Je me suis levé très tôt.",
+      "Je me suis levée très tôt."
+     ],
+     "explain": "Los pronominales usan être."
+    },
+    {
+     "id": "C7",
+     "type": "gap",
+     "prompt": "Hugo ___ (ne pas se doucher) ce matin.",
+     "answers": [
+      "ne s'est pas douché"
+     ],
+     "explain": "Ne + se + est + pas."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Transportes",
+   "instructions": "Completa con la palabra adecuada: train, quai, retard, billet, avion, vélo, correspondance, aller-retour.",
+   "topic": "v-transports",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Le TGV est un ___ très rapide.",
+     "answers": [
+      "train"
+     ],
+     "explain": "Es un tren."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Le train part du ___ numéro quatre.",
+     "answers": [
+      "quai"
+     ],
+     "explain": "Andén = quai."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Le bus a dix minutes de ___.",
+     "answers": [
+      "retard"
+     ],
+     "explain": "Avoir du retard."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "J'ai acheté mon ___ sur Internet.",
+     "answers": [
+      "billet"
+     ],
+     "explain": "Boleto = billet."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Nice-Montréal? Il faut prendre l'___.",
+     "answers": [
+      "avion"
+     ],
+     "explain": "Para cruzar el océano: avión."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Je pars lundi et je rentre vendredi: je prends un ___.",
+     "answers": [
+      "aller-retour"
+     ],
+     "explain": "Ida y vuelta."
+    },
+    {
+     "id": "D7",
+     "type": "choice",
+     "prompt": "Je vais à l'école ___ vélo.",
+     "options": [
+      "en",
+      "à",
+      "par"
+     ],
+     "answer": 1,
+     "explain": "Se dice à vélo y à pied."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Hotel y aeropuerto",
+   "instructions": "Elige la respuesta correcta.",
+   "topic": "v-voyage",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Vous prenez la clé à ___.",
+     "options": [
+      "l'accueil",
+      "la frontière",
+      "la valise"
+     ],
+     "answer": 0,
+     "explain": "La llave se pide en recepción."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Je mets mes vêtements dans ma ___.",
+     "options": [
+      "valise",
+      "clé",
+      "nuit"
+     ],
+     "answer": 0,
+     "explain": "Maleta = valise."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Le matin, à l'hôtel, on prend le ___.",
+     "options": [
+      "séjour",
+      "petit-déjeuner",
+      "passeport"
+     ],
+     "answer": 1,
+     "explain": "El desayuno."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Pour aller au Japon, il faut un ___.",
+     "options": [
+      "passeport",
+      "quai",
+      "car"
+     ],
+     "answer": 0,
+     "explain": "Documento para viajar."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Nous restons trois ___ à l'hôtel.",
+     "options": [
+      "nuits",
+      "chambres",
+      "clés"
+     ],
+     "answer": 0,
+     "explain": "Noches de estancia."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "Les trains partent de la ___.",
+     "options": [
+      "gare",
+      "chambre",
+      "station-service"
+     ],
+     "answer": 0,
+     "explain": "Estación de tren = gare."
+    },
+    {
+     "id": "E7",
+     "type": "choice",
+     "prompt": "Avant l'avion, il y a ___.",
+     "options": [
+      "l'embarquement",
+      "l'accueil du train",
+      "la voie"
+     ],
+     "answer": 0,
+     "explain": "Abordaje."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Reservar y viajar",
+   "instructions": "Completa la frase de viaje.",
+   "topic": "e-reserver",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Je voudrais ___ une chambre pour deux nuits.",
+     "answers": [
+      "réserver"
+     ],
+     "explain": "Réserver = reservar."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "J'ai une réservation au ___ de García.",
+     "answers": [
+      "nom"
+     ],
+     "explain": "Au nom de = a nombre de."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "À quelle ___ part le prochain train?",
+     "answers": [
+      "heure"
+     ],
+     "explain": "À quelle heure = a qué hora."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "Un aller ___ pour Lyon, s'il vous plaît.",
+     "options": [
+      "seul",
+      "simple",
+      "unique"
+     ],
+     "answer": 1,
+     "explain": "Boleto sencillo = aller simple."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "Le petit-déjeuner est ___?",
+     "options": [
+      "compris",
+      "comprendre",
+      "comprenant"
+     ],
+     "answer": 0,
+     "explain": "Compris = incluido."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "Au revoir et bon ___ à Paris!",
+     "answers": [
+      "séjour",
+      "voyage"
+     ],
+     "explain": "Bon séjour / bon voyage."
+    },
+    {
+     "id": "F7",
+     "type": "fix",
+     "prompt": "Je voudrais de réserver une chambre.",
+     "answers": [
+      "Je voudrais réserver une chambre."
+     ],
+     "explain": "Je voudrais + infinitivo, sin de."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Ordena las palabras para formar la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Remets les mots dans l'ordre.",
+     "words": [
+      "suis",
+      "je",
+      "train",
+      "en",
+      "venu"
+     ],
+     "answers": [
+      "Je suis venu en train."
+     ],
+     "explain": "Sujeto + être + participio."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Remets les mots dans l'ordre.",
+     "words": [
+      "est",
+      "à",
+      "Léa",
+      "heures",
+      "huit",
+      "partie"
+     ],
+     "answers": [
+      "Léa est partie à huit heures."
+     ],
+     "explain": "La hora al final."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Remets les mots dans l'ordre.",
+     "words": [
+      "ne",
+      "nous",
+      "pas",
+      "sortis",
+      "sommes"
+     ],
+     "answers": [
+      "Nous ne sommes pas sortis."
+     ],
+     "explain": "Ne + sommes + pas."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Remets les mots dans l'ordre.",
+     "words": [
+      "levé",
+      "s'est",
+      "Thomas",
+      "tôt",
+      "très"
+     ],
+     "answers": [
+      "Thomas s'est levé très tôt."
+     ],
+     "explain": "Se antes del auxiliar."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Remets les mots dans l'ordre.",
+     "words": [
+      "part",
+      "quelle",
+      "à",
+      "heure",
+      "l'avion"
+     ],
+     "answers": [
+      "À quelle heure part l'avion?",
+      "À quelle heure l'avion part?"
+     ],
+     "explain": "Pregunta con la hora."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Remets les mots dans l'ordre.",
+     "words": [
+      "une",
+      "voudrais",
+      "double",
+      "je",
+      "chambre"
+     ],
+     "answers": [
+      "Je voudrais une chambre double."
+     ],
+     "explain": "El adjetivo double va después."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Traduce las frases.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Ella llegó ayer.",
+     "answers": [
+      "Elle est arrivée hier.",
+      "Hier, elle est arrivée."
+     ],
+     "explain": "Femenino: arrivée."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Fuimos a Lyon en tren. (dos hombres, usa nous)",
+     "answers": [
+      "Nous sommes allés à Lyon en train.",
+      "Nous sommes allés à Lyon par le train."
+     ],
+     "explain": "Être + allés."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Mi padre se levantó a las seis.",
+     "answers": [
+      "Mon père s'est levé à six heures."
+     ],
+     "explain": "Se lever con être."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "No salí anoche. (hombre)",
+     "answers": [
+      "Je ne suis pas sorti hier soir.",
+      "Hier soir, je ne suis pas sorti."
+     ],
+     "explain": "Ne… pas con être."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Quisiera un boleto de ida y vuelta.",
+     "answers": [
+      "Je voudrais un aller-retour.",
+      "Je voudrais un billet aller-retour."
+     ],
+     "explain": "Un aller-retour."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "El avión tiene retraso.",
+     "answers": [
+      "L'avion a du retard.",
+      "L'avion est en retard."
+     ],
+     "explain": "Avoir du retard / être en retard."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Mezcla de la unidad y de lo que ya sabes.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "Chloé ___ à Nice en avion.",
+     "options": [
+      "a allé",
+      "est allée",
+      "est allé"
+     ],
+     "answer": 1,
+     "explain": "Être y concordancia femenina."
+    },
+    {
+     "id": "M2",
+     "type": "choice",
+     "prompt": "Ils ___ une chambre près de la gare.",
+     "options": [
+      "sont réservé",
+      "ont réservé",
+      "ont réservés"
+     ],
+     "answer": 1,
+     "explain": "Réserver usa avoir, sin concordancia con el sujeto."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Nous ___ (rester) une semaine à Marseille. (grupo mixto)",
+     "answers": [
+      "sommes restés"
+     ],
+     "explain": "Rester usa être."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Elle ___ (visiter) le vieux port.",
+     "answers": [
+      "a visité"
+     ],
+     "explain": "Visiter usa avoir."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "Je me suis couchée à onze heures, dit Paul.",
+     "answers": [
+      "Je me suis couché à onze heures, dit Paul."
+     ],
+     "explain": "Paul es hombre: sin -e."
+    },
+    {
+     "id": "M6",
+     "type": "translate",
+     "prompt": "¿A qué hora llegaste, Inès?",
+     "answers": [
+      "À quelle heure es-tu arrivée?",
+      "Tu es arrivée à quelle heure?",
+      "À quelle heure est-ce que tu es arrivée?",
+      "À quelle heure tu es arrivée?"
+     ],
+     "explain": "Inès: arrivée."
+    },
+    {
+     "id": "M7",
+     "type": "choice",
+     "prompt": "Je ___ 25 ans.",
+     "options": [
+      "suis",
+      "ai",
+      "fais"
+     ],
+     "answer": 1,
+     "explain": "Repaso: la edad se dice con avoir."
+    },
+    {
+     "id": "M8",
+     "type": "choice",
+     "prompt": "Demain, nous allons ___ aéroport.",
+     "options": [
+      "à l'",
+      "au",
+      "à la"
+     ],
+     "answer": 0,
+     "explain": "Repaso: à + l' ante vocal."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Cuenta tu último viaje (60 a 100 palabras): adónde fuiste, cómo, cuánto tiempo te quedaste y qué hiciste.",
+   "targets": [
+    "passé composé con être",
+    "concordancia",
+    "transportes"
+   ],
+   "checklist": [
+    "Al menos tres verbos con être",
+    "La concordancia correcta si eres mujer o hablas en plural",
+    "Un medio de transporte",
+    "Cuánto tiempo te quedaste",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "L'été dernier, je suis allé à Oaxaca avec deux amis. Nous sommes partis de Puebla en car, très tôt le matin. Le voyage a duré cinq heures. Nous sommes arrivés à midi et nous sommes allés à l'hôtel. Nous sommes restés quatre nuits. On a visité le centre, on a mangé des plats délicieux et on a pris beaucoup de photos. Dimanche, nous sommes rentrés chez nous, fatigués mais contents."
+  },
+  {
+   "id": "W2",
+   "prompt": "Cuenta una mañana complicada de viaje (60 a 100 palabras) usando verbos pronominales.",
+   "targets": [
+    "pronominales en passé composé",
+    "aeropuerto o estación"
+   ],
+   "checklist": [
+    "Al menos dos verbos pronominales (se réveiller, se lever, se dépêcher…)",
+    "Una negación con ne… pas",
+    "Llegada a la estación o al aeropuerto",
+    "Cómo terminó",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "Hier, je me suis réveillée à sept heures, mais mon avion partait à neuf heures! Je me suis levée très vite et je ne me suis pas douchée. J'ai pris ma valise et mon passeport, puis je suis sortie. Je suis allée à l'aéroport en taxi. Je suis arrivée à huit heures et demie. Heureusement, le vol avait du retard. Je me suis assise et j'ai pris un café. Tout s'est bien passé."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Un week-end à Strasbourg",
+   "intro": "Lee el mensaje de Chloé a su amiga y responde.",
+   "paragraphs": [
+    "Salut Inès! Je suis rentrée hier soir de Strasbourg et je veux tout te raconter. Vendredi, je suis partie avec mon frère Hugo. Nous avons pris le train de sept heures à Paris. Le voyage a duré moins de deux heures, c'est très rapide!",
+    "Nous sommes arrivés à la gare et nous sommes allés à l'hôtel à pied. Notre chambre était petite mais jolie. L'après-midi, nous nous sommes promenés dans le vieux quartier. Nous sommes montés à la tour de la cathédrale: il y a beaucoup d'escaliers! Hugo est monté très vite, mais moi, je me suis arrêtée trois fois. En haut, la vue était magnifique et nous sommes restés longtemps.",
+    "Samedi matin, je me suis levée tôt et je suis sortie seule pour visiter le marché. Hugo est resté au lit jusqu'à onze heures. Le soir, nous avons mangé une tarte flambée dans un petit restaurant. Un délice! Après le dîner, nous sommes rentrés à l'hôtel en tramway et je me suis couchée tout de suite.",
+    "Dimanche, nous avons pris un bateau sur la rivière. Ensuite, nous sommes retournés à la gare. Malheureusement, notre train avait quarante minutes de retard. Nous sommes arrivés chez nous à minuit. Je suis fatiguée, mais très contente. Et toi, tu es partie quelque part? Bisous, Chloé"
+   ],
+   "glossary": [
+    {
+     "en": "raconter",
+     "es": "contar"
+    },
+    {
+     "en": "durer",
+     "es": "durar"
+    },
+    {
+     "en": "à pied",
+     "es": "a pie"
+    },
+    {
+     "en": "l'escalier (m.)",
+     "es": "la escalera"
+    },
+    {
+     "en": "s'arrêter",
+     "es": "detenerse"
+    },
+    {
+     "en": "la rivière",
+     "es": "el río"
+    },
+    {
+     "en": "quelque part",
+     "es": "a alguna parte"
+    },
+    {
+     "en": "malheureusement",
+     "es": "por desgracia"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Chloé est partie avec son frère.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Partió con Hugo."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Comment sont-ils allés à Strasbourg?",
+     "options": [
+      "En avion",
+      "En train",
+      "En voiture"
+     ],
+     "answer": 1,
+     "explain": "Tomaron el tren de las siete."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Comment sont-ils allés à l'hôtel?",
+     "options": [
+      "À pied",
+      "En bus",
+      "En taxi"
+     ],
+     "answer": 0,
+     "explain": "Fueron caminando."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Hugo s'est arrêté trois fois dans la tour.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "La que se detuvo fue Chloé."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Samedi matin, qui est allé au marché?",
+     "options": [
+      "Hugo",
+      "Chloé",
+      "Les deux"
+     ],
+     "answer": 1,
+     "explain": "Salió sola."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Hugo est ___ au lit jusqu'à onze heures.",
+     "answers": [
+      "resté"
+     ],
+     "explain": "Rester, masculino."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Le train du retour était à l'heure.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Tenía 40 minutos de retraso."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "Me quedé en el hotel. (mujer)",
+     "answers": [
+      "Je suis restée à l'hôtel.",
+      "Je suis restée dans l'hôtel."
+     ],
+     "explain": "Rester con être."
+    }
+   ]
+  },
+  "listening": {
+   "title": "À l'accueil de l'hôtel",
+   "intro": "Escucha la conversación en la recepción. Puedes repetirla.",
+   "lines": [
+    {
+     "who": "Réceptionniste",
+     "voice": "glassy",
+     "text": "Bonsoir, madame. Je peux vous aider?"
+    },
+    {
+     "who": "Inès",
+     "voice": "airy",
+     "text": "Bonsoir. J'ai une réservation au nom de Martin."
+    },
+    {
+     "who": "Réceptionniste",
+     "voice": "glassy",
+     "text": "Martin... Oui, une chambre double pour trois nuits."
+    },
+    {
+     "who": "Inès",
+     "voice": "airy",
+     "text": "Trois nuits? Non, nous restons deux nuits."
+    },
+    {
+     "who": "Réceptionniste",
+     "voice": "glassy",
+     "text": "Excusez-moi. Deux nuits, c'est noté. Vous êtes venus en avion?"
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Non, nous sommes venus en car. Et il est arrivé avec une heure de retard."
+    },
+    {
+     "who": "Réceptionniste",
+     "voice": "glassy",
+     "text": "Oh, vous devez être fatigués!"
+    },
+    {
+     "who": "Inès",
+     "voice": "airy",
+     "text": "Oui, nous nous sommes levés à cinq heures ce matin."
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Le petit-déjeuner est compris?"
+    },
+    {
+     "who": "Réceptionniste",
+     "voice": "glassy",
+     "text": "Oui, de sept heures à dix heures."
+    },
+    {
+     "who": "Réceptionniste",
+     "voice": "glassy",
+     "text": "Voici la clé. Chambre douze, au premier étage."
+    },
+    {
+     "who": "Inès",
+     "voice": "airy",
+     "text": "Merci beaucoup. Bonne soirée!"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "La réservation est au nom de…",
+     "options": [
+      "Martin",
+      "Moreau",
+      "Marin"
+     ],
+     "answer": 0,
+     "explain": "Lo dice Inès."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Combien de nuits restent-ils?",
+     "options": [
+      "Une",
+      "Deux",
+      "Trois"
+     ],
+     "answer": 1,
+     "explain": "Inès corrige al recepcionista."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Ils sont venus…",
+     "options": [
+      "en avion",
+      "en car",
+      "en voiture"
+     ],
+     "answer": 1,
+     "explain": "Lo dice Karim."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Ils se sont levés à…",
+     "options": [
+      "cinq heures",
+      "sept heures",
+      "dix heures"
+     ],
+     "answer": 0,
+     "explain": "Se levantaron a las cinco."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Le petit-déjeuner est compris.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "El recepcionista dice oui."
+    },
+    {
+     "id": "L6",
+     "type": "gap",
+     "prompt": "La chambre est au premier ___.",
+     "answers": [
+      "étage"
+     ],
+     "explain": "Étage = piso."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "J'ai une réservation au nom de Martin.",
+     "answers": [
+      "J'ai une réservation au nom de Martin."
+     ],
+     "explain": "Au nom de = a nombre de."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Nous sommes venus en car.",
+     "answers": [
+      "Nous sommes venus en car."
+     ],
+     "explain": "Venir con être."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Le petit-déjeuner est compris?",
+     "answers": [
+      "Le petit-déjeuner est compris?"
+     ],
+     "explain": "Compris = incluido."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Nous nous sommes levés à cinq heures.",
+     "answers": [
+      "Nous nous sommes levés à cinq heures."
+     ],
+     "explain": "Pronominal: nous nous sommes."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta tu último viaje: adónde fuiste, con quién y cómo.",
+     "questions": [
+      "Où es-tu allé pendant tes dernières vacances?",
+      "Avec qui es-tu parti?",
+      "Comment es-tu allé là-bas?"
+     ],
+     "model": "Je suis allé à Mérida avec ma famille. Nous sommes partis en avion et nous sommes restés une semaine. C'était super.",
+     "checklist": [
+      "Usa être con aller, partir y rester",
+      "Di con quién",
+      "Di el transporte"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Cuenta qué hiciste esta mañana.",
+     "questions": [
+      "À quelle heure tu t'es réveillé?",
+      "Tu t'es levé tout de suite?",
+      "À quelle heure es-tu sorti de la maison?"
+     ],
+     "model": "Je me suis réveillé à six heures et demie. Je ne me suis pas levé tout de suite. Ensuite, je me suis douché et je suis sorti à huit heures.",
+     "checklist": [
+      "Al menos dos verbos pronominales",
+      "Una negación",
+      "Las horas"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Estás en la recepción de un hotel: saluda, di tu reservación y haz una pregunta.",
+     "questions": [
+      "Bonsoir, je peux vous aider?",
+      "Vous restez combien de nuits?",
+      "Vous avez des questions?"
+     ],
+     "model": "Bonsoir. J'ai une réservation au nom de Lopez, pour deux nuits. Le petit-déjeuner est compris? À quelle heure est-ce qu'il commence?",
+     "checklist": [
+      "Saluda",
+      "Au nom de…",
+      "Una pregunta completa"
+     ]
+    }
+   ],
+   "repeat": [
+    "Je suis arrivé hier soir.",
+    "Ils sont partis en avion.",
+    "Nous nous sommes levés tôt.",
+    "Les hôtels sont complets.",
+    "Elle est allée à la gare.",
+    "Un aller-retour, s'il vous plaît."
+   ]
+  }
+ }
+}

@@ -1,0 +1,1385 @@
+{
+ "id": "fr-b1-08",
+ "level": "B1",
+ "n": 8,
+ "title": "Innovations",
+ "goals": [
+  "Formar y usar el gérondif (en + -ant) para decir cómo, cuándo o con qué condición ocurre algo.",
+  "Reconocer y usar el participe présent en textos escritos.",
+  "Explicar causas con parce que, puisque, comme, grâce à y à cause de.",
+  "Expresar consecuencias con donc, alors, c'est pourquoi y si bien que.",
+  "Hablar de aparatos, inventos e investigación.",
+  "Presentar un invento y opinar sobre la tecnología."
+ ],
+ "learn": [
+  {
+   "id": "g-gerondif",
+   "kind": "grammar",
+   "title": "El gérondif: en + -ant",
+   "html": "<p>El <strong>gérondif</strong> (<em>en + verbo en -ant</em>) expresa simultaneidad, modo, medio o condición. El sujeto es el mismo de la oración principal.</p><p>Formación: la raíz de <em>nous</em> en presente + <strong>-ant</strong>.</p><table><thead><tr><th>Infinitivo</th><th>nous</th><th>Gérondif</th></tr></thead><tbody><tr><td>parler</td><td>nous parlons</td><td>en parlant</td></tr><tr><td>finir</td><td>nous finissons</td><td>en finissant</td></tr><tr><td>faire</td><td>nous faisons</td><td>en faisant</td></tr><tr><td>prendre</td><td>nous prenons</td><td>en prenant</td></tr><tr><td>être</td><td>(irregular)</td><td>en étant</td></tr><tr><td>avoir</td><td>(irregular)</td><td>en ayant</td></tr><tr><td>savoir</td><td>(irregular)</td><td>en sachant</td></tr></tbody></table><ul><li>Al mismo tiempo: <em>Il travaille <strong>en écoutant</strong> de la musique.</em></li><li>Cómo: <em>J'ai appris le code <strong>en regardant</strong> des vidéos.</em></li><li>Condición: <em><strong>En lisant</strong> la notice, tu comprendras.</em></li><li>Pronominales: <em>en <strong>me</strong> levant, en <strong>nous</strong> connectant</em>.</li></ul>",
+   "watch": [
+    {
+     "wrong": "J'apprends en faire des erreurs.",
+     "right": "J'apprends en faisant des erreurs.",
+     "why": "Después de este en va la forma -ant, no el infinitivo."
+    },
+    {
+     "wrong": "Il est travaillant sur un robot.",
+     "right": "Il travaille sur un robot.",
+     "why": "El francés no tiene estar + gerundio; usa el presente o être en train de."
+    },
+    {
+     "wrong": "Il chante en travaillent.",
+     "right": "Il chante en travaillant.",
+     "why": "La terminación es -ant, invariable."
+    }
+   ]
+  },
+  {
+   "id": "g-participe",
+   "kind": "grammar",
+   "title": "El participe présent",
+   "html": "<p>El <strong>participe présent</strong> (la forma en <em>-ant</em> sin <em>en</em>) aparece sobre todo en la escritura. Equivale a una oración con <em>qui</em> o expresa causa. Es invariable.</p><table><thead><tr><th>Con participe</th><th>Equivale a</th></tr></thead><tbody><tr><td>une application <strong>permettant</strong> de payer</td><td>une application <strong>qui permet</strong> de payer</td></tr><tr><td>des robots <strong>travaillant</strong> la nuit</td><td>des robots <strong>qui travaillent</strong> la nuit</td></tr><tr><td><strong>Étant</strong> malade, il reste chez lui.</td><td><strong>Comme</strong> il est malade, il reste chez lui.</td></tr><tr><td><strong>N'ayant</strong> pas de réseau, j'ai attendu.</td><td><strong>Comme</strong> je n'avais pas de réseau, j'ai attendu.</td></tr></tbody></table><ul><li>Sin <em>en</em>, describe un sustantivo o da la causa; con <em>en</em> (gérondif), dice cómo o cuándo.</li><li>Los adjetivos en <em>-ant</em> sí concuerdan: <em>des idées <strong>intéressantes</strong></em>.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Une machine permettante de recycler.",
+     "right": "Une machine permettant de recycler.",
+     "why": "El participe présent no concuerda."
+    },
+    {
+     "wrong": "Des résultats surprenant.",
+     "right": "Des résultats surprenants.",
+     "why": "Aquí es adjetivo: sí concuerda."
+    },
+    {
+     "wrong": "On cherche une personne sachante programmer.",
+     "right": "On cherche une personne sachant programmer.",
+     "why": "Participe présent invariable."
+    }
+   ]
+  },
+  {
+   "id": "g-cause",
+   "kind": "grammar",
+   "title": "Expresar la causa",
+   "html": "<table><thead><tr><th>Conector</th><th>Uso</th><th>Ejemplo</th></tr></thead><tbody><tr><td><strong>parce que</strong></td><td>responde a pourquoi</td><td>Je reste parce que je travaille.</td></tr><tr><td><strong>puisque</strong></td><td>causa que el otro ya conoce (ya que)</td><td>Puisque tu es là, aide-moi.</td></tr><tr><td><strong>comme</strong></td><td>causa al inicio de la frase (como)</td><td>Comme il pleut, je prends le bus.</td></tr><tr><td><strong>grâce à</strong> + nombre</td><td>causa positiva</td><td>Grâce à Internet, je travaille chez moi.</td></tr><tr><td><strong>à cause de</strong> + nombre</td><td>causa negativa</td><td>À cause d'une panne, tout s'est arrêté.</td></tr></tbody></table><p>Recuerda: <em>à cause <strong>du</strong> virus, grâce <strong>aux</strong> chercheurs</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Grâce à la panne, j'ai perdu mon travail.",
+     "right": "À cause de la panne, j'ai perdu mon travail.",
+     "why": "Algo negativo → à cause de."
+    },
+    {
+     "wrong": "Parce que de la pluie, je reste.",
+     "right": "À cause de la pluie, je reste.",
+     "why": "Parce que va con verbo; con sustantivo, à cause de."
+    },
+    {
+     "wrong": "Grâce à le robot, c'est facile.",
+     "right": "Grâce au robot, c'est facile.",
+     "why": "à + le = au."
+    }
+   ]
+  },
+  {
+   "id": "g-consequence",
+   "kind": "grammar",
+   "title": "Expresar la consecuencia",
+   "html": "<table><thead><tr><th>Conector</th><th>Español</th><th>Ejemplo</th></tr></thead><tbody><tr><td><strong>donc</strong></td><td>así que, por lo tanto</td><td>La batterie est vide, donc je la charge.</td></tr><tr><td><strong>alors</strong></td><td>entonces (oral)</td><td>Il n'y a pas de réseau, alors j'attends.</td></tr><tr><td><strong>c'est pourquoi</strong></td><td>por eso</td><td>Ce moteur pollue peu; c'est pourquoi on l'utilise.</td></tr><tr><td><strong>c'est pour ça que</strong></td><td>por eso (oral)</td><td>J'étais fatigué, c'est pour ça que je suis parti.</td></tr><tr><td><strong>si bien que</strong></td><td>de modo que</td><td>Le robot est rapide, si bien que tout est prêt.</td></tr></tbody></table><p>Causa vs. consecuencia: <em>Je suis parti <strong>parce que</strong> j'étais fatigué.</em> / <em>J'étais fatigué, <strong>donc</strong> je suis parti.</em></p>",
+   "watch": [
+    {
+     "wrong": "Il pleut, por eso je reste.",
+     "right": "Il pleut, c'est pourquoi je reste.",
+     "why": "Por eso = c'est pourquoi."
+    },
+    {
+     "wrong": "C'est pour ça je suis venu.",
+     "right": "C'est pour ça que je suis venu.",
+     "why": "No olvides que."
+    },
+    {
+     "wrong": "Le réseau est coupé, pourquoi je ne peux pas travailler.",
+     "right": "Le réseau est coupé, c'est pourquoi je ne peux pas travailler.",
+     "why": "Pourquoi solo pregunta."
+    }
+   ]
+  },
+  {
+   "id": "v-techno",
+   "kind": "vocab",
+   "title": "Tecnología",
+   "words": [
+    {
+     "id": "w-appareil",
+     "en": "l'appareil (m.)",
+     "es": "el aparato",
+     "example": "Cet appareil consomme peu."
+    },
+    {
+     "id": "w-ordinateur",
+     "en": "l'ordinateur (m.)",
+     "es": "la computadora",
+     "example": "Mon ordinateur est lent."
+    },
+    {
+     "id": "w-logiciel",
+     "en": "le logiciel",
+     "es": "el programa, el software",
+     "example": "Ce logiciel est gratuit."
+    },
+    {
+     "id": "w-application",
+     "en": "l'application (f.)",
+     "es": "la aplicación",
+     "example": "L'application indique les trajets."
+    },
+    {
+     "id": "w-donnees",
+     "en": "les données (f.)",
+     "es": "los datos",
+     "example": "Les données sont protégées."
+    },
+    {
+     "id": "w-ecran",
+     "en": "l'écran (m.)",
+     "es": "la pantalla",
+     "example": "L'écran est cassé."
+    },
+    {
+     "id": "w-batterie",
+     "en": "la batterie",
+     "es": "la batería, la pila",
+     "example": "La batterie est vide."
+    },
+    {
+     "id": "w-recharger",
+     "en": "recharger",
+     "es": "recargar",
+     "example": "Je recharge mon téléphone."
+    },
+    {
+     "id": "w-telecharger",
+     "en": "télécharger",
+     "es": "descargar",
+     "example": "J'ai téléchargé le document."
+    },
+    {
+     "id": "w-brancher",
+     "en": "brancher",
+     "es": "conectar, enchufar",
+     "example": "Branche la prise."
+    },
+    {
+     "id": "w-panne",
+     "en": "la panne",
+     "es": "la avería, la falla",
+     "example": "Il y a une panne d'électricité."
+    },
+    {
+     "id": "w-reseau",
+     "en": "le réseau",
+     "es": "la red, la señal",
+     "example": "Il n'y a pas de réseau ici."
+    },
+    {
+     "id": "w-robot",
+     "en": "le robot",
+     "es": "el robot",
+     "example": "Le robot nettoie le sol."
+    },
+    {
+     "id": "w-motdepasse",
+     "en": "le mot de passe",
+     "es": "la contraseña",
+     "example": "J'ai oublié mon mot de passe."
+    }
+   ]
+  },
+  {
+   "id": "v-science",
+   "kind": "vocab",
+   "title": "Ciencia e innovación",
+   "words": [
+    {
+     "id": "w-chercheur",
+     "en": "le chercheur / la chercheuse",
+     "es": "el investigador / la investigadora",
+     "example": "La chercheuse étudie les abeilles."
+    },
+    {
+     "id": "w-recherche",
+     "en": "la recherche",
+     "es": "la investigación",
+     "example": "La recherche avance vite."
+    },
+    {
+     "id": "w-decouverte",
+     "en": "la découverte",
+     "es": "el descubrimiento",
+     "example": "C'est une découverte importante."
+    },
+    {
+     "id": "w-inventer",
+     "en": "inventer",
+     "es": "inventar",
+     "example": "Qui a inventé cet outil?"
+    },
+    {
+     "id": "w-invention",
+     "en": "l'invention (f.)",
+     "es": "el invento",
+     "example": "Son invention est simple."
+    },
+    {
+     "id": "w-experience",
+     "en": "l'expérience (f.)",
+     "es": "el experimento",
+     "example": "L'expérience a réussi."
+    },
+    {
+     "id": "w-laboratoire",
+     "en": "le laboratoire",
+     "es": "el laboratorio",
+     "example": "Elle travaille dans un laboratoire."
+    },
+    {
+     "id": "w-energie",
+     "en": "l'énergie (f.) solaire",
+     "es": "la energía solar",
+     "example": "L'énergie solaire est propre."
+    },
+    {
+     "id": "w-capteur",
+     "en": "le capteur",
+     "es": "el sensor",
+     "example": "Un capteur mesure l'humidité."
+    },
+    {
+     "id": "w-progres",
+     "en": "le progrès",
+     "es": "el progreso, el avance",
+     "example": "La médecine fait des progrès."
+    },
+    {
+     "id": "w-ameliorer",
+     "en": "améliorer",
+     "es": "mejorar",
+     "example": "Ce système améliore la sécurité."
+    },
+    {
+     "id": "w-economiser",
+     "en": "économiser",
+     "es": "ahorrar",
+     "example": "On économise de l'eau."
+    },
+    {
+     "id": "w-intelligence",
+     "en": "l'intelligence artificielle (f.)",
+     "es": "la inteligencia artificial",
+     "example": "L'intelligence artificielle traduit des textes."
+    }
+   ]
+  },
+  {
+   "id": "e-innov",
+   "kind": "expressions",
+   "title": "Presentar un invento y opinar",
+   "html": "<table><thead><tr><th>Para…</th><th>En francés</th></tr></thead><tbody><tr><td>presentar</td><td>Il s'agit d'un appareil qui…</td></tr><tr><td>decir para qué sirve</td><td>Il sert à économiser de l'eau. / Il permet de…</td></tr><tr><td>explicar cómo funciona</td><td>Il fonctionne en utilisant l'énergie solaire.</td></tr><tr><td>señalar una ventaja</td><td>Le grand avantage, c'est que…</td></tr><tr><td>señalar un inconveniente</td><td>L'inconvénient, c'est que…</td></tr><tr><td>opinar</td><td>À mon avis, c'est un vrai progrès.</td></tr><tr><td>mostrar prudencia</td><td>Ça dépend de la façon dont on l'utilise.</td></tr></tbody></table>"
+  },
+  {
+   "id": "s-nasales",
+   "kind": "strategy",
+   "title": "Pronunciación: las vocales nasales en -ant",
+   "html": "<p>En <em>-ant, -ent, -an, -en</em> la vocal es nasal y la <em>n</em> y la <em>t</em> no se pronuncian.</p><table><thead><tr><th>Sonido</th><th>Se escribe</th><th>Ejemplos</th></tr></thead><tbody><tr><td>como una a nasal</td><td>an, am, en, em</td><td>en parlant, l'écran, le temps</td></tr><tr><td>como una e nasal</td><td>in, ain, ein, un</td><td>le matin, demain, plein, inventer</td></tr><tr><td>como una o nasal</td><td>on, om</td><td>l'invention, le son</td></tr></tbody></table><ul><li>Ante vocal hay liaison con <em>en</em>: <em>en‿utilisant</em> se oye <em>an-nu-ti-li-zan</em>.</li><li>No confundas <em>parlant</em> con <em>parlante</em>: en el femenino sí suena la <em>t</em>.</li></ul>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Gérondif",
+   "instructions": "Forma el gérondif o corrige.",
+   "topic": "g-gerondif",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Elle écoute la radio ___ (conduire).",
+     "answers": [
+      "en conduisant"
+     ],
+     "explain": "nous conduisons → en conduisant."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Il a appris l'anglais ___ (regarder) des séries.",
+     "answers": [
+      "en regardant"
+     ],
+     "explain": "Medio: en + -ant."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "___ (faire) attention, tu éviteras la panne.",
+     "answers": [
+      "En faisant"
+     ],
+     "explain": "Condición: en faisant."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "___ (savoir) cela, tu comprendras mieux le logiciel.",
+     "answers": [
+      "En sachant"
+     ],
+     "explain": "Savoir → sachant (irregular)."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "Je me suis blessé ___ l'appareil.",
+     "options": [
+      "en réparant",
+      "en réparer",
+      "en réparé"
+     ],
+     "answer": 0,
+     "explain": "en + participio presente."
+    },
+    {
+     "id": "A6",
+     "type": "fix",
+     "prompt": "On économise de l'énergie en éteindre les écrans.",
+     "answers": [
+      "On économise de l'énergie en éteignant les écrans."
+     ],
+     "explain": "nous éteignons → en éteignant."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Il est parlant avec la chercheuse.",
+     "answers": [
+      "Il parle avec la chercheuse.",
+      "Il est en train de parler avec la chercheuse."
+     ],
+     "explain": "No existe estar + gerundio."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Participe présent",
+   "instructions": "Completa o elige.",
+   "topic": "g-participe",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Un robot ___ (nettoyer) les vitres a été présenté hier.",
+     "answers": [
+      "nettoyant"
+     ],
+     "explain": "= qui nettoie."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "C'est une application ___ (permettre) de traduire des menus.",
+     "answers": [
+      "permettant"
+     ],
+     "explain": "= qui permet."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "___ (être) en panne, l'ascenseur ne sera pas utilisé.",
+     "answers": [
+      "Étant"
+     ],
+     "explain": "Causa: étant."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "N'___ (avoir) pas de réseau, nous avons attendu.",
+     "answers": [
+      "ayant"
+     ],
+     "explain": "Avoir → ayant."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Des capteurs ___ la température sont installés.",
+     "options": [
+      "mesurant",
+      "mesurants",
+      "mesurante"
+     ],
+     "answer": 0,
+     "explain": "El participe présent es invariable."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "Ces découvertes sont très ___.",
+     "options": [
+      "surprenant",
+      "surprenantes",
+      "surprenants"
+     ],
+     "answer": 1,
+     "explain": "Adjetivo: concuerda con découvertes."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Nous cherchons des étudiants parlants français.",
+     "answers": [
+      "Nous cherchons des étudiants parlant français."
+     ],
+     "explain": "Participe présent: sin -s."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "La causa",
+   "instructions": "Completa con parce que, puisque, comme, grâce à o à cause de según la pista.",
+   "topic": "g-cause",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "___ son panneau solaire, la maison produit son électricité. (causa positiva)",
+     "answers": [
+      "Grâce à"
+     ],
+     "explain": "Causa positiva."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "___ d'une panne, le laboratoire a perdu ses données. (causa negativa)",
+     "answers": [
+      "À cause"
+     ],
+     "explain": "à cause de."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "___ tu connais bien ce logiciel, explique-le-moi. (ya que, los dos lo sabemos)",
+     "answers": [
+      "Puisque"
+     ],
+     "explain": "Causa conocida."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "___ il n'y avait pas de réseau, j'ai écrit une lettre. (como, al inicio)",
+     "answers": [
+      "Comme"
+     ],
+     "explain": "Comme al inicio."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "Grâce ___ progrès de la médecine, on vit plus longtemps.",
+     "options": [
+      "aux",
+      "à les",
+      "au de"
+     ],
+     "answer": 0,
+     "explain": "à + les = aux."
+    },
+    {
+     "id": "C6",
+     "type": "choice",
+     "prompt": "Pourquoi est-ce que tu recharges ton téléphone? — ___ la batterie est vide.",
+     "options": [
+      "Parce que",
+      "À cause de",
+      "Grâce à"
+     ],
+     "answer": 0,
+     "explain": "Respuesta a pourquoi con verbo."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Grâce à la panne, nous n'avons pas pu travailler.",
+     "answers": [
+      "À cause de la panne, nous n'avons pas pu travailler."
+     ],
+     "explain": "Consecuencia negativa."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "La consecuencia",
+   "instructions": "Completa o elige el conector.",
+   "topic": "g-consequence",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "La batterie est vide, ___ je ne peux pas t'appeler. (así que; una palabra con d)",
+     "answers": [
+      "donc"
+     ],
+     "explain": "Donc."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Ce capteur est précis, c'est ___ on l'utilise à l'hôpital. (por eso)",
+     "answers": [
+      "pourquoi"
+     ],
+     "explain": "C'est pourquoi."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "J'ai oublié mon mot de passe, c'est pour ça ___ je t'écris.",
+     "answers": [
+      "que"
+     ],
+     "explain": "C'est pour ça que."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "Le robot travaille vite, ___ tout est prêt à midi.",
+     "options": [
+      "si bien que",
+      "parce que",
+      "puisque"
+     ],
+     "answer": 0,
+     "explain": "Consecuencia."
+    },
+    {
+     "id": "D5",
+     "type": "choice",
+     "prompt": "¿Cuál indica causa y no consecuencia?",
+     "options": [
+      "donc",
+      "puisque",
+      "c'est pourquoi"
+     ],
+     "answer": 1,
+     "explain": "Puisque introduce la causa."
+    },
+    {
+     "id": "D6",
+     "type": "fix",
+     "prompt": "Il n'y a plus de réseau, pourquoi je sors.",
+     "answers": [
+      "Il n'y a plus de réseau, c'est pourquoi je sors.",
+      "Il n'y a plus de réseau, donc je sors.",
+      "Il n'y a plus de réseau, alors je sors."
+     ],
+     "explain": "Pourquoi solo pregunta."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Tecnología",
+   "instructions": "Completa con la palabra adecuada.",
+   "topic": "v-techno",
+   "items": [
+    {
+     "id": "E1",
+     "type": "gap",
+     "prompt": "J'ai oublié mon mot de ___ et je ne peux pas entrer.",
+     "answers": [
+      "passe"
+     ],
+     "explain": "Mot de passe."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Il faut ___ le téléphone, la batterie est vide. (recargar)",
+     "answers": [
+      "recharger"
+     ],
+     "explain": "Recharger."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Un programme informatique, c'est…",
+     "options": [
+      "un logiciel",
+      "un écran",
+      "une panne"
+     ],
+     "answer": 0,
+     "explain": "Logiciel = software."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "L'___ de mon portable est cassé. (pantalla)",
+     "answers": [
+      "écran"
+     ],
+     "explain": "L'écran."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Je vais ___ cette application. (descargar)",
+     "answers": [
+      "télécharger"
+     ],
+     "explain": "Télécharger."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "Sans électricité à cause d'un problème, il y a…",
+     "options": [
+      "un réseau",
+      "une panne",
+      "un appareil"
+     ],
+     "answer": 1,
+     "explain": "Panne = falla."
+    },
+    {
+     "id": "E7",
+     "type": "fix",
+     "prompt": "Mon computateur ne marche plus.",
+     "answers": [
+      "Mon ordinateur ne marche plus."
+     ],
+     "explain": "Computadora = ordinateur."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Ciencia e innovación",
+   "instructions": "Completa con la palabra adecuada.",
+   "topic": "v-science",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "La ___ travaille dans un laboratoire. (investigadora)",
+     "answers": [
+      "chercheuse"
+     ],
+     "explain": "Femenino de chercheur."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Cette ___ pourrait sauver des vies. (descubrimiento)",
+     "answers": [
+      "découverte"
+     ],
+     "explain": "La découverte."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "Pour vérifier une idée, les scientifiques font une…",
+     "options": [
+      "expérience",
+      "invention",
+      "énergie"
+     ],
+     "answer": 0,
+     "explain": "Expérience = experimento."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Avec ce système, on ___ beaucoup d'eau. (ahorrar; con on)",
+     "answers": [
+      "économise"
+     ],
+     "explain": "On + 3.ª persona."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Le ___ mesure l'humidité du sol. (sensor)",
+     "answers": [
+      "capteur"
+     ],
+     "explain": "Le capteur."
+    },
+    {
+     "id": "F6",
+     "type": "fix",
+     "prompt": "La médecine fait des progrèses.",
+     "answers": [
+      "La médecine fait des progrès."
+     ],
+     "explain": "Progrès no cambia en plural."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las oraciones",
+   "instructions": "Forma oraciones correctas.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "en",
+      "travaille",
+      "Il",
+      "de la musique",
+      "écoutant"
+     ],
+     "answers": [
+      "Il travaille en écoutant de la musique."
+     ],
+     "explain": "en + -ant."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "permettant",
+      "une application",
+      "C'est",
+      "de payer"
+     ],
+     "answers": [
+      "C'est une application permettant de payer."
+     ],
+     "explain": "Participe tras el sustantivo."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "à cause de",
+      "est",
+      "Le train",
+      "la panne",
+      "en retard"
+     ],
+     "answers": [
+      "Le train est en retard à cause de la panne."
+     ],
+     "explain": "à cause de + sustantivo."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "la batterie",
+      "est",
+      "donc",
+      "vide,",
+      "je la recharge"
+     ],
+     "answers": [
+      "La batterie est vide, donc je la recharge."
+     ],
+     "explain": "Causa + donc + consecuencia."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "grâce à",
+      "de l'eau",
+      "ce capteur",
+      "On économise"
+     ],
+     "answers": [
+      "On économise de l'eau grâce à ce capteur.",
+      "Grâce à ce capteur, on économise de l'eau."
+     ],
+     "explain": "grâce à + sustantivo."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "il pleut,",
+      "Comme",
+      "le bus",
+      "je prends"
+     ],
+     "answers": [
+      "Comme il pleut, je prends le bus."
+     ],
+     "explain": "Comme al inicio."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Escribe la oración en francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Aprendí viendo videos.",
+     "answers": [
+      "J'ai appris en regardant des vidéos."
+     ],
+     "explain": "en regardant."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Gracias a Internet, trabajo en mi casa.",
+     "answers": [
+      "Grâce à Internet, je travaille chez moi.",
+      "Grâce à Internet je travaille à la maison.",
+      "Je travaille chez moi grâce à Internet.",
+      "Je travaille à la maison grâce à Internet."
+     ],
+     "explain": "grâce à."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "La computadora no funciona, así que uso mi teléfono.",
+     "answers": [
+      "L'ordinateur ne marche pas, donc j'utilise mon téléphone.",
+      "L'ordinateur ne fonctionne pas, donc j'utilise mon téléphone.",
+      "Mon ordinateur ne marche pas, donc j'utilise mon téléphone.",
+      "Mon ordinateur ne fonctionne pas, donc j'utilise mon téléphone."
+     ],
+     "explain": "donc."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Es una máquina que permite ahorrar agua.",
+     "answers": [
+      "C'est une machine qui permet d'économiser de l'eau.",
+      "C'est une machine permettant d'économiser de l'eau."
+     ],
+     "explain": "permettre de."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Como estoy cansada, me voy a acostar.",
+     "answers": [
+      "Comme je suis fatiguée, je vais me coucher."
+     ],
+     "explain": "Comme al inicio."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Olvidé mi contraseña.",
+     "answers": [
+      "J'ai oublié mon mot de passe."
+     ],
+     "explain": "Mot de passe."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Repasa la unidad y algo de unidades anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "La rue ___ (mener) à la gare est fermée.",
+     "explain": "Participe présent = qui mène.",
+     "answers": [
+      "menant"
+     ]
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Il s'est cassé le bras en ___ (descendre) l'escalier.",
+     "answers": [
+      "descendant"
+     ],
+     "explain": "nous descendons → descendant."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "C'est l'outil ___ les chercheurs ont besoin.",
+     "options": [
+      "que",
+      "dont",
+      "qui"
+     ],
+     "answer": 1,
+     "explain": "Repaso: avoir besoin de → dont."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "___ m'inquiète, c'est la protection des données.",
+     "answers": [
+      "Ce qui"
+     ],
+     "explain": "Repaso: sujeto → ce qui."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "À cause de le réseau, rien ne marche.",
+     "answers": [
+      "À cause du réseau, rien ne marche."
+     ],
+     "explain": "de + le = du."
+    },
+    {
+     "id": "M6",
+     "type": "translate",
+     "prompt": "Mientras caminaba, escuchaba un podcast. (usa en + -ant)",
+     "answers": [
+      "En marchant, j'écoutais un podcast."
+     ],
+     "explain": "Simultaneidad."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Il faut que nous ___ (protéger) nos données.",
+     "answers": [
+      "protégions"
+     ],
+     "explain": "Repaso: subjonctif tras il faut que."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "Si nous avions plus d'argent, nous ___ (financer) cette recherche.",
+     "answers": [
+      "financerions"
+     ],
+     "explain": "Repaso: si + imparfait → conditionnel."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Presenta un invento que haya cambiado tu vida diaria: qué es, cómo funciona y qué consecuencias tiene (120 a 180 palabras).",
+   "targets": [
+    "gérondif",
+    "causa",
+    "consecuencia",
+    "vocabulario de tecnología"
+   ],
+   "checklist": [
+    "Presenta el objeto y para qué sirve",
+    "Al menos dos gérondifs",
+    "Una causa (grâce à, à cause de, parce que)",
+    "Una consecuencia (donc, c'est pourquoi, si bien que)",
+    "Un inconveniente",
+    "Entre 120 y 180 palabras"
+   ],
+   "model": "L'invention qui a le plus changé ma vie quotidienne est sans doute le téléphone portable. Il s'agit d'un petit appareil permettant de parler, de travailler et de s'informer presque partout.\nGrâce à lui, je gagne beaucoup de temps. Par exemple, je consulte mes messages en attendant le bus et j'apprends du vocabulaire en écoutant des podcasts. Comme il indique aussi les trajets, je ne me perds plus dans les grandes villes.\nPourtant, il y a des inconvénients. La batterie se vide vite, c'est pourquoi je dois toujours chercher une prise. De plus, à cause des nombreuses notifications, j'ai du mal à me concentrer. Je regarde souvent l'écran sans raison, si bien que je me couche trop tard.\nÀ mon avis, c'est un vrai progrès, mais tout dépend de la façon dont on l'utilise. J'essaie donc de l'éteindre pendant les repas."
+  },
+  {
+   "id": "W2",
+   "prompt": "¿La inteligencia artificial mejora la vida? Da tu opinión con una ventaja, un riesgo y un ejemplo (120 a 180 palabras).",
+   "targets": [
+    "causa y consecuencia",
+    "participe présent",
+    "gérondif",
+    "opinión"
+   ],
+   "checklist": [
+    "Da tu opinión (à mon avis, je pense que)",
+    "Una ventaja con grâce à",
+    "Un riesgo con à cause de o parce que",
+    "Un participe présent o gérondif",
+    "Un ejemplo concreto",
+    "Entre 120 y 180 palabras"
+   ],
+   "model": "À mon avis, l'intelligence artificielle peut améliorer la vie, à condition de rester un outil. Elle est déjà présente partout, dans les téléphones comme dans les hôpitaux.\nSon principal avantage est la rapidité. Grâce à elle, des chercheurs analysent en quelques heures des données demandant autrefois des mois de travail. Dans mon cas, je l'utilise en préparant mes présentations: elle me propose un plan et corrige certaines fautes.\nCependant, il existe des risques. Comme ces logiciels répondent avec beaucoup d'assurance, on croit facilement tout ce qu'ils disent. Or, ils se trompent parfois, c'est pourquoi il faut toujours vérifier les informations. Je pense aussi qu'à cause de cette facilité, certains élèves risquent de moins réfléchir.\nEn conclusion, je ne suis ni pour ni contre. Nous devons apprendre à l'utiliser en gardant notre esprit critique."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Un potager qui parle",
+   "intro": "Lee este artículo sobre un invento de unos estudiantes y contesta.",
+   "paragraphs": [
+    "Dans un petit village près de Toulouse, trois étudiants ont mis au point un système capable de dire aux jardiniers quand arroser leurs légumes. L'idée est née pendant l'été, alors que la région manquait d'eau. En visitant le potager de sa grand-mère, Inès, l'une des étudiantes, a remarqué que l'on arrosait souvent trop, ou trop tard. Beaucoup d'eau était ainsi perdue, alors que certaines plantes mouraient de soif. Inès en a parlé à deux camarades passionnés d'informatique, et ils ont décidé de chercher une solution ensemble, sans beaucoup d'argent mais avec beaucoup de curiosité.",
+    "Il s'agit d'un appareil très simple. De petits capteurs, placés dans la terre, mesurent l'humidité et la température. Ils envoient ensuite les données à une application. Quand le sol devient sec, le jardinier reçoit un message sur son téléphone. Comme l'appareil fonctionne grâce à l'énergie solaire, il n'est pas nécessaire de le brancher.",
+    "Les premiers essais n'ont pas été faciles. À cause de la pluie, plusieurs capteurs sont tombés en panne, et le réseau était très faible au fond du jardin. Puisqu'ils n'avaient pas de vrai laboratoire, ils faisaient leurs expériences dans le garage d'un ami, le soir et le week-end. Les étudiants ont donc dû protéger les appareils et améliorer le logiciel. En travaillant avec des voisins âgés, ils ont aussi compris que les messages devaient être courts et clairs.",
+    "Aujourd'hui, une quarantaine de familles utilisent le système et disent économiser environ un tiers de leur eau. Certains restent prudents. M. Roux, qui jardine depuis cinquante ans, préfère toucher la terre avec ses doigts. « Une machine donne des chiffres, explique-t-il, mais elle n'aime pas les tomates. » Inès est d'accord avec lui: la technologie doit aider le jardinier, pas le remplacer. L'équipe prépare maintenant une version destinée aux écoles, pour que les enfants apprennent en observant leurs plantes."
+   ],
+   "glossary": [
+    {
+     "en": "mettre au point",
+     "es": "desarrollar, poner a punto"
+    },
+    {
+     "en": "arroser",
+     "es": "regar"
+    },
+    {
+     "en": "la terre",
+     "es": "la tierra"
+    },
+    {
+     "en": "sec",
+     "es": "seco"
+    },
+    {
+     "en": "un essai",
+     "es": "una prueba"
+    },
+    {
+     "en": "faible",
+     "es": "débil"
+    },
+    {
+     "en": "un tiers",
+     "es": "un tercio"
+    },
+    {
+     "en": "remplacer",
+     "es": "reemplazar"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "À quoi sert l'appareil?",
+     "options": [
+      "À arroser automatiquement",
+      "À indiquer quand arroser",
+      "À vendre des légumes"
+     ],
+     "answer": 1,
+     "explain": "Il dit aux jardiniers quand arroser."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Comment l'idée est-elle née?",
+     "options": [
+      "En visitant un potager",
+      "En lisant un journal",
+      "Dans un laboratoire de Paris"
+     ],
+     "answer": 0,
+     "explain": "En visitant le potager de sa grand-mère."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Il faut brancher l'appareil chaque soir.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Il fonctionne à l'énergie solaire."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Pourquoi des capteurs sont-ils tombés en panne?",
+     "options": [
+      "À cause du soleil",
+      "À cause de la pluie",
+      "À cause des enfants"
+     ],
+     "answer": 1,
+     "explain": "À cause de la pluie."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "Les familles disent économiser environ un ___ de leur eau.",
+     "answers": [
+      "tiers"
+     ],
+     "explain": "Un tiers."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "M. Roux fait entièrement confiance à la machine.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Il préfère toucher la terre."
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "La tecnología debe ayudar al jardinero.",
+     "answers": [
+      "La technologie doit aider le jardinier.",
+      "La technologie doit aider la jardinière."
+     ],
+     "explain": "doit + infinitivo."
+    }
+   ]
+  },
+  "listening": {
+   "title": "L'invention de Karim",
+   "intro": "Léa le pregunta a Karim por su proyecto. Escucha las veces que necesites.",
+   "lines": [
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Karim, on m'a dit que tu avais inventé quelque chose!"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Inventé, c'est beaucoup dire. J'ai construit une lampe pour les cyclistes."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Une lampe? Il y en a déjà des milliers."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Oui, mais la mienne se recharge en roulant."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Ah! Donc, plus besoin de batterie à brancher?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Exactement. Elle produit son énergie grâce au mouvement de la roue."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Et comment tu as appris à faire ça?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "En regardant des vidéos et en faisant beaucoup d'erreurs."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Il y a un inconvénient?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Oui. À cause de la pluie, le premier modèle est tombé en panne."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "C'est pourquoi tu l'as protégée?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Voilà. Maintenant, elle résiste à l'eau, si bien que je peux la tester tous les jours."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Tu vas la vendre?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Pas encore. D'abord, je veux l'améliorer avec une amie ingénieure."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Qu'est-ce que Karim a construit?",
+     "options": [
+      "Un vélo électrique",
+      "Une lampe pour les cyclistes",
+      "Une application"
+     ],
+     "answer": 1,
+     "explain": "Une lampe pour les cyclistes."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Comment la lampe se recharge-t-elle?",
+     "options": [
+      "En roulant",
+      "En la branchant",
+      "Avec le soleil"
+     ],
+     "answer": 0,
+     "explain": "Elle se recharge en roulant."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Karim a appris dans une université.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "En regardant des vidéos."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Quel problème a eu le premier modèle?",
+     "options": [
+      "Il était trop cher",
+      "Il est tombé en panne à cause de la pluie",
+      "Il était trop lourd"
+     ],
+     "answer": 1,
+     "explain": "À cause de la pluie."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Karim veut l'améliorer avec une amie ___.",
+     "answers": [
+      "ingénieure"
+     ],
+     "explain": "Une amie ingénieure."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "La mienne se recharge en roulant.",
+     "answers": [
+      "La mienne se recharge en roulant."
+     ],
+     "explain": "en roulant."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Elle produit son énergie grâce au mouvement.",
+     "answers": [
+      "Elle produit son énergie grâce au mouvement."
+     ],
+     "explain": "grâce au."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Le premier modèle est tombé en panne.",
+     "answers": [
+      "Le premier modèle est tombé en panne."
+     ],
+     "explain": "Tomber en panne."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Je veux l'améliorer avec une amie.",
+     "answers": [
+      "Je veux l'améliorer avec une amie."
+     ],
+     "explain": "l' ante vocal."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Presenta un aparato o aplicación que uses todos los días.",
+     "questions": [
+      "Quel appareil ou quelle application utilisez-vous le plus?",
+      "À quoi sert-il?",
+      "Quels sont ses avantages et ses inconvénients?"
+     ],
+     "model": "J'utilise surtout une application de transport. Elle sert à trouver le trajet le plus rapide. Grâce à elle, je gagne du temps. L'inconvénient, c'est qu'elle consomme beaucoup de batterie.",
+     "checklist": [
+      "Di para qué sirve (il sert à / il permet de)",
+      "Usa grâce à o à cause de",
+      "Una ventaja y un inconveniente"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Explica cómo aprendiste a usar una tecnología.",
+     "questions": [
+      "Comment avez-vous appris à l'utiliser?",
+      "Est-ce que c'était difficile?"
+     ],
+     "model": "J'ai appris à utiliser ce logiciel en regardant des vidéos et en posant des questions à mes collègues. Au début, c'était difficile, c'est pourquoi je prenais des notes.",
+     "checklist": [
+      "Al menos dos gérondifs",
+      "Usa c'est pourquoi o donc",
+      "Usa el pasado"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Inventa un objeto útil y preséntalo.",
+     "questions": [
+      "Quelle invention aimeriez-vous créer?",
+      "Comment fonctionnerait-elle?"
+     ],
+     "model": "J'aimerais créer une bouteille contenant un filtre. Elle fonctionnerait en utilisant l'énergie solaire. Comme beaucoup de gens n'ont pas d'eau propre, ce serait un vrai progrès.",
+     "checklist": [
+      "Usa el conditionnel",
+      "Un participe présent o gérondif",
+      "Explica la causa con comme o parce que"
+     ]
+    }
+   ],
+   "repeat": [
+    "On apprend en faisant des erreurs.",
+    "C'est une application permettant de payer.",
+    "Grâce à ce capteur, on économise de l'eau.",
+    "La batterie est vide, donc je la recharge.",
+    "Comme il pleut, je prends le bus.",
+    "En lisant la notice, tu comprendras."
+   ]
+  }
+ }
+}

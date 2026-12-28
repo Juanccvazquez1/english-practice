@@ -1,0 +1,1496 @@
+{
+ "id": "fr-a2-09",
+ "level": "A2",
+ "n": 9,
+ "title": "Consommer mieux",
+ "goals": [
+  "Unir ideas con qui (sujeto) y que / qu' (complemento).",
+  "Hablar de lugares y momentos con où.",
+  "Usar tout, toute, tous y toutes con la concordancia correcta.",
+  "Hablar de basura, reciclaje y gestos ecológicos en casa.",
+  "Explicar tus compras responsables y dar consejos sencillos."
+ ],
+ "learn": [
+  {
+   "id": "g-qui",
+   "kind": "grammar",
+   "title": "El relativo qui (sujeto)",
+   "html": "<p>Un relativo une dos frases sin repetir el nombre. <strong>Qui</strong> es el <strong>sujeto</strong> del verbo que sigue: sirve para personas y cosas.</p><table><thead><tr><th>Dos frases</th><th>Con qui</th></tr></thead><tbody><tr><td>J'ai un voisin. Il recycle tout.</td><td>J'ai un voisin <strong>qui</strong> recycle tout.</td></tr><tr><td>C'est un sac. Il dure dix ans.</td><td>C'est un sac <strong>qui</strong> dure dix ans.</td></tr><tr><td>Ce sont des gens. Ils achètent local.</td><td>Ce sont des gens <strong>qui</strong> achètent local.</td></tr></tbody></table><ul><li>Después de <em>qui</em> va casi siempre <strong>el verbo</strong>.</li><li>El verbo concuerda con el antecedente: <em>les gens qui achètent</em>, <em>c'est moi qui trie</em>.</li><li><em>Qui</em> nunca se apostrofa: <em>le voisin qui a un vélo</em>.</li></ul>",
+   "watch": [
+    {
+     "wrong": "C'est un sac qu'est solide.",
+     "right": "C'est un sac qui est solide.",
+     "why": "Qui no se apostrofa: la i se mantiene."
+    },
+    {
+     "wrong": "J'ai un voisin qui il recycle tout.",
+     "right": "J'ai un voisin qui recycle tout.",
+     "why": "Qui ya es el sujeto: no agregues il."
+    },
+    {
+     "wrong": "C'est une amie que habite à Lyon.",
+     "right": "C'est une amie qui habite à Lyon.",
+     "why": "En español dices 'que', pero si es sujeto en francés es qui."
+    }
+   ]
+  },
+  {
+   "id": "g-que",
+   "kind": "grammar",
+   "title": "El relativo que (complemento)",
+   "html": "<p><strong>Que</strong> es el <strong>complemento directo</strong>: después viene otro sujeto y su verbo. Ante vocal o h muda se escribe <strong>qu'</strong>.</p><table><thead><tr><th>Dos frases</th><th>Con que / qu'</th></tr></thead><tbody><tr><td>C'est un produit. J'achète ce produit.</td><td>C'est un produit <strong>que</strong> j'achète.</td></tr><tr><td>Voilà le marché. Nous aimons ce marché.</td><td>Voilà le marché <strong>que</strong> nous aimons.</td></tr><tr><td>J'ai un panier. Il utilise ce panier.</td><td>J'ai un panier <strong>qu'</strong>il utilise.</td></tr></tbody></table><p>Truco: <strong>qui + verbo</strong> / <strong>que + sujeto + verbo</strong>.</p>",
+   "watch": [
+    {
+     "wrong": "Le savon qui j'utilise est naturel.",
+     "right": "Le savon que j'utilise est naturel.",
+     "why": "Después viene el sujeto je: se usa que."
+    },
+    {
+     "wrong": "La boutique que il préfère ferme tôt.",
+     "right": "La boutique qu'il préfère ferme tôt.",
+     "why": "Que se apostrofa ante vocal."
+    },
+    {
+     "wrong": "C'est un légume que je le mange souvent.",
+     "right": "C'est un légume que je mange souvent.",
+     "why": "Que ya es el complemento: no repitas le."
+    }
+   ]
+  },
+  {
+   "id": "g-ou",
+   "kind": "grammar",
+   "title": "El relativo où (lugar y momento)",
+   "html": "<p><strong>Où</strong> reemplaza un <strong>lugar</strong> (donde) o un <strong>momento</strong> (en que).</p><table><thead><tr><th>Uso</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Lugar</td><td>C'est le magasin <strong>où</strong> j'achète en vrac.</td></tr><tr><td>Lugar</td><td>La ville <strong>où</strong> j'habite a des pistes cyclables.</td></tr><tr><td>Momento</td><td>Le samedi, c'est le jour <strong>où</strong> je vais au marché.</td></tr><tr><td>Momento</td><td>Au moment <strong>où</strong> il arrive, le camion passe.</td></tr></tbody></table><p>Ojo con el acento: <em>où</em> = donde; <em>ou</em> = o.</p>",
+   "watch": [
+    {
+     "wrong": "C'est le marché ou je fais mes courses.",
+     "right": "C'est le marché où je fais mes courses.",
+     "why": "Sin acento, ou significa 'o'."
+    },
+    {
+     "wrong": "Le jour que je suis arrivé, il pleuvait.",
+     "right": "Le jour où je suis arrivé, il pleuvait.",
+     "why": "En español 'el día que'; en francés, le jour où."
+    },
+    {
+     "wrong": "C'est un quartier que j'habite.",
+     "right": "C'est un quartier où j'habite.",
+     "why": "Habiter en ese quartier es un lugar: où."
+    }
+   ]
+  },
+  {
+   "id": "g-tout",
+   "kind": "grammar",
+   "title": "tout, toute, tous, toutes",
+   "html": "<p><strong>Tout</strong> (todo) concuerda con el nombre y va <strong>antes del artículo</strong>, posesivo o demostrativo.</p><table><thead><tr><th></th><th>Masculino</th><th>Femenino</th></tr></thead><tbody><tr><td>Singular</td><td><strong>tout</strong> le quartier</td><td><strong>toute</strong> la semaine</td></tr><tr><td>Plural</td><td><strong>tous</strong> les jours</td><td><strong>toutes</strong> les bouteilles</td></tr></tbody></table><ul><li><em>tous les jours, toutes les semaines</em> = cada día, cada semana.</li><li><em>Tout</em> solo = todo: <em>Je trie tout.</em></li><li><em>Tout le monde</em> = todos, con verbo en singular: <em>Tout le monde recycle.</em></li></ul>",
+   "watch": [
+    {
+     "wrong": "Tout les jours, je prends mon vélo.",
+     "right": "Tous les jours, je prends mon vélo.",
+     "why": "Masculino plural: tous."
+    },
+    {
+     "wrong": "Tout le monde sont d'accord.",
+     "right": "Tout le monde est d'accord.",
+     "why": "Tout le monde lleva verbo en singular."
+    },
+    {
+     "wrong": "Toute les bouteilles vont ici.",
+     "right": "Toutes les bouteilles vont ici.",
+     "why": "Femenino plural: toutes."
+    },
+    {
+     "wrong": "La toute semaine, je cuisine.",
+     "right": "Toute la semaine, je cuisine.",
+     "why": "Tout va antes del artículo."
+    }
+   ]
+  },
+  {
+   "id": "v-dechets",
+   "kind": "vocab",
+   "title": "Basura y reciclaje",
+   "words": [
+    {
+     "id": "w-poubelle",
+     "en": "la poubelle",
+     "es": "el bote de basura",
+     "example": "La poubelle est pleine."
+    },
+    {
+     "id": "w-dechets",
+     "en": "les déchets (m.)",
+     "es": "los residuos",
+     "example": "Nous produisons trop de déchets."
+    },
+    {
+     "id": "w-tri",
+     "en": "le tri",
+     "es": "la separación de basura",
+     "example": "Le tri est obligatoire ici."
+    },
+    {
+     "id": "w-trier",
+     "en": "trier",
+     "es": "separar, clasificar",
+     "example": "Je trie le papier et le verre."
+    },
+    {
+     "id": "w-recycler",
+     "en": "recycler",
+     "es": "reciclar",
+     "example": "On peut recycler cette boîte."
+    },
+    {
+     "id": "w-jeter",
+     "en": "jeter",
+     "es": "tirar",
+     "example": "Ne jette pas les piles à la poubelle."
+    },
+    {
+     "id": "w-verre",
+     "en": "le verre",
+     "es": "el vidrio",
+     "example": "Le verre va dans le conteneur vert."
+    },
+    {
+     "id": "w-plastique",
+     "en": "le plastique",
+     "es": "el plástico",
+     "example": "Il y a trop de plastique."
+    },
+    {
+     "id": "w-carton",
+     "en": "le carton",
+     "es": "el cartón",
+     "example": "Plie le carton, s'il te plaît."
+    },
+    {
+     "id": "w-emballage",
+     "en": "l'emballage (m.)",
+     "es": "el empaque",
+     "example": "Cet emballage est inutile."
+    },
+    {
+     "id": "w-bouteille",
+     "en": "la bouteille",
+     "es": "la botella",
+     "example": "La bouteille est en verre."
+    },
+    {
+     "id": "w-boite",
+     "en": "la boîte",
+     "es": "la caja; la lata",
+     "example": "J'ai une boîte en métal."
+    },
+    {
+     "id": "w-pile",
+     "en": "la pile",
+     "es": "la pila",
+     "example": "Les piles vont à la borne spéciale."
+    },
+    {
+     "id": "w-compost",
+     "en": "le compost",
+     "es": "la composta",
+     "example": "Les épluchures vont dans le compost."
+    }
+   ]
+  },
+  {
+   "id": "v-achats",
+   "kind": "vocab",
+   "title": "Compras responsables",
+   "words": [
+    {
+     "id": "w-courses",
+     "en": "les courses (f.)",
+     "es": "las compras del súper",
+     "example": "Je fais les courses le samedi."
+    },
+    {
+     "id": "w-cabas",
+     "en": "le cabas",
+     "es": "la bolsa reutilizable",
+     "example": "J'ai toujours un cabas avec moi."
+    },
+    {
+     "id": "w-vrac",
+     "en": "en vrac",
+     "es": "a granel",
+     "example": "J'achète le riz en vrac."
+    },
+    {
+     "id": "w-local",
+     "en": "local, locale",
+     "es": "local",
+     "example": "Je préfère les produits locaux."
+    },
+    {
+     "id": "w-saison",
+     "en": "de saison",
+     "es": "de temporada",
+     "example": "Les fraises sont des fruits de saison."
+    },
+    {
+     "id": "w-bio",
+     "en": "bio",
+     "es": "orgánico",
+     "example": "Ces pommes sont bio."
+    },
+    {
+     "id": "w-occasion",
+     "en": "d'occasion",
+     "es": "de segunda mano",
+     "example": "J'ai un vélo d'occasion."
+    },
+    {
+     "id": "w-reparer",
+     "en": "réparer",
+     "es": "reparar",
+     "example": "Il répare sa lampe."
+    },
+    {
+     "id": "w-gaspiller",
+     "en": "gaspiller",
+     "es": "desperdiciar",
+     "example": "Il ne faut pas gaspiller la nourriture."
+    },
+    {
+     "id": "w-producteur",
+     "en": "le producteur",
+     "es": "el productor",
+     "example": "Le producteur vend ses légumes."
+    },
+    {
+     "id": "w-cher",
+     "en": "cher, chère",
+     "es": "caro, cara",
+     "example": "Ce n'est pas trop cher."
+    },
+    {
+     "id": "w-pasdecher",
+     "en": "bon marché",
+     "es": "barato",
+     "example": "Au marché, les carottes sont bon marché."
+    }
+   ]
+  },
+  {
+   "id": "v-gestes",
+   "kind": "vocab",
+   "title": "Gestos ecológicos en casa",
+   "words": [
+    {
+     "id": "w-environnement",
+     "en": "l'environnement (m.)",
+     "es": "el medio ambiente",
+     "example": "Je protège l'environnement."
+    },
+    {
+     "id": "w-planete",
+     "en": "la planète",
+     "es": "el planeta",
+     "example": "La planète a besoin de nous."
+    },
+    {
+     "id": "w-eteindre",
+     "en": "éteindre la lumière",
+     "es": "apagar la luz",
+     "example": "N'oublie pas d'éteindre la lumière."
+    },
+    {
+     "id": "w-economiser",
+     "en": "économiser",
+     "es": "ahorrar",
+     "example": "Nous économisons l'eau."
+    },
+    {
+     "id": "w-eau",
+     "en": "l'eau (f.)",
+     "es": "el agua",
+     "example": "Ferme le robinet: l'eau est précieuse."
+    },
+    {
+     "id": "w-robinet",
+     "en": "le robinet",
+     "es": "la llave del agua",
+     "example": "Le robinet est ouvert."
+    },
+    {
+     "id": "w-douche",
+     "en": "la douche",
+     "es": "la regadera, la ducha",
+     "example": "Je prends une douche rapide."
+    },
+    {
+     "id": "w-energie",
+     "en": "l'énergie (f.)",
+     "es": "la energía",
+     "example": "Cette ampoule consomme peu d'énergie."
+    },
+    {
+     "id": "w-ampoule",
+     "en": "l'ampoule (f.)",
+     "es": "el foco",
+     "example": "J'ai changé l'ampoule."
+    },
+    {
+     "id": "w-gourde",
+     "en": "la gourde",
+     "es": "la cantimplora, el termo",
+     "example": "Ma gourde est toujours dans mon sac."
+    },
+    {
+     "id": "w-transports",
+     "en": "les transports en commun",
+     "es": "el transporte público",
+     "example": "Je prends les transports en commun."
+    },
+    {
+     "id": "w-pollution",
+     "en": "la pollution",
+     "es": "la contaminación",
+     "example": "La pollution diminue avec moins de voitures."
+    }
+   ]
+  },
+  {
+   "id": "e-consommer",
+   "kind": "expressions",
+   "title": "Hablar de hábitos y dar consejos",
+   "html": "<ul><li><strong>J'essaie de</strong> gaspiller moins. — Trato de desperdiciar menos.</li><li><strong>Je fais attention à</strong> l'eau. — Cuido el agua.</li><li><strong>Il faut</strong> trier les déchets. — Hay que separar la basura.</li><li><strong>Il vaut mieux</strong> acheter local. — Es mejor comprar local.</li><li><strong>On pourrait</strong> réparer au lieu de jeter. — Podríamos reparar en vez de tirar.</li><li><strong>Ça sert à quoi ?</strong> — ¿Para qué sirve?</li><li><strong>Bonne idée ! / Tu as raison.</strong> — ¡Buena idea! / Tienes razón.</li></ul>"
+  },
+  {
+   "id": "s-sons",
+   "kind": "strategy",
+   "title": "Pronunciación: tout, tous, qui, que, où",
+   "html": "<ul><li><strong>tout / tous</strong> (antes de <em>le, les</em>): suenan igual, /tu/. La consonante final no se oye.</li><li><strong>toute / toutes</strong>: se oye la t: /tut/.</li><li><strong>tous</strong> solo (pronombre) sí pronuncia la s: <em>Ils viennent tous.</em></li><li><strong>qui</strong> /ki/; <strong>que</strong> /kə/, con la e muy suave.</li><li><strong>où</strong> y <strong>ou</strong> suenan igual: /u/.</li><li>Enlace: <em>tout_est prêt</em> (se oye la t).</li></ul>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "El relativo qui",
+   "instructions": "Completa con qui o corrige la oración.",
+   "topic": "g-qui",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "J'ai une amie ___ vend des savons naturels.",
+     "answers": [
+      "qui"
+     ],
+     "explain": "Sigue un verbo: qui es el sujeto."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "C'est un appareil ___ consomme peu d'énergie.",
+     "answers": [
+      "qui"
+     ],
+     "explain": "Qui + verbo."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Les voisins qui ___ (trier) leurs déchets sont nombreux.",
+     "answers": [
+      "trient"
+     ],
+     "explain": "El verbo concuerda con les voisins: trient."
+    },
+    {
+     "id": "A4",
+     "type": "choice",
+     "prompt": "Je cherche un sac ___ est solide.",
+     "options": [
+      "qui",
+      "que",
+      "où"
+     ],
+     "answer": 0,
+     "explain": "Es sujeto de est: qui."
+    },
+    {
+     "id": "A5",
+     "type": "fix",
+     "prompt": "C'est une gourde qu'est très pratique.",
+     "answers": [
+      "C'est une gourde qui est très pratique."
+     ],
+     "explain": "Qui no se apostrofa."
+    },
+    {
+     "id": "A6",
+     "type": "fix",
+     "prompt": "Nous avons un voisin qui il répare les vélos.",
+     "answers": [
+      "Nous avons un voisin qui répare les vélos."
+     ],
+     "explain": "Qui ya es el sujeto."
+    },
+    {
+     "id": "A7",
+     "type": "choice",
+     "prompt": "Elle connaît un producteur qui ___ des œufs.",
+     "options": [
+      "vend",
+      "vendent",
+      "vends"
+     ],
+     "answer": 0,
+     "explain": "El antecedente es singular: vend."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "El relativo que",
+   "instructions": "Completa con que o qu', o corrige la oración.",
+   "topic": "g-que",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Le shampoing ___ j'utilise est solide.",
+     "answers": [
+      "que"
+     ],
+     "explain": "Sigue el sujeto je: que."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "La boutique ___ elle préfère vend en vrac.",
+     "answers": [
+      "qu'"
+     ],
+     "explain": "Ante vocal: qu'."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Les légumes ___ nous achetons sont de saison.",
+     "answers": [
+      "que"
+     ],
+     "explain": "Sigue el sujeto nous."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "C'est une application ___ mes parents utilisent.",
+     "options": [
+      "qui",
+      "que",
+      "qu'"
+     ],
+     "answer": 1,
+     "explain": "Sigue un sujeto que empieza con consonante: que."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Le producteur ___ on voit au marché est très sympa.",
+     "options": [
+      "qui",
+      "qu'",
+      "que"
+     ],
+     "answer": 1,
+     "explain": "On empieza con vocal: qu'."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Le cabas qui je porte est en coton.",
+     "answers": [
+      "Le cabas que je porte est en coton."
+     ],
+     "explain": "Sigue el sujeto je: que."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "C'est un vélo que je l'utilise tous les jours.",
+     "answers": [
+      "C'est un vélo que j'utilise tous les jours."
+     ],
+     "explain": "Que ya es el complemento: sobra le."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "El relativo où",
+   "instructions": "Completa con où, qui o que.",
+   "topic": "g-ou",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "C'est le magasin ___ j'achète mon riz en vrac.",
+     "answers": [
+      "où"
+     ],
+     "explain": "Lugar: où."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Le samedi est le jour ___ je fais les courses.",
+     "answers": [
+      "où"
+     ],
+     "explain": "Momento: le jour où."
+    },
+    {
+     "id": "C3",
+     "type": "choice",
+     "prompt": "Voilà le conteneur ___ on met le verre.",
+     "options": [
+      "que",
+      "où",
+      "qui"
+     ],
+     "answer": 1,
+     "explain": "Lugar donde se pone algo: où."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "Voilà le conteneur ___ est plein.",
+     "options": [
+      "qui",
+      "où",
+      "que"
+     ],
+     "answer": 0,
+     "explain": "Es sujeto de est: qui."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "Le parc ___ nous aimons est près d'ici.",
+     "options": [
+      "où",
+      "que",
+      "qui"
+     ],
+     "answer": 1,
+     "explain": "Complemento de aimons: que."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "La ville ou j'habite est très propre.",
+     "answers": [
+      "La ville où j'habite est très propre."
+     ],
+     "explain": "Donde lleva acento: où."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Le jour que nous sommes arrivés, le marché était fermé.",
+     "answers": [
+      "Le jour où nous sommes arrivés, le marché était fermé."
+     ],
+     "explain": "Momento: le jour où."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "tout, toute, tous, toutes",
+   "instructions": "Completa con tout, toute, tous o toutes, o corrige.",
+   "topic": "g-tout",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Je vais au travail à vélo ___ les jours.",
+     "answers": [
+      "tous"
+     ],
+     "explain": "Les jours: masculino plural."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Elle économise l'eau ___ l'année.",
+     "answers": [
+      "toute"
+     ],
+     "explain": "L'année es femenino singular."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "___ les bouteilles vont dans ce conteneur.",
+     "answers": [
+      "Toutes"
+     ],
+     "explain": "Femenino plural."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Il a nettoyé ___ le jardin.",
+     "answers": [
+      "tout"
+     ],
+     "explain": "Masculino singular."
+    },
+    {
+     "id": "D5",
+     "type": "choice",
+     "prompt": "Tout le monde ___ trier.",
+     "options": [
+      "doit",
+      "doivent",
+      "devons"
+     ],
+     "answer": 0,
+     "explain": "Tout le monde va en singular."
+    },
+    {
+     "id": "D6",
+     "type": "fix",
+     "prompt": "Nous recyclons toute les boîtes.",
+     "answers": [
+      "Nous recyclons toutes les boîtes."
+     ],
+     "explain": "Les boîtes: toutes."
+    },
+    {
+     "id": "D7",
+     "type": "fix",
+     "prompt": "Je mange les tous légumes du panier.",
+     "answers": [
+      "Je mange tous les légumes du panier."
+     ],
+     "explain": "Tous va antes del artículo."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Basura y reciclaje",
+   "instructions": "Elige la opción correcta o completa.",
+   "topic": "v-dechets",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "On met les journaux avec ___.",
+     "options": [
+      "le papier",
+      "le verre",
+      "les piles"
+     ],
+     "answer": 0,
+     "explain": "Los periódicos son papel."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Une bouteille de jus en verre va dans le conteneur pour ___.",
+     "options": [
+      "le carton",
+      "le verre",
+      "le compost"
+     ],
+     "answer": 1,
+     "explain": "Material: le verre."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Les épluchures de légumes vont dans ___.",
+     "options": [
+      "le compost",
+      "le plastique",
+      "la borne pour les piles"
+     ],
+     "answer": 0,
+     "explain": "Restos de verdura: composta."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Ne ___ (jeter, tu, imperativo) pas les piles à la poubelle.",
+     "answers": [
+      "jette"
+     ],
+     "explain": "Imperativo de tú en -er: sin s."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Chez nous, on ___ (trier, presente) le verre et le papier.",
+     "answers": [
+      "trie"
+     ],
+     "explain": "On + verbo en tercera persona."
+    },
+    {
+     "id": "E6",
+     "type": "translate",
+     "prompt": "el empaque",
+     "answers": [
+      "l'emballage"
+     ],
+     "explain": "L'emballage es masculino."
+    },
+    {
+     "id": "E7",
+     "type": "translate",
+     "prompt": "reciclar el cartón",
+     "answers": [
+      "recycler le carton"
+     ],
+     "explain": "Recycler es regular en -er."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Compras y gestos en casa",
+   "instructions": "Elige la opción correcta o completa.",
+   "topic": "v-achats",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "Des fraises en juin en France sont des fruits ___.",
+     "options": [
+      "de saison",
+      "d'occasion",
+      "en vrac"
+     ],
+     "answer": 0,
+     "explain": "De temporada: de saison."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "Un téléphone qui n'est pas neuf est un téléphone ___.",
+     "options": [
+      "d'occasion",
+      "de saison",
+      "bio"
+     ],
+     "answer": 0,
+     "explain": "De segunda mano: d'occasion."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "Pour faire les courses sans sac en plastique, je prends ___.",
+     "options": [
+      "un cabas",
+      "une ampoule",
+      "un robinet"
+     ],
+     "answer": 0,
+     "explain": "Le cabas es la bolsa reutilizable."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Il vaut mieux ___ (réparer) que jeter.",
+     "answers": [
+      "réparer"
+     ],
+     "explain": "Después de il vaut mieux va el infinitivo."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Nous ___ (économiser, presente) l'énergie.",
+     "answers": [
+      "économisons"
+     ],
+     "explain": "Nous: -ons."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "Quand je sors de ma chambre, j'éteins ___.",
+     "options": [
+      "la lumière",
+      "le robinet",
+      "la poubelle"
+     ],
+     "answer": 0,
+     "explain": "Éteindre la lumière: apagar la luz."
+    },
+    {
+     "id": "F7",
+     "type": "translate",
+     "prompt": "productos locales",
+     "answers": [
+      "des produits locaux"
+     ],
+     "explain": "El plural de local es locaux."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma oraciones correctas.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "le",
+      "que",
+      "sac",
+      "j'utilise",
+      "est",
+      "solide"
+     ],
+     "answers": [
+      "Le sac que j'utilise est solide."
+     ],
+     "explain": "Nombre + que + sujeto + verbo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "connais",
+      "Je",
+      "voisin",
+      "un",
+      "qui",
+      "répare",
+      "tout"
+     ],
+     "answers": [
+      "Je connais un voisin qui répare tout."
+     ],
+     "explain": "Qui + verbo."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "le",
+      "C'est",
+      "marché",
+      "où",
+      "j'achète",
+      "mes",
+      "légumes"
+     ],
+     "answers": [
+      "C'est le marché où j'achète mes légumes."
+     ],
+     "explain": "Où indica lugar."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "jours",
+      "Elle",
+      "à",
+      "va",
+      "pied",
+      "tous",
+      "les"
+     ],
+     "answers": [
+      "Elle va à pied tous les jours.",
+      "Tous les jours, elle va à pied."
+     ],
+     "explain": "Tous les jours."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "faut",
+      "Il",
+      "les",
+      "trier",
+      "déchets"
+     ],
+     "answers": [
+      "Il faut trier les déchets."
+     ],
+     "explain": "Il faut + infinitivo."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "le",
+      "Tout",
+      "monde",
+      "peut",
+      "l'eau",
+      "économiser"
+     ],
+     "answers": [
+      "Tout le monde peut économiser l'eau."
+     ],
+     "explain": "Tout le monde + singular."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Escribe en francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Tengo una amiga que vive en Lyon.",
+     "answers": [
+      "J'ai une amie qui habite à Lyon.",
+      "J'ai une amie qui vit à Lyon."
+     ],
+     "explain": "Sujeto de la relativa: qui."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "El jabón que uso es natural.",
+     "answers": [
+      "Le savon que j'utilise est naturel."
+     ],
+     "explain": "Complemento: que."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Es la tienda donde compro a granel.",
+     "answers": [
+      "C'est le magasin où j'achète en vrac.",
+      "C'est la boutique où j'achète en vrac."
+     ],
+     "explain": "Lugar: où."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Separo la basura todos los días.",
+     "answers": [
+      "Je trie les déchets tous les jours.",
+      "Je trie mes déchets tous les jours.",
+      "Tous les jours, je trie les déchets.",
+      "Tous les jours, je trie mes déchets."
+     ],
+     "explain": "Tous les jours."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Todo el mundo recicla.",
+     "answers": [
+      "Tout le monde recycle."
+     ],
+     "explain": "Verbo en singular."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Hay que ahorrar agua.",
+     "answers": [
+      "Il faut économiser l'eau.",
+      "On doit économiser l'eau."
+     ],
+     "explain": "Il faut + infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Practica la unidad y temas anteriores del nivel.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "C'est une habitude ___ change tout.",
+     "answers": [
+      "qui"
+     ],
+     "explain": "Sujeto de change: qui."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Les courses ___ je fais sont petites.",
+     "answers": [
+      "que"
+     ],
+     "explain": "Complemento de fais."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "___ la famille participe au tri.",
+     "answers": [
+      "Toute"
+     ],
+     "explain": "La famille: femenino singular."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "Le quartier ___ j'ai grandi a beaucoup changé.",
+     "options": [
+      "où",
+      "qui",
+      "que"
+     ],
+     "answer": 0,
+     "explain": "Lugar: où."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "Il y a des magasins que vendent en vrac.",
+     "answers": [
+      "Il y a des magasins qui vendent en vrac."
+     ],
+     "explain": "Sujeto de vendent: qui."
+    },
+    {
+     "id": "M6",
+     "type": "translate",
+     "prompt": "Es mejor comprar local.",
+     "answers": [
+      "Il vaut mieux acheter local.",
+      "C'est mieux d'acheter local."
+     ],
+     "explain": "Il vaut mieux + infinitivo."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Quand j'étais petit, mes parents ___ (jeter, imparfait) tout à la poubelle.",
+     "answers": [
+      "jetaient"
+     ],
+     "explain": "Imparfait para hábitos pasados."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "Demain, je ___ (aller, futur simple) au marché à vélo.",
+     "answers": [
+      "irai"
+     ],
+     "explain": "Futur simple irregular de aller: j'irai."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "F1",
+   "prompt": "Describe lo que haces en casa y en tus compras para cuidar el medio ambiente (60–100 palabras).",
+   "targets": [
+    "qui",
+    "que",
+    "tout / tous",
+    "il faut"
+   ],
+   "checklist": [
+    "Usa qui al menos una vez",
+    "Usa que o qu' al menos una vez",
+    "Usa tout, toute, tous o toutes",
+    "Menciona al menos dos gestos ecológicos",
+    "Da un consejo con il faut o il vaut mieux"
+   ],
+   "model": "Chez moi, nous faisons attention à l'environnement. Toute la famille trie les déchets : le verre, le papier et le plastique. J'ai un voisin qui a un compost, alors je lui donne mes épluchures. Tous les samedis, je vais au marché avec mon cabas. Les légumes que j'achète sont locaux et de saison. Je prends aussi une gourde qui remplace les bouteilles en plastique. Pour moi, il faut commencer par des gestes simples."
+  },
+  {
+   "id": "F2",
+   "prompt": "Presenta un lugar de tu ciudad donde se puede comprar de forma responsable (60–100 palabras).",
+   "targets": [
+    "où",
+    "qui",
+    "que",
+    "comparativo"
+   ],
+   "checklist": [
+    "Usa où para hablar del lugar",
+    "Usa qui y que",
+    "Di qué se vende allí",
+    "Compara con un supermercado",
+    "Termina recomendando el lugar"
+   ],
+   "model": "Près de chez moi, il y a un petit magasin où on achète en vrac. La dame qui travaille là est très gentille. Il y a du riz, des pâtes, du café et du savon. Les produits que je préfère viennent de la région. C'est parfois plus cher qu'au supermarché, mais il y a moins d'emballages. Je vais dans ce magasin toutes les deux semaines. C'est une adresse que je recommande à tout le monde !"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Le défi de la famille Morel",
+   "intro": "Lee este texto sobre una familia que quiere reducir su basura y contesta.",
+   "paragraphs": [
+    "En janvier, la famille Morel a décidé de produire moins de déchets. Avant, leur poubelle était toujours pleine. Ils achetaient des biscuits dans de gros emballages et beaucoup de bouteilles d'eau en plastique. Tout allait dans le même sac. Un jour, Zoé a vu un reportage sur la pollution de la mer et elle a posé beaucoup de questions à ses parents.",
+    "Maintenant, tous les samedis, Claire va au marché avec deux cabas. Elle achète des légumes à un producteur qui habite près de la ville. Pour le riz, les pâtes et le savon, elle va dans un petit magasin où on vend en vrac. Elle apporte ses bocaux et ses boîtes.",
+    "Son mari, Julien, s'occupe du tri et du compost. Leur fille Zoé, qui a dix ans, vérifie toutes les lumières le soir. Son jeu préféré est de trouver les robinets ouverts ! Le seul problème, c'est le chocolat : le chocolat que Julien adore est toujours dans un emballage en plastique.",
+    "Après trois mois, la poubelle est deux fois plus petite. La famille dépense un peu moins d'argent, mais les courses prennent plus de temps. « Ce n'est pas parfait, dit Claire, mais c'est une habitude que nous voulons garder. Et nous mangeons mieux qu'avant. » Au mois de mai, ils inviteront leurs voisins pour expliquer leurs idées."
+   ],
+   "glossary": [
+    {
+     "en": "le défi",
+     "es": "el reto"
+    },
+    {
+     "en": "le bocal (les bocaux)",
+     "es": "el frasco"
+    },
+    {
+     "en": "s'occuper de",
+     "es": "encargarse de"
+    },
+    {
+     "en": "vérifier",
+     "es": "revisar"
+    },
+    {
+     "en": "dépenser",
+     "es": "gastar"
+    },
+    {
+     "en": "apporter",
+     "es": "llevar, traer"
+    },
+    {
+     "en": "garder",
+     "es": "conservar"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Avant janvier, les Morel triaient leurs déchets.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Todo iba en la misma bolsa."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Où Claire achète-t-elle le riz ?",
+     "options": [
+      "Au supermarché",
+      "Dans un magasin en vrac",
+      "Chez le producteur"
+     ],
+     "answer": 1,
+     "explain": "En la tienda a granel."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Qui s'occupe du compost ?",
+     "options": [
+      "Claire",
+      "Zoé",
+      "Julien"
+     ],
+     "answer": 2,
+     "explain": "Julien se encarga del tri y la composta."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Zoé vérifie les lumières le soir.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Es su tarea por la noche."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "Le problème, c'est le ___ que Julien adore.",
+     "answers": [
+      "chocolat"
+     ],
+     "explain": "Viene en empaque de plástico."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Les courses sont plus rapides qu'avant.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Ahora tardan más."
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "Es una costumbre que queremos conservar.",
+     "answers": [
+      "C'est une habitude que nous voulons garder.",
+      "C'est une habitude qu'on veut garder."
+     ],
+     "explain": "Que es complemento de garder."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Au magasin en vrac",
+   "intro": "Karim visita por primera vez una tienda a granel. Escucha y contesta.",
+   "lines": [
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Bonjour ! C'est la première fois que vous venez ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Oui. C'est ma voisine qui m'a donné l'adresse."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Très bien. Ici, tout est en vrac. Vous avez des bocaux ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Non, je n'ai qu'un sac en tissu."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Pas de problème. Nous avons des bocaux que vous pouvez emprunter."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Super. Je voudrais du riz et du café."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Le riz est à gauche. Le café est à côté de la porte, là où il y a la machine."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Est-ce que tous vos produits sont bio ?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Pas tous. Mais toutes les pâtes viennent d'un producteur de la région."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Alors, je prends aussi des pâtes. Vous ouvrez tous les jours ?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Tous les jours sauf le lundi."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Parfait. Je reviendrai samedi avec mes bocaux."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Qui a donné l'adresse à Karim ?",
+     "options": [
+      "Sa sœur",
+      "Sa voisine",
+      "Un producteur"
+     ],
+     "answer": 1,
+     "explain": "Su vecina."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Qu'est-ce que Karim a avec lui ?",
+     "options": [
+      "Des bocaux",
+      "Une gourde",
+      "Un sac en tissu"
+     ],
+     "answer": 2,
+     "explain": "Solo una bolsa de tela."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Tous les produits du magasin sont bio.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Chloé dice: pas tous."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Qu'est-ce qui vient d'un producteur de la région ?",
+     "options": [
+      "Les pâtes",
+      "Le café",
+      "Le riz"
+     ],
+     "answer": 0,
+     "explain": "Las pastas."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Quel jour le magasin est fermé ?",
+     "options": [
+      "Le samedi",
+      "Le dimanche",
+      "Le lundi"
+     ],
+     "answer": 2,
+     "explain": "Sauf le lundi."
+    },
+    {
+     "id": "L6",
+     "type": "gap",
+     "prompt": "Karim reviendra ___ avec ses bocaux.",
+     "answers": [
+      "samedi"
+     ],
+     "explain": "Volverá el sábado."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Tout est en vrac.",
+     "answers": [
+      "Tout est en vrac."
+     ],
+     "explain": "Tout = todo."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Nous avons des bocaux que vous pouvez emprunter.",
+     "answers": [
+      "Nous avons des bocaux que vous pouvez emprunter."
+     ],
+     "explain": "Que introduce la relativa."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Toutes les pâtes viennent d'un producteur de la région.",
+     "answers": [
+      "Toutes les pâtes viennent d'un producteur de la région."
+     ],
+     "explain": "Toutes: femenino plural."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Vous ouvrez tous les jours?",
+     "answers": [
+      "Vous ouvrez tous les jours?"
+     ],
+     "explain": "Tous les jours."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta qué haces para generar menos basura.",
+     "questions": [
+      "Est-ce que tu tries tes déchets ?",
+      "Qu'est-ce que tu fais pour l'environnement ?"
+     ],
+     "model": "Oui, je trie le papier et le verre. J'ai une gourde que j'utilise tous les jours et un cabas pour les courses. J'essaie aussi d'économiser l'eau.",
+     "checklist": [
+      "Usa que o qu'",
+      "Usa tous les jours o toute la semaine",
+      "Menciona dos gestos"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Describe la tienda o el mercado donde haces tus compras.",
+     "questions": [
+      "Où est-ce que tu fais tes courses ?",
+      "Qu'est-ce que tu achètes là ?"
+     ],
+     "model": "Je fais mes courses dans un marché où il y a beaucoup de producteurs. J'achète des fruits qui sont de saison. La dame que je préfère vend des tomates délicieuses.",
+     "checklist": [
+      "Usa où",
+      "Usa qui",
+      "Usa que"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Da dos consejos a un amigo para consumir mejor.",
+     "questions": [
+      "Comment est-ce qu'on peut consommer mieux ?"
+     ],
+     "model": "Il faut éviter les emballages inutiles. Il vaut mieux réparer les objets qu'on a ou acheter d'occasion. Tout le monde peut le faire.",
+     "checklist": [
+      "Usa il faut",
+      "Usa il vaut mieux",
+      "Explica por qué o da un ejemplo"
+     ]
+    }
+   ],
+   "repeat": [
+    "Tous les jours, je trie tout.",
+    "Toutes les bouteilles sont en verre.",
+    "C'est le marché où je vais.",
+    "Le savon que j'utilise est naturel.",
+    "J'ai un voisin qui répare les vélos.",
+    "Tout le monde peut économiser l'eau."
+   ]
+  }
+ }
+}

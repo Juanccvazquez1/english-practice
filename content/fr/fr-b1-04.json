@@ -1,0 +1,1398 @@
+{
+ "id": "fr-b1-04",
+ "level": "B1",
+ "n": 4,
+ "title": "S'informer",
+ "goals": [
+  "Contar lo que otra persona dice con dire que, expliquer que y annoncer que.",
+  "Transmitir peticiones y órdenes con demander de / dire de + infinitivo.",
+  "Hacer preguntas indirectas con si, ce que y ce qui.",
+  "Comprender y usar la voz pasiva en noticias.",
+  "Hablar de los medios y de la actualidad, citando la fuente.",
+  "Distinguir por escrito -é, -er y -ez."
+ ],
+ "learn": [
+  {
+   "id": "g-discours",
+   "kind": "grammar",
+   "title": "El discurso indirecto en presente: il dit que…",
+   "html": "<p>Para contar lo que alguien dice, usa <strong>dire que, expliquer que, annoncer que, répondre que, ajouter que</strong> + oración. Si el verbo introductor está en presente, los tiempos <strong>no cambian</strong>; sí cambian las personas y los posesivos.</p><table><thead><tr><th>Discurso directo</th><th>Discurso indirecto</th></tr></thead><tbody><tr><td>« Je suis en retard. »</td><td>Il dit <strong>qu'il</strong> est en retard.</td></tr><tr><td>« Nous avons une nouvelle. »</td><td>Ils annoncent <strong>qu'ils</strong> ont une nouvelle.</td></tr><tr><td>« J'aime mon travail. »</td><td>Elle explique <strong>qu'elle</strong> aime <strong>son</strong> travail.</td></tr><tr><td>« Venez à huit heures ! »</td><td>Il nous demande <strong>de venir</strong> à huit heures.</td></tr></tbody></table><ul><li><em>que</em> no se omite y se repite en cada oración: <em>Il dit qu'il part et qu'il revient lundi.</em></li><li>Con una orden o petición: <strong>dire / demander de</strong> + infinitivo. En negativo: <em>Elle me dit de <strong>ne pas</strong> attendre.</em></li></ul>",
+   "watch": [
+    {
+     "wrong": "Il dit il est malade.",
+     "right": "Il dit qu'il est malade.",
+     "why": "En francés 'que' es obligatorio."
+    },
+    {
+     "wrong": "Elle demande que je viens.",
+     "right": "Elle me demande de venir.",
+     "why": "Para una petición se usa demander de + infinitivo."
+    },
+    {
+     "wrong": "Il dit de ne venir pas.",
+     "right": "Il dit de ne pas venir.",
+     "why": "Con infinitivo, 'ne pas' va junto y delante del verbo."
+    }
+   ]
+  },
+  {
+   "id": "g-question",
+   "kind": "grammar",
+   "title": "La pregunta indirecta: si, ce que, ce qui, où…",
+   "html": "<p>Después de <strong>demander, vouloir savoir, se demander</strong> la pregunta pierde <em>est-ce que</em>, la inversión y el signo de interrogación. El orden es sujeto + verbo.</p><table><thead><tr><th>Pregunta directa</th><th>Pregunta indirecta</th></tr></thead><tbody><tr><td>Est-ce que tu viens ? (sí/no)</td><td>Il demande <strong>si</strong> je viens.</td></tr><tr><td>Qu'est-ce que tu lis ?</td><td>Il demande <strong>ce que</strong> je lis.</td></tr><tr><td>Qu'est-ce qui se passe ?</td><td>Il demande <strong>ce qui</strong> se passe.</td></tr><tr><td>Où habites-tu ?</td><td>Il demande <strong>où</strong> j'habite.</td></tr><tr><td>Pourquoi pars-tu ?</td><td>Il demande <strong>pourquoi</strong> je pars.</td></tr></tbody></table><ul><li><strong>ce que</strong> = lo que (objeto); <strong>ce qui</strong> = lo que (sujeto).</li><li><em>si</em> se contrae solo con <em>il / ils</em>: <em>s'il, s'ils</em> (pero <em>si elle</em>).</li></ul>",
+   "watch": [
+    {
+     "wrong": "Il demande qu'est-ce que je fais.",
+     "right": "Il demande ce que je fais.",
+     "why": "En la pregunta indirecta 'qu'est-ce que' se vuelve 'ce que'."
+    },
+    {
+     "wrong": "Je veux savoir où est-il.",
+     "right": "Je veux savoir où il est.",
+     "why": "Sin inversión: sujeto antes del verbo."
+    },
+    {
+     "wrong": "Elle demande si il vient.",
+     "right": "Elle demande s'il vient.",
+     "why": "si + il = s'il."
+    }
+   ]
+  },
+  {
+   "id": "g-passif",
+   "kind": "grammar",
+   "title": "La voz pasiva (introducción)",
+   "html": "<p>La pasiva pone primero lo que recibe la acción. Se forma con <strong>être</strong> + participio pasado, que <strong>concuerda</strong> con el sujeto. El agente va con <strong>par</strong>.</p><table><thead><tr><th>Tiempo</th><th>Activa</th><th>Pasiva</th></tr></thead><tbody><tr><td>présent</td><td>Le maire ouvre l'école.</td><td>L'école <strong>est ouverte</strong> par le maire.</td></tr><tr><td>passé composé</td><td>La police a arrêté deux hommes.</td><td>Deux hommes <strong>ont été arrêtés</strong> par la police.</td></tr><tr><td>futur</td><td>On publiera les résultats.</td><td>Les résultats <strong>seront publiés</strong>.</td></tr></tbody></table><ul><li>Si no importa quién actúa, no pongas agente, o usa la activa con <em>on</em>: <em>On a annulé le concert.</em></li><li>El tiempo lo marca <em>être</em>: <em>est, a été, sera</em>.</li></ul>",
+   "watch": [
+    {
+     "wrong": "La nouvelle a été annoncé ce matin.",
+     "right": "La nouvelle a été annoncée ce matin.",
+     "why": "El participio concuerda con el sujeto femenino."
+    },
+    {
+     "wrong": "Le journal est écrit pour des journalistes.",
+     "right": "Le journal est écrit par des journalistes.",
+     "why": "El agente se introduce con 'par', no con 'pour'."
+    },
+    {
+     "wrong": "Se vendent beaucoup de journaux.",
+     "right": "On vend beaucoup de journaux.",
+     "why": "El 'se vende' español suele expresarse con 'on'."
+    }
+   ]
+  },
+  {
+   "id": "v-medias",
+   "kind": "vocab",
+   "title": "Los medios de comunicación",
+   "words": [
+    {
+     "id": "w-journal",
+     "en": "le journal",
+     "es": "el periódico",
+     "example": "Mon père lit le journal tous les matins."
+    },
+    {
+     "id": "w-journaliste",
+     "en": "le / la journaliste",
+     "es": "el / la periodista",
+     "example": "La journaliste interroge le maire."
+    },
+    {
+     "id": "w-chaine",
+     "en": "la chaîne (de télé)",
+     "es": "el canal de televisión",
+     "example": "Cette chaîne diffuse les infos en continu."
+    },
+    {
+     "id": "w-emission",
+     "en": "l'émission (f.)",
+     "es": "el programa (de radio o tele)",
+     "example": "J'écoute une émission sur la science."
+    },
+    {
+     "id": "w-presse",
+     "en": "la presse",
+     "es": "la prensa",
+     "example": "La presse en parle beaucoup."
+    },
+    {
+     "id": "w-article",
+     "en": "l'article (m.)",
+     "es": "el artículo",
+     "example": "Tu as lu cet article ?"
+    },
+    {
+     "id": "w-titre",
+     "en": "le titre",
+     "es": "el titular",
+     "example": "Le titre est très exagéré."
+    },
+    {
+     "id": "w-reportage",
+     "en": "le reportage",
+     "es": "el reportaje",
+     "example": "Ce reportage montre la vie au village."
+    },
+    {
+     "id": "w-infos",
+     "en": "les infos (f. pl.)",
+     "es": "las noticias",
+     "example": "Je regarde les infos le soir."
+    },
+    {
+     "id": "w-abonnement",
+     "en": "l'abonnement (m.)",
+     "es": "la suscripción",
+     "example": "J'ai pris un abonnement à un journal en ligne."
+    },
+    {
+     "id": "w-reseaux",
+     "en": "les réseaux sociaux",
+     "es": "las redes sociales",
+     "example": "Beaucoup de jeunes s'informent sur les réseaux sociaux."
+    },
+    {
+     "id": "w-auditeur",
+     "en": "l'auditeur / l'auditrice",
+     "es": "el / la radioyente",
+     "example": "Une auditrice pose une question."
+    },
+    {
+     "id": "w-balado",
+     "en": "le podcast",
+     "es": "el pódcast",
+     "example": "J'écoute un podcast dans le bus."
+    },
+    {
+     "id": "w-lecteur",
+     "en": "le lecteur / la lectrice",
+     "es": "el lector / la lectora",
+     "example": "Les lecteurs envoient des commentaires."
+    }
+   ]
+  },
+  {
+   "id": "v-actualite",
+   "kind": "vocab",
+   "title": "La actualidad",
+   "words": [
+    {
+     "id": "w-actualite",
+     "en": "l'actualité (f.)",
+     "es": "la actualidad, las noticias",
+     "example": "Elle suit l'actualité internationale."
+    },
+    {
+     "id": "w-nouvelle",
+     "en": "la nouvelle",
+     "es": "la noticia",
+     "example": "C'est une excellente nouvelle."
+    },
+    {
+     "id": "w-evenement",
+     "en": "l'événement (m.)",
+     "es": "el acontecimiento",
+     "example": "C'est l'événement de la semaine."
+    },
+    {
+     "id": "w-enquete",
+     "en": "l'enquête (f.)",
+     "es": "la investigación, la encuesta",
+     "example": "La police ouvre une enquête."
+    },
+    {
+     "id": "w-temoin",
+     "en": "le témoin",
+     "es": "el testigo",
+     "example": "Un témoin raconte l'accident."
+    },
+    {
+     "id": "w-greve",
+     "en": "la grève",
+     "es": "la huelga",
+     "example": "Les trains sont annulés à cause de la grève."
+    },
+    {
+     "id": "w-inondation",
+     "en": "l'inondation (f.)",
+     "es": "la inundación",
+     "example": "L'inondation a détruit plusieurs maisons."
+    },
+    {
+     "id": "w-incendie",
+     "en": "l'incendie (m.)",
+     "es": "el incendio",
+     "example": "L'incendie est enfin éteint."
+    },
+    {
+     "id": "w-election",
+     "en": "l'élection (f.)",
+     "es": "la elección",
+     "example": "Les élections auront lieu en juin."
+    },
+    {
+     "id": "w-annoncer",
+     "en": "annoncer",
+     "es": "anunciar",
+     "example": "Le maire annonce de nouveaux travaux."
+    },
+    {
+     "id": "w-publier",
+     "en": "publier",
+     "es": "publicar",
+     "example": "Ils publient les résultats demain."
+    },
+    {
+     "id": "w-rumeur",
+     "en": "la rumeur",
+     "es": "el rumor",
+     "example": "Ce n'est qu'une rumeur."
+    },
+    {
+     "id": "w-verifier",
+     "en": "vérifier",
+     "es": "verificar, comprobar",
+     "example": "Il faut vérifier la source."
+    },
+    {
+     "id": "w-faux-info",
+     "en": "la fausse information",
+     "es": "la noticia falsa",
+     "example": "Cette fausse information circule vite."
+    }
+   ]
+  },
+  {
+   "id": "e-info",
+   "kind": "expressions",
+   "title": "Comentar una noticia",
+   "html": "<p>Frases útiles para informar y reaccionar.</p><table><thead><tr><th>Para…</th><th>Expresión</th></tr></thead><tbody><tr><td>preguntar si alguien sabe algo</td><td><em>Tu as entendu parler de… ? / Tu es au courant ?</em></td></tr><tr><td>citar la fuente</td><td><em>D'après le journal… / Selon la police…</em></td></tr><tr><td>contar lo que se dice</td><td><em>Il paraît que… / On dit que…</em></td></tr><tr><td>mostrar sorpresa</td><td><em>Ce n'est pas vrai ! / Ça alors !</em></td></tr><tr><td>dudar</td><td><em>Tu es sûr ? / Ça m'étonne.</em></td></tr></tbody></table><ul><li><em>selon / d'après</em> van seguidos de un nombre, sin <em>que</em>: <em>Selon lui, c'est faux.</em></li><li><em>être au courant</em> = estar enterado.</li></ul>"
+  },
+  {
+   "id": "s-e",
+   "kind": "strategy",
+   "title": "Ortografía: -é, -er, -ez, -ée suenan igual",
+   "html": "<p>Las terminaciones <strong>-er, -é, -ée, -és, -ées, -ez</strong> se pronuncian /e/. Se distinguen por la gramática.</p><table><thead><tr><th>Terminación</th><th>Cuándo</th><th>Ejemplo</th></tr></thead><tbody><tr><td>-er</td><td>infinitivo (tras preposición u otro verbo)</td><td>Il demande de vérifi<strong>er</strong>.</td></tr><tr><td>-é / -ée / -és / -ées</td><td>participio (tras être o avoir)</td><td>La loi est vot<strong>ée</strong>.</td></tr><tr><td>-ez</td><td>con vous</td><td>Vous écout<strong>ez</strong> la radio.</td></tr></tbody></table><ul><li>Truco: cambia el verbo por <em>vendre / vendu</em>. Si suena bien <em>vendre</em>, escribe -er; si <em>vendu</em>, escribe -é.</li><li>En <em>ils annoncent</em>, la terminación <em>-ent</em> es muda.</li></ul>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Il dit que…",
+   "instructions": "Completa el discurso indirecto.",
+   "topic": "g-discours",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "« Je suis fatigué. » Paul dit ___ est fatigué.",
+     "answers": [
+      "qu'il"
+     ],
+     "explain": "que + il = qu'il."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "« J'ai une nouvelle. » Marie dit qu'___ a une nouvelle.",
+     "answers": [
+      "elle"
+     ],
+     "explain": "Je cambia a elle."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "« Nous aimons notre quartier. » Ils disent qu'ils aiment ___ quartier.",
+     "answers": [
+      "leur"
+     ],
+     "explain": "notre → leur."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "« Ferme la porte ! » Il me demande ___ fermer la porte.",
+     "answers": [
+      "de"
+     ],
+     "explain": "demander de + infinitivo."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "« N'attendez pas. » Elle nous dit…",
+     "options": [
+      "de ne pas attendre",
+      "de n'attendre pas",
+      "que ne pas attendre"
+     ],
+     "answer": 0,
+     "explain": "Con infinitivo: ne pas + verbo."
+    },
+    {
+     "id": "A6",
+     "type": "fix",
+     "prompt": "Le maire annonce les travaux commencent lundi.",
+     "answers": [
+      "Le maire annonce que les travaux commencent lundi."
+     ],
+     "explain": "Falta 'que'."
+    },
+    {
+     "id": "A7",
+     "type": "choice",
+     "prompt": "« Mon train est annulé. » Karim explique que ___ train est annulé.",
+     "options": [
+      "son",
+      "mon",
+      "ses"
+     ],
+     "answer": 0,
+     "explain": "mon → son."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Si, ce que, ce qui",
+   "instructions": "Completa o corrige la pregunta indirecta.",
+   "topic": "g-question",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "« Tu viens ? » Il demande ___ je viens.",
+     "answers": [
+      "si"
+     ],
+     "explain": "Pregunta de sí o no: si."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "« Qu'est-ce que tu regardes ? » Elle demande ___ je regarde.",
+     "answers": [
+      "ce que"
+     ],
+     "explain": "Objeto: ce que."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "« Qu'est-ce qui se passe ? » Je voudrais savoir ___ se passe.",
+     "answers": [
+      "ce qui"
+     ],
+     "explain": "Sujeto del verbo: ce qui."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "« Est-ce qu'il part ? » Elle demande ___ part.",
+     "answers": [
+      "s'il"
+     ],
+     "explain": "si + il = s'il."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "« Où travailles-tu ? » Il me demande…",
+     "options": [
+      "où je travaille",
+      "où travaillé-je",
+      "où est-ce que je travaille"
+     ],
+     "answer": 0,
+     "explain": "Sujeto + verbo, sin inversión ni est-ce que."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Il demande qu'est-ce que je lis.",
+     "answers": [
+      "Il demande ce que je lis."
+     ],
+     "explain": "qu'est-ce que → ce que."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Je ne sais pas quand arrive-t-il.",
+     "answers": [
+      "Je ne sais pas quand il arrive."
+     ],
+     "explain": "En indirecta no hay inversión."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "La voix passive",
+   "instructions": "Usa être + participio y cuida la concordancia.",
+   "topic": "g-passif",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "La nouvelle est ___ (annoncer) à la radio.",
+     "answers": [
+      "annoncée"
+     ],
+     "explain": "Femenino singular: -ée."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Les résultats seront ___ (publier) demain.",
+     "answers": [
+      "publiés"
+     ],
+     "explain": "Masculino plural: -és."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Hier, deux maisons ___ été détruites par l'incendie.",
+     "answers": [
+      "ont"
+     ],
+     "explain": "Passé composé pasivo: ont été."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Ce reportage est présenté ___ une jeune journaliste.",
+     "answers": [
+      "par"
+     ],
+     "explain": "El agente va con par."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "La police interroge les témoins. →",
+     "options": [
+      "Les témoins sont interrogés par la police.",
+      "Les témoins ont interrogé la police.",
+      "Les témoins sont interrogé par la police."
+     ],
+     "answer": 0,
+     "explain": "Être + participio en plural."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "L'école a été ouvert en septembre.",
+     "answers": [
+      "L'école a été ouverte en septembre."
+     ],
+     "explain": "L'école es femenino."
+    },
+    {
+     "id": "C7",
+     "type": "gap",
+     "prompt": "Demain, la nouvelle bibliothèque ___ (être, futur) inaugurée.",
+     "answers": [
+      "sera"
+     ],
+     "explain": "Futuro de être: sera."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Les médias",
+   "instructions": "Completa con la palabra adecuada.",
+   "topic": "v-medias",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Elle pose des questions et écrit des articles : elle est ___.",
+     "answers": [
+      "journaliste"
+     ],
+     "explain": "Profesión: journaliste."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Je paie chaque mois mon ___ au journal en ligne. (suscripción)",
+     "answers": [
+      "abonnement"
+     ],
+     "explain": "abonnement = suscripción."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "La grande phrase en haut d'un article, c'est…",
+     "options": [
+      "le titre",
+      "la chaîne",
+      "l'auditeur"
+     ],
+     "answer": 0,
+     "explain": "le titre = el titular."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "Une personne qui écoute la radio est…",
+     "options": [
+      "un auditeur",
+      "un lecteur",
+      "un témoin"
+     ],
+     "answer": 0,
+     "explain": "auditeur escucha; lecteur lee."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Sur quelle ___ de télé passe ce reportage ? (canal)",
+     "answers": [
+      "chaîne",
+      "chaine"
+     ],
+     "explain": "la chaîne = el canal."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Ce soir, il y a une ___ intéressante à la radio. (programa)",
+     "answers": [
+      "émission"
+     ],
+     "explain": "une émission = un programa."
+    },
+    {
+     "id": "D7",
+     "type": "gap",
+     "prompt": "Je regarde les ___ à huit heures. (noticias, palabra familiar)",
+     "answers": [
+      "infos",
+      "informations"
+     ],
+     "explain": "les infos = las noticias."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "L'actualité",
+   "instructions": "Completa con la palabra adecuada.",
+   "topic": "v-actualite",
+   "items": [
+    {
+     "id": "E1",
+     "type": "gap",
+     "prompt": "Les bus ne circulent pas : les conducteurs font ___.",
+     "answers": [
+      "grève"
+     ],
+     "explain": "faire grève = hacer huelga."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Il a tout vu : c'est un ___ de l'accident.",
+     "answers": [
+      "témoin"
+     ],
+     "explain": "témoin = testigo."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Après de fortes pluies, il y a souvent…",
+     "options": [
+      "des inondations",
+      "des élections",
+      "des abonnements"
+     ],
+     "answer": 0,
+     "explain": "Lluvia fuerte → inundaciones."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Avant de partager, il faut ___ (comprobar) la source.",
+     "answers": [
+      "vérifier"
+     ],
+     "explain": "vérifier = comprobar."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Une information que personne n'a confirmée est…",
+     "options": [
+      "une rumeur",
+      "une enquête",
+      "une émission"
+     ],
+     "answer": 0,
+     "explain": "rumeur = rumor."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Les pompiers luttent contre l'___ depuis ce matin. (incendio)",
+     "answers": [
+      "incendie"
+     ],
+     "explain": "un incendie es masculino."
+    },
+    {
+     "id": "E7",
+     "type": "fix",
+     "prompt": "C'est un bon nouvelle.",
+     "answers": [
+      "C'est une bonne nouvelle."
+     ],
+     "explain": "Nouvelle es femenino."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Commenter une info",
+   "instructions": "Elige o completa la expresión.",
+   "topic": "e-info",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Tu es au ___ ? Le musée ferme lundi !",
+     "answers": [
+      "courant"
+     ],
+     "explain": "être au courant = estar enterado."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "___ la police, l'enquête continue. (según)",
+     "answers": [
+      "Selon",
+      "D'après"
+     ],
+     "explain": "selon / d'après + nombre."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "Quieres decir «dicen que van a cerrar la línea»:",
+     "options": [
+      "Il paraît qu'ils vont fermer la ligne.",
+      "Il semble de fermer la ligne.",
+      "Selon que la ligne ferme."
+     ],
+     "answer": 0,
+     "explain": "Il paraît que = dicen que."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Tu as entendu ___ de la grève ?",
+     "answers": [
+      "parler"
+     ],
+     "explain": "entendre parler de = oír hablar de."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "Para mostrar sorpresa dices:",
+     "options": [
+      "Ça alors !",
+      "À tes souhaits !",
+      "Bon appétit !"
+     ],
+     "answer": 0,
+     "explain": "Ça alors ! = ¡vaya!"
+    },
+    {
+     "id": "F6",
+     "type": "fix",
+     "prompt": "Selon que le journal, c'est faux.",
+     "answers": [
+      "Selon le journal, c'est faux.",
+      "D'après le journal, c'est faux."
+     ],
+     "explain": "selon va sin que antes de un nombre."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena la frase",
+   "instructions": "Forma la oración.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Il",
+      "dit",
+      "qu'il",
+      "est",
+      "en",
+      "retard"
+     ],
+     "answers": [
+      "Il dit qu'il est en retard"
+     ],
+     "explain": "dire que + oración."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Elle",
+      "demande",
+      "ce",
+      "que",
+      "nous",
+      "faisons"
+     ],
+     "answers": [
+      "Elle demande ce que nous faisons"
+     ],
+     "explain": "ce que + sujeto + verbo."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "La",
+      "loi",
+      "a",
+      "été",
+      "votée",
+      "hier"
+     ],
+     "answers": [
+      "La loi a été votée hier",
+      "Hier la loi a été votée"
+     ],
+     "explain": "Pasiva en passé composé."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Je",
+      "veux",
+      "savoir",
+      "si",
+      "tu",
+      "viens"
+     ],
+     "answers": [
+      "Je veux savoir si tu viens"
+     ],
+     "explain": "savoir si + sujeto + verbo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Il",
+      "nous",
+      "demande",
+      "de",
+      "ne",
+      "pas",
+      "partir"
+     ],
+     "answers": [
+      "Il nous demande de ne pas partir"
+     ],
+     "explain": "demander de ne pas + infinitivo."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Les",
+      "résultats",
+      "seront",
+      "publiés",
+      "demain"
+     ],
+     "answers": [
+      "Les résultats seront publiés demain",
+      "Demain les résultats seront publiés"
+     ],
+     "explain": "Futuro pasivo."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Escribe en francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Él dice que está enfermo.",
+     "answers": [
+      "Il dit qu'il est malade."
+     ],
+     "explain": "dire que."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Ella pregunta si hablo francés.",
+     "answers": [
+      "Elle demande si je parle français.",
+      "Elle me demande si je parle français."
+     ],
+     "explain": "demander si."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Quiero saber lo que pasa.",
+     "answers": [
+      "Je veux savoir ce qui se passe.",
+      "Je voudrais savoir ce qui se passe.",
+      "Je veux savoir ce qu'il se passe.",
+      "Je voudrais savoir ce qu'il se passe."
+     ],
+     "explain": "ce qui se passe."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "La noticia fue anunciada esta mañana.",
+     "answers": [
+      "La nouvelle a été annoncée ce matin.",
+      "Ce matin, la nouvelle a été annoncée."
+     ],
+     "explain": "Pasiva con concordancia."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Según el periódico, es falso.",
+     "answers": [
+      "Selon le journal, c'est faux.",
+      "D'après le journal, c'est faux."
+     ],
+     "explain": "selon / d'après."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Mi madre me dice que lea este artículo.",
+     "answers": [
+      "Ma mère me dit de lire cet article."
+     ],
+     "explain": "dire de + infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Unidad actual y anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "Il demande ___ nous voulons.",
+     "options": [
+      "ce que",
+      "qu'est-ce que",
+      "que"
+     ],
+     "answer": 0,
+     "explain": "ce que en la pregunta indirecta."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Les photos ont été ___ (prendre) par un témoin.",
+     "answers": [
+      "prises"
+     ],
+     "explain": "prendre → pris; femenino plural: prises."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Si j'avais le temps, je ___ (lire) le journal tous les jours.",
+     "answers": [
+      "lirais"
+     ],
+     "explain": "si + imparfait → conditionnel."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "À ta place, je ___ (vérifier) cette information.",
+     "answers": [
+      "vérifierais"
+     ],
+     "explain": "à ta place + conditionnel."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "Elle dit que sa frère est journaliste.",
+     "answers": [
+      "Elle dit que son frère est journaliste."
+     ],
+     "explain": "frère es masculino: son."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "« Où est la gare ? » Il demande…",
+     "options": [
+      "où est la gare",
+      "où la gare est-elle",
+      "où est-ce que la gare"
+     ],
+     "answer": 0,
+     "explain": "Con être y sujeto nominal se puede decir 'où est la gare' sin interrogación."
+    },
+    {
+     "id": "M7",
+     "type": "translate",
+     "prompt": "¿Podría decirme si el museo está abierto?",
+     "answers": [
+      "Pourriez-vous me dire si le musée est ouvert ?",
+      "Est-ce que vous pourriez me dire si le musée est ouvert ?",
+      "Pouvez-vous me dire si le musée est ouvert ?",
+      "Est-ce que vous pouvez me dire si le musée est ouvert ?",
+      "Pourrais-tu me dire si le musée est ouvert ?",
+      "Tu pourrais me dire si le musée est ouvert ?",
+      "Vous pourriez me dire si le musée est ouvert ?"
+     ],
+     "explain": "Condicional de cortesía + si."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "Hier, j'ai appris que mon voisin ___ déjà parti avant mon arrivée. (être, plus-que-parfait)",
+     "answers": [
+      "était"
+     ],
+     "explain": "Plus-que-parfait: était parti."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe de 120 a 180 palabras: cuenta una noticia (real o inventada) de tu ciudad. Di qué pasó, quién lo dice y cómo reaccionó la gente.",
+   "targets": [
+    "voz pasiva",
+    "discurso indirecto",
+    "selon / d'après"
+   ],
+   "checklist": [
+    "Al menos dos verbos en voz pasiva con concordancia correcta",
+    "Al menos dos frases con dire que / expliquer que / annoncer que",
+    "Una fuente con selon o d'après",
+    "Una opinión o reacción final",
+    "Entre 120 y 180 palabras"
+   ],
+   "model": "Une bonne nouvelle pour notre quartier : une nouvelle bibliothèque sera ouverte au mois de mars. Hier matin, le projet a été présenté par le maire devant les habitants. Selon lui, l'ancien cinéma sera complètement transformé. Les travaux ont déjà été commencés et les premières salles seront terminées en janvier. Le maire explique que les enfants auront un espace réservé et que les adultes pourront suivre des cours d'informatique. Il ajoute que l'entrée sera gratuite pour tout le monde. D'après une habitante, madame Robert, c'est une excellente idée. Elle dit que les jeunes n'ont pas assez d'endroits pour étudier. Un commerçant, lui, demande si le stationnement sera suffisant. Il dit qu'il a peur de perdre des clients pendant les travaux. La mairie répond qu'un parking provisoire est prévu près de la gare. Moi, je pense que ce projet est très utile."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe de 120 a 180 palabras: un correo a un amigo en el que le cuentas una conversación. Explica lo que te dijo y preguntó otra persona.",
+   "targets": [
+    "discurso indirecto",
+    "preguntas indirectas",
+    "demander de"
+   ],
+   "checklist": [
+    "Una pregunta indirecta con si",
+    "Una con ce que o ce qui",
+    "Una petición con demander de o dire de",
+    "Saludo y despedida",
+    "Entre 120 y 180 palabras"
+   ],
+   "model": "Salut Léa, j'espère que tu vas bien. Hier, j'ai rencontré Thomas devant la gare et nous avons parlé un bon moment. Il m'a tout de suite demandé de tes nouvelles. Maintenant, il travaille pour une radio locale. Il explique qu'il prépare une émission sur les jeunes du quartier et qu'il cherche des témoignages. Il veut savoir si tu es toujours à Lyon et ce que tu fais en ce moment. Il demande aussi si tu peux participer à son émission samedi prochain. D'après lui, l'interview dure seulement quinze minutes. Il dit que les questions sont simples : comment on s'informe, quels journaux on lit et ce qui nous intéresse dans l'actualité. Il te demande de l'appeler avant jeudi. Moi, je lui ai répondu que tu étais très occupée, mais que j'allais t'écrire. Dis-moi ce que tu en penses. À bientôt, Karim"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Comment les jeunes s'informent-ils ?",
+   "intro": "Lee el artículo y contesta.",
+   "paragraphs": [
+    "Dans le lycée de Chloé, une petite enquête a été organisée par les élèves. La question était simple : comment vous informez-vous ? Plus de deux cents jeunes ont répondu. Les résultats, publiés la semaine dernière dans le journal du lycée, ont surpris beaucoup de professeurs.",
+    "La majorité des élèves dit qu'elle découvre l'actualité sur les réseaux sociaux, souvent le matin dans le bus. Les vidéos courtes sont les plus regardées. La télévision reste présente, mais surtout à l'heure du dîner, quand les parents allument les infos. La radio est écoutée par très peu de jeunes, et seulement un élève sur dix lit régulièrement un journal.",
+    "Pourtant, les élèves ne croient pas tout. Inès, dix-sept ans, explique qu'elle vérifie toujours une nouvelle avant de la partager. « Je regarde qui l'a écrite et je cherche si d'autres médias en parlent », dit-elle. Son camarade Hugo reconnaît qu'il a déjà partagé une fausse information sur une grève des bus. À cause de son message, plusieurs amis sont restés chez eux.",
+    "La professeure de français, madame Petit, demande maintenant à ses élèves de lire un article long chaque semaine. Elle veut savoir ce qu'ils comprennent et ce qui les étonne. Selon elle, le problème n'est pas l'écran, mais la vitesse. Elle dit qu'on peut très bien s'informer sur un téléphone si l'on prend le temps de lire et de comparer. Un atelier sera proposé après les vacances : les élèves y prépareront leur propre émission de radio.",
+    "Les parents, eux aussi, ont été invités à donner leur avis. Le père de Chloé raconte qu'à son âge, toute la famille regardait le même journal télévisé. Il ajoute qu'aujourd'hui chacun suit ses propres sujets et qu'on en discute moins à table. Chloé n'est pas tout à fait d'accord. Elle répond qu'elle envoie souvent des articles à son père et qu'il lui demande ce qu'elle en pense. La discussion a seulement changé de place."
+   ],
+   "glossary": [
+    {
+     "en": "l'enquête",
+     "es": "la encuesta"
+    },
+    {
+     "en": "surprendre",
+     "es": "sorprender"
+    },
+    {
+     "en": "allumer",
+     "es": "encender"
+    },
+    {
+     "en": "croire",
+     "es": "creer"
+    },
+    {
+     "en": "partager",
+     "es": "compartir"
+    },
+    {
+     "en": "reconnaître",
+     "es": "admitir, reconocer"
+    },
+    {
+     "en": "la vitesse",
+     "es": "la velocidad"
+    },
+    {
+     "en": "l'atelier (m.)",
+     "es": "el taller"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Qui a organisé l'enquête ?",
+     "options": [
+      "Les élèves",
+      "La mairie",
+      "Une chaîne de télé"
+     ],
+     "answer": 0,
+     "explain": "Une enquête a été organisée par les élèves."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "La plupart des jeunes découvrent l'actualité sur les réseaux sociaux.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "La majorité le dit."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Beaucoup de jeunes écoutent la radio.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Très peu de jeunes l'écoutent."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Que fait Inès avant de partager une nouvelle ?",
+     "options": [
+      "Elle la vérifie.",
+      "Elle demande à ses parents.",
+      "Elle attend une semaine."
+     ],
+     "answer": 0,
+     "explain": "Elle vérifie toujours."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "Hugo a partagé une fausse information sur une ___ des bus.",
+     "answers": [
+      "grève"
+     ],
+     "explain": "Une grève des bus."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Selon madame Petit, le vrai problème, c'est…",
+     "options": [
+      "la vitesse",
+      "l'écran",
+      "le prix des journaux"
+     ],
+     "answer": 0,
+     "explain": "Le problème n'est pas l'écran, mais la vitesse."
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "Se propondrá un taller después de las vacaciones.",
+     "answers": [
+      "Un atelier sera proposé après les vacances.",
+      "Après les vacances, un atelier sera proposé.",
+      "On proposera un atelier après les vacances.",
+      "Après les vacances, on proposera un atelier."
+     ],
+     "explain": "Futuro pasivo: sera proposé."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Tu es au courant ?",
+   "intro": "Escucha la conversación entre dos vecinos. Puedes repetirla.",
+   "lines": [
+    {
+     "who": "Chloé",
+     "voice": "glassy",
+     "text": "Salut Karim ! Tu es au courant pour la piscine ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Non, qu'est-ce qui se passe ?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "glassy",
+     "text": "D'après le journal, elle sera fermée pendant trois mois."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Trois mois ? Ce n'est pas vrai ! Pourquoi ?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "glassy",
+     "text": "Le maire explique que le toit a été abîmé par la tempête."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Et quand est-ce qu'elle ferme ?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "glassy",
+     "text": "Il dit que les travaux commencent le premier février."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Ma fille a des cours de natation le mercredi. Je me demande si les cours sont annulés."
+    },
+    {
+     "who": "Chloé",
+     "voice": "glassy",
+     "text": "Non, l'article dit qu'ils auront lieu à la piscine de Saint-Martin."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Saint-Martin, c'est loin. Est-ce qu'il y aura un bus ?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "glassy",
+     "text": "Je ne sais pas ce que la mairie a prévu. Il y a une réunion vendredi soir."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Alors j'y vais. Je vais demander s'ils peuvent organiser un transport."
+    },
+    {
+     "who": "Chloé",
+     "voice": "glassy",
+     "text": "Bonne idée. Tu me diras ce qu'ils répondent."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Combien de temps la piscine sera-t-elle fermée ?",
+     "options": [
+      "Trois mois",
+      "Trois semaines",
+      "Un an"
+     ],
+     "answer": 0,
+     "explain": "Elle sera fermée pendant trois mois."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Pourquoi ferme-t-elle ?",
+     "options": [
+      "Le toit a été abîmé.",
+      "Les employés font grève.",
+      "L'eau est trop froide."
+     ],
+     "answer": 0,
+     "explain": "Le toit a été abîmé par la tempête."
+    },
+    {
+     "id": "L3",
+     "type": "gap",
+     "prompt": "Les travaux commencent le premier ___.",
+     "answers": [
+      "février"
+     ],
+     "explain": "Le premier février."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Les cours de natation sont annulés.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Ils auront lieu à Saint-Martin."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Que va demander Karim à la réunion ?",
+     "options": [
+      "Un transport",
+      "Un remboursement",
+      "Un autre professeur"
+     ],
+     "answer": 0,
+     "explain": "S'ils peuvent organiser un transport."
+    },
+    {
+     "id": "L6",
+     "type": "gap",
+     "prompt": "La réunion a lieu ___ soir.",
+     "answers": [
+      "vendredi"
+     ],
+     "explain": "Une réunion vendredi soir."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Tu es au courant pour la piscine ?",
+     "answers": [
+      "Tu es au courant pour la piscine ?"
+     ],
+     "explain": "être au courant = estar enterado."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Elle sera fermée pendant trois mois.",
+     "answers": [
+      "Elle sera fermée pendant trois mois."
+     ],
+     "explain": "Pasiva en futuro: sera fermée."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Je me demande si les cours sont annulés.",
+     "answers": [
+      "Je me demande si les cours sont annulés."
+     ],
+     "explain": "Pregunta indirecta con si."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Tu me diras ce qu'ils répondent.",
+     "answers": [
+      "Tu me diras ce qu'ils répondent."
+     ],
+     "explain": "ce qu'ils = ce que + ils."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Explica cómo te informas: qué medios usas, cuándo y por qué.",
+     "questions": [
+      "Comment est-ce que tu t'informes ?",
+      "Est-ce que tu lis le journal ?",
+      "Comment vérifies-tu une information ?"
+     ],
+     "model": "Je m'informe surtout sur mon téléphone, le matin avant d'aller au travail. Je lis deux journaux en ligne et j'écoute un podcast dans le métro. Je regarde rarement la télé. Pour vérifier une nouvelle, je cherche qui l'a écrite et si d'autres médias en parlent.",
+     "checklist": [
+      "Menciona dos medios",
+      "Di cuándo te informas",
+      "Explica cómo verificas"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Cuenta una noticia reciente a un amigo usando «Tu es au courant ?», «d'après» y la voz pasiva.",
+     "questions": [
+      "Qu'est-ce qui s'est passé ?",
+      "Qui le dit ?"
+     ],
+     "model": "Tu es au courant ? D'après la radio, le marché du centre sera déplacé. La décision a été annoncée hier par la mairie. Les commerçants disent qu'ils ne sont pas contents et demandent de rester sur la place.",
+     "checklist": [
+      "Empieza captando la atención",
+      "Cita la fuente",
+      "Usa al menos una pasiva"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Transmite las preguntas que te hizo un periodista: «¿Vive aquí?», «¿Qué vio?», «¿Qué pasó?».",
+     "questions": [
+      "Qu'est-ce que le journaliste t'a demandé ?"
+     ],
+     "model": "Le journaliste veut savoir si j'habite ici. Il demande aussi ce que j'ai vu et ce qui s'est passé. Je réponds que j'habite en face et que j'ai vu de la fumée vers neuf heures.",
+     "checklist": [
+      "Usa si",
+      "Usa ce que y ce qui",
+      "Sin inversión"
+     ]
+    }
+   ],
+   "repeat": [
+    "Il dit qu'il est en retard.",
+    "Je me demande ce qui se passe.",
+    "La nouvelle a été annoncée hier.",
+    "Selon le journal, c'est faux.",
+    "Vous avez vérifié l'information ?",
+    "Les résultats seront publiés en été."
+   ]
+  }
+ }
+}

@@ -1,0 +1,1495 @@
+{
+ "id": "fr-b1-02",
+ "level": "B1",
+ "n": 2,
+ "title": "Le monde professionnel",
+ "goals": [
+  "Formar el conditionnel présent, regular e irregular.",
+  "Pedir, proponer y aconsejar con cortesía.",
+  "Distinguir conditionnel, futur e imparfait.",
+  "Desenvolverte en una entrevista de trabajo.",
+  "Redactar un CV y una carta de motivación sencilla."
+ ],
+ "learn": [
+  {
+   "id": "g-cond",
+   "kind": "grammar",
+   "title": "El conditionnel présent: formación",
+   "html": "<p>Se usa la <strong>raíz del futur simple</strong> + las <strong>terminaciones del imparfait</strong>: -ais, -ais, -ait, -ions, -iez, -aient. En verbos -re se quita la e final: <em>prendre → je prendr<strong>ais</strong></em>.</p><table><thead><tr><th>Sujeto</th><th>travailler</th><th>finir</th><th>prendre</th></tr></thead><tbody><tr><td>je</td><td>je travaillerais</td><td>je finirais</td><td>je prendrais</td></tr><tr><td>tu</td><td>tu travaillerais</td><td>tu finirais</td><td>tu prendrais</td></tr><tr><td>il / elle</td><td>il travaillerait</td><td>il finirait</td><td>il prendrait</td></tr><tr><td>nous</td><td>nous travaillerions</td><td>nous finirions</td><td>nous prendrions</td></tr><tr><td>vous</td><td>vous travailleriez</td><td>vous finiriez</td><td>vous prendriez</td></tr><tr><td>ils / elles</td><td>ils travailleraient</td><td>ils finiraient</td><td>ils prendraient</td></tr></tbody></table><p>Irregulares (misma raíz que el futuro): <strong>être → ser-, avoir → aur-, aller → ir-, faire → fer-, pouvoir → pourr-, vouloir → voudr-, devoir → devr-, savoir → saur-, venir → viendr-, voir → verr-</strong>.</p>",
+   "watch": [
+    {
+     "wrong": "Je travaillaris ici.",
+     "right": "Je travaillerais ici.",
+     "why": "La raíz es el infinitivo completo: travailler-."
+    },
+    {
+     "wrong": "Je pouvrais vous aider.",
+     "right": "Je pourrais vous aider.",
+     "why": "«Pouvoir» tiene raíz irregular: pourr-."
+    },
+    {
+     "wrong": "Vous avriez une minute?",
+     "right": "Vous auriez une minute?",
+     "why": "«Avoir»: aur-, no avr-."
+    },
+    {
+     "wrong": "Il serrait content.",
+     "right": "Il serait content.",
+     "why": "«Être» usa ser- con una sola r."
+    }
+   ]
+  },
+  {
+   "id": "g-politesse",
+   "kind": "grammar",
+   "title": "Cortesía, deseo y sugerencia",
+   "html": "<table><thead><tr><th>Función</th><th>Estructura</th><th>Ejemplo</th></tr></thead><tbody><tr><td>pedir con cortesía</td><td>je voudrais / j'aimerais</td><td>J'aimerais parler à la directrice.</td></tr><tr><td>pedir un favor</td><td>pourriez-vous + inf.?</td><td>Pourriez-vous répéter, s'il vous plaît?</td></tr><tr><td>sugerir</td><td>tu devrais / vous devriez + inf.</td><td>Tu devrais relire ton CV.</td></tr><tr><td>proponer</td><td>on pourrait + inf.</td><td>On pourrait se voir lundi.</td></tr><tr><td>desear</td><td>j'aimerais / je rêverais de + inf.</td><td>Je rêverais de vivre à Québec.</td></tr><tr><td>información no confirmada</td><td>conditionnel solo</td><td>L'entreprise embaucherait cent personnes.</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Je veux un rendez-vous, madame.",
+     "right": "Je voudrais un rendez-vous, madame.",
+     "why": "En contexto formal, «je veux» suena brusco."
+    },
+    {
+     "wrong": "Tu devrais de dormir plus.",
+     "right": "Tu devrais dormir plus.",
+     "why": "Después de «devoir» va el infinitivo sin preposición."
+    },
+    {
+     "wrong": "J'aimerais de travailler chez vous.",
+     "right": "J'aimerais travailler chez vous.",
+     "why": "«Aimer» en conditionnel va directo con infinitivo."
+    },
+    {
+     "wrong": "Est-ce que vous pourriez m'aidez?",
+     "right": "Est-ce que vous pourriez m'aider?",
+     "why": "Después de «pourriez» va infinitivo (-er), no la forma -ez."
+    }
+   ]
+  },
+  {
+   "id": "g-cond-fut",
+   "kind": "grammar",
+   "title": "Conditionnel, futur e imparfait: no los confundas",
+   "html": "<table><thead><tr><th>Tiempo</th><th>Significado</th><th>Ejemplo</th></tr></thead><tbody><tr><td>futur simple</td><td>haré (seguro)</td><td>Je travaillerai demain.</td></tr><tr><td>conditionnel</td><td>haría / me gustaría</td><td>Je travaillerais demain si on me le demandait.</td></tr><tr><td>imparfait</td><td>hacía</td><td>Je travaillais le samedi.</td></tr></tbody></table><p>En la escritura, <strong>-rai</strong> (futuro) y <strong>-rais</strong> (conditionnel) solo cambian por la -s. La <strong>r</strong> antes de la terminación distingue el conditionnel del imparfait: <em>je parlais</em> / <em>je parlerais</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Je voudrai un café, s'il vous plaît.",
+     "right": "Je voudrais un café, s'il vous plaît.",
+     "why": "La petición cortés es conditionnel: -rais."
+    },
+    {
+     "wrong": "Demain, je commencerais à 9 h, c'est confirmé.",
+     "right": "Demain, je commencerai à 9 h, c'est confirmé.",
+     "why": "Si es seguro, va en futuro: -rai."
+    },
+    {
+     "wrong": "À ta place, je parlais au chef.",
+     "right": "À ta place, je parlerais au chef.",
+     "why": "Un consejo hipotético va en conditionnel, no en imparfait."
+    }
+   ]
+  },
+  {
+   "id": "v-emploi",
+   "kind": "vocab",
+   "title": "Buscar trabajo",
+   "words": [
+    {
+     "id": "w-embauche",
+     "en": "l'embauche (f.)",
+     "es": "la contratación",
+     "example": "Il a un entretien d'embauche."
+    },
+    {
+     "id": "w-entretien",
+     "en": "un entretien",
+     "es": "una entrevista",
+     "example": "L'entretien dure une heure."
+    },
+    {
+     "id": "w-candidature",
+     "en": "une candidature",
+     "es": "una solicitud de empleo",
+     "example": "J'envoie ma candidature aujourd'hui."
+    },
+    {
+     "id": "w-candidat",
+     "en": "un candidat",
+     "es": "un candidato",
+     "example": "La candidate est très motivée."
+    },
+    {
+     "id": "w-cv",
+     "en": "un CV",
+     "es": "un currículum",
+     "example": "Mon CV tient sur une page."
+    },
+    {
+     "id": "w-lettre",
+     "en": "une lettre de motivation",
+     "es": "una carta de motivación",
+     "example": "Ma lettre de motivation est prête."
+    },
+    {
+     "id": "w-offre",
+     "en": "une offre d'emploi",
+     "es": "una oferta de trabajo",
+     "example": "J'ai lu une offre d'emploi."
+    },
+    {
+     "id": "w-poste",
+     "en": "un poste",
+     "es": "un puesto",
+     "example": "Ce poste m'intéresse beaucoup."
+    },
+    {
+     "id": "w-experience",
+     "en": "une expérience",
+     "es": "una experiencia",
+     "example": "Avez-vous de l'expérience?"
+    },
+    {
+     "id": "w-competence",
+     "en": "une compétence",
+     "es": "una competencia, habilidad",
+     "example": "Parlez de vos compétences."
+    },
+    {
+     "id": "w-embaucher",
+     "en": "embaucher",
+     "es": "contratar",
+     "example": "Ils vont embaucher deux personnes."
+    },
+    {
+     "id": "w-postuler",
+     "en": "postuler",
+     "es": "postularse",
+     "example": "Elle veut postuler à ce poste."
+    },
+    {
+     "id": "w-salaire",
+     "en": "le salaire",
+     "es": "el sueldo",
+     "example": "Le salaire est correct."
+    },
+    {
+     "id": "w-contrat",
+     "en": "un contrat",
+     "es": "un contrato",
+     "example": "Elle a signé son contrat."
+    }
+   ]
+  },
+  {
+   "id": "v-entreprise",
+   "kind": "vocab",
+   "title": "En la empresa",
+   "words": [
+    {
+     "id": "w-entreprise",
+     "en": "une entreprise",
+     "es": "una empresa",
+     "example": "C'est une grande entreprise."
+    },
+    {
+     "id": "w-employe",
+     "en": "un employé",
+     "es": "un empleado",
+     "example": "Il y a trente employés."
+    },
+    {
+     "id": "w-patron",
+     "en": "le patron / la patronne",
+     "es": "el jefe / la jefa",
+     "example": "La patronne est sympa."
+    },
+    {
+     "id": "w-collegue",
+     "en": "un collègue",
+     "es": "un colega",
+     "example": "Mes collègues m'aident."
+    },
+    {
+     "id": "w-reunion",
+     "en": "une réunion",
+     "es": "una reunión",
+     "example": "La réunion commence à dix heures."
+    },
+    {
+     "id": "w-horaire",
+     "en": "les horaires (m.)",
+     "es": "el horario",
+     "example": "Les horaires sont flexibles."
+    },
+    {
+     "id": "w-conge",
+     "en": "un congé",
+     "es": "un permiso, vacaciones",
+     "example": "Elle est en congé cette semaine."
+    },
+    {
+     "id": "w-equipe",
+     "en": "une équipe",
+     "es": "un equipo",
+     "example": "J'aime travailler en équipe."
+    },
+    {
+     "id": "w-formation-int",
+     "en": "une formation interne",
+     "es": "una capacitación interna",
+     "example": "Il y a une formation interne."
+    },
+    {
+     "id": "w-augmentation",
+     "en": "une augmentation",
+     "es": "un aumento",
+     "example": "Il demande une augmentation."
+    },
+    {
+     "id": "w-demissionner",
+     "en": "démissionner",
+     "es": "renunciar",
+     "example": "Elle voudrait démissionner."
+    },
+    {
+     "id": "w-chomage",
+     "en": "le chômage",
+     "es": "el desempleo",
+     "example": "Il est au chômage depuis mai."
+    },
+    {
+     "id": "w-responsable",
+     "en": "un responsable",
+     "es": "un encargado",
+     "example": "Je voudrais voir le responsable."
+    },
+    {
+     "id": "w-tache",
+     "en": "une tâche",
+     "es": "una tarea",
+     "example": "Ma première tâche est simple."
+    }
+   ]
+  },
+  {
+   "id": "x-entretien",
+   "kind": "expressions",
+   "title": "Expresiones para la entrevista y la carta",
+   "words": [
+    {
+     "id": "w-madame",
+     "en": "Madame, Monsieur,",
+     "es": "Estimados señores: (inicio formal)",
+     "example": "Madame, Monsieur, je vous écris pour ce poste."
+    },
+    {
+     "id": "w-je-me-permets",
+     "en": "Je me permets de vous contacter",
+     "es": "Me permito contactarle",
+     "example": "Je me permets de vous contacter au sujet de l'annonce."
+    },
+    {
+     "id": "w-interesse",
+     "en": "Je suis très intéressé(e) par",
+     "es": "Me interesa mucho",
+     "example": "Je suis très intéressée par votre offre."
+    },
+    {
+     "id": "w-atouts",
+     "en": "mes points forts",
+     "es": "mis puntos fuertes",
+     "example": "Mes points forts sont la patience et l'organisation."
+    },
+    {
+     "id": "w-defaut",
+     "en": "un point faible",
+     "es": "un punto débil",
+     "example": "Mon point faible, c'est l'impatience."
+    },
+    {
+     "id": "w-aise",
+     "en": "être à l'aise avec",
+     "es": "sentirse cómodo con",
+     "example": "Je suis à l'aise avec l'informatique."
+    },
+    {
+     "id": "w-souhaite",
+     "en": "Je souhaiterais",
+     "es": "Desearía",
+     "example": "Je souhaiterais intégrer votre équipe."
+    },
+    {
+     "id": "w-disposition",
+     "en": "Je reste à votre disposition",
+     "es": "Quedo a su disposición",
+     "example": "Je reste à votre disposition pour un entretien."
+    },
+    {
+     "id": "w-dans-lattente",
+     "en": "Dans l'attente de votre réponse",
+     "es": "En espera de su respuesta",
+     "example": "Dans l'attente de votre réponse, je vous remercie."
+    },
+    {
+     "id": "w-cordialement",
+     "en": "Cordialement",
+     "es": "Cordialmente / saludos",
+     "example": "Cordialement, Karim Benali"
+    },
+    {
+     "id": "w-parlez-moi",
+     "en": "Parlez-moi de vous.",
+     "es": "Hábleme de usted.",
+     "example": "Bonjour, parlez-moi de vous."
+    },
+    {
+     "id": "w-pourquoi",
+     "en": "Pourquoi nous avoir choisis?",
+     "es": "¿Por qué nos eligió?",
+     "example": "Et pourquoi nous avoir choisis?"
+    }
+   ]
+  },
+  {
+   "id": "s-ais-rais",
+   "kind": "strategy",
+   "title": "Pronunciación: la r del conditionnel y la e muda",
+   "html": "<p>En el conditionnel la <strong>e</strong> antes de la r suele ser muda al hablar: <em>je travaillerais</em> suena «travaill-rè». La r francesa se produce en la garganta.</p><table><thead><tr><th>Imparfait</th><th>Conditionnel</th><th>Se distingue por</th></tr></thead><tbody><tr><td>je parlais</td><td>je parlerais</td><td>la r</td></tr><tr><td>tu aimais</td><td>tu aimerais</td><td>la r</td></tr><tr><td>nous étions</td><td>nous serions</td><td>ser-</td></tr><tr><td>vous faisiez</td><td>vous feriez</td><td>fer-</td></tr></tbody></table><p><em>-rais, -rait</em> y <em>-raient</em> suenan igual. En <em>j'aimerais</em> se oye una sola sílaba después de «aim».</p>",
+   "watch": [
+    {
+     "wrong": "Je voudrais étre embauché.",
+     "right": "Je voudrais être embauché.",
+     "why": "«Être» lleva circunflejo, no acento agudo."
+    },
+    {
+     "wrong": "Une reunion avec mes collegues.",
+     "right": "Une réunion avec mes collègues.",
+     "why": "Réunion y collègue llevan acentos distintos."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Forma el conditionnel",
+   "instructions": "Escribe el verbo en conditionnel présent.",
+   "topic": "g-cond",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Je ___ (travailler) volontiers dans cette entreprise.",
+     "answers": [
+      "travaillerais"
+     ],
+     "explain": "Infinitivo + -ais."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Nous ___ (finir) le projet plus tôt avec une personne de plus.",
+     "answers": [
+      "finirions"
+     ],
+     "explain": "finir- + -ions."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Tu ___ (être) parfait pour ce poste.",
+     "answers": [
+      "serais"
+     ],
+     "explain": "être: ser-."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Elle ___ (avoir) besoin d'une formation.",
+     "answers": [
+      "aurait"
+     ],
+     "explain": "avoir: aur-."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Vous ___ (prendre) quel train pour venir?",
+     "answers": [
+      "prendriez"
+     ],
+     "explain": "prendre pierde la e: prendr-."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Ils ___ (faire) des horaires flexibles.",
+     "answers": [
+      "feraient"
+     ],
+     "explain": "faire: fer-."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Je ___ (aller) volontiers travailler à Lyon.",
+     "answers": [
+      "irais"
+     ],
+     "explain": "aller: ir-."
+    },
+    {
+     "id": "A8",
+     "type": "gap",
+     "prompt": "On ___ (pouvoir) organiser une réunion demain.",
+     "answers": [
+      "pourrait"
+     ],
+     "explain": "pouvoir: pourr-."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Con cortesía",
+   "instructions": "Elige la forma más adecuada en un contexto formal.",
+   "topic": "g-politesse",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "À la réception: «Bonjour, ___ voir le responsable.»",
+     "options": [
+      "je veux",
+      "je voudrais",
+      "je voulais bien que"
+     ],
+     "answer": 1,
+     "explain": "je voudrais es la fórmula cortés."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "«___ me donner votre numéro, s'il vous plaît?»",
+     "options": [
+      "Pourriez-vous",
+      "Devriez-vous",
+      "Voudriez-vous de"
+     ],
+     "answer": 0,
+     "explain": "pourriez-vous + infinitivo."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Ton CV est trop long. Tu ___ (devoir, conditionnel) le raccourcir.",
+     "answers": [
+      "devrais"
+     ],
+     "explain": "Consejo: tu devrais + infinitivo."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "On ___ (pouvoir, conditionnel) déjeuner ensemble après l'entretien, si tu veux.",
+     "answers": [
+      "pourrait"
+     ],
+     "explain": "Propuesta: on pourrait."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "«J'___ travailler avec une équipe internationale.»",
+     "options": [
+      "aimerais",
+      "aimerai de",
+      "aimais de"
+     ],
+     "answer": 0,
+     "explain": "Deseo: j'aimerais + infinitivo."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Vous devriez de préparer vos réponses.",
+     "answers": [
+      "Vous devriez préparer vos réponses."
+     ],
+     "explain": "devoir + infinitivo sin preposición."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "J'aimerais de vous poser une question.",
+     "answers": [
+      "J'aimerais vous poser une question."
+     ],
+     "explain": "aimer en conditionnel va directo con infinitivo."
+    },
+    {
+     "id": "B8",
+     "type": "choice",
+     "prompt": "Selon la radio, l'usine ___ cinquante personnes (dato no confirmado).",
+     "options": [
+      "embaucherait",
+      "embauche de",
+      "embaucher"
+     ],
+     "answer": 0,
+     "explain": "El conditionnel expresa información no verificada."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "¿Futuro, condicional o imparfait?",
+   "instructions": "Elige la forma correcta.",
+   "topic": "g-cond-fut",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "C'est sûr: je ___ mon contrat vendredi.",
+     "options": [
+      "signerai",
+      "signerais",
+      "signais"
+     ],
+     "answer": 0,
+     "explain": "Seguro: futuro."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "Avec un meilleur salaire, je ___ sans hésiter.",
+     "options": [
+      "resterai",
+      "resterais",
+      "restais"
+     ],
+     "answer": 1,
+     "explain": "Hipótesis: conditionnel."
+    },
+    {
+     "id": "C3",
+     "type": "choice",
+     "prompt": "Avant, je ___ tous les samedis.",
+     "options": [
+      "travaillerais",
+      "travaillerai",
+      "travaillais"
+     ],
+     "answer": 2,
+     "explain": "Costumbre pasada: imparfait."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Je ___ (vouloir) un renseignement, s'il vous plaît.",
+     "answers": [
+      "voudrais"
+     ],
+     "explain": "Petición cortés: conditionnel con -s."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "L'année prochaine, c'est décidé, je ___ (chercher) un nouveau poste.",
+     "answers": [
+      "chercherai"
+     ],
+     "explain": "Decisión firme: futuro."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "À ta place, je parlais à la patronne.",
+     "answers": [
+      "À ta place, je parlerais à la patronne."
+     ],
+     "explain": "Consejo hipotético: conditionnel."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Nous voudrions savoir si vous pouvriez nous recevoir.",
+     "answers": [
+      "Nous voudrions savoir si vous pourriez nous recevoir."
+     ],
+     "explain": "pouvoir: pourr-."
+    },
+    {
+     "id": "C8",
+     "type": "gap",
+     "prompt": "Elle ___ (voir) les choses autrement avec plus d'expérience.",
+     "answers": [
+      "verrait"
+     ],
+     "explain": "voir: verr-."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Buscar trabajo",
+   "instructions": "Completa con el vocabulario de empleo.",
+   "topic": "v-emploi",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Avant d'être engagé, on passe souvent un ___ d'embauche.",
+     "options": [
+      "entretien",
+      "entreprise",
+      "horaire"
+     ],
+     "answer": 0,
+     "explain": "un entretien d'embauche."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "J'ai envoyé mon ___ et ma lettre de motivation. (currículum)",
+     "answers": [
+      "CV"
+     ],
+     "explain": "un CV."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "Cette société cherche quelqu'un: elle a publié une ___ d'emploi.",
+     "options": [
+      "offre",
+      "tâche",
+      "équipe"
+     ],
+     "answer": 0,
+     "explain": "une offre d'emploi."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "Si on vous choisit, on vous ___.",
+     "options": [
+      "postule",
+      "embauche",
+      "démissionne"
+     ],
+     "answer": 1,
+     "explain": "embaucher = contratar."
+    },
+    {
+     "id": "D5",
+     "type": "choice",
+     "prompt": "Le ___ est l'argent qu'on reçoit chaque mois.",
+     "options": [
+      "salaire",
+      "contrat",
+      "congé"
+     ],
+     "answer": 0,
+     "explain": "le salaire = sueldo."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Elle veut ___ (postularse) à ce poste.",
+     "answers": [
+      "postuler"
+     ],
+     "explain": "postuler à un poste."
+    },
+    {
+     "id": "D7",
+     "type": "choice",
+     "prompt": "Quand on quitte volontairement son travail, on ___.",
+     "options": [
+      "embauche",
+      "démissionne",
+      "échoue"
+     ],
+     "answer": 1,
+     "explain": "démissionner = renunciar."
+    },
+    {
+     "id": "D8",
+     "type": "choice",
+     "prompt": "Il n'a pas de travail: il est au ___.",
+     "options": [
+      "chômage",
+      "congé",
+      "bureau"
+     ],
+     "answer": 0,
+     "explain": "être au chômage."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Entrevista y carta formal",
+   "instructions": "Completa las fórmulas.",
+   "topic": "x-entretien",
+   "items": [
+    {
+     "id": "E1",
+     "type": "gap",
+     "prompt": "Madame, ___, je vous écris au sujet de votre annonce.",
+     "answers": [
+      "Monsieur"
+     ],
+     "explain": "Saludo formal: Madame, Monsieur."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Je me ___ de vous contacter au sujet du poste.",
+     "answers": [
+      "permets"
+     ],
+     "explain": "se permettre de."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "Je reste à votre ___ pour un entretien.",
+     "answers": [
+      "disposition"
+     ],
+     "explain": "Fórmula de cierre."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Je suis très intéressée ___ votre offre.",
+     "options": [
+      "par",
+      "à",
+      "de la"
+     ],
+     "answer": 0,
+     "explain": "intéressé par."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Je suis à l'___ avec les logiciels de bureau.",
+     "answers": [
+      "aise"
+     ],
+     "explain": "être à l'aise avec."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Dans l'___ de votre réponse, je vous remercie.",
+     "answers": [
+      "attente"
+     ],
+     "explain": "Dans l'attente de…"
+    },
+    {
+     "id": "E7",
+     "type": "choice",
+     "prompt": "«Vos points forts» son…",
+     "options": [
+      "sus puntos fuertes",
+      "sus horarios",
+      "sus estudios"
+     ],
+     "answer": 0,
+     "explain": "point fort = fortaleza."
+    },
+    {
+     "id": "E8",
+     "type": "translate",
+     "prompt": "Hábleme de usted.",
+     "answers": [
+      "Parlez-moi de vous."
+     ],
+     "explain": "Imperativo formal con pronombre."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena la frase",
+   "instructions": "Forma una oración correcta.",
+   "topic": "g-politesse",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "je",
+      "voudrais",
+      "un",
+      "rendez-vous"
+     ],
+     "answers": [
+      "Je voudrais un rendez-vous."
+     ],
+     "explain": "je voudrais + sustantivo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "pourriez-vous",
+      "répéter",
+      "la",
+      "question?"
+     ],
+     "answers": [
+      "Pourriez-vous répéter la question?"
+     ],
+     "explain": "Inversión cortés."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "tu",
+      "devrais",
+      "préparer",
+      "cet",
+      "entretien"
+     ],
+     "answers": [
+      "Tu devrais préparer cet entretien."
+     ],
+     "explain": "devoir + infinitivo."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "nous",
+      "pourrions",
+      "commencer",
+      "lundi"
+     ],
+     "answers": [
+      "Nous pourrions commencer lundi.",
+      "Lundi, nous pourrions commencer."
+     ],
+     "explain": "Propuesta."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "j'aimerais",
+      "travailler",
+      "dans",
+      "votre",
+      "équipe"
+     ],
+     "answers": [
+      "J'aimerais travailler dans votre équipe."
+     ],
+     "explain": "aimerais + infinitivo."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "elle",
+      "ne",
+      "voudrait",
+      "pas",
+      "changer",
+      "de",
+      "poste"
+     ],
+     "answers": [
+      "Elle ne voudrait pas changer de poste."
+     ],
+     "explain": "ne + verbo + pas."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Escribe la oración en francés.",
+   "topic": "g-cond",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Me gustaría trabajar en Francia.",
+     "answers": [
+      "J'aimerais travailler en France.",
+      "Je voudrais travailler en France."
+     ],
+     "explain": "conditionnel de deseo."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "¿Podría usted ayudarme?",
+     "answers": [
+      "Pourriez-vous m'aider?",
+      "Est-ce que vous pourriez m'aider?",
+      "Vous pourriez m'aider?"
+     ],
+     "explain": "pourriez-vous + me aider → m'aider."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Deberías enviar tu currículum.",
+     "answers": [
+      "Tu devrais envoyer ton CV.",
+      "Vous devriez envoyer votre CV."
+     ],
+     "explain": "devoir en conditionnel."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Sería una buena experiencia.",
+     "answers": [
+      "Ce serait une bonne expérience.",
+      "Ça serait une bonne expérience."
+     ],
+     "explain": "ce serait."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Podríamos vernos mañana.",
+     "answers": [
+      "Nous pourrions nous voir demain.",
+      "On pourrait se voir demain."
+     ],
+     "explain": "pouvoir + se voir."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Quisiera postularme a este puesto.",
+     "answers": [
+      "Je voudrais postuler à ce poste.",
+      "J'aimerais postuler à ce poste.",
+      "Je souhaiterais postuler à ce poste.",
+      "Je voudrais postuler pour ce poste.",
+      "J'aimerais postuler pour ce poste.",
+      "Je souhaiterais postuler pour ce poste."
+     ],
+     "explain": "postuler à / pour un poste."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Conditionnel, pasado y repaso.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Je ___ (vouloir, conditionnel) changer de métier.",
+     "answers": [
+      "voudrais"
+     ],
+     "explain": "Deseo: conditionnel."
+    },
+    {
+     "id": "M2",
+     "type": "choice",
+     "prompt": "Elle a obtenu le poste parce qu'elle ___ une formation avant.",
+     "options": [
+      "avait suivi",
+      "suivrait",
+      "suit"
+     ],
+     "answer": 0,
+     "explain": "Anterioridad: plus-que-parfait."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Quand j'ai commencé, je n'___ jamais travaillé dans un bureau.",
+     "answers": [
+      "avais"
+     ],
+     "explain": "Plus-que-parfait: je n'avais jamais travaillé."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "Le CV? Je ___ dépose ce soir.",
+     "options": [
+      "le",
+      "lui",
+      "les y"
+     ],
+     "answer": 0,
+     "explain": "COD masculino singular: le."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Si tu as le temps, nous ___ (parler) de ton contrat demain.",
+     "answers": [
+      "parlerons"
+     ],
+     "explain": "si + presente → futuro."
+    },
+    {
+     "id": "M6",
+     "type": "fix",
+     "prompt": "Je crois que elle serait parfaite pour ce poste.",
+     "answers": [
+      "Je crois qu'elle serait parfaite pour ce poste."
+     ],
+     "explain": "Elisión: qu'elle."
+    },
+    {
+     "id": "M7",
+     "type": "choice",
+     "prompt": "C'est le meilleur poste ___ j'ai eu.",
+     "options": [
+      "que",
+      "qui",
+      "où"
+     ],
+     "answer": 0,
+     "explain": "COD: que."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Ya había leído la oferta.",
+     "answers": [
+      "J'avais déjà lu l'offre.",
+      "J'avais déjà lu cette offre."
+     ],
+     "explain": "plus-que-parfait."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe una carta de motivación (120–180 palabras) para un puesto que te interese. Usa un registro formal.",
+   "targets": [
+    "conditionnel de cortesía",
+    "vocabulario de empleo",
+    "fórmulas de carta"
+   ],
+   "checklist": [
+    "Empieza con «Madame, Monsieur,»",
+    "Di a qué puesto postulas",
+    "Menciona experiencia y puntos fuertes",
+    "Usa al menos tres verbos en conditionnel",
+    "Termina con una fórmula de cortesía"
+   ],
+   "model": "Madame, Monsieur,\n\nJe me permets de vous contacter au sujet du poste d'assistant commercial. Je suis très intéressé par votre offre et j'aimerais intégrer votre équipe. J'ai étudié la gestion à Guadalajara et j'ai travaillé pendant trois ans dans une entreprise de tourisme. Avant cet emploi, j'avais déjà fait un stage dans un hôtel, où j'avais appris à accueillir les clients. Je parle espagnol, anglais et français. Mes points forts sont l'organisation et la patience. Je suis aussi à l'aise avec les logiciels de bureau. Chez vous, je pourrais développer mes compétences et je serais heureux de participer à vos projets. Je souhaiterais vous expliquer ma motivation pendant un entretien. Je reste à votre disposition. Pourriez-vous me proposer une date?\n\nDans l'attente de votre réponse, je vous prie d'agréer mes salutations distinguées.\nDiego Ramírez"
+  },
+  {
+   "id": "W2",
+   "prompt": "Un amigo está preparando una entrevista. Escríbele un mensaje (120–180 palabras) con consejos y propuestas.",
+   "targets": [
+    "tu devrais",
+    "on pourrait",
+    "conditionnel"
+   ],
+   "checklist": [
+    "Saludo informal",
+    "Al menos tres consejos con «tu devrais»",
+    "Una propuesta con «on pourrait»",
+    "Un deseo con «j'aimerais»",
+    "Despedida amable"
+   ],
+   "model": "Salut Karim,\n\nTu as un entretien jeudi, c'est super! J'aimerais t'aider à le préparer. D'abord, tu devrais lire des informations sur l'entreprise. Le responsable pourrait te demander pourquoi tu as choisi ce poste, et tu devrais avoir une réponse claire. Tu pourrais aussi préparer deux exemples de ton expérience. Par exemple, tu pourrais raconter le projet que tu avais organisé à l'université. Ensuite, tu devrais relire ton CV et l'apporter avec toi. Je ne porterais pas de vêtements trop originaux: une chemise simple serait parfaite. Et tu devrais arriver dix minutes en avance, pas une heure! À la fin, ce serait bien de poser une question sur l'équipe ou sur les horaires. On pourrait se voir mercredi soir pour faire un essai: je serais le patron et tu répondrais à mes questions. Qu'est-ce que tu en penses?\n\nBon courage!\nInès"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Changer de métier à quarante ans",
+   "intro": "Lee el artículo y contesta.",
+   "paragraphs": [
+    "Beaucoup de gens aimeraient changer de métier, mais ils n'osent pas. C'était le cas de Marc, comptable à Toulouse depuis quinze ans. Il avait un bon salaire, des horaires réguliers et des collègues agréables. Pourtant, chaque lundi matin, il se demandait ce qu'il ferait s'il pouvait recommencer. Un jour, une conseillère lui a posé une question simple: «Quel travail feriez-vous gratuitement?» Marc a répondu sans réfléchir: «Je m'occuperais de jardins.»",
+    "La conseillère lui a expliqué qu'il ne devrait pas démissionner tout de suite. D'abord, il pourrait suivre une formation le week-end. Ensuite, il devrait rencontrer des jardiniers et leur demander comment ils vivent de leur activité. Marc a suivi ces conseils. Il a découvert que le métier était physique, que l'hiver serait difficile et que les premiers mois, il gagnerait beaucoup moins.",
+    "Au lieu d'abandonner, il a préparé son projet. Il avait économisé pendant deux ans et il a proposé à son patron de travailler à mi-temps. Le patron a accepté. Six mois plus tard, Marc avait déjà dix clients. Aujourd'hui, il a créé sa petite entreprise et il embauche une apprentie. Il dit qu'il ne regrette rien, mais il donne toujours le même conseil: «Vous ne devriez pas partir sur un coup de tête. Préparez-vous, et demandez de l'aide. Sans ma conseillère, je serais probablement encore derrière mon bureau.»",
+    "Son histoire montre qu'un changement demande du temps. Avant de quitter un emploi stable, on pourrait se poser quelques questions. Est-ce que j'aimerais vraiment faire ce travail tous les jours? Combien d'argent me faudrait-il pour vivre pendant un an? Qui pourrait m'aider? Certaines personnes découvrent qu'elles seraient plus heureuses avec un autre métier. D'autres comprennent qu'elles voudraient seulement des horaires différents ou un nouveau chef.",
+    "Pour ces personnes, une simple conversation avec le responsable pourrait suffire. Et vous, que changeriez-vous?"
+   ],
+   "glossary": [
+    {
+     "en": "oser",
+     "es": "atreverse"
+    },
+    {
+     "en": "un comptable",
+     "es": "un contador"
+    },
+    {
+     "en": "une conseillère",
+     "es": "una asesora"
+    },
+    {
+     "en": "sans réfléchir",
+     "es": "sin pensar"
+    },
+    {
+     "en": "s'occuper de",
+     "es": "encargarse de, cuidar"
+    },
+    {
+     "en": "vivre de",
+     "es": "vivir de"
+    },
+    {
+     "en": "à mi-temps",
+     "es": "a medio tiempo"
+    },
+    {
+     "en": "une apprentie",
+     "es": "una aprendiz"
+    },
+    {
+     "en": "sur un coup de tête",
+     "es": "por un impulso"
+    },
+    {
+     "en": "un conseil",
+     "es": "un consejo"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Marc n'aimait pas du tout ses collègues.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Il avait des collègues agréables."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Quel était le métier de Marc au début?",
+     "options": [
+      "Jardinier",
+      "Comptable",
+      "Conseiller"
+     ],
+     "answer": 1,
+     "explain": "comptable à Toulouse."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Qu'est-ce qu'il ferait gratuitement?",
+     "options": [
+      "S'occuper de jardins",
+      "Faire la comptabilité",
+      "Donner des conseils"
+     ],
+     "answer": 0,
+     "explain": "Je m'occuperais de jardins."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "La conseillère lui a dit de démissionner immédiatement.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "il ne devrait pas démissionner tout de suite."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "Au début, il ___ beaucoup moins. (gagner, conditionnel)",
+     "answers": [
+      "gagnerait"
+     ],
+     "explain": "gagner- + -ait."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Comment a-t-il préparé le changement?",
+     "options": [
+      "Il a économisé et travaillé à mi-temps",
+      "Il a pris un congé d'un an",
+      "Il a déménagé"
+     ],
+     "answer": 0,
+     "explain": "Il avait économisé et proposé le mi-temps."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Aujourd'hui, il a sa propre entreprise.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "il a créé sa petite entreprise."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "No debería irse por un impulso. (usted)",
+     "answers": [
+      "Vous ne devriez pas partir sur un coup de tête."
+     ],
+     "explain": "devoir en conditionnel."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Un entretien d'embauche",
+   "intro": "Escucha la entrevista y contesta.",
+   "lines": [
+    {
+     "who": "Mme Laurent",
+     "voice": "glassy",
+     "text": "Bonjour, monsieur Benali. Asseyez-vous, je vous en prie."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Merci, madame. Je suis très heureux d'être ici."
+    },
+    {
+     "who": "Mme Laurent",
+     "voice": "glassy",
+     "text": "Pourriez-vous vous présenter en quelques mots?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Bien sûr. J'ai vingt-huit ans et je travaille dans l'informatique depuis quatre ans."
+    },
+    {
+     "who": "Mme Laurent",
+     "voice": "glassy",
+     "text": "Pourquoi voudriez-vous quitter votre poste actuel?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "J'aimerais avoir plus de responsabilités et travailler en équipe."
+    },
+    {
+     "who": "Mme Laurent",
+     "voice": "glassy",
+     "text": "Et quel serait votre point faible?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Je dirais que je suis parfois trop perfectionniste."
+    },
+    {
+     "who": "Mme Laurent",
+     "voice": "glassy",
+     "text": "Quand pourriez-vous commencer?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Je devrais prévenir mon patron. Je pourrais commencer le premier mars."
+    },
+    {
+     "who": "Mme Laurent",
+     "voice": "glassy",
+     "text": "Très bien. Avez-vous des questions?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Oui: les horaires seraient-ils flexibles?"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Depuis quand Karim travaille-t-il dans l'informatique?",
+     "options": [
+      "Depuis deux ans",
+      "Depuis quatre ans",
+      "Depuis huit ans"
+     ],
+     "answer": 1,
+     "explain": "depuis quatre ans."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Pourquoi voudrait-il changer?",
+     "options": [
+      "Pour gagner plus d'argent",
+      "Pour avoir plus de responsabilités",
+      "Pour travailler seul"
+     ],
+     "answer": 1,
+     "explain": "plus de responsabilités et travailler en équipe."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Quel est son point faible?",
+     "options": [
+      "Il est trop perfectionniste",
+      "Il arrive en retard",
+      "Il est timide"
+     ],
+     "answer": 0,
+     "explain": "trop perfectionniste."
+    },
+    {
+     "id": "L4",
+     "type": "gap",
+     "prompt": "Il pourrait commencer le premier ___.",
+     "answers": [
+      "mars"
+     ],
+     "explain": "le premier mars."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Karim pose une question sur le salaire.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Il demande si les horaires seraient flexibles."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "La recruteuse s'appelle madame Laurent.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Mme Laurent mène l'entretien."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Pourriez-vous vous présenter?",
+     "answers": [
+      "Pourriez-vous vous présenter?"
+     ],
+     "explain": "pourriez-vous + se présenter."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "J'aimerais travailler en équipe.",
+     "answers": [
+      "J'aimerais travailler en équipe."
+     ],
+     "explain": "aimerais + infinitivo."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Je devrais prévenir mon patron.",
+     "answers": [
+      "Je devrais prévenir mon patron."
+     ],
+     "explain": "devoir en conditionnel."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Les horaires seraient flexibles.",
+     "answers": [
+      "Les horaires seraient flexibles."
+     ],
+     "explain": "seraient: -aient mudo."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Simula una entrevista: preséntate y explica por qué quieres el puesto.",
+     "questions": [
+      "Pourriez-vous vous présenter?",
+      "Pourquoi voudriez-vous travailler chez nous?",
+      "Quels sont vos points forts?"
+     ],
+     "model": "Je m'appelle Ana et j'ai étudié le marketing. J'ai travaillé deux ans dans une agence. J'aimerais travailler chez vous parce que vos projets m'intéressent. Je dirais que je suis organisée et créative.",
+     "checklist": [
+      "Registro formal con vous",
+      "J'aimerais / je voudrais",
+      "Puntos fuertes"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Da consejos a alguien que busca trabajo.",
+     "questions": [
+      "Que devrais-je faire pour trouver un emploi?",
+      "Qu'est-ce que je ne devrais pas faire?"
+     ],
+     "model": "Tu devrais préparer un bon CV. Tu pourrais aussi demander de l'aide à tes anciens collègues. Tu ne devrais pas envoyer la même lettre à tout le monde.",
+     "checklist": [
+      "tu devrais",
+      "tu pourrais",
+      "Una recomendación negativa"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Describe tu trabajo ideal.",
+     "questions": [
+      "Quel serait votre métier idéal?",
+      "Où travailleriez-vous?"
+     ],
+     "model": "Mon métier idéal serait photographe. Je voyagerais souvent et je rencontrerais des gens intéressants. J'aurais des horaires libres et je travaillerais parfois à la maison.",
+     "checklist": [
+      "Conditionnel en todos los verbos",
+      "Lugar y horario",
+      "Una razón"
+     ]
+    }
+   ],
+   "repeat": [
+    "Je voudrais un rendez-vous.",
+    "Pourriez-vous répéter, s'il vous plaît?",
+    "Tu devrais relire ton CV.",
+    "On pourrait se voir lundi.",
+    "J'aimerais travailler avec vous.",
+    "Ce serait une bonne expérience."
+   ]
+  }
+ }
+}

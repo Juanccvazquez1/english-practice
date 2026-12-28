@@ -1,0 +1,1457 @@
+{
+ "id": "fr-a2-08",
+ "level": "A2",
+ "n": 8,
+ "title": "Demain",
+ "goals": [
+  "Hablar de planes y predicciones con el futur simple.",
+  "Conjugar los verbos irregulares más comunes en futuro.",
+  "Expresar condiciones posibles con si + presente y futuro.",
+  "Usar quand y dès que con futuro, sin calcar el subjuntivo español.",
+  "Hablar del trabajo y la vida del futuro."
+ ],
+ "learn": [
+  {
+   "id": "g-futur-reg",
+   "kind": "grammar",
+   "title": "Futur simple: verbos regulares",
+   "html": "<p>Para planes, promesas y predicciones. Se forma con el <strong>infinitivo</strong> + <em>-ai, -as, -a, -ons, -ez, -ont</em>. Los verbos en <em>-re</em> pierden la <em>e</em> final.</p><table><thead><tr><th>Sujeto</th><th>parler</th><th>finir</th><th>prendre</th></tr></thead><tbody><tr><td>je</td><td>parler<strong>ai</strong></td><td>finir<strong>ai</strong></td><td>prendr<strong>ai</strong></td></tr><tr><td>tu</td><td>parler<strong>as</strong></td><td>finir<strong>as</strong></td><td>prendr<strong>as</strong></td></tr><tr><td>il / elle / on</td><td>parler<strong>a</strong></td><td>finir<strong>a</strong></td><td>prendr<strong>a</strong></td></tr><tr><td>nous</td><td>parler<strong>ons</strong></td><td>finir<strong>ons</strong></td><td>prendr<strong>ons</strong></td></tr><tr><td>vous</td><td>parler<strong>ez</strong></td><td>finir<strong>ez</strong></td><td>prendr<strong>ez</strong></td></tr><tr><td>ils / elles</td><td>parler<strong>ont</strong></td><td>finir<strong>ont</strong></td><td>prendr<strong>ont</strong></td></tr></tbody></table><ul><li>Negación: <em>Je ne partirai pas.</em></li><li>El <em>futur proche</em> (<em>je vais partir</em>) es más inmediato y hablado.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Je parlré avec lui.",
+     "right": "Je parlerai avec lui.",
+     "why": "Se conserva el infinitivo completo: parler + ai."
+    },
+    {
+     "wrong": "Demain, je prendrerai le bus.",
+     "right": "Demain, je prendrai le bus.",
+     "why": "En -re se quita la e: prendr- + ai."
+    },
+    {
+     "wrong": "Ils parlerons demain.",
+     "right": "Ils parleront demain.",
+     "why": "ils lleva -ont; -ons es de nous."
+    }
+   ]
+  },
+  {
+   "id": "g-futur-irreg",
+   "kind": "grammar",
+   "title": "Futur simple: raíces irregulares",
+   "html": "<p>Cambia la raíz, pero las terminaciones son las mismas. Todas las raíces terminan en <strong>r</strong>.</p><table><thead><tr><th>Verbo</th><th>Raíz</th><th>Ejemplo</th></tr></thead><tbody><tr><td>être</td><td>ser-</td><td>je serai</td></tr><tr><td>avoir</td><td>aur-</td><td>tu auras</td></tr><tr><td>aller</td><td>ir-</td><td>il ira</td></tr><tr><td>faire</td><td>fer-</td><td>nous ferons</td></tr><tr><td>pouvoir</td><td>pourr-</td><td>vous pourrez</td></tr><tr><td>vouloir</td><td>voudr-</td><td>ils voudront</td></tr><tr><td>devoir</td><td>devr-</td><td>je devrai</td></tr><tr><td>venir</td><td>viendr-</td><td>elle viendra</td></tr><tr><td>voir</td><td>verr-</td><td>on verra</td></tr><tr><td>savoir</td><td>saur-</td><td>tu sauras</td></tr><tr><td>il faut / il y a</td><td>faudr- / y aur-</td><td>il faudra, il y aura</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Je allerai à Paris.",
+     "right": "J'irai à Paris.",
+     "why": "aller usa la raíz ir-; además hay elisión."
+    },
+    {
+     "wrong": "Il y sera du soleil.",
+     "right": "Il y aura du soleil.",
+     "why": "hay = il y a, su futuro es il y aura."
+    },
+    {
+     "wrong": "Tu pouras venir?",
+     "right": "Tu pourras venir?",
+     "why": "pourrai lleva dos r."
+    }
+   ]
+  },
+  {
+   "id": "g-si",
+   "kind": "grammar",
+   "title": "Si + presente &rarr; futuro",
+   "html": "<p>Para una condición posible: <strong>si + présent, futur</strong>. También puede usarse el presente o el imperativo en el resultado.</p><table><thead><tr><th>Condición</th><th>Resultado</th></tr></thead><tbody><tr><td><em>Si j'ai le temps,</em></td><td><em>je viendrai.</em></td></tr><tr><td><em>S'il pleut,</em></td><td><em>nous resterons ici.</em></td></tr><tr><td><em>Si tu veux,</em></td><td><em>on peut en parler.</em></td></tr><tr><td><em>Si tu as faim,</em></td><td><em>mange!</em></td></tr></tbody></table><ul><li><em>si + il / ils</em> = <strong>s'il / s'ils</strong>. Pero <em>si elle</em> no cambia.</li><li>Después de <em>si</em> de condición <strong>nunca</strong> va futuro.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Si tu viendras, je serai content.",
+     "right": "Si tu viens, je serai content.",
+     "why": "Después de si va presente."
+    },
+    {
+     "wrong": "Si il pleut, je prendrai un taxi.",
+     "right": "S'il pleut, je prendrai un taxi.",
+     "why": "si + il se contrae."
+    },
+    {
+     "wrong": "S'elle veut, elle viendra.",
+     "right": "Si elle veut, elle viendra.",
+     "why": "si no se elide ante elle."
+    }
+   ]
+  },
+  {
+   "id": "g-quand",
+   "kind": "grammar",
+   "title": "Quand + futuro (cuando + subjuntivo en español)",
+   "html": "<p>En español decimos <em>cuando tenga</em>; en francés se usa <strong>futuro en las dos partes</strong>. Igual con <em>dès que</em> (en cuanto).</p><table><thead><tr><th>Español</th><th>Français</th></tr></thead><tbody><tr><td>Cuando tenga dinero, viajaré.</td><td><em>Quand j'aurai de l'argent, je voyagerai.</em></td></tr><tr><td>En cuanto llegues, llámame.</td><td><em>Dès que tu arriveras, appelle-moi.</em></td></tr><tr><td>Cuando sea grande, seré médico.</td><td><em>Quand je serai grand, je serai médecin.</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Quand j'aie le temps, je lirai.",
+     "right": "Quand j'aurai le temps, je lirai.",
+     "why": "No se usa subjuntivo después de quand."
+    },
+    {
+     "wrong": "Quand tu viens demain, nous dînerons.",
+     "right": "Quand tu viendras demain, nous dînerons.",
+     "why": "Si la acción es futura, quand pide futuro."
+    }
+   ]
+  },
+  {
+   "id": "v-projets",
+   "kind": "vocab",
+   "title": "Planes y tiempo futuro",
+   "html": "<p>Aprende cada palabra con su artículo.</p>",
+   "words": [
+    {
+     "id": "w-demain",
+     "en": "demain",
+     "es": "mañana",
+     "example": "Demain, je commencerai tôt."
+    },
+    {
+     "id": "w-apresdemain",
+     "en": "après-demain",
+     "es": "pasado mañana",
+     "example": "Je partirai après-demain."
+    },
+    {
+     "id": "w-prochain",
+     "en": "la semaine prochaine",
+     "es": "la próxima semana",
+     "example": "La semaine prochaine, on fera la fête."
+    },
+    {
+     "id": "w-danss",
+     "en": "dans un mois",
+     "es": "dentro de un mes",
+     "example": "Dans un mois, je déménagerai."
+    },
+    {
+     "id": "w-bientot",
+     "en": "bientôt",
+     "es": "pronto",
+     "example": "À bientôt!"
+    },
+    {
+     "id": "w-plustard",
+     "en": "plus tard",
+     "es": "más tarde, de mayor",
+     "example": "Plus tard, je serai architecte."
+    },
+    {
+     "id": "w-unjour",
+     "en": "un jour",
+     "es": "algún día",
+     "example": "Un jour, j'irai au Japon."
+    },
+    {
+     "id": "w-avenir",
+     "en": "l'avenir (m.)",
+     "es": "el porvenir, el futuro",
+     "example": "Je pense à l'avenir."
+    },
+    {
+     "id": "w-projet",
+     "en": "le projet",
+     "es": "el proyecto, el plan",
+     "example": "J'ai un grand projet."
+    },
+    {
+     "id": "w-reve",
+     "en": "le rêve",
+     "es": "el sueño",
+     "example": "Mon rêve, c'est de voyager."
+    },
+    {
+     "id": "w-reussir",
+     "en": "réussir",
+     "es": "lograr, aprobar",
+     "example": "Tu réussiras ton examen."
+    },
+    {
+     "id": "w-demenager",
+     "en": "déménager",
+     "es": "mudarse",
+     "example": "Nous déménagerons en juin."
+    },
+    {
+     "id": "w-economiser",
+     "en": "mettre de l'argent de côté",
+     "es": "ahorrar",
+     "example": "Je mettrai de l'argent de côté."
+    },
+    {
+     "id": "w-peutetre",
+     "en": "peut-être",
+     "es": "quizá",
+     "example": "Je viendrai peut-être."
+    }
+   ]
+  },
+  {
+   "id": "v-travail-futur",
+   "kind": "vocab",
+   "title": "El trabajo del futuro",
+   "html": "<p>Aprende cada palabra con su artículo.</p>",
+   "words": [
+    {
+     "id": "w-metier",
+     "en": "le métier",
+     "es": "el oficio, la profesión",
+     "example": "Quel métier feras-tu?"
+    },
+    {
+     "id": "w-emploi",
+     "en": "l'emploi (m.)",
+     "es": "el empleo",
+     "example": "Il trouvera un emploi."
+    },
+    {
+     "id": "w-entreprise",
+     "en": "l'entreprise (f.)",
+     "es": "la empresa",
+     "example": "Je créerai mon entreprise."
+    },
+    {
+     "id": "w-teletravail",
+     "en": "le télétravail",
+     "es": "el trabajo a distancia",
+     "example": "Le télétravail sera plus courant."
+    },
+    {
+     "id": "w-ordinateur",
+     "en": "l'ordinateur (m.)",
+     "es": "la computadora",
+     "example": "L'ordinateur fera ce calcul."
+    },
+    {
+     "id": "w-robot",
+     "en": "le robot",
+     "es": "el robot",
+     "example": "Les robots aideront les gens."
+    },
+    {
+     "id": "w-logiciel",
+     "en": "le logiciel",
+     "es": "el programa, software",
+     "example": "Ce logiciel traduit les textes."
+    },
+    {
+     "id": "w-ingenieur",
+     "en": "l'ingénieur / l'ingénieure",
+     "es": "el ingeniero / la ingeniera",
+     "example": "Elle sera ingénieure."
+    },
+    {
+     "id": "w-formation",
+     "en": "la formation",
+     "es": "la formación, capacitación",
+     "example": "Je suivrai une formation."
+    },
+    {
+     "id": "w-horaire",
+     "en": "les horaires (m.)",
+     "es": "los horarios",
+     "example": "Les horaires seront souples."
+    },
+    {
+     "id": "w-salaire",
+     "en": "le salaire",
+     "es": "el sueldo",
+     "example": "Il aura un bon salaire."
+    },
+    {
+     "id": "w-collegue",
+     "en": "le / la collègue",
+     "es": "el / la colega",
+     "example": "Mes collègues viendront."
+    },
+    {
+     "id": "w-embaucher",
+     "en": "embaucher",
+     "es": "contratar",
+     "example": "L'entreprise embauchera dix personnes."
+    },
+    {
+     "id": "w-retraite",
+     "en": "la retraite",
+     "es": "la jubilación",
+     "example": "Il prendra sa retraite bientôt."
+    }
+   ]
+  },
+  {
+   "id": "e-predire",
+   "kind": "expressions",
+   "title": "Predecir, prometer y hacer planes",
+   "html": "<table><thead><tr><th>Para...</th><th>Puedes decir</th></tr></thead><tbody><tr><td>Preguntar por planes</td><td><em>Qu'est-ce que tu feras plus tard?</em></td></tr><tr><td>Predecir</td><td><em>Je pense que ce sera génial.</em></td></tr><tr><td>Dudar</td><td><em>On verra bien.</em> / <em>Ça dépendra.</em></td></tr><tr><td>Prometer</td><td><em>Je te promets que je viendrai.</em></td></tr><tr><td>Desear suerte</td><td><em>Bonne chance! Ça ira bien.</em></td></tr><tr><td>Despedirte</td><td><em>À la semaine prochaine!</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Dans le futur, je serai médecin.",
+     "right": "Plus tard, je serai médecin.",
+     "why": "Para tu vida futura es más natural plus tard."
+    },
+    {
+     "wrong": "Je viendrai en deux jours.",
+     "right": "Je viendrai dans deux jours.",
+     "why": "'Dentro de' un plazo futuro se dice dans."
+    }
+   ]
+  },
+  {
+   "id": "s-futur",
+   "kind": "strategy",
+   "title": "Pronunciación del futuro",
+   "html": "<p>En el futuro siempre se oye una <strong>r</strong> antes de la terminación.</p><table><thead><tr><th>Escritura</th><th>Pronunciación</th><th>Cuidado con</th></tr></thead><tbody><tr><td>je parlerai</td><td>[paʁləʁe]</td><td>la e de parler suele casi desaparecer</td></tr><tr><td>tu parleras / il parlera</td><td>[paʁləʁa]</td><td>suenan igual</td></tr><tr><td>nous parlerons / ils parleront</td><td>[paʁləʁɔ̃]</td><td>nasal; sin sonar la t</td></tr><tr><td>je serai</td><td>[səʁe] o [sʁe]</td><td>no confundir con <em>c'est vrai</em></td></tr></tbody></table><ul><li>Compara: <em>je parlais</em> (imparfait, sin r) y <em>je parlerai</em> (futuro, con r).</li></ul>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Verbos regulares",
+   "instructions": "Conjuga en futur simple.",
+   "topic": "g-futur-reg",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Demain, je ___ (travailler) à la maison.",
+     "answers": [
+      "travaillerai"
+     ],
+     "explain": "travailler + ai."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Tu ___ (finir) ce projet vendredi.",
+     "answers": [
+      "finiras"
+     ],
+     "explain": "finir + as."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Il ___ (prendre) le train de huit heures.",
+     "answers": [
+      "prendra"
+     ],
+     "explain": "prendr- + a."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Nous ___ (partir) après-demain.",
+     "answers": [
+      "partirons"
+     ],
+     "explain": "partir + ons."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Vous ___ (attendre) à l'accueil.",
+     "answers": [
+      "attendrez"
+     ],
+     "explain": "attendr- + ez."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Mes parents ___ (vendre) leur voiture.",
+     "answers": [
+      "vendront"
+     ],
+     "explain": "vendr- + ont."
+    },
+    {
+     "id": "A7",
+     "type": "choice",
+     "prompt": "Elles ___ français au bureau.",
+     "options": [
+      "parleront",
+      "parlerons",
+      "parlera"
+     ],
+     "answer": 0,
+     "explain": "elles: -ont."
+    },
+    {
+     "id": "A8",
+     "type": "fix",
+     "prompt": "Demain, je prendrerai le métro.",
+     "answers": [
+      "Demain, je prendrai le métro.",
+      "Je prendrai le métro demain."
+     ],
+     "explain": "prendre pierde la e."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Verbos irregulares",
+   "instructions": "Conjuga o corrige.",
+   "topic": "g-futur-irreg",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Plus tard, je ___ (être) ingénieur.",
+     "answers": [
+      "serai"
+     ],
+     "explain": "être: ser-."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Tu ___ (avoir) vingt ans en mai.",
+     "answers": [
+      "auras"
+     ],
+     "explain": "avoir: aur-."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "L'été prochain, nous ___ (aller) au Canada.",
+     "answers": [
+      "irons"
+     ],
+     "explain": "aller: ir-."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Qu'est-ce que vous ___ (faire) ce week-end?",
+     "answers": [
+      "ferez"
+     ],
+     "explain": "faire: fer-."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "Ils ne ___ (pouvoir) pas venir.",
+     "answers": [
+      "pourront"
+     ],
+     "explain": "pouvoir: pourr-."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "Demain, il y ___ du soleil.",
+     "options": [
+      "aura",
+      "sera",
+      "a été"
+     ],
+     "answer": 0,
+     "explain": "il y a &rarr; il y aura."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Elle venira lundi.",
+     "answers": [
+      "Elle viendra lundi."
+     ],
+     "explain": "venir: viendr-."
+    },
+    {
+     "id": "B8",
+     "type": "gap",
+     "prompt": "On ___ (voir) bien!",
+     "answers": [
+      "verra"
+     ],
+     "explain": "voir: verr-."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Condiciones con si",
+   "instructions": "Elige o completa.",
+   "topic": "g-si",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Si tu ___ (avoir) le temps, tu viendras.",
+     "answers": [
+      "as"
+     ],
+     "explain": "Después de si: presente."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "S'il fait beau, nous ___ (manger) dehors.",
+     "answers": [
+      "mangerons"
+     ],
+     "explain": "Resultado en futuro."
+    },
+    {
+     "id": "C3",
+     "type": "choice",
+     "prompt": "___ il pleut, je prendrai un taxi.",
+     "options": [
+      "S'",
+      "Si",
+      "Se"
+     ],
+     "answer": 0,
+     "explain": "si + il = s'il."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "Si elle ___, elle réussira.",
+     "options": [
+      "travaille",
+      "travaillera",
+      "travaillait"
+     ],
+     "answer": 0,
+     "explain": "si + presente."
+    },
+    {
+     "id": "C5",
+     "type": "fix",
+     "prompt": "Si tu viendras, je serai content.",
+     "answers": [
+      "Si tu viens, je serai content."
+     ],
+     "explain": "Nunca futuro tras si."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "Si vous voulez, je vous ___ (aider, au futur) demain.",
+     "answers": [
+      "aiderai"
+     ],
+     "explain": "Resultado: futuro."
+    },
+    {
+     "id": "C7",
+     "type": "choice",
+     "prompt": "Si nous économisons, nous ___ acheter une maison.",
+     "options": [
+      "pourrons",
+      "pouvions",
+      "ayons pu"
+     ],
+     "answer": 0,
+     "explain": "Resultado futuro: pourrons."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Quand y dès que",
+   "instructions": "Usa el futuro donde haga falta.",
+   "topic": "g-quand",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Quand j'___ (avoir) de l'argent, je voyagerai.",
+     "answers": [
+      "aurai"
+     ],
+     "explain": "quand + futuro."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Dès que tu ___ (arriver), appelle-moi.",
+     "answers": [
+      "arriveras"
+     ],
+     "explain": "dès que + futuro."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "Quand je serai grande, je ___ médecin.",
+     "options": [
+      "serai",
+      "sois",
+      "serais"
+     ],
+     "answer": 0,
+     "explain": "Futuro en ambas partes."
+    },
+    {
+     "id": "D4",
+     "type": "fix",
+     "prompt": "Quand j'aie le temps, je lirai.",
+     "answers": [
+      "Quand j'aurai le temps, je lirai."
+     ],
+     "explain": "Sin subjuntivo tras quand."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Nous dînerons quand il ___ (rentrer).",
+     "answers": [
+      "rentrera"
+     ],
+     "explain": "quand + futuro."
+    },
+    {
+     "id": "D6",
+     "type": "choice",
+     "prompt": "Dès qu'ils ___ les résultats, ils nous téléphoneront.",
+     "options": [
+      "auront",
+      "ont eu",
+      "aient"
+     ],
+     "answer": 0,
+     "explain": "Acción futura: auront."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Planes y tiempo",
+   "instructions": "Elige o escribe la expresión.",
+   "topic": "v-projets",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Aujourd'hui, c'est lundi. Après-demain, ce sera ___.",
+     "options": [
+      "mercredi",
+      "mardi",
+      "jeudi"
+     ],
+     "answer": 0,
+     "explain": "après-demain: dos días después."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Je partirai ___ trois jours.",
+     "options": [
+      "dans",
+      "il y a",
+      "depuis"
+     ],
+     "answer": 0,
+     "explain": "Plazo futuro: dans."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "La semaine ___, je commencerai mon nouveau travail. (que viene)",
+     "answers": [
+      "prochaine"
+     ],
+     "explain": "semaine es femenino: prochaine."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "« Mettre de l'argent de côté » veut dire ___.",
+     "options": [
+      "économiser",
+      "dépenser",
+      "payer"
+     ],
+     "answer": 0,
+     "explain": "ahorrar."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Nous allons changer d'appartement: nous allons ___.",
+     "options": [
+      "déménager",
+      "réussir",
+      "embaucher"
+     ],
+     "answer": 0,
+     "explain": "déménager: mudarse."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Ce n'est pas sûr: je viendrai ___-être.",
+     "answers": [
+      "peut"
+     ],
+     "explain": "peut-être: quizá."
+    },
+    {
+     "id": "E7",
+     "type": "choice",
+     "prompt": "Il étudie beaucoup, il va ___ son examen.",
+     "options": [
+      "réussir",
+      "déménager",
+      "embaucher"
+     ],
+     "answer": 0,
+     "explain": "réussir: aprobar."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "El trabajo del futuro",
+   "instructions": "Elige la palabra correcta.",
+   "topic": "v-travail-futur",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "L'entreprise va ___ trois nouvelles personnes.",
+     "options": [
+      "embaucher",
+      "déménager",
+      "rêver"
+     ],
+     "answer": 0,
+     "explain": "embaucher: contratar."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "Travailler de chez soi, c'est le ___.",
+     "options": [
+      "télétravail",
+      "salaire",
+      "logiciel"
+     ],
+     "answer": 0,
+     "explain": "télétravail: a distancia."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "À soixante-cinq ans, il prendra sa ___.",
+     "options": [
+      "retraite",
+      "formation",
+      "entreprise"
+     ],
+     "answer": 0,
+     "explain": "retraite: jubilación."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "Pour apprendre un nouveau métier, je suivrai une ___.",
+     "options": [
+      "formation",
+      "retraite",
+      "collègue"
+     ],
+     "answer": 0,
+     "explain": "formation: capacitación."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Chaque mois, elle recevra son ___. (sueldo)",
+     "answers": [
+      "salaire"
+     ],
+     "explain": "salaire: sueldo."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "Un programme d'ordinateur s'appelle un ___.",
+     "options": [
+      "logiciel",
+      "horaire",
+      "emploi"
+     ],
+     "answer": 0,
+     "explain": "logiciel: software."
+    },
+    {
+     "id": "F7",
+     "type": "choice",
+     "prompt": "Les personnes qui travaillent avec moi sont mes ___.",
+     "options": [
+      "collègues",
+      "horaires",
+      "métiers"
+     ],
+     "answer": 0,
+     "explain": "collègue: colega."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la oración correcta.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "serai",
+      "je",
+      "ingénieur",
+      "plus",
+      "tard"
+     ],
+     "answers": [
+      "Plus tard je serai ingénieur.",
+      "Je serai ingénieur plus tard."
+     ],
+     "explain": "Futuro de être."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "irons",
+      "nous",
+      "Japon",
+      "au",
+      "un",
+      "jour"
+     ],
+     "answers": [
+      "Un jour nous irons au Japon.",
+      "Nous irons au Japon un jour."
+     ],
+     "explain": "aller: ir-."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "s'il",
+      "nous",
+      "pleut",
+      "resterons",
+      "ici"
+     ],
+     "answers": [
+      "S'il pleut nous resterons ici.",
+      "Nous resterons ici s'il pleut."
+     ],
+     "explain": "si + presente, futuro."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "ne",
+      "je",
+      "pas",
+      "viendrai"
+     ],
+     "answers": [
+      "Je ne viendrai pas."
+     ],
+     "explain": "ne + verbo + pas."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "quand",
+      "t'appellerai",
+      "j'arriverai",
+      "je"
+     ],
+     "answers": [
+      "Quand j'arriverai je t'appellerai.",
+      "Je t'appellerai quand j'arriverai."
+     ],
+     "explain": "Futuro en las dos partes."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "aura",
+      "il",
+      "y",
+      "robots",
+      "des",
+      "partout"
+     ],
+     "answers": [
+      "Il y aura des robots partout."
+     ],
+     "explain": "il y aura."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Escribe la oración en futur simple.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Mañana haré las compras.",
+     "answers": [
+      "Demain, je ferai les courses.",
+      "Je ferai les courses demain."
+     ],
+     "explain": "faire: fer-."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Ella tendrá un buen empleo.",
+     "answers": [
+      "Elle aura un bon emploi.",
+      "Elle aura un bon travail.",
+      "Elle aura un bon poste."
+     ],
+     "explain": "avoir: aur-."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Si tengo tiempo, vendré.",
+     "answers": [
+      "Si j'ai le temps, je viendrai.",
+      "Je viendrai si j'ai le temps."
+     ],
+     "explain": "si + presente."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Cuando sea grande, seré médico.",
+     "answers": [
+      "Quand je serai grand, je serai médecin.",
+      "Quand je serai grande, je serai médecin.",
+      "Je serai médecin quand je serai grand.",
+      "Je serai médecin quand je serai grande."
+     ],
+     "explain": "quand + futuro."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "No podremos venir.",
+     "answers": [
+      "Nous ne pourrons pas venir.",
+      "On ne pourra pas venir."
+     ],
+     "explain": "pouvoir: pourr-."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "¿Qué harás la próxima semana?",
+     "answers": [
+      "Qu'est-ce que tu feras la semaine prochaine?",
+      "Que feras-tu la semaine prochaine?",
+      "Tu feras quoi la semaine prochaine?",
+      "La semaine prochaine, qu'est-ce que tu feras?",
+      "Qu'est-ce que vous ferez la semaine prochaine?",
+      "Que ferez-vous la semaine prochaine?"
+     ],
+     "explain": "faire: fer-."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Resuelve: incluye temas de unidades anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Un jour, je ___ (faire) le tour du monde.",
+     "answers": [
+      "ferai"
+     ],
+     "explain": "faire: fer-."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Si tu pars tôt, tu ___ (être) à l'heure.",
+     "answers": [
+      "seras"
+     ],
+     "explain": "Resultado futuro."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "Le Canada? J'___ irai l'année prochaine.",
+     "options": [
+      "y",
+      "en",
+      "le"
+     ],
+     "answer": 0,
+     "explain": "Lugar: y."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "Des emplois? Il y ___ aura beaucoup.",
+     "options": [
+      "en",
+      "y",
+      "les"
+     ],
+     "answer": 0,
+     "explain": "Cantidad: en."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "Demain, les bus seront ___ rapides qu'aujourd'hui.",
+     "options": [
+      "plus",
+      "plus de",
+      "le plus"
+     ],
+     "answer": 0,
+     "explain": "Comparativo de adjetivo."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "Quand j'étais enfant, je ___ être pilote.",
+     "options": [
+      "voulais",
+      "voudrai",
+      "veux"
+     ],
+     "answer": 0,
+     "explain": "Pasado: imparfait."
+    },
+    {
+     "id": "M7",
+     "type": "fix",
+     "prompt": "Si il fait froid, je resterai chez moi.",
+     "answers": [
+      "S'il fait froid, je resterai chez moi.",
+      "Je resterai chez moi s'il fait froid."
+     ],
+     "explain": "si + il = s'il."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Vamos a ir allí mañana.",
+     "answers": [
+      "Nous allons y aller demain.",
+      "On va y aller demain.",
+      "Demain, nous allons y aller.",
+      "Demain, on va y aller."
+     ],
+     "explain": "y antes del infinitivo."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe cómo imaginas tu vida dentro de diez años: dónde vivirás, en qué trabajarás y qué harás.",
+   "targets": [
+    "futur simple",
+    "planes",
+    "trabajo"
+   ],
+   "checklist": [
+    "Al menos 6 verbos en futur simple",
+    "Usa 2 irregulares (serai, aurai, irai, ferai...)",
+    "Habla de casa y trabajo",
+    "Usa plus tard o dans dix ans"
+   ],
+   "model": "Dans dix ans, j'aurai quarante ans. Je vivrai dans une petite maison près de la mer avec ma famille. Je travaillerai comme ingénieure dans une entreprise moderne et je ferai du télétravail deux jours par semaine. Mes horaires seront souples, donc je pourrai jouer avec mes enfants. L'été, nous irons en France et je parlerai français avec les gens. Je ne serai peut-être pas riche, mais je serai heureuse."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un mensaje a un amigo sobre lo que harás el fin de semana según lo que pase (el clima, tu tiempo, tu dinero).",
+   "targets": [
+    "si + présent",
+    "quand + futur"
+   ],
+   "checklist": [
+    "Al menos 3 frases con si + presente",
+    "Una frase con quand + futuro",
+    "Saluda y despídete",
+    "Invita a tu amigo"
+   ],
+   "model": "Salut Karim! Voici mon programme pour le week-end. S'il fait beau samedi, j'irai au parc avec mon vélo. S'il pleut, je resterai à la maison et je préparerai un gâteau. Si j'ai assez d'argent, nous pourrons aller au cinéma dimanche. Quand je finirai mon travail vendredi, je t'appellerai. Si tu veux, tu viendras avec nous. Qu'est-ce que tu en penses? À bientôt, Léa"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Le travail en 2040",
+   "intro": "Lee el artículo sobre cómo será el trabajo y contesta.",
+   "paragraphs": [
+    "Comment travaillerons-nous en 2040? Personne ne peut le savoir avec certitude, mais on peut imaginer quelques changements.",
+    "D'abord, beaucoup de personnes feront du télétravail. Elles n'iront au bureau que deux ou trois jours par semaine. Les villes changeront: il y aura moins d'embouteillages le matin et les gens pourront habiter plus loin du centre.",
+    "Ensuite, les robots et les logiciels feront les tâches les plus répétitives. Certains métiers disparaîtront, mais d'autres métiers naîtront. Par exemple, on aura besoin de techniciens pour réparer les machines et de spécialistes de l'environnement.",
+    "Pour trouver un emploi, il faudra apprendre toute sa vie. Un diplôme ne suffira pas: nous suivrons des formations, parfois en ligne, le soir ou le week-end.",
+    "Enfin, les horaires seront peut-être plus souples. Si les entreprises font confiance à leurs employés, ils choisiront quand travailler. Est-ce que la vie sera meilleure? Ça dépendra de nos choix. Si nous protégeons le temps libre, nous serons sans doute plus heureux. Sinon, l'ordinateur nous suivra partout, même en vacances!",
+    "Et toi, qu'en penses-tu? Quel métier feras-tu dans vingt ans? Travailleras-tu à la maison, au bureau ou dans un autre pays? Personne ne connaît la réponse, mais une chose est sûre: ceux qui sauront s'adapter auront plus de chances."
+   ],
+   "glossary": [
+    {
+     "en": "avec certitude",
+     "es": "con certeza"
+    },
+    {
+     "en": "la tâche",
+     "es": "la tarea"
+    },
+    {
+     "en": "disparaître",
+     "es": "desaparecer"
+    },
+    {
+     "en": "naître",
+     "es": "nacer, surgir"
+    },
+    {
+     "en": "suffire",
+     "es": "bastar"
+    },
+    {
+     "en": "faire confiance à",
+     "es": "confiar en"
+    },
+    {
+     "en": "sinon",
+     "es": "si no"
+    },
+    {
+     "en": "partout",
+     "es": "por todas partes"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "En 2040, beaucoup de gens travailleront de chez eux certains jours.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "feront du télétravail."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Selon le texte, il y aura plus d'embouteillages le matin.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Habrá menos."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Qui fera les tâches répétitives?",
+     "options": [
+      "les robots et les logiciels",
+      "les spécialistes de l'environnement",
+      "les étudiants"
+     ],
+     "answer": 0,
+     "explain": "Segundo cambio."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Que faudra-t-il faire pour trouver un emploi?",
+     "options": [
+      "apprendre toute sa vie",
+      "habiter au centre",
+      "travailler le dimanche"
+     ],
+     "answer": 0,
+     "explain": "il faudra apprendre toute sa vie."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Tous les métiers d'aujourd'hui existeront en 2040.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Certains disparaîtront."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Les horaires seront peut-être plus ___.",
+     "answers": [
+      "souples"
+     ],
+     "explain": "souples: flexibles."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Quel est le risque à la fin du texte?",
+     "options": [
+      "L'ordinateur nous suivra même en vacances.",
+      "Il n'y aura plus d'ordinateurs.",
+      "Les vacances seront interdites."
+     ],
+     "answer": 0,
+     "explain": "Sinon, nos seguirá a todas partes."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Et après les études?",
+   "intro": "Escucha a Léa y Karim hablar de sus planes.",
+   "lines": [
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Karim, qu'est-ce que tu feras après tes études?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Je ne sais pas encore. D'abord, je voyagerai un peu."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Où iras-tu?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Au Québec, si j'ai assez d'argent."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Et comment tu feras pour l'argent?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Cet été, je travaillerai dans un restaurant."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Moi, je chercherai un emploi dès que j'aurai mon diplôme."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Tu resteras ici?"
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Non, je déménagerai à Toulouse. Ma sœur y habite."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Tu auras un appartement?"
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Pas tout de suite. J'habiterai chez elle pendant trois mois."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Alors je viendrai vous voir quand je rentrerai du Canada."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Que fera Karim d'abord?",
+     "options": [
+      "Il voyagera.",
+      "Il cherchera un appartement.",
+      "Il ira à Toulouse."
+     ],
+     "answer": 0,
+     "explain": "D'abord, je voyagerai."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Où veut aller Karim?",
+     "options": [
+      "au Québec",
+      "au Japon",
+      "à Toulouse"
+     ],
+     "answer": 0,
+     "explain": "Au Québec."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Où travaillera Karim cet été?",
+     "options": [
+      "dans un restaurant",
+      "dans une librairie",
+      "dans un bureau"
+     ],
+     "answer": 0,
+     "explain": "dans un restaurant."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Léa habitera chez sa sœur.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "J'habiterai chez elle."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Léa habitera chez elle pendant trois ___.",
+     "answers": [
+      "mois"
+     ],
+     "explain": "trois mois."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Qu'est-ce que tu feras après tes études?",
+     "answers": [
+      "Qu'est-ce que tu feras après tes études?"
+     ],
+     "explain": "Qu'est-ce que + tu feras."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Cet été, je travaillerai dans un restaurant.",
+     "answers": [
+      "Cet été, je travaillerai dans un restaurant."
+     ],
+     "explain": "Cet ante vocal."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Je chercherai un emploi dès que j'aurai mon diplôme.",
+     "answers": [
+      "Je chercherai un emploi dès que j'aurai mon diplôme."
+     ],
+     "explain": "dès que + futuro."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Je viendrai vous voir quand je rentrerai.",
+     "answers": [
+      "Je viendrai vous voir quand je rentrerai."
+     ],
+     "explain": "Futuro en las dos partes."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Habla de tus planes para el próximo año.",
+     "questions": [
+      "Qu'est-ce que tu feras l'année prochaine?",
+      "Où iras-tu en vacances?"
+     ],
+     "model": "L'année prochaine, je suivrai une formation et je mettrai de l'argent de côté. En été, j'irai à la mer avec ma famille.",
+     "checklist": [
+      "Al menos 3 verbos en futuro",
+      "Usa un marcador de tiempo",
+      "Un verbo irregular"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Di qué harás según la condición.",
+     "questions": [
+      "Qu'est-ce que tu feras s'il pleut demain?",
+      "Qu'est-ce que tu feras quand tu auras du temps libre?"
+     ],
+     "model": "S'il pleut, je regarderai un film. Quand j'aurai du temps libre, j'apprendrai à cuisiner.",
+     "checklist": [
+      "si + presente, luego futuro",
+      "quand + futuro"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Haz predicciones sobre el trabajo y la ciudad del futuro.",
+     "questions": [
+      "Comment travaillera-t-on en 2040?",
+      "La vie sera-t-elle meilleure?"
+     ],
+     "model": "Je pense que beaucoup de gens travailleront à la maison. Il y aura des robots partout. La vie sera meilleure si nous protégeons le temps libre.",
+     "checklist": [
+      "Usa il y aura",
+      "Usa una comparación",
+      "Da tu opinión con je pense que"
+     ]
+    }
+   ],
+   "repeat": [
+    "Je serai là demain.",
+    "On verra bien.",
+    "Nous irons ensemble.",
+    "Tu auras le temps.",
+    "Ils pourront venir.",
+    "Quand je rentrerai, je t'appellerai."
+   ]
+  }
+ }
+}

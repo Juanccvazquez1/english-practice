@@ -1,0 +1,1404 @@
+{
+ "id": "fr-b2-05",
+ "level": "B2",
+ "n": 5,
+ "title": "Le temps qui passe",
+ "goals": [
+  "Decir lo que habrá terminado antes de un momento futuro (futur antérieur).",
+  "Usar quand, dès que y une fois que con futuro, sin calcar el subjuntivo del español.",
+  "Elegir el modo tras avant que, après que y jusqu'à ce que.",
+  "Situar plazos y duraciones con dans, en, d'ici y au fil du temps.",
+  "Hablar de lenguas, herencia y costumbres."
+ ],
+ "learn": [
+  {
+   "id": "g-futur-anterieur",
+   "kind": "grammar",
+   "title": "El futur antérieur: formación y uso",
+   "html": "<p>Expresa una acción futura que estará <strong>terminada antes</strong> de otra acción o de un momento futuro (\"habré terminado\"). Se forma con <em>avoir</em> o <em>être</em> en futuro simple + participio pasado.</p><table><thead><tr><th>Sujeto</th><th>finir (avoir)</th><th>partir (être)</th></tr></thead><tbody><tr><td>je</td><td>j'aurai fini</td><td>je serai parti(e)</td></tr><tr><td>tu</td><td>tu auras fini</td><td>tu seras parti(e)</td></tr><tr><td>il / elle / on</td><td>il aura fini</td><td>elle sera partie</td></tr><tr><td>nous</td><td>nous aurons fini</td><td>nous serons parti(e)s</td></tr><tr><td>vous</td><td>vous aurez fini</td><td>vous serez parti(e)(s)</td></tr><tr><td>ils / elles</td><td>ils auront fini</td><td>elles seront parties</td></tr></tbody></table><p>Con <em>être</em> van los verbos de movimiento y los pronominales: <em>Je me serai levé(e)</em>.</p><p>También expresa una suposición sobre el pasado: <em>Il n'est pas là, il aura raté son train.</em> (\"habrá perdido su tren\").</p>",
+   "watch": [
+    {
+     "wrong": "Quand j'aurai arrivé, je t'appellerai.",
+     "right": "Quand je serai arrivé, je t'appellerai.",
+     "why": "Arriver usa être."
+    },
+    {
+     "wrong": "Dans un an, j'aurai apprendu l'italien.",
+     "right": "Dans un an, j'aurai appris l'italien.",
+     "why": "Participio de apprendre: appris."
+    },
+    {
+     "wrong": "Elle sera parti à midi.",
+     "right": "Elle sera partie à midi.",
+     "why": "Con être, el participio concuerda con el sujeto."
+    }
+   ]
+  },
+  {
+   "id": "g-quand-futur",
+   "kind": "grammar",
+   "title": "Quand, dès que, une fois que + futuro",
+   "html": "<p>En español decimos \"cuando <strong>llegue</strong>\" (subjuntivo). En francés, después de <em>quand, lorsque, dès que, aussitôt que, une fois que, après que</em> se usa el <strong>indicativo</strong>: futuro simple o futur antérieur.</p><table><thead><tr><th>Acción anterior (futur antérieur)</th><th>Acción posterior (futur simple)</th></tr></thead><tbody><tr><td>Dès que j'<strong>aurai terminé</strong>,</td><td>je <strong>viendrai</strong>.</td></tr><tr><td>Une fois qu'ils <strong>seront installés</strong>,</td><td>ils <strong>apprendront</strong> la langue.</td></tr><tr><td>Quand tu <strong>auras lu</strong> ce livre,</td><td>tu <strong>comprendras</strong>.</td></tr></tbody></table><p>Si las dos acciones son simultáneas, ambas van en futuro simple: <em>Quand je serai là-bas, je parlerai français.</em></p>",
+   "watch": [
+    {
+     "wrong": "Quand j'aie fini, je sortirai.",
+     "right": "Quand j'aurai fini, je sortirai.",
+     "why": "No uses subjuntivo tras quand: indicativo futuro."
+    },
+    {
+     "wrong": "Dès que tu arrives demain, on commencera.",
+     "right": "Dès que tu arriveras demain, on commencera.",
+     "why": "Para un hecho futuro, también el verbo tras dès que va en futuro."
+    },
+    {
+     "wrong": "Quand tu viendras, nous pourrons parler si tu auras le temps.",
+     "right": "Quand tu viendras, nous pourrons parler si tu as le temps.",
+     "why": "Después de si (condición) va presente, no futuro."
+    }
+   ]
+  },
+  {
+   "id": "g-avant-apres",
+   "kind": "grammar",
+   "title": "Avant que, après que, jusqu'à ce que",
+   "html": "<p>Atención: <em>avant que</em> y <em>jusqu'à ce que</em> piden <strong>subjonctif</strong>; <em>après que</em>, en el francés normativo, pide <strong>indicativo</strong>.</p><table><thead><tr><th>Conector</th><th>Modo</th><th>Ejemplo</th></tr></thead><tbody><tr><td>avant que</td><td>subjonctif</td><td>Appelle-la avant qu'elle <strong>parte</strong>.</td></tr><tr><td>jusqu'à ce que</td><td>subjonctif</td><td>J'attendrai jusqu'à ce que tu <strong>reviennes</strong>.</td></tr><tr><td>après que</td><td>indicativo</td><td>Il est sorti après que nous <strong>avons dîné</strong>.</td></tr><tr><td>dès que / une fois que</td><td>indicativo</td><td>Dès qu'il <strong>sera</strong> là, on mangera.</td></tr><tr><td>avant de / après avoir</td><td>infinitivo (mismo sujeto)</td><td><strong>Avant de</strong> partir... / <strong>Après avoir</strong> mangé...</td></tr><tr><td>depuis que / pendant que</td><td>indicativo</td><td>Depuis qu'il vit ici, il parle mieux.</td></tr></tbody></table><p>Si el sujeto es el mismo, se prefiere el infinitivo: <em>Je révise avant de dormir</em> (no <em>avant que je dorme</em>).</p>",
+   "watch": [
+    {
+     "wrong": "Avant qu'il part, dis-lui au revoir.",
+     "right": "Avant qu'il parte, dis-lui au revoir.",
+     "why": "Avant que exige subjonctif."
+    },
+    {
+     "wrong": "Avant que partir, je fais ma valise.",
+     "right": "Avant de partir, je fais ma valise.",
+     "why": "Con infinitivo: avant de."
+    },
+    {
+     "wrong": "Après manger, on se promène.",
+     "right": "Après avoir mangé, on se promène.",
+     "why": "Después de après va el infinitivo compuesto."
+    }
+   ]
+  },
+  {
+   "id": "v-langues",
+   "kind": "vocab",
+   "title": "Lenguas y aprendizaje de idiomas",
+   "words": [
+    {
+     "id": "w-langues-01",
+     "en": "la langue maternelle",
+     "es": "la lengua materna",
+     "example": "Ma langue maternelle est l'espagnol."
+    },
+    {
+     "id": "w-langues-02",
+     "en": "une langue étrangère",
+     "es": "una lengua extranjera",
+     "example": "Apprendre une langue étrangère prend du temps."
+    },
+    {
+     "id": "w-langues-03",
+     "en": "bilingue",
+     "es": "bilingüe",
+     "example": "Leurs enfants sont bilingues."
+    },
+    {
+     "id": "w-langues-04",
+     "en": "un accent",
+     "es": "un acento",
+     "example": "Elle a gardé un léger accent."
+    },
+    {
+     "id": "w-langues-05",
+     "en": "le dialecte",
+     "es": "el dialecto",
+     "example": "Au village, on parle encore un dialecte."
+    },
+    {
+     "id": "w-langues-06",
+     "en": "un emprunt",
+     "es": "un préstamo (lingüístico)",
+     "example": "Le mot « chocolat » est un emprunt."
+    },
+    {
+     "id": "w-langues-07",
+     "en": "traduire",
+     "es": "traducir",
+     "example": "Ce proverbe est difficile à traduire."
+    },
+    {
+     "id": "w-langues-08",
+     "en": "la maîtrise",
+     "es": "el dominio",
+     "example": "La maîtrise d'une langue demande de la pratique."
+    },
+    {
+     "id": "w-langues-09",
+     "en": "couramment",
+     "es": "con fluidez",
+     "example": "Il parle couramment trois langues."
+    },
+    {
+     "id": "w-langues-10",
+     "en": "se débrouiller",
+     "es": "defenderse, arreglárselas",
+     "example": "Je me débrouille en italien."
+    },
+    {
+     "id": "w-langues-11",
+     "en": "disparaître",
+     "es": "desaparecer",
+     "example": "Des milliers de langues risquent de disparaître."
+    },
+    {
+     "id": "w-langues-12",
+     "en": "transmettre",
+     "es": "transmitir",
+     "example": "Les grands-parents transmettent la langue."
+    },
+    {
+     "id": "w-langues-13",
+     "en": "le patrimoine",
+     "es": "el patrimonio",
+     "example": "Une langue fait partie du patrimoine."
+    },
+    {
+     "id": "w-langues-14",
+     "en": "l'immersion (f.)",
+     "es": "la inmersión",
+     "example": "Rien ne vaut l'immersion."
+    }
+   ]
+  },
+  {
+   "id": "v-cultures",
+   "kind": "vocab",
+   "title": "Culturas y paso del tiempo",
+   "words": [
+    {
+     "id": "w-cultures-01",
+     "en": "une coutume",
+     "es": "una costumbre",
+     "example": "Chaque région a ses coutumes."
+    },
+    {
+     "id": "w-cultures-02",
+     "en": "les mœurs (f.)",
+     "es": "las costumbres sociales",
+     "example": "Les mœurs ont beaucoup changé."
+    },
+    {
+     "id": "w-cultures-03",
+     "en": "les ancêtres (m.)",
+     "es": "los antepasados",
+     "example": "Mes ancêtres venaient d'Espagne."
+    },
+    {
+     "id": "w-cultures-04",
+     "en": "une génération",
+     "es": "una generación",
+     "example": "Chaque génération invente des mots."
+    },
+    {
+     "id": "w-cultures-05",
+     "en": "autrefois",
+     "es": "antaño",
+     "example": "Autrefois, on écrivait des lettres."
+    },
+    {
+     "id": "w-cultures-06",
+     "en": "désormais",
+     "es": "de ahora en adelante",
+     "example": "Désormais, je lirai chaque soir."
+    },
+    {
+     "id": "w-cultures-07",
+     "en": "d'ici là",
+     "es": "de aquí a entonces",
+     "example": "D'ici là, j'aurai progressé."
+    },
+    {
+     "id": "w-cultures-08",
+     "en": "au fil du temps",
+     "es": "con el paso del tiempo",
+     "example": "Au fil du temps, l'accent s'adoucit."
+    },
+    {
+     "id": "w-cultures-09",
+     "en": "une époque",
+     "es": "una época",
+     "example": "C'était une autre époque."
+    },
+    {
+     "id": "w-cultures-10",
+     "en": "s'adapter",
+     "es": "adaptarse",
+     "example": "Il faut s'adapter à la culture locale."
+    },
+    {
+     "id": "w-cultures-11",
+     "en": "le métissage",
+     "es": "el mestizaje",
+     "example": "Le métissage enrichit la cuisine."
+    },
+    {
+     "id": "w-cultures-12",
+     "en": "l'héritage (m.)",
+     "es": "la herencia",
+     "example": "La musique est un héritage précieux."
+    },
+    {
+     "id": "w-cultures-13",
+     "en": "l'échange (m.)",
+     "es": "el intercambio",
+     "example": "L'échange dure un semestre."
+    },
+    {
+     "id": "w-cultures-14",
+     "en": "un malentendu",
+     "es": "un malentendido",
+     "example": "Un geste peut créer un malentendu."
+    }
+   ]
+  },
+  {
+   "id": "e-temps",
+   "kind": "expressions",
+   "title": "Expresiones para hablar del tiempo",
+   "html": "<table><thead><tr><th>Función</th><th>Expresión</th></tr></thead><tbody><tr><td>Plazo futuro</td><td><strong>D'ici</strong> un an, ... / <strong>Dans</strong> six mois, ...</td></tr><tr><td>Antes de una fecha</td><td><strong>D'ici</strong> juin, j'aurai fini.</td></tr><tr><td>Duración que tarda</td><td><strong>Il me faudra</strong> des mois pour...</td></tr><tr><td>Invertir tiempo</td><td>J'ai <strong>mis</strong> un an à m'habituer.</td></tr><tr><td>Progresión</td><td><strong>Petit à petit</strong> / <strong>au fur et à mesure</strong></td></tr><tr><td>Pasado lejano</td><td><strong>À l'époque</strong>, ... / <strong>Autrefois</strong>, ...</td></tr></tbody></table><p><em>Dans</em> indica cuánto falta (<em>dans deux jours</em>); <em>en</em> indica cuánto tarda (<em>en deux jours</em>).</p>",
+   "watch": [
+    {
+     "wrong": "Je partirai en deux jours.",
+     "right": "Je partirai dans deux jours.",
+     "why": "Para \"dentro de\" se usa dans."
+    },
+    {
+     "wrong": "Ça m'a tardé un an m'habituer.",
+     "right": "J'ai mis un an à m'habituer.",
+     "why": "La forma natural es mettre du temps à + infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "s-homophones",
+   "kind": "strategy",
+   "title": "Ortografía: j'aurai / j'aurais y finales que no suenan",
+   "html": "<p>En la primera persona, futuro y condicional casi se confunden al oírlos, pero se escriben distinto.</p><table><thead><tr><th>Forma</th><th>Terminación</th><th>Ejemplo</th></tr></thead><tbody><tr><td>futuro / futur antérieur</td><td><strong>-ai</strong> (é)</td><td>j'aur<strong>ai</strong> fini</td></tr><tr><td>condicional</td><td><strong>-ais</strong> (è)</td><td>j'aur<strong>ais</strong> fini</td></tr><tr><td>plural</td><td><strong>-ront</strong> suena como \"ron\" nasal</td><td>ils aur<strong>ont</strong></td></tr><tr><td>participio</td><td>-é / -er suenan igual</td><td>j'aurai parl<strong>é</strong> (no parler)</td></tr></tbody></table><p>Truco: cambia a <em>nous</em>. <em>Nous aurons</em> → j'aurai; <em>nous aurions</em> → j'aurais.</p>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Forma el futur antérieur",
+   "instructions": "Escribe el verbo en futur antérieur.",
+   "topic": "g-futur-anterieur",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "D'ici juin, j'___ (finir) ce cours de japonais.",
+     "answers": [
+      "aurai fini"
+     ],
+     "explain": "Avoir en futuro + participio."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Dans un an, elle ___ (partir) au Québec.",
+     "answers": [
+      "sera partie"
+     ],
+     "explain": "Partir usa être y concuerda en femenino."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "À la fin du mois, nous ___ (lire) trois romans en italien.",
+     "answers": [
+      "aurons lu"
+     ],
+     "explain": "Participio de lire: lu."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Quand tu rentreras, les enfants ___ (s'endormir).",
+     "answers": [
+      "se seront endormis",
+      "se seront endormies"
+     ],
+     "explain": "Pronominal: être + concordancia."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Dans dix ans, certains dialectes ___ (disparaître).",
+     "answers": [
+      "auront disparu"
+     ],
+     "explain": "Disparaître usa avoir."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "Léo n'est pas venu au cours d'anglais. Il...",
+     "options": [
+      "aura oublié.",
+      "sera oublié.",
+      "aura oublier."
+     ],
+     "answer": 0,
+     "explain": "Suposición sobre el pasado: futur antérieur con avoir."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Vous aurez arrivés avant la nuit.",
+     "answers": [
+      "Vous serez arrivés avant la nuit.",
+      "Vous serez arrivé avant la nuit.",
+      "Vous serez arrivée avant la nuit.",
+      "Vous serez arrivées avant la nuit."
+     ],
+     "explain": "Arriver usa être."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Primero una acción, luego otra",
+   "instructions": "Completa con el tiempo adecuado.",
+   "topic": "g-quand-futur",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Dès que j'___ (recevoir) ma bourse, je m'inscrirai au cours.",
+     "answers": [
+      "aurai reçu"
+     ],
+     "explain": "Acción anterior → futur antérieur."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Une fois qu'il se sera installé, il ___ (apprendre) la langue.",
+     "answers": [
+      "apprendra"
+     ],
+     "explain": "Acción posterior → futur simple."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Quand nous ___ (être) à Montréal, nous parlerons français tous les jours.",
+     "answers": [
+      "serons"
+     ],
+     "explain": "Acciones simultáneas → futur simple."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "Lorsque tu ___ ce document, envoie-le-moi.",
+     "options": [
+      "auras traduit",
+      "aies traduit",
+      "traduises"
+     ],
+     "answer": 0,
+     "explain": "Tras lorsque, indicativo."
+    },
+    {
+     "id": "B5",
+     "type": "fix",
+     "prompt": "Quand j'aie terminé mes études, je voyagerai.",
+     "answers": [
+      "Quand j'aurai terminé mes études, je voyagerai."
+     ],
+     "explain": "Quand + futur antérieur."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Aussitôt qu'elle arrive la semaine prochaine, nous lui montrerons la ville.",
+     "answers": [
+      "Aussitôt qu'elle arrivera la semaine prochaine, nous lui montrerons la ville.",
+      "Aussitôt qu'elle sera arrivée la semaine prochaine, nous lui montrerons la ville."
+     ],
+     "explain": "Hecho futuro → verbo en futuro."
+    },
+    {
+     "id": "B7",
+     "type": "gap",
+     "prompt": "Si tu ___ (avoir) le temps demain, nous pratiquerons ensemble.",
+     "answers": [
+      "as"
+     ],
+     "explain": "Si de condición + presente."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Avant que, après que, jusqu'à ce que",
+   "instructions": "Elige el modo correcto.",
+   "topic": "g-avant-apres",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Parle-lui avant qu'il ___ (partir).",
+     "answers": [
+      "parte"
+     ],
+     "explain": "Avant que + subjonctif."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Je répéterai jusqu'à ce que tu ___ (comprendre).",
+     "answers": [
+      "comprennes"
+     ],
+     "explain": "Jusqu'à ce que + subjonctif."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Rentrons avant qu'il ne ___ (faire) nuit.",
+     "answers": [
+      "fasse"
+     ],
+     "explain": "Subjonctif de faire: fasse."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "Il partira après que nous ___ dîné.",
+     "options": [
+      "aurons",
+      "ayons",
+      "aurions"
+     ],
+     "answer": 0,
+     "explain": "Après que + indicativo (futur antérieur)."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "Je relis mon texte ___ l'envoyer.",
+     "options": [
+      "avant de",
+      "avant que",
+      "après que"
+     ],
+     "answer": 0,
+     "explain": "Mismo sujeto: avant de + infinitivo."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "Après ___ (avoir) étudié le français, elle a appris le portugais.",
+     "answers": [
+      "avoir"
+     ],
+     "explain": "Après + infinitivo compuesto."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Depuis que il vit à Lyon, il parle beaucoup mieux.",
+     "answers": [
+      "Depuis qu'il vit à Lyon, il parle beaucoup mieux."
+     ],
+     "explain": "Que se elide: qu'il."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Lenguas",
+   "instructions": "Completa con el vocabulario de la unidad.",
+   "topic": "v-langues",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Quelqu'un qui parle deux langues depuis l'enfance est...",
+     "options": [
+      "bilingue.",
+      "étranger.",
+      "analphabète."
+     ],
+     "answer": 0,
+     "explain": "Bilingue."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Il parle ___ (con fluidez) le portugais.",
+     "answers": [
+      "couramment"
+     ],
+     "explain": "Couramment."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Je ne suis pas expert en allemand, mais je me ___ (me defiendo).",
+     "answers": [
+      "débrouille"
+     ],
+     "explain": "Se débrouiller."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "Le mot « week-end », venu de l'anglais, est...",
+     "options": [
+      "un emprunt.",
+      "un dialecte.",
+      "un accent."
+     ],
+     "answer": 0,
+     "explain": "Emprunt: préstamo."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Les parents ___ (transmitir, présent) leur langue à leurs enfants.",
+     "answers": [
+      "transmettent"
+     ],
+     "explain": "Transmettre, ils."
+    },
+    {
+     "id": "D6",
+     "type": "choice",
+     "prompt": "Vivre dans le pays et parler la langue toute la journée, c'est...",
+     "options": [
+      "l'immersion.",
+      "la traduction.",
+      "le patrimoine."
+     ],
+     "answer": 0,
+     "explain": "Immersion."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Culturas y tiempo",
+   "instructions": "Completa o elige.",
+   "topic": "v-cultures",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "___, les familles se réunissaient autour de la radio.",
+     "options": [
+      "Autrefois",
+      "Désormais",
+      "D'ici là"
+     ],
+     "answer": 0,
+     "explain": "Autrefois: antaño."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "___, je parlerai français à table. (de ahora en adelante)",
+     "options": [
+      "Désormais",
+      "Autrefois",
+      "À l'époque"
+     ],
+     "answer": 0,
+     "explain": "Désormais."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "L'examen est en mai. ___ là, j'aurai révisé tous les verbes. (de aquí a)",
+     "answers": [
+      "D'ici"
+     ],
+     "explain": "D'ici là: de aquí a entonces."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Au ___ du temps, ma peur de parler a disparu.",
+     "answers": [
+      "fil"
+     ],
+     "explain": "Au fil du temps."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Nous avons cru qu'il était fâché : c'était un simple ___ (malentendido).",
+     "answers": [
+      "malentendu"
+     ],
+     "explain": "Un malentendu."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "Les croyances et les manières de vivre d'une société, ce sont...",
+     "options": [
+      "ses mœurs.",
+      "ses emprunts.",
+      "ses échanges."
+     ],
+     "answer": 0,
+     "explain": "Les mœurs: costumbres sociales."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Dans, en, d'ici",
+   "instructions": "Completa con la expresión de tiempo correcta.",
+   "topic": "e-temps",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "Le cours commence ___ deux semaines.",
+     "options": [
+      "dans",
+      "en",
+      "pendant"
+     ],
+     "answer": 0,
+     "explain": "Cuánto falta: dans."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "Elle a lu ce roman ___ trois jours.",
+     "options": [
+      "en",
+      "dans",
+      "depuis"
+     ],
+     "answer": 0,
+     "explain": "Cuánto tardó: en."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "J'ai ___ (mettre) six mois à m'habituer à l'accent québécois.",
+     "answers": [
+      "mis"
+     ],
+     "explain": "Mettre du temps à."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "On apprend petit à ___.",
+     "answers": [
+      "petit"
+     ],
+     "explain": "Petit à petit."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Il me ___ (falloir, futur) des années pour maîtriser le chinois.",
+     "answers": [
+      "faudra"
+     ],
+     "explain": "Falloir en futuro: il faudra."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "___ l'époque, peu de gens voyageaient en avion.",
+     "options": [
+      "À",
+      "En",
+      "Dans"
+     ],
+     "answer": 0,
+     "explain": "À l'époque."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Forma frases correctas.",
+   "topic": "g-quand-futur",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "J'aurai",
+      "fini",
+      "avant",
+      "midi"
+     ],
+     "answers": [
+      "J'aurai fini avant midi."
+     ],
+     "explain": "Futur antérieur + plazo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "que",
+      "Dès",
+      "tu",
+      "seras",
+      "appelle-moi",
+      "arrivé"
+     ],
+     "answers": [
+      "Dès que tu seras arrivé, appelle-moi."
+     ],
+     "explain": "Dès que + futur antérieur."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "elle",
+      "sera",
+      "Quand",
+      "partie",
+      "pleurerons",
+      "nous"
+     ],
+     "answers": [
+      "Quand elle sera partie, nous pleurerons."
+     ],
+     "explain": "Acción anterior y posterior."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Pars",
+      "avant",
+      "qu'il",
+      "soit",
+      "trop",
+      "tard"
+     ],
+     "answers": [
+      "Pars avant qu'il soit trop tard."
+     ],
+     "explain": "Avant que + subjonctif."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "jusqu'à",
+      "Je",
+      "ce",
+      "qu'elle",
+      "resterai",
+      "revienne"
+     ],
+     "answers": [
+      "Je resterai jusqu'à ce qu'elle revienne."
+     ],
+     "explain": "Jusqu'à ce que + subjonctif."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "aurons",
+      "Dans",
+      "an",
+      "nous",
+      "un",
+      "beaucoup",
+      "appris"
+     ],
+     "answers": [
+      "Dans un an, nous aurons beaucoup appris.",
+      "Nous aurons beaucoup appris dans un an."
+     ],
+     "explain": "Beaucoup va antes del participio."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Escribe en francés.",
+   "topic": "g-futur-anterieur",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Para el viernes habré terminado.",
+     "answers": [
+      "D'ici vendredi, j'aurai fini.",
+      "D'ici vendredi, j'aurai terminé.",
+      "J'aurai fini d'ici vendredi.",
+      "J'aurai terminé d'ici vendredi."
+     ],
+     "explain": "D'ici + plazo + futur antérieur."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Cuando llegues, te llamaré.",
+     "answers": [
+      "Quand tu arriveras, je t'appellerai.",
+      "Quand tu seras arrivé, je t'appellerai.",
+      "Quand tu seras arrivée, je t'appellerai."
+     ],
+     "explain": "Quand + indicativo futuro."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Habrá perdido su tren.",
+     "answers": [
+      "Il aura raté son train.",
+      "Elle aura raté son train.",
+      "Il aura manqué son train.",
+      "Elle aura manqué son train."
+     ],
+     "explain": "Suposición: futur antérieur."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Háblale antes de que se vaya.",
+     "answers": [
+      "Parle-lui avant qu'il parte.",
+      "Parle-lui avant qu'elle parte.",
+      "Parle-lui avant qu'il ne parte.",
+      "Parle-lui avant qu'elle ne parte."
+     ],
+     "explain": "Avant que + subjonctif."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Habla con fluidez tres lenguas.",
+     "answers": [
+      "Il parle couramment trois langues.",
+      "Elle parle couramment trois langues."
+     ],
+     "explain": "Couramment va tras el verbo."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Me quedaré hasta que entiendas.",
+     "answers": [
+      "Je resterai jusqu'à ce que tu comprennes."
+     ],
+     "explain": "Jusqu'à ce que + subjonctif."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Mezcla de la unidad y de unidades anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Quand vous ___ (lire, acción anterior) ce guide, vous connaîtrez les coutumes locales.",
+     "answers": [
+      "aurez lu"
+     ],
+     "explain": "Futur antérieur."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Il faut que tu parles avant qu'on ___ (partir).",
+     "answers": [
+      "parte"
+     ],
+     "explain": "Subjonctif con on."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "D'ici 2040, beaucoup de langues...",
+     "options": [
+      "auront disparu.",
+      "aient disparu.",
+      "seront disparu."
+     ],
+     "answer": 0,
+     "explain": "Disparaître con avoir en futur antérieur."
+    },
+    {
+     "id": "M4",
+     "type": "translate",
+     "prompt": "Ella dijo que habría terminado antes del lunes.",
+     "answers": [
+      "Elle a dit qu'elle aurait fini avant lundi.",
+      "Elle a dit qu'elle aurait terminé avant lundi."
+     ],
+     "explain": "En indirecto, futur antérieur → conditionnel passé."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "Il m'a demandé qu'est-ce que j'aurai fait à la fin de l'année.",
+     "answers": [
+      "Il m'a demandé ce que j'aurais fait à la fin de l'année."
+     ],
+     "explain": "Ce que + conditionnel passé."
+    },
+    {
+     "id": "M6",
+     "type": "fix",
+     "prompt": "Une fois que tu auras fini, tu puisses sortir.",
+     "answers": [
+      "Une fois que tu auras fini, tu pourras sortir."
+     ],
+     "explain": "La principal va en futuro."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Je ne crois pas que cette langue ___ (être) facile.",
+     "answers": [
+      "soit"
+     ],
+     "explain": "Repaso: opinión negativa + subjonctif."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "Si j'avais su, j'___ (apprendre) le français plus tôt.",
+     "answers": [
+      "aurais appris"
+     ],
+     "explain": "Repaso: si + plus-que-parfait → conditionnel passé."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Imagina tu vida dentro de diez años: qué habrás logrado, qué habrás cambiado y qué harás después. Entre 180 y 250 palabras.",
+   "targets": [
+    "futur antérieur",
+    "quand / dès que + futuro",
+    "expresiones de tiempo"
+   ],
+   "checklist": [
+    "Al menos cuatro verbos en futur antérieur (uno con être)",
+    "Dos frases con quand, dès que o une fois que",
+    "Una frase con avant que o jusqu'à ce que + subjonctif",
+    "Expresiones de tiempo (d'ici, dans, au fil du temps)",
+    "Entre 180 y 250 palabras"
+   ],
+   "model": "Dans dix ans, ma vie aura sans doute beaucoup changé. D'ici là, j'aurai terminé ma formation et j'aurai trouvé un travail qui me permettra de voyager. J'aurai surtout progressé en français : au fil du temps, je serai devenu capable de travailler dans cette langue sans chercher mes mots.\n\nJ'espère aussi que je serai parti vivre quelques mois à l'étranger. Dès que j'aurai économisé assez d'argent, je m'installerai à Montréal ou à Bruxelles. Une fois que je me serai habitué à l'accent, je m'inscrirai à un atelier de théâtre pour rencontrer des gens. Je sais qu'il y aura des moments difficiles et quelques malentendus, mais je continuerai jusqu'à ce que je me sente chez moi.\n\nQuand je reviendrai au Mexique, j'aurai découvert d'autres coutumes et j'aurai appris à regarder mon propre pays autrement. Je voudrais alors transmettre ce que j'aurai vécu : je donnerai peut-être des cours de langue le samedi.\n\nAvant que tout cela se réalise, il faudra travailler régulièrement et accepter d'avancer petit à petit. Je commence donc dès aujourd'hui, sans attendre le moment parfait, car il n'arrivera sans doute jamais."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un artículo corto de opinión: ¿vale la pena aprender lenguas en la época de los traductores automáticos? Entre 180 y 250 palabras.",
+   "targets": [
+    "vocabulario de lenguas y culturas",
+    "conectores de tiempo",
+    "opinión"
+   ],
+   "checklist": [
+    "Una tesis clara y dos argumentos",
+    "Una predicción con futur antérieur",
+    "Al menos un conector con subjonctif",
+    "Cinco palabras de vocabulario de la unidad",
+    "Entre 180 y 250 palabras"
+   ],
+   "model": "Faut-il encore apprendre des langues étrangères alors qu'un téléphone peut traduire presque tout ? Certains pensent que, d'ici quelques années, les machines auront supprimé toutes les barrières. Je ne suis pas de cet avis.\n\nD'abord, une langue n'est pas seulement un code. Elle transporte des coutumes, un humour et une façon de voir le monde. Une application peut traduire un proverbe, mais elle n'explique pas toujours pourquoi il fait sourire. Sans cette culture, les malentendus restent fréquents.\n\nEnsuite, apprendre une langue transforme la personne qui l'apprend. Quand on aura passé des mois à chercher ses mots, à se tromper et à recommencer, on aura aussi gagné de la patience et de la confiance. Aucune machine ne peut faire cette expérience à notre place.\n\nEnfin, les langues sont un patrimoine. Si personne ne les apprend, beaucoup d'entre elles auront disparu avant la fin du siècle.\n\nCela dit, les outils automatiques sont utiles pour comprendre un document urgent ou pour se débrouiller en voyage. Il serait absurde de les refuser. Mais avant que nous leur confiions toutes nos conversations, posons-nous une question : voulons-nous seulement transmettre des informations, ou voulons-nous vraiment rencontrer les autres ?"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "La langue de ma grand-mère",
+   "intro": "Lee el testimonio de Inès y responde.",
+   "paragraphs": [
+    "Quand j'étais petite, ma grand-mère me parlait en breton. Je lui répondais en français, parce que c'était la langue de l'école, de la télévision et de mes amies. Elle souriait, sans insister. À l'époque, je ne savais pas que j'étais en train de laisser passer une chance.",
+    "Ma grand-mère avait une histoire compliquée avec cette langue. Enfant, elle avait été punie chaque fois qu'elle la parlait en classe. Plus tard, elle a voulu protéger ses propres enfants et ne leur a presque rien transmis. C'est ainsi que mon père comprend le breton mais ne le parle pas, et que moi, je ne connaissais que quelques mots : le pain, la mer, bonne nuit.",
+    "L'année dernière, elle a fêté ses quatre-vingt-dix ans. Pendant le repas, elle a chanté une chanson de son enfance, et personne autour de la table n'a pu chanter avec elle. Ce silence m'a bouleversée. Le soir même, je me suis inscrite à un cours.",
+    "Depuis, j'y vais tous les mardis. La prononciation est difficile et les verbes me font souffrir, mais je progresse petit à petit. Le dimanche, je rends visite à ma grand-mère et nous parlons pendant une heure. Elle corrige mon accent avec une patience infinie. Parfois, un mot lui rappelle un voisin, une fête ou une coutume disparue, et elle se met à raconter. J'enregistre tout.",
+    "Mon apprentissage a aussi changé ma façon de voir ma région. Les noms des villages et des plages, que je répétais sans réfléchir, ont désormais un sens. J'ai découvert que certaines expressions françaises employées dans ma famille venaient directement du breton. Autrefois, je trouvais ces tournures un peu ridicules. Aujourd'hui, je les note dans un carnet, avant qu'elles ne disparaissent avec ceux qui les utilisent.",
+    "Tout le monde ne comprend pas ma décision. Un collègue m'a demandé à quoi servait une langue parlée surtout par des personnes âgées. Je lui ai répondu qu'elle me servait à parler avec l'une d'elles, et que cela me suffisait. Quand il aura entendu ma grand-mère rire en breton, il comprendra peut-être.",
+    "Je sais que le temps nous est compté. Dans quelques années, elle ne sera peut-être plus là. Mais d'ici là, j'aurai recueilli des dizaines d'histoires, et j'aurai appris assez pour les comprendre. Une fois que j'aurai terminé ce travail, je le donnerai à toute la famille. Mes futurs enfants entendront sa voix avant même de savoir lire.",
+    "Je ne prétends pas sauver une langue à moi seule. Cependant, chaque personne qui l'apprend l'empêche un peu de disparaître."
+   ],
+   "glossary": [
+    {
+     "en": "le breton",
+     "es": "el bretón (lengua de Bretaña)"
+    },
+    {
+     "en": "punir",
+     "es": "castigar"
+    },
+    {
+     "en": "bouleverser",
+     "es": "conmover profundamente"
+    },
+    {
+     "en": "rendre visite à",
+     "es": "visitar a alguien"
+    },
+    {
+     "en": "enregistrer",
+     "es": "grabar"
+    },
+    {
+     "en": "recueillir",
+     "es": "recopilar"
+    },
+    {
+     "en": "le temps est compté",
+     "es": "queda poco tiempo"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Enfant, Inès répondait à sa grand-mère en breton.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Respondía en francés."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Pourquoi la grand-mère a-t-elle peu transmis le breton ?",
+     "options": [
+      "Elle voulait protéger ses enfants.",
+      "Elle l'avait oublié.",
+      "Son mari le lui interdisait."
+     ],
+     "answer": 0,
+     "explain": "Había sido castigada por hablarlo."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Qu'est-ce qui a décidé Inès à prendre des cours ?",
+     "options": [
+      "Une chanson que personne ne pouvait chanter",
+      "Un voyage en Bretagne",
+      "Une offre d'emploi"
+     ],
+     "answer": 0,
+     "explain": "Ese silencio la conmovió."
+    },
+    {
+     "id": "R4",
+     "type": "gap",
+     "prompt": "Inès va au cours tous les ___.",
+     "answers": [
+      "mardis"
+     ],
+     "explain": "Tous les mardis."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Le père d'Inès comprend le breton mais ne le parle pas.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Lo dice el segundo párrafo."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Que veut faire Inès avec les histoires ?",
+     "options": [
+      "Les donner à toute la famille",
+      "Les vendre à la télévision",
+      "Les effacer après le cours"
+     ],
+     "answer": 0,
+     "explain": "Une fois que j'aurai terminé..."
+    },
+    {
+     "id": "R7",
+     "type": "gap",
+     "prompt": "D'ici là, elle ___ recueilli des dizaines d'histoires.",
+     "answers": [
+      "aura"
+     ],
+     "explain": "Futur antérieur (tercera persona)."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "Avanzo poco a poco.",
+     "answers": [
+      "Je progresse petit à petit.",
+      "J'avance petit à petit.",
+      "Je progresse peu à peu.",
+      "J'avance peu à peu."
+     ],
+     "explain": "Petit à petit / peu à peu."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Avant le grand départ",
+   "intro": "Karim se va de intercambio. Escucha su conversación con Chloé.",
+   "lines": [
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Alors, Karim, tu pars quand pour le Japon ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Dans trois semaines. Je n'ai encore rien préparé !"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Tu auras au moins appris quelques phrases avant de partir ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Quelques-unes. D'ici là, j'aurai fini le premier niveau de mon cours."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Et tu vas habiter où ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Dans une famille à Kyoto. C'est la meilleure immersion."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Tu n'as pas peur des malentendus ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Un peu. Les coutumes sont très différentes des nôtres."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Dès que tu seras installé, envoie-moi des photos."
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Promis. Et quand je reviendrai, je te préparerai un dîner japonais."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Attends d'avoir appris à cuisiner, s'il te plaît."
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Très drôle. Dans six mois, tu auras changé d'avis."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Quand Karim part-il ?",
+     "options": [
+      "Dans trois semaines",
+      "Dans six mois",
+      "Dans trois jours"
+     ],
+     "answer": 0,
+     "explain": "Dans trois semaines."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Qu'aura-t-il fait avant de partir ?",
+     "options": [
+      "Il aura fini le premier niveau.",
+      "Il aura appris à cuisiner.",
+      "Il aura visité Kyoto."
+     ],
+     "answer": 0,
+     "explain": "D'ici là, j'aurai fini..."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Où va-t-il habiter ?",
+     "options": [
+      "Dans une famille",
+      "Dans un hôtel",
+      "Dans une résidence"
+     ],
+     "answer": 0,
+     "explain": "Dans une famille à Kyoto."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Karim n'a aucune inquiétude.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Tiene un poco de miedo a los malentendidos."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Dès qu'il sera installé, Karim enverra des ___.",
+     "answers": [
+      "photos"
+     ],
+     "explain": "Envoie-moi des photos."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Que promet Karim pour son retour ?",
+     "options": [
+      "Un dîner japonais",
+      "Un cadeau",
+      "Un cours de japonais"
+     ],
+     "answer": 0,
+     "explain": "Je te préparerai un dîner japonais."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "D'ici là, j'aurai fini le premier niveau de mon cours.",
+     "answers": [
+      "D'ici là, j'aurai fini le premier niveau de mon cours."
+     ],
+     "explain": "Escucha y cuida los acentos y las terminaciones mudas."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Dès que tu seras installé, envoie-moi des photos.",
+     "answers": [
+      "Dès que tu seras installé, envoie-moi des photos."
+     ],
+     "explain": "Escucha y cuida los acentos y las terminaciones mudas."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Les coutumes sont très différentes des nôtres.",
+     "answers": [
+      "Les coutumes sont très différentes des nôtres."
+     ],
+     "explain": "Escucha y cuida los acentos y las terminaciones mudas."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Quand je reviendrai, je te préparerai un dîner japonais.",
+     "answers": [
+      "Quand je reviendrai, je te préparerai un dîner japonais."
+     ],
+     "explain": "Escucha y cuida los acentos y las terminaciones mudas."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta qué habrás hecho antes de que termine el año.",
+     "questions": [
+      "Qu'est-ce que vous aurez fait d'ici la fin de l'année ?",
+      "Et que ferez-vous ensuite ?"
+     ],
+     "model": "D'ici la fin de l'année, j'aurai terminé mon niveau de français et j'aurai lu deux romans. Une fois que j'aurai fait ça, je commencerai à parler avec des francophones.",
+     "checklist": [
+      "Dos verbos en futur antérieur",
+      "Usa d'ici o dans",
+      "Un verbo en futur simple"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Cuenta tu historia con las lenguas: cuáles hablas, cómo las aprendiste y cuáles quieres aprender.",
+     "questions": [
+      "Quelles langues parlez-vous ?",
+      "Comment les avez-vous apprises ?",
+      "Quelle langue voulez-vous apprendre ?"
+     ],
+     "model": "Ma langue maternelle est l'espagnol. J'ai appris l'anglais à l'école et maintenant je me débrouille. Le français, je l'étudie depuis quelques mois. Plus tard, j'aimerais apprendre l'italien.",
+     "checklist": [
+      "Vocabulario: langue maternelle, couramment, se débrouiller",
+      "Usa depuis",
+      "Un plan futuro"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Describe una costumbre de tu país a un extranjero y di cómo ha cambiado con el tiempo.",
+     "questions": [
+      "Quelle coutume voulez-vous présenter ?",
+      "Comment a-t-elle changé au fil du temps ?"
+     ],
+     "model": "Au Mexique, nous célébrons la fête des morts. Autrefois, c'était surtout une fête familiale. Au fil du temps, elle est devenue aussi un grand événement dans les villes. Avant que vous veniez, je vous conseille de vous informer.",
+     "checklist": [
+      "Usa autrefois y au fil du temps",
+      "Un conector con subjonctif",
+      "Explica al menos dos detalles"
+     ]
+    }
+   ],
+   "repeat": [
+    "D'ici demain, j'aurai tout terminé.",
+    "Dès que tu seras arrivé, appelle-moi.",
+    "Ils auront oublié le rendez-vous.",
+    "Attends jusqu'à ce que je revienne.",
+    "Elle parle couramment trois langues.",
+    "Au fil du temps, tout change."
+   ]
+  }
+ }
+}

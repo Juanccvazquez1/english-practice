@@ -1,0 +1,1557 @@
+{
+ "id": "fr-a1-07",
+ "level": "A1",
+ "n": 7,
+ "title": "Chez moi",
+ "goals": [
+  "Nombrar las partes de la casa y los muebles.",
+  "Hacer concordar los adjetivos en género y número.",
+  "Poner el adjetivo antes o después del sustantivo.",
+  "Usar beau, nouveau y vieux con sus formas especiales.",
+  "Señalar cosas con ce, cet, cette y ces.",
+  "Describir tu casa con colores y preposiciones."
+ ],
+ "learn": [
+  {
+   "id": "g-accord",
+   "kind": "grammar",
+   "title": "La concordancia del adjetivo",
+   "html": "<p>En francés el adjetivo concuerda en género y número con el sustantivo. Regla general: femenino <strong>+ e</strong>, plural <strong>+ s</strong>.</p><table><thead><tr><th></th><th>Masculino</th><th>Femenino</th></tr></thead><tbody><tr><td>Singular</td><td>un salon <strong>clair</strong></td><td>une chambre <strong>claire</strong></td></tr><tr><td>Plural</td><td>des salons <strong>clairs</strong></td><td>des chambres <strong>claires</strong></td></tr></tbody></table><ul><li>Si ya termina en <em>-e</em>, no cambia: <em>un lit moderne, une table moderne</em>.</li><li>Algunos cambian más: <em>blanc → blanche</em>, <em>neuf → neuve</em>, <em>confortable → confortable</em>.</li><li>Terminados en <em>-eux</em>: <em>lumineux → lumineuse</em>.</li></ul>",
+   "watch": [
+    {
+     "wrong": "La maison est petit.",
+     "right": "La maison est petite.",
+     "why": "<em>maison</em> es femenino: el adjetivo lleva -e."
+    },
+    {
+     "wrong": "Les murs sont blanc.",
+     "right": "Les murs sont blancs.",
+     "why": "En plural el adjetivo también lleva -s."
+    },
+    {
+     "wrong": "une mur blanche",
+     "right": "un mur blanc",
+     "why": "<em>le mur</em> es masculino, aunque en español sea 'la pared'."
+    }
+   ]
+  },
+  {
+   "id": "g-place",
+   "kind": "grammar",
+   "title": "¿Antes o después del sustantivo?",
+   "html": "<p>La mayoría de los adjetivos van <strong>después</strong>: <em>un appartement moderne, une table ronde, un canapé rouge</em>.</p><p>Unos pocos, cortos y muy comunes, van <strong>antes</strong>:</p><table><thead><tr><th>Antes del sustantivo</th><th>Ejemplo</th></tr></thead><tbody><tr><td>grand, petit</td><td>une <strong>grande</strong> maison</td></tr><tr><td>beau, joli</td><td>un <strong>joli</strong> jardin</td></tr><tr><td>bon, mauvais</td><td>une <strong>bonne</strong> idée</td></tr><tr><td>jeune, vieux, nouveau</td><td>un <strong>nouveau</strong> lit</td></tr></tbody></table><p>Se pueden combinar: <em>une grande cuisine moderne</em>.</p>",
+   "watch": [
+    {
+     "wrong": "un moderne appartement",
+     "right": "un appartement moderne",
+     "why": "<em>moderne</em> va después del sustantivo."
+    },
+    {
+     "wrong": "une maison grande",
+     "right": "une grande maison",
+     "why": "<em>grand</em> normalmente va antes."
+    },
+    {
+     "wrong": "un rouge canapé",
+     "right": "un canapé rouge",
+     "why": "Los colores siempre van después."
+    }
+   ]
+  },
+  {
+   "id": "g-beau",
+   "kind": "grammar",
+   "title": "beau, nouveau, vieux",
+   "html": "<p>Estos tres adjetivos van antes del sustantivo y tienen una forma especial ante un masculino singular que empieza con vocal o <em>h</em> muda.</p><table><thead><tr><th>Masculino</th><th>Masculino ante vocal / h</th><th>Femenino</th><th>Plural m. / f.</th></tr></thead><tbody><tr><td>beau</td><td><strong>bel</strong> appartement</td><td>belle</td><td>beaux / belles</td></tr><tr><td>nouveau</td><td><strong>nouvel</strong> appartement</td><td>nouvelle</td><td>nouveaux / nouvelles</td></tr><tr><td>vieux</td><td><strong>vieil</strong> immeuble</td><td>vieille</td><td>vieux / vieilles</td></tr></tbody></table><p>Después del verbo se usa la forma normal: <em>L'appartement est beau.</em></p>",
+   "watch": [
+    {
+     "wrong": "un beau appartement",
+     "right": "un bel appartement",
+     "why": "Ante vocal, <em>beau</em> se vuelve <em>bel</em>."
+    },
+    {
+     "wrong": "une beau chambre",
+     "right": "une belle chambre",
+     "why": "En femenino: <em>belle</em>."
+    },
+    {
+     "wrong": "un vieux hôtel",
+     "right": "un vieil hôtel",
+     "why": "La <em>h</em> muda cuenta como vocal: <em>vieil</em>."
+    }
+   ]
+  },
+  {
+   "id": "g-demo",
+   "kind": "grammar",
+   "title": "Demostrativos: ce, cet, cette, ces",
+   "html": "<p>Equivalen a 'este / ese'. El francés normalmente no distingue entre los dos.</p><table><thead><tr><th>Forma</th><th>Se usa con</th><th>Ejemplo</th></tr></thead><tbody><tr><td>ce</td><td>masculino + consonante</td><td>ce lit</td></tr><tr><td>cet</td><td>masculino + vocal o h muda</td><td>cet escalier</td></tr><tr><td>cette</td><td>femenino singular</td><td>cette armoire</td></tr><tr><td>ces</td><td>plural (m. y f.)</td><td>ces chaises</td></tr></tbody></table><p><em>cet</em> y <em>cette</em> suenan igual, pero se escriben distinto.</p>",
+   "watch": [
+    {
+     "wrong": "ce escalier",
+     "right": "cet escalier",
+     "why": "Masculino que empieza con vocal: <em>cet</em>."
+    },
+    {
+     "wrong": "cet armoire",
+     "right": "cette armoire",
+     "why": "<em>armoire</em> es femenino."
+    },
+    {
+     "wrong": "cettes chaises",
+     "right": "ces chaises",
+     "why": "El plural es <em>ces</em> para todo."
+    }
+   ]
+  },
+  {
+   "id": "v-maison",
+   "kind": "vocab",
+   "title": "La casa y sus partes",
+   "words": [
+    {
+     "id": "w-maison",
+     "en": "la maison",
+     "es": "la casa",
+     "example": "Ma maison est petite."
+    },
+    {
+     "id": "w-appartement",
+     "en": "l'appartement (m.)",
+     "es": "el departamento",
+     "example": "J'habite dans un appartement."
+    },
+    {
+     "id": "w-immeuble",
+     "en": "l'immeuble (m.)",
+     "es": "el edificio",
+     "example": "L'immeuble est vieux."
+    },
+    {
+     "id": "w-piece",
+     "en": "la pièce",
+     "es": "la habitación, el cuarto",
+     "example": "Il y a quatre pièces."
+    },
+    {
+     "id": "w-salon",
+     "en": "le salon",
+     "es": "la sala",
+     "example": "Le salon est clair."
+    },
+    {
+     "id": "w-cuisine",
+     "en": "la cuisine",
+     "es": "la cocina",
+     "example": "Nous mangeons dans la cuisine."
+    },
+    {
+     "id": "w-chambre",
+     "en": "la chambre",
+     "es": "la recámara",
+     "example": "Ma chambre est calme."
+    },
+    {
+     "id": "w-salledebains",
+     "en": "la salle de bains",
+     "es": "el baño (con regadera o tina)",
+     "example": "La salle de bains est blanche."
+    },
+    {
+     "id": "w-toilettes",
+     "en": "les toilettes",
+     "es": "el sanitario",
+     "example": "Où sont les toilettes ?"
+    },
+    {
+     "id": "w-jardin",
+     "en": "le jardin",
+     "es": "el jardín",
+     "example": "Il y a un joli jardin."
+    },
+    {
+     "id": "w-balcon",
+     "en": "le balcon",
+     "es": "el balcón",
+     "example": "Le balcon est petit."
+    },
+    {
+     "id": "w-escalier",
+     "en": "l'escalier (m.)",
+     "es": "la escalera",
+     "example": "Cet escalier est vieux."
+    },
+    {
+     "id": "w-fenetre",
+     "en": "la fenêtre",
+     "es": "la ventana",
+     "example": "La fenêtre est ouverte."
+    },
+    {
+     "id": "w-porte",
+     "en": "la porte",
+     "es": "la puerta",
+     "example": "La porte est bleue."
+    },
+    {
+     "id": "w-mur",
+     "en": "le mur",
+     "es": "la pared",
+     "example": "Les murs sont blancs."
+    },
+    {
+     "id": "w-etage",
+     "en": "l'étage (m.)",
+     "es": "el piso (nivel)",
+     "example": "J'habite au troisième étage."
+    }
+   ]
+  },
+  {
+   "id": "v-meubles",
+   "kind": "vocab",
+   "title": "Muebles y objetos",
+   "words": [
+    {
+     "id": "w-meuble",
+     "en": "le meuble",
+     "es": "el mueble",
+     "example": "Ce meuble est ancien."
+    },
+    {
+     "id": "w-lit",
+     "en": "le lit",
+     "es": "la cama",
+     "example": "Mon lit est grand."
+    },
+    {
+     "id": "w-table",
+     "en": "la table",
+     "es": "la mesa",
+     "example": "La table est ronde."
+    },
+    {
+     "id": "w-chaise",
+     "en": "la chaise",
+     "es": "la silla",
+     "example": "Il y a six chaises."
+    },
+    {
+     "id": "w-canape",
+     "en": "le canapé",
+     "es": "el sofá",
+     "example": "Le chat dort sur le canapé."
+    },
+    {
+     "id": "w-fauteuil",
+     "en": "le fauteuil",
+     "es": "el sillón",
+     "example": "Ce fauteuil est confortable."
+    },
+    {
+     "id": "w-armoire",
+     "en": "l'armoire (f.)",
+     "es": "el ropero",
+     "example": "L'armoire est dans la chambre."
+    },
+    {
+     "id": "w-etagere",
+     "en": "l'étagère (f.)",
+     "es": "el estante, la repisa",
+     "example": "Les livres sont sur l'étagère."
+    },
+    {
+     "id": "w-bureau",
+     "en": "le bureau",
+     "es": "el escritorio",
+     "example": "Mon bureau est près de la fenêtre."
+    },
+    {
+     "id": "w-lampe",
+     "en": "la lampe",
+     "es": "la lámpara",
+     "example": "La lampe est sur le bureau."
+    },
+    {
+     "id": "w-tapis",
+     "en": "le tapis",
+     "es": "el tapete",
+     "example": "Le tapis est rouge."
+    },
+    {
+     "id": "w-miroir",
+     "en": "le miroir",
+     "es": "el espejo",
+     "example": "Il y a un miroir dans la salle de bains."
+    },
+    {
+     "id": "w-frigo",
+     "en": "le frigo",
+     "es": "el refrigerador",
+     "example": "Le lait est dans le frigo."
+    },
+    {
+     "id": "w-four",
+     "en": "le four",
+     "es": "el horno",
+     "example": "Le gâteau est dans le four."
+    },
+    {
+     "id": "w-rideau",
+     "en": "le rideau",
+     "es": "la cortina",
+     "example": "Les rideaux sont verts."
+    }
+   ]
+  },
+  {
+   "id": "v-couleurs",
+   "kind": "vocab",
+   "title": "Los colores y cómo describir",
+   "words": [
+    {
+     "id": "w-blanc",
+     "en": "blanc / blanche",
+     "es": "blanco",
+     "example": "une cuisine blanche"
+    },
+    {
+     "id": "w-noir",
+     "en": "noir / noire",
+     "es": "negro",
+     "example": "un fauteuil noir"
+    },
+    {
+     "id": "w-rouge",
+     "en": "rouge",
+     "es": "rojo",
+     "example": "un tapis rouge"
+    },
+    {
+     "id": "w-bleu",
+     "en": "bleu / bleue",
+     "es": "azul",
+     "example": "une porte bleue"
+    },
+    {
+     "id": "w-vert",
+     "en": "vert / verte",
+     "es": "verde",
+     "example": "des rideaux verts"
+    },
+    {
+     "id": "w-jaune",
+     "en": "jaune",
+     "es": "amarillo",
+     "example": "une lampe jaune"
+    },
+    {
+     "id": "w-gris",
+     "en": "gris / grise",
+     "es": "gris",
+     "example": "un canapé gris"
+    },
+    {
+     "id": "w-marron",
+     "en": "marron (invariable)",
+     "es": "café (color)",
+     "example": "des chaises marron"
+    },
+    {
+     "id": "w-rose",
+     "en": "rose",
+     "es": "rosa",
+     "example": "une chambre rose"
+    },
+    {
+     "id": "w-orange",
+     "en": "orange (invariable)",
+     "es": "anaranjado",
+     "example": "des murs orange"
+    },
+    {
+     "id": "w-violet",
+     "en": "violet / violette",
+     "es": "morado",
+     "example": "une lampe violette"
+    },
+    {
+     "id": "w-clair",
+     "en": "clair / claire",
+     "es": "claro, luminoso",
+     "example": "un salon clair"
+    },
+    {
+     "id": "w-sombre",
+     "en": "sombre",
+     "es": "oscuro",
+     "example": "une pièce sombre"
+    },
+    {
+     "id": "w-confortable",
+     "en": "confortable",
+     "es": "cómodo",
+     "example": "un lit confortable"
+    },
+    {
+     "id": "w-ancien",
+     "en": "ancien / ancienne",
+     "es": "antiguo",
+     "example": "une armoire ancienne"
+    }
+   ]
+  },
+  {
+   "id": "e-decrire",
+   "kind": "expressions",
+   "title": "Describir tu casa y ubicar cosas",
+   "html": "<p>Para hablar de tu casa y decir dónde están las cosas:</p><table><thead><tr><th>Expresión</th><th>Significado</th></tr></thead><tbody><tr><td>J'habite dans une maison / un appartement.</td><td>Vivo en una casa / un departamento.</td></tr><tr><td>Chez moi, il y a…</td><td>En mi casa hay…</td></tr><tr><td>sur / sous</td><td>sobre / debajo de</td></tr><tr><td>dans</td><td>dentro de, en</td></tr><tr><td>à côté de</td><td>junto a</td></tr><tr><td>en face de</td><td>frente a</td></tr><tr><td>à gauche de / à droite de</td><td>a la izquierda / derecha de</td></tr><tr><td>au premier étage</td><td>en el primer piso</td></tr><tr><td>au rez-de-chaussée</td><td>en la planta baja</td></tr><tr><td>C'est comment ?</td><td>¿Cómo es?</td></tr><tr><td>De quelle couleur est… ?</td><td>¿De qué color es…?</td></tr></tbody></table>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Concordancia del adjetivo",
+   "instructions": "Escribe el adjetivo en la forma correcta.",
+   "topic": "g-accord",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "La chambre est ___ (petit).",
+     "answers": [
+      "petite"
+     ],
+     "explain": "<em>chambre</em> es femenino: + e."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Les rideaux sont ___ (vert).",
+     "answers": [
+      "verts"
+     ],
+     "explain": "Masculino plural: + s."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "La porte est ___ (blanc).",
+     "answers": [
+      "blanche"
+     ],
+     "explain": "<em>blanc</em> → <em>blanche</em>."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Les fenêtres sont ___ (grand).",
+     "answers": [
+      "grandes"
+     ],
+     "explain": "Femenino plural: + es."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "La table est…",
+     "options": [
+      "rond",
+      "ronde",
+      "ronds"
+     ],
+     "answer": 1,
+     "explain": "<em>table</em> es femenino singular."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "La cuisine est ___ (moderne).",
+     "answers": [
+      "moderne"
+     ],
+     "explain": "Ya termina en -e: no cambia en femenino."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Ma maison est très ___ (lumineux).",
+     "answers": [
+      "lumineuse"
+     ],
+     "explain": "-eux → -euse."
+    },
+    {
+     "id": "A8",
+     "type": "fix",
+     "prompt": "Les chaises sont noirs.",
+     "answers": [
+      "Les chaises sont noires."
+     ],
+     "explain": "<em>chaise</em> es femenino: <em>noires</em>."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Posición del adjetivo",
+   "instructions": "Elige o corrige el orden del adjetivo.",
+   "topic": "g-place",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "Elige la frase correcta.",
+     "options": [
+      "une maison grande",
+      "une grande maison",
+      "une grand maison"
+     ],
+     "answer": 1,
+     "explain": "<em>grande</em> va antes."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "Elige la frase correcta.",
+     "options": [
+      "un moderne appartement",
+      "un appartement moderne",
+      "un appartement moderna"
+     ],
+     "answer": 1,
+     "explain": "<em>moderne</em> va después."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "Elige la frase correcta.",
+     "options": [
+      "un canapé rouge",
+      "un rouge canapé",
+      "un canapé rouges"
+     ],
+     "answer": 0,
+     "explain": "Los colores van después."
+    },
+    {
+     "id": "B4",
+     "type": "fix",
+     "prompt": "J'ai une chambre petite.",
+     "answers": [
+      "J'ai une petite chambre."
+     ],
+     "explain": "<em>petit</em> va antes del sustantivo."
+    },
+    {
+     "id": "B5",
+     "type": "fix",
+     "prompt": "Il y a un blanc mur.",
+     "answers": [
+      "Il y a un mur blanc."
+     ],
+     "explain": "El color va después."
+    },
+    {
+     "id": "B6",
+     "type": "gap",
+     "prompt": "C'est un ___ (joli) jardin.",
+     "answers": [
+      "joli"
+     ],
+     "explain": "Va antes; masculino singular no cambia."
+    },
+    {
+     "id": "B7",
+     "type": "gap",
+     "prompt": "C'est une ___ (bon) idée.",
+     "answers": [
+      "bonne"
+     ],
+     "explain": "<em>bon</em> → <em>bonne</em>."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "beau, nouveau, vieux",
+   "instructions": "Completa con la forma correcta del adjetivo entre paréntesis.",
+   "topic": "g-beau",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "J'ai un ___ (beau) appartement.",
+     "answers": [
+      "bel"
+     ],
+     "explain": "Ante vocal: <em>bel</em>."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "C'est une ___ (beau) maison.",
+     "answers": [
+      "belle"
+     ],
+     "explain": "Femenino: <em>belle</em>."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Nous avons un ___ (nouveau) canapé.",
+     "answers": [
+      "nouveau"
+     ],
+     "explain": "Ante consonante: <em>nouveau</em>."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Elle habite dans un ___ (vieux) immeuble.",
+     "answers": [
+      "vieil"
+     ],
+     "explain": "Ante vocal: <em>vieil</em>."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "J'aime ma ___ (nouveau) chambre.",
+     "answers": [
+      "nouvelle"
+     ],
+     "explain": "Femenino: <em>nouvelle</em>."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "Il y a une ___ (vieux) armoire.",
+     "answers": [
+      "vieille"
+     ],
+     "explain": "<em>armoire</em> es femenino: <em>vieille</em>."
+    },
+    {
+     "id": "C7",
+     "type": "choice",
+     "prompt": "Cet appartement est très…",
+     "options": [
+      "bel",
+      "beau",
+      "belle"
+     ],
+     "answer": 1,
+     "explain": "Después del verbo se usa la forma normal."
+    },
+    {
+     "id": "C8",
+     "type": "fix",
+     "prompt": "C'est un nouveau appartement.",
+     "answers": [
+      "C'est un nouvel appartement."
+     ],
+     "explain": "Ante vocal: <em>nouvel</em>."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "ce, cet, cette, ces",
+   "instructions": "Completa con el demostrativo correcto.",
+   "topic": "g-demo",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "___ lit est très confortable.",
+     "answers": [
+      "Ce"
+     ],
+     "explain": "<em>lit</em>: masculino con consonante."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "___ lampe est jolie.",
+     "answers": [
+      "Cette"
+     ],
+     "explain": "<em>lampe</em>: femenino."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "___ escalier est dangereux.",
+     "answers": [
+      "Cet"
+     ],
+     "explain": "Masculino con vocal: <em>cet</em>."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "___ chaises sont neuves.",
+     "answers": [
+      "Ces"
+     ],
+     "explain": "Plural: <em>ces</em>."
+    },
+    {
+     "id": "D5",
+     "type": "choice",
+     "prompt": "___ armoire est ancienne.",
+     "options": [
+      "Ce",
+      "Cet",
+      "Cette"
+     ],
+     "answer": 2,
+     "explain": "<em>armoire</em> es femenino."
+    },
+    {
+     "id": "D6",
+     "type": "choice",
+     "prompt": "___ hôtel est très calme.",
+     "options": [
+      "Ce",
+      "Cet",
+      "Cette"
+     ],
+     "answer": 1,
+     "explain": "Masculino con h muda: <em>cet</em>."
+    },
+    {
+     "id": "D7",
+     "type": "fix",
+     "prompt": "J'adore ces tapis rouge.",
+     "answers": [
+      "J'adore ce tapis rouge.",
+      "J'adore ces tapis rouges."
+     ],
+     "explain": "Demostrativo, sustantivo y adjetivo deben ir en el mismo número."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "La casa y los muebles",
+   "instructions": "Elige o escribe la palabra correcta.",
+   "topic": "v-maison",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Je prépare le repas dans la…",
+     "options": [
+      "chambre",
+      "cuisine",
+      "salle de bains"
+     ],
+     "answer": 1,
+     "explain": "La comida se prepara en la cocina."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Je dors dans ma…",
+     "options": [
+      "chambre",
+      "cuisine",
+      "porte"
+     ],
+     "answer": 0,
+     "explain": "Se duerme en la recámara."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Je prends ma douche dans la…",
+     "options": [
+      "salle de bains",
+      "salle à manger",
+      "fenêtre"
+     ],
+     "answer": 0,
+     "explain": "La regadera está en el baño."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Le lait est dans le…",
+     "options": [
+      "four",
+      "frigo",
+      "miroir"
+     ],
+     "answer": 1,
+     "explain": "La leche va en el refrigerador."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Les vêtements sont dans l'___.",
+     "options": [
+      "armoire",
+      "étage",
+      "escalier"
+     ],
+     "answer": 0,
+     "explain": "La ropa se guarda en el ropero."
+    },
+    {
+     "id": "E6",
+     "type": "translate",
+     "prompt": "la ventana",
+     "answers": [
+      "la fenêtre"
+     ],
+     "explain": "<em>la fenêtre</em>, con acento circunflejo."
+    },
+    {
+     "id": "E7",
+     "type": "translate",
+     "prompt": "el sillón",
+     "answers": [
+      "le fauteuil"
+     ],
+     "explain": "<em>le fauteuil</em>."
+    },
+    {
+     "id": "E8",
+     "type": "gap",
+     "prompt": "Nous montons par l'___ (la escalera).",
+     "answers": [
+      "escalier"
+     ],
+     "explain": "<em>l'escalier</em> es masculino."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Colores y ubicación",
+   "instructions": "Elige o completa la respuesta.",
+   "topic": "e-decrire",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "Le chat est ___ le lit (debajo de).",
+     "options": [
+      "sur",
+      "sous",
+      "dans"
+     ],
+     "answer": 1,
+     "explain": "<em>sous</em> = debajo de."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "La lampe est ___ (sobre) le bureau.",
+     "answers": [
+      "sur"
+     ],
+     "explain": "<em>sur</em> = sobre."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Le fauteuil est à côté ___ canapé.",
+     "answers": [
+      "du"
+     ],
+     "explain": "de + le = du."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "De quelle couleur est le lait ?",
+     "options": [
+      "Il est noir.",
+      "Il est blanc.",
+      "Il est vert."
+     ],
+     "answer": 1,
+     "explain": "La leche es blanca: <em>blanc</em>."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Mes chaises sont ___ (café, color).",
+     "answers": [
+      "marron"
+     ],
+     "explain": "<em>marron</em> es invariable."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "Ma chambre est au premier ___ (piso).",
+     "answers": [
+      "étage"
+     ],
+     "explain": "<em>l'étage</em> = piso de un edificio."
+    },
+    {
+     "id": "F7",
+     "type": "translate",
+     "prompt": "¿De qué color es la puerta?",
+     "answers": [
+      "De quelle couleur est la porte ?",
+      "La porte est de quelle couleur ?"
+     ],
+     "explain": "<em>De quelle couleur est… ?</em>"
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Ordena las palabras para formar una frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "est",
+      "petite",
+      "cuisine",
+      "La"
+     ],
+     "answers": [
+      "La cuisine est petite."
+     ],
+     "explain": "Sujeto + être + adjetivo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "une",
+      "maison",
+      "J'ai",
+      "grande"
+     ],
+     "answers": [
+      "J'ai une grande maison."
+     ],
+     "explain": "<em>grande</em> antes del sustantivo."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "un",
+      "Il",
+      "a",
+      "rouge",
+      "y",
+      "canapé"
+     ],
+     "answers": [
+      "Il y a un canapé rouge."
+     ],
+     "explain": "El color va después."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "armoire",
+      "Cette",
+      "ancienne",
+      "est"
+     ],
+     "answers": [
+      "Cette armoire est ancienne."
+     ],
+     "explain": "Demostrativo + sustantivo + verbo + adjetivo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "bel",
+      "un",
+      "C'est",
+      "appartement"
+     ],
+     "answers": [
+      "C'est un bel appartement."
+     ],
+     "explain": "<em>bel</em> antes del sustantivo con vocal."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "sont",
+      "Les",
+      "sur",
+      "l'étagère",
+      "livres"
+     ],
+     "answers": [
+      "Les livres sont sur l'étagère."
+     ],
+     "explain": "Sujeto + être + lugar."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Escribe en francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Mi recámara es pequeña.",
+     "answers": [
+      "Ma chambre est petite."
+     ],
+     "explain": "<em>chambre</em> femenino: <em>petite</em>."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Tenemos una casa grande.",
+     "answers": [
+      "Nous avons une grande maison.",
+      "On a une grande maison."
+     ],
+     "explain": "<em>grande</em> va antes."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Este departamento es moderno.",
+     "answers": [
+      "Cet appartement est moderne."
+     ],
+     "explain": "Vocal: <em>cet</em>."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Hay un sofá azul en la sala.",
+     "answers": [
+      "Il y a un canapé bleu dans le salon.",
+      "Dans le salon, il y a un canapé bleu."
+     ],
+     "explain": "El color va después del sustantivo."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Es una bonita habitación.",
+     "answers": [
+      "C'est une belle pièce.",
+      "C'est une jolie pièce.",
+      "C'est une belle chambre.",
+      "C'est une jolie chambre."
+     ],
+     "explain": "<em>belle</em> / <em>jolie</em> antes del sustantivo."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Las paredes son blancas.",
+     "answers": [
+      "Les murs sont blancs."
+     ],
+     "explain": "<em>mur</em> es masculino en francés."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Repasa la unidad y lo anterior.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "___ (este) fauteuil est gris.",
+     "answers": [
+      "Ce"
+     ],
+     "explain": "Masculino singular con consonante: <em>ce</em>."
+    },
+    {
+     "id": "M2",
+     "type": "choice",
+     "prompt": "Dans ma rue, il y a des…",
+     "options": [
+      "belle maisons",
+      "belles maisons",
+      "beaux maisons"
+     ],
+     "answer": 1,
+     "explain": "Femenino plural: <em>belles</em>."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "J'___ (avoir) un nouvel appartement.",
+     "answers": [
+      "ai"
+     ],
+     "explain": "j'ai (avoir)."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Nous ___ (habiter) dans un vieil immeuble.",
+     "answers": [
+      "habitons"
+     ],
+     "explain": "Verbo en -er: nous + -ons."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "Ma frère a une chambre bleue.",
+     "answers": [
+      "Mon frère a une chambre bleue."
+     ],
+     "explain": "<em>frère</em> es masculino: <em>mon</em>."
+    },
+    {
+     "id": "M6",
+     "type": "translate",
+     "prompt": "No hay jardín.",
+     "answers": [
+      "Il n'y a pas de jardin."
+     ],
+     "explain": "Negación: <em>pas de</em>."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Le soir, je ___ (se coucher) dans mon grand lit.",
+     "answers": [
+      "me couche"
+     ],
+     "explain": "Pronominal: je me couche."
+    },
+    {
+     "id": "M8",
+     "type": "choice",
+     "prompt": "Ma sœur joue ___ piano dans le salon.",
+     "options": [
+      "à la",
+      "au",
+      "du"
+     ],
+     "answer": 1,
+     "explain": "jouer à + le = au."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Describe tu casa o departamento en 30 a 60 palabras: cómo es, qué habitaciones tiene y cuál te gusta más.",
+   "targets": [
+    "concordancia del adjetivo",
+    "posición del adjetivo",
+    "il y a"
+   ],
+   "checklist": [
+    "Usa J'habite dans…",
+    "Usa Il y a con al menos dos habitaciones",
+    "Al menos tres adjetivos concordados",
+    "Un adjetivo antes y otro después del sustantivo",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "J'habite dans un petit appartement moderne. Il y a un salon, une cuisine blanche, une chambre et une salle de bains. Ma pièce préférée est le salon : il est très clair. Il y a aussi un joli balcon avec deux chaises vertes."
+  },
+  {
+   "id": "W2",
+   "prompt": "Describe tu recámara (30 a 60 palabras): muebles, colores y dónde está cada cosa.",
+   "targets": [
+    "demostrativos",
+    "colores",
+    "preposiciones"
+   ],
+   "checklist": [
+    "Menciona al menos tres muebles",
+    "Dos colores",
+    "Dos preposiciones (sur, sous, à côté de…)",
+    "Un demostrativo (ce, cet, cette, ces)",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "Dans ma chambre, il y a un grand lit, un bureau et une vieille armoire. La lampe jaune est sur le bureau. Le tapis bleu est sous le lit. Il y a un miroir à côté de la porte. J'adore cette chambre !"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Le nouvel appartement de Chloé",
+   "intro": "Lee el mensaje de Chloé y contesta.",
+   "paragraphs": [
+    "Salut Inès ! J'ai un nouvel appartement à Nantes. Il est petit, mais très clair. Il est au troisième étage d'un vieil immeuble, près d'un joli parc.",
+    "Il y a un salon, une chambre, une cuisine et une salle de bains. Dans le salon, il y a un canapé gris, une table ronde et quatre chaises rouges. J'adore ces chaises ! La cuisine est blanche et moderne. Le frigo est neuf, mais le four est très vieux.",
+    "Ma chambre est calme. Le lit est grand et l'armoire est ancienne : c'est l'armoire de ma grand-mère. Mon bureau est à côté de la fenêtre. Sur le bureau, il y a une lampe verte et mon ordinateur.",
+    "Il n'y a pas de jardin, mais il y a un petit balcon avec des fleurs. Tu viens samedi ?",
+    "Bisous, Chloé"
+   ],
+   "glossary": [
+    {
+     "en": "clair",
+     "es": "luminoso"
+    },
+    {
+     "en": "près de",
+     "es": "cerca de"
+    },
+    {
+     "en": "neuf",
+     "es": "nuevo, sin usar"
+    },
+    {
+     "en": "calme",
+     "es": "tranquilo"
+    },
+    {
+     "en": "la grand-mère",
+     "es": "la abuela"
+    },
+    {
+     "en": "l'ordinateur (m.)",
+     "es": "la computadora"
+    },
+    {
+     "en": "la fleur",
+     "es": "la flor"
+    },
+    {
+     "en": "bisous",
+     "es": "besos (despedida)"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "L'appartement est grand.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Dice: <em>Il est petit</em>."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "L'appartement est à quel étage ?",
+     "options": [
+      "Au premier",
+      "Au troisième",
+      "Au quatrième"
+     ],
+     "answer": 1,
+     "explain": "Au troisième étage."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "De quelle couleur sont les chaises ?",
+     "options": [
+      "Grises",
+      "Rouges",
+      "Vertes"
+     ],
+     "answer": 1,
+     "explain": "quatre chaises rouges."
+    },
+    {
+     "id": "R4",
+     "type": "gap",
+     "prompt": "La cuisine est blanche et ___.",
+     "answers": [
+      "moderne"
+     ],
+     "explain": "<em>blanche et moderne</em>."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "L'armoire est neuve.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "L'armoire est ancienne."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Où est le bureau ?",
+     "options": [
+      "Dans le salon",
+      "À côté de la fenêtre",
+      "Sur le balcon"
+     ],
+     "answer": 1,
+     "explain": "à côté de la fenêtre."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Il y a un jardin.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Il n'y a pas de jardin."
+    }
+   ]
+  },
+  "listening": {
+   "title": "La nouvelle maison de Léa",
+   "intro": "Escucha la conversación. Puedes repetirla.",
+   "lines": [
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Salut Léa ! Alors, ta nouvelle maison, c'est comment ?"
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "C'est super ! Elle est grande et très claire."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Il y a combien de chambres ?"
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Il y a trois chambres. Ma chambre est au premier étage."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Elle est comment, ta chambre ?"
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Petite, mais jolie. Les murs sont jaunes."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Et il y a un jardin ?"
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Oui, un grand jardin avec une table verte."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Et la cuisine ?"
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "La cuisine est vieille, mais j'aime beaucoup cette cuisine."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Tu as des meubles neufs ?"
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "J'ai un nouveau canapé. Il est bleu."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "La maison de Léa est…",
+     "options": [
+      "petite et sombre",
+      "grande et claire",
+      "grande et sombre"
+     ],
+     "answer": 1,
+     "explain": "Elle est grande et très claire."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Il y a combien de chambres ?",
+     "options": [
+      "Deux",
+      "Trois",
+      "Quatre"
+     ],
+     "answer": 1,
+     "explain": "Trois chambres."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "De quelle couleur sont les murs de sa chambre ?",
+     "options": [
+      "Jaunes",
+      "Bleus",
+      "Verts"
+     ],
+     "answer": 0,
+     "explain": "Les murs sont jaunes."
+    },
+    {
+     "id": "L4",
+     "type": "gap",
+     "prompt": "Dans le jardin, il y a une table ___.",
+     "answers": [
+      "verte"
+     ],
+     "explain": "une table verte."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "La cuisine est moderne.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "La cuisine est vieille."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Qu'est-ce qui est bleu ?",
+     "options": [
+      "La table",
+      "Le canapé",
+      "La porte"
+     ],
+     "answer": 1,
+     "explain": "Le nouveau canapé est bleu."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Elle est grande et très claire.",
+     "answers": [
+      "Elle est grande et très claire."
+     ],
+     "explain": "Femenino: <em>grande, claire</em>."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Les murs sont jaunes.",
+     "answers": [
+      "Les murs sont jaunes."
+     ],
+     "explain": "Plural: <em>jaunes</em>, la -s no suena."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Il y a trois chambres.",
+     "answers": [
+      "Il y a trois chambres."
+     ],
+     "explain": "<em>Il y a</em> = hay."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "J'ai un nouveau canapé.",
+     "answers": [
+      "J'ai un nouveau canapé."
+     ],
+     "explain": "<em>canapé</em> lleva acento en la é."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Describe tu casa o departamento: cómo es y qué habitaciones tiene.",
+     "questions": [
+      "Tu habites dans une maison ou un appartement ?",
+      "C'est comment ?",
+      "Il y a combien de pièces ?"
+     ],
+     "model": "J'habite dans une petite maison. Elle est jolie et claire. Il y a quatre pièces : un salon, une cuisine et deux chambres.",
+     "checklist": [
+      "Usa J'habite dans",
+      "Usa Il y a",
+      "Concuerda los adjetivos"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Habla de tu recámara: muebles, colores y dónde están.",
+     "questions": [
+      "Qu'est-ce qu'il y a dans ta chambre ?",
+      "De quelle couleur sont les murs ?",
+      "Où est ton lit ?"
+     ],
+     "model": "Dans ma chambre, il y a un lit, une armoire et un bureau. Les murs sont blancs. Mon lit est à côté de la fenêtre.",
+     "checklist": [
+      "Tres muebles",
+      "Un color concordado",
+      "Una preposición de lugar"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Describe tu casa ideal.",
+     "questions": [
+      "Ta maison idéale, elle est comment ?",
+      "Il y a un jardin ?"
+     ],
+     "model": "Ma maison idéale est une belle maison moderne. Elle a de grandes fenêtres. Il y a un grand jardin et un bureau calme.",
+     "checklist": [
+      "Usa beau / belle / bel",
+      "Un adjetivo antes del sustantivo",
+      "Un adjetivo después"
+     ]
+    }
+   ],
+   "repeat": [
+    "C'est un bel appartement.",
+    "Cette armoire est ancienne.",
+    "Les murs sont blancs.",
+    "La porte est verte.",
+    "Ma chambre est au premier étage.",
+    "Il y a un petit jardin."
+   ]
+  }
+ }
+}

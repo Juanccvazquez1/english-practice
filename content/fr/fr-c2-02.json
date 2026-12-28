@@ -1,0 +1,1550 @@
+{
+ "id": "fr-c2-02",
+ "level": "C2",
+ "n": 2,
+ "title": "L'implicite",
+ "goals": [
+  "Distinguir entre lo dicho, lo presupuesto y lo sobrentendido.",
+  "Reconocer y producir ironía y antífrasis con la entonación adecuada.",
+  "Insinuar y atenuar con el condicional, el imperfecto de cortesía y el ne explétif.",
+  "Entender juegos de palabras basados en homófonos y dobles sentidos.",
+  "Reaccionar a indirectas con expresiones idiomáticas."
+ ],
+ "learn": [
+  {
+   "id": "g-presup",
+   "kind": "grammar",
+   "title": "Presuposición y sobrentendido",
+   "html": "<p>La <strong>presuposición</strong> es información dada por hecho en la frase misma: sobrevive a la negación y a la pregunta. El <strong>sous-entendu</strong> depende de la situación y siempre se puede negar (<em>je n'ai jamais dit ça !</em>).</p><table><thead><tr><th>Enunciado</th><th>Presupone</th><th>Activador</th></tr></thead><tbody><tr><td>Paul a arrêté de fumer.</td><td>Antes fumaba.</td><td>arrêter de</td></tr><tr><td>Elle est revenue.</td><td>Ya había estado.</td><td>re-</td></tr><tr><td>Même Léa a compris.</td><td>Léa no era la candidata esperada.</td><td>même</td></tr><tr><td>Il regrette d'avoir menti.</td><td>Mintió.</td><td>verbo factivo</td></tr><tr><td>Qui a cassé le vase ?</td><td>Alguien lo rompió.</td><td>pregunta parcial</td></tr><tr><td>Encore toi !</td><td>Ya viniste antes.</td><td>encore</td></tr></tbody></table><p><em>« Il fait froid ici »</em> puede sobrentender: <em>ferme la fenêtre</em>.</p>",
+   "watch": [
+    {
+     "wrong": "« Paul n'a pas arrêté de fumer » veut dire qu'il n'a jamais fumé.",
+     "right": "« Paul n'a pas arrêté de fumer » suppose qu'il fumait.",
+     "why": "La presuposición resiste la negación."
+    },
+    {
+     "wrong": "Il a arrêté fumer.",
+     "right": "Il a arrêté de fumer.",
+     "why": "Como en español <em>dejar de</em>: <em>arrêter de</em>."
+    },
+    {
+     "wrong": "Elle a retourné à revenir.",
+     "right": "Elle est revenue.",
+     "why": "<em>Volver a hacer</em> se expresa con <em>re-</em> o <em>de nouveau</em>, no con <em>retourner à</em>."
+    }
+   ]
+  },
+  {
+   "id": "g-ironie",
+   "kind": "grammar",
+   "title": "La ironía y sus señales",
+   "html": "<p>La ironía dice lo contrario (o algo distinto) de lo que se piensa y cuenta con que el otro lo capte. Señales habituales:</p><table><thead><tr><th>Señal</th><th>Ejemplo</th><th>Sentido real</th></tr></thead><tbody><tr><td>Adjetivo exagerado</td><td>Quelle brillante idée !</td><td>Es una mala idea.</td></tr><tr><td>C'est du joli / du propre</td><td>Eh bien, c'est du propre !</td><td>Qué desastre.</td></tr><tr><td>Bravo + complemento</td><td>Bravo pour la ponctualité !</td><td>Llegas tarde.</td></tr><tr><td>Ne manquait plus que</td><td>Il ne manquait plus que ça !</td><td>Lo que faltaba.</td></tr><tr><td>Comme si</td><td>Comme si j'avais le temps !</td><td>No tengo tiempo.</td></tr><tr><td>Condicional</td><td>Ce serait vraiment dommage…</td><td>No me importa.</td></tr><tr><td>Antiphrase cortés</td><td>Surtout, ne te presse pas !</td><td>Date prisa.</td></tr></tbody></table><p>El <strong>second degré</strong> es la lectura no literal: <em>Je plaisante, c'est du second degré.</em></p>",
+   "watch": [
+    {
+     "wrong": "C'est une ironie que tu dis ?",
+     "right": "Tu ironises ?",
+     "why": "Para preguntar <em>¿lo dices con ironía?</em> se usa <em>ironiser</em> o <em>tu es ironique ?</em>"
+    },
+    {
+     "wrong": "Il ne manquait plus que cela pas !",
+     "right": "Il ne manquait plus que ça !",
+     "why": "<em>Ne … plus que</em> no lleva <em>pas</em>."
+    },
+    {
+     "wrong": "Elle m'a pris le cheveu.",
+     "right": "Elle s'est moquée de moi.",
+     "why": "<em>Tomar el pelo</em> no se calca: <em>se moquer de, faire marcher, se payer la tête de</em>."
+    }
+   ]
+  },
+  {
+   "id": "g-attenuation",
+   "kind": "grammar",
+   "title": "Decir sin decir: condicional y atenuación",
+   "html": "<p>El francés suele insinuar o distanciarse con formas verbales.</p><table><thead><tr><th>Forma</th><th>Ejemplo</th><th>Efecto</th></tr></thead><tbody><tr><td>Condicional periodístico</td><td>Le ministre aurait démissionné.</td><td>rumor no confirmado</td></tr><tr><td>Imparfait de cortesía</td><td>Je voulais vous demander…</td><td>suaviza la petición</td></tr><tr><td>Negación + condicional</td><td>Tu ne pourrais pas baisser le son ?</td><td>petición indirecta</td></tr><tr><td>Futur de atenuación</td><td>Je vous avouerai que…</td><td>confidencia prudente</td></tr><tr><td>Ne explétif</td><td>Je crains qu'il ne vienne.</td><td>no niega: temo que venga</td></tr><tr><td>Disons</td><td>Disons qu'il est original.</td><td>eufemismo crítico</td></tr></tbody></table><p>El <strong>ne explétif</strong> aparece tras <em>craindre que, avant que, à moins que, plus … que</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Selon la presse, il a démissionné peut-être.",
+     "right": "Selon la presse, il aurait démissionné.",
+     "why": "La información no confirmada va en condicional, como el español <em>habría dimitido</em>."
+    },
+    {
+     "wrong": "Je crains qu'il ne vienne = temo que no venga",
+     "right": "Je crains qu'il ne vienne pas = temo que no venga",
+     "why": "El <em>ne</em> explétif solo no niega; la negación lleva <em>pas</em>."
+    },
+    {
+     "wrong": "Je voulais vous demander (= quise, pero ya no)",
+     "right": "Je voulais vous demander (= quería pedirle)",
+     "why": "El imperfecto de cortesía no implica que ya no quieras."
+    }
+   ]
+  },
+  {
+   "id": "g-jeux",
+   "kind": "grammar",
+   "title": "Jeux de mots",
+   "html": "<p>El francés tiene muchísimos homófonos, terreno ideal para juegos de palabras.</p><table><thead><tr><th>Tipo</th><th>Ejemplo</th><th>Explicación</th></tr></thead><tbody><tr><td>calembour</td><td>Un ver vert va vers un verre.</td><td>ver, vert, vers, verre = [vɛʁ]</td></tr><tr><td>homophonie</td><td>la mère / la mer / le maire</td><td>[mɛʁ]</td></tr><tr><td>double sens</td><td>Les opticiens voient loin.</td><td>ver / tener visión</td></tr><tr><td>contrepèterie</td><td>intercambio de sonidos</td><td>trébucher → bétrucher</td></tr><tr><td>mot-valise</td><td>un courriel</td><td>courrier + électronique</td></tr><tr><td>défigement</td><td>Loin des yeux, loin du Wi-Fi.</td><td>proverbio alterado</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Le mère est partie en vacances.",
+     "right": "La mère est partie en vacances.",
+     "why": "<em>la mère</em> (madre), <em>la mer</em> (mar), <em>le maire</em> (alcalde): mismo sonido, distinto género."
+    },
+    {
+     "wrong": "un jeu de paroles",
+     "right": "un jeu de mots",
+     "why": "<em>Juego de palabras</em> = <em>jeu de mots</em>."
+    },
+    {
+     "wrong": "C'est une blague de mauvais goût car elle est drôle.",
+     "right": "C'est une blague de mauvais goût car elle est déplacée.",
+     "why": "<em>Mauvais goût</em> señala algo fuera de lugar, no que sea gracioso."
+    }
+   ]
+  },
+  {
+   "id": "v-implicite",
+   "kind": "vocab",
+   "title": "Lo dicho y lo no dicho",
+   "words": [
+    {
+     "id": "w-sous-entendu",
+     "en": "le sous-entendu",
+     "es": "el sobrentendido, la insinuación",
+     "example": "Sa phrase était pleine de sous-entendus."
+    },
+    {
+     "id": "w-presupposer",
+     "en": "présupposer",
+     "es": "presuponer",
+     "example": "La question présuppose une faute."
+    },
+    {
+     "id": "w-allusion",
+     "en": "l'allusion (f.)",
+     "es": "la alusión",
+     "example": "Il a fait allusion à notre dispute."
+    },
+    {
+     "id": "w-insinuer",
+     "en": "insinuer",
+     "es": "insinuar",
+     "example": "Qu'est-ce que tu insinues ?"
+    },
+    {
+     "id": "w-non-dit",
+     "en": "le non-dit",
+     "es": "lo no dicho",
+     "example": "La famille vit dans les non-dits."
+    },
+    {
+     "id": "w-equivoque",
+     "en": "l'équivoque (f.)",
+     "es": "la ambigüedad",
+     "example": "Sa réponse laisse place à l'équivoque."
+    },
+    {
+     "id": "w-antiphrase",
+     "en": "l'antiphrase (f.)",
+     "es": "la antífrasis",
+     "example": "« Charmant ! » est ici une antiphrase."
+    },
+    {
+     "id": "w-lire-entre",
+     "en": "lire entre les lignes",
+     "es": "leer entre líneas",
+     "example": "Il faut lire entre les lignes."
+    },
+    {
+     "id": "w-tacite",
+     "en": "tacite",
+     "es": "tácito",
+     "example": "Ils avaient un accord tacite."
+    },
+    {
+     "id": "w-detourne",
+     "en": "de façon détournée",
+     "es": "de forma indirecta",
+     "example": "Il m'a prévenu de façon détournée."
+    },
+    {
+     "id": "w-perche",
+     "en": "tendre une perche",
+     "es": "dar pie, echar un cable",
+     "example": "Je lui ai tendu une perche."
+    },
+    {
+     "id": "w-mouche",
+     "en": "faire mouche",
+     "es": "dar en el blanco",
+     "example": "Sa remarque a fait mouche."
+    },
+    {
+     "id": "w-pique",
+     "en": "lancer une pique",
+     "es": "lanzar una pulla",
+     "example": "Elle m'a lancé une pique."
+    },
+    {
+     "id": "w-degre",
+     "en": "prendre au premier degré",
+     "es": "tomar al pie de la letra",
+     "example": "Il prend tout au premier degré."
+    }
+   ]
+  },
+  {
+   "id": "v-humour",
+   "kind": "vocab",
+   "title": "El humor",
+   "words": [
+    {
+     "id": "w-boutade",
+     "en": "la boutade",
+     "es": "la ocurrencia, broma",
+     "example": "Ce n'était qu'une boutade."
+    },
+    {
+     "id": "w-raillerie",
+     "en": "la raillerie",
+     "es": "la burla",
+     "example": "Il supporte mal les railleries."
+    },
+    {
+     "id": "w-moquer",
+     "en": "se moquer de",
+     "es": "burlarse de",
+     "example": "Tu te moques de moi ?"
+    },
+    {
+     "id": "w-marcher",
+     "en": "faire marcher quelqu'un",
+     "es": "tomar el pelo a alguien",
+     "example": "Je te fais marcher !"
+    },
+    {
+     "id": "w-pince",
+     "en": "l'humour pince-sans-rire",
+     "es": "el humor de cara seria",
+     "example": "Son humour pince-sans-rire surprend."
+    },
+    {
+     "id": "w-autoderision",
+     "en": "l'autodérision (f.)",
+     "es": "reírse de uno mismo",
+     "example": "L'autodérision désarme les critiques."
+    },
+    {
+     "id": "w-chute2",
+     "en": "la chute d'une blague",
+     "es": "el remate de un chiste",
+     "example": "J'ai oublié la chute de la blague."
+    },
+    {
+     "id": "w-canular",
+     "en": "le canular",
+     "es": "la broma, el bulo",
+     "example": "Tout cela était un canular."
+    },
+    {
+     "id": "w-persiflage",
+     "en": "le persiflage",
+     "es": "la chanza mordaz",
+     "example": "Son persiflage agace les collègues."
+    },
+    {
+     "id": "w-jaune",
+     "en": "rire jaune",
+     "es": "reír a la fuerza",
+     "example": "En entendant la nouvelle, il a ri jaune."
+    },
+    {
+     "id": "w-noir",
+     "en": "l'humour noir",
+     "es": "el humor negro",
+     "example": "J'aime l'humour noir, à petite dose."
+    },
+    {
+     "id": "w-potache",
+     "en": "une blague potache",
+     "es": "una broma de estudiante",
+     "example": "C'est une blague potache, rien de grave."
+    }
+   ]
+  },
+  {
+   "id": "e-reagir",
+   "kind": "expressions",
+   "title": "Expresiones: insinuar, aclarar, reaccionar",
+   "words": [
+    {
+     "id": "w-voir-venir",
+     "en": "Je te vois venir.",
+     "es": "Ya veo por dónde vas.",
+     "example": "Je te vois venir avec tes compliments."
+    },
+    {
+     "id": "w-dire-rien",
+     "en": "Je dis ça, je dis rien.",
+     "es": "Yo solo digo.",
+     "example": "Il est déjà midi, je dis ça, je dis rien."
+    },
+    {
+     "id": "w-suivez",
+     "en": "Suivez mon regard.",
+     "es": "Ya saben de quién hablo.",
+     "example": "Certains arrivent toujours en retard, suivez mon regard."
+    },
+    {
+     "id": "w-entendre-par",
+     "en": "Qu'entendez-vous par là ?",
+     "es": "¿Qué quiere decir con eso?",
+     "example": "« Intéressant » ? Qu'entendez-vous par là ?"
+    },
+    {
+     "id": "w-prends-pas",
+     "en": "Ne le prends pas mal, mais…",
+     "es": "No lo tomes a mal, pero…",
+     "example": "Ne le prends pas mal, mais tu exagères."
+    },
+    {
+     "id": "w-a-bon",
+     "en": "À bon entendeur, salut !",
+     "es": "Al buen entendedor, pocas palabras.",
+     "example": "La porte reste fermée après minuit. À bon entendeur !"
+    },
+    {
+     "id": "w-comme-par",
+     "en": "comme par hasard",
+     "es": "qué casualidad",
+     "example": "Comme par hasard, il avait oublié son portefeuille."
+    },
+    {
+     "id": "w-tu-parles",
+     "en": "Tu parles !",
+     "es": "¡Qué va!",
+     "example": "« Il est ravi. » « Tu parles ! »"
+    },
+    {
+     "id": "w-cest-ca",
+     "en": "C'est ça, oui !",
+     "es": "¡Sí, claro!",
+     "example": "« Je rangerai demain. » « C'est ça, oui ! »"
+    },
+    {
+     "id": "w-loin-moi",
+     "en": "Loin de moi l'idée de…",
+     "es": "Lejos de mí…",
+     "example": "Loin de moi l'idée de vous critiquer."
+    },
+    {
+     "id": "w-sous-silence",
+     "en": "passer sous silence",
+     "es": "pasar por alto, callar",
+     "example": "Le rapport passe les coûts sous silence."
+    },
+    {
+     "id": "w-mine-de-rien",
+     "en": "mine de rien",
+     "es": "como quien no quiere la cosa",
+     "example": "Mine de rien, il a tout entendu."
+    }
+   ]
+  },
+  {
+   "id": "s-intonation",
+   "kind": "strategy",
+   "title": "Entonación irónica y homófonos",
+   "html": "<p>La ironía se oye antes de entenderse: tono plano o exageradamente entusiasta, sílabas alargadas y una pausa antes de la palabra clave.</p><table><thead><tr><th>Recurso</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Alargamiento</td><td>C'est maaagnifique.</td></tr><tr><td>Acento enfático en la 1.ª sílaba</td><td>Ah, FOR-midable !</td></tr><tr><td>Homófonos [vɛʁ]</td><td>ver, vers, vert, verre</td></tr><tr><td>Homófonos [sɑ̃]</td><td>sang, sans, cent, s'en</td></tr><tr><td>Homófonos [so]</td><td>seau, sot, saut, sceau</td></tr></tbody></table><p>Para distinguirlos solo sirve el contexto y la sintaxis.</p>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Presuposiciones",
+   "instructions": "Elige qué presupone la frase.",
+   "topic": "g-presup",
+   "items": [
+    {
+     "id": "A1",
+     "type": "choice",
+     "prompt": "« Léa a recommencé à courir. »",
+     "options": [
+      "Elle courait déjà auparavant.",
+      "Elle n'a jamais couru.",
+      "Elle courra demain."
+     ],
+     "answer": 0,
+     "explain": "Recommencer presupone una vez anterior."
+    },
+    {
+     "id": "A2",
+     "type": "choice",
+     "prompt": "« Pourquoi avez-vous menti ? »",
+     "options": [
+      "La personne a menti.",
+      "La personne hésite à mentir.",
+      "Personne n'a menti."
+     ],
+     "answer": 0,
+     "explain": "La pregunta da la mentira por hecha."
+    },
+    {
+     "id": "A3",
+     "type": "choice",
+     "prompt": "« Même Karim est venu. »",
+     "options": [
+      "On ne s'attendait pas à le voir.",
+      "Il vient toujours.",
+      "Il n'est pas venu."
+     ],
+     "answer": 0,
+     "explain": "Même señala lo inesperado."
+    },
+    {
+     "id": "A4",
+     "type": "choice",
+     "prompt": "« Thomas ignore que sa sœur est partie. »",
+     "options": [
+      "La sœur est partie.",
+      "La sœur est restée.",
+      "On ne sait pas si elle est partie."
+     ],
+     "answer": 0,
+     "explain": "Ignorer que es factivo."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Il regrette ___ avoir vendu la maison.",
+     "answers": [
+      "d'"
+     ],
+     "explain": "Regretter de + infinitivo (d' ante vocal)."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Une information qui survit à la négation est une ___.",
+     "answers": [
+      "présupposition"
+     ],
+     "explain": "Criterio de la presuposición."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Elle a arrêté ___ se plaindre.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Arrêter de + infinitivo."
+    },
+    {
+     "id": "A8",
+     "type": "fix",
+     "prompt": "Il a cessé à boire du café.",
+     "answers": [
+      "Il a cessé de boire du café."
+     ],
+     "explain": "Cesser de + infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Captar la ironía",
+   "instructions": "Elige o completa.",
+   "topic": "g-ironie",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "Il pleut à verse. « Quel temps superbe ! » Cette phrase est…",
+     "options": [
+      "ironique",
+      "littérale",
+      "un compliment sincère"
+     ],
+     "answer": 0,
+     "explain": "Contradice la situación."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "« Surtout, ne te presse pas ! » (le train part dans une minute) veut dire :",
+     "options": [
+      "Dépêche-toi !",
+      "Prends ton temps.",
+      "Reste ici."
+     ],
+     "answer": 0,
+     "explain": "Antiphrase."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Il ne manquait plus ___ ça !",
+     "answers": [
+      "que"
+     ],
+     "explain": "Ne … plus que."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Comme ___ j'avais le temps ! (¡como si yo tuviera tiempo!)",
+     "answers": [
+      "si"
+     ],
+     "explain": "Comme si + imparfait."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "« Eh bien, c'est du propre ! » exprime…",
+     "options": [
+      "un reproche",
+      "de l'admiration",
+      "un soulagement"
+     ],
+     "answer": 0,
+     "explain": "Reproche irónico."
+    },
+    {
+     "id": "B6",
+     "type": "gap",
+     "prompt": "« Bravo pour la ___ ! » dit-il à celui qui arrive une heure en retard. (puntualidad)",
+     "answers": [
+      "ponctualité"
+     ],
+     "explain": "Ironía sobre el retraso."
+    },
+    {
+     "id": "B7",
+     "type": "choice",
+     "prompt": "Le « second degré » désigne…",
+     "options": [
+      "une lecture non littérale",
+      "un niveau d'études",
+      "une température"
+     ],
+     "answer": 0,
+     "explain": "Lectura no literal."
+    },
+    {
+     "id": "B8",
+     "type": "fix",
+     "prompt": "Il ne manquait pas plus que ça !",
+     "answers": [
+      "Il ne manquait plus que ça !"
+     ],
+     "explain": "Sin <em>pas</em>."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Atenuar e insinuar",
+   "instructions": "Completa.",
+   "topic": "g-attenuation",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "D'après certaines sources, le directeur ___ démissionné. (avoir, conditionnel présent)",
+     "answers": [
+      "aurait"
+     ],
+     "explain": "Condicional de rumor."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Je ___ vous demander un petit service. (vouloir, imparfait)",
+     "answers": [
+      "voulais"
+     ],
+     "explain": "Imperfecto de cortesía."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Je crains qu'il ___ pleuve pendant la fête. (ne explétif)",
+     "answers": [
+      "ne"
+     ],
+     "explain": "No niega la frase."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "« Je crains qu'il ne soit fâché » signifie :",
+     "options": [
+      "J'ai peur qu'il soit fâché.",
+      "J'ai peur qu'il ne soit pas fâché.",
+      "Il n'est pas fâché."
+     ],
+     "answer": 0,
+     "explain": "Ne explétif."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Tu ne ___ pas parler moins fort ? (pouvoir, conditionnel)",
+     "answers": [
+      "pourrais"
+     ],
+     "explain": "Petición indirecta."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "À moins qu'il ne ___ trop tard, appelle-le. (être, subjonctif)",
+     "answers": [
+      "soit"
+     ],
+     "explain": "À moins que + subjuntivo."
+    },
+    {
+     "id": "C7",
+     "type": "choice",
+     "prompt": "« Disons que son gâteau est original » suggère que le gâteau…",
+     "options": [
+      "n'est probablement pas très bon",
+      "est délicieux",
+      "n'existe pas"
+     ],
+     "answer": 0,
+     "explain": "Eufemismo crítico."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Homófonos y juegos de palabras",
+   "instructions": "Escribe el homófono correcto.",
+   "topic": "g-jeux",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Le ___ a inauguré la nouvelle école. (alcalde)",
+     "answers": [
+      "maire"
+     ],
+     "explain": "Le maire [mɛʁ]."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Nous nageons dans la ___. (mar)",
+     "answers": [
+      "mer"
+     ],
+     "explain": "La mer."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Il boit un ___ d'eau.",
+     "answers": [
+      "verre"
+     ],
+     "explain": "Verre: vaso."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Elle marche ___ la sortie. (hacia)",
+     "answers": [
+      "vers"
+     ],
+     "explain": "Vers: hacia."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Il est parti ___ dire au revoir.",
+     "answers": [
+      "sans"
+     ],
+     "explain": "Sans: sin."
+    },
+    {
+     "id": "D6",
+     "type": "choice",
+     "prompt": "« Un mot-valise » est…",
+     "options": [
+      "un mot formé de deux mots fusionnés",
+      "un mot étranger",
+      "un mot oublié"
+     ],
+     "answer": 0,
+     "explain": "Como courriel."
+    },
+    {
+     "id": "D7",
+     "type": "fix",
+     "prompt": "Le sot de l'ange est un plongeon célèbre.",
+     "answers": [
+      "Le saut de l'ange est un plongeon célèbre."
+     ],
+     "explain": "Saut (salto), no sot (tonto)."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Lo implícito",
+   "instructions": "Elige o completa el vocabulario.",
+   "topic": "v-implicite",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "« Faire mouche » signifie :",
+     "options": [
+      "toucher juste",
+      "manquer son but",
+      "chasser un insecte"
+     ],
+     "answer": 0,
+     "explain": "Dar en el blanco."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Il faut savoir lire entre les ___.",
+     "answers": [
+      "lignes"
+     ],
+     "explain": "Leer entre líneas."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "Qu'est-ce que tu ___ ? Que j'ai triché ? (insinuar)",
+     "answers": [
+      "insinues"
+     ],
+     "explain": "Insinuer, 2.ª persona."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Un accord « tacite » est un accord…",
+     "options": [
+      "non exprimé",
+      "signé",
+      "refusé"
+     ],
+     "answer": 0,
+     "explain": "Tácito."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Il prend tout au premier ___.",
+     "answers": [
+      "degré"
+     ],
+     "explain": "Al pie de la letra."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Je lui ai tendu une ___ pour qu'il s'explique.",
+     "answers": [
+      "perche"
+     ],
+     "explain": "Tendre une perche."
+    },
+    {
+     "id": "E7",
+     "type": "choice",
+     "prompt": "« Lancer une pique » =",
+     "options": [
+      "faire une remarque blessante",
+      "féliciter",
+      "poser une question neutre"
+     ],
+     "answer": 0,
+     "explain": "Pulla."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Reaccionar",
+   "instructions": "Completa las expresiones.",
+   "topic": "e-reagir",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Je te vois ___.",
+     "answers": [
+      "venir"
+     ],
+     "explain": "Ya veo tus intenciones."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "___ par hasard, il avait oublié son portefeuille.",
+     "answers": [
+      "Comme"
+     ],
+     "explain": "Comme par hasard."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Qu'___-vous par là ?",
+     "answers": [
+      "entendez"
+     ],
+     "explain": "Entendre par = querer decir."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Loin de ___ l'idée de vous critiquer.",
+     "answers": [
+      "moi"
+     ],
+     "explain": "Loin de moi l'idée de."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "« Il a ri jaune. » Il a ri…",
+     "options": [
+      "de façon forcée",
+      "de bon cœur",
+      "très fort"
+     ],
+     "answer": 0,
+     "explain": "Rire jaune."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "Ce rapport passe les coûts sous ___.",
+     "answers": [
+      "silence"
+     ],
+     "explain": "Passer sous silence."
+    },
+    {
+     "id": "F7",
+     "type": "choice",
+     "prompt": "« Tu parles ! » exprime ici : « Il est ravi. » « Tu parles ! »",
+     "options": [
+      "le scepticisme",
+      "l'accord",
+      "une demande"
+     ],
+     "answer": 0,
+     "explain": "Equivale a ¡qué va!"
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la frase.",
+   "topic": "g-ironie",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "ne",
+      "ce",
+      "plus",
+      "ça",
+      "manquait",
+      "il",
+      "matin",
+      "que"
+     ],
+     "answers": [
+      "Il ne manquait plus que ça ce matin."
+     ],
+     "explain": "Ne … plus que."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "prends",
+      "pas",
+      "ne",
+      "tu",
+      "mais",
+      "le",
+      "exagères",
+      "mal"
+     ],
+     "answers": [
+      "Ne le prends pas mal mais tu exagères."
+     ],
+     "explain": "Fórmula para suavizar."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "l'idée",
+      "contredire",
+      "de",
+      "vous",
+      "loin",
+      "de",
+      "moi"
+     ],
+     "answers": [
+      "Loin de moi l'idée de vous contredire."
+     ],
+     "explain": "Fórmula fija."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "ne",
+      "tu",
+      "pas",
+      "pourrais",
+      "un",
+      "baisser",
+      "le",
+      "son",
+      "peu"
+     ],
+     "answers": [
+      "Tu ne pourrais pas baisser un peu le son ?",
+      "Tu ne pourrais pas baisser le son un peu ?"
+     ],
+     "explain": "Petición indirecta."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "à",
+      "le",
+      "menti",
+      "ministre",
+      "presse",
+      "la",
+      "aurait"
+     ],
+     "answers": [
+      "Le ministre aurait menti à la presse."
+     ],
+     "explain": "Condicional de rumor."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "hasard",
+      "par",
+      "comme",
+      "en",
+      "arrivent",
+      "toujours",
+      "certains",
+      "retard"
+     ],
+     "answers": [
+      "Certains arrivent toujours en retard comme par hasard.",
+      "Comme par hasard certains arrivent toujours en retard."
+     ],
+     "explain": "Insinuación."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Traduce al francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "¿Qué quiere decir con eso? (usted)",
+     "answers": [
+      "Qu'entendez-vous par là ?",
+      "Que voulez-vous dire par là ?",
+      "Qu'est-ce que vous entendez par là ?",
+      "Qu'est-ce que vous voulez dire par là ?"
+     ],
+     "explain": "Entendre / vouloir dire par là."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Te estoy tomando el pelo.",
+     "answers": [
+      "Je te fais marcher."
+     ],
+     "explain": "Faire marcher."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Según la prensa, habría dimitido (él).",
+     "answers": [
+      "Selon la presse, il aurait démissionné.",
+      "D'après la presse, il aurait démissionné."
+     ],
+     "explain": "Conditionnel passé de rumor."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Dejó de fumar (él).",
+     "answers": [
+      "Il a arrêté de fumer.",
+      "Il a cessé de fumer."
+     ],
+     "explain": "Arrêter / cesser de."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "¡Lo que faltaba!",
+     "answers": [
+      "Il ne manquait plus que ça !",
+      "Il ne manquait plus que cela !"
+     ],
+     "explain": "Expresión irónica."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "No lo tomes al pie de la letra.",
+     "answers": [
+      "Ne le prends pas au premier degré.",
+      "Ne le prends pas au pied de la lettre.",
+      "Ne prends pas ça au pied de la lettre.",
+      "Ne prends pas ça au premier degré."
+     ],
+     "explain": "Au premier degré / au pied de la lettre."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Mezcla",
+   "instructions": "Repasa esta unidad y la anterior.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "« Elle n'est pas bête » (= très intelligente) est…",
+     "options": [
+      "une litote",
+      "une hyperbole",
+      "une anaphore"
+     ],
+     "answer": 0,
+     "explain": "Repaso: litote."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Peut-être ne plaisantait-___ pas. (él)",
+     "answers": [
+      "il"
+     ],
+     "explain": "Repaso: inversión."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "« Il fallait que la blague ___ (être, imparfait du subjonctif) très fine. »",
+     "answers": [
+      "fût"
+     ],
+     "explain": "Repaso: qu'il fût."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "« Qui a encore oublié les clés ? » présuppose que…",
+     "options": [
+      "quelqu'un les a déjà oubliées auparavant",
+      "personne n'oublie rien",
+      "les clés sont là"
+     ],
+     "answer": 0,
+     "explain": "Encore + pregunta."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Force est de ___ que la blague a fait mouche.",
+     "answers": [
+      "constater"
+     ],
+     "explain": "Repaso."
+    },
+    {
+     "id": "M6",
+     "type": "fix",
+     "prompt": "Sans doute il a-t-il voulu plaisanter.",
+     "answers": [
+      "Sans doute a-t-il voulu plaisanter."
+     ],
+     "explain": "Inversión sin repetir el sujeto."
+    },
+    {
+     "id": "M7",
+     "type": "translate",
+     "prompt": "Era solo una broma. (con « boutade »)",
+     "answers": [
+      "Ce n'était qu'une boutade.",
+      "C'était juste une boutade."
+     ],
+     "explain": "Ne … que."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "Même Inès ___ ri. (avoir, passé composé, 3.ª persona)",
+     "answers": [
+      "a"
+     ],
+     "explain": "Passé composé de rire: a ri."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Cuenta una escena de oficina o de familia en la que casi todo se dice por sobrentendidos, y después descífrala. 300–400 palabras.",
+   "targets": [
+    "presuposición",
+    "ironía",
+    "condicional"
+   ],
+   "checklist": [
+    "Al menos tres réplicas con sentido implícito",
+    "Explicas qué se sobrentiende",
+    "Usas un caso de ironía y un 'ne explétif'",
+    "Usas una expresión como 'comme par hasard'",
+    "300–400 palabras"
+   ],
+   "model": "Le dîner du dimanche chez les Martin est un modèle de diplomatie souterraine. Personne ne s'y dispute jamais ; on s'y contente de parler de la pluie, du gratin et des voisins, et chacun comprend parfaitement qu'il s'agit d'autre chose.\n\nThomas arrive avec quarante minutes de retard. Sa mère lève à peine les yeux : « Surtout, ne t'excuse pas, le rôti adore attendre. » L'antiphrase est transparente. Elle ne s'inquiète nullement du confort de la viande ; elle signale qu'un coup de téléphone aurait été apprécié. Thomas, qui connaît la musique, répond qu'il y avait, comme par hasard, des travaux sur la route. La sœur ne dit rien, mais sourit, ce qui revient à affirmer qu'il a dormi.\n\nVient le moment du dessert. Le père remarque que le fils des voisins a enfin trouvé un appartement. L'adverbe « enfin » n'est pas innocent, et la comparaison non plus. Il présuppose qu'il était temps, et il invite discrètement Thomas, toujours installé dans son ancienne chambre, à tirer les conclusions qui s'imposent. « Il a de la chance, répond celui-ci, ses parents l'ont beaucoup aidé. » La pique fait mouche.\n\nC'est alors que la mère intervient : « Je crains que ton père ne se soit mal exprimé. Tu es ici chez toi. » Puis, après un silence : « D'ailleurs, ta chambre ferait un très joli bureau. » Le conditionnel a beau adoucir la phrase, le message est limpide. Loin d'elle l'idée de le mettre à la porte ; elle lui tend seulement une perche, et le catalogue de peintures posé sur le buffet ne semble pas se trouver là par accident.\n\nThomas promet de regarder les annonces dès lundi. « C'est ça, oui », murmure sa sœur en reprenant du gâteau. Tout le monde rit, un peu jaune pour certains, et l'on passe au café. Aucune décision n'a été prise, aucun reproche n'a été formulé, et pourtant chacun sait désormais qu'avant l'été la chambre du fond changera de couleur."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe una columna irónica que elogie algo molesto de la vida moderna. 300–400 palabras.",
+   "targets": [
+    "antiphrase",
+    "second degré",
+    "litote"
+   ],
+   "checklist": [
+    "El elogio es claramente irónico",
+    "Usas antífrasis y al menos una litote",
+    "Incluyes un juego de palabras o proverbio alterado",
+    "Cierras con una chute",
+    "300–400 palabras"
+   ],
+   "model": "Éloge de la réunion qui n'en finit pas.\n\nOn a beaucoup médit de la réunion de deux heures. C'est une injustice que je me propose de réparer, car il n'est pas, dans la vie moderne, de refuge plus sûr. Dehors, le téléphone sonne, les dossiers s'entassent, les clients réclament des réponses. Autour de la table, en revanche, rien de tout cela ne peut vous atteindre. Vous êtes occupé. Mieux : vous êtes visiblement occupé, ce qui est infiniment supérieur.\n\nObservez l'ordre du jour, cette œuvre de fiction si délicate. Il annonce cinq points et promet la sortie à onze heures. Comme c'est charmant ! Dès le premier point, un collègue se souvient d'une anecdote qui n'a qu'un rapport lointain avec le sujet, et nous l'écoutons avec la reconnaissance qu'on doit aux bienfaiteurs. Grâce à lui, le deuxième point sera abordé vers midi.\n\nIl y a aussi les diapositives. Certaines comportent tant de lignes qu'on ne saurait les accuser de manquer d'informations. Leur auteur les lit à voix haute, lentement, au cas où nous aurions oublié notre alphabet. Cette sollicitude n'est pas sans toucher.\n\nLa conclusion, enfin, est un moment de grâce. Après avoir constaté que le temps manque, on décide, avec une belle unanimité, de fixer une nouvelle réunion. Rien n'est perdu : ce qui n'a pas été dit aujourd'hui pourra ne pas être dit la semaine prochaine. Certains esprits chagrins prétendent qu'un courriel de trois lignes aurait suffi. Ils n'ont aucun sens de la convivialité. Un courriel ne sert pas de biscuits et ne permet pas de dormir les yeux ouverts, talent que j'ai mis des années à acquérir.\n\nAussi proposerai-je à ma direction d'ajouter, chaque vendredi, une réunion consacrée au bilan des réunions. Qui dort dîne, dit le proverbe ; qui se réunit ne travaille pas, et c'est bien là tout son charme."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Il fait un peu froid, non ?",
+   "intro": "Lee este artículo sobre lo que decimos sin decirlo.",
+   "paragraphs": [
+    "Une étudiante étrangère, installée depuis peu chez une logeuse de Lyon, entend celle-ci déclarer un soir d'hiver : « Il fait un peu froid, non ? » La jeune femme, qui connaît sa grammaire, répond que oui, en effet, et retourne à son livre. La logeuse soupire, se lève et ferme elle-même la fenêtre. L'étudiante n'a commis aucune faute de langue. Elle a seulement pris pour un bulletin météo ce qui était une demande.",
+    "Les linguistes distinguent depuis longtemps ce que la phrase dit de ce que celui qui la prononce veut faire entendre. Le premier se trouve dans les dictionnaires ; le second se reconstruit à partir de la situation, des habitudes, du ton, de ce que chacun sait de l'autre. Entre les deux s'ouvre l'espace du sous-entendu, confortable pour celui qui parle, puisqu'il peut toujours s'en retirer. « Je n'ai jamais demandé qu'on ferme la fenêtre », dira la logeuse si on l'accuse de donner des ordres, et elle aura, au sens strict, raison.",
+    "La présupposition est d'une autre nature. Lorsqu'un journaliste demande à un élu quand il compte enfin tenir ses promesses, il ne sous-entend pas que rien n'a été fait : il l'inscrit dans la question elle-même. L'élu qui répond « bientôt » a déjà tout avoué. Pour s'en sortir, il lui faut refuser les termes de la question, ce qui prend du temps et paraît toujours un peu chicanier. Les bons débatteurs le savent ; les mauvais s'en aperçoivent le lendemain, en lisant les titres.",
+    "Quant à l'ironie, elle exige une complicité plus délicate encore. Dire « magnifique » devant une assiette brisée suppose que l'autre voie l'assiette, sache que nous n'aimons pas la casse et refuse de nous croire fous. Qu'une seule de ces conditions manque, et la plaisanterie tombe à plat. C'est pourquoi les messages écrits sont si périlleux : privés de voix et de visage, ils transforment volontiers une taquinerie en insulte. On a inventé pour y remédier de petits dessins qui font la grimace, aveu touchant de notre impuissance.",
+    "Faudrait-il alors parler sans détour et bannir tout implicite ? On imagine sans peine le résultat. « Fermez la fenêtre, car j'ai froid et je considère que c'est à vous de vous lever » est une phrase d'une clarté irréprochable, après laquelle la cohabitation devient difficile. L'implicite n'est pas un défaut de la communication ; il en est le lubrifiant. Il permet de demander sans ordonner, de critiquer sans rompre, de refuser sans vexer. Il permet aussi, reconnaissons-le, de mentir sans prononcer un seul mot faux.",
+    "Notre étudiante, depuis, a fait de grands progrès. Un soir, la logeuse remarqua que la vaisselle semblait se plaire énormément dans l'évier. La jeune femme se leva aussitôt. Puis, en saisissant l'éponge, elle observa d'un air innocent qu'il faisait un peu chaud dans la cuisine. La vieille dame la regarda longuement, sourit et alla ouvrir la fenêtre. Ce soir-là, elles surent qu'elles se comprenaient.",
+    "Cette petite histoire n'est pas sans leçon pour quiconque apprend une langue. On peut réciter ses conjugaisons sans faute et manquer l'essentiel, parce que l'essentiel se loge dans les intervalles. Les manuels enseignent comment demander l'heure ; ils disent rarement qu'en regardant sa montre avec insistance on prie parfois un invité de partir. Aucune liste ne remplacera l'oreille. Il faut écouter les silences, les « disons », les « enfin, bon », les compliments un peu trop appuyés, et oser demander, quand le doute subsiste : « Qu'entendez-vous par là ? » La question n'a rien de ridicule. Entre gens de bonne foi, elle évite bien des malentendus ; entre les autres, elle oblige au moins celui qui insinuait à choisir entre assumer ses propos et les retirer."
+   ],
+   "glossary": [
+    {
+     "en": "la logeuse",
+     "es": "la casera"
+    },
+    {
+     "en": "le bulletin météo",
+     "es": "el parte del tiempo"
+    },
+    {
+     "en": "s'inscrire dans",
+     "es": "incluirse en"
+    },
+    {
+     "en": "chicanier",
+     "es": "quisquilloso"
+    },
+    {
+     "en": "tomber à plat",
+     "es": "no hacer gracia"
+    },
+    {
+     "en": "la taquinerie",
+     "es": "la broma cariñosa"
+    },
+    {
+     "en": "sans détour",
+     "es": "sin rodeos"
+    },
+    {
+     "en": "vexer",
+     "es": "ofender"
+    },
+    {
+     "en": "l'évier (m.)",
+     "es": "el fregadero"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "La première réponse de l'étudiante montre qu'elle…",
+     "options": [
+      "a compris la phrase au premier degré",
+      "refuse d'obéir",
+      "n'a pas entendu"
+     ],
+     "answer": 0,
+     "explain": "La tomó como un dato del tiempo."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Selon le texte, le sous-entendu est confortable parce que…",
+     "options": [
+      "on peut toujours le nier",
+      "il est écrit dans les dictionnaires",
+      "il est plus court"
+     ],
+     "answer": 0,
+     "explain": "Segundo párrafo."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Un élu qui répond « bientôt » à « Quand tiendrez-vous enfin vos promesses ? » conteste la présupposition.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Al contrario: la acepta."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "L'ironie écrite est risquée parce qu'elle manque de voix et de visage.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Cuarto párrafo."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Pour l'auteur, l'implicite est surtout…",
+     "options": [
+      "un lubrifiant de la communication",
+      "un défaut à corriger",
+      "une forme d'impolitesse"
+     ],
+     "answer": 0,
+     "explain": "Quinto párrafo."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Sans l'implicite, on perdrait le moyen de refuser sans ___.",
+     "answers": [
+      "vexer"
+     ],
+     "explain": "Refuser sans vexer."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "« La vaisselle semblait se plaire énormément dans l'évier » signifie :",
+     "options": [
+      "Il faudrait faire la vaisselle.",
+      "La vaisselle est très propre.",
+      "L'évier est neuf."
+     ],
+     "answer": 0,
+     "explain": "Ironía que pide lavar."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "Traduce: Ella no cometió ningún error de lengua.",
+     "answers": [
+      "Elle n'a commis aucune faute de langue.",
+      "Elle n'a fait aucune faute de langue."
+     ],
+     "explain": "Ne … aucune."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Au bureau, après la réunion",
+   "intro": "Chloé y Thomas comentan lo que de verdad dijo su jefa.",
+   "lines": [
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Tu as entendu ? La directrice a trouvé ton rapport « très ambitieux »."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Oui, je suis ravi. C'est un beau compliment, non ?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Ne le prends pas mal, mais chez elle, « ambitieux » veut dire « beaucoup trop long »."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Tu exagères. Elle a même ajouté qu'elle le lirait avec plaisir."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Elle a dit : « quand j'aurai une semaine de libre. » Suis mon regard."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Ah. Je l'avais pris au premier degré."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Et quand elle a rappelé que les résumés d'une page sont très appréciés, c'était pour qui ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Pour tout le monde, j'imagine."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "C'est ça, oui. Elle te regardait fixement."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Bon. Je vais le raccourcir. Disons à cinq pages."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Cinq ? Magnifique. Elle n'aura plus besoin que de trois jours."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "J'ai compris le message. Une page, pas une ligne de plus."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Voilà. Tu vois que tu lis très bien entre les lignes."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Selon Chloé, que veut dire « très ambitieux » ?",
+     "options": [
+      "beaucoup trop long",
+      "remarquable",
+      "trop court"
+     ],
+     "answer": 0,
+     "explain": "Lo explica Chloé."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Quand la directrice lira-t-elle le rapport, d'après ce qu'elle a dit ?",
+     "options": [
+      "quand elle aura une semaine libre",
+      "tout de suite",
+      "demain matin"
+     ],
+     "answer": 0,
+     "explain": "Insinúa que no tiene tiempo."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "La remarque sur les résumés d'une page visait surtout Thomas.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Lo miraba fijamente."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "« Magnifique » (avec cinq pages) est…",
+     "options": [
+      "ironique",
+      "sincère",
+      "une question"
+     ],
+     "answer": 0,
+     "explain": "Antífrasis."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Finalement, Thomas promet de rédiger ___ page. (número, femenino)",
+     "answers": [
+      "une"
+     ],
+     "explain": "Une page."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Au début, Thomas avait compris la remarque…",
+     "options": [
+      "au premier degré",
+      "à l'envers",
+      "comme une menace"
+     ],
+     "answer": 0,
+     "explain": "Lo admite él mismo."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Ne le prends pas mal.",
+     "answers": [
+      "Ne le prends pas mal."
+     ],
+     "explain": "Fórmula para suavizar."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Elle te regardait fixement.",
+     "answers": [
+      "Elle te regardait fixement."
+     ],
+     "explain": "Imparfait."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Je l'avais pris au premier degré.",
+     "answers": [
+      "Je l'avais pris au premier degré."
+     ],
+     "explain": "Plus-que-parfait."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Tu lis très bien entre les lignes.",
+     "answers": [
+      "Tu lis très bien entre les lignes."
+     ],
+     "explain": "Leer entre líneas."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Pide algo sin pedirlo: consigue que alguien baje la música usando solo insinuaciones.",
+     "questions": [
+      "Comment pourriez-vous le dire sans donner d'ordre ?",
+      "Que répondez-vous s'il ne comprend pas ?"
+     ],
+     "model": "Dis donc, les voisins doivent beaucoup aimer cette chanson, avec un volume pareil. Loin de moi l'idée de critiquer tes goûts, mais tu ne pourrais pas en profiter un tout petit peu plus discrètement ? J'essaie de travailler.",
+     "checklist": [
+      "Al menos una insinuación",
+      "Condicional",
+      "Un tono amable"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Cuenta una vez que entendiste algo al pie de la letra o alguien no captó tu ironía.",
+     "questions": [
+      "Que s'est-il passé ?",
+      "Comment avez-vous réagi ?"
+     ],
+     "model": "Un jour, j'ai dit à un ami que son vieux vélo était une merveille de technologie. Il l'a pris au premier degré et m'a proposé de me le vendre. Je n'ai pas osé lui avouer que je plaisantais, et j'ai failli l'acheter.",
+     "checklist": [
+      "Relato claro",
+      "Menciona el malentendido",
+      "Usa 'au premier degré' o 'entre les lignes'"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Reacciona con ironía suave a tres noticias: un retraso, una lluvia, una reunión extra.",
+     "questions": [
+      "Votre train a deux heures de retard : que dites-vous ?",
+      "Il pleut le jour du pique-nique : votre réaction ?"
+     ],
+     "model": "Deux heures de retard ? Quelle chance, j'avais justement envie de visiter le quai. Et la pluie pour le pique-nique, c'est parfait, les sandwiches avaient soif. Une réunion de plus ? Il ne manquait plus que ça.",
+     "checklist": [
+      "Tres reacciones",
+      "Antífrasis",
+      "Entonación irónica"
+     ]
+    }
+   ],
+   "repeat": [
+    "Quelle brillante idée !",
+    "Il ne manquait plus que ça.",
+    "Je dis ça, je dis rien.",
+    "Qu'entendez-vous par là ?",
+    "Un ver vert va vers un verre vert.",
+    "Comme par hasard, il n'était pas là."
+   ]
+  }
+ }
+}

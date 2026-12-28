@@ -1,0 +1,1438 @@
+{
+ "id": "fr-b1-09",
+ "level": "B1",
+ "n": 9,
+ "title": "Arts et créations",
+ "goals": [
+  "Evitar repeticiones con los pronombres posesivos (le mien, la tienne, les leurs).",
+  "Señalar y distinguir cosas con celui, celle, ceux y celles.",
+  "Formar y colocar adverbios en -ment.",
+  "Hablar de las artes y los artistas.",
+  "Describir una obra y dar tu opinión sobre ella."
+ ],
+ "learn": [
+  {
+   "id": "g-possessifs",
+   "kind": "grammar",
+   "title": "Pronombres posesivos: le mien, la tienne, les leurs",
+   "html": "<p>Sustituyen a <strong>posesivo + sustantivo</strong> para no repetirlo. Concuerdan en género y número con la cosa poseída, no con el dueño, y llevan siempre artículo.</p><table><thead><tr><th>Dueño</th><th>Masc. sing.</th><th>Fem. sing.</th><th>Masc. pl.</th><th>Fem. pl.</th></tr></thead><tbody><tr><td>yo</td><td>le mien</td><td>la mienne</td><td>les miens</td><td>les miennes</td></tr><tr><td>tú</td><td>le tien</td><td>la tienne</td><td>les tiens</td><td>les tiennes</td></tr><tr><td>él / ella</td><td>le sien</td><td>la sienne</td><td>les siens</td><td>les siennes</td></tr><tr><td>nosotros</td><td>le nôtre</td><td>la nôtre</td><td>les nôtres</td><td>les nôtres</td></tr><tr><td>ustedes / usted</td><td>le vôtre</td><td>la vôtre</td><td>les vôtres</td><td>les vôtres</td></tr><tr><td>ellos</td><td>le leur</td><td>la leur</td><td>les leurs</td><td>les leurs</td></tr></tbody></table><ul><li><em>Mon tableau est petit; <strong>le tien</strong> est immense.</em></li><li>Con <em>à</em> y <em>de</em> hay contracción: <em>Je pense à mon projet et <strong>au tien</strong>.</em> / <em>Je parle de mes photos et <strong>des siennes</strong>.</em></li></ul>",
+   "watch": [
+    {
+     "wrong": "Ta chanson est belle, mais mienne est plus longue.",
+     "right": "Ta chanson est belle, mais la mienne est plus longue.",
+     "why": "El artículo es obligatorio: la mienne."
+    },
+    {
+     "wrong": "C'est notre atelier. C'est le notre.",
+     "right": "C'est notre atelier. C'est le nôtre.",
+     "why": "El pronombre lleva acento circunflejo; el adjetivo (notre) no."
+    },
+    {
+     "wrong": "Son roman est paru; la sien aussi.",
+     "right": "Son roman est paru; le sien aussi.",
+     "why": "El género lo marca la cosa (le roman), no la persona que la posee."
+    }
+   ]
+  },
+  {
+   "id": "g-demonstratifs",
+   "kind": "grammar",
+   "title": "Pronombres demostrativos: celui, celle, ceux, celles",
+   "html": "<p>Significan <em>éste, ése, el de, la que…</em></p><table><thead><tr><th></th><th>Masculino</th><th>Femenino</th></tr></thead><tbody><tr><td>Singular</td><td>celui</td><td>celle</td></tr><tr><td>Plural</td><td>ceux</td><td>celles</td></tr></tbody></table><p>No van solos: necesitan algo después.</p><ul><li><strong>-ci / -là</strong>: <em>Quel tableau? <strong>Celui-ci</strong> ou <strong>celui-là</strong>?</em></li><li><strong>de</strong> (posesión): <em>Ma voix et <strong>celle de</strong> Léa.</em></li><li><strong>qui / que / où / dont</strong>: <em>Les photos? J'adore <strong>celles que</strong> tu as prises.</em></li><li><em>ce qui / ce que</em> se refiere a una idea, no a un objeto concreto.</li></ul>",
+   "watch": [
+    {
+     "wrong": "La de Karim est plus originale.",
+     "right": "Celle de Karim est plus originale.",
+     "why": "El calco «la de» no existe: usa celle de."
+    },
+    {
+     "wrong": "J'aime celui.",
+     "right": "J'aime celui-ci.",
+     "why": "Celui nunca va solo: añade -ci, -là, de o un relativo."
+    },
+    {
+     "wrong": "Les tableaux? Je préfère ceux-ci qui sont au fond.",
+     "right": "Les tableaux? Je préfère ceux qui sont au fond.",
+     "why": "Antes de un relativo no se ponen -ci ni -là."
+    }
+   ]
+  },
+  {
+   "id": "g-adverbes",
+   "kind": "grammar",
+   "title": "Adverbios en -ment",
+   "html": "<p>Muchos adverbios de modo se forman con el adjetivo en <strong>femenino + -ment</strong>.</p><table><thead><tr><th>Adjetivo</th><th>Regla</th><th>Adverbio</th></tr></thead><tbody><tr><td>lent / lente</td><td>femenino + -ment</td><td>lentement</td></tr><tr><td>heureux / heureuse</td><td>femenino + -ment</td><td>heureusement</td></tr><tr><td>vrai, poli</td><td>termina en vocal: masculino + -ment</td><td>vraiment, poliment</td></tr><tr><td>élégant</td><td>-ant → -amment</td><td>élégamment</td></tr><tr><td>récent</td><td>-ent → -emment</td><td>récemment</td></tr><tr><td>bon, mauvais, meilleur</td><td>irregulares</td><td>bien, mal, mieux</td></tr><tr><td>gentil</td><td>irregular</td><td>gentiment</td></tr></tbody></table><ul><li>Con un verbo conjugado van normalmente después: <em>Elle chante <strong>doucement</strong>.</em></li><li>En tiempos compuestos, los cortos van en medio: <em>J'ai <strong>vraiment</strong> aimé.</em></li></ul>",
+   "watch": [
+    {
+     "wrong": "Il dessine très bon.",
+     "right": "Il dessine très bien.",
+     "why": "Con un verbo se usa el adverbio bien, no el adjetivo bon."
+    },
+    {
+     "wrong": "Elle parle lentment.",
+     "right": "Elle parle lentement.",
+     "why": "Se parte del femenino: lente + ment."
+    },
+    {
+     "wrong": "J'ai vu evidemment l'affiche.",
+     "right": "J'ai évidemment vu l'affiche.",
+     "why": "Évidemment lleva acento y va entre el auxiliar y el participio."
+    }
+   ]
+  },
+  {
+   "id": "v-arts",
+   "kind": "vocab",
+   "title": "Las artes y los artistas",
+   "words": [
+    {
+     "id": "w-art-oeuvre",
+     "en": "l'œuvre (f.)",
+     "es": "la obra",
+     "example": "Cette œuvre date de l'année dernière."
+    },
+    {
+     "id": "w-art-tableau",
+     "en": "le tableau",
+     "es": "el cuadro",
+     "example": "Le tableau est accroché au mur."
+    },
+    {
+     "id": "w-art-peinture",
+     "en": "la peinture",
+     "es": "la pintura",
+     "example": "Elle étudie la peinture."
+    },
+    {
+     "id": "w-art-peintre",
+     "en": "le peintre",
+     "es": "el pintor",
+     "example": "Le peintre travaille dans son atelier."
+    },
+    {
+     "id": "w-art-atelier",
+     "en": "l'atelier (m.)",
+     "es": "el taller",
+     "example": "Son atelier est très lumineux."
+    },
+    {
+     "id": "w-art-expo",
+     "en": "l'exposition (f.)",
+     "es": "la exposición",
+     "example": "L'exposition ferme dimanche."
+    },
+    {
+     "id": "w-art-toile",
+     "en": "la toile",
+     "es": "el lienzo",
+     "example": "Il prépare une grande toile."
+    },
+    {
+     "id": "w-art-dessin",
+     "en": "le dessin",
+     "es": "el dibujo",
+     "example": "Ton dessin est très précis."
+    },
+    {
+     "id": "w-art-sculpteur",
+     "en": "le sculpteur",
+     "es": "el escultor",
+     "example": "Le sculpteur utilise du bois."
+    },
+    {
+     "id": "w-art-roman",
+     "en": "le roman",
+     "es": "la novela",
+     "example": "J'ai fini ce roman hier."
+    },
+    {
+     "id": "w-art-piece",
+     "en": "la pièce de théâtre",
+     "es": "la obra de teatro",
+     "example": "La pièce commence à vingt heures."
+    },
+    {
+     "id": "w-art-chanson",
+     "en": "la chanson",
+     "es": "la canción",
+     "example": "Cette chanson me rappelle mon enfance."
+    },
+    {
+     "id": "w-art-spectacle",
+     "en": "le spectacle",
+     "es": "el espectáculo",
+     "example": "Le spectacle a duré deux heures."
+    },
+    {
+     "id": "w-art-scene",
+     "en": "la scène",
+     "es": "el escenario",
+     "example": "Les musiciens montent sur scène."
+    },
+    {
+     "id": "w-art-realisateur",
+     "en": "le réalisateur",
+     "es": "el director de cine",
+     "example": "Le réalisateur présente son film."
+    },
+    {
+     "id": "w-art-creer",
+     "en": "créer",
+     "es": "crear",
+     "example": "Elle aime créer avec des objets recyclés."
+    }
+   ]
+  },
+  {
+   "id": "v-appreciation",
+   "kind": "vocab",
+   "title": "Describir y valorar una obra",
+   "words": [
+    {
+     "id": "w-app-emouvant",
+     "en": "émouvant",
+     "es": "conmovedor",
+     "example": "La fin du film est émouvante."
+    },
+    {
+     "id": "w-app-reussi",
+     "en": "réussi",
+     "es": "logrado, bien hecho",
+     "example": "Le décor est très réussi."
+    },
+    {
+     "id": "w-app-rate",
+     "en": "raté",
+     "es": "fallido",
+     "example": "Le dernier épisode est raté."
+    },
+    {
+     "id": "w-app-passionnant",
+     "en": "passionnant",
+     "es": "apasionante",
+     "example": "C'est un roman passionnant."
+    },
+    {
+     "id": "w-app-ennuyeux",
+     "en": "ennuyeux",
+     "es": "aburrido",
+     "example": "La première partie est ennuyeuse."
+    },
+    {
+     "id": "w-app-etonnant",
+     "en": "étonnant",
+     "es": "sorprendente",
+     "example": "Le résultat est étonnant."
+    },
+    {
+     "id": "w-app-original",
+     "en": "original",
+     "es": "original",
+     "example": "Son idée est originale."
+    },
+    {
+     "id": "w-app-banal",
+     "en": "banal",
+     "es": "trillado, común",
+     "example": "L'histoire est un peu banale."
+    },
+    {
+     "id": "w-app-drole",
+     "en": "drôle",
+     "es": "divertido, gracioso",
+     "example": "Les dialogues sont drôles."
+    },
+    {
+     "id": "w-app-chef",
+     "en": "le chef-d'œuvre",
+     "es": "la obra maestra",
+     "example": "Ce tableau est un chef-d'œuvre."
+    },
+    {
+     "id": "w-app-couleurs",
+     "en": "les couleurs vives",
+     "es": "los colores vivos",
+     "example": "J'aime ses couleurs vives."
+    },
+    {
+     "id": "w-app-trame",
+     "en": "l'intrigue (f.)",
+     "es": "la trama",
+     "example": "L'intrigue est bien construite."
+    },
+    {
+     "id": "w-app-personnage",
+     "en": "le personnage",
+     "es": "el personaje",
+     "example": "Le personnage principal est attachant."
+    },
+    {
+     "id": "w-app-touchant",
+     "en": "touchant",
+     "es": "enternecedor",
+     "example": "Son témoignage est touchant."
+    }
+   ]
+  },
+  {
+   "id": "x-avis",
+   "kind": "expressions",
+   "title": "Opinar sobre una obra",
+   "html": "<table><thead><tr><th>Función</th><th>Expresión</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Gustar mucho</td><td>Ça m'a beaucoup plu.</td><td>Le spectacle? Ça m'a beaucoup plu.</td></tr><tr><td>Impresión</td><td>Ce qui m'a frappé, c'est…</td><td>Ce qui m'a frappé, c'est la lumière.</td></tr><tr><td>Decepción</td><td>J'ai été déçu(e) par…</td><td>J'ai été déçue par la fin.</td></tr><tr><td>Emoción</td><td>Ça m'a touché(e).</td><td>Cette chanson m'a touché.</td></tr><tr><td>Recomendar</td><td>Ça vaut le détour. / Ça vaut la peine.</td><td>L'expo vaut vraiment le détour.</td></tr><tr><td>No gustar</td><td>Ce n'est pas mon truc. (familiar)</td><td>L'art abstrait, ce n'est pas mon truc.</td></tr><tr><td>Hablar del tema</td><td>Il s'agit de… / Ça parle de…</td><td>Il s'agit d'une histoire d'amitié.</td></tr></tbody></table><p>Recuerda: <em>plaire</em> funciona como «gustar»: <em>Le film <strong>m'a plu</strong>.</em></p>",
+   "watch": [
+    {
+     "wrong": "J'ai beaucoup plu le film.",
+     "right": "Le film m'a beaucoup plu.",
+     "why": "Plaire funciona como gustar: la obra es el sujeto."
+    },
+    {
+     "wrong": "Ça vaut la pena.",
+     "right": "Ça vaut la peine.",
+     "why": "«La pena» en francés es la peine."
+    }
+   ]
+  },
+  {
+   "id": "s-homophones",
+   "kind": "strategy",
+   "title": "Pronunciación: notre / le nôtre y -emment",
+   "html": "<table><thead><tr><th>Se escribe</th><th>Suena</th><th>Ejemplo</th></tr></thead><tbody><tr><td>notre, votre</td><td>o abierta, corta</td><td>notre atelier</td></tr><tr><td>le nôtre, le vôtre</td><td>o cerrada y larga</td><td>c'est le nôtre</td></tr><tr><td>-emment / -amment</td><td>las dos suenan «amã»</td><td>récemment, élégamment</td></tr><tr><td>ceux</td><td>como «eu» de deux</td><td>ceux-ci</td></tr><tr><td>celle / sel</td><td>suenan igual</td><td>celle de Marie</td></tr></tbody></table><p>En <em>mienne, tienne, sienne</em> se pronuncia la n y la vocal no es nasal; en <em>mien, tien, sien</em> la vocal es nasal y la n no suena.</p>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Pronombres posesivos",
+   "instructions": "Completa con el pronombre posesivo (y el artículo).",
+   "topic": "g-possessifs",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "J'ai mon billet. Tu as ___ ? (el tuyo)",
+     "answers": [
+      "le tien"
+     ],
+     "explain": "Billet es masculino singular: le tien."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Ma guitare est vieille, ___ est neuve. (la suya, de él)",
+     "answers": [
+      "la sienne"
+     ],
+     "explain": "Guitare es femenino: la sienne."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Vos dessins sont précis; ___ sont plus libres. (los míos)",
+     "answers": [
+      "les miens"
+     ],
+     "explain": "Dessins es masculino plural: les miens."
+    },
+    {
+     "id": "A4",
+     "type": "choice",
+     "prompt": "Notre exposition ouvre lundi, ___ ouvre mardi.",
+     "options": [
+      "la vôtre",
+      "le vôtre",
+      "votre"
+     ],
+     "answer": 0,
+     "explain": "Exposition es femenino y hace falta el pronombre con artículo."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Leur atelier est petit. ___ est plus grand. (el nuestro)",
+     "answers": [
+      "Le nôtre"
+     ],
+     "explain": "Atelier → le nôtre, con acento."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Je parle de mon projet et ___ . (del tuyo)",
+     "answers": [
+      "du tien"
+     ],
+     "explain": "de + le tien = du tien."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Tes photos sont belles, mais miennes sont floues.",
+     "answers": [
+      "Tes photos sont belles, mais les miennes sont floues."
+     ],
+     "explain": "El pronombre posesivo lleva artículo."
+    },
+    {
+     "id": "A8",
+     "type": "choice",
+     "prompt": "Karim vient avec sa voiture et moi, je viens avec ___ .",
+     "options": [
+      "la mienne",
+      "le mien",
+      "mienne"
+     ],
+     "answer": 0,
+     "explain": "Voiture es femenino y el pronombre lleva artículo."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Pronombres demostrativos",
+   "instructions": "Completa o elige el demostrativo correcto.",
+   "topic": "g-demonstratifs",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "Quel roman veux-tu? ___ ou celui-là?",
+     "options": [
+      "Celui-ci",
+      "Celle-ci",
+      "Ceux-ci"
+     ],
+     "answer": 0,
+     "explain": "Roman es masculino singular."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Cette voix est douce, mais ___ de Karim est plus grave.",
+     "answers": [
+      "celle"
+     ],
+     "explain": "Voix es femenino: celle de."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Les tableaux? Je préfère ___ qui sont au fond.",
+     "answers": [
+      "ceux"
+     ],
+     "explain": "Masculino plural antes de un relativo."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Parmi toutes ces chansons, ___ que j'aime le plus est la dernière.",
+     "answers": [
+      "celle"
+     ],
+     "explain": "Chanson es femenino singular."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Ces sculptures sont en bois; ___ sont en métal.",
+     "options": [
+      "celles-là",
+      "ceux-là",
+      "celle-là"
+     ],
+     "answer": 0,
+     "explain": "Sculptures es femenino plural."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Mon dessin est plus simple que le de Léa.",
+     "answers": [
+      "Mon dessin est plus simple que celui de Léa."
+     ],
+     "explain": "«El de» se dice celui de."
+    },
+    {
+     "id": "B7",
+     "type": "gap",
+     "prompt": "Regarde ces affiches: ___-ci est ancienne.",
+     "answers": [
+      "celle"
+     ],
+     "explain": "Se habla de una sola affiche (femenino): celle-ci."
+    },
+    {
+     "id": "B8",
+     "type": "choice",
+     "prompt": "Les acteurs ___ j'ai rencontrés étaient sympathiques. Je parle de ___ du premier acte.",
+     "options": [
+      "que / ceux",
+      "qui / celles",
+      "dont / celui"
+     ],
+     "answer": 0,
+     "explain": "J'ai rencontré los actores (que); acteurs → ceux."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Adverbios en -ment",
+   "instructions": "Escribe el adverbio formado a partir del adjetivo.",
+   "topic": "g-adverbes",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Le public applaudit ___ . (long)",
+     "answers": [
+      "longuement"
+     ],
+     "explain": "Femenino longue + ment."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "La danseuse bouge ___ . (lent)",
+     "answers": [
+      "lentement"
+     ],
+     "explain": "lente + ment."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Ce peintre est ___ connu. (vrai)",
+     "answers": [
+      "vraiment"
+     ],
+     "explain": "Termina en vocal: vrai + ment."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Il a ___ publié un recueil. (récent)",
+     "answers": [
+      "récemment"
+     ],
+     "explain": "-ent → -emment."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Elle s'habille ___ pour le vernissage. (élégant)",
+     "answers": [
+      "élégamment"
+     ],
+     "explain": "-ant → -amment."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "Le musicien joue très ___ . (bon)",
+     "answers": [
+      "bien"
+     ],
+     "explain": "Bon tiene el adverbio irregular bien."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Il a répondu poliement aux questions.",
+     "answers": [
+      "Il a répondu poliment aux questions."
+     ],
+     "explain": "Poli termina en vocal: poliment."
+    },
+    {
+     "id": "C8",
+     "type": "choice",
+     "prompt": "___, le concert n'a pas été annulé.",
+     "options": [
+      "Heureux",
+      "Heureusement",
+      "Heureuse"
+     ],
+     "answer": 1,
+     "explain": "Se necesita un adverbio que califique toda la frase."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Las artes",
+   "instructions": "Elige o escribe la palabra correcta.",
+   "topic": "v-arts",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Le peintre travaille dans son ___ .",
+     "options": [
+      "atelier",
+      "spectacle",
+      "roman"
+     ],
+     "answer": 0,
+     "explain": "El taller del artista es l'atelier."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "Les comédiens entrent sur ___ .",
+     "options": [
+      "toile",
+      "scène",
+      "dessin"
+     ],
+     "answer": 1,
+     "explain": "Sur scène: en el escenario."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Au musée, il y a une grande ___ sur Frida Kahlo. (exposición)",
+     "answers": [
+      "exposition"
+     ],
+     "explain": "Exposición: exposition."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "Le ___ a tourné son film au Mexique.",
+     "options": [
+      "sculpteur",
+      "réalisateur",
+      "peintre"
+     ],
+     "answer": 1,
+     "explain": "Quien dirige una película es le réalisateur."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Victor Hugo a écrit des poèmes et des ___ . (novelas)",
+     "answers": [
+      "romans"
+     ],
+     "explain": "Novela es roman; novela corta es nouvelle."
+    },
+    {
+     "id": "D6",
+     "type": "fix",
+     "prompt": "Cette tableau est magnifique.",
+     "answers": [
+      "Ce tableau est magnifique."
+     ],
+     "explain": "Tableau es masculino: ce tableau."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Valorar una obra",
+   "instructions": "Elige o escribe el adjetivo adecuado.",
+   "topic": "v-appreciation",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "J'ai pleuré à la fin: c'était très ___ .",
+     "options": [
+      "émouvant",
+      "raté",
+      "banal"
+     ],
+     "answer": 0,
+     "explain": "Émouvant: conmovedor."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "On a dormi pendant une heure: le film était ___ .",
+     "options": [
+      "passionnant",
+      "ennuyeux",
+      "étonnant"
+     ],
+     "answer": 1,
+     "explain": "Ennuyeux: aburrido."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Tout le monde riait: les dialogues étaient ___ .",
+     "options": [
+      "drôles",
+      "ratés",
+      "tristes"
+     ],
+     "answer": 0,
+     "explain": "Drôle: gracioso."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Ce livre est un chef-d'___ .",
+     "answers": [
+      "œuvre"
+     ],
+     "explain": "Chef-d'œuvre: obra maestra."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "L'___ est pleine de surprises: on ne devine jamais la fin. (trama)",
+     "answers": [
+      "intrigue"
+     ],
+     "explain": "Trama: l'intrigue."
+    },
+    {
+     "id": "E6",
+     "type": "fix",
+     "prompt": "Les couleurs sont très vifs.",
+     "answers": [
+      "Les couleurs sont très vives."
+     ],
+     "explain": "Couleur es femenino: vives."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Expresar tu opinión",
+   "instructions": "Completa o corrige las expresiones.",
+   "topic": "x-avis",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Ce spectacle m'a beaucoup ___ . (gustado)",
+     "answers": [
+      "plu"
+     ],
+     "explain": "Participio de plaire: plu."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Ce qui m'a ___, c'est la musique. (impactado)",
+     "answers": [
+      "frappé"
+     ],
+     "explain": "Ce qui m'a frappé: lo que me impactó."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "J'ai été ___ par la fin: j'attendais mieux. (decepcionado, masculino)",
+     "answers": [
+      "déçu"
+     ],
+     "explain": "Déçu lleva cedilla."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "Cette expo vaut vraiment le ___ .",
+     "options": [
+      "détour",
+      "retour",
+      "tour"
+     ],
+     "answer": 0,
+     "explain": "Valoir le détour: merecer la visita."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "L'art abstrait, ce n'est pas mon ___ .",
+     "options": [
+      "chose",
+      "truc",
+      "affaire de goût"
+     ],
+     "answer": 1,
+     "explain": "Ce n'est pas mon truc: no es lo mío."
+    },
+    {
+     "id": "F6",
+     "type": "fix",
+     "prompt": "Il s'agit une histoire d'amitié.",
+     "answers": [
+      "Il s'agit d'une histoire d'amitié."
+     ],
+     "explain": "Il s'agit siempre lleva de."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la oración correcta.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "le",
+      "tien",
+      "que",
+      "est",
+      "tableau",
+      "petit",
+      "plus",
+      "Mon"
+     ],
+     "answers": [
+      "Mon tableau est plus petit que le tien",
+      "Le tien est plus petit que mon tableau"
+     ],
+     "explain": "Comparativo + pronombre posesivo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "peinte",
+      "tu",
+      "as",
+      "préfère",
+      "que",
+      "Je",
+      "celle"
+     ],
+     "answers": [
+      "Je préfère celle que tu as peinte"
+     ],
+     "explain": "Celle que + oración."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "a",
+      "Elle",
+      "spectacle",
+      "vraiment",
+      "aimé",
+      "ce"
+     ],
+     "answers": [
+      "Elle a vraiment aimé ce spectacle"
+     ],
+     "explain": "El adverbio va entre auxiliar y participio."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "de",
+      "très",
+      "Thomas",
+      "Ceux",
+      "originaux",
+      "sont"
+     ],
+     "answers": [
+      "Ceux de Thomas sont très originaux"
+     ],
+     "explain": "Ceux de + persona."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "roman",
+      "m'a",
+      "ne",
+      "plu",
+      "pas",
+      "Ce"
+     ],
+     "answers": [
+      "Ce roman ne m'a pas plu"
+     ],
+     "explain": "ne + pronombre + auxiliar + pas + participio."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vôtre",
+      "avance",
+      "fini",
+      "Notre",
+      "projet",
+      "le",
+      "mais",
+      "lentement",
+      "est"
+     ],
+     "answers": [
+      "Notre projet avance lentement mais le vôtre est fini"
+     ],
+     "explain": "Notre (adjetivo) frente a le vôtre (pronombre)."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Traduce al francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Mi canción es triste; la tuya es alegre.",
+     "answers": [
+      "Ma chanson est triste; la tienne est joyeuse.",
+      "Ma chanson est triste; la tienne est gaie."
+     ],
+     "explain": "La tienne sustituye a ta chanson."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Este cuadro es el de mi hermana.",
+     "answers": [
+      "Ce tableau est celui de ma sœur.",
+      "Ce tableau, c'est celui de ma sœur."
+     ],
+     "explain": "El de → celui de."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Ella canta muy bien.",
+     "answers": [
+      "Elle chante très bien."
+     ],
+     "explain": "Bien es el adverbio de bon."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "La película me gustó mucho.",
+     "answers": [
+      "Le film m'a beaucoup plu.",
+      "J'ai beaucoup aimé le film."
+     ],
+     "explain": "Plaire o aimer."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "¿Cuál prefieres, ésta o aquélla? (hablando de una foto)",
+     "answers": [
+      "Laquelle préfères-tu, celle-ci ou celle-là?",
+      "Tu préfères laquelle, celle-ci ou celle-là?",
+      "Laquelle est-ce que tu préfères, celle-ci ou celle-là?"
+     ],
+     "explain": "Photo es femenino."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Habla lentamente, por favor. (a un amigo)",
+     "answers": [
+      "Parle lentement, s'il te plaît."
+     ],
+     "explain": "Imperativo de tú sin -s en verbos en -er."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Elige, completa o corrige.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Nos places sont au balcon; ___ sont au premier rang. (las suyas, de ellos)",
+     "answers": [
+      "les leurs"
+     ],
+     "explain": "Les leurs: plural de le leur / la leur."
+    },
+    {
+     "id": "M2",
+     "type": "choice",
+     "prompt": "De toutes les pièces, ___ de samedi était la meilleure.",
+     "options": [
+      "celle",
+      "celui",
+      "ceux"
+     ],
+     "answer": 0,
+     "explain": "Pièce es femenino."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Il explique ___ son travail. (patient)",
+     "answers": [
+      "patiemment"
+     ],
+     "explain": "-ent → -emment."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "Ce qui est ___ , c'est que l'artiste n'a que quinze ans.",
+     "options": [
+      "étonnant",
+      "étonnamment",
+      "étonner"
+     ],
+     "answer": 0,
+     "explain": "Tras être va el adjetivo."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "Ta sculpture est différente de la mien.",
+     "answers": [
+      "Ta sculpture est différente de la mienne."
+     ],
+     "explain": "Femenino: la mienne."
+    },
+    {
+     "id": "M6",
+     "type": "gap",
+     "prompt": "Je lis ___ écoutant de la musique. (mientras, gerundio)",
+     "answers": [
+      "en"
+     ],
+     "explain": "Gérondif: en + -ant (unidad anterior)."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Voici le peintre ___ je t'ai parlé. (del que)",
+     "answers": [
+      "dont"
+     ],
+     "explain": "Parler de → dont (unidad anterior)."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Las obras de Inès son más originales que las nuestras.",
+     "answers": [
+      "Les œuvres d'Inès sont plus originales que les nôtres."
+     ],
+     "explain": "Les nôtres: las nuestras."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "F1",
+   "prompt": "Escribe una reseña (120–180 palabras) de una película, un concierto o una exposición que hayas visto: de qué trata, qué te gustó, qué no, y si la recomiendas.",
+   "targets": [
+    "pronombres demostrativos",
+    "adverbios en -ment",
+    "vocabulario de valoración"
+   ],
+   "checklist": [
+    "Entre 120 y 180 palabras",
+    "Usas al menos un celui/celle/ceux/celles",
+    "Usas al menos tres adverbios en -ment",
+    "Das una opinión positiva y una negativa",
+    "Terminas con una recomendación"
+   ],
+   "model": "La semaine dernière, j'ai visité une exposition de photos consacrée aux marchés du monde. Il s'agit du travail d'une jeune photographe qui a voyagé pendant deux ans. J'ai vraiment apprécié ses images, surtout celles qu'elle a prises au Mexique. Les couleurs sont vives et les visages sont extrêmement expressifs. Ce qui m'a frappé, c'est le portrait d'une vendeuse de fleurs qui regarde calmement l'objectif. Il m'a beaucoup touché, parce qu'elle ressemble à ma grand-mère. En revanche, j'ai été un peu déçu par la dernière salle. Les photos en noir et blanc sont moins originales que celles du début, et les textes sont malheureusement trop longs. Heureusement, le guide explique clairement l'histoire de chaque série. À mon avis, cette exposition vaut vraiment le détour. Allez-y rapidement, car elle ferme à la fin du mois!"
+  },
+  {
+   "id": "F2",
+   "prompt": "Compara (120–180 palabras) tus gustos artísticos con los de un amigo o familiar: música, cine, libros o pintura.",
+   "targets": [
+    "pronombres posesivos",
+    "pronombres demostrativos",
+    "comparativo"
+   ],
+   "checklist": [
+    "Entre 120 y 180 palabras",
+    "Usas al menos tres pronombres posesivos (le mien, la sienne…)",
+    "Usas al menos dos demostrativos",
+    "Comparas con plus/moins/aussi… que"
+   ],
+   "model": "Ma sœur et moi, nous adorons l'art, mais nos goûts sont complètement différents. En musique, les siens sont très modernes: elle écoute surtout du rap et de l'électro. Les miens sont plus classiques; je préfère les chansons calmes, surtout celles que nos parents écoutaient. Au cinéma, c'est pareil. Mon genre préféré est la comédie, alors que le sien est le film policier. Ses films sont souvent passionnants, mais je les trouve moins drôles que les miens. Pour la lecture, nous sommes enfin d'accord: nous aimons les mêmes romans, en particulier ceux de notre auteur préféré. La seule différence, c'est qu'elle lit rapidement et que je lis lentement. Sa bibliothèque est plus grande que la mienne, alors je lui emprunte régulièrement des livres. Heureusement, elle les prête généreusement, même si elle me demande toujours quand je vais les rendre!"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Un atelier au fond de la cour",
+   "intro": "Lee el retrato de una artista de barrio y contesta.",
+   "paragraphs": [
+    "Au fond d'une petite cour, à Lyon, il y a une porte bleue. Derrière cette porte se trouve l'atelier d'Inès Morel, une sculptrice de trente-quatre ans. Ici, rien n'est vraiment neuf: des roues de vélo, des cuillères, des morceaux de bois et de vieilles clés attendent patiemment une seconde vie.",
+    "Inès n'a pas toujours été artiste. Pendant huit ans, elle a travaillé dans une banque. « Mon bureau était propre et silencieux, raconte-t-elle. Celui que j'ai maintenant est plein de poussière, mais c'est le mien. » Elle a commencé à créer le soir, simplement pour se détendre. Puis une voisine a vu un de ses oiseaux en métal et lui a proposé de l'exposer dans son café. Le premier s'est vendu en deux jours.",
+    "Aujourd'hui, ses animaux sont connus dans tout le quartier. Ceux qui ont le plus de succès sont les poissons, faits avec des fourchettes. Les enfants les reconnaissent immédiatement. Inès travaille lentement: une grande sculpture peut lui prendre plusieurs semaines. « Je dessine d'abord, puis j'assemble doucement les pièces. Si je vais trop vite, le résultat est raté. »",
+    "Sa prochaine exposition ouvrira en avril, à la bibliothèque municipale. Elle y présentera douze œuvres, dont une baleine de deux mètres. Une chose la rend particulièrement heureuse: des élèves du collège voisin exposeront leurs créations à côté des siennes. « Les leurs sont souvent plus libres que les miennes, dit-elle en souriant. Ils n'ont pas peur de se tromper. C'est une leçon que j'apprends encore. »",
+    "Autour d'elle, tout le monde n'a pas compris son choix. Son père, par exemple, pensait qu'elle allait rapidement regretter son ancien emploi. Il a changé d'avis le jour où il a vu la file devant le café. Maintenant, c'est lui qui ramasse les vieux objets pour elle. Inès, de son côté, reste prudente. Elle gagne moins qu'avant et certains mois sont difficiles. Mais quand on lui demande si elle voudrait retrouver sa vie d'autrefois, elle répond simplement: « Absolument pas. »",
+    "Si vous passez par là, poussez la porte bleue. Le samedi matin, l'atelier est ouvert à tous, et le café est généralement chaud."
+   ],
+   "glossary": [
+    {
+     "en": "la cour",
+     "es": "el patio"
+    },
+    {
+     "en": "la sculptrice",
+     "es": "la escultora"
+    },
+    {
+     "en": "la roue",
+     "es": "la rueda"
+    },
+    {
+     "en": "la clé",
+     "es": "la llave"
+    },
+    {
+     "en": "la poussière",
+     "es": "el polvo"
+    },
+    {
+     "en": "la fourchette",
+     "es": "el tenedor"
+    },
+    {
+     "en": "assembler",
+     "es": "ensamblar"
+    },
+    {
+     "en": "la baleine",
+     "es": "la ballena"
+    },
+    {
+     "en": "se tromper",
+     "es": "equivocarse"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Avant d'être sculptrice, Inès travaillait…",
+     "options": [
+      "dans une banque",
+      "dans un café",
+      "dans un collège"
+     ],
+     "answer": 0,
+     "explain": "Elle a travaillé huit ans dans une banque."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Inès a commencé à créer pour gagner plus d'argent.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Elle créait pour se détendre."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Qui a proposé d'exposer son premier oiseau?",
+     "options": [
+      "Un professeur",
+      "Une voisine",
+      "La bibliothèque"
+     ],
+     "answer": 1,
+     "explain": "Une voisine, dans son café."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Les œuvres les plus populaires sont les poissons.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Ceux qui ont le plus de succès sont les poissons."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "Les poissons sont faits avec des ___ .",
+     "answers": [
+      "fourchettes"
+     ],
+     "explain": "Faits avec des fourchettes."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Dans « à côté des siennes », « les siennes » désigne…",
+     "options": [
+      "les œuvres d'Inès",
+      "les élèves",
+      "les créations des élèves"
+     ],
+     "answer": 0,
+     "explain": "Les siennes = ses œuvres à elle."
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "Ella trabaja despacio.",
+     "answers": [
+      "Elle travaille lentement."
+     ],
+     "explain": "Lentement, de lente."
+    }
+   ]
+  },
+  "listening": {
+   "title": "À la sortie du théâtre",
+   "intro": "Léa y Thomas comentan la obra que acaban de ver.",
+   "lines": [
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Alors, Thomas, ça t'a plu, la pièce?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Franchement, pas complètement. La première partie m'a paru très lente."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Ah bon? Moi, c'est celle que j'ai préférée."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Tu as vraiment aimé ce long monologue?"
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Oui, l'actrice parlait doucement et tout le monde l'écoutait."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Moi, j'ai surtout aimé le musicien. Il jouait merveilleusement bien."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "C'est vrai. Et les costumes, tu les as trouvés comment?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Ceux des femmes étaient superbes, mais ceux des hommes étaient un peu banals."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Mon avis est différent du tien: j'ai trouvé que tout était très réussi."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "En tout cas, la fin était étonnante. Je ne m'y attendais absolument pas."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Tu vois! Finalement, la soirée valait la peine."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "D'accord. Mais la prochaine fois, c'est moi qui choisis le spectacle."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Qu'est-ce que Thomas a pensé de la première partie?",
+     "options": [
+      "Elle était très lente.",
+      "Elle était très drôle.",
+      "Elle était trop courte."
+     ],
+     "answer": 0,
+     "explain": "La première partie m'a paru très lente."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Léa a préféré la première partie.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "C'est celle que j'ai préférée."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Thomas a surtout aimé…",
+     "options": [
+      "le décor",
+      "le musicien",
+      "l'actrice"
+     ],
+     "answer": 1,
+     "explain": "J'ai surtout aimé le musicien."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Quels costumes Thomas trouve-t-il banals?",
+     "options": [
+      "Ceux des femmes",
+      "Ceux des hommes",
+      "Ceux du musicien"
+     ],
+     "answer": 1,
+     "explain": "Ceux des hommes étaient un peu banals."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "La fin était ___ .",
+     "answers": [
+      "étonnante"
+     ],
+     "explain": "La fin était étonnante."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "La prochaine fois, qui choisira le spectacle?",
+     "options": [
+      "Léa",
+      "Thomas",
+      "L'actrice"
+     ],
+     "answer": 1,
+     "explain": "C'est moi qui choisis, dit Thomas."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "La première partie m'a paru très lente.",
+     "answers": [
+      "La première partie m'a paru très lente."
+     ],
+     "explain": "M'a paru: me pareció."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Il jouait merveilleusement bien.",
+     "answers": [
+      "Il jouait merveilleusement bien."
+     ],
+     "explain": "Merveilleusement: femenino merveilleuse + ment."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Mon avis est différent du tien.",
+     "answers": [
+      "Mon avis est différent du tien."
+     ],
+     "explain": "de + le tien = du tien."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "La fin était étonnante.",
+     "answers": [
+      "La fin était étonnante."
+     ],
+     "explain": "Étonnante concuerda con la fin."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Describe una obra que te guste (cuadro, canción, película o libro) y explica por qué.",
+     "questions": [
+      "Quelle œuvre aimes-tu particulièrement?",
+      "De quoi parle-t-elle?",
+      "Qu'est-ce qui te frappe le plus?"
+     ],
+     "model": "J'aime particulièrement un tableau qui représente un marché mexicain. On y voit des femmes qui vendent des fleurs. Ce qui me frappe le plus, ce sont les couleurs, qui sont extrêmement vives. Je le regarde souvent parce qu'il me rappelle mon enfance.",
+     "checklist": [
+      "Nombras la obra y de qué trata",
+      "Usas ce qui me frappe, c'est…",
+      "Usas un adverbio en -ment"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Compara tus gustos con los de un amigo usando le mien, le sien, les siens.",
+     "questions": [
+      "Quels sont tes goûts en musique?",
+      "Et ceux de ton meilleur ami?",
+      "Qui a les goûts les plus originaux?"
+     ],
+     "model": "Mes goûts en musique sont assez simples: j'aime la pop. Ceux de mon ami Karim sont différents, il écoute surtout du jazz. Les siens sont sûrement plus originaux que les miens.",
+     "checklist": [
+      "Usas al menos dos pronombres posesivos",
+      "Usas ceux de o celui de",
+      "Comparas los gustos"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Acabas de salir de un concierto o una obra de teatro. Da tu opinión y di si la recomiendas.",
+     "questions": [
+      "Ça t'a plu?",
+      "Qu'est-ce que tu as préféré?",
+      "Est-ce que ça vaut la peine?"
+     ],
+     "model": "Oui, ça m'a beaucoup plu. J'ai surtout aimé la dernière chanson, celle que tout le public a chantée. Le début était un peu ennuyeux, mais ça vaut vraiment la peine.",
+     "checklist": [
+      "Usas ça m'a plu",
+      "Mencionas algo positivo y algo negativo",
+      "Recomiendas o no"
+     ]
+    }
+   ],
+   "repeat": [
+    "Le tien est plus beau que le mien.",
+    "C'est le nôtre, pas le vôtre.",
+    "Ceux-ci sont plus anciens que ceux-là.",
+    "Elle chante doucement et élégamment.",
+    "J'ai récemment découvert ce peintre.",
+    "Cette exposition vaut vraiment le détour."
+   ]
+  }
+ }
+}

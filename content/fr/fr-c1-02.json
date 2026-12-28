@@ -1,0 +1,1411 @@
+{
+ "id": "fr-c1-02",
+ "level": "C1",
+ "n": 2,
+ "title": "Registres",
+ "goals": [
+  "Distinguir los registros familier, courant y soutenu.",
+  "Reconocer la sintaxis oral informal y restituir la forma completa.",
+  "Hacer preguntas en los tres registros.",
+  "Usar rasgos del registro cuidado (puis-je, veuillez, ne explétif).",
+  "Reconocer verlan y argot frecuentes."
+ ],
+ "learn": [
+  {
+   "id": "g-oral",
+   "kind": "grammar",
+   "title": "La sintaxis familiar (para reconocerla)",
+   "html": "<p>El francés hablado informal no es «incorrecto»: tiene sus propias reglas. Reconócelas y úsalas solo con confianza; nunca en un escrito formal.</p><table><thead><tr><th>Rasgo</th><th>Familiar</th><th>Courant</th></tr></thead><tbody><tr><td>Se cae el <em>ne</em></td><td><em>Je sais pas.</em></td><td><em>Je ne sais pas.</em></td></tr><tr><td><em>on</em> por <em>nous</em></td><td><em>On y va ?</em></td><td><em>Nous y allons ?</em></td></tr><tr><td><em>ça</em> por <em>cela</em></td><td><em>Ça m'énerve.</em></td><td><em>Cela m'agace.</em></td></tr><tr><td>Se cae el <em>il</em> impersonal</td><td><em>Faut partir. Y a personne.</em></td><td><em>Il faut partir. Il n'y a personne.</em></td></tr><tr><td>Repetición del sujeto</td><td><em>Mon frère, il dort.</em></td><td><em>Mon frère dort.</em></td></tr></tbody></table><ul><li>El <em>on</em> se conjuga en 3.ª persona singular: <em>on est partis</em> (el participio puede ir en plural).</li></ul>",
+   "watch": [
+    {
+     "wrong": "On sommes fatigués.",
+     "right": "On est fatigués.",
+     "why": "On lleva siempre verbo en singular, aunque signifique «nosotros»."
+    },
+    {
+     "wrong": "Monsieur le directeur, je sais pas si c'est possible.",
+     "right": "Monsieur le directeur, je ne sais pas si c'est possible.",
+     "why": "En contexto formal no se omite ne."
+    },
+    {
+     "wrong": "Il y a pas personne.",
+     "right": "Il n'y a personne.",
+     "why": "Personne ya es negativo: no lleva pas; en familiar: «Y a personne»."
+    }
+   ]
+  },
+  {
+   "id": "g-questions",
+   "kind": "grammar",
+   "title": "Preguntar en tres registros",
+   "html": "<p>La misma pregunta cambia de tono según su construcción.</p><table><thead><tr><th>Registro</th><th>Sí / no</th><th>Con palabra interrogativa</th></tr></thead><tbody><tr><td>familier</td><td><em>Tu viens ?</em></td><td><em>Tu vas où ?</em></td></tr><tr><td>courant</td><td><em>Est-ce que tu viens ?</em></td><td><em>Où est-ce que tu vas ?</em></td></tr><tr><td>soutenu</td><td><em>Viens-tu ?</em></td><td><em>Où allez-vous ?</em></td></tr></tbody></table><ul><li>Inversión con sustantivo: sustantivo + verbo + pronombre: <em>Le directeur <strong>viendra-t-il</strong> ?</em></li><li>Se añade <em>-t-</em> entre dos vocales: <em>Aime-t-elle ? Y a-t-il ?</em></li><li>En familiar, <em>quoi</em> va al final: <em>Tu fais quoi ?</em> Soutenu: <em>Que faites-vous ?</em></li></ul>",
+   "watch": [
+    {
+     "wrong": "Quand vient le directeur-t-il ?",
+     "right": "Quand le directeur vient-il ?",
+     "why": "El sustantivo va antes del verbo y el pronombre después."
+    },
+    {
+     "wrong": "Parle elle anglais ?",
+     "right": "Parle-t-elle anglais ?",
+     "why": "Entre dos vocales se intercala -t-."
+    },
+    {
+     "wrong": "Quoi faites-vous ?",
+     "right": "Que faites-vous ?",
+     "why": "Al inicio con inversión se usa que, no quoi."
+    }
+   ]
+  },
+  {
+   "id": "g-soutenu",
+   "kind": "grammar",
+   "title": "Rasgos del registro soutenu",
+   "html": "<p>El registro cuidado aparece en cartas oficiales, discursos y literatura.</p><table><thead><tr><th>Rasgo</th><th>Ejemplo</th></tr></thead><tbody><tr><td><em>ne</em> solo con <em>pouvoir, savoir, oser, cesser</em></td><td><em>Je <strong>ne</strong> puis vous répondre. Elle <strong>n'ose</strong> le dire.</em></td></tr><tr><td><em>ne</em> explétif (no niega)</td><td><em>Avant qu'il <strong>ne</strong> soit trop tard.</em></td></tr><tr><td><em>puis-je</em> en vez de <em>est-ce que je peux</em></td><td><em>Puis-je vous interrompre ?</em></td></tr><tr><td><em>nous</em> y negación completa</td><td><em>Nous n'en avons point connaissance.</em> (muy literario)</td></tr><tr><td><em>Veuillez</em> + infinitivo</td><td><em>Veuillez patienter.</em></td></tr></tbody></table><ul><li>El <em>ne</em> explétif aparece tras <em>avant que, à moins que, de peur que, craindre que</em>. No se traduce como «no».</li></ul>",
+   "watch": [
+    {
+     "wrong": "Je crains qu'il ne vienne pas. (para decir «temo que venga»)",
+     "right": "Je crains qu'il ne vienne.",
+     "why": "El ne explétif no niega; para negar se necesita ne… pas."
+    },
+    {
+     "wrong": "Veuillez de patienter.",
+     "right": "Veuillez patienter.",
+     "why": "Veuillez va directo con infinitivo."
+    },
+    {
+     "wrong": "Puis-je-t-il entrer ?",
+     "right": "Puis-je entrer ?",
+     "why": "Puis-je ya es la inversión; no se añade nada."
+    }
+   ]
+  },
+  {
+   "id": "v-familier",
+   "kind": "vocab",
+   "title": "Del familiar al courant",
+   "words": [
+    {
+     "id": "w-familier-1",
+     "en": "le boulot",
+     "es": "la chamba, el trabajo (fam.)",
+     "example": "J'ai trop de boulot cette semaine."
+    },
+    {
+     "id": "w-familier-2",
+     "en": "la bagnole",
+     "es": "el carro (fam.)",
+     "example": "Ta bagnole fait un bruit bizarre."
+    },
+    {
+     "id": "w-familier-3",
+     "en": "le fric",
+     "es": "la lana (fam.)",
+     "example": "Il n'a plus de fric."
+    },
+    {
+     "id": "w-familier-4",
+     "en": "le môme",
+     "es": "el chamaco (fam.)",
+     "example": "Les mômes jouent dans la cour."
+    },
+    {
+     "id": "w-familier-5",
+     "en": "le pote",
+     "es": "el cuate (fam.)",
+     "example": "C'est un pote du lycée."
+    },
+    {
+     "id": "w-familier-6",
+     "en": "bosser",
+     "es": "chambear (fam.)",
+     "example": "Elle bosse le samedi."
+    },
+    {
+     "id": "w-familier-7",
+     "en": "bouffer",
+     "es": "comer, tragar (fam.)",
+     "example": "On bouffe quoi ce soir ?"
+    },
+    {
+     "id": "w-familier-8",
+     "en": "piger",
+     "es": "cachar, entender (fam.)",
+     "example": "Tu piges rien ou quoi ?"
+    },
+    {
+     "id": "w-familier-9",
+     "en": "crevé",
+     "es": "molido, muerto de cansancio (fam.)",
+     "example": "Je suis complètement crevé."
+    },
+    {
+     "id": "w-familier-10",
+     "en": "le bouquin",
+     "es": "el libro (fam.)",
+     "example": "J'ai fini ton bouquin."
+    },
+    {
+     "id": "w-familier-11",
+     "en": "la fringue",
+     "es": "la ropa, la prenda (fam.)",
+     "example": "Elle a des fringues géniales."
+    },
+    {
+     "id": "w-familier-12",
+     "en": "se marrer",
+     "es": "reírse, divertirse (fam.)",
+     "example": "On s'est bien marrés."
+    },
+    {
+     "id": "w-familier-13",
+     "en": "demeurer",
+     "es": "residir (soutenu)",
+     "example": "Il demeure à Lyon."
+    },
+    {
+     "id": "w-familier-14",
+     "en": "l'ouvrage (m.)",
+     "es": "la obra (soutenu)",
+     "example": "Cet ouvrage a marqué son époque."
+    }
+   ]
+  },
+  {
+   "id": "v-verlan",
+   "kind": "vocab",
+   "title": "Verlan y argot (reconocimiento)",
+   "words": [
+    {
+     "id": "w-verlan-1",
+     "en": "la meuf",
+     "es": "la chava (verlan de femme)",
+     "example": "C'est la meuf de mon voisin."
+    },
+    {
+     "id": "w-verlan-2",
+     "en": "le keum",
+     "es": "el chavo (verlan de mec)",
+     "example": "Tu connais ce keum ?"
+    },
+    {
+     "id": "w-verlan-3",
+     "en": "relou",
+     "es": "pesado, fastidioso (verlan de lourd)",
+     "example": "Arrête, t'es relou."
+    },
+    {
+     "id": "w-verlan-4",
+     "en": "chelou",
+     "es": "raro (verlan de louche)",
+     "example": "Ce message est chelou."
+    },
+    {
+     "id": "w-verlan-5",
+     "en": "ouf",
+     "es": "loco, increíble (verlan de fou)",
+     "example": "Ce concert, c'était un truc de ouf."
+    },
+    {
+     "id": "w-verlan-6",
+     "en": "vénère",
+     "es": "enojado (verlan de énervé)",
+     "example": "Le prof était vénère."
+    },
+    {
+     "id": "w-verlan-7",
+     "en": "zarbi",
+     "es": "extraño (verlan de bizarre)",
+     "example": "Il a une coupe zarbi."
+    },
+    {
+     "id": "w-verlan-8",
+     "en": "laisse béton",
+     "es": "olvídalo (verlan de laisse tomber)",
+     "example": "Laisse béton, c'est pas grave."
+    },
+    {
+     "id": "w-verlan-9",
+     "en": "cimer",
+     "es": "gracias (verlan de merci)",
+     "example": "Cimer pour le coup de main."
+    },
+    {
+     "id": "w-verlan-10",
+     "en": "le mec",
+     "es": "el tipo (argot)",
+     "example": "Ce mec est sympa."
+    },
+    {
+     "id": "w-verlan-11",
+     "en": "kiffer",
+     "es": "encantarle a uno (argot)",
+     "example": "Je kiffe cette chanson."
+    },
+    {
+     "id": "w-verlan-12",
+     "en": "le verlan",
+     "es": "habla que invierte sílabas",
+     "example": "Le verlan inverse les syllabes des mots."
+    }
+   ]
+  },
+  {
+   "id": "e-formules",
+   "kind": "expressions",
+   "title": "Fórmulas según el interlocutor",
+   "html": "<table><thead><tr><th>Función</th><th>Familier</th><th>Soutenu</th></tr></thead><tbody><tr><td>Saludar</td><td><em>Salut, ça roule ?</em></td><td><em>Bonjour, Madame.</em></td></tr><tr><td>Pedir</td><td><em>Tu me files un coup de main ?</em></td><td><em>Auriez-vous l'obligeance de m'aider ?</em></td></tr><tr><td>Disculparse</td><td><em>Désolé, c'est ma faute.</em></td><td><em>Je vous prie de bien vouloir m'excuser.</em></td></tr><tr><td>Aceptar</td><td><em>Ça marche !</em></td><td><em>J'accepte avec plaisir.</em></td></tr><tr><td>Rechazar</td><td><em>Non, j'ai la flemme.</em></td><td><em>Je crains de ne pouvoir me joindre à vous.</em></td></tr><tr><td>Despedirse</td><td><em>À plus !</em></td><td><em>Veuillez agréer mes salutations distinguées.</em></td></tr></tbody></table>"
+  },
+  {
+   "id": "s-contractions",
+   "kind": "strategy",
+   "title": "Pronunciación: lo que se come el habla rápida",
+   "html": "<p>Al escuchar francés informal faltan sonidos. Entrena el oído; no hace falta escribirlo así.</p><table><thead><tr><th>Se oye</th><th>Se escribe</th></tr></thead><tbody><tr><td><em>chais pas</em> [ʃepa]</td><td><em>je ne sais pas</em></td></tr><tr><td><em>chuis</em> [ʃɥi]</td><td><em>je suis</em></td></tr><tr><td><em>t'as</em></td><td><em>tu as</em></td></tr><tr><td><em>y a</em> [ja]</td><td><em>il y a</em></td></tr><tr><td><em>p'têt</em></td><td><em>peut-être</em></td></tr><tr><td><em>i' vient</em></td><td><em>il vient</em></td></tr></tbody></table><ul><li>En registro cuidado, en cambio, se hacen más <strong>liaisons</strong>: <em>nous sommes‿arrivés</em>.</li></ul>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Reconstruye el courant",
+   "instructions": "Reescribe la frase familiar en registro courant (frase completa).",
+   "topic": "g-oral",
+   "items": [
+    {
+     "id": "A1",
+     "type": "fix",
+     "prompt": "Je sais pas.",
+     "answers": [
+      "Je ne sais pas."
+     ],
+     "explain": "Se restituye ne."
+    },
+    {
+     "id": "A2",
+     "type": "fix",
+     "prompt": "Y a personne.",
+     "answers": [
+      "Il n'y a personne."
+     ],
+     "explain": "Il y a + ne… personne."
+    },
+    {
+     "id": "A3",
+     "type": "fix",
+     "prompt": "Faut que tu viennes.",
+     "answers": [
+      "Il faut que tu viennes."
+     ],
+     "explain": "Se restituye il."
+    },
+    {
+     "id": "A4",
+     "type": "fix",
+     "prompt": "T'as vu ça ?",
+     "answers": [
+      "Tu as vu ça ?"
+     ],
+     "explain": "T' = tu en habla familiar."
+    },
+    {
+     "id": "A5",
+     "type": "fix",
+     "prompt": "Mon frère, il bosse jamais le samedi.",
+     "answers": [
+      "Mon frère ne travaille jamais le samedi."
+     ],
+     "explain": "Sin repetir sujeto; bosser → travailler; ne… jamais."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Nous, on ___ (être) d'accord.",
+     "answers": [
+      "est"
+     ],
+     "explain": "On + tercera persona."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Ce ___ pas vrai ! (être, con la negación completa del courant)",
+     "answers": [
+      "n'est"
+     ],
+     "explain": "Courant: ce n'est pas (familiar: c'est pas)."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "¿Qué registro es?",
+   "instructions": "Elige la opción correcta.",
+   "topic": "g-oral",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "Laquelle est familière ?",
+     "options": [
+      "J'en ai rien à faire.",
+      "Cela m'est indifférent.",
+      "Ça ne m'intéresse pas."
+     ],
+     "answer": 0,
+     "explain": "Sin ne y expresión coloquial."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "Dans un courrier à un juge, on écrit :",
+     "options": [
+      "Je ne puis accepter cette décision.",
+      "J'peux pas accepter ça.",
+      "On accepte pas, c'est tout."
+     ],
+     "answer": 0,
+     "explain": "Registro soutenu."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "« Faut pas pousser ! » équivaut, en courant, à :",
+     "options": [
+      "Il ne faut pas exagérer.",
+      "Il faut pousser la porte.",
+      "Je ne peux pas pousser."
+     ],
+     "answer": 0,
+     "explain": "Expresión: no hay que pasarse."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "Entre amis, pour proposer de partir :",
+     "options": [
+      "On y va ?",
+      "Souhaiteriez-vous que nous partions ?",
+      "Veuillez prendre congé."
+     ],
+     "answer": 0,
+     "explain": "On y va = ¿nos vamos?"
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Quelle phrase est soutenue ?",
+     "options": [
+      "Nous vous saurions gré de votre réponse.",
+      "Réponds vite, hein.",
+      "Tu nous réponds quand ?"
+     ],
+     "answer": 0,
+     "explain": "Savoir gré = agradecer (formal)."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "On avons fini.",
+     "answers": [
+      "On a fini."
+     ],
+     "explain": "On lleva verbo en singular."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Preguntas en registro",
+   "instructions": "Completa o elige.",
+   "topic": "g-questions",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Le ministre viendra-___-il demain ?",
+     "answers": [
+      "t"
+     ],
+     "explain": "-t- entre dos vocales."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "___-je vous poser une question ? (pouvoir, forma soutenue)",
+     "answers": [
+      "Puis"
+     ],
+     "explain": "Puis-je es la forma cuidada."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Que ___-vous exactement ? (vouloir, presente, vous)",
+     "answers": [
+      "voulez"
+     ],
+     "explain": "Inversión verbo-pronombre."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "La version soutenue de « Tu pars quand ? » est :",
+     "options": [
+      "Quand partez-vous ?",
+      "Quand est-ce que tu pars ?",
+      "Tu pars quand ça ?"
+     ],
+     "answer": 0,
+     "explain": "Inversión y vouvoiement."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "La version courante de « Tu fais quoi ? » est :",
+     "options": [
+      "Qu'est-ce que tu fais ?",
+      "Que fais-tu donc, je vous prie ?",
+      "Quoi tu fais ?"
+     ],
+     "answer": 0,
+     "explain": "Est-ce que = registro neutro."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Les invités sont-les arrivés ?",
+     "answers": [
+      "Les invités sont-ils arrivés ?"
+     ],
+     "explain": "El pronombre repetido es sujeto: ils."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Aime elle le théâtre ?",
+     "answers": [
+      "Aime-t-elle le théâtre ?"
+     ],
+     "explain": "-t- y guiones."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Formas cuidadas",
+   "instructions": "Completa.",
+   "topic": "g-soutenu",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "___ patienter quelques instants. (vouloir, imperativo formal)",
+     "answers": [
+      "Veuillez"
+     ],
+     "explain": "Veuillez + infinitivo."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Partons avant qu'il ___ soit trop tard. (partícula que no niega)",
+     "answers": [
+      "ne"
+     ],
+     "explain": "Ne explétif."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Elle n'___ le contredire. (oser, presente, sin pas)",
+     "answers": [
+      "ose"
+     ],
+     "explain": "Con oser puede usarse solo ne."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "Dans « Je crains qu'il ne pleuve », on craint :",
+     "options": [
+      "qu'il pleuve",
+      "qu'il ne pleuve pas",
+      "qu'il ait plu"
+     ],
+     "answer": 0,
+     "explain": "El ne explétif no niega."
+    },
+    {
+     "id": "D5",
+     "type": "choice",
+     "prompt": "« Je ne saurais vous dire » signifie :",
+     "options": [
+      "je ne peux pas vous dire",
+      "je ne veux jamais vous parler",
+      "je le sais parfaitement"
+     ],
+     "answer": 0,
+     "explain": "Condicional de savoir = no sabría."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Je vous prie de bien vouloir m'___ pour ce retard. (excuser)",
+     "answers": [
+      "excuser"
+     ],
+     "explain": "Vouloir + infinitivo."
+    },
+    {
+     "id": "D7",
+     "type": "fix",
+     "prompt": "Veuillez de signer le formulaire.",
+     "answers": [
+      "Veuillez signer le formulaire."
+     ],
+     "explain": "Sin preposición."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Familiar ↔ courant",
+   "instructions": "Elige el equivalente.",
+   "topic": "v-familier",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "« Je suis crevé » signifie :",
+     "options": [
+      "Je suis très fatigué.",
+      "Je suis blessé.",
+      "Je suis fâché."
+     ],
+     "answer": 0,
+     "explain": "Crevé = agotado."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "« Il n'a plus de fric » : il n'a plus :",
+     "options": [
+      "d'argent",
+      "de travail",
+      "de voiture"
+     ],
+     "answer": 0,
+     "explain": "Fric = dinero."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Le mot courant pour « bouquin » est :",
+     "options": [
+      "livre",
+      "bureau",
+      "bouquet"
+     ],
+     "answer": 0,
+     "explain": "Bouquin = libro."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "« Bosser » en registre courant : ___.",
+     "answers": [
+      "travailler"
+     ],
+     "explain": "Bosser = travailler."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "« Une bagnole » en registre courant : une ___.",
+     "answers": [
+      "voiture"
+     ],
+     "explain": "Bagnole = voiture."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "« Les mômes » en registre courant : les ___.",
+     "answers": [
+      "enfants"
+     ],
+     "explain": "Môme = enfant."
+    },
+    {
+     "id": "E7",
+     "type": "choice",
+     "prompt": "« On s'est bien marrés » veut dire :",
+     "options": [
+      "on s'est bien amusés",
+      "on s'est bien mariés",
+      "on s'est bien disputés"
+     ],
+     "answer": 0,
+     "explain": "Se marrer = divertirse; no confundir con se marier."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Verlan y argot",
+   "instructions": "Reconoce la palabra estándar.",
+   "topic": "v-verlan",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "« Meuf » vient du mot ___.",
+     "answers": [
+      "femme"
+     ],
+     "explain": "Fem-me → meuf."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "« Relou » vient du mot ___.",
+     "answers": [
+      "lourd"
+     ],
+     "explain": "Lourd → relou."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "« Chelou » vient du mot ___.",
+     "answers": [
+      "louche"
+     ],
+     "explain": "Louche = sospechoso."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "« Ouf » vient du mot ___.",
+     "answers": [
+      "fou"
+     ],
+     "explain": "Fou → ouf."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "« Il est trop vénère » signifie qu'il est :",
+     "options": [
+      "énervé",
+      "vénéré",
+      "amoureux"
+     ],
+     "answer": 0,
+     "explain": "Vénère = énervé, no «venerado»."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "« Laisse béton » veut dire :",
+     "options": [
+      "laisse tomber",
+      "pose le béton",
+      "laisse-moi entrer"
+     ],
+     "answer": 0,
+     "explain": "Verlan de tomber."
+    },
+    {
+     "id": "F7",
+     "type": "choice",
+     "prompt": "« Je kiffe » exprime :",
+     "options": [
+      "le plaisir",
+      "la peur",
+      "l'ennui"
+     ],
+     "answer": 0,
+     "explain": "Kiffer = encantar."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la oración.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "service ",
+      "un",
+      "demander",
+      "vous",
+      "Puis-je"
+     ],
+     "answers": [
+      "Puis-je vous demander un service ?"
+     ],
+     "explain": "Inversión formal."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "notre",
+      "lettre ",
+      "directeur",
+      "Le",
+      "reçu",
+      "a-t-il"
+     ],
+     "answers": [
+      "Le directeur a-t-il reçu notre lettre ?"
+     ],
+     "explain": "Inversión compleja."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "la",
+      "se",
+      "retrouve",
+      "devant",
+      "gare",
+      "On"
+     ],
+     "answers": [
+      "On se retrouve devant la gare."
+     ],
+     "explain": "On = nosotros."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "instants",
+      "quelques",
+      "patienter",
+      "Veuillez"
+     ],
+     "answers": [
+      "Veuillez patienter quelques instants."
+     ],
+     "explain": "Imperativo formal."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Je",
+      "vous",
+      "ne",
+      "saurais",
+      "répondre"
+     ],
+     "answers": [
+      "Je ne saurais vous répondre."
+     ],
+     "explain": "Condicional de cortesía."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "faut",
+      "ne",
+      "Il",
+      "exagérer",
+      "pas"
+     ],
+     "answers": [
+      "Il ne faut pas exagérer."
+     ],
+     "explain": "Versión cuidada de «faut pas pousser»."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Escribe la oración en francés en el registro indicado.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "(familiar) No sé.",
+     "answers": [
+      "Je sais pas.",
+      "J'sais pas.",
+      "Chais pas."
+     ],
+     "explain": "Familiar sin ne."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "(formal) ¿Puedo interrumpirlo?",
+     "answers": [
+      "Puis-je vous interrompre?"
+     ],
+     "explain": "Puis-je."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "(courant) ¿Nos vamos? (con on)",
+     "answers": [
+      "On y va?",
+      "Est-ce qu'on y va?",
+      "On s'en va?"
+     ],
+     "explain": "On = nosotros."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "(formal) Espere, por favor.",
+     "answers": [
+      "Veuillez patienter.",
+      "Veuillez attendre.",
+      "Veuillez patienter, s'il vous plaît.",
+      "Veuillez patienter, je vous prie."
+     ],
+     "explain": "Veuillez + infinitivo."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "(familiar) Estoy muerto de cansancio.",
+     "answers": [
+      "Je suis crevé.",
+      "Je suis crevée.",
+      "Chuis crevé.",
+      "Chuis crevée."
+     ],
+     "explain": "Crevé."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "(courant) No hay nadie.",
+     "answers": [
+      "Il n'y a personne."
+     ],
+     "explain": "Il n'y a + personne, sin pas."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Registros y matices.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "fix",
+     "prompt": "Je sais pas où est-ce que tu vas.",
+     "answers": [
+      "Je ne sais pas où tu vas."
+     ],
+     "explain": "Pregunta indirecta: sin est-ce que y con ne."
+    },
+    {
+     "id": "M2",
+     "type": "choice",
+     "prompt": "À son patron, on dit plutôt :",
+     "options": [
+      "Pourriez-vous m'accorder un moment ?",
+      "T'as deux minutes ?",
+      "File-moi un moment."
+     ],
+     "answer": 0,
+     "explain": "Registro cuidado."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Avant qu'il ne ___ (partir), je voudrais lui parler.",
+     "answers": [
+      "parte"
+     ],
+     "explain": "Avant que + subjuntivo, con ne explétif."
+    },
+    {
+     "id": "M4",
+     "type": "translate",
+     "prompt": "(familiar) Ese mensaje es raro. (usa verlan)",
+     "answers": [
+      "Ce message est chelou.",
+      "Il est chelou, ce message.",
+      "C'est chelou, ce message."
+     ],
+     "explain": "Chelou = louche."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Il se peut qu'elle n'___ (avoir, subjonctif passé) pas compris ton argot.",
+     "answers": [
+      "ait"
+     ],
+     "explain": "Repaso: subjuntivo pasado."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "Sans doute ___ pas l'habitude de ce langage.",
+     "options": [
+      "n'a-t-elle",
+      "elle n'a-t",
+      "n'est-elle"
+     ],
+     "answer": 0,
+     "explain": "Repaso: inversión tras sans doute: n'a-t-elle pas."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Bien qu'on ___ (être) amis, je vous vouvoie au travail.",
+     "answers": [
+      "soit"
+     ],
+     "explain": "Repaso: bien que + subjuntivo."
+    },
+    {
+     "id": "M8",
+     "type": "choice",
+     "prompt": "Laquelle est la plus soutenue ?",
+     "options": [
+      "Il demeure à Paris.",
+      "Il habite à Paris.",
+      "Il crèche à Paris."
+     ],
+     "answer": 0,
+     "explain": "Demeurer es soutenu; crécher, argot."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe de 250 a 350 palabras. Perdiste el tren y no llegarás a tiempo. Redacta primero un mensaje a un amigo cercano (familiar) y después un correo a tu jefa (soutenu) contando lo mismo.",
+   "targets": [
+    "cambio de registro",
+    "sintaxis familiar",
+    "fórmulas formales",
+    "ne explétif"
+   ],
+   "checklist": [
+    "El mensaje usa al menos tres rasgos familiares",
+    "Dos palabras del vocabulario familiar",
+    "El correo conserva siempre ne",
+    "Una inversión o veuillez",
+    "Una fórmula de despedida formal",
+    "Entre 250 y 350 palabras"
+   ],
+   "model": "Message à Lucas\n\nSalut Lucas ! Tu vas pas me croire : j'ai raté le train. Chuis resté coincé dans le métro pendant vingt minutes, y avait une panne ou un truc du genre. Du coup, je peux pas être là à sept heures. Le prochain part que dans deux heures, c'est trop relou. Commencez à bouffer sans moi, sérieux, faut pas m'attendre. Et dis à ta sœur que j'ai son bouquin, je lui file ce soir. T'es pas vénère, j'espère ? Je te paie un verre pour me faire pardonner. À toute !\n\nCourriel à la directrice\n\nObjet : retard à la réunion de ce matin\n\nMadame la Directrice,\n\nJe me permets de vous informer que je ne pourrai malheureusement pas arriver à l'heure à la réunion prévue à neuf heures. En raison d'une interruption du trafic sur la ligne du métro, j'ai manqué le train qui devait me conduire au siège. Le prochain départ n'étant prévu que dans deux heures, je ne serai présent qu'en fin de matinée.\n\nJe vous prie de bien vouloir excuser ce contretemps, dont je mesure la gêne. Afin que la séance ne soit pas retardée, j'ai transmis mes documents à Madame Perrin, qui a accepté de présenter nos résultats avant que je ne vous rejoigne. Si vous le jugez préférable, je pourrais également participer par téléphone depuis la gare.\n\nPuis-je vous demander de m'indiquer l'option qui vous conviendrait ? Je demeure à votre entière disposition pour tout renseignement complémentaire.\n\nVeuillez agréer, Madame la Directrice, l'expression de mes salutations distinguées.\n\nJulien Morel"
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe de 250 a 350 palabras: ¿el verlan y el argot empobrecen la lengua o la enriquecen? Da tu opinión con ejemplos.",
+   "targets": [
+    "registro courant cuidado",
+    "vocabulario de registros",
+    "modalización"
+   ],
+   "checklist": [
+    "Registro cuidado y constante",
+    "Al menos tres ejemplos de argot o verlan entre comillas",
+    "Una concesión",
+    "Una expresión de modalización",
+    "Conclusión clara",
+    "Entre 250 y 350 palabras"
+   ],
+   "model": "Faut-il s'inquiéter lorsqu'un adolescent déclare qu'un film est « trop ouf » ou qu'un professeur est « vénère » ? Certains adultes voient dans ces mots le signe d'un appauvrissement de la langue. Je ne partage pas entièrement ce point de vue.\n\nIl faut d'abord rappeler que l'argot n'a rien de nouveau. Chaque génération, chaque métier et chaque quartier ont inventé des termes pour se reconnaître. Le verlan lui-même, qui consiste à inverser les syllabes, existait bien avant les chansons qui l'ont rendu célèbre. Certains mots, comme « meuf » ou « relou », sont désormais compris par une grande partie de la population. Ils figurent même dans des dictionnaires.\n\nDe plus, jouer avec les syllabes exige une réelle habileté. Transformer « louche » en « chelou » suppose que l'on entende clairement les sons et que l'on en dispose à sa guise. Il me semble donc difficile de parler de pauvreté.\n\nCertes, un problème se pose lorsque la personne ne connaît qu'un seul registre. Un candidat qui, en entretien, affirmerait « kiffer » le poste risquerait fort de ne pas être recruté. La richesse linguistique ne réside pas dans le choix d'un niveau de langue, mais dans la capacité à passer de l'un à l'autre selon l'interlocuteur.\n\nIl se peut que certaines expressions disparaissent aussi vite qu'elles sont apparues, et cela n'a rien de grave. D'autres resteront et rejoindront peut-être le vocabulaire courant, comme tant de mots autrefois jugés vulgaires.\n\nEn définitive, plutôt que d'interdire l'argot, l'école gagnerait à le comparer avec la langue soutenue. Les élèves apprendraient ainsi que chaque formule a sa place, et qu'en changer est une compétence précieuse."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Une langue, plusieurs voix",
+   "intro": "Lee esta crónica sobre los registros del francés.",
+   "paragraphs": [
+    "Inès a vingt-six ans et travaille comme avocate stagiaire dans un cabinet de Marseille. Un mardi ordinaire suffit à montrer combien de langues françaises elle parle sans même y penser. À huit heures, dans le bus, elle envoie un message vocal à son frère : « T'as vu l'heure ? Chuis à la bourre, faut que je te laisse. » À neuf heures, elle salue l'associé principal d'un « Bonjour, Maître, avez-vous pu prendre connaissance du dossier ? ». À midi, elle raconte sa matinée à une collègue en mêlant les deux, sans que ni l'une ni l'autre s'en étonne.",
+    "Les linguistes appellent registres, ou niveaux de langue, ces manières différentes de dire la même chose. On en distingue généralement trois. Le registre familier est celui de l'intimité : la négation y perd son « ne », les phrases sont courtes et le vocabulaire se renouvelle vite. Le registre courant convient à la plupart des situations de la vie sociale. Le registre soutenu, enfin, est réservé aux discours officiels, à certaines lettres et à la littérature ; il affectionne l'inversion, les termes rares et les formules de politesse élaborées.",
+    "Il serait faux de croire que le premier serait mauvais et le dernier excellent. Chacun répond à une situation. Employer le soutenu à la table familiale peut sembler aussi déplacé que de dire « salut » à un tribunal. Un père qui demanderait à sa fille : « Aurais-tu l'obligeance de me passer le sel ? » passerait pour un plaisantin, ou pour quelqu'un de très fâché. L'ironie naît souvent de ce décalage.",
+    "La difficulté, pour un étranger, est qu'il apprend d'abord une langue assez neutre, puis découvre dans la rue des mots qu'aucun cours ne lui avait enseignés. Le verlan en est l'exemple le plus connu. En inversant les syllabes, il transforme « merci » en « cimer » et « énervé » en « vénère ». À l'origine, il permettait de parler sans être compris des adultes. Une fois adopté par tout le monde, un mot perd cette fonction, et les jeunes en inventent un autre ; certains sont même « reverlanisés ».",
+    "Faut-il apprendre à parler ainsi ? Il vaut mieux, sans doute, le comprendre avant de l'imiter. Un terme familier mal placé produit un effet bien plus fâcheux qu'une phrase un peu trop sage. Écoutez, observez qui dit quoi à qui, et commencez par le registre courant : on vous pardonnera toujours d'être poli.",
+    "L'écrit brouille encore un peu les frontières. Un message sur un téléphone ressemble à une conversation : on y abrège, on y oublie les points, on y ajoute des images. Un courriel professionnel, lui, obéit à d'autres attentes. Entre les deux, beaucoup hésitent. Faut-il commencer par « Bonjour » ou par « Madame, Monsieur » ? Peut-on terminer par « Bonne journée » ? Il n'existe pas de règle absolue, mais une précaution reste utile : quand on ne connaît pas son destinataire, mieux vaut choisir la formule la plus respectueuse. La personne qui répond indiquera souvent, par sa propre manière d'écrire, le ton qu'elle souhaite adopter.",
+    "Le soir, Inès appelle sa grand-mère. Sa voix ralentit, les « ne » reviennent, et elle choisit ses mots avec soin. Personne ne le lui a demandé. C'est simplement sa façon de dire qu'elle l'aime."
+   ],
+   "glossary": [
+    {
+     "en": "à la bourre",
+     "es": "con prisa, atrasado (fam.)"
+    },
+    {
+     "en": "un cabinet",
+     "es": "un despacho"
+    },
+    {
+     "en": "affectionner",
+     "es": "tener predilección por"
+    },
+    {
+     "en": "déplacé",
+     "es": "fuera de lugar"
+    },
+    {
+     "en": "un plaisantin",
+     "es": "un bromista"
+    },
+    {
+     "en": "le décalage",
+     "es": "el desfase"
+    },
+    {
+     "en": "fâcheux",
+     "es": "molesto, desafortunado"
+    },
+    {
+     "en": "sage",
+     "es": "formal, prudente"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Combien de registres distingue-t-on généralement ?",
+     "options": [
+      "Trois",
+      "Deux",
+      "Cinq"
+     ],
+     "answer": 0,
+     "explain": "Familier, courant, soutenu."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Inès parle à son associé comme à son frère.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Con él usa registro cuidado."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Quel trait caractérise le registre familier ?",
+     "options": [
+      "La disparition du « ne »",
+      "L'inversion systématique",
+      "Les formules de politesse élaborées"
+     ],
+     "answer": 0,
+     "explain": "Segundo párrafo."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Pour l'auteur, le registre soutenu est toujours le meilleur.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Cada registro responde a una situación."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Quel était le but du verlan à l'origine ?",
+     "options": [
+      "Ne pas être compris des adultes",
+      "Enrichir les dictionnaires",
+      "Écrire des poèmes"
+     ],
+     "answer": 0,
+     "explain": "Cuarto párrafo."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Que conseille l'auteur à un étranger ?",
+     "options": [
+      "Comprendre avant d'imiter",
+      "Parler verlan dès le début",
+      "N'employer que le soutenu"
+     ],
+     "answer": 0,
+     "explain": "Quinto párrafo."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Avec sa grand-mère, Inès surveille son langage.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Último párrafo."
+    },
+    {
+     "id": "R8",
+     "type": "gap",
+     "prompt": "Le mot « cimer » est le verlan de « ___ ».",
+     "answers": [
+      "merci"
+     ],
+     "explain": "Cuarto párrafo."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Au téléphone avec l'agence",
+   "intro": "Chloé habla con su amigo y después atiende una llamada formal.",
+   "lines": [
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "Alors, cet appart, t'en es où ?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "J'attends que l'agence me rappelle. Franchement, c'est relou."
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "Laisse béton, y en a d'autres."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Pas à ce prix-là ! Attends, ça sonne. Allô ?"
+    },
+    {
+     "who": "Mme Girard",
+     "voice": "glassy",
+     "text": "Bonjour, Madame. Je suis Madame Girard, de l'agence du Port. Puis-je vous parler un instant ?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Bien sûr, je vous écoute."
+    },
+    {
+     "who": "Mme Girard",
+     "voice": "glassy",
+     "text": "Votre dossier a été retenu. Cependant, il nous manque un justificatif de domicile."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Je vous l'envoie dès ce soir. Faudrait-il autre chose ?"
+    },
+    {
+     "who": "Mme Girard",
+     "voice": "glassy",
+     "text": "Non, rien d'autre. Veuillez simplement nous le transmettre avant qu'il ne soit trop tard."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "C'est noté. Je vous remercie de votre appel."
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "Waouh, tu parles comme une ministre !"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Arrête, mon dossier est retenu ! On va fêter ça ce soir ?"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Qu'attend Chloé au début ?",
+     "options": [
+      "L'appel d'une agence",
+      "Un colis",
+      "Un message de sa mère"
+     ],
+     "answer": 0,
+     "explain": "L'agence me rappelle."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Que conseille Thomas ?",
+     "options": [
+      "De laisser tomber",
+      "De rappeler tout de suite",
+      "De payer plus"
+     ],
+     "answer": 0,
+     "explain": "Laisse béton = laisse tomber."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Madame Girard annonce que le dossier est refusé.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "A été retenu."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Quel document manque ?",
+     "options": [
+      "Un justificatif de domicile",
+      "Une fiche de paie",
+      "Une pièce d'identité"
+     ],
+     "answer": 0,
+     "explain": "Lo pide la agencia."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Chloé garde le même registre avec Thomas et avec Madame Girard.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Cambia a registro cuidado."
+    },
+    {
+     "id": "L6",
+     "type": "gap",
+     "prompt": "Thomas dit que Chloé parle comme une ___.",
+     "answers": [
+      "ministre"
+     ],
+     "explain": "Por su registro formal."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Laisse béton, y en a d'autres.",
+     "answers": [
+      "Laisse béton, y en a d'autres."
+     ],
+     "explain": "Familiar: laisse tomber, il y en a."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Puis-je vous parler un instant ?",
+     "answers": [
+      "Puis-je vous parler un instant ?"
+     ],
+     "explain": "Inversión formal."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Il nous manque un justificatif de domicile.",
+     "answers": [
+      "Il nous manque un justificatif de domicile."
+     ],
+     "explain": "Il manque: falta."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Veuillez nous le transmettre avant qu'il ne soit trop tard.",
+     "answers": [
+      "Veuillez nous le transmettre avant qu'il ne soit trop tard."
+     ],
+     "explain": "Veuillez y ne explétif."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Invita a un amigo a salir en registro familiar.",
+     "questions": [
+      "Tu fais quoi ce soir ?",
+      "Ça te dit de sortir ?",
+      "On se retrouve où ?"
+     ],
+     "model": "Salut ! Tu fais quoi ce soir ? Moi, j'ai fini le boulot et j'ai la dalle. Ça te dit d'aller bouffer un truc avec des potes ? On se retrouve devant le métro vers huit heures. T'inquiète, c'est pas cher.",
+     "checklist": [
+      "On y sintaxis sin ne",
+      "Dos palabras familiares",
+      "Hora y lugar"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Llama a una institución para pedir una cita, en registro soutenu.",
+     "questions": [
+      "Que puis-je faire pour vous ?",
+      "Quand seriez-vous disponible ?",
+      "Quel est l'objet de votre visite ?"
+     ],
+     "model": "Bonjour, Monsieur. Je me permets de vous appeler afin de solliciter un rendez-vous. Serait-il possible de rencontrer un conseiller jeudi matin ? Je souhaiterais examiner mon dossier. Je vous remercie par avance.",
+     "checklist": [
+      "Je me permets de…",
+      "Condicional de cortesía",
+      "Despedida formal"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Explica a un extranjero qué es el verlan, en registro courant.",
+     "questions": [
+      "C'est quoi, le verlan ?",
+      "Vous pouvez donner un exemple ?",
+      "Faut-il l'utiliser ?"
+     ],
+     "model": "Le verlan, c'est une façon de parler qui inverse les syllabes. Par exemple, « fou » devient « ouf » et « louche » devient « chelou ». Il vaut mieux le comprendre, mais on n'est pas obligé de l'utiliser, surtout au travail.",
+     "checklist": [
+      "Dos ejemplos",
+      "Registro neutro y completo",
+      "Un consejo"
+     ]
+    }
+   ],
+   "repeat": [
+    "Je ne sais pas ce que tu veux.",
+    "Chais pas, on verra bien.",
+    "Puis-je vous poser une question ?",
+    "Veuillez patienter quelques instants.",
+    "Le directeur viendra-t-il demain ?",
+    "C'est un truc de ouf !"
+   ]
+  }
+ }
+}

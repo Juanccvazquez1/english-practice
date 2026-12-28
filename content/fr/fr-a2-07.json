@@ -1,0 +1,1451 @@
+{
+ "id": "fr-a2-07",
+ "level": "A2",
+ "n": 7,
+ "title": "Mon quartier",
+ "goals": [
+  "Describir tu barrio y los servicios que tiene.",
+  "Sustituir lugares con el pronombre y.",
+  "Sustituir cantidades y complementos con de usando en.",
+  "Comparar barrios y ciudades con plus, moins, aussi, autant, meilleur y mieux.",
+  "Destacar lo máximo y lo mínimo con el superlativo."
+ ],
+ "learn": [
+  {
+   "id": "g-y",
+   "kind": "grammar",
+   "title": "El pronombre y (ahí, en eso)",
+   "html": "<p><strong>y</strong> sustituye un lugar ya mencionado (introducido por <em>à, dans, chez, sur, en</em>) para no repetirlo. También sustituye <em>à + cosa</em> (<em>penser à</em>).</p><table><thead><tr><th>Frase completa</th><th>Con y</th></tr></thead><tbody><tr><td>Je vais <strong>à la piscine</strong>.</td><td>J'<strong>y</strong> vais.</td></tr><tr><td>Tu habites <strong>dans ce quartier</strong>?</td><td>Tu <strong>y</strong> habites?</td></tr><tr><td>Nous n'allons pas <strong>au marché</strong>.</td><td>Nous n'<strong>y</strong> allons pas.</td></tr><tr><td>Je vais aller <strong>à la mairie</strong>.</td><td>Je vais <strong>y</strong> aller.</td></tr><tr><td>Elle pense <strong>à son déménagement</strong>.</td><td>Elle <strong>y</strong> pense.</td></tr></tbody></table><ul><li>Va <strong>antes del verbo conjugado</strong>; si hay infinitivo, antes del infinitivo.</li><li>Negación: <em>n'y ... pas</em>.</li><li>Expresiones: <em>On y va!</em> (¡Vamos!), <em>Il y a</em> (hay).</li></ul>",
+   "watch": [
+    {
+     "wrong": "Je vais.",
+     "right": "J'y vais.",
+     "why": "En español basta con 'voy'; en francés aller necesita un destino o y."
+    },
+    {
+     "wrong": "Je vais y à pied.",
+     "right": "J'y vais à pied.",
+     "why": "y va antes del verbo conjugado."
+    },
+    {
+     "wrong": "Je n'y pas vais.",
+     "right": "Je n'y vais pas.",
+     "why": "pas va después del verbo."
+    }
+   ]
+  },
+  {
+   "id": "g-en",
+   "kind": "grammar",
+   "title": "El pronombre en (de eso, una cantidad)",
+   "html": "<p><strong>en</strong> sustituye <em>du, de la, des, de + cosa</em> o el nombre que sigue a un número o una cantidad. En español muchas veces no se dice nada; en francés es obligatorio.</p><table><thead><tr><th>Frase completa</th><th>Con en</th></tr></thead><tbody><tr><td>Il y a <strong>des cafés</strong>.</td><td>Il y <strong>en</strong> a.</td></tr><tr><td>J'ai <strong>deux boulangeries</strong> près de chez moi.</td><td>J'<strong>en</strong> ai <strong>deux</strong>.</td></tr><tr><td>Il y a beaucoup <strong>de bruit</strong>.</td><td>Il y <strong>en</strong> a beaucoup.</td></tr><tr><td>Je n'ai pas <strong>de jardin</strong>.</td><td>Je n'<strong>en</strong> ai pas.</td></tr><tr><td>Tu parles <strong>de ton quartier</strong>?</td><td>Tu <strong>en</strong> parles?</td></tr></tbody></table><ul><li>El número o la cantidad se quedan al final: <em>J'en veux trois.</em></li><li>Con <em>un / une</em> afirmativo se repite: <em>J'en ai un.</em> En negativo no: <em>Je n'en ai pas.</em></li></ul>",
+   "watch": [
+    {
+     "wrong": "Des parcs? Il y a trois.",
+     "right": "Des parcs? Il y en a trois.",
+     "why": "Con un número sin sustantivo hace falta en."
+    },
+    {
+     "wrong": "Tu as un vélo? Oui, j'ai un.",
+     "right": "Tu as un vélo? Oui, j'en ai un.",
+     "why": "en recupera la idea de vélo."
+    },
+    {
+     "wrong": "Je n'en ai pas un.",
+     "right": "Je n'en ai pas.",
+     "why": "En negativo no se añade un/une."
+    }
+   ]
+  },
+  {
+   "id": "g-comparatif",
+   "kind": "grammar",
+   "title": "Comparar: plus, moins, aussi, autant",
+   "html": "<p>Con adjetivos y adverbios: <em>plus / moins / aussi ... que</em>. Con sustantivos: <em>plus de / moins de / autant de ... que</em>.</p><table><thead><tr><th>Qué comparas</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Adjetivo</td><td>Lyon est <strong>plus calme que</strong> Paris.</td></tr><tr><td>Adverbio</td><td>Ici, on circule <strong>moins vite qu'</strong>en banlieue.</td></tr><tr><td>Sustantivo</td><td>Il y a <strong>plus de</strong> parcs <strong>qu'</strong>ici.</td></tr><tr><td>Igualdad (sustantivo)</td><td>Il y a <strong>autant de</strong> bruit <strong>que</strong> chez moi.</td></tr><tr><td>Verbo</td><td>Le bus coûte <strong>autant que</strong> le métro.</td></tr></tbody></table><ul><li><em>bon</em> (adjetivo) &rarr; <strong>meilleur(e)</strong>: <em>Ce pain est meilleur.</em></li><li><em>bien</em> (adverbio) &rarr; <strong>mieux</strong>: <em>Ici, je dors mieux.</em></li></ul>",
+   "watch": [
+    {
+     "wrong": "Ma rue est plus calme de la tienne.",
+     "right": "Ma rue est plus calme que la tienne.",
+     "why": "'Más ... que' es siempre plus ... que ante otra cosa."
+    },
+    {
+     "wrong": "Cette boulangerie est plus bonne.",
+     "right": "Cette boulangerie est meilleure.",
+     "why": "bon tiene comparativo irregular: meilleur."
+    },
+    {
+     "wrong": "Je dors meilleur ici.",
+     "right": "Je dors mieux ici.",
+     "why": "Con un verbo se usa mieux, no meilleur."
+    }
+   ]
+  },
+  {
+   "id": "g-superlatif",
+   "kind": "grammar",
+   "title": "El superlativo: le plus, le moins, le meilleur",
+   "html": "<p>Se forma con <strong>le / la / les + plus / moins + adjetivo</strong>. El grupo de referencia va con <strong>de</strong>.</p><table><thead><tr><th>Forma</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Adjetivo antes del nombre</td><td>C'est <strong>la plus belle</strong> place <strong>de</strong> la ville.</td></tr><tr><td>Adjetivo después del nombre</td><td>C'est le quartier <strong>le plus calme de</strong> la ville.</td></tr><tr><td>bon</td><td>C'est <strong>le meilleur</strong> café <strong>du</strong> quartier.</td></tr><tr><td>mieux</td><td>C'est ici que je travaille <strong>le mieux</strong>.</td></tr><tr><td>Con sustantivo</td><td>C'est la rue où il y a <strong>le plus de</strong> magasins.</td></tr></tbody></table><ul><li>Si el adjetivo va después, el artículo se repite: <em>la ville la plus chère</em>.</li></ul>",
+   "watch": [
+    {
+     "wrong": "C'est le quartier plus calme.",
+     "right": "C'est le quartier le plus calme.",
+     "why": "Se repite el artículo antes de plus."
+    },
+    {
+     "wrong": "C'est la plus grande place dans la ville.",
+     "right": "C'est la plus grande place de la ville.",
+     "why": "Después del superlativo se usa de."
+    },
+    {
+     "wrong": "C'est le plus bon restaurant.",
+     "right": "C'est le meilleur restaurant.",
+     "why": "le plus bon no existe."
+    }
+   ]
+  },
+  {
+   "id": "v-services",
+   "kind": "vocab",
+   "title": "Los servicios del barrio",
+   "html": "<p>Aprende cada palabra con su artículo.</p>",
+   "words": [
+    {
+     "id": "w-boulangerie",
+     "en": "la boulangerie",
+     "es": "la panadería",
+     "example": "La boulangerie ouvre à sept heures."
+    },
+    {
+     "id": "w-mairie",
+     "en": "la mairie",
+     "es": "la alcaldía, el ayuntamiento",
+     "example": "La mairie est sur la grande place."
+    },
+    {
+     "id": "w-poste",
+     "en": "la poste",
+     "es": "la oficina de correos",
+     "example": "J'envoie un colis à la poste."
+    },
+    {
+     "id": "w-bibliotheque",
+     "en": "la bibliothèque",
+     "es": "la biblioteca",
+     "example": "La bibliothèque est gratuite."
+    },
+    {
+     "id": "w-piscine",
+     "en": "la piscine",
+     "es": "la alberca",
+     "example": "Il y a une piscine près du stade."
+    },
+    {
+     "id": "w-laverie",
+     "en": "la laverie",
+     "es": "la lavandería",
+     "example": "La laverie est ouverte le dimanche."
+    },
+    {
+     "id": "w-creche",
+     "en": "la crèche",
+     "es": "la guardería",
+     "example": "Son fils va à la crèche."
+    },
+    {
+     "id": "w-commissariat",
+     "en": "le commissariat",
+     "es": "la comisaría",
+     "example": "Le commissariat est derrière la gare."
+    },
+    {
+     "id": "w-arret",
+     "en": "l'arrêt de bus (m.)",
+     "es": "la parada de autobús",
+     "example": "L'arrêt de bus est en face."
+    },
+    {
+     "id": "w-station",
+     "en": "la station de métro",
+     "es": "la estación del metro",
+     "example": "La station de métro est à cinq minutes."
+    },
+    {
+     "id": "w-piste",
+     "en": "la piste cyclable",
+     "es": "la ciclovía",
+     "example": "La piste cyclable longe la rivière."
+    },
+    {
+     "id": "w-espacevert",
+     "en": "l'espace vert (m.)",
+     "es": "el área verde",
+     "example": "Nous voulons plus d'espaces verts."
+    },
+    {
+     "id": "w-commerce",
+     "en": "le commerce de proximité",
+     "es": "el comercio de barrio",
+     "example": "Les commerces de proximité sont très pratiques."
+    },
+    {
+     "id": "w-librairie",
+     "en": "la librairie",
+     "es": "la librería",
+     "example": "J'achète un roman à la librairie."
+    }
+   ]
+  },
+  {
+   "id": "v-ambiance",
+   "kind": "vocab",
+   "title": "Describir un barrio o una ciudad",
+   "html": "<p>Aprende cada palabra con su artículo.</p>",
+   "words": [
+    {
+     "id": "w-calme",
+     "en": "calme",
+     "es": "tranquilo",
+     "example": "C'est une rue très calme."
+    },
+    {
+     "id": "w-bruyant",
+     "en": "bruyant(e)",
+     "es": "ruidoso",
+     "example": "L'avenue est bruyante."
+    },
+    {
+     "id": "w-anime",
+     "en": "animé(e)",
+     "es": "animado, con vida",
+     "example": "Le centre est animé le soir."
+    },
+    {
+     "id": "w-propre",
+     "en": "propre",
+     "es": "limpio",
+     "example": "Le parc est propre."
+    },
+    {
+     "id": "w-sale",
+     "en": "sale",
+     "es": "sucio",
+     "example": "Le trottoir est sale."
+    },
+    {
+     "id": "w-sur",
+     "en": "sûr(e)",
+     "es": "seguro",
+     "example": "C'est un quartier sûr."
+    },
+    {
+     "id": "w-pratique",
+     "en": "pratique",
+     "es": "práctico, cómodo",
+     "example": "Le métro, c'est pratique."
+    },
+    {
+     "id": "w-cher",
+     "en": "cher / chère",
+     "es": "caro",
+     "example": "La vie est chère ici."
+    },
+    {
+     "id": "w-abordable",
+     "en": "abordable",
+     "es": "accesible (de precio)",
+     "example": "Les loyers sont abordables."
+    },
+    {
+     "id": "w-loyer",
+     "en": "le loyer",
+     "es": "la renta, el alquiler",
+     "example": "Mon loyer n'est pas très élevé."
+    },
+    {
+     "id": "w-banlieue",
+     "en": "la banlieue",
+     "es": "los suburbios, la periferia",
+     "example": "Ils habitent en banlieue."
+    },
+    {
+     "id": "w-centre",
+     "en": "le centre-ville",
+     "es": "el centro de la ciudad",
+     "example": "Je travaille au centre-ville."
+    },
+    {
+     "id": "w-voisin",
+     "en": "le voisin / la voisine",
+     "es": "el vecino / la vecina",
+     "example": "Ma voisine est très gentille."
+    },
+    {
+     "id": "w-embouteillage",
+     "en": "l'embouteillage (m.)",
+     "es": "el embotellamiento",
+     "example": "Il y a des embouteillages le matin."
+    }
+   ]
+  },
+  {
+   "id": "e-comparer",
+   "kind": "expressions",
+   "title": "Hablar de tu barrio y comparar",
+   "html": "<table><thead><tr><th>Para...</th><th>Puedes decir</th></tr></thead><tbody><tr><td>Preguntar</td><td><em>C'est comment, ton quartier?</em></td></tr><tr><td>Decir lo bueno</td><td><em>Ce qui me plaît, c'est le marché.</em></td></tr><tr><td>Decir lo malo</td><td><em>Le problème, c'est le bruit.</em></td></tr><tr><td>Comparar</td><td><em>Par rapport à ma ville, c'est plus calme.</em></td></tr><tr><td>Recomendar</td><td><em>Le mieux, c'est d'y aller à pied.</em></td></tr><tr><td>Situar</td><td><em>C'est à deux pas d'ici.</em> (está muy cerca)</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Mon quartier me plaît beaucoup de.",
+     "right": "Mon quartier me plaît beaucoup.",
+     "why": "plaire no lleva preposición después."
+    },
+    {
+     "wrong": "Comparé avec ma ville, c'est calme.",
+     "right": "Par rapport à ma ville, c'est calme.",
+     "why": "La expresión natural es par rapport à."
+    }
+   ]
+  },
+  {
+   "id": "s-plus",
+   "kind": "strategy",
+   "title": "Pronunciación: plus, y, en",
+   "html": "<p><strong>plus</strong> cambia según el contexto:</p><table><thead><tr><th>Contexto</th><th>Sonido</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Ante consonante (comparativo)</td><td>[ply], sin s</td><td><em>plus calme</em></td></tr><tr><td>Ante vocal</td><td>[plyz], liaison</td><td><em>plus animé</em></td></tr><tr><td>Al final, con sentido de 'más'</td><td>[plys]</td><td><em>J'en veux plus.</em></td></tr><tr><td>Negación ne ... plus</td><td>[ply]</td><td><em>Je n'y vais plus.</em></td></tr></tbody></table><ul><li><strong>en</strong> es una vocal nasal; ante vocal se oye la n: <em>j'en ai</em> [ʒɑ̃-ne].</li><li>Liaison con <strong>y</strong>: <em>on y va</em> [ɔ̃-ni-va].</li></ul>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "El pronombre y",
+   "instructions": "Completa o elige la opción correcta.",
+   "topic": "g-y",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Tu vas à la piscine? Oui, j'___ vais le samedi.",
+     "answers": [
+      "y"
+     ],
+     "explain": "y sustituye à la piscine."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Vous habitez à Nantes? Oui, nous ___ habitons depuis un an.",
+     "answers": [
+      "y"
+     ],
+     "explain": "y sustituye à Nantes."
+    },
+    {
+     "id": "A3",
+     "type": "choice",
+     "prompt": "Elle va à la mairie? Non, elle ___.",
+     "options": [
+      "n'y va pas",
+      "ne va pas y",
+      "n'y pas va"
+     ],
+     "answer": 0,
+     "explain": "Orden: n' + y + verbo + pas."
+    },
+    {
+     "id": "A4",
+     "type": "fix",
+     "prompt": "Je vais y au marché demain.",
+     "answers": [
+      "J'y vais demain.",
+      "Je vais au marché demain.",
+      "Demain, j'y vais.",
+      "Demain, je vais au marché."
+     ],
+     "explain": "No se usa y junto con el lugar, y y va antes del verbo."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "Le musée? Je voudrais ___ aller dimanche.",
+     "options": [
+      "y",
+      "en",
+      "le"
+     ],
+     "answer": 0,
+     "explain": "aller à un lieu: y, delante del infinitivo."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Tu penses à ton déménagement? Oui, j'___ pense souvent.",
+     "answers": [
+      "y"
+     ],
+     "explain": "penser à + cosa se sustituye por y."
+    },
+    {
+     "id": "A7",
+     "type": "choice",
+     "prompt": "Elle travaille dans cette librairie? Oui, elle ___ travaille.",
+     "options": [
+      "y",
+      "en",
+      "lui"
+     ],
+     "answer": 0,
+     "explain": "dans + lugar: y."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "El pronombre en",
+   "instructions": "Completa o elige la opción correcta.",
+   "topic": "g-en",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Il y a des cafés ici? Oui, il y ___ a beaucoup.",
+     "answers": [
+      "en"
+     ],
+     "explain": "en + beaucoup: cantidad."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Tu as des voisins? Oui, j'___ ai trois.",
+     "answers": [
+      "en"
+     ],
+     "explain": "en con un número."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "Vous avez un jardin? Non, nous ___.",
+     "options": [
+      "n'en avons pas",
+      "n'en avons pas un",
+      "n'avons pas en"
+     ],
+     "answer": 0,
+     "explain": "Negativo: sin un; en antes del verbo."
+    },
+    {
+     "id": "B4",
+     "type": "fix",
+     "prompt": "Des boulangeries? Il y a deux.",
+     "answers": [
+      "Il y en a deux.",
+      "Des boulangeries? Il y en a deux."
+     ],
+     "explain": "Falta en antes de a."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Il y a une poste dans ta rue? Oui, il y ___ a une.",
+     "options": [
+      "en",
+      "y en",
+      "le"
+     ],
+     "answer": 0,
+     "explain": "il y en a une: en sustituye poste."
+    },
+    {
+     "id": "B6",
+     "type": "gap",
+     "prompt": "Tu veux du pain? Oui, j'___ veux un peu.",
+     "answers": [
+      "en"
+     ],
+     "explain": "en sustituye du pain."
+    },
+    {
+     "id": "B7",
+     "type": "choice",
+     "prompt": "Il parle souvent de son quartier? Oui, il ___ parle tout le temps.",
+     "options": [
+      "en",
+      "y",
+      "le"
+     ],
+     "answer": 0,
+     "explain": "parler de: en."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Comparativo",
+   "instructions": "Compara correctamente.",
+   "topic": "g-comparatif",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "La banlieue est ___ animée que le centre-ville. (inferioridad)",
+     "answers": [
+      "moins"
+     ],
+     "explain": "Inferioridad: moins."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Mon loyer est aussi cher ___ ton loyer.",
+     "answers": [
+      "que"
+     ],
+     "explain": "aussi ... que."
+    },
+    {
+     "id": "C3",
+     "type": "choice",
+     "prompt": "Ici, il y a ___ voitures qu'au centre.",
+     "options": [
+      "moins de",
+      "moins",
+      "aussi"
+     ],
+     "answer": 0,
+     "explain": "Con sustantivos: moins de."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "Le pain de cette boulangerie est ___ que celui du supermarché.",
+     "options": [
+      "meilleur",
+      "mieux",
+      "plus bon"
+     ],
+     "answer": 0,
+     "explain": "bon &rarr; meilleur."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "Depuis mon déménagement, je dors ___.",
+     "options": [
+      "mieux",
+      "meilleur",
+      "plus bien"
+     ],
+     "answer": 0,
+     "explain": "Con un verbo: mieux."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Ma rue est plus calme de ta rue.",
+     "answers": [
+      "Ma rue est plus calme que ta rue."
+     ],
+     "explain": "plus ... que."
+    },
+    {
+     "id": "C7",
+     "type": "gap",
+     "prompt": "Dans ma ville, il y a ___ de parcs qu'ici: exactement le même nombre. (igualdad)",
+     "answers": [
+      "autant"
+     ],
+     "explain": "Igualdad con sustantivo: autant de."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Superlativo",
+   "instructions": "Completa o corrige.",
+   "topic": "g-superlatif",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "C'est la rue ___ plus bruyante de la ville.",
+     "answers": [
+      "la"
+     ],
+     "explain": "El artículo concuerda con rue."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "C'est le plus vieux café ___ quartier. (de + le)",
+     "answers": [
+      "du"
+     ],
+     "explain": "de + le = du."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "C'est ___ boulangerie du quartier.",
+     "options": [
+      "la meilleure",
+      "la plus bonne",
+      "la mieux"
+     ],
+     "answer": 0,
+     "explain": "bon &rarr; la meilleure."
+    },
+    {
+     "id": "D4",
+     "type": "fix",
+     "prompt": "C'est le quartier plus sûr de la ville.",
+     "answers": [
+      "C'est le quartier le plus sûr de la ville."
+     ],
+     "explain": "Se repite le."
+    },
+    {
+     "id": "D5",
+     "type": "fix",
+     "prompt": "C'est la plus grande place dans la ville.",
+     "answers": [
+      "C'est la plus grande place de la ville."
+     ],
+     "explain": "Superlativo + de."
+    },
+    {
+     "id": "D6",
+     "type": "choice",
+     "prompt": "C'est à la bibliothèque que je travaille ___.",
+     "options": [
+      "le mieux",
+      "le meilleur",
+      "la mieux"
+     ],
+     "answer": 0,
+     "explain": "Con verbo: le mieux (invariable)."
+    },
+    {
+     "id": "D7",
+     "type": "gap",
+     "prompt": "Les loyers ___ moins chers sont en banlieue.",
+     "answers": [
+      "les"
+     ],
+     "explain": "Plural: les moins chers."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Los servicios del barrio",
+   "instructions": "Elige o escribe el lugar.",
+   "topic": "v-services",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Pour envoyer un colis, je vais à ___.",
+     "options": [
+      "la poste",
+      "la piscine",
+      "la crèche"
+     ],
+     "answer": 0,
+     "explain": "la poste = correos."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "On achète des romans à la ___.",
+     "options": [
+      "librairie",
+      "bibliothèque",
+      "laverie"
+     ],
+     "answer": 0,
+     "explain": "librairie es librería; en la bibliothèque se piden prestados."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "On achète le pain à la ___.",
+     "answers": [
+      "boulangerie"
+     ],
+     "explain": "boulangerie: panadería."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Je n'ai pas de machine à laver, donc je vais à la ___.",
+     "options": [
+      "laverie",
+      "mairie",
+      "piste cyclable"
+     ],
+     "answer": 0,
+     "explain": "laverie: lavandería."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Ses parents travaillent; le bébé va à la ___.",
+     "options": [
+      "crèche",
+      "poste",
+      "station"
+     ],
+     "answer": 0,
+     "explain": "crèche: guardería."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Je circule à vélo sur la piste ___.",
+     "answers": [
+      "cyclable"
+     ],
+     "explain": "la piste cyclable."
+    },
+    {
+     "id": "E7",
+     "type": "choice",
+     "prompt": "On m'a volé mon sac. Je vais au ___.",
+     "options": [
+      "commissariat",
+      "commerce",
+      "loyer"
+     ],
+     "answer": 0,
+     "explain": "commissariat: comisaría."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Describir el barrio",
+   "instructions": "Elige la palabra correcta.",
+   "topic": "v-ambiance",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "Il y a beaucoup de bruit: la rue est ___.",
+     "options": [
+      "bruyante",
+      "calme",
+      "propre"
+     ],
+     "answer": 0,
+     "explain": "bruyant: ruidoso."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "Il n'y a pas de déchets par terre: le parc est ___.",
+     "options": [
+      "propre",
+      "sale",
+      "cher"
+     ],
+     "answer": 0,
+     "explain": "propre: limpio."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Chaque mois, je paie mon ___ au propriétaire.",
+     "answers": [
+      "loyer"
+     ],
+     "explain": "loyer: renta."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "Il habite en ___, à quarante minutes du centre.",
+     "options": [
+      "banlieue",
+      "mairie",
+      "voisine"
+     ],
+     "answer": 0,
+     "explain": "banlieue: periferia."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "Le matin, il y a des ___ sur l'avenue.",
+     "options": [
+      "embouteillages",
+      "loyers",
+      "voisins"
+     ],
+     "answer": 0,
+     "explain": "embouteillage: embotellamiento."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "Les prix sont raisonnables: les loyers sont ___.",
+     "options": [
+      "abordables",
+      "bruyants",
+      "animés"
+     ],
+     "answer": 0,
+     "explain": "abordable: accesible."
+    },
+    {
+     "id": "F7",
+     "type": "gap",
+     "prompt": "La personne qui habite à côté de chez moi est mon ___.",
+     "answers": [
+      "voisin"
+     ],
+     "explain": "voisin: vecino."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la oración correcta.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "vais",
+      "j'y",
+      "à",
+      "pied"
+     ],
+     "answers": [
+      "J'y vais à pied."
+     ],
+     "explain": "y antes del verbo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "y",
+      "il",
+      "en",
+      "a",
+      "deux"
+     ],
+     "answers": [
+      "Il y en a deux."
+     ],
+     "explain": "Orden fijo: il y en a."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "plus",
+      "que",
+      "Paris",
+      "calme",
+      "est",
+      "Lyon"
+     ],
+     "answers": [
+      "Lyon est plus calme que Paris.",
+      "Paris est plus calme que Lyon."
+     ],
+     "explain": "plus + adjetivo + que."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "c'est",
+      "le",
+      "café",
+      "meilleur",
+      "du",
+      "quartier"
+     ],
+     "answers": [
+      "C'est le meilleur café du quartier."
+     ],
+     "explain": "le meilleur antes del sustantivo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "n'en",
+      "pas",
+      "je",
+      "ai"
+     ],
+     "answers": [
+      "Je n'en ai pas."
+     ],
+     "explain": "ne + en + verbo + pas."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "la",
+      "plus",
+      "ville",
+      "c'est",
+      "chère",
+      "la",
+      "du",
+      "pays"
+     ],
+     "answers": [
+      "C'est la ville la plus chère du pays."
+     ],
+     "explain": "Artículo repetido y de."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Escribe la oración en francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Voy (ahí) en bicicleta.",
+     "answers": [
+      "J'y vais à vélo.",
+      "J'y vais en vélo."
+     ],
+     "explain": "Hace falta y."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Hay muchos (de ellos).",
+     "answers": [
+      "Il y en a beaucoup."
+     ],
+     "explain": "il y en a."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Mi barrio es más tranquilo que el centro.",
+     "answers": [
+      "Mon quartier est plus calme que le centre.",
+      "Mon quartier est plus calme que le centre-ville.",
+      "Mon quartier est plus tranquille que le centre.",
+      "Mon quartier est plus tranquille que le centre-ville."
+     ],
+     "explain": "plus ... que."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Es la mejor panadería de la ciudad.",
+     "answers": [
+      "C'est la meilleure boulangerie de la ville."
+     ],
+     "explain": "meilleure, femenino."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Aquí duermo mejor.",
+     "answers": [
+      "Ici, je dors mieux.",
+      "Je dors mieux ici."
+     ],
+     "explain": "mieux con verbos."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "No tengo jardín, pero mi vecina tiene uno.",
+     "answers": [
+      "Je n'ai pas de jardin, mais ma voisine en a un."
+     ],
+     "explain": "en a un."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Resuelve: incluye temas de unidades anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "Le parc? Nous ___ allons tous les dimanches.",
+     "options": [
+      "y",
+      "en",
+      "les"
+     ],
+     "answer": 0,
+     "explain": "aller au parc: y."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Des pharmacies? Il y ___ a une au coin de la rue.",
+     "answers": [
+      "en"
+     ],
+     "explain": "il y en a une."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "Cette piscine est ___ que l'autre.",
+     "options": [
+      "meilleure",
+      "mieux",
+      "plus bonne"
+     ],
+     "answer": 0,
+     "explain": "bon &rarr; meilleure."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "C'est le musée le ___ intéressant de la région. (superioridad)",
+     "answers": [
+      "plus"
+     ],
+     "explain": "le plus + adjetivo."
+    },
+    {
+     "id": "M5",
+     "type": "translate",
+     "prompt": "¿La biblioteca? Voy a ir mañana.",
+     "answers": [
+      "La bibliothèque? Je vais y aller demain.",
+      "La bibliothèque? J'y vais demain."
+     ],
+     "explain": "y antes del infinitivo."
+    },
+    {
+     "id": "M6",
+     "type": "fix",
+     "prompt": "J'ai mal à la tête, je dois reposer.",
+     "answers": [
+      "J'ai mal à la tête, je dois me reposer."
+     ],
+     "explain": "se reposer es pronominal (la salud)."
+    },
+    {
+     "id": "M7",
+     "type": "choice",
+     "prompt": "Quand j'étais petit, j'___ dans un village.",
+     "options": [
+      "habitais",
+      "ai habité hier",
+      "habiterai"
+     ],
+     "answer": 0,
+     "explain": "Hábito o situación pasada: imparfait."
+    },
+    {
+     "id": "M8",
+     "type": "choice",
+     "prompt": "Hier, nous ___ au centre commercial.",
+     "options": [
+      "sommes allés",
+      "avons allé",
+      "allions être"
+     ],
+     "answer": 0,
+     "explain": "aller forma el passé composé con être."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Describe tu barrio a un nuevo vecino: qué servicios hay, qué te gusta y qué no.",
+   "targets": [
+    "y",
+    "en",
+    "vocabulario del barrio"
+   ],
+   "checklist": [
+    "Menciona al menos 3 servicios",
+    "Usa y al menos una vez",
+    "Usa en al menos una vez",
+    "Di una ventaja y un problema"
+   ],
+   "model": "Bienvenue dans le quartier! Il est calme et assez pratique. Il y a une boulangerie, une pharmacie et un petit parc. Le parc est très agréable: j'y vais tous les soirs avec mon chien. Des cafés? Il y en a trois sur la place. Il y a aussi un arrêt de bus devant la mairie. Le seul problème, c'est le bruit de l'avenue le matin. Si vous voulez du bon pain, allez chez Madame Petit, c'est à deux pas d'ici."
+  },
+  {
+   "id": "W2",
+   "prompt": "Compara dos ciudades o dos barrios que conozcas y di cuál prefieres.",
+   "targets": [
+    "comparativo",
+    "superlativo"
+   ],
+   "checklist": [
+    "Al menos 3 comparaciones (plus, moins, aussi o autant)",
+    "Usa meilleur o mieux",
+    "Usa un superlativo",
+    "Da tu preferencia con una razón"
+   ],
+   "model": "Je connais bien deux villes: Puebla et Mexico. Mexico est beaucoup plus grande que Puebla et il y a plus de musées. Mais la circulation y est pire et les loyers sont plus chers. Puebla est moins bruyante et le centre est aussi joli que celui de Mexico. À mon avis, la cuisine de Puebla est la meilleure du pays. Je préfère Puebla parce qu'on y vit mieux: c'est la ville la plus agréable pour moi."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Vivre à la Croix-Verte",
+   "intro": "Lee lo que Inès escribe sobre su nuevo barrio y contesta.",
+   "paragraphs": [
+    "Il y a six mois, j'ai quitté le centre-ville pour m'installer à la Croix-Verte, un quartier de la banlieue. Au début, j'avais un peu peur de m'ennuyer. Aujourd'hui, je ne veux plus partir!",
+    "Mon appartement est plus grand que l'ancien et le loyer est moins élevé. En bas de chez moi, il y a une boulangerie. C'est la meilleure du quartier: j'y achète mon pain tous les matins. Il y a aussi une petite librairie, une laverie et une bibliothèque. La bibliothèque est gratuite pour les habitants, alors j'y vais souvent le samedi.",
+    "Ce que je préfère, ce sont les espaces verts. Il y en a trois, et le plus grand a une piste cyclable. Le soir, l'air y est plus pur qu'au centre et je dors beaucoup mieux.",
+    "Bien sûr, tout n'est pas parfait. Il n'y a pas de cinéma et le métro n'arrive pas jusqu'ici. Pour aller au travail, je prends le bus: je mets quarante minutes, deux fois plus de temps qu'avant. La mairie a promis une nouvelle ligne pour l'année prochaine. J'en parle souvent avec mes voisins, qui sont très sympathiques. En attendant, je lis dans le bus, et le temps passe vite. Et toi, comment est ton quartier?"
+   ],
+   "glossary": [
+    {
+     "en": "s'installer",
+     "es": "instalarse, mudarse"
+    },
+    {
+     "en": "s'ennuyer",
+     "es": "aburrirse"
+    },
+    {
+     "en": "l'ancien",
+     "es": "el anterior"
+    },
+    {
+     "en": "en bas de chez moi",
+     "es": "abajo de mi casa"
+    },
+    {
+     "en": "pur",
+     "es": "puro"
+    },
+    {
+     "en": "jusqu'ici",
+     "es": "hasta aquí"
+    },
+    {
+     "en": "en attendant",
+     "es": "mientras tanto"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Inès habite maintenant en banlieue.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "La Croix-Verte está en la banlieue."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Son nouvel appartement est plus petit que l'ancien.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Es más grande."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Qu'est-ce qu'elle achète à la boulangerie?",
+     "options": [
+      "du pain",
+      "des livres",
+      "des timbres"
+     ],
+     "answer": 0,
+     "explain": "j'y achète mon pain."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Combien d'espaces verts y a-t-il?",
+     "options": [
+      "trois",
+      "un",
+      "quarante"
+     ],
+     "answer": 0,
+     "explain": "Il y en a trois."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Pourquoi dort-elle mieux?",
+     "options": [
+      "L'air est plus pur et le soir est agréable.",
+      "Elle travaille moins.",
+      "Elle habite à côté d'un cinéma."
+     ],
+     "answer": 0,
+     "explain": "l'air y est plus pur."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "La bibliothèque est ___ pour les habitants.",
+     "answers": [
+      "gratuite"
+     ],
+     "explain": "Femenino: gratuite."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Le métro arrive à la Croix-Verte.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "El metro no llega."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Au café de la place",
+   "intro": "Escucha a Thomas y Chloé hablar de dónde viven.",
+   "lines": [
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Alors, Thomas, ton nouveau quartier, c'est comment?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "C'est très animé, beaucoup plus animé que l'ancien."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Il y a des magasins près de chez toi?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Oui, il y en a beaucoup. Et il y a un marché le jeudi et le dimanche."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Tu y vas?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "J'y vais le dimanche. Les fruits sont meilleurs qu'au supermarché."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Et le bruit?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "C'est le problème. Ma rue est la plus bruyante du quartier."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Chez moi, c'est calme, mais il n'y a pas de métro."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Moi, j'en ai un à deux minutes. Je mets un quart d'heure pour aller au bureau."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Quelle chance! Moi, je mets une heure."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Alors viens habiter ici. Il y a un appartement libre dans mon immeuble!"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Le nouveau quartier de Thomas est plus animé que l'ancien.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "beaucoup plus animé."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Quand Thomas va-t-il au marché?",
+     "options": [
+      "le dimanche",
+      "le jeudi",
+      "le samedi"
+     ],
+     "answer": 0,
+     "explain": "J'y vais le dimanche."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Quel est le problème de sa rue?",
+     "options": [
+      "le bruit",
+      "le loyer",
+      "la saleté"
+     ],
+     "answer": 0,
+     "explain": "la plus bruyante."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Combien de temps met Chloé pour aller au travail?",
+     "options": [
+      "une heure",
+      "un quart d'heure",
+      "deux minutes"
+     ],
+     "answer": 0,
+     "explain": "je mets une heure."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Thomas: Les fruits sont ___ qu'au supermarché.",
+     "answers": [
+      "meilleurs"
+     ],
+     "explain": "Plural de meilleur."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Il y en a beaucoup.",
+     "answers": [
+      "Il y en a beaucoup."
+     ],
+     "explain": "en y beaucoup."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "J'y vais le dimanche.",
+     "answers": [
+      "J'y vais le dimanche."
+     ],
+     "explain": "J'y: elisión."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Ma rue est la plus bruyante du quartier.",
+     "answers": [
+      "Ma rue est la plus bruyante du quartier."
+     ],
+     "explain": "Superlativo femenino."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Il y a un appartement libre dans mon immeuble.",
+     "answers": [
+      "Il y a un appartement libre dans mon immeuble."
+     ],
+     "explain": "appartement con dos p; immeuble con dos m."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Describe tu barrio: servicios, ambiente y lo que más te gusta.",
+     "questions": [
+      "C'est comment, ton quartier?",
+      "Qu'est-ce qu'il y a près de chez toi?"
+     ],
+     "model": "J'habite dans un quartier animé. Il y a un marché, une pharmacie et beaucoup de petits restaurants. J'y suis très bien, mais il y a parfois du bruit.",
+     "checklist": [
+      "Usa il y a",
+      "Usa y o en",
+      "Di un adjetivo sobre el ambiente"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Compara el lugar donde vives ahora con uno donde viviste antes.",
+     "questions": [
+      "Où habitais-tu avant?",
+      "Quel quartier est le plus calme?",
+      "Où vis-tu le mieux?"
+     ],
+     "model": "Avant, j'habitais au centre-ville. Maintenant, mon quartier est plus calme et moins cher. Il y a moins de commerces, mais je dors mieux.",
+     "checklist": [
+      "Usa plus y moins",
+      "Usa mieux o meilleur",
+      "Usa el imparfait para antes"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Responde usando y o en, sin repetir el sustantivo.",
+     "questions": [
+      "Tu vas souvent au parc?",
+      "Combien de chambres y a-t-il chez toi?",
+      "Est-ce que tu as un vélo?"
+     ],
+     "model": "Oui, j'y vais le week-end. Il y en a deux. Non, je n'en ai pas.",
+     "checklist": [
+      "y para lugares",
+      "en para cantidades",
+      "Negación completa ne ... pas"
+     ]
+    }
+   ],
+   "repeat": [
+    "On y va à pied.",
+    "J'en ai un à deux minutes.",
+    "C'est plus calme ici.",
+    "C'est plus agréable en banlieue.",
+    "Il y en a beaucoup.",
+    "C'est le meilleur café du quartier."
+   ]
+  }
+ }
+}

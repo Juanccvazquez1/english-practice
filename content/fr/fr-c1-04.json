@@ -1,0 +1,1416 @@
+{
+ "id": "fr-c1-04",
+ "level": "C1",
+ "n": 4,
+ "title": "Science et éthique",
+ "goals": [
+  "Usar construcciones impersonales (il s'agit de, il convient de, il est + adj.).",
+  "Nominalizar verbos y adjetivos con el género correcto.",
+  "Expresar acciones sin nombrar al agente.",
+  "Hablar de bioética, inteligencia artificial y datos.",
+  "Plantear y sopesar un dilema ético con registro formal."
+ ],
+ "learn": [
+  {
+   "id": "g-impersonnel",
+   "kind": "grammar",
+   "title": "Construcciones impersonales",
+   "html": "<p>El sujeto <em>il</em> no se refiere a nadie. Son muy usadas en textos científicos y argumentativos.</p><table><thead><tr><th>Estructura</th><th>Uso</th><th>Ejemplo</th></tr></thead><tbody><tr><td>il s'agit de + sustantivo / inf.</td><td>se trata de</td><td><em>Il s'agit d'un essai clinique.</em></td></tr><tr><td>il convient de + inf.</td><td>conviene, procede</td><td><em>Il convient de rester prudent.</em></td></tr><tr><td>il est + adj. + de + inf.</td><td>juicio general</td><td><em>Il est indispensable de protéger les données.</em></td></tr><tr><td>il est + adj. + que</td><td>juicio + sujeto propio</td><td><em>Il est essentiel que le patient soit informé.</em></td></tr><tr><td>il importe de / que</td><td>importa</td><td><em>Il importe que chacun comprenne les risques.</em></td></tr><tr><td>il reste à + inf.</td><td>falta por</td><td><em>Il reste à démontrer son efficacité.</em></td></tr></tbody></table><ul><li>Tras <em>il est nécessaire / essentiel / souhaitable que</em>: subjuntivo. Tras <em>il est clair / certain que</em>: indicativo.</li><li><em>Il s'agit de</em> nunca lleva otro sujeto.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Ce livre s'agit de la génétique.",
+     "right": "Dans ce livre, il s'agit de génétique.",
+     "why": "Calco de «este libro se trata de»: el sujeto es siempre il (o usa ce livre traite de)."
+    },
+    {
+     "wrong": "Il est important protéger les données.",
+     "right": "Il est important de protéger les données.",
+     "why": "Il est + adjetivo + de + infinitivo."
+    },
+    {
+     "wrong": "Il convient que on attende.",
+     "right": "Il convient qu'on attende.",
+     "why": "Que se elide ante vocal."
+    }
+   ]
+  },
+  {
+   "id": "g-nominalisation",
+   "kind": "grammar",
+   "title": "Nominalización avanzada",
+   "html": "<p>Convertir un verbo o adjetivo en sustantivo hace el texto más denso y formal.</p><table><thead><tr><th>Sufijo</th><th>Base</th><th>Sustantivo</th></tr></thead><tbody><tr><td>-tion / -sion (f.)</td><td><em>manipuler, transmettre</em></td><td><em>la manipulation, la transmission</em></td></tr><tr><td>-ment (m.)</td><td><em>consentir, développer</em></td><td><em>le consentement, le développement</em></td></tr><tr><td>-age (m.)</td><td><em>dépister, cloner</em></td><td><em>le dépistage, le clonage</em></td></tr><tr><td>-ité (f.)</td><td><em>fiable, vulnérable</em></td><td><em>la fiabilité, la vulnérabilité</em></td></tr><tr><td>-ance / -ence (f.)</td><td><em>surveiller, exister</em></td><td><em>la surveillance, l'existence</em></td></tr><tr><td>sin sufijo</td><td><em>choisir, refuser</em></td><td><em>le choix, le refus</em></td></tr></tbody></table><ul><li>El complemento se introduce con <em>de</em>: <em>On modifie des gènes → la modification des gènes</em>.</li><li>El agente, con <em>par</em>: <em>la collecte des données par les entreprises</em>.</li></ul>",
+   "watch": [
+    {
+     "wrong": "La développement de ce vaccin a été rapide.",
+     "right": "Le développement de ce vaccin a été rapide.",
+     "why": "Los sustantivos en -ment son masculinos (en español «el desarrollo», pero no los confundas con los femeninos en -tion)."
+    },
+    {
+     "wrong": "Le protection des données est un droit.",
+     "right": "La protection des données est un droit.",
+     "why": "Los sustantivos en -tion son femeninos."
+    },
+    {
+     "wrong": "Il a donné son consentiment.",
+     "right": "Il a donné son consentement.",
+     "why": "La forma francesa es consentement."
+    }
+   ]
+  },
+  {
+   "id": "g-passif-pron",
+   "kind": "grammar",
+   "title": "Decir sin nombrar al agente",
+   "html": "<p>Además de la pasiva con <em>être</em>, hay recursos muy frecuentes en el discurso científico.</p><table><thead><tr><th>Recurso</th><th>Ejemplo</th><th>Sentido</th></tr></thead><tbody><tr><td>on + verbo</td><td><em>On a séquencé le génome.</em></td><td>agente indefinido</td></tr><tr><td>pronominal de sentido pasivo</td><td><em>Ces données se vendent cher.</em></td><td>se venden</td></tr><tr><td>se voir + inf.</td><td><em>Le patient s'est vu proposer un essai.</em></td><td>le propusieron</td></tr><tr><td>se laisser + inf.</td><td><em>Il se laisse convaincre.</em></td><td>consiente</td></tr><tr><td>être susceptible de</td><td><em>Ce test est susceptible d'être utilisé.</em></td><td>podría</td></tr></tbody></table><ul><li>En <em>se voir + infinitivo</em> el participio <em>vu</em> no concuerda cuando el sujeto recibe la acción: <em>Elle s'est vu refuser l'accès.</em> (la grafía <em>vue</em> también se tolera hoy).</li></ul>",
+   "watch": [
+    {
+     "wrong": "Le médecin a été demandé un avis.",
+     "right": "On a demandé un avis au médecin.",
+     "why": "En francés el complemento indirecto no puede ser sujeto de una pasiva."
+    },
+    {
+     "wrong": "Ces médicaments vendent bien.",
+     "right": "Ces médicaments se vendent bien.",
+     "why": "La pasiva refleja necesita se."
+    },
+    {
+     "wrong": "Elle s'est vue à refuser l'accès.",
+     "right": "Elle s'est vu refuser l'accès.",
+     "why": "Se voir va directo con infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "v-bioethique",
+   "kind": "vocab",
+   "title": "Ciencia y bioética",
+   "words": [
+    {
+     "id": "w-bioethique-1",
+     "en": "le chercheur",
+     "es": "el investigador",
+     "example": "Le chercheur publie ses résultats."
+    },
+    {
+     "id": "w-bioethique-2",
+     "en": "la recherche",
+     "es": "la investigación",
+     "example": "La recherche avance lentement."
+    },
+    {
+     "id": "w-bioethique-3",
+     "en": "l'essai clinique (m.)",
+     "es": "el ensayo clínico",
+     "example": "L'essai clinique dure deux ans."
+    },
+    {
+     "id": "w-bioethique-4",
+     "en": "le consentement",
+     "es": "el consentimiento",
+     "example": "Le consentement du patient est obligatoire."
+    },
+    {
+     "id": "w-bioethique-5",
+     "en": "le gène",
+     "es": "el gen",
+     "example": "Ce gène joue un rôle important."
+    },
+    {
+     "id": "w-bioethique-6",
+     "en": "le dépistage",
+     "es": "la detección, el tamizaje",
+     "example": "Le dépistage sauve des vies."
+    },
+    {
+     "id": "w-bioethique-7",
+     "en": "la greffe",
+     "es": "el trasplante",
+     "example": "Elle attend une greffe."
+    },
+    {
+     "id": "w-bioethique-8",
+     "en": "l'embryon (m.)",
+     "es": "el embrión",
+     "example": "La loi encadre la recherche sur l'embryon."
+    },
+    {
+     "id": "w-bioethique-9",
+     "en": "le clonage",
+     "es": "la clonación",
+     "example": "Le clonage humain est interdit."
+    },
+    {
+     "id": "w-bioethique-10",
+     "en": "la découverte",
+     "es": "el descubrimiento",
+     "example": "Cette découverte change tout."
+    },
+    {
+     "id": "w-bioethique-11",
+     "en": "la dérive",
+     "es": "el desvío, el abuso",
+     "example": "On redoute des dérives."
+    },
+    {
+     "id": "w-bioethique-12",
+     "en": "encadrer",
+     "es": "regular, enmarcar",
+     "example": "La loi encadre ces pratiques."
+    },
+    {
+     "id": "w-bioethique-13",
+     "en": "trancher",
+     "es": "zanjar, decidir",
+     "example": "Le comité devra trancher."
+    }
+   ]
+  },
+  {
+   "id": "v-ia",
+   "kind": "vocab",
+   "title": "Inteligencia artificial y datos",
+   "words": [
+    {
+     "id": "w-ia-1",
+     "en": "l'intelligence artificielle (f.)",
+     "es": "la inteligencia artificial",
+     "example": "L'intelligence artificielle aide les médecins."
+    },
+    {
+     "id": "w-ia-2",
+     "en": "l'algorithme (m.)",
+     "es": "el algoritmo",
+     "example": "L'algorithme trie les dossiers."
+    },
+    {
+     "id": "w-ia-3",
+     "en": "les données (f.)",
+     "es": "los datos",
+     "example": "Ces données sont confidentielles."
+    },
+    {
+     "id": "w-ia-4",
+     "en": "la vie privée",
+     "es": "la vida privada",
+     "example": "Il faut protéger la vie privée."
+    },
+    {
+     "id": "w-ia-5",
+     "en": "le biais",
+     "es": "el sesgo",
+     "example": "Le système présente un biais."
+    },
+    {
+     "id": "w-ia-6",
+     "en": "l'apprentissage automatique (m.)",
+     "es": "el aprendizaje automático",
+     "example": "L'apprentissage automatique exige des données."
+    },
+    {
+     "id": "w-ia-7",
+     "en": "la fiabilité",
+     "es": "la fiabilidad",
+     "example": "La fiabilité reste à prouver."
+    },
+    {
+     "id": "w-ia-8",
+     "en": "le logiciel",
+     "es": "el programa, software",
+     "example": "Ce logiciel analyse les images."
+    },
+    {
+     "id": "w-ia-9",
+     "en": "surveiller",
+     "es": "vigilar",
+     "example": "On peut surveiller les patients à distance."
+    },
+    {
+     "id": "w-ia-10",
+     "en": "fausser",
+     "es": "distorsionar",
+     "example": "Une erreur peut fausser le résultat."
+    },
+    {
+     "id": "w-ia-11",
+     "en": "la responsabilité",
+     "es": "la responsabilidad",
+     "example": "Qui porte la responsabilité ?"
+    },
+    {
+     "id": "w-ia-12",
+     "en": "l'enjeu éthique (m.)",
+     "es": "el dilema o reto ético",
+     "example": "Les enjeux éthiques sont nombreux."
+    }
+   ]
+  },
+  {
+   "id": "e-ethique",
+   "kind": "expressions",
+   "title": "Plantear un dilema ético",
+   "html": "<table><thead><tr><th>Función</th><th>Expresión</th></tr></thead><tbody><tr><td>Plantear</td><td><em>La question se pose de savoir si…</em></td></tr><tr><td>Delimitar</td><td><em>Il s'agit moins de… que de…</em></td></tr><tr><td>Sopesar</td><td><em>Les bénéfices l'emportent-ils sur les risques ?</em></td></tr><tr><td>Reservas</td><td><em>Cela soulève de sérieuses interrogations.</em></td></tr><tr><td>Exigir</td><td><em>Il est indispensable que…</em> (+ subj.)</td></tr><tr><td>Recomendar</td><td><em>Il conviendrait de…</em></td></tr><tr><td>Dejar abierto</td><td><em>La réponse est loin d'être évidente.</em></td></tr></tbody></table>"
+  },
+  {
+   "id": "s-scientifique",
+   "kind": "strategy",
+   "title": "Pronunciación de palabras científicas",
+   "html": "<p>Muchas son cognados, pero la pronunciación engaña.</p><table><thead><tr><th>Grafía</th><th>Sonido</th><th>Ejemplo</th></tr></thead><tbody><tr><td>th</td><td>[t]</td><td><em>éthique, thérapie</em></td></tr><tr><td>ph</td><td>[f]</td><td><em>phénomène</em></td></tr><tr><td>ch (griego)</td><td>[k]</td><td><em>chromosome, chronique, technique</em></td></tr><tr><td>ch (normal)</td><td>[ʃ]</td><td><em>recherche, chercheur</em></td></tr><tr><td>-tion</td><td>[sjɔ̃]</td><td><em>modification</em></td></tr><tr><td>g + e, i, y</td><td>[ʒ]</td><td><em>gène, biologie</em></td></tr></tbody></table><ul><li>Cuida el género: <em>le gène</em>, <em>le virus</em>, <em>la greffe</em>, <em>une analyse</em>.</li></ul>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Impersonales",
+   "instructions": "Completa.",
+   "topic": "g-impersonnel",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Il ___ de souligner que ces résultats sont provisoires. (convenir, presente)",
+     "answers": [
+      "convient"
+     ],
+     "explain": "Il convient de = conviene."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Dans ce chapitre, il s'___ des limites de la méthode. (agir, presente)",
+     "answers": [
+      "agit"
+     ],
+     "explain": "Il s'agit de."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Il est indispensable ___ informer les participants.",
+     "answers": [
+      "d'"
+     ],
+     "explain": "Il est + adj. + de; se elide."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Il est essentiel que chaque patient ___ (comprendre) les risques.",
+     "answers": [
+      "comprenne"
+     ],
+     "explain": "Juicio + subjuntivo."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Il est clair que la loi ___ (devoir, présent) évoluer.",
+     "answers": [
+      "doit"
+     ],
+     "explain": "Certeza + indicativo."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Il reste ___ prouver que ce traitement est efficace.",
+     "answers": [
+      "à"
+     ],
+     "explain": "Il reste à + infinitivo."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Il importe que les chercheurs ___ (être) indépendants.",
+     "answers": [
+      "soient"
+     ],
+     "explain": "Il importe que + subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Precisión impersonal",
+   "instructions": "Elige o corrige.",
+   "topic": "g-impersonnel",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "___ d'une question délicate.",
+     "options": [
+      "Il s'agit",
+      "Cela s'agit",
+      "Elle s'agit"
+     ],
+     "answer": 0,
+     "explain": "Il s'agit siempre con il."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "Il est souhaitable qu'un comité ___ chaque projet.",
+     "options": [
+      "examine",
+      "examinera",
+      "examinait"
+     ],
+     "answer": 0,
+     "explain": "Subjuntivo presente tras souhaitable que."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "Il ___ de ne pas tirer de conclusions hâtives.",
+     "options": [
+      "convient",
+      "faut",
+      "agit"
+     ],
+     "answer": 0,
+     "explain": "Il convient de."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "Il est certain que la recherche ___ des progrès.",
+     "options": [
+      "a fait",
+      "ait fait",
+      "fasse"
+     ],
+     "answer": 0,
+     "explain": "Certeza + indicativo."
+    },
+    {
+     "id": "B5",
+     "type": "fix",
+     "prompt": "Cet article s'agit de l'intelligence artificielle.",
+     "answers": [
+      "Dans cet article, il s'agit de l'intelligence artificielle.",
+      "Il s'agit, dans cet article, de l'intelligence artificielle.",
+      "Cet article traite de l'intelligence artificielle."
+     ],
+     "explain": "S'agir es solo impersonal."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Il est nécessaire que la loi est claire.",
+     "answers": [
+      "Il est nécessaire que la loi soit claire."
+     ],
+     "explain": "Nécessaire que + subjuntivo."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Il est difficile à prévoir les conséquences.",
+     "answers": [
+      "Il est difficile de prévoir les conséquences."
+     ],
+     "explain": "Il impersonal + adj. + de."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Nominaliza",
+   "instructions": "Escribe el sustantivo.",
+   "topic": "g-nominalisation",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "On modifie des gènes. → La ___ des gènes.",
+     "answers": [
+      "modification"
+     ],
+     "explain": "modifier → la modification."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Le patient consent. → Le ___ du patient.",
+     "answers": [
+      "consentement"
+     ],
+     "explain": "consentir → le consentement."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "On dépiste la maladie. → Le ___ de la maladie.",
+     "answers": [
+      "dépistage"
+     ],
+     "explain": "dépister → le dépistage."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Le système est fiable. → La ___ du système.",
+     "answers": [
+      "fiabilité"
+     ],
+     "explain": "fiable → la fiabilité."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "On découvre un vaccin. → La ___ d'un vaccin.",
+     "answers": [
+      "découverte"
+     ],
+     "explain": "découvrir → la découverte."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "Les patients refusent. → Le ___ des patients.",
+     "answers": [
+      "refus"
+     ],
+     "explain": "refuser → le refus."
+    },
+    {
+     "id": "C7",
+     "type": "gap",
+     "prompt": "On surveille les malades. → La ___ des malades.",
+     "answers": [
+      "surveillance"
+     ],
+     "explain": "surveiller → la surveillance."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Nominalización en contexto",
+   "instructions": "Elige la opción correcta.",
+   "topic": "g-nominalisation",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "___ de ce logiciel a coûté cher.",
+     "options": [
+      "Le développement",
+      "La développement",
+      "La développage"
+     ],
+     "answer": 0,
+     "explain": "Le développement, masculino."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "___ des données doit être transparente.",
+     "options": [
+      "La collecte",
+      "Le collecte",
+      "La collection"
+     ],
+     "answer": 0,
+     "explain": "Collecte = recopilación."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "Quelle phrase est la plus formelle et correcte ?",
+     "options": [
+      "La transmission du virus a été freinée.",
+      "Ils ont freiné que le virus transmet.",
+      "Le virus, ça se transmet moins, quoi."
+     ],
+     "answer": 0,
+     "explain": "Nominalización."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "« On a interdit le clonage » devient :",
+     "options": [
+      "l'interdiction du clonage",
+      "l'interdit de cloner par on",
+      "la clonation interdite"
+     ],
+     "answer": 0,
+     "explain": "interdire → l'interdiction."
+    },
+    {
+     "id": "D5",
+     "type": "fix",
+     "prompt": "La protection du vie privée est essentielle.",
+     "answers": [
+      "La protection de la vie privée est essentielle."
+     ],
+     "explain": "La vie → de la vie."
+    },
+    {
+     "id": "D6",
+     "type": "fix",
+     "prompt": "Le manipulation des embryons est encadrée.",
+     "answers": [
+      "La manipulation des embryons est encadrée."
+     ],
+     "explain": "-tion es femenino."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Sin agente",
+   "instructions": "Completa o corrige.",
+   "topic": "g-passif-pron",
+   "items": [
+    {
+     "id": "E1",
+     "type": "gap",
+     "prompt": "Ces logiciels ___ (se vendre, presente) dans le monde entier.",
+     "answers": [
+      "se vendent"
+     ],
+     "explain": "Pronominal pasivo."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "___ a séquencé ce gène il y a longtemps.",
+     "answers": [
+      "On"
+     ],
+     "explain": "Agente indefinido."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "Le patient s'est ___ proposer un nouveau traitement. (voir)",
+     "answers": [
+      "vu"
+     ],
+     "explain": "Se voir + infinitivo."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Ce procédé est susceptible ___ être détourné.",
+     "answers": [
+      "d'"
+     ],
+     "explain": "Susceptible de = puede que."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "« Elle s'est vu refuser l'accès » signifie :",
+     "options": [
+      "on lui a refusé l'accès",
+      "elle a refusé l'accès",
+      "elle a vu un refus à la télévision"
+     ],
+     "answer": 0,
+     "explain": "Se voir + inf. = pasiva."
+    },
+    {
+     "id": "E6",
+     "type": "fix",
+     "prompt": "Les participants ont été demandés leur accord.",
+     "answers": [
+      "On a demandé leur accord aux participants.",
+      "On a demandé aux participants leur accord."
+     ],
+     "explain": "Demander qqch à qqn: sin pasiva personal."
+    },
+    {
+     "id": "E7",
+     "type": "fix",
+     "prompt": "Ce genre d'erreur ne voit pas facilement.",
+     "answers": [
+      "Ce genre d'erreur ne se voit pas facilement."
+     ],
+     "explain": "Falta se."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Léxico de ciencia e IA",
+   "instructions": "Elige la palabra.",
+   "topic": "v-bioethique",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "Avant l'essai, le médecin doit obtenir le ___ du malade.",
+     "options": [
+      "consentement",
+      "dépistage",
+      "biais"
+     ],
+     "answer": 0,
+     "explain": "Consentimiento."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "La loi ___ strictement la recherche sur l'embryon.",
+     "options": [
+      "encadre",
+      "fausse",
+      "surveille de"
+     ],
+     "answer": 0,
+     "explain": "Encadrer = regular."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "Le comité d'éthique devra ___ cette question.",
+     "options": [
+      "trancher",
+      "clore",
+      "greffer"
+     ],
+     "answer": 0,
+     "explain": "Trancher = decidir."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "Si les exemples sont mal choisis, l'algorithme reproduit un ___.",
+     "options": [
+      "biais",
+      "gène",
+      "embryon"
+     ],
+     "answer": 0,
+     "explain": "Biais = sesgo."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Sans greffe de rein, ce patient devra continuer la dialyse : il attend une ___.",
+     "answers": [
+      "greffe"
+     ],
+     "explain": "Greffe = trasplante."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "Une saisie incorrecte peut ___ tout le résultat. (distorsionar)",
+     "answers": [
+      "fausser"
+     ],
+     "explain": "Fausser."
+    },
+    {
+     "id": "F7",
+     "type": "choice",
+     "prompt": "« La dérive » désigne ici :",
+     "options": [
+      "un abus progressif",
+      "une découverte",
+      "un contrat"
+     ],
+     "answer": 0,
+     "explain": "Dérive = desvío."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la oración.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "rester",
+      "de",
+      "Il",
+      "convient",
+      "prudent",
+      "très"
+     ],
+     "answers": [
+      "Il convient de rester très prudent."
+     ],
+     "explain": "Il convient de."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "moins",
+      "d'encadrer",
+      "Il",
+      "s'agit",
+      "d'interdire",
+      "que"
+     ],
+     "answers": [
+      "Il s'agit moins d'interdire que d'encadrer."
+     ],
+     "explain": "Il s'agit moins de… que de."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Il",
+      "évolue",
+      "essentiel",
+      "la",
+      "loi",
+      "que",
+      "est"
+     ],
+     "answers": [
+      "Il est essentiel que la loi évolue."
+     ],
+     "explain": "Juicio + subjuntivo."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vendent",
+      "très",
+      "se",
+      "Ces",
+      "cher",
+      "données"
+     ],
+     "answers": [
+      "Ces données se vendent très cher."
+     ],
+     "explain": "Pronominal pasivo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "à",
+      "son",
+      "efficacité",
+      "reste",
+      "prouver",
+      "Il"
+     ],
+     "answers": [
+      "Il reste à prouver son efficacité."
+     ],
+     "explain": "Il reste à."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "proposer",
+      "vu",
+      "patient",
+      "un",
+      "essai",
+      "s'est",
+      "Le"
+     ],
+     "answers": [
+      "Le patient s'est vu proposer un essai."
+     ],
+     "explain": "Se voir + inf."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Escribe la oración en francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Se trata de un problema ético.",
+     "answers": [
+      "Il s'agit d'un problème éthique.",
+      "C'est un problème éthique."
+     ],
+     "explain": "Il s'agit de."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Conviene ser prudente.",
+     "answers": [
+      "Il convient d'être prudent."
+     ],
+     "explain": "Il convient de."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Es necesario que los pacientes estén informados.",
+     "answers": [
+      "Il est nécessaire que les patients soient informés.",
+      "Il faut que les patients soient informés."
+     ],
+     "explain": "Subjuntivo."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "La protección de la vida privada es indispensable.",
+     "answers": [
+      "La protection de la vie privée est indispensable."
+     ],
+     "explain": "Nominalización."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Estos programas se utilizan en los hospitales.",
+     "answers": [
+      "Ces logiciels s'utilisent dans les hôpitaux.",
+      "Ces logiciels sont utilisés dans les hôpitaux.",
+      "On utilise ces logiciels dans les hôpitaux.",
+      "Ces programmes sont utilisés dans les hôpitaux."
+     ],
+     "explain": "Pasiva o pronominal."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Falta por saber si es fiable.",
+     "answers": [
+      "Il reste à savoir si c'est fiable.",
+      "Il reste à savoir s'il est fiable."
+     ],
+     "explain": "Il reste à."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Combina la unidad con las anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Il se peut que cet algorithme ___ (se tromper, subjonctif passé).",
+     "answers": [
+      "se soit trompé"
+     ],
+     "explain": "Repaso: subjuntivo pasado pronominal."
+    },
+    {
+     "id": "M2",
+     "type": "choice",
+     "prompt": "Certes, ce test est utile ; ___, il n'est pas infaillible.",
+     "options": [
+      "néanmoins",
+      "donc",
+      "puisque"
+     ],
+     "answer": 0,
+     "explain": "Repaso: concesión."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Quelles que ___ (être) les promesses de la technique, il faut des règles.",
+     "answers": [
+      "soient"
+     ],
+     "explain": "Repaso: quel que."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "Le résumé le plus soutenu est :",
+     "options": [
+      "Nous ne saurions accepter une telle dérive.",
+      "On va pas laisser faire ça.",
+      "C'est trop chelou, non ?"
+     ],
+     "answer": 0,
+     "explain": "Repaso de registros."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "Il est probable que la loi change pas.",
+     "answers": [
+      "Il est probable que la loi ne changera pas.",
+      "Il est probable que la loi ne change pas."
+     ],
+     "explain": "Ne obligatorio en escrito."
+    },
+    {
+     "id": "M6",
+     "type": "gap",
+     "prompt": "À quoi ___ collecter des données que personne n'analyse ?",
+     "answers": [
+      "bon"
+     ],
+     "explain": "Repaso: pregunta retórica."
+    },
+    {
+     "id": "M7",
+     "type": "translate",
+     "prompt": "Dudo que el comité haya decidido.",
+     "answers": [
+      "Je doute que le comité ait tranché.",
+      "Je doute que le comité ait décidé."
+     ],
+     "explain": "Subjuntivo pasado."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "Encore faut-il que les patients ___ (pouvoir) refuser.",
+     "answers": [
+      "puissent"
+     ],
+     "explain": "Encore faut-il que + subjuntivo."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe de 250 a 350 palabras: ¿debe un programa de inteligencia artificial participar en los diagnósticos médicos? Expón beneficios, riesgos y condiciones.",
+   "targets": [
+    "construcciones impersonales",
+    "nominalización",
+    "léxico de IA",
+    "concesión"
+   ],
+   "checklist": [
+    "Il s'agit de o la question se pose",
+    "Tres construcciones impersonales, una con subjuntivo",
+    "Tres nominalizaciones",
+    "Un beneficio y un riesgo concretos",
+    "Condiciones claras en la conclusión",
+    "Entre 250 y 350 palabras"
+   ],
+   "model": "La question se pose désormais dans de nombreux hôpitaux : faut-il confier à un logiciel une partie du diagnostic ? Il s'agit moins de remplacer le médecin que de savoir quelle place accorder à un nouvel assistant.\n\nLes bénéfices sont réels. L'analyse automatique de milliers d'images permet de repérer des anomalies minuscules, qu'un praticien fatigué pourrait manquer à la fin d'une longue journée de consultations. Le dépistage précoce de certaines maladies s'en trouve facilité, notamment dans les régions où les spécialistes sont rares. Il serait donc absurde de rejeter ces outils par principe.\n\nIl convient toutefois de rester lucide. Un algorithme apprend à partir d'exemples. Si ceux-ci proviennent surtout d'une partie de la population, la fiabilité du résultat diminue pour les autres. Ce biais est d'autant plus dangereux qu'il demeure invisible. De plus, la collecte de données médicales soulève la question de la vie privée. Qui les conserve ? Qui peut les consulter ?\n\nÀ ces difficultés s'ajoute celle de la responsabilité. En cas d'erreur, est-ce le concepteur, l'hôpital ou le médecin qui doit répondre ? Il est indispensable que la loi le précise avant que ces systèmes ne se généralisent.\n\nÀ mon avis, l'usage de l'intelligence artificielle est souhaitable à trois conditions. Premièrement, il importe que la décision finale revienne à un être humain. Deuxièmement, le patient doit être informé et pouvoir refuser. Enfin, les outils doivent être évalués régulièrement par des experts indépendants.\n\nLoin d'affaiblir la médecine, une technique ainsi encadrée pourrait rendre aux soignants ce qui leur manque le plus : du temps pour écouter, pour expliquer et pour accompagner."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe de 250 a 350 palabras: escribe la opinión de un comité ciudadano sobre las pruebas genéticas que cualquiera puede comprar por internet.",
+   "targets": [
+    "impersonales",
+    "nominalización",
+    "pasivas sin agente",
+    "expresiones para plantear un dilema"
+   ],
+   "checklist": [
+    "Registro formal",
+    "Il convient de o il est + adjetivo",
+    "Una pasiva refleja o se voir + infinitivo",
+    "Léxico de bioética",
+    "Recomendaciones finales",
+    "Entre 250 y 350 palabras"
+   ],
+   "model": "Avis du comité citoyen sur les tests génétiques vendus en ligne\n\nDes entreprises proposent aujourd'hui, pour une somme modeste, d'analyser notre salive et de révéler nos origines ou nos prédispositions à certaines maladies. Ces offres se multiplient et séduisent un large public. Cela soulève de sérieuses interrogations.\n\nLa curiosité des acheteurs est légitime. Certains découvrent des liens familiaux ignorés, d'autres apprennent qu'un risque mérite une surveillance médicale. Néanmoins, un résultat n'est pas un destin. La présence d'un gène n'entraîne pas forcément l'apparition d'une maladie, et la plupart des troubles dépendent aussi du mode de vie et de l'environnement.\n\nIl est préoccupant que de telles informations soient communiquées sans aucun accompagnement. Une personne peut se voir annoncer, seule devant son écran, une probabilité qu'elle ne sait pas interpréter. L'inquiétude qui en résulte est parfois disproportionnée.\n\nLa question des données est tout aussi délicate. Notre patrimoine génétique ne nous appartient pas seulement : il concerne aussi nos parents et nos enfants, qui n'ont donné aucun consentement. Que deviennent ces fichiers si l'entreprise est rachetée ? Pourraient-ils, un jour, être utilisés par un assureur ?\n\nEn conséquence, le comité recommande trois mesures. Il convient d'abord d'exiger que la fiabilité des tests soit contrôlée par un organisme indépendant. Il est ensuite souhaitable que tout résultat médical sensible soit expliqué par un professionnel. Enfin, la revente des données doit être interdite sans accord explicite du client, et la suppression des échantillons garantie sur simple demande.\n\nIl ne s'agit pas de freiner le progrès, mais de veiller à ce qu'il serve les personnes avant les intérêts commerciaux."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Ce que la machine ne décide pas",
+   "intro": "Lee este texto sobre ciencia, algoritmos y responsabilidad.",
+   "paragraphs": [
+    "Dans un service de radiologie, un logiciel signale une petite tache sur le poumon d'un patient. Le médecin, qui n'avait rien remarqué, regarde de nouveau l'image. S'agit-il d'une tumeur, d'une ancienne cicatrice, d'un simple défaut de l'appareil ? La scène n'a plus rien d'extraordinaire. Elle pose pourtant une question que la technique, à elle seule, ne saurait résoudre : lorsque la machine et l'homme ne sont pas d'accord, qui doit avoir le dernier mot ?",
+    "Les partisans de ces outils font valoir des arguments solides. Un algorithme ne se fatigue pas, ne se laisse pas distraire et compare en quelques secondes une image à des milliers d'autres. Dans les zones où les spécialistes manquent, son aide est susceptible de sauver des vies. Refuser d'y recourir au nom de la tradition reviendrait à priver certains malades d'une chance supplémentaire.",
+    "Il convient néanmoins de se rappeler comment ces programmes apprennent. On leur fournit une grande quantité d'exemples, à partir desquels ils repèrent des régularités. Or ces exemples reflètent le monde tel qu'il a été observé, avec ses oublis. Si certaines populations sont peu représentées dans les données, le système se trompera plus souvent à leur sujet. L'erreur sera d'autant plus difficile à découvrir qu'elle portera le masque de l'objectivité : un chiffre affiché à l'écran impressionne davantage qu'une hésitation humaine.",
+    "La responsabilité pose un autre problème. Un médecin qui suit la recommandation du logiciel et se trompe pourra dire qu'il a fait confiance à l'outil. Celui qui s'en écarte et se trompe se verra peut-être reprocher de l'avoir ignoré. Dans ces conditions, la tentation est grande de toujours obéir à la machine, ce qui reviendrait à lui abandonner la décision sans jamais l'avoir voulu.",
+    "Des comités d'éthique proposent quelques principes simples. Il est indispensable que le patient sache qu'un programme a participé à l'examen. Il importe que les performances de l'outil soient vérifiées régulièrement, et pas seulement au moment de son achat. Enfin, la décision doit rester humaine, ce qui suppose que le soignant ait le temps et la formation nécessaires pour contredire l'écran.",
+    "Il serait pourtant injuste de présenter ce débat comme un combat entre les anciens et les modernes. La médecine a toujours adopté de nouveaux instruments, depuis le stéthoscope jusqu'au scanner, et chacun d'eux a d'abord suscité des réserves. Ce qui distingue les programmes actuels, c'est qu'ils ne se contentent pas de montrer : ils proposent une conclusion. La nuance est considérable. Une image invite à regarder, tandis qu'un pourcentage invite à approuver.",
+    "La formation des soignants devient dès lors un enjeu essentiel. Il ne suffit pas de savoir sur quel bouton appuyer. Il faut comprendre dans quelles situations l'outil est fiable, reconnaître les cas qu'il n'a probablement jamais rencontrés et oser dire, devant un patient, que l'on n'est pas d'accord avec lui. Cela demande du temps, c'est-à-dire précisément ce que ces technologies promettent de faire gagner et que les hôpitaux seront peut-être tentés d'utiliser autrement.",
+    "La tache, dans notre exemple, n'était qu'une vieille cicatrice. Le médecin l'a compris en interrogeant le patient, qui s'est souvenu d'une pneumonie attrapée dans son enfance. Aucune image ne racontait cette histoire. Il fallait que quelqu'un la demande."
+   ],
+   "glossary": [
+    {
+     "en": "un poumon",
+     "es": "un pulmón"
+    },
+    {
+     "en": "une cicatrice",
+     "es": "una cicatriz"
+    },
+    {
+     "en": "ne saurait",
+     "es": "no podría"
+    },
+    {
+     "en": "un partisan",
+     "es": "un partidario"
+    },
+    {
+     "en": "repérer",
+     "es": "detectar"
+    },
+    {
+     "en": "un oubli",
+     "es": "una omisión"
+    },
+    {
+     "en": "afficher",
+     "es": "mostrar en pantalla"
+    },
+    {
+     "en": "s'écarter de",
+     "es": "apartarse de"
+    },
+    {
+     "en": "un soignant",
+     "es": "un profesional de la salud"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Que se passe-t-il dans la scène initiale ?",
+     "options": [
+      "Un logiciel signale une anomalie",
+      "Un patient refuse un examen",
+      "Un appareil tombe en panne"
+     ],
+     "answer": 0,
+     "explain": "Una mancha en el pulmón."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Quel avantage de l'algorithme est mentionné ?",
+     "options": [
+      "Il ne se fatigue pas",
+      "Il ne se trompe jamais",
+      "Il parle aux patients"
+     ],
+     "answer": 0,
+     "explain": "Segundo párrafo."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Les données d'apprentissage peuvent contenir des oublis.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Tercer párrafo."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Pourquoi le médecin pourrait-il toujours obéir à la machine ?",
+     "options": [
+      "Par peur qu'on lui reproche de l'avoir ignorée",
+      "Parce que la loi l'y oblige",
+      "Parce qu'elle coûte cher"
+     ],
+     "answer": 0,
+     "explain": "Cuarto párrafo."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Selon les comités, il suffit de tester l'outil au moment de l'achat.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Hay que verificarlo con regularidad."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Qu'était finalement la tache ?",
+     "options": [
+      "Une ancienne cicatrice",
+      "Une tumeur",
+      "Un défaut de l'appareil"
+     ],
+     "answer": 0,
+     "explain": "Último párrafo."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "L'image suffisait à expliquer l'origine de la tache.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Hubo que preguntar al paciente."
+    },
+    {
+     "id": "R8",
+     "type": "gap",
+     "prompt": "Il est indispensable que le patient ___ qu'un programme a participé à l'examen. (savoir)",
+     "answers": [
+      "sache"
+     ],
+     "explain": "Subjuntivo de savoir."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Participer à une étude ?",
+   "intro": "Una paciente pregunta a un médico sobre un ensayo clínico.",
+   "lines": [
+    {
+     "who": "Dr Benali",
+     "voice": "rounded",
+     "text": "Madame Roux, je voulais vous parler d'un essai clinique qui pourrait vous concerner."
+    },
+    {
+     "who": "Mme Roux",
+     "voice": "glassy",
+     "text": "Un essai ? Vous voulez dire que je servirais de cobaye ?"
+    },
+    {
+     "who": "Dr Benali",
+     "voice": "rounded",
+     "text": "Je comprends votre réaction. Il s'agit d'un traitement déjà testé sur un petit nombre de personnes."
+    },
+    {
+     "who": "Mme Roux",
+     "voice": "glassy",
+     "text": "Et il est efficace ?"
+    },
+    {
+     "who": "Dr Benali",
+     "voice": "rounded",
+     "text": "C'est précisément ce qu'il reste à démontrer. La moitié des participants recevra le traitement habituel."
+    },
+    {
+     "who": "Mme Roux",
+     "voice": "glassy",
+     "text": "Je saurai dans quel groupe je suis ?"
+    },
+    {
+     "who": "Dr Benali",
+     "voice": "rounded",
+     "text": "Non, et moi non plus. Cela évite de fausser les résultats."
+    },
+    {
+     "who": "Mme Roux",
+     "voice": "glassy",
+     "text": "Si je change d'avis au milieu ?"
+    },
+    {
+     "who": "Dr Benali",
+     "voice": "rounded",
+     "text": "Vous pouvez vous retirer à tout moment, sans vous justifier. Votre suivi restera le même."
+    },
+    {
+     "who": "Mme Roux",
+     "voice": "glassy",
+     "text": "Et mes données, qui les verra ?"
+    },
+    {
+     "who": "Dr Benali",
+     "voice": "rounded",
+     "text": "Elles seront rendues anonymes avant d'être analysées."
+    },
+    {
+     "who": "Mme Roux",
+     "voice": "glassy",
+     "text": "Laissez-moi quelques jours. Il faut que j'en parle à ma fille."
+    },
+    {
+     "who": "Dr Benali",
+     "voice": "rounded",
+     "text": "Bien sûr. Il est important que vous décidiez sans pression."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "De quoi parle le médecin ?",
+     "options": [
+      "D'un essai clinique",
+      "D'une opération urgente",
+      "D'une greffe"
+     ],
+     "answer": 0,
+     "explain": "Primera línea."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "L'efficacité du traitement est déjà prouvée.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Il reste à démontrer."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Qui sait dans quel groupe se trouve Mme Roux ?",
+     "options": [
+      "Ni elle ni le médecin",
+      "Seulement le médecin",
+      "Seulement elle"
+     ],
+     "answer": 0,
+     "explain": "Doble ciego."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Elle pourra quitter l'étude sans donner de raison.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Sans vous justifier."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Que deviennent ses données ?",
+     "options": [
+      "Elles sont rendues anonymes",
+      "Elles sont vendues",
+      "Elles sont envoyées à sa fille"
+     ],
+     "answer": 0,
+     "explain": "Anonimizadas."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Que demande Mme Roux ?",
+     "options": [
+      "Quelques jours de réflexion",
+      "Un autre médecin",
+      "Une récompense"
+     ],
+     "answer": 0,
+     "explain": "Quiere hablar con su hija."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "C'est précisément ce qu'il reste à démontrer.",
+     "answers": [
+      "C'est précisément ce qu'il reste à démontrer."
+     ],
+     "explain": "Il reste à + infinitivo."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Vous pouvez vous retirer à tout moment.",
+     "answers": [
+      "Vous pouvez vous retirer à tout moment."
+     ],
+     "explain": "Se retirer = retirarse."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Il faut que j'en parle à ma fille.",
+     "answers": [
+      "Il faut que j'en parle à ma fille."
+     ],
+     "explain": "Il faut que + subjuntivo, con en."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Il est important que vous décidiez sans pression.",
+     "answers": [
+      "Il est important que vous décidiez sans pression."
+     ],
+     "explain": "Important que + subjuntivo."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Explica un avance científico que te interese y los problemas que plantea.",
+     "questions": [
+      "De quelle découverte s'agit-il ?",
+      "Qu'apporte-t-elle ?",
+      "Quelles questions pose-t-elle ?"
+     ],
+     "model": "Il s'agit du dépistage génétique. Il permet de prévenir certaines maladies, ce qui est précieux. La question se pose toutefois de savoir qui aura accès aux résultats. Il est essentiel que la vie privée soit protégée.",
+     "checklist": [
+      "Il s'agit de",
+      "Una nominalización",
+      "Il est + adj. + que + subjuntivo"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Eres miembro de un comité: recomienda reglas para las cámaras con reconocimiento facial.",
+     "questions": [
+      "Faut-il les interdire ?",
+      "Quelles conditions proposez-vous ?",
+      "Qui doit contrôler ?"
+     ],
+     "model": "Il convient de distinguer les usages. La surveillance permanente dans la rue me paraît excessive. En revanche, il serait envisageable d'autoriser ces outils dans des cas précis, à condition qu'un juge donne son accord. La responsabilité doit être clairement établie.",
+     "checklist": [
+      "Il convient de",
+      "à condition que + subjuntivo",
+      "Una recomendación"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Debate: ¿es aceptable modificar genes para evitar enfermedades?",
+     "questions": [
+      "Où placez-vous la limite ?",
+      "Et les risques ?",
+      "Qui doit trancher ?"
+     ],
+     "model": "La réponse est loin d'être évidente. Il s'agit moins d'interdire que d'encadrer. Soigner une maladie grave me semble acceptable ; choisir la couleur des yeux serait une dérive. Encore faut-il que la société puisse en débattre.",
+     "checklist": [
+      "Il s'agit moins de… que de",
+      "Un límite claro",
+      "Encore faut-il"
+     ]
+    }
+   ],
+   "repeat": [
+    "Il s'agit d'une question d'éthique.",
+    "Il convient de rester prudent.",
+    "La recherche sur les gènes progresse.",
+    "Ce phénomène reste à expliquer.",
+    "Le consentement du patient est indispensable.",
+    "La technologie soulève de nouvelles interrogations."
+   ]
+  }
+ }
+}

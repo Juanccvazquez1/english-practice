@@ -1,0 +1,1390 @@
+{
+ "id": "fr-b2-06",
+ "level": "B2",
+ "n": 6,
+ "title": "Carrières",
+ "goals": [
+  "Contar acciones anteriores y causas con ayant / étant + participio.",
+  "Usar proposiciones de participio en textos formales.",
+  "Redactar un correo o carta formal con sus fórmulas.",
+  "Hablar de teletrabajo, candidaturas y entrevistas.",
+  "Describir cualidades de liderazgo y proponer mejoras."
+ ],
+ "learn": [
+  {
+   "id": "g-participe-compose",
+   "kind": "grammar",
+   "title": "El participe composé: ayant / étant + participio",
+   "html": "<p>Indica una acción <strong>anterior</strong> a la del verbo principal, y muchas veces su causa. Equivale a \"habiendo terminado\" o \"después de terminar\". Es propio del francés escrito y formal.</p><table><thead><tr><th>Auxiliar</th><th>Forma</th><th>Ejemplo</th></tr></thead><tbody><tr><td>avoir</td><td><strong>ayant</strong> + participio</td><td><em>Ayant terminé le rapport, elle est partie.</em></td></tr><tr><td>être (movimiento)</td><td><strong>étant</strong> + participio</td><td><em>Étant arrivés en avance, ils ont attendu.</em></td></tr><tr><td>pronominales</td><td><strong>s'étant</strong> + participio</td><td><em>S'étant trompé, il s'est excusé.</em></td></tr><tr><td>negación</td><td><strong>n'ayant pas</strong> + participio</td><td><em>N'ayant pas reçu de réponse, je vous écris de nouveau.</em></td></tr><tr><td>pasivo</td><td><strong>ayant été</strong> + participio</td><td><em>Ayant été promue, elle dirige l'équipe.</em></td></tr></tbody></table><p>El participio concuerda como en el passé composé: con <em>être</em>, con el sujeto (<em>étant parties</em>). El sujeto del participio debe ser el mismo que el de la frase principal.</p>",
+   "watch": [
+    {
+     "wrong": "Ayant arrivé tôt, il a préparé la salle.",
+     "right": "Étant arrivé tôt, il a préparé la salle.",
+     "why": "Arriver usa être: étant."
+    },
+    {
+     "wrong": "Ayants fini, nous sommes sortis.",
+     "right": "Ayant fini, nous sommes sortis.",
+     "why": "Ayant es invariable."
+    },
+    {
+     "wrong": "Ayant terminé la réunion, la salle a été fermée.",
+     "right": "La réunion terminée, la salle a été fermée.",
+     "why": "El participio debe referirse al mismo sujeto; si no, se usa una construcción absoluta."
+    }
+   ]
+  },
+  {
+   "id": "g-participe-present",
+   "kind": "grammar",
+   "title": "Participio presente y proposiciones de participio",
+   "html": "<p>El participio presente (raíz de <em>nous</em> + <strong>-ant</strong>) expresa simultaneidad, causa o sustituye a una relativa con <em>qui</em>, sobre todo por escrito. Es <strong>invariable</strong>.</p><table><thead><tr><th>Función</th><th>Con participio</th><th>Equivale a</th></tr></thead><tbody><tr><td>Relativa</td><td>les salariés <strong>travaillant</strong> à distance</td><td>qui travaillent à distance</td></tr><tr><td>Causa</td><td><strong>Ne sachant</strong> que répondre, il se tut.</td><td>comme il ne savait pas</td></tr><tr><td>Causa con être</td><td><strong>Étant</strong> absente, je n'ai rien vu.</td><td>parce que j'étais absente</td></tr><tr><td>Irregulares</td><td>étant, ayant, sachant</td><td>être, avoir, savoir</td></tr></tbody></table><p>No confundas con el <em>gérondif</em> (<strong>en</strong> + -ant), que indica cómo o cuándo hace algo el sujeto: <em>Il travaille en écoutant de la musique.</em></p>",
+   "watch": [
+    {
+     "wrong": "Nous cherchons des candidats parlants anglais.",
+     "right": "Nous cherchons des candidats parlant anglais.",
+     "why": "El participio presente no concuerda."
+    },
+    {
+     "wrong": "Elle a réussi travaillant beaucoup.",
+     "right": "Elle a réussi en travaillant beaucoup.",
+     "why": "Para decir cómo, usa el gérondif: en + -ant."
+    }
+   ]
+  },
+  {
+   "id": "g-registre-formel",
+   "kind": "grammar",
+   "title": "El registro formal en correos y cartas",
+   "html": "<p>Una carta o un correo profesional en francés sigue fórmulas bastante fijas. El <em>vous</em> es obligatorio y se prefiere el condicional.</p><table><thead><tr><th>Parte</th><th>Fórmula</th></tr></thead><tbody><tr><td>Saludo</td><td>Madame, Monsieur, / Madame la Directrice,</td></tr><tr><td>Motivo</td><td>Je me permets de vous contacter au sujet de... / Suite à notre entretien, ...</td></tr><tr><td>Petición</td><td>Je vous serais reconnaissant(e) de bien vouloir... / Pourriez-vous...</td></tr><tr><td>Adjunto</td><td>Veuillez trouver ci-joint...</td></tr><tr><td>Cierre</td><td>Dans l'attente de votre réponse, ...</td></tr><tr><td>Despedida</td><td>Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.</td></tr><tr><td>Correo menos rígido</td><td>Bien cordialement,</td></tr></tbody></table><p>El saludo de la despedida repite la misma fórmula del inicio: si empezaste con <em>Madame,</em> termina con <em>Madame</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Cher Monsieur Dupont, comment ça va ?",
+     "right": "Monsieur,",
+     "why": "En una carta formal no se usa Cher con apellido ni preguntas familiares."
+    },
+    {
+     "wrong": "Je vous envoie attaché mon CV.",
+     "right": "Veuillez trouver ci-joint mon CV.",
+     "why": "Attaché no es la forma correcta para \"adjunto\" en una carta."
+    },
+    {
+     "wrong": "J'attends votre réponse avec illusion.",
+     "right": "Dans l'attente de votre réponse, je vous prie d'agréer mes salutations distinguées.",
+     "why": "Illusion en francés es un engaño, no entusiasmo."
+    }
+   ]
+  },
+  {
+   "id": "v-teletravail",
+   "kind": "vocab",
+   "title": "Teletrabajo y vida laboral",
+   "words": [
+    {
+     "id": "w-teletravail-01",
+     "en": "le télétravail",
+     "es": "el teletrabajo",
+     "example": "Le télétravail s'est généralisé."
+    },
+    {
+     "id": "w-teletravail-02",
+     "en": "un salarié / une salariée",
+     "es": "un empleado asalariado",
+     "example": "Les salariés viennent deux jours par semaine."
+    },
+    {
+     "id": "w-teletravail-03",
+     "en": "un employeur",
+     "es": "un empleador",
+     "example": "L'employeur fournit l'ordinateur."
+    },
+    {
+     "id": "w-teletravail-04",
+     "en": "un poste",
+     "es": "un puesto",
+     "example": "Je postule à un poste de chef de projet."
+    },
+    {
+     "id": "w-teletravail-05",
+     "en": "postuler",
+     "es": "postularse",
+     "example": "Elle a postulé la semaine dernière."
+    },
+    {
+     "id": "w-teletravail-06",
+     "en": "une candidature",
+     "es": "una candidatura, solicitud",
+     "example": "Votre candidature a retenu notre attention."
+    },
+    {
+     "id": "w-teletravail-07",
+     "en": "un entretien",
+     "es": "una entrevista",
+     "example": "L'entretien aura lieu jeudi."
+    },
+    {
+     "id": "w-teletravail-08",
+     "en": "les horaires (m.)",
+     "es": "el horario",
+     "example": "Mes horaires sont flexibles."
+    },
+    {
+     "id": "w-teletravail-09",
+     "en": "la réunion",
+     "es": "la reunión",
+     "example": "La réunion commence à dix heures."
+    },
+    {
+     "id": "w-teletravail-10",
+     "en": "la visioconférence",
+     "es": "la videoconferencia",
+     "example": "Nous ferons une visioconférence."
+    },
+    {
+     "id": "w-teletravail-11",
+     "en": "un congé",
+     "es": "un permiso, vacaciones",
+     "example": "Il a posé un congé."
+    },
+    {
+     "id": "w-teletravail-12",
+     "en": "la charge de travail",
+     "es": "la carga de trabajo",
+     "example": "La charge de travail a augmenté."
+    },
+    {
+     "id": "w-teletravail-13",
+     "en": "se déconnecter",
+     "es": "desconectarse",
+     "example": "Il est important de se déconnecter le soir."
+    },
+    {
+     "id": "w-teletravail-14",
+     "en": "démissionner",
+     "es": "renunciar",
+     "example": "Il a démissionné en mars."
+    }
+   ]
+  },
+  {
+   "id": "v-leadership",
+   "kind": "vocab",
+   "title": "Carrera y liderazgo",
+   "words": [
+    {
+     "id": "w-leadership-01",
+     "en": "un chef / une cheffe d'équipe",
+     "es": "un jefe de equipo",
+     "example": "La cheffe d'équipe écoute tout le monde."
+    },
+    {
+     "id": "w-leadership-02",
+     "en": "diriger",
+     "es": "dirigir",
+     "example": "Il dirige un service de dix personnes."
+    },
+    {
+     "id": "w-leadership-03",
+     "en": "déléguer",
+     "es": "delegar",
+     "example": "Savoir déléguer est essentiel."
+    },
+    {
+     "id": "w-leadership-04",
+     "en": "une promotion",
+     "es": "un ascenso",
+     "example": "Elle a obtenu une promotion."
+    },
+    {
+     "id": "w-leadership-05",
+     "en": "évoluer",
+     "es": "progresar, ascender",
+     "example": "Je voudrais évoluer dans l'entreprise."
+    },
+    {
+     "id": "w-leadership-06",
+     "en": "une reconversion",
+     "es": "un cambio de profesión",
+     "example": "Il prépare une reconversion."
+    },
+    {
+     "id": "w-leadership-07",
+     "en": "un atout",
+     "es": "una ventaja, punto fuerte",
+     "example": "Parler trois langues est un atout."
+    },
+    {
+     "id": "w-leadership-08",
+     "en": "la confiance",
+     "es": "la confianza",
+     "example": "La confiance se construit lentement."
+    },
+    {
+     "id": "w-leadership-09",
+     "en": "un objectif",
+     "es": "un objetivo",
+     "example": "Nous avons atteint l'objectif."
+    },
+    {
+     "id": "w-leadership-10",
+     "en": "un collaborateur / une collaboratrice",
+     "es": "un colaborador",
+     "example": "Il consulte ses collaborateurs."
+    },
+    {
+     "id": "w-leadership-11",
+     "en": "la rémunération",
+     "es": "la remuneración",
+     "example": "La rémunération sera discutée."
+    },
+    {
+     "id": "w-leadership-12",
+     "en": "exigeant(e)",
+     "es": "exigente",
+     "example": "C'est un poste exigeant."
+    },
+    {
+     "id": "w-leadership-13",
+     "en": "faire preuve de",
+     "es": "demostrar (una cualidad)",
+     "example": "Elle fait preuve d'initiative."
+    }
+   ]
+  },
+  {
+   "id": "e-reunion",
+   "kind": "expressions",
+   "title": "Expresiones para reuniones y entrevistas",
+   "html": "<table><thead><tr><th>Función</th><th>Expresión</th></tr></thead><tbody><tr><td>Abrir</td><td>Je vous propose de commencer par...</td></tr><tr><td>Ceder la palabra</td><td>Je vous laisse la parole.</td></tr><tr><td>Interrumpir con tacto</td><td>Si vous me permettez, ...</td></tr><tr><td>Proponer</td><td>Il serait souhaitable de... / Nous pourrions...</td></tr><tr><td>Hablar de fortalezas</td><td>Mon principal atout, c'est...</td></tr><tr><td>Mostrar interés</td><td>Ce poste correspond à mon parcours.</td></tr><tr><td>Cerrar</td><td>Je reviens vers vous d'ici vendredi.</td></tr></tbody></table><p><em>Je reviens vers vous</em> = \"me vuelvo a poner en contacto contigo/usted\". <em>Actuellement</em> significa \"actualmente\".</p>",
+   "watch": [
+    {
+     "wrong": "Je suis intéressé dans ce poste.",
+     "right": "Je suis intéressé par ce poste.",
+     "why": "En francés: intéressé par."
+    },
+    {
+     "wrong": "Actuellement, je n'ai jamais travaillé dans la vente.",
+     "right": "En fait, je n'ai jamais travaillé dans la vente.",
+     "why": "Actuellement es \"hoy en día\"; \"en realidad\" es en fait."
+    }
+   ]
+  },
+  {
+   "id": "s-liaison-formel",
+   "kind": "strategy",
+   "title": "Pronunciación: liaison en el francés formal",
+   "html": "<p>En una entrevista o una presentación se hacen más liaisons que al hablar con amigos.</p><table><thead><tr><th>Caso</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Obligatoria: determinante + nombre</td><td>les‿entretiens, mon‿employeur</td></tr><tr><td>Obligatoria: pronombre + verbo</td><td>nous‿avons, vous‿êtes</td></tr><tr><td>Frecuente en registro cuidado</td><td>je suis‿arrivé, ayant‿été</td></tr><tr><td>Prohibida tras et</td><td>et / une réunion</td></tr><tr><td>Sonido</td><td>-s, -x → [z]; -d → [t]; -t → [t]</td></tr></tbody></table>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Ayant o étant",
+   "instructions": "Completa con ayant o étant.",
+   "topic": "g-participe-compose",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "___ terminé le dossier, elle est rentrée chez elle.",
+     "answers": [
+      "Ayant"
+     ],
+     "explain": "Terminer usa avoir."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "___ arrivé en retard, il s'est excusé.",
+     "answers": [
+      "Étant"
+     ],
+     "explain": "Arriver usa être."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "S'___ trompée d'adresse, elle a renvoyé le courriel.",
+     "answers": [
+      "étant"
+     ],
+     "explain": "Pronominal: s'étant."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "N'___ pas reçu de réponse, je me permets de vous relancer.",
+     "answers": [
+      "ayant"
+     ],
+     "explain": "Recevoir usa avoir."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Les candidates ___ parties, le jury a délibéré.",
+     "answers": [
+      "étant"
+     ],
+     "explain": "Partir usa être."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "___ été promu, il dirige maintenant toute l'équipe.",
+     "answers": [
+      "Ayant"
+     ],
+     "explain": "Pasivo: ayant été."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Ayant allée à l'entretien, elle se sentait soulagée.",
+     "answers": [
+      "Étant allée à l'entretien, elle se sentait soulagée."
+     ],
+     "explain": "Aller usa être."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Del verbo al participio",
+   "instructions": "Completa con la forma del participio presente o compuesto.",
+   "topic": "g-participe-present",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Nous cherchons une personne ___ (savoir, participio presente) animer une équipe.",
+     "answers": [
+      "sachant"
+     ],
+     "explain": "Participio presente irregular: sachant."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Les employés ___ (travailler, participio presente) à distance reçoivent une aide.",
+     "answers": [
+      "travaillant"
+     ],
+     "explain": "Invariable: -ant."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "___ (être, participio presente) absent, je n'ai pas pu voter.",
+     "answers": [
+      "Étant"
+     ],
+     "explain": "Causa: étant."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Une salariée ___ (avoir, participio presente) deux enfants a demandé des horaires flexibles.",
+     "answers": [
+      "ayant"
+     ],
+     "explain": "Participio presente de avoir: ayant."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "« Les candidats qui parlent allemand » = les candidats...",
+     "options": [
+      "parlant allemand.",
+      "parlants allemand.",
+      "en parlant allemand."
+     ],
+     "answer": 0,
+     "explain": "Participio presente invariable."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "Elle s'est formée ___ des cours en ligne.",
+     "options": [
+      "en suivant",
+      "suivante",
+      "ayant suivant"
+     ],
+     "answer": 0,
+     "explain": "Manera: gérondif."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Les dossiers arrivants en retard seront refusés.",
+     "answers": [
+      "Les dossiers arrivant en retard seront refusés."
+     ],
+     "explain": "El participio presente no concuerda."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "La carta formal",
+   "instructions": "Elige la fórmula adecuada.",
+   "topic": "g-registre-formel",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "Para empezar una carta a una persona desconocida:",
+     "options": [
+      "Madame, Monsieur,",
+      "Salut à tous,",
+      "Coucou,"
+     ],
+     "answer": 0,
+     "explain": "Saludo formal."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Veuillez trouver ___-joint mon curriculum vitae.",
+     "answers": [
+      "ci"
+     ],
+     "explain": "Ci-joint: adjunto."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Je vous serais reconnaissant de bien ___ confirmer le rendez-vous.",
+     "answers": [
+      "vouloir"
+     ],
+     "explain": "De bien vouloir + infinitivo."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Dans l'___ de votre réponse, je vous prie d'agréer mes salutations distinguées.",
+     "answers": [
+      "attente"
+     ],
+     "explain": "Dans l'attente de."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "Veuillez ___, Monsieur, l'expression de mes salutations distinguées.",
+     "options": [
+      "agréer",
+      "agréger",
+      "agrandir"
+     ],
+     "answer": 0,
+     "explain": "Fórmula fija: veuillez agréer."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "Je me permets de vous contacter au ___ de votre offre d'emploi.",
+     "answers": [
+      "sujet"
+     ],
+     "explain": "Au sujet de."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Je suis très intéressée dans votre offre.",
+     "answers": [
+      "Je suis très intéressée par votre offre."
+     ],
+     "explain": "Intéressé par."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Teletrabajo",
+   "instructions": "Completa con el vocabulario.",
+   "topic": "v-teletravail",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Travailler depuis chez soi avec un ordinateur, c'est...",
+     "options": [
+      "le télétravail.",
+      "un congé.",
+      "une candidature."
+     ],
+     "answer": 0,
+     "explain": "Télétravail."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "J'ai envie de ___ (postularme) à ce poste.",
+     "answers": [
+      "postuler"
+     ],
+     "explain": "Postuler à un poste."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "L'___ d'embauche aura lieu lundi à neuf heures. (entrevista)",
+     "answers": [
+      "entretien"
+     ],
+     "explain": "Un entretien."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Le soir, il faut savoir se ___ (desconectarse).",
+     "answers": [
+      "déconnecter"
+     ],
+     "explain": "Se déconnecter."
+    },
+    {
+     "id": "D5",
+     "type": "choice",
+     "prompt": "Quitter son travail de sa propre volonté, c'est...",
+     "options": [
+      "démissionner.",
+      "déléguer.",
+      "évoluer."
+     ],
+     "answer": 0,
+     "explain": "Démissionner: renunciar."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Depuis le départ de deux collègues, ma ___ de travail a augmenté.",
+     "answers": [
+      "charge"
+     ],
+     "explain": "Charge de travail."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Carrera y liderazgo",
+   "instructions": "Completa o elige.",
+   "topic": "v-leadership",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Confier une tâche à un membre de son équipe, c'est...",
+     "options": [
+      "déléguer.",
+      "démissionner.",
+      "postuler."
+     ],
+     "answer": 0,
+     "explain": "Déléguer."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Parler chinois est un véritable ___ (ventaja) pour ce poste.",
+     "answers": [
+      "atout"
+     ],
+     "explain": "Un atout."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "Elle a fait ___ de beaucoup de patience.",
+     "answers": [
+      "preuve"
+     ],
+     "explain": "Faire preuve de."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Changer complètement de métier, c'est faire...",
+     "options": [
+      "une reconversion.",
+      "une promotion.",
+      "une réunion."
+     ],
+     "answer": 0,
+     "explain": "Reconversion."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Après trois ans, il a obtenu une ___ (ascenso) : il est devenu directeur adjoint.",
+     "answers": [
+      "promotion"
+     ],
+     "explain": "Une promotion."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Une bonne cheffe ___ (diriger, présent) sans écraser son équipe.",
+     "answers": [
+      "dirige"
+     ],
+     "explain": "Diriger, tercera persona."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "En la reunión",
+   "instructions": "Elige la expresión más adecuada.",
+   "topic": "e-reunion",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "Quieres intervenir sin ser brusco:",
+     "options": [
+      "Si vous me permettez, j'ajouterais un point.",
+      "Tais-toi, c'est mon tour.",
+      "Bof, n'importe quoi."
+     ],
+     "answer": 0,
+     "explain": "Fórmula cortés."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "Quieres prometer una respuesta:",
+     "options": [
+      "Je reviens vers vous d'ici vendredi.",
+      "Je retourne vous vendredi.",
+      "Je reviens de vous vendredi."
+     ],
+     "answer": 0,
+     "explain": "Revenir vers quelqu'un."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Je vous laisse la ___.",
+     "answers": [
+      "parole"
+     ],
+     "explain": "Ceder la palabra."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Mon principal ___, c'est mon sens de l'organisation.",
+     "answers": [
+      "atout"
+     ],
+     "explain": "Atout: punto fuerte."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Il serait ___ (deseable) de prévoir une réunion par semaine.",
+     "answers": [
+      "souhaitable"
+     ],
+     "explain": "Il serait souhaitable de."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "Ce poste ___ (corresponder, présent) parfaitement à mon parcours.",
+     "answers": [
+      "correspond"
+     ],
+     "explain": "Correspondre à."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Forma frases correctas.",
+   "topic": "g-participe-compose",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "terminé",
+      "Ayant",
+      "il",
+      "sa",
+      "formation,",
+      "a",
+      "postulé"
+     ],
+     "answers": [
+      "Ayant terminé sa formation, il a postulé."
+     ],
+     "explain": "Participe composé al inicio."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ci-joint",
+      "Veuillez",
+      "ma",
+      "trouver",
+      "candidature"
+     ],
+     "answers": [
+      "Veuillez trouver ci-joint ma candidature."
+     ],
+     "explain": "Fórmula de adjunto."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "pas",
+      "N'ayant",
+      "reçu",
+      "le",
+      "dossier,",
+      "elle",
+      "a",
+      "rappelé"
+     ],
+     "answers": [
+      "N'ayant pas reçu le dossier, elle a rappelé."
+     ],
+     "explain": "N'ayant pas + participio."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "des",
+      "Nous",
+      "personnes",
+      "cherchons",
+      "parlant",
+      "arabe"
+     ],
+     "answers": [
+      "Nous cherchons des personnes parlant arabe."
+     ],
+     "explain": "Participio presente invariable."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "arrivée",
+      "Étant",
+      "en",
+      "avance,",
+      "a",
+      "elle",
+      "attendu"
+     ],
+     "answers": [
+      "Étant arrivée en avance, elle a attendu."
+     ],
+     "explain": "Étant + concordancia."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vous",
+      "Je",
+      "prie",
+      "d'agréer",
+      "salutations",
+      "mes",
+      "distinguées"
+     ],
+     "answers": [
+      "Je vous prie d'agréer mes salutations distinguées."
+     ],
+     "explain": "Despedida formal."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Escribe en francés.",
+   "topic": "g-registre-formel",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Habiendo terminado el informe, me fui.",
+     "answers": [
+      "Ayant terminé le rapport, je suis parti.",
+      "Ayant terminé le rapport, je suis partie.",
+      "Ayant fini le rapport, je suis parti.",
+      "Ayant fini le rapport, je suis partie."
+     ],
+     "explain": "Ayant + participio."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Le envío adjunto mi currículum. (usa Veuillez trouver...)",
+     "answers": [
+      "Veuillez trouver ci-joint mon CV.",
+      "Veuillez trouver ci-joint mon curriculum vitae."
+     ],
+     "explain": "Veuillez trouver ci-joint."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Estoy interesado en este puesto.",
+     "answers": [
+      "Je suis intéressé par ce poste.",
+      "Je suis intéressée par ce poste."
+     ],
+     "explain": "Intéressé par."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Trabajo desde casa dos días por semana.",
+     "answers": [
+      "Je travaille à la maison deux jours par semaine.",
+      "Je travaille de chez moi deux jours par semaine.",
+      "Je travaille depuis chez moi deux jours par semaine.",
+      "Je télétravaille deux jours par semaine."
+     ],
+     "explain": "Télétravailler / travailler à la maison."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "No habiendo recibido respuesta, vuelvo a escribirle.",
+     "answers": [
+      "N'ayant pas reçu de réponse, je vous écris de nouveau.",
+      "N'ayant pas reçu de réponse, je vous écris à nouveau.",
+      "N'ayant pas reçu de réponse, je vous réécris."
+     ],
+     "explain": "N'ayant pas reçu de."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Ella sabe delegar.",
+     "answers": [
+      "Elle sait déléguer."
+     ],
+     "explain": "Savoir + infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Mezcla de la unidad y de unidades anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "___ (être, participio presente) donné la situation, la réunion est reportée.",
+     "answers": [
+      "Étant"
+     ],
+     "explain": "Étant donné: dado que."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "___ fini leur travail, ils sont allés déjeuner.",
+     "answers": [
+      "Ayant"
+     ],
+     "explain": "Finir usa avoir."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "« Envoyez-moi le rapport. » → Il m'a demandé...",
+     "options": [
+      "de lui envoyer le rapport.",
+      "que je lui envoie de rapport.",
+      "à envoyer le rapport."
+     ],
+     "answer": 0,
+     "explain": "Demander de + infinitivo."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "D'ici vendredi, nous ___ (envoyer) toutes les réponses.",
+     "answers": [
+      "aurons envoyé"
+     ],
+     "explain": "Futur antérieur."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Dès que vous ___ (arriver), la secrétaire vous accueillera. (acción anterior)",
+     "answers": [
+      "serez arrivé",
+      "serez arrivée",
+      "serez arrivés",
+      "serez arrivées"
+     ],
+     "explain": "Futur antérieur con être."
+    },
+    {
+     "id": "M6",
+     "type": "fix",
+     "prompt": "Elle a dit qu'elle démissionnera le mois suivant.",
+     "answers": [
+      "Elle a dit qu'elle démissionnerait le mois suivant."
+     ],
+     "explain": "Futuro reportado: conditionnel."
+    },
+    {
+     "id": "M7",
+     "type": "translate",
+     "prompt": "Antes de que se vaya, dele el documento. (vous)",
+     "answers": [
+      "Avant qu'il parte, donnez-lui le document.",
+      "Avant qu'elle parte, donnez-lui le document.",
+      "Avant qu'il ne parte, donnez-lui le document.",
+      "Avant qu'elle ne parte, donnez-lui le document.",
+      "Donnez-lui le document avant qu'il parte.",
+      "Donnez-lui le document avant qu'elle parte."
+     ],
+     "explain": "Avant que + subjonctif."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "Si vous aviez postulé plus tôt, vous ___ (avoir) une meilleure chance.",
+     "answers": [
+      "auriez eu"
+     ],
+     "explain": "Repaso: conditionnel passé."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe un correo formal para postularte a un puesto (real o inventado): motivo, trayectoria, por qué te interesa y despedida. Entre 180 y 250 palabras.",
+   "targets": [
+    "registro formal",
+    "participe composé",
+    "vocabulario profesional"
+   ],
+   "checklist": [
+    "Saludo y despedida formales",
+    "Al menos un participe composé (ayant / étant)",
+    "Usa Veuillez trouver ci-joint",
+    "Explica dos puntos fuertes",
+    "Sin contracciones familiares ni tutoiement",
+    "Entre 180 y 250 palabras"
+   ],
+   "model": "Objet : candidature au poste de coordinateur de projet\n\nMadame, Monsieur,\n\nAyant découvert votre offre sur le site de votre association, je me permets de vous présenter ma candidature au poste de coordinateur de projet.\n\nDiplômé en gestion, j'ai travaillé pendant quatre ans dans une entreprise de services. Ayant été chargé de l'organisation d'une équipe de six personnes, dont certaines travaillant à distance, j'ai appris à déléguer et à planifier avec rigueur. Mon principal atout est ma capacité à écouter : je sais réunir des collaborateurs aux profils différents autour d'un même objectif. Je parle en outre l'espagnol, l'anglais et le français.\n\nVotre projet éducatif correspond à mes valeurs et à mon désir d'évoluer dans un secteur utile à la société. Ayant moi-même suivi des cours du soir tout en travaillant, je comprends les besoins des adultes qui reprennent des études. Je serais heureux de vous exposer mes motivations lors d'un entretien, en personne ou en visioconférence.\n\nVeuillez trouver ci-joint mon curriculum vitae.\n\nDans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\nDaniel Reyes"
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un informe breve para tu dirección: ventajas e inconvenientes del teletrabajo en tu equipo y una propuesta. Entre 180 y 250 palabras.",
+   "targets": [
+    "participio presente",
+    "conectores",
+    "propuestas formales"
+   ],
+   "checklist": [
+    "Dos ventajas y dos inconvenientes",
+    "Al menos dos participios (presente o compuesto)",
+    "Una propuesta con il serait souhaitable de o nous pourrions",
+    "Tono formal e impersonal",
+    "Entre 180 y 250 palabras"
+   ],
+   "model": "Madame la Directrice,\n\nAyant interrogé les douze membres du service après six mois de télétravail, je vous transmets les principaux résultats de cette consultation.\n\nLa majorité des salariés se déclarent satisfaits. Le temps de transport ayant diminué, ils disent être moins fatigués et mieux concilier vie professionnelle et vie familiale. Les personnes travaillant sur des dossiers complexes apprécient également le calme de leur domicile.\n\nCependant, deux difficultés apparaissent. D'une part, les nouveaux collaborateurs, ne connaissant pas encore les habitudes de l'équipe, se sentent parfois isolés. D'autre part, certains peinent à se déconnecter le soir, la charge de travail ayant tendance à déborder sur la vie privée.\n\nIl serait donc souhaitable de fixer deux jours de présence commune par semaine. Nous pourrions aussi désigner un tuteur pour chaque nouvelle recrue et demander à chacun de ne pas envoyer de messages après dix-neuf heures.\n\nEnfin, un bilan réalisé dans six mois permettrait de vérifier si ces mesures ont été utiles et de les adapter au besoin.\n\nJe reste à votre disposition pour présenter ces propositions lors de la prochaine réunion.\n\nVeuillez agréer, Madame la Directrice, l'expression de mes salutations respectueuses.\n\nMariana Solís"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Diriger à distance",
+   "intro": "Lee el retrato de una jefa de equipo y responde.",
+   "paragraphs": [
+    "Quand Chloé Bernard a été nommée cheffe d'équipe, elle n'avait jamais rencontré la moitié de ses collaborateurs. Ayant passé cinq ans dans le même service comme simple salariée, elle connaissait bien le métier, mais elle ignorait comment diriger des personnes dispersées entre trois villes.",
+    "Les premières semaines ont été difficiles. Voulant prouver qu'elle contrôlait la situation, elle organisait deux visioconférences par jour et demandait des comptes rendus détaillés. Les membres de l'équipe, se sentant surveillés, répondaient de moins en moins. Un développeur expérimenté a même envisagé de démissionner.",
+    "C'est une remarque de ce collègue qui l'a fait changer de méthode. Il lui a expliqué qu'il passait plus de temps à raconter son travail qu'à le faire. Ayant réfléchi pendant le week-end, Chloé a supprimé la réunion du soir et fixé des objectifs pour la semaine, et non plus pour la journée. Elle a aussi appris à déléguer : chaque projet a désormais un responsable qui prend les décisions courantes.",
+    "Il restait à convaincre la direction. Celle-ci, habituée à mesurer le travail au nombre d'heures passées au bureau, se méfiait d'une organisation aussi souple. Ayant préparé un dossier précis, Chloé a montré que les délais étaient mieux respectés qu'auparavant et que les clients se plaignaient moins. Elle a obtenu six mois d'essai. Elle s'était engagée à revenir à l'ancien système si les résultats baissaient, mais cela n'a pas été nécessaire.",
+    "La distance posait un autre problème. Les nouveaux arrivants, n'ayant personne à côté d'eux, hésitaient à poser des questions. L'équipe a donc créé un créneau libre le mardi matin, pendant lequel n'importe qui peut se connecter pour demander de l'aide. Deux fois par an, tout le monde se retrouve au même endroit pendant trois jours.",
+    "La nouvelle méthode ne convient pas à tout le monde. Certains collaborateurs, aimant séparer nettement le travail et la maison, préfèrent venir au bureau tous les jours. D'autres, habitant loin, ne voudraient pour rien au monde reprendre les trajets quotidiens. Plutôt que d'imposer une règle unique, Chloé reçoit chacun en entretien au début de l'année. Ils choisissent ensemble un rythme, qui peut être modifié plus tard.",
+    "Un an plus tard, les résultats sont encourageants. Les objectifs sont atteints et les départs ont cessé. Chloé reste pourtant prudente. Selon elle, le télétravail n'est ni un progrès automatique ni une catastrophe. Tout dépend de la confiance accordée à chacun et du droit de se déconnecter. Étant elle-même mère de deux enfants, elle évite d'envoyer des messages après dix-huit heures. « Une cheffe qui écrit à minuit, dit-elle, donne un ordre sans le prononcer. »"
+   ],
+   "glossary": [
+    {
+     "en": "nommer",
+     "es": "nombrar"
+    },
+    {
+     "en": "un compte rendu",
+     "es": "un informe, un reporte"
+    },
+    {
+     "en": "surveiller",
+     "es": "vigilar"
+    },
+    {
+     "en": "envisager de",
+     "es": "plantearse"
+    },
+    {
+     "en": "un créneau",
+     "es": "una franja de horario"
+    },
+    {
+     "en": "un nouvel arrivant",
+     "es": "un recién llegado"
+    },
+    {
+     "en": "accorder",
+     "es": "conceder"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Avant sa nomination, Chloé connaissait déjà tous ses collaborateurs.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "No había conocido a la mitad."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Pourquoi l'équipe répondait-elle de moins en moins ?",
+     "options": [
+      "Elle se sentait surveillée.",
+      "Elle n'avait pas d'ordinateurs.",
+      "Elle était en congé."
+     ],
+     "answer": 0,
+     "explain": "Se sentant surveillés."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Qu'a changé Chloé ?",
+     "options": [
+      "Les objectifs sont fixés à la semaine.",
+      "Elle organise trois réunions par jour.",
+      "Elle prend toutes les décisions seule."
+     ],
+     "answer": 0,
+     "explain": "Objetivos semanales."
+    },
+    {
+     "id": "R4",
+     "type": "gap",
+     "prompt": "Chaque projet a désormais un ___ qui prend les décisions courantes.",
+     "answers": [
+      "responsable"
+     ],
+     "explain": "Delegar."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "À quoi sert le créneau du mardi matin ?",
+     "options": [
+      "À demander de l'aide",
+      "À évaluer les salariés",
+      "À préparer les congés"
+     ],
+     "answer": 0,
+     "explain": "Para pedir ayuda."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "L'équipe se retrouve au même endroit deux ___ par an.",
+     "answers": [
+      "fois"
+     ],
+     "explain": "Deux fois par an."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Chloé évite d'envoyer des messages tard le soir.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Después de las 18 h no escribe."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "Todo depende de la confianza.",
+     "answers": [
+      "Tout dépend de la confiance."
+     ],
+     "explain": "Dépendre de."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Un entretien d'embauche",
+   "intro": "Escucha la entrevista entre la señora Laurent y Mehdi.",
+   "lines": [
+    {
+     "who": "Mme Laurent",
+     "voice": "glassy",
+     "text": "Bonjour, monsieur Benali. Merci d'être venu."
+    },
+    {
+     "who": "Mehdi",
+     "voice": "rounded",
+     "text": "Bonjour, madame. Je vous remercie de me recevoir."
+    },
+    {
+     "who": "Mme Laurent",
+     "voice": "glassy",
+     "text": "Pouvez-vous me présenter votre parcours ?"
+    },
+    {
+     "who": "Mehdi",
+     "voice": "rounded",
+     "text": "Ayant terminé mes études de commerce, j'ai travaillé trois ans dans la vente."
+    },
+    {
+     "who": "Mme Laurent",
+     "voice": "glassy",
+     "text": "Pourquoi voulez-vous quitter votre poste actuel ?"
+    },
+    {
+     "who": "Mehdi",
+     "voice": "rounded",
+     "text": "Je souhaite évoluer et diriger une petite équipe."
+    },
+    {
+     "who": "Mme Laurent",
+     "voice": "glassy",
+     "text": "Quel est votre principal atout ?"
+    },
+    {
+     "who": "Mehdi",
+     "voice": "rounded",
+     "text": "Je sais écouter. Mes collègues viennent souvent me demander conseil."
+    },
+    {
+     "who": "Mme Laurent",
+     "voice": "glassy",
+     "text": "Le poste comporte deux jours de télétravail par semaine. Cela vous convient ?"
+    },
+    {
+     "who": "Mehdi",
+     "voice": "rounded",
+     "text": "Tout à fait. J'ai déjà travaillé à distance."
+    },
+    {
+     "who": "Mme Laurent",
+     "voice": "glassy",
+     "text": "Avez-vous des questions ?"
+    },
+    {
+     "who": "Mehdi",
+     "voice": "rounded",
+     "text": "Oui. Une formation est-elle prévue pour les nouveaux responsables ?"
+    },
+    {
+     "who": "Mme Laurent",
+     "voice": "glassy",
+     "text": "Bien sûr. Nous reviendrons vers vous d'ici la fin de la semaine."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Dans quel domaine Mehdi a-t-il travaillé ?",
+     "options": [
+      "La vente",
+      "L'enseignement",
+      "La santé"
+     ],
+     "answer": 0,
+     "explain": "Trois ans dans la vente."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Pourquoi veut-il changer de poste ?",
+     "options": [
+      "Pour évoluer et diriger une équipe",
+      "Pour travailler moins",
+      "Pour déménager"
+     ],
+     "answer": 0,
+     "explain": "Je souhaite évoluer."
+    },
+    {
+     "id": "L3",
+     "type": "gap",
+     "prompt": "Son principal atout : il sait ___.",
+     "answers": [
+      "écouter"
+     ],
+     "explain": "Je sais écouter."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Combien de jours de télétravail y a-t-il par semaine ?",
+     "options": [
+      "Deux",
+      "Trois",
+      "Cinq"
+     ],
+     "answer": 0,
+     "explain": "Deux jours."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Mehdi n'a jamais travaillé à distance.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Ya ha trabajado a distancia."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Quand aura-t-il des nouvelles ?",
+     "options": [
+      "Avant la fin de la semaine",
+      "Le mois prochain",
+      "Dans un an"
+     ],
+     "answer": 0,
+     "explain": "D'ici la fin de la semaine."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Ayant terminé mes études de commerce, j'ai travaillé trois ans dans la vente.",
+     "answers": [
+      "Ayant terminé mes études de commerce, j'ai travaillé trois ans dans la vente."
+     ],
+     "explain": "Escucha y cuida los acentos y las terminaciones mudas."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Je souhaite évoluer et diriger une petite équipe.",
+     "answers": [
+      "Je souhaite évoluer et diriger une petite équipe."
+     ],
+     "explain": "Escucha y cuida los acentos y las terminaciones mudas."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Le poste comporte deux jours de télétravail par semaine.",
+     "answers": [
+      "Le poste comporte deux jours de télétravail par semaine."
+     ],
+     "explain": "Escucha y cuida los acentos y las terminaciones mudas."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Nous reviendrons vers vous d'ici la fin de la semaine.",
+     "answers": [
+      "Nous reviendrons vers vous d'ici la fin de la semaine."
+     ],
+     "explain": "Escucha y cuida los acentos y las terminaciones mudas."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Entrevista de trabajo: presenta tu trayectoria, tus fortalezas y por qué quieres el puesto.",
+     "questions": [
+      "Pouvez-vous me présenter votre parcours ?",
+      "Quel est votre principal atout ?",
+      "Pourquoi ce poste vous intéresse-t-il ?"
+     ],
+     "model": "Ayant terminé mes études, j'ai travaillé deux ans dans une petite entreprise. Mon principal atout, c'est mon sens de l'organisation. Ce poste m'intéresse parce que je souhaite évoluer et diriger des projets.",
+     "checklist": [
+      "Un participe composé",
+      "Registro formal (vous)",
+      "Dos fortalezas"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Opina sobre el teletrabajo: ¿qué se gana y qué se pierde?",
+     "questions": [
+      "Aimez-vous le télétravail ?",
+      "Quels sont ses inconvénients ?"
+     ],
+     "model": "Pour les salariés habitant loin, le télétravail fait gagner beaucoup de temps. Cependant, on peut se sentir isolé et avoir du mal à se déconnecter. Selon moi, deux ou trois jours par semaine sont un bon équilibre.",
+     "checklist": [
+      "Un participio presente",
+      "Una ventaja y un inconveniente",
+      "Tu opinión"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Describe a un buen jefe o una buena jefa: qué hace y qué evita.",
+     "questions": [
+      "Qu'est-ce qu'un bon chef d'équipe ?",
+      "Comment doit-il déléguer ?"
+     ],
+     "model": "Une bonne cheffe d'équipe fait preuve de patience et sait déléguer. Elle fixe des objectifs clairs sans surveiller chaque détail. Ayant confiance en ses collaborateurs, elle leur laisse prendre des décisions.",
+     "checklist": [
+      "Vocabulario de liderazgo",
+      "Un ejemplo concreto",
+      "Una frase con participio"
+     ]
+    }
+   ],
+   "repeat": [
+    "Ayant terminé mes études, j'ai cherché un emploi.",
+    "Nous avons bien reçu votre candidature.",
+    "Vous êtes attendu à dix heures.",
+    "Étant absente, elle n'a pas pu participer.",
+    "Les salariés habitant loin préfèrent le télétravail.",
+    "Veuillez agréer mes salutations distinguées."
+   ]
+  }
+ }
+}

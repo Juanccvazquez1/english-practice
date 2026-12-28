@@ -1,0 +1,1447 @@
+{
+ "id": "fr-c1-05",
+ "level": "C1",
+ "n": 5,
+ "title": "Récits",
+ "goals": [
+  "Reconocer y escribir el passé simple regular e irregular.",
+  "Usar el passé antérieur para marcar una acción inmediatamente anterior.",
+  "Distinguir autor, narrador y punto de vista.",
+  "Narrar con vocabulario de ambiente, tiempo y suspenso.",
+  "Comentar la construcción y el desenlace de un relato."
+ ],
+ "learn": [
+  {
+   "id": "g-passe-simple",
+   "kind": "grammar",
+   "title": "El passé simple: verbos regulares",
+   "html": "<p>El <strong>passé simple</strong> es el pasado de la narración escrita: novelas, cuentos, biografías. Casi nunca se usa al hablar, donde se prefiere el passé composé. Equivale al pretérito español (<em>habló, comió</em>). A nivel C1 debes reconocerlo y usarlo al escribir relatos.</p><table><thead><tr><th>Persona</th><th>-er (parler)</th><th>-ir (finir)</th><th>-re (vendre)</th></tr></thead><tbody><tr><td>je</td><td>parlai</td><td>finis</td><td>vendis</td></tr><tr><td>il / elle</td><td>parla</td><td>finit</td><td>vendit</td></tr><tr><td>nous</td><td>parlâmes</td><td>finîmes</td><td>vendîmes</td></tr><tr><td>ils / elles</td><td>parlèrent</td><td>finirent</td><td>vendirent</td></tr></tbody></table><ul><li>Lo más frecuente en un relato es la 3.ª persona: <em>il entra, elle répondit, ils partirent</em>.</li><li>Los verbos en <em>-ger</em> y <em>-cer</em> mantienen el sonido: <em>il mangea, il commença</em>.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Il entrat dans la pièce.",
+     "right": "Il entra dans la pièce.",
+     "why": "Los verbos en -er no llevan -t en la 3.ª persona del passé simple."
+    },
+    {
+     "wrong": "Ils arrivarent le soir.",
+     "right": "Ils arrivèrent le soir.",
+     "why": "No copies «arribaron»: la terminación francesa es -èrent."
+    },
+    {
+     "wrong": "Elle répondu aussitôt.",
+     "right": "Elle répondit aussitôt.",
+     "why": "répondu es participio; el passé simple es répondit."
+    }
+   ]
+  },
+  {
+   "id": "g-ps-irreg",
+   "kind": "grammar",
+   "title": "Passé simple irregular",
+   "html": "<p>Los irregulares siguen tres familias de vocal: <strong>-i-</strong>, <strong>-u-</strong> y <strong>-in-</strong>.</p><table><thead><tr><th>Infinitivo</th><th>il / elle</th><th>ils / elles</th></tr></thead><tbody><tr><td>être</td><td>fut</td><td>furent</td></tr><tr><td>avoir</td><td>eut</td><td>eurent</td></tr><tr><td>faire</td><td>fit</td><td>firent</td></tr><tr><td>voir</td><td>vit</td><td>virent</td></tr><tr><td>prendre</td><td>prit</td><td>prirent</td></tr><tr><td>mettre</td><td>mit</td><td>mirent</td></tr><tr><td>dire</td><td>dit</td><td>dirent</td></tr><tr><td>pouvoir</td><td>put</td><td>purent</td></tr><tr><td>vouloir</td><td>voulut</td><td>voulurent</td></tr><tr><td>savoir</td><td>sut</td><td>surent</td></tr><tr><td>venir</td><td>vint</td><td>vinrent</td></tr><tr><td>tenir</td><td>tint</td><td>tinrent</td></tr><tr><td>naître</td><td>naquit</td><td>naquirent</td></tr><tr><td>mourir</td><td>mourut</td><td>moururent</td></tr></tbody></table><p>Cuidado: <em>il fut</em> es de <em>être</em>; <em>il fit</em> es de <em>faire</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Il faisit un pas en arrière.",
+     "right": "Il fit un pas en arrière.",
+     "why": "faire es irregular: il fit."
+    },
+    {
+     "wrong": "Elle venit nous voir.",
+     "right": "Elle vint nous voir.",
+     "why": "venir y tenir usan -in-: vint, tint."
+    },
+    {
+     "wrong": "Ils voyèrent la lumière.",
+     "right": "Ils virent la lumière.",
+     "why": "voir: ils virent."
+    }
+   ]
+  },
+  {
+   "id": "g-passe-anterieur",
+   "kind": "grammar",
+   "title": "El passé antérieur",
+   "html": "<p>Indica una acción terminada <strong>justo antes</strong> de otra en passé simple. Equivale a «hubo terminado». Se forma con <strong>avoir o être en passé simple + participio</strong>.</p><table><thead><tr><th>Auxiliar</th><th>Ejemplo</th></tr></thead><tbody><tr><td>avoir</td><td><em>Quand il <strong>eut fini</strong>, il sortit.</em></td></tr><tr><td>être</td><td><em>Dès qu'elle <strong>fut partie</strong>, le silence revint.</em></td></tr><tr><td>pronominal</td><td><em>Lorsqu'ils <strong>se furent assis</strong>, il parla.</em></td></tr></tbody></table><ul><li>Aparece sobre todo tras <em>quand, lorsque, dès que, aussitôt que, après que</em>, y en <em>à peine… que</em> con inversión: <em>À peine eut-il ouvert la porte que le chat s'enfuit.</em></li><li>Con <em>être</em>, el participio concuerda con el sujeto.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Quand il avait fini, il sortit.",
+     "right": "Quand il eut fini, il sortit.",
+     "why": "Con un passé simple y sucesión inmediata se usa el passé antérieur."
+    },
+    {
+     "wrong": "Dès qu'elle eut partie, il pleura.",
+     "right": "Dès qu'elle fut partie, il pleura.",
+     "why": "partir toma être."
+    },
+    {
+     "wrong": "Après qu'il eût dîné, il sortit.",
+     "right": "Après qu'il eut dîné, il sortit.",
+     "why": "El passé antérieur es indicativo: eut sin acento circunflejo."
+    }
+   ]
+  },
+  {
+   "id": "v-recit",
+   "kind": "vocab",
+   "title": "El relato y sus elementos",
+   "words": [
+    {
+     "id": "w-narrateur",
+     "en": "le narrateur",
+     "es": "el narrador",
+     "example": "Le narrateur ne dit pas tout ce qu'il sait."
+    },
+    {
+     "id": "w-auteur",
+     "en": "l'auteur (m.)",
+     "es": "el autor",
+     "example": "L'auteur et le narrateur ne sont pas la même personne."
+    },
+    {
+     "id": "w-personnage",
+     "en": "le personnage",
+     "es": "el personaje",
+     "example": "Ce personnage apparaît dès la première page."
+    },
+    {
+     "id": "w-heroine",
+     "en": "l'héroïne (f.)",
+     "es": "la heroína, protagonista",
+     "example": "L'héroïne quitte son village à vingt ans."
+    },
+    {
+     "id": "w-intrigue",
+     "en": "l'intrigue (f.)",
+     "es": "la trama (no es «intriga» política)",
+     "example": "L'intrigue se déroule en une seule nuit."
+    },
+    {
+     "id": "w-denouement",
+     "en": "le dénouement",
+     "es": "el desenlace",
+     "example": "Le dénouement surprend tous les lecteurs."
+    },
+    {
+     "id": "w-pointdevue",
+     "en": "le point de vue",
+     "es": "el punto de vista",
+     "example": "Le récit adopte le point de vue d'un enfant."
+    },
+    {
+     "id": "w-omniscient",
+     "en": "omniscient",
+     "es": "omnisciente",
+     "example": "Un narrateur omniscient connaît les pensées de tous."
+    },
+    {
+     "id": "w-chute",
+     "en": "la chute",
+     "es": "el remate, giro final",
+     "example": "La chute de la nouvelle est inattendue."
+    },
+    {
+     "id": "w-nouvelle",
+     "en": "la nouvelle",
+     "es": "el cuento, relato corto (también «noticia»)",
+     "example": "J'ai lu une nouvelle de dix pages."
+    },
+    {
+     "id": "w-roman",
+     "en": "le roman",
+     "es": "la novela",
+     "example": "Son premier roman a connu un grand succès."
+    },
+    {
+     "id": "w-recit",
+     "en": "le récit",
+     "es": "el relato",
+     "example": "Le récit commence au milieu de l'action."
+    },
+    {
+     "id": "w-retour",
+     "en": "le retour en arrière",
+     "es": "la retrospección",
+     "example": "Un retour en arrière explique le secret."
+    },
+    {
+     "id": "w-rebondissement",
+     "en": "le rebondissement",
+     "es": "el giro inesperado",
+     "example": "Les rebondissements se multiplient à la fin."
+    }
+   ]
+  },
+  {
+   "id": "v-atmosphere",
+   "kind": "vocab",
+   "title": "Narrar: tiempo, ambiente y acción",
+   "words": [
+    {
+     "id": "w-soudain",
+     "en": "soudain",
+     "es": "de repente",
+     "example": "Soudain, la lumière s'éteignit."
+    },
+    {
+     "id": "w-ausitot",
+     "en": "aussitôt",
+     "es": "enseguida",
+     "example": "Il comprit aussitôt son erreur."
+    },
+    {
+     "id": "w-desormais",
+     "en": "désormais",
+     "es": "en adelante, desde entonces",
+     "example": "Désormais, la maison resterait fermée."
+    },
+    {
+     "id": "w-jadis",
+     "en": "jadis",
+     "es": "antaño",
+     "example": "Jadis, ce village était prospère."
+    },
+    {
+     "id": "w-crepuscule",
+     "en": "le crépuscule",
+     "es": "el crepúsculo",
+     "example": "Il arriva au crépuscule."
+    },
+    {
+     "id": "w-aube",
+     "en": "l'aube (f.)",
+     "es": "el alba",
+     "example": "Ils partirent avant l'aube."
+    },
+    {
+     "id": "w-seuil",
+     "en": "le seuil",
+     "es": "el umbral",
+     "example": "Elle s'arrêta sur le seuil."
+    },
+    {
+     "id": "w-lueur",
+     "en": "la lueur",
+     "es": "el resplandor",
+     "example": "Une faible lueur brillait au grenier."
+    },
+    {
+     "id": "w-frissonner",
+     "en": "frissonner",
+     "es": "estremecerse",
+     "example": "Il frissonna en entendant son nom."
+    },
+    {
+     "id": "w-surgir",
+     "en": "surgir",
+     "es": "surgir, aparecer de golpe",
+     "example": "Une ombre surgit derrière lui."
+    },
+    {
+     "id": "w-guetter",
+     "en": "guetter",
+     "es": "acechar, estar al pendiente",
+     "example": "La vieille femme guettait le facteur."
+    },
+    {
+     "id": "w-senfuir",
+     "en": "s'enfuir",
+     "es": "huir",
+     "example": "Le voleur s'enfuit par la fenêtre."
+    },
+    {
+     "id": "w-demeurer",
+     "en": "demeurer",
+     "es": "permanecer, quedarse",
+     "example": "Il demeura immobile un long moment."
+    },
+    {
+     "id": "w-chuchoter",
+     "en": "chuchoter",
+     "es": "susurrar",
+     "example": "Quelqu'un chuchota derrière le mur."
+    }
+   ]
+  },
+  {
+   "id": "e-raconter",
+   "kind": "expressions",
+   "title": "Contar y comentar un relato",
+   "html": "<table><thead><tr><th>Función</th><th>Expresiones</th></tr></thead><tbody><tr><td>situar</td><td><em>L'action se déroule à… / Tout commence lorsque…</em></td></tr><tr><td>encadenar</td><td><em>Sur ce, … / C'est alors que… / Peu après, …</em></td></tr><tr><td>crear tensión</td><td><em>Contre toute attente, … / À peine… que…</em></td></tr><tr><td>cerrar</td><td><em>En fin de compte, … / Depuis ce jour, …</em></td></tr><tr><td>comentar</td><td><em>Le récit est mené à la première personne. / On découvre les faits à travers les yeux de…</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "L'action se passe lieu à Lyon.",
+     "right": "L'action a lieu à Lyon.",
+     "why": "«Tener lugar» es avoir lieu; no lo mezcles con se passer."
+    },
+    {
+     "wrong": "Le livre traite sur la mémoire.",
+     "right": "Le livre traite de la mémoire.",
+     "why": "Se dice traiter de, no «sobre»."
+    }
+   ]
+  },
+  {
+   "id": "s-ps-son",
+   "kind": "strategy",
+   "title": "Ortografía y sonido: acentos que cambian el tiempo",
+   "html": "<p>Al leer en voz alta, distingue y escribe bien estas formas.</p><table><thead><tr><th>Forma</th><th>Qué es</th><th>Sonido</th></tr></thead><tbody><tr><td>il eut</td><td>passé simple de avoir</td><td>[il y]</td></tr><tr><td>il eût</td><td>subjuntivo o condicional literario</td><td>igual</td></tr><tr><td>il fut / il fût</td><td>indicativo / subjuntivo</td><td>[fy]</td></tr><tr><td>nous chantâmes</td><td>passé simple</td><td>la «a» con circunflejo apenas cambia</td></tr><tr><td>je parlai / je parlais</td><td>passé simple / imparfait</td><td>[parlé] / [parlè]</td></tr></tbody></table><p>El circunflejo aparece en <em>nous</em> y <em>vous</em>: <em>nous fûmes, vous eûtes, nous vînmes</em>. La terminación <em>-ent</em> de <em>-èrent, -irent, -urent</em> es muda.</p>",
+   "watch": [
+    {
+     "wrong": "Nous arrivames tard.",
+     "right": "Nous arrivâmes tard.",
+     "why": "La 1.ª persona del plural lleva circunflejo."
+    },
+    {
+     "wrong": "Quand il eût fini, il sortit.",
+     "right": "Quand il eut fini, il sortit.",
+     "why": "eût con circunflejo ya no es passé antérieur."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Passé simple regular",
+   "instructions": "Escribe el verbo en passé simple.",
+   "topic": "g-passe-simple",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Le vieil homme ___ (ouvrir) la porte sans un mot.",
+     "answers": [
+      "ouvrit"
+     ],
+     "explain": "ouvrir se conjuga como finir en passé simple: il ouvrit."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Les enfants ___ (jouer) jusqu'au soir.",
+     "answers": [
+      "jouèrent"
+     ],
+     "explain": "-er, 3.ª plural: -èrent."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Elle ___ (regarder) longtemps la photographie.",
+     "answers": [
+      "regarda"
+     ],
+     "explain": "-er, 3.ª singular: -a."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Soudain, il ___ (commencer) à pleuvoir.",
+     "answers": [
+      "commença"
+     ],
+     "explain": "commencer lleva ç antes de a."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Nous ___ (marcher) toute la nuit sous la neige.",
+     "answers": [
+      "marchâmes"
+     ],
+     "explain": "nous: -âmes."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Ils ___ (choisir) le chemin de la forêt.",
+     "answers": [
+      "choisirent"
+     ],
+     "explain": "-ir: -irent."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Le messager arrivat au crépuscule.",
+     "answers": [
+      "Le messager arriva au crépuscule."
+     ],
+     "explain": "Sin -t en los verbos en -er."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Passé simple irregular",
+   "instructions": "Elige o escribe la forma correcta.",
+   "topic": "g-ps-irreg",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Il ___ (être) le premier à comprendre.",
+     "answers": [
+      "fut"
+     ],
+     "explain": "être: il fut."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Ils ___ (avoir) soudain très peur.",
+     "answers": [
+      "eurent"
+     ],
+     "explain": "avoir: ils eurent."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "La nuit tombée, elle ___ un bruit étrange au grenier et monta.",
+     "options": [
+      "perçut",
+      "perçue",
+      "percevit"
+     ],
+     "answer": 0,
+     "explain": "percevoir: il perçut."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Le roi ___ (venir) en personne saluer le berger.",
+     "answers": [
+      "vint"
+     ],
+     "explain": "venir: il vint."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "Personne ne ___ (pouvoir) expliquer sa disparition.",
+     "answers": [
+      "put"
+     ],
+     "explain": "pouvoir: il put."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "Victor, ce héros imaginaire, ___ dans un petit port en 1902.",
+     "options": [
+      "naissa",
+      "naquit",
+      "naîtit"
+     ],
+     "answer": 1,
+     "explain": "naître: il naquit."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "À ces mots, elle prenit son manteau.",
+     "answers": [
+      "À ces mots, elle prit son manteau."
+     ],
+     "explain": "prendre: elle prit."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Passé antérieur",
+   "instructions": "Completa con el passé antérieur.",
+   "topic": "g-passe-anterieur",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Quand il ___ (terminer) sa lettre, il la brûla.",
+     "answers": [
+      "eut terminé"
+     ],
+     "explain": "avoir en passé simple + participio."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Dès qu'elle ___ (partir), la maison parut vide.",
+     "answers": [
+      "fut partie"
+     ],
+     "explain": "partir con être; concuerda en femenino."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Lorsque les invités ___ (sortir), il ferma la porte à clé.",
+     "answers": [
+      "furent sortis"
+     ],
+     "explain": "sortir (sin objeto) con être, plural."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "À peine ___-il fermé les yeux que le téléphone sonna.",
+     "answers": [
+      "eut"
+     ],
+     "explain": "À peine + inversión: eut-il."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Aussitôt qu'ils ___ (finir) de dîner, ils reprirent la route.",
+     "answers": [
+      "eurent fini"
+     ],
+     "explain": "finir con avoir."
+    },
+    {
+     "id": "C6",
+     "type": "choice",
+     "prompt": "Après qu'elle ___ la nouvelle, elle resta silencieuse.",
+     "options": [
+      "eut appris",
+      "apprend",
+      "eût apprise"
+     ],
+     "answer": 0,
+     "explain": "Passé antérieur indicativo, sin circunflejo."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Dès que nous avions fermé les volets, l'orage éclata.",
+     "answers": [
+      "Dès que nous eûmes fermé les volets, l'orage éclata."
+     ],
+     "explain": "Sucesión inmediata ante passé simple: passé antérieur."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "El relato y sus elementos",
+   "instructions": "Elige la palabra adecuada.",
+   "topic": "v-recit",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "La voix qui raconte l'histoire est celle du ___.",
+     "options": [
+      "lecteur",
+      "narrateur",
+      "libraire"
+     ],
+     "answer": 1,
+     "explain": "El narrador cuenta."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "Un narrateur qui connaît les pensées de tous les personnages est ___.",
+     "options": [
+      "muet",
+      "omniscient",
+      "secondaire"
+     ],
+     "answer": 1,
+     "explain": "Omnisciente."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "La fin qui résout l'histoire s'appelle le ___.",
+     "options": [
+      "seuil",
+      "dénouement",
+      "prologue"
+     ],
+     "answer": 1,
+     "explain": "Dénouement = desenlace."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "Un texte narratif court, souvent avec une chute, est une ___.",
+     "options": [
+      "encyclopédie",
+      "préface",
+      "nouvelle"
+     ],
+     "answer": 2,
+     "explain": "La nouvelle = cuento."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Un retour en ___ nous ramène à son enfance.",
+     "answers": [
+      "arrière"
+     ],
+     "explain": "le retour en arrière."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "La ___ de la nouvelle est si inattendue qu'on relit tout. (el remate)",
+     "answers": [
+      "chute"
+     ],
+     "explain": "La chute = giro final."
+    },
+    {
+     "id": "D7",
+     "type": "choice",
+     "prompt": "On voit tout à travers les yeux d'un chien: c'est son ___ qui est adopté.",
+     "options": [
+      "dénouement",
+      "point de vue",
+      "rebondissement"
+     ],
+     "answer": 1,
+     "explain": "Punto de vista."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Narrar el ambiente",
+   "instructions": "Completa con la palabra adecuada.",
+   "topic": "v-atmosphere",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Il se leva à l'___, quand le ciel commençait à pâlir.",
+     "options": [
+      "heure",
+      "aube",
+      "ombre"
+     ],
+     "answer": 1,
+     "explain": "L'aube = alba."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "___, ce château accueillait des rois; aujourd'hui, il est en ruine.",
+     "options": [
+      "Aussitôt",
+      "Désormais",
+      "Jadis"
+     ],
+     "answer": 2,
+     "explain": "Jadis = antaño."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "Elle s'arrêta sur le ___ de la porte, sans oser entrer. (umbral)",
+     "answers": [
+      "seuil"
+     ],
+     "explain": "Le seuil."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Une ombre ___ brusquement du couloir.",
+     "options": [
+      "guetta",
+      "surgit",
+      "demeura"
+     ],
+     "answer": 1,
+     "explain": "Surgir = aparecer de golpe."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Il ___ (frissonner, passé simple) en reconnaissant la voix.",
+     "answers": [
+      "frissonna"
+     ],
+     "explain": "Verbo en -er: -a."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "Terrifié, le voleur ___ par le jardin.",
+     "options": [
+      "demeura",
+      "s'enfuit",
+      "chuchota"
+     ],
+     "answer": 1,
+     "explain": "S'enfuir = huir."
+    },
+    {
+     "id": "E7",
+     "type": "choice",
+     "prompt": "Après l'accident, il ne conduirait plus jamais: ___, il irait à pied.",
+     "options": [
+      "jadis",
+      "soudain",
+      "désormais"
+     ],
+     "answer": 2,
+     "explain": "Désormais = en adelante."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Contar y comentar",
+   "instructions": "Elige o corrige la expresión.",
+   "topic": "e-raconter",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "L'action ___ à Marseille, dans les années cinquante.",
+     "options": [
+      "se déroule",
+      "déroule",
+      "se déroulent"
+     ],
+     "answer": 0,
+     "explain": "Se dérouler: la acción transcurre."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Contre toute ___, le coupable était le plus discret.",
+     "answers": [
+      "attente"
+     ],
+     "explain": "contre toute attente = contra todo pronóstico."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "C'est ___ que la porte s'ouvrit toute seule.",
+     "answers": [
+      "alors"
+     ],
+     "explain": "C'est alors que = fue entonces cuando."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "Le récit est mené ___ la première personne.",
+     "options": [
+      "à",
+      "en",
+      "sur"
+     ],
+     "answer": 0,
+     "explain": "à la première personne."
+    },
+    {
+     "id": "F5",
+     "type": "fix",
+     "prompt": "Ce roman traite sur l'exil.",
+     "answers": [
+      "Ce roman traite de l'exil.",
+      "Ce roman parle de l'exil."
+     ],
+     "explain": "traiter de."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "___ ce jour, il ne prononça plus son nom.",
+     "options": [
+      "Pendant",
+      "Dans",
+      "Depuis"
+     ],
+     "answer": 2,
+     "explain": "Depuis ce jour = desde ese día."
+    },
+    {
+     "id": "F7",
+     "type": "gap",
+     "prompt": "On découvre les faits à ___ les yeux d'une enfant.",
+     "answers": [
+      "travers"
+     ],
+     "explain": "à travers = a través de."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Ordena las palabras para formar la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "fenêtre",
+      "la",
+      "Il",
+      "ouvrit",
+      "et",
+      "regarda",
+      "mer",
+      "la"
+     ],
+     "answers": [
+      "Il ouvrit la fenêtre et regarda la mer."
+     ],
+     "explain": "Dos passés simples en sucesión."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "peine",
+      "À",
+      "pluie",
+      "la",
+      "que",
+      "commença",
+      "sortie",
+      "fut-elle"
+     ],
+     "answers": [
+      "À peine fut-elle sortie que la pluie commença."
+     ],
+     "explain": "À peine + inversión + que."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ils",
+      "mangé",
+      "ils",
+      "eurent",
+      "s'endormirent",
+      "Quand"
+     ],
+     "answers": [
+      "Quand ils eurent mangé, ils s'endormirent."
+     ],
+     "explain": "Passé antérieur y luego passé simple."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "sut",
+      "jamais",
+      "nom",
+      "son",
+      "Personne",
+      "ne"
+     ],
+     "answers": [
+      "Personne ne sut jamais son nom.",
+      "Personne ne sut son nom jamais."
+     ],
+     "explain": "ne… jamais envuelve el verbo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vieillard",
+      "d'un",
+      "point",
+      "vue",
+      "le",
+      "adopte",
+      "Le",
+      "de",
+      "narrateur"
+     ],
+     "answers": [
+      "Le narrateur adopte le point de vue d'un vieillard."
+     ],
+     "explain": "Sujeto + verbo + complemento."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "alors",
+      "un",
+      "C'est",
+      "surgit",
+      "que",
+      "inconnu"
+     ],
+     "answers": [
+      "C'est alors que surgit un inconnu.",
+      "C'est alors qu'un inconnu surgit."
+     ],
+     "explain": "Tras que, el sujeto puede ir al final."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traducción",
+   "instructions": "Traduce al francés con passé simple cuando narres.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "El hombre entró y no dijo nada.",
+     "answers": [
+      "L'homme entra et ne dit rien.",
+      "L'homme est entré et n'a rien dit."
+     ],
+     "explain": "entra, dit: passé simple."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Cuando hubo terminado, se fue.",
+     "answers": [
+      "Quand il eut fini, il partit.",
+      "Lorsqu'il eut fini, il partit.",
+      "Quand il eut terminé, il partit.",
+      "Lorsqu'il eut terminé, il partit.",
+      "Quand il eut fini, il s'en alla.",
+      "Lorsqu'il eut terminé, il s'en alla."
+     ],
+     "explain": "Passé antérieur + passé simple."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Ellos vieron una luz en la noche.",
+     "answers": [
+      "Ils ont vu une lumière dans la nuit.",
+      "Ils virent une lumière dans la nuit.",
+      "Ils virent une lueur dans la nuit.",
+      "Elles virent une lumière dans la nuit.",
+      "Elles virent une lueur dans la nuit."
+     ],
+     "explain": "voir: virent."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "La trama transcurre en un pueblo.",
+     "answers": [
+      "L'intrigue se déroule dans un village.",
+      "L'intrigue se passe dans un village."
+     ],
+     "explain": "se dérouler."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "De repente, ella tuvo miedo.",
+     "answers": [
+      "Soudain, elle eut peur.",
+      "Tout à coup, elle eut peur."
+     ],
+     "explain": "avoir peur: elle eut."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Él nació en una ciudad pequeña.",
+     "answers": [
+      "Il naquit dans une petite ville."
+     ],
+     "explain": "naître: il naquit."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Mezcla",
+   "instructions": "Ejercicios mezclados, con repaso.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Elle ___ (faire) demi-tour sans hésiter. (passé simple)",
+     "answers": [
+      "fit"
+     ],
+     "explain": "faire: elle fit."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Dès qu'il ___ (arriver), tout le monde se tut. (passé antérieur)",
+     "answers": [
+      "fut arrivé"
+     ],
+     "explain": "arriver con être."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "Il se peut que le narrateur ___ menti.",
+     "options": [
+      "ait",
+      "aurait",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "Il se peut que + subjuntivo."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Il chercha ses clés; il les ___ (oublier) chez lui la veille. (plus-que-parfait)",
+     "answers": [
+      "avait oubliées"
+     ],
+     "explain": "Anterioridad en el pasado; concuerda con les (clés)."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "Ils furent très étonnées, ces deux hommes.",
+     "answers": [
+      "Ils furent très étonnés, ces deux hommes."
+     ],
+     "explain": "Concordancia en masculino plural."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "Bien qu'il ___ tard, elle poursuivit sa lecture.",
+     "options": [
+      "soit",
+      "est",
+      "serait"
+     ],
+     "answer": 0,
+     "explain": "Bien que + subjuntivo."
+    },
+    {
+     "id": "M7",
+     "type": "translate",
+     "prompt": "Ellos vinieron al alba.",
+     "answers": [
+      "Ils vinrent à l'aube.",
+      "Elles vinrent à l'aube."
+     ],
+     "explain": "venir: vinrent."
+    },
+    {
+     "id": "M8",
+     "type": "choice",
+     "prompt": "Un bruit se ___ entendre derrière le rideau.",
+     "options": [
+      "faisit",
+      "fut",
+      "fit"
+     ],
+     "answer": 2,
+     "explain": "se faire entendre: se fit."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe de 250 a 350 palabras: un relato breve en pasado sobre alguien que regresa a una casa abandonada. Usa passé simple, al menos un passé antérieur, imparfait para el ambiente y termina con un giro.",
+   "targets": [
+    "passé simple",
+    "passé antérieur",
+    "imparfait",
+    "vocabulario del relato"
+   ],
+   "checklist": [
+    "Al menos seis verbos en passé simple",
+    "Al menos un passé antérieur tras quand, dès que o à peine",
+    "El imparfait describe el ambiente",
+    "Hay un giro final",
+    "Entre 250 y 350 palabras"
+   ],
+   "model": "Il y avait trente ans que Mathilde n'avait pas revu la maison de son enfance. Lorsqu'elle poussa le portail, le crépuscule tombait déjà sur la colline. Les volets pendaient, l'herbe montait jusqu'aux genoux et un vieux banc pourrissait sous le tilleul. Tout semblait dormir.\n\nElle resta un long moment sur le seuil. Puis elle sortit la clé que sa mère lui avait confiée avant de mourir et l'introduisit dans la serrure. La porte céda sans un bruit, ce qui la surprit. À l'intérieur, l'air sentait la cire et le café. Quelqu'un avait balayé le couloir.\n\nMathilde appela. Personne ne répondit. Elle monta l'escalier, qui craquait à chaque pas, et entra dans sa chambre. Le lit était fait. Sur l'oreiller, une poupée qu'elle croyait perdue la regardait de ses yeux de verre. Quand elle l'eut prise dans ses mains, elle aperçut une feuille pliée sous le tissu de la robe. L'écriture, ronde et appliquée, était celle d'une petite fille : la sienne. « Reviens un jour, disait le message. Je t'attendrai. »\n\nElle frissonna. À peine eut-elle reposé la poupée qu'une voix monta du rez-de-chaussée. « Le café est prêt, ma chérie. » Mathilde descendit lentement, le cœur battant. Dans la cuisine, une vieille femme remplissait deux tasses. C'était Rose, la voisine, qui venait chaque semaine aérer les pièces et arroser les plantes, comme elle l'avait promis autrefois à la mère de Mathilde.\n\nLes deux femmes se regardèrent, puis Rose sourit. « J'ai trouvé la poupée au grenier, dit-elle. J'ai pensé qu'elle voulait vous accueillir. » Mathilde s'assit, but une gorgée et se mit enfin à pleurer."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe de 250 a 350 palabras comentando un relato (real o inventado): quién narra, qué punto de vista adopta, cómo se construye la tensión y qué efecto produce el final.",
+   "targets": [
+    "vocabulario del relato",
+    "expresiones para comentar",
+    "matices"
+   ],
+   "checklist": [
+    "Identificas narrador y punto de vista",
+    "Explicas cómo se construye la tensión",
+    "Comentas el desenlace",
+    "Usas al menos tres expresiones de comentario",
+    "Entre 250 y 350 palabras"
+   ],
+   "model": "La nouvelle que j'ai choisie, intitulée « Le dernier train », est un récit imaginaire d'une dizaine de pages. L'action se déroule dans une petite gare de montagne, au cœur de l'hiver. Un voyageur attend un train qui ne vient pas et engage la conversation avec le chef de gare.\n\nLe récit est mené à la première personne. Le narrateur est donc aussi un personnage, et nous ne savons que ce qu'il sait. Ce choix est essentiel, car il limite notre point de vue : on découvre les faits à travers les yeux d'un homme fatigué, inquiet, qui interprète chaque détail à sa manière. Il se peut d'ailleurs qu'il se trompe, et c'est précisément ce doute qui rend la lecture passionnante.\n\nLa tension se construit lentement. Au début, rien ne paraît anormal. Puis les indices se multiplient : l'horloge s'est arrêtée, le chef de gare évite certaines questions, des traces dans la neige disparaissent. L'auteur alterne des phrases longues, qui décrivent le paysage à l'imparfait, et des phrases très courtes au passé simple, qui marquent les événements. Le contraste est saisissant.\n\nLe dénouement surprend. Contre toute attente, le voyageur apprend que la ligne est fermée depuis vingt ans. La chute ne résout pourtant pas tout : le chef de gare est-il un fantôme, ou le narrateur a-t-il perdu la raison ? L'auteur refuse de trancher.\n\nÀ mon sens, c'est là que réside la force du texte. En fin de compte, le lecteur devient enquêteur et doit relire les premières pages pour retrouver les signes qu'il avait négligés. Je recommande cette nouvelle à ceux qui aiment les fins ouvertes."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "La lampe de la rue des Tanneurs",
+   "intro": "Lee este relato original y responde. Fíjate en el passé simple y en el punto de vista.",
+   "paragraphs": [
+    "Pendant tout un hiver, la fenêtre du troisième étage, rue des Tanneurs, resta allumée. Les voisins s'en aperçurent peu à peu. La boulangère, qui commençait son travail à quatre heures, fut la première à en parler. « Cet homme ne dort jamais », dit-elle à ses clients. Bientôt, chacun eut son explication. Le facteur affirmait que le locataire écrivait des lettres à une femme disparue. L'épicier soupçonnait quelque trafic. Une enfant du deuxième, Lison, prétendait qu'il fabriquait un bateau, parce qu'elle avait entendu un marteau.",
+    "Je ne veux pas me donner un rôle plus beau que celui que j'ai joué. J'étais alors étudiant, j'habitais en face, et je guettais cette lumière avec une curiosité qui n'avait rien de charitable. Je m'étais mis dans la tête que cet homme cachait un secret et qu'il me fournirait le sujet de mon premier roman. Chaque soir, à peine avais-je posé mon sac que je m'installais derrière le rideau. Je notais ses allées et venues, ses silences, la couleur de son écharpe.",
+    "Un soir de février, la fenêtre demeura noire. J'attendis une heure, puis deux. Vers minuit, je traversai la rue. La porte de l'immeuble céda, l'escalier gémit sous mes pas, et je frappai sans savoir ce que je dirais. Personne ne répondit. Lorsque j'eus frappé une seconde fois, j'entendis une voix faible qui me priait d'entrer. Il était étendu sur un matelas, brûlant de fièvre. Autour de lui, il n'y avait ni lettres, ni marchandises suspectes, ni bateau. Il y avait des horloges.",
+    "Je restai un instant sans comprendre. Les unes avaient perdu leurs aiguilles, les autres laissaient voir leurs roues de cuivre; une seule marchait encore et battait dans le silence comme un cœur obstiné. Le malade suivit mon regard. Il eut un sourire las et me pria de la remonter avant minuit, car elle appartenait à quelqu'un qui devait venir la chercher le lendemain. J'obéis. Mes doigts tremblaient un peu. Moi qui avais imaginé des crimes, je tenais une clé minuscule et je craignais seulement de casser un ressort.",
+    "Des dizaines d'horloges, démontées, alignées sur des planches. Il les réparait la nuit, m'expliqua-t-il plus tard, parce que le jour il travaillait à l'usine et que personne, dans le quartier, ne voulait payer le prix d'un horloger. Il ne réclamait rien à ceux qui n'avaient pas d'argent. La boulangère elle-même lui avait confié la pendule de sa mère, et elle l'avait oublié.",
+    "J'appelai un médecin. Je descendis chercher de la soupe. Quand la voisine du premier eut appris qu'il était malade, elle monta avec des couvertures, et les autres suivirent. En quelques jours, ceux qui l'avaient soupçonné se relayaient à son chevet. Il se rétablit lentement.",
+    "Ce fut la boulangère qui pleura, le jour où il lui rendit la pendule de sa mère. Elle la posa sur son comptoir, entre les brioches et la caisse, et l'écouta sonner onze heures devant tous les clients. Personne ne reparla des trafics ni des lettres. L'épicier, qui n'aimait pas reconnaître ses torts, lui apporta un panier d'oranges sans dire un mot. Quant à moi, je pris l'habitude de monter le voir le dimanche. Il parlait peu. Il me montrait comment nettoyer un engrenage, et j'apprenais à me taire.",
+    "Je n'ai jamais écrit le roman que je méditais. Il me semblait qu'un tel livre aurait répété ma première faute : regarder un homme de loin et lui inventer une vie, faute de traverser la rue. Si je raconte aujourd'hui cette histoire, c'est que Lison, devenue adulte, me l'a demandé. Elle soutient encore qu'il y avait un bateau. Peut-être a-t-elle raison : je n'ai pas regardé sous le lit."
+   ],
+   "glossary": [
+    {
+     "en": "soupçonner",
+     "es": "sospechar"
+    },
+    {
+     "en": "le locataire",
+     "es": "el inquilino"
+    },
+    {
+     "en": "à peine… que",
+     "es": "apenas… cuando"
+    },
+    {
+     "en": "céder",
+     "es": "ceder, abrirse"
+    },
+    {
+     "en": "gémir",
+     "es": "crujir, gemir"
+    },
+    {
+     "en": "étendu",
+     "es": "tendido"
+    },
+    {
+     "en": "à son chevet",
+     "es": "a su cabecera"
+    },
+    {
+     "en": "méditer",
+     "es": "planear, tramar"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Le narrateur est un personnage de l'histoire.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Cuenta en primera persona y participa."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Qui fut la première à parler de la fenêtre allumée ?",
+     "options": [
+      "la voisine du premier",
+      "Lison",
+      "la boulangère"
+     ],
+     "answer": 2,
+     "explain": "La boulangère, que empezaba a las cuatro."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Pourquoi le narrateur observait-il son voisin ?",
+     "options": [
+      "Il cherchait un sujet de roman.",
+      "Il travaillait pour la police.",
+      "Il voulait l'aider."
+     ],
+     "answer": 0,
+     "explain": "Lo dice en el segundo párrafo."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "L'homme fabriquait un bateau, comme le prétendait Lison.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Reparaba relojes."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Pourquoi travaillait-il la nuit ?",
+     "options": [
+      "Il ne supportait pas le bruit.",
+      "Le jour, il travaillait à l'usine.",
+      "Il se cachait des voisins."
+     ],
+     "answer": 1,
+     "explain": "Lo explica él mismo."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Il ne réclamait rien à ceux qui n'avaient pas d'___.",
+     "answers": [
+      "argent"
+     ],
+     "explain": "Cuarto párrafo."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Quelle leçon le narrateur tire-t-il ?",
+     "options": [
+      "Il faut toujours se méfier des voisins.",
+      "Un romancier doit tout inventer.",
+      "Imaginer la vie des autres de loin est une faute."
+     ],
+     "answer": 2,
+     "explain": "Último párrafo."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Atelier d'écriture",
+   "intro": "Escucha a una escritora que revisa el relato de un alumno.",
+   "lines": [
+    {
+     "who": "Claire",
+     "voice": "airy",
+     "text": "Karim, j'ai lu ta nouvelle hier soir. L'intrigue est solide, mais le début me pose un problème."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Lequel ? J'ai voulu plonger le lecteur directement dans l'action."
+    },
+    {
+     "who": "Claire",
+     "voice": "airy",
+     "text": "C'est une bonne idée. Seulement, tu passes du passé simple au passé composé sans raison."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "J'avoue que le passé simple me fait un peu peur. On dirait un vieux manuel."
+    },
+    {
+     "who": "Claire",
+     "voice": "airy",
+     "text": "Pourtant, c'est lui qui donne au récit sa distance. Écris « il ouvrit » et non « il a ouvert »."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Et si je voulais un ton plus intime, comme un journal ?"
+    },
+    {
+     "who": "Claire",
+     "voice": "airy",
+     "text": "Alors garde le passé composé, mais partout. Il faut choisir."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "D'accord. Que pensez-vous du narrateur ?"
+    },
+    {
+     "who": "Claire",
+     "voice": "airy",
+     "text": "Il en sait trop. Au début, il ne voit que ce que voit l'enfant; à la page six, il connaît les pensées du père."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Je ne m'en étais pas rendu compte."
+    },
+    {
+     "who": "Claire",
+     "voice": "airy",
+     "text": "Enfin, ta chute arrive trop tôt. Retiens l'information sur la lettre jusqu'à la dernière ligne."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Je vais tout réécrire ce week-end."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Quel est le principal problème du début ?",
+     "options": [
+      "l'absence d'action",
+      "le mélange des temps",
+      "la longueur des phrases"
+     ],
+     "answer": 1,
+     "explain": "Mezcla passé simple y passé composé."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Claire interdit totalement le passé composé.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Puede usarse si es en todo el texto."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Que reproche Claire au narrateur ?",
+     "options": [
+      "Il en sait trop.",
+      "Il est trop discret.",
+      "Il est trop âgé."
+     ],
+     "answer": 0,
+     "explain": "Cambia de punto de vista."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Qu'est-ce qui donne de la distance au récit ?",
+     "options": [
+      "le journal intime",
+      "le dialogue",
+      "le passé simple"
+     ],
+     "answer": 2,
+     "explain": "Lo afirma Claire."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Claire dit que la ___ arrive trop tôt.",
+     "answers": [
+      "chute"
+     ],
+     "explain": "La chute = giro final."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Que va faire Karim ?",
+     "options": [
+      "tout réécrire",
+      "abandonner la nouvelle",
+      "changer d'atelier"
+     ],
+     "answer": 0,
+     "explain": "Lo dice al final."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "L'intrigue est solide, mais le début me pose un problème.",
+     "answers": [
+      "L'intrigue est solide, mais le début me pose un problème."
+     ],
+     "explain": "Me pose un problème = me plantea un problema."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "C'est lui qui donne au récit sa distance.",
+     "answers": [
+      "C'est lui qui donne au récit sa distance."
+     ],
+     "explain": "Énfasis con c'est… qui."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Je ne m'en étais pas rendu compte.",
+     "answers": [
+      "Je ne m'en étais pas rendu compte."
+     ],
+     "explain": "se rendre compte; en pluscuamperfecto."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Il faut choisir.",
+     "answers": [
+      "Il faut choisir."
+     ],
+     "explain": "Il faut + infinitivo."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta una anécdota de tu infancia como si fuera un relato: primero el ambiente y luego lo que pasó (al hablar usa passé composé e imparfait).",
+     "questions": [
+      "Pouvez-vous raconter un souvenir marquant de votre enfance ?",
+      "Qu'est-ce qui s'est passé ensuite ?"
+     ],
+     "model": "Quand j'avais huit ans, nous passions l'été chez mon grand-père, à la campagne. Un soir, il faisait une chaleur étouffante et personne n'arrivait à dormir. Soudain, j'ai entendu un bruit dans la cour. Je suis sortie pieds nus, persuadée qu'il y avait un voleur. En fait, c'était la chèvre du voisin qui mangeait les fleurs de ma grand-mère. Contre toute attente, c'est moi qu'on a grondée, parce que j'avais laissé le portail ouvert.",
+     "checklist": [
+      "El imparfait describe el ambiente",
+      "El passé composé cuenta los hechos",
+      "Usas soudain o c'est alors que",
+      "Hay un remate"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Presenta un libro o una película: quién cuenta, punto de vista, trama sin revelar el final y tu opinión.",
+     "questions": [
+      "Qui raconte l'histoire ?",
+      "Quel est le point de vue adopté ?",
+      "Recommanderiez-vous cette œuvre ?"
+     ],
+     "model": "Je voudrais parler d'un roman dont la narratrice est une vieille femme. Elle raconte sa vie à sa petite-fille, à la première personne. L'intrigue se déroule dans un port, avant et après une guerre. Comme on ne voit les faits qu'à travers ses yeux, on finit par se demander si elle dit toute la vérité. Je ne révélerai pas le dénouement, mais il oblige à reconsidérer tout le récit. Je le recommande vivement.",
+     "checklist": [
+      "Nombras narrador y punto de vista",
+      "Sitúas la acción con se déroule",
+      "No revelas el final",
+      "Das una opinión argumentada"
+     ]
+    }
+   ],
+   "repeat": [
+    "Il ouvrit la porte et demeura sur le seuil.",
+    "Ils arrivèrent au crépuscule.",
+    "Quand elle eut fini, elle se tut.",
+    "À peine fut-il parti que l'orage éclata.",
+    "Nous vînmes, nous vîmes, et nous repartîmes.",
+    "Personne ne sut jamais ce qu'il fit."
+   ]
+  }
+ }
+}

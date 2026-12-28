@@ -1,0 +1,1376 @@
+{
+ "id": "fr-c2-06",
+ "level": "C2",
+ "n": 6,
+ "title": "Pensée et culture",
+ "goals": [
+  "Articular un razonamiento con or, dès lors, pour autant y à supposer que.",
+  "Manejar la concesión culta: quand bien même, quel que, si… que.",
+  "Expresar ideas abstractas con precisión.",
+  "Reconocer referencias culturales y filosóficas francesas.",
+  "Escribir un ensayo de nivel C2 y debatir ideas."
+ ],
+ "learn": [
+  {
+   "id": "g-articulation",
+   "kind": "grammar",
+   "title": "Articular un razonamiento",
+   "html": "<p>El ensayo C2 encadena las ideas con conectores exactos.</p><table><thead><tr><th>Conector</th><th>Función</th><th>Ejemplo</th></tr></thead><tbody><tr><td>or</td><td>introduce el dato que hace avanzar el razonamiento</td><td>Tout homme est mortel. Or Socrate est un homme.</td></tr><tr><td>dès lors</td><td>desde ese momento, en consecuencia</td><td>Dès lors, la question se déplace.</td></tr><tr><td>partant</td><td>y por lo tanto (culto)</td><td>Il ignore les faits et, partant, se trompe.</td></tr><tr><td>pour autant</td><td>no por ello (tras negación)</td><td>Il a raison ; on ne doit pas pour autant le suivre.</td></tr><tr><td>à supposer que + subj.</td><td>suponiendo que</td><td>À supposer que ce soit vrai, que faire ?</td></tr><tr><td>encore que + subj.</td><td>aunque, si bien</td><td>La thèse séduit, encore qu'elle soit fragile.</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Il est savant, pour autant il n'est pas sage.",
+     "right": "Il est savant ; il n'est pas pour autant sage.",
+     "why": "Pour autant va normalmente dentro de una frase negativa."
+    },
+    {
+     "wrong": "À supposer que c'est vrai, que faire ?",
+     "right": "À supposer que ce soit vrai, que faire ?",
+     "why": "À supposer que pide subjuntivo."
+    },
+    {
+     "wrong": "Or, je conclus que j'ai raison.",
+     "right": "Donc, je conclus que j'ai raison.",
+     "why": "Or no es «ahora bien, concluyo»: añade una premisa; la conclusión va con donc."
+    }
+   ]
+  },
+  {
+   "id": "g-concession-soutenue",
+   "kind": "grammar",
+   "title": "Hipótesis y concesión en registro culto",
+   "html": "<table><thead><tr><th>Construcción</th><th>Modo</th><th>Ejemplo</th></tr></thead><tbody><tr><td>quand bien même</td><td>conditionnel</td><td>Quand bien même il le voudrait, il ne le pourrait pas.</td></tr><tr><td>si tant est que</td><td>subjonctif</td><td>Il agira, si tant est qu'il le puisse.</td></tr><tr><td>quel que / quelle que + être</td><td>subjonctif</td><td>Quelles que soient vos raisons, écoutez-le.</td></tr><tr><td>quelque + adjetivo + que</td><td>subjonctif</td><td>Quelque habile que soit l'argument, il échoue.</td></tr><tr><td>si + adjetivo + que</td><td>subjonctif</td><td>Si étrange que cela paraisse, c'est exact.</td></tr><tr><td>fût-ce</td><td>fijo</td><td>Il refuse tout compromis, fût-ce provisoire.</td></tr></tbody></table><p><em>Quel que</em> (dos palabras) concuerda con el sustantivo: <em>quelle que soit la réponse</em>. <em>Quelque</em> + adjetivo es adverbio e invariable.</p>",
+   "watch": [
+    {
+     "wrong": "Quelque soit la réponse, je partirai.",
+     "right": "Quelle que soit la réponse, je partirai.",
+     "why": "Ante être se escribe en dos palabras y concuerda."
+    },
+    {
+     "wrong": "Quand bien même il pleut, je sortirai.",
+     "right": "Quand bien même il pleuvrait, je sortirais.",
+     "why": "Quand bien même rige conditionnel."
+    },
+    {
+     "wrong": "Si tant est qu'il peut venir.",
+     "right": "Si tant est qu'il puisse venir.",
+     "why": "Si tant est que pide subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "g-abstraction",
+   "kind": "grammar",
+   "title": "Construir ideas abstractas",
+   "html": "<table><thead><tr><th>Recurso</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Infinitivo como sujeto</td><td>Douter n'est pas renoncer.</td></tr><tr><td>C'est… que de + inf.</td><td>C'est se tromper que de croire cela.</td></tr><tr><td>ne saurait (no podría)</td><td>La liberté ne saurait se réduire au caprice.</td></tr><tr><td>Adjetivo sustantivado</td><td>le vrai, le juste, l'inutile</td></tr><tr><td>relever de / tenir à</td><td>Cela relève de la morale. La difficulté tient à sa définition.</td></tr></tbody></table><p>Con <em>ne saurait</em> se omite <em>pas</em>. Las ideas generales llevan artículo definido: <em>la liberté, le bonheur</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Liberté est un droit.",
+     "right": "La liberté est un droit.",
+     "why": "Los nombres abstractos llevan artículo."
+    },
+    {
+     "wrong": "La science ne saurait pas tout expliquer.",
+     "right": "La science ne saurait tout expliquer.",
+     "why": "En sentido de «no podría», ne saurait va sin pas."
+    },
+    {
+     "wrong": "C'est se tromper de croire cela.",
+     "right": "C'est se tromper que de croire cela.",
+     "why": "La estructura es c'est… que de."
+    }
+   ]
+  },
+  {
+   "id": "v-idees",
+   "kind": "vocab",
+   "title": "El debate de ideas",
+   "words": [
+    {
+     "id": "w-notion",
+     "en": "la notion",
+     "es": "la noción",
+     "example": "La notion de progrès ne va pas de soi."
+    },
+    {
+     "id": "w-presuppose",
+     "en": "le présupposé",
+     "es": "el supuesto implícito",
+     "example": "Interrogeons les présupposés de la question."
+    },
+    {
+     "id": "w-aporie",
+     "en": "l'aporie (f.)",
+     "es": "la aporía, callejón sin salida lógico",
+     "example": "Le raisonnement aboutit à une aporie."
+    },
+    {
+     "id": "w-paradoxe",
+     "en": "le paradoxe",
+     "es": "la paradoja",
+     "example": "Voilà tout le paradoxe de la liberté."
+    },
+    {
+     "id": "w-libre-arbitre",
+     "en": "le libre arbitre",
+     "es": "el libre albedrío",
+     "example": "Peut-on prouver le libre arbitre ?"
+    },
+    {
+     "id": "w-alterite",
+     "en": "l'altérité (f.)",
+     "es": "la alteridad",
+     "example": "Voyager, c'est éprouver l'altérité."
+    },
+    {
+     "id": "w-discernement",
+     "en": "le discernement",
+     "es": "el discernimiento",
+     "example": "Juger demande du discernement."
+    },
+    {
+     "id": "w-relever",
+     "en": "relever de",
+     "es": "ser del ámbito de",
+     "example": "La question relève de la morale."
+    },
+    {
+     "id": "w-sous-tendre",
+     "en": "sous-tendre",
+     "es": "subyacer a",
+     "example": "Une idée sous-tend tout son discours."
+    },
+    {
+     "id": "w-refuter",
+     "en": "réfuter",
+     "es": "refutar",
+     "example": "Il est plus facile de railler que de réfuter."
+    },
+    {
+     "id": "w-recuser",
+     "en": "récuser",
+     "es": "rechazar, recusar",
+     "example": "Elle récuse cette alternative."
+    },
+    {
+     "id": "w-aller-de-soi",
+     "en": "aller de soi",
+     "es": "darse por sentado",
+     "example": "Rien de tout cela ne va de soi."
+    }
+   ]
+  },
+  {
+   "id": "v-reperes",
+   "kind": "vocab",
+   "title": "Referencias culturales",
+   "words": [
+    {
+     "id": "w-lumieres",
+     "en": "les Lumières (f.)",
+     "es": "la Ilustración",
+     "example": "Les Lumières ont défendu la raison critique."
+    },
+    {
+     "id": "w-salon",
+     "en": "le salon littéraire",
+     "es": "la tertulia literaria",
+     "example": "Les idées circulaient dans les salons."
+    },
+    {
+     "id": "w-laicite",
+     "en": "la laïcité",
+     "es": "la laicidad",
+     "example": "La laïcité sépare l'État des Églises."
+    },
+    {
+     "id": "w-cartesien",
+     "en": "cartésien",
+     "es": "cartesiano, metódico",
+     "example": "Il a un esprit très cartésien."
+    },
+    {
+     "id": "w-humaniste",
+     "en": "l'humaniste (m./f.)",
+     "es": "el humanista",
+     "example": "Les humanistes relisaient les Anciens."
+    },
+    {
+     "id": "w-moraliste",
+     "en": "le moraliste",
+     "es": "el moralista (observador de las costumbres)",
+     "example": "Le moraliste observe plus qu'il ne prêche."
+    },
+    {
+     "id": "w-absurde",
+     "en": "l'absurde (m.)",
+     "es": "el absurdo",
+     "example": "La pensée de l'absurde marque le siècle."
+    },
+    {
+     "id": "w-engagement",
+     "en": "l'intellectuel engagé",
+     "es": "el intelectual comprometido",
+     "example": "L'intellectuel engagé prend position."
+    },
+    {
+     "id": "w-patrimoine",
+     "en": "le patrimoine immatériel",
+     "es": "el patrimonio inmaterial",
+     "example": "La conversation est un patrimoine immatériel."
+    },
+    {
+     "id": "w-esprit-critique",
+     "en": "l'esprit critique (m.)",
+     "es": "el espíritu crítico",
+     "example": "L'école doit former l'esprit critique."
+    },
+    {
+     "id": "w-maxime",
+     "en": "la maxime",
+     "es": "la máxima",
+     "example": "Une maxime dit beaucoup en peu de mots."
+    },
+    {
+     "id": "w-sagesse",
+     "en": "la sagesse",
+     "es": "la sabiduría",
+     "example": "La sagesse n'est pas le savoir."
+    }
+   ]
+  },
+  {
+   "id": "e-debattre",
+   "kind": "expressions",
+   "title": "Debatir ideas con cortesía y firmeza",
+   "html": "<table><thead><tr><th>Función</th><th>Expresión</th></tr></thead><tbody><tr><td>Cuestionar el planteamiento</td><td><em>La question, ainsi posée, me semble mal posée.</em></td></tr><tr><td>Conceder</td><td><em>Je vous l'accorde volontiers, mais…</em></td></tr><tr><td>Objetar</td><td><em>Encore faudrait-il que…</em></td></tr><tr><td>Llevar al extremo</td><td><em>À ce compte-là,…</em></td></tr><tr><td>Precisar la propia postura</td><td><em>Ce n'est pas tout à fait ce que je soutiens.</em></td></tr><tr><td>Cerrar provisionalmente</td><td><em>Restons-en là pour l'instant.</em></td></tr></tbody></table>"
+  },
+  {
+   "id": "s-quelque",
+   "kind": "strategy",
+   "title": "Ortografía: quelque, quel que, tout",
+   "html": "<table><thead><tr><th>Forma</th><th>Regla</th><th>Ejemplo</th></tr></thead><tbody><tr><td>quel(le)(s) que</td><td>ante être; concuerda</td><td>quels que soient les faits</td></tr><tr><td>quelques</td><td>algunos; variable</td><td>quelques arguments</td></tr><tr><td>quelque (adv.)</td><td>ante adjetivo o número; invariable</td><td>quelque cent ans plus tard</td></tr><tr><td>tout + adj. (adv.)</td><td>invariable ante masculino</td><td>ils sont tout étonnés</td></tr><tr><td>toute + adj. fem. con consonante</td><td>concuerda</td><td>elle est toute surprise</td></tr><tr><td>tout + adj. fem. con vocal</td><td>invariable</td><td>elle est tout émue</td></tr></tbody></table><p>Citas y ensayo: la forma <em>l'on</em> evita el hiato en registro cuidado (<em>si l'on veut</em>).</p>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Conectores del razonamiento",
+   "instructions": "Elige la opción correcta.",
+   "topic": "g-articulation",
+   "items": [
+    {
+     "id": "A1",
+     "type": "choice",
+     "prompt": "Les machines calculent vite. ___ calculer n'est pas comprendre.",
+     "options": [
+      "Dès lors",
+      "Partant",
+      "Or"
+     ],
+     "answer": 2,
+     "explain": "Or introduce la premisa que cambia el rumbo."
+    },
+    {
+     "id": "A2",
+     "type": "choice",
+     "prompt": "La preuve a disparu ; ___, l'accusation ne tient plus.",
+     "options": [
+      "pour autant",
+      "encore que",
+      "dès lors"
+     ],
+     "answer": 2,
+     "explain": "Consecuencia: dès lors."
+    },
+    {
+     "id": "A3",
+     "type": "choice",
+     "prompt": "Il a échoué une fois ; il n'est pas ___ incapable.",
+     "options": [
+      "dès lors",
+      "pour autant",
+      "partant"
+     ],
+     "answer": 1,
+     "explain": "No por ello: pour autant."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "À supposer que vous ___ (avoir) raison, que proposez-vous ?",
+     "answers": [
+      "ayez"
+     ],
+     "explain": "À supposer que + subjonctif."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "La thèse me plaît, encore qu'elle ___ (être) discutable.",
+     "answers": [
+      "soit"
+     ],
+     "explain": "Encore que + subjonctif."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "Il néglige les sources et, ___, se trompe sur les dates.",
+     "options": [
+      "partant",
+      "pourtant",
+      "cependant"
+     ],
+     "answer": 0,
+     "explain": "Partant = y por lo tanto."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "À supposer que la mémoire est fidèle, ce récit suffit.",
+     "answers": [
+      "À supposer que la mémoire soit fidèle, ce récit suffit."
+     ],
+     "explain": "Subjonctif tras à supposer que."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Concesión culta",
+   "instructions": "Completa el hueco.",
+   "topic": "g-concession-soutenue",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Quand bien même on me ___ (offrir) ce poste, je refuserais.",
+     "answers": [
+      "offrirait"
+     ],
+     "explain": "Quand bien même + conditionnel."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "___ que soient vos convictions, écoutez la réponse.",
+     "answers": [
+      "Quelles"
+     ],
+     "explain": "Concuerda con convictions."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Il viendra, si tant est qu'on l'___ (avoir, subjonctif) invité.",
+     "answers": [
+      "ait"
+     ],
+     "explain": "Si tant est que + subjonctif."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Si surprenant que cela ___ (paraître), elle avait raison.",
+     "answers": [
+      "paraisse"
+     ],
+     "explain": "Si + adjetivo + que + subjonctif."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "___ brillante que soit sa démonstration, un détail lui échappe.",
+     "options": [
+      "Quelle",
+      "Quelque",
+      "Quoique"
+     ],
+     "answer": 1,
+     "explain": "Quelque + adjetivo + que, invariable."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "Il refuse toute exception, ___ temporaire.",
+     "options": [
+      "soit-il que",
+      "serait-ce que",
+      "fût-ce"
+     ],
+     "answer": 2,
+     "explain": "Fórmula fija: aunque sea."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Quelque soit votre avis, le vote aura lieu.",
+     "answers": [
+      "Quel que soit votre avis, le vote aura lieu."
+     ],
+     "explain": "Dos palabras ante être."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Ideas abstractas",
+   "instructions": "Completa el hueco.",
+   "topic": "g-abstraction",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "La justice ne ___ (savoir, conditionnel) se confondre avec la vengeance.",
+     "answers": [
+      "saurait"
+     ],
+     "explain": "Ne saurait = no podría."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "C'est mal le connaître ___ de le croire indifférent.",
+     "answers": [
+      "que"
+     ],
+     "explain": "C'est… que de + infinitivo."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "___ bonheur ne s'achète pas.",
+     "answers": [
+      "Le"
+     ],
+     "explain": "Concepto general: artículo definido."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "Cette question ___ de la morale plutôt que du droit.",
+     "options": [
+      "relie",
+      "révèle",
+      "relève"
+     ],
+     "answer": 2,
+     "explain": "Relever de = ser del ámbito de."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "La difficulté ___ à l'ambiguïté du mot « nature ».",
+     "options": [
+      "tente",
+      "teint",
+      "tient"
+     ],
+     "answer": 2,
+     "explain": "Tenir à = deberse a."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Douter n'est pas de renoncer.",
+     "answers": [
+      "Douter n'est pas renoncer.",
+      "Douter, ce n'est pas renoncer."
+     ],
+     "explain": "Infinitivo atributo sin de."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Léxico de las ideas",
+   "instructions": "Elige la opción correcta.",
+   "topic": "v-idees",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Un raisonnement qui mène à une impasse logique aboutit à…",
+     "options": [
+      "une apologie",
+      "une allégorie",
+      "une aporie"
+     ],
+     "answer": 2,
+     "explain": "Aporía."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "Avant de répondre, examinons les ___ de la question.",
+     "options": [
+      "préjudices",
+      "prédécesseurs",
+      "présupposés"
+     ],
+     "answer": 2,
+     "explain": "Lo que se da por sentado."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "Une même conviction ___ toute son œuvre.",
+     "options": [
+      "sous-estime",
+      "sous-tend",
+      "sous-loue"
+     ],
+     "answer": 1,
+     "explain": "Subyacer: sous-tendre."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Elle ___ (rechazar, présent) une alternative qu'elle juge artificielle.",
+     "answers": [
+      "récuse",
+      "rejette",
+      "refuse"
+     ],
+     "explain": "Récuser = rechazar."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Que nous soyons libres ne va pas de ___.",
+     "answers": [
+      "soi"
+     ],
+     "explain": "Aller de soi = darse por sentado."
+    },
+    {
+     "id": "D6",
+     "type": "translate",
+     "prompt": "Juzgar exige discernimiento.",
+     "answers": [
+      "Juger exige du discernement.",
+      "Juger demande du discernement."
+     ],
+     "explain": "Artículo partitivo."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Referencias culturales",
+   "instructions": "Elige la opción correcta.",
+   "topic": "v-reperes",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Le mouvement du XVIIIe siècle qui met la raison critique au premier plan s'appelle…",
+     "options": [
+      "la Renaissance",
+      "le romantisme",
+      "les Lumières"
+     ],
+     "answer": 2,
+     "explain": "La Ilustración."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Qui est associé à la formule « Je pense, donc je suis » ?",
+     "options": [
+      "Pascal",
+      "Rousseau",
+      "Descartes"
+     ],
+     "answer": 2,
+     "explain": "Fundamento del método cartesiano."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "« On ne naît pas femme : on le devient » est une phrase de…",
+     "options": [
+      "Simone de Beauvoir",
+      "Madame de Sévigné",
+      "Marguerite Yourcenar"
+     ],
+     "answer": 0,
+     "explain": "Frase célebre de Beauvoir."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "La formule « Que sais-je ? » est liée à…",
+     "options": [
+      "Voltaire",
+      "Montaigne",
+      "Sartre"
+     ],
+     "answer": 1,
+     "explain": "Emblema del escepticismo de Montaigne."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Selon Sartre, l'existence…",
+     "options": [
+      "découle de l'essence.",
+      "précède l'essence.",
+      "s'oppose à la liberté."
+     ],
+     "answer": 1,
+     "explain": "Tesis central del existencialismo."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "En France, la ___ désigne la séparation des Églises et de l'État.",
+     "answers": [
+      "laïcité"
+     ],
+     "explain": "Con diéresis: laïcité."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Quelque, quel que, tout",
+   "instructions": "Completa el hueco.",
+   "topic": "s-quelque",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "___ que soient les résultats, nous les publierons.",
+     "answers": [
+      "Quels"
+     ],
+     "explain": "Masculino plural: résultats."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Il reste ___ (algunas) objections à examiner.",
+     "answers": [
+      "quelques"
+     ],
+     "explain": "Algunas: variable."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "Elle en fut ___ émue.",
+     "options": [
+      "tout",
+      "toute",
+      "toutes"
+     ],
+     "answer": 0,
+     "explain": "Ante femenino que empieza por vocal: invariable."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "Elle est ___ surprise de votre réponse.",
+     "options": [
+      "toute",
+      "tout",
+      "tous"
+     ],
+     "answer": 0,
+     "explain": "Femenino con consonante: concuerda."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "La cathédrale fut achevée ___ deux cents ans plus tard.",
+     "options": [
+      "quelque",
+      "quelques",
+      "quel que"
+     ],
+     "answer": 0,
+     "explain": "Ante número = aproximadamente; invariable."
+    },
+    {
+     "id": "F6",
+     "type": "fix",
+     "prompt": "Quelque que soit le prix, il paiera.",
+     "answers": [
+      "Quel que soit le prix, il paiera."
+     ],
+     "explain": "Quel que + être."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena la frase",
+   "instructions": "Ordena las palabras.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "La",
+      "liberté",
+      "ne",
+      "saurait",
+      "se",
+      "réduire",
+      "au",
+      "caprice"
+     ],
+     "answers": [
+      "La liberté ne saurait se réduire au caprice."
+     ],
+     "explain": "Ne saurait sin pas."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Encore",
+      "faudrait-il",
+      "que",
+      "les",
+      "termes",
+      "soient",
+      "définis"
+     ],
+     "answers": [
+      "Encore faudrait-il que les termes soient définis."
+     ],
+     "explain": "Encore faudrait-il que + subjonctif."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Si",
+      "étrange",
+      "que",
+      "cela",
+      "paraisse",
+      "il",
+      "avait",
+      "raison"
+     ],
+     "answers": [
+      "Si étrange que cela paraisse, il avait raison."
+     ],
+     "explain": "Concesión con si."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Quelles",
+      "que",
+      "soient",
+      "vos",
+      "raisons",
+      "écoutez",
+      "la",
+      "suite"
+     ],
+     "answers": [
+      "Quelles que soient vos raisons, écoutez la suite."
+     ],
+     "explain": "Concordancia con raisons."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Cela",
+      "ne",
+      "va",
+      "pas",
+      "du",
+      "tout",
+      "de",
+      "soi"
+     ],
+     "answers": [
+      "Cela ne va pas du tout de soi."
+     ],
+     "explain": "Aller de soi negado."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "C'est",
+      "se",
+      "tromper",
+      "que",
+      "de",
+      "confondre",
+      "savoir",
+      "et",
+      "sagesse"
+     ],
+     "answers": [
+      "C'est se tromper que de confondre savoir et sagesse.",
+      "C'est se tromper que de confondre sagesse et savoir."
+     ],
+     "explain": "C'est… que de."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Traduce en registro cuidado.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Sea cual sea la respuesta, seguiremos pensando.",
+     "answers": [
+      "Quelle que soit la réponse, nous continuerons à réfléchir.",
+      "Quelle que soit la réponse, nous continuerons à penser.",
+      "Quelle que soit la réponse, on continuera à réfléchir.",
+      "Quelle que soit la réponse, nous continuerons de réfléchir."
+     ],
+     "explain": "Quelle que soit."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Dudar no es renunciar.",
+     "answers": [
+      "Douter n'est pas renoncer.",
+      "Douter, ce n'est pas renoncer."
+     ],
+     "explain": "Infinitivos como sujeto y atributo."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Suponiendo que sea verdad, ¿qué cambia?",
+     "answers": [
+      "À supposer que ce soit vrai, qu'est-ce que cela change ?",
+      "À supposer que ce soit vrai, qu'est-ce que ça change ?",
+      "À supposer que ce soit vrai, que change cela ?"
+     ],
+     "explain": "À supposer que + subjonctif."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Te lo concedo, pero habría que definir los términos.",
+     "answers": [
+      "Je te l'accorde, mais il faudrait définir les termes.",
+      "Je vous l'accorde, mais il faudrait définir les termes."
+     ],
+     "explain": "Accorder = conceder."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "La ciencia no podría explicarlo todo.",
+     "answers": [
+      "La science ne saurait tout expliquer.",
+      "La science ne pourrait pas tout expliquer."
+     ],
+     "explain": "Ne saurait."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Esa idea no se da por sentada.",
+     "answers": [
+      "Cette idée ne va pas de soi."
+     ],
+     "explain": "Aller de soi."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Mezcla",
+   "instructions": "Repaso de esta unidad y de las anteriores del nivel.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Quand bien même la machine ___ (écrire) mieux que nous, penserait-elle ?",
+     "answers": [
+      "écrirait"
+     ],
+     "explain": "Conditionnel."
+    },
+    {
+     "id": "M2",
+     "type": "fix",
+     "prompt": "Il faut pallier à cette ignorance.",
+     "answers": [
+      "Il faut pallier cette ignorance."
+     ],
+     "explain": "Pallier + COD."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "Le débat est ___ : la séance ouvre dans une minute.",
+     "options": [
+      "éminent",
+      "immanent",
+      "imminent"
+     ],
+     "answer": 2,
+     "explain": "Inminente."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "Selon certains, le philosophe aurait brûlé ses manuscrits. Le conditionnel indique…",
+     "options": [
+      "que le fait se produira.",
+      "que le fait n'est pas confirmé.",
+      "que le philosophe le souhaite."
+     ],
+     "answer": 1,
+     "explain": "Condicional de reserva."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Aussi ___ (venir, présent)-on à se demander si la question est bien posée.",
+     "answers": [
+      "vient"
+     ],
+     "explain": "Tras aussi inicial (= por eso) se invierte el sujeto."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "« Ce n'est pas le plus modeste des penseurs. » Que sous-entend cette phrase ?",
+     "options": [
+      "qu'il est plutôt vaniteux",
+      "qu'il est très humble",
+      "qu'il n'a rien pensé"
+     ],
+     "answer": 0,
+     "explain": "Lítotes irónica."
+    },
+    {
+     "id": "M7",
+     "type": "translate",
+     "prompt": "Según se dice, el profesor dimitió ayer.",
+     "answers": [
+      "Le professeur aurait démissionné hier."
+     ],
+     "explain": "Conditionnel passé."
+    },
+    {
+     "id": "M8",
+     "type": "choice",
+     "prompt": "Au Québec, « présentement » signifie…",
+     "options": [
+      "poliment",
+      "en ce moment",
+      "en personne"
+     ],
+     "answer": 1,
+     "explain": "Uso habitual en Quebec y en otras zonas francófonas."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "F1",
+   "prompt": "Ensayo (320–380 palabras): «¿Hay que saber aburrirse?» Introducción con problemática, dos momentos que se enfrenten, superación y conclusión.",
+   "targets": [
+    "articulación lógica",
+    "concesión culta",
+    "ideas abstractas"
+   ],
+   "checklist": [
+    "Problemática formulada en la introducción",
+    "Dos tesis opuestas y una superación",
+    "Al menos un or o dès lors",
+    "Una concesión con quand bien même, si… que o quel que",
+    "Una referencia cultural pertinente",
+    "Conclusión que responde a la pregunta"
+   ],
+   "model": "Qui souhaite s'ennuyer ? La question paraît presque absurde à une époque qui met à notre disposition, à toute heure, de quoi remplir la moindre minute. L'ennui passe pour un échec, une panne de l'existence. Faut-il pourtant le fuir à tout prix, ou y aurait-il, dans ce temps vide, quelque chose que nous aurions tort de sacrifier ?\n\nIl serait naïf de célébrer l'ennui sans discernement. Celui de l'élève qui n'entend plus rien, ou celui de l'employé condamné à répéter le même geste, n'a rien de fécond. Il use, il décourage et, partant, éloigne de toute pensée. Quiconque l'a subi sait qu'on n'en sort pas plus sage. Se distraire relève alors moins de la faiblesse que d'une légitime défense.\n\nOr il existe un autre ennui, que nous confondons trop vite avec le premier. C'est celui du voyageur sans écran, du promeneur qui n'attend rien. Privé d'occupation, l'esprit commence par protester, puis il se met à vagabonder, à rapprocher des souvenirs, à poser des questions qu'aucune distraction ne lui aurait laissé le temps de formuler. Pascal jugeait déjà que les hommes se divertissent pour ne pas penser à leur condition. Dès lors, l'agitation permanente ressemble à une fuite.\n\nEst-ce à dire qu'il faudrait s'imposer des heures de vide, comme on s'impose un régime ? Ce serait transformer l'ennui en performance et le détruire aussitôt. La difficulté n'est pas de le rechercher, mais de ne pas l'étouffer dès qu'il se présente. Quelque désagréable qu'en soit le premier instant, il mérite qu'on lui accorde un peu de patience.\n\nSavoir s'ennuyer, ce n'est donc ni aimer le néant ni mépriser le divertissement. C'est conserver la liberté de ne pas répondre immédiatement à toutes les sollicitations. Une société qui ne supporterait plus aucun silence risquerait de produire des individus fort occupés et très peu présents à eux-mêmes."
+  },
+  {
+   "id": "F2",
+   "prompt": "Ensayo (320–380 palabras): «¿Puede una máquina pensar?» Define los términos, discute y toma postura.",
+   "targets": [
+    "definición de términos",
+    "objeción",
+    "conectores"
+   ],
+   "checklist": [
+    "Defines al menos «penser»",
+    "Presentas un argumento a favor y uno en contra",
+    "Usas à supposer que o si tant est que",
+    "Objetas tu propia postura",
+    "Terminas con una respuesta matizada"
+   ],
+   "model": "La question de savoir si une machine peut penser revient sans cesse, et chaque progrès technique semble lui donner une urgence nouvelle. Encore faut-il s'entendre sur les mots. Si penser signifie résoudre un problème, comparer des données ou produire une phrase sensée, la réponse ne fait guère de doute : nos machines y parviennent, parfois mieux que nous. Mais si penser suppose de savoir que l'on pense, de douter, de se sentir concerné par ce que l'on affirme, l'affaire devient beaucoup moins claire.\n\nLes partisans de l'intelligence artificielle avancent un argument solide. Nous n'avons jamais accès à la conscience d'autrui ; nous la lui prêtons d'après ses paroles et ses actes. Dès lors, pourquoi refuser à un programme ce que nous accordons sans hésiter à un voisin ? À exiger une preuve intérieure, on finirait par douter de tout le monde.\n\nL'objection est habile, mais elle ne me convainc qu'à moitié. Mon voisin partage avec moi un corps, une histoire, la faim, la peur de mourir. Ses mots s'enracinent dans une expérience que je reconnais. La machine, elle, agence des formes apprises sans que rien, pour autant que nous le sachions, ne lui importe. Parler de la douleur n'est pas souffrir.\n\nOn me répondra que ce privilège accordé au vivant ressemble à un préjugé, et que nos ancêtres ont refusé une âme à bien des êtres pour des raisons aussi commodes. Je le concède volontiers : l'humilité s'impose. À supposer qu'un jour une machine manifeste des intérêts propres, des refus imprévus, un souci d'elle-même, il serait léger de l'écarter d'un revers de main.\n\nEn attendant, je soutiendrai que la machine calcule, combine et surprend, mais que rien ne nous autorise encore à dire qu'elle pense au plein sens du terme. La prudence, d'ailleurs, devrait surtout porter sur nous. Le danger le plus proche n'est peut-être pas que les machines se mettent à réfléchir, c'est que nous nous en dispensions."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Éloge de la conversation inutile",
+   "intro": "Lee este ensayo y fíjate en cómo avanza el razonamiento.",
+   "paragraphs": [
+    "Il est des conversations dont on sort sans avoir rien décidé, rien appris qui se puisse noter, rien obtenu de personne. On y a parlé d'un souvenir d'enfance, de la manière de cuire les lentilles, de l'existence de Dieu, et l'on serait bien en peine de dire comment on est passé de l'un à l'autre. Au regard de nos habitudes, ces heures sont perdues. Elles ne figurent dans aucun bilan et ne préparent aucune échéance. Je voudrais soutenir qu'elles comptent parmi les plus précieuses, et que leur raréfaction devrait nous inquiéter davantage que bien des pertes mesurables.",
+    "Une objection se présente aussitôt. N'est-ce pas là un plaisir d'oisifs ? Les salons d'autrefois, où l'art de causer passait pour une distinction, ne s'ouvraient qu'à un petit monde, et la domesticité qui servait le chocolat n'était guère invitée à donner son avis. La remarque est juste et il serait malhonnête de l'écarter. Mais elle condamne la clôture de ces cercles, non la conversation elle-même. On cause dans les cuisines, sur les bancs, dans les ateliers ; on y cause parfois mieux, parce que personne n'y cherche à briller.",
+    "Or qu'arrive-t-il dans un tel échange ? Chacun y avance des idées qu'il n'avait pas avant d'ouvrir la bouche. Nous croyons d'ordinaire penser d'abord et parler ensuite, comme on emballe un objet déjà fabriqué. C'est méconnaître le rôle de l'autre. Son étonnement m'oblige à préciser, sa moquerie à nuancer, son silence à me demander si je crois vraiment ce que je viens de dire. La pensée ne sort pas achevée d'une tête solitaire ; elle se cherche entre des visages.",
+    "On pourrait répondre que la discussion organisée remplit cet office, et avec plus de rigueur. Elle a son ordre du jour, son temps de parole, sa conclusion. Je ne songe pas à la dénigrer : quand il faut trancher, rien ne la remplace. Mais parce qu'elle doit aboutir, elle tolère mal le détour, l'hésitation, l'aveu d'ignorance. On y défend une position ; on n'en change guère, de peur de paraître vaincu. La conversation sans enjeu autorise au contraire à se contredire sans déshonneur, à essayer une idée comme on essaie un chapeau, puis à la reposer.",
+    "Il y a plus. Dans ces échanges sans programme se transmet quelque chose qu'aucun exposé ne livre : une manière d'écouter, de ménager un désaccord, de rire d'une sottise sans humilier celui qui l'a dite. L'enfant qui traîne à table pendant que les adultes s'attardent apprend là, sans que personne s'en avise, qu'une opinion se défend et se retire, que l'on peut aimer quelqu'un et le juger dans l'erreur, qu'une bonne question vaut parfois mieux qu'une réponse. Cette éducation ne figure à aucun programme. Elle demande seulement du temps et des gens qui ne regardent pas ailleurs.",
+    "Je ne voudrais pas pour autant idéaliser la chose. Il est des bavardages qui n'ouvrent rien : on y répète ce que tout le monde répète, on y déchire les absents, on s'y écoute parler. Des heures passées ensemble ne garantissent aucune rencontre. Ce qui distingue la conversation du simple bruit n'est ni la gravité du sujet ni l'élégance des phrases, c'est la possibilité que l'un des deux en sorte changé. Elle suppose que l'on accepte d'avance ce risque, et il n'est pas mince.",
+    "Voilà pourquoi je me méfie de tout ce qui promet de rendre nos échanges plus efficaces. Un propos qui doit servir à quelque chose est déjà surveillé. Montaigne, qui tenait la conférence, c'est-à-dire l'entretien, pour l'exercice le plus fructueux de l'esprit, aimait qu'on le contredise. Nous préférons trop souvent qu'on nous approuve, ou mieux encore qu'on nous réponde vite. À supposer que nous gagnions ainsi quelques minutes, qu'en ferons-nous, si ce n'est chercher ailleurs une présence que nous n'aurons pas pris le temps d'écouter ?"
+   ],
+   "glossary": [
+    {
+     "en": "l'échéance (f.)",
+     "es": "plazo, fecha límite"
+    },
+    {
+     "en": "l'oisif (m.)",
+     "es": "ocioso"
+    },
+    {
+     "en": "causer",
+     "es": "charlar"
+    },
+    {
+     "en": "la domesticité",
+     "es": "la servidumbre doméstica"
+    },
+    {
+     "en": "méconnaître",
+     "es": "desconocer, ignorar"
+    },
+    {
+     "en": "l'aveu (m.)",
+     "es": "confesión"
+    },
+    {
+     "en": "dénigrer",
+     "es": "denigrar"
+    },
+    {
+     "en": "le détour",
+     "es": "rodeo"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Quelle thèse l'auteur défend-il ?",
+     "options": [
+      "Les conversations sans but sont précieuses.",
+      "Les débats organisés sont nuisibles.",
+      "Les salons d'autrefois étaient parfaits."
+     ],
+     "answer": 0,
+     "explain": "Tesis del primer párrafo."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Comment traite-t-il l'objection sur les salons ?",
+     "options": [
+      "Il l'accepte en partie, puis en limite la portée.",
+      "Il la rejette comme fausse.",
+      "Il l'ignore."
+     ],
+     "answer": 0,
+     "explain": "Condena el círculo cerrado, no la conversación."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Selon l'auteur, nos idées sont toujours achevées avant que nous parlions.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "El pensamiento se busca en el intercambio."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Pourquoi la discussion organisée tolère-t-elle mal le détour ?",
+     "options": [
+      "parce qu'elle doit aboutir",
+      "parce qu'elle est trop courte",
+      "parce que personne n'y parle"
+     ],
+     "answer": 0,
+     "explain": "Necesita una conclusión."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "L'auteur reconnaît l'utilité de la discussion organisée pour trancher.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "«Rien ne la remplace»."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Dans la conversation, on peut essayer une idée comme on essaie un ___.",
+     "answers": [
+      "chapeau"
+     ],
+     "explain": "Imagen del cuarto párrafo."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "La question finale est…",
+     "options": [
+      "une demande d'information sincère.",
+      "une concession aux partisans de l'efficacité.",
+      "une question rhétorique qui met en doute le gain de temps."
+     ],
+     "answer": 2,
+     "explain": "No espera respuesta."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Le progrès, vraiment ?",
+   "intro": "Escucha un debate entre una profesora de filosofía y un antiguo alumno.",
+   "lines": [
+    {
+     "who": "Hélène",
+     "voice": "glassy",
+     "text": "Vous soutenez donc que l'humanité progresse. Qu'entendez-vous par là ?"
+    },
+    {
+     "who": "Julien",
+     "voice": "rounded",
+     "text": "Qu'on vit plus longtemps, qu'on lit davantage, qu'on souffre moins qu'autrefois."
+    },
+    {
+     "who": "Hélène",
+     "voice": "glassy",
+     "text": "Je vous l'accorde volontiers. Mais vivre plus longtemps, est-ce vivre mieux ?"
+    },
+    {
+     "who": "Julien",
+     "voice": "rounded",
+     "text": "À choisir, je préfère avoir le temps de me poser la question."
+    },
+    {
+     "who": "Hélène",
+     "voice": "glassy",
+     "text": "Joli. Encore faudrait-il que ce temps soit réellement le nôtre."
+    },
+    {
+     "who": "Julien",
+     "voice": "rounded",
+     "text": "Vous allez me dire que nos grands-parents étaient plus libres ?"
+    },
+    {
+     "who": "Hélène",
+     "voice": "glassy",
+     "text": "Nullement. Ce n'est pas tout à fait ce que je soutiens. Je distingue le progrès des moyens et celui des fins."
+    },
+    {
+     "who": "Julien",
+     "voice": "rounded",
+     "text": "Autrement dit, nous savons aller plus vite sans savoir où."
+    },
+    {
+     "who": "Hélène",
+     "voice": "glassy",
+     "text": "C'est à peu près cela. Et la vitesse ne dit rien de la direction."
+    },
+    {
+     "who": "Julien",
+     "voice": "rounded",
+     "text": "Mais à ce compte-là, aucun progrès moral n'existe. Pourtant, l'esclavage a été aboli."
+    },
+    {
+     "who": "Hélène",
+     "voice": "glassy",
+     "text": "Voilà une objection sérieuse. Aboli dans les lois, ce qui est immense, quoiqu'il n'ait pas disparu partout."
+    },
+    {
+     "who": "Julien",
+     "voice": "rounded",
+     "text": "Donc vous concédez."
+    },
+    {
+     "who": "Hélène",
+     "voice": "glassy",
+     "text": "Je concède qu'un progrès est possible. Je refuse qu'il soit automatique."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Que distingue Hélène ?",
+     "options": [
+      "le passé et l'avenir",
+      "la science et l'art",
+      "le progrès des moyens et celui des fins"
+     ],
+     "answer": 2,
+     "explain": "Su distinción central."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Quel exemple Julien oppose-t-il à Hélène ?",
+     "options": [
+      "l'abolition de l'esclavage",
+      "l'allongement des études",
+      "l'invention de l'imprimerie"
+     ],
+     "answer": 0,
+     "explain": "Objeción sobre el progreso moral."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Hélène pense que les grands-parents étaient plus libres.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Lo niega: «Nullement»."
+    },
+    {
+     "id": "L4",
+     "type": "gap",
+     "prompt": "Pour Hélène, la vitesse ne dit rien de la ___.",
+     "answers": [
+      "direction"
+     ],
+     "explain": "Imagen de medios sin fines."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Quelle est sa conclusion ?",
+     "options": [
+      "Le progrès n'existe pas.",
+      "Le progrès est inévitable.",
+      "Un progrès est possible, mais pas automatique."
+     ],
+     "answer": 2,
+     "explain": "Última réplica."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Encore faudrait-il que ce temps soit réellement le nôtre.",
+     "answers": [
+      "Encore faudrait-il que ce temps soit réellement le nôtre."
+     ],
+     "explain": "Presta atención a la ortografía y a los acordes gramaticales que no se oyen."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "La vitesse ne dit rien de la direction.",
+     "answers": [
+      "La vitesse ne dit rien de la direction."
+     ],
+     "explain": "Presta atención a la ortografía y a los acordes gramaticales que no se oyen."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Voilà une objection sérieuse.",
+     "answers": [
+      "Voilà une objection sérieuse."
+     ],
+     "explain": "Presta atención a la ortografía y a los acordes gramaticales que no se oyen."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Je refuse qu'il soit automatique.",
+     "answers": [
+      "Je refuse qu'il soit automatique."
+     ],
+     "explain": "Presta atención a la ortografía y a los acordes gramaticales que no se oyen."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Defiende en dos minutos una tesis sobre el progreso y adelántate a una objeción.",
+     "questions": [
+      "L'humanité progresse-t-elle ?",
+      "Vivre plus longtemps, est-ce vivre mieux ?"
+     ],
+     "model": "Tout dépend de ce qu'on appelle progrès. S'il s'agit des moyens, la réponse va de soi. On m'objectera que les fins restent obscures, et je l'accorde. Il n'en reste pas moins que certaines injustices ont reculé, ce qui n'est pas rien.",
+     "checklist": [
+      "Defines el término",
+      "Anticipas una objeción",
+      "Concluyes con postura matizada"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Comenta la frase de Camus «Il faut imaginer Sisyphe heureux»: qué significa y si estás de acuerdo.",
+     "questions": [
+      "Peut-on être heureux dans une tâche sans fin ?"
+     ],
+     "model": "Sisyphe est condamné à pousser éternellement un rocher. Camus propose pourtant de l'imaginer heureux, parce qu'il assume sa condition sans espoir illusoire. La formule me séduit, encore qu'elle soit plus facile à admirer qu'à vivre.",
+     "checklist": [
+      "Explicas la imagen antes de opinar",
+      "Usas encore que o quand bien même"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Responde a alguien que afirma que la filosofía no sirve para nada.",
+     "questions": [
+      "À quoi sert la philosophie ?"
+     ],
+     "model": "La question, ainsi posée, me semble mal posée. Elle suppose que seul ce qui rapporte quelque chose a de la valeur. Or ce présupposé est lui-même une thèse philosophique, qu'il faudrait justifier.",
+     "checklist": [
+      "Cuestionas el supuesto de la pregunta",
+      "Usas or para hacer avanzar el argumento"
+     ]
+    }
+   ],
+   "repeat": [
+    "La liberté ne saurait se réduire au caprice.",
+    "Quelles que soient vos raisons, écoutez la suite.",
+    "Encore faudrait-il que les termes soient définis.",
+    "Je vous l'accorde volontiers.",
+    "Cela ne va pas du tout de soi.",
+    "Si étrange que cela paraisse, il avait raison."
+   ]
+  }
+ }
+}

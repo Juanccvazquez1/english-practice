@@ -1,0 +1,1540 @@
+{
+ "id": "fr-c2-03",
+ "level": "C2",
+ "n": 3,
+ "title": "Les français du monde",
+ "goals": [
+  "Reconocer rasgos del francés de Québec, Bélgica, Suiza y África francófona.",
+  "Entender septante, huitante y nonante y usarlos en contexto.",
+  "Evitar malentendidos con dîner, souper, savoir y otras palabras que cambian de sentido.",
+  "Distinguir variedad regional, registro familiar y norma escrita común.",
+  "Preguntar y explicar significados con cortesía y respeto."
+ ],
+ "learn": [
+  {
+   "id": "g-nombres",
+   "kind": "grammar",
+   "title": "Los números: septante, huitante, nonante",
+   "html": "<p>En Bélgica y Suiza el sistema decimal es más regular. En Francia se usa <em>soixante-dix, quatre-vingts, quatre-vingt-dix</em>.</p><table><thead><tr><th>Cifra</th><th>France</th><th>Belgique</th><th>Suisse romande</th></tr></thead><tbody><tr><td>70</td><td>soixante-dix</td><td>septante</td><td>septante</td></tr><tr><td>80</td><td>quatre-vingts</td><td>quatre-vingts</td><td>huitante (Vaud, Valais, Fribourg) / quatre-vingts (Genève)</td></tr><tr><td>90</td><td>quatre-vingt-dix</td><td>nonante</td><td>nonante</td></tr><tr><td>72</td><td>soixante-douze</td><td>septante-deux</td><td>septante-deux</td></tr><tr><td>91</td><td>quatre-vingt-onze</td><td>nonante et un</td><td>nonante et un</td></tr></tbody></table><p>Con <em>un</em>: <em>septante et un, nonante et un</em>. <em>Quatre-vingts</em> lleva <em>s</em> solo cuando no le sigue otro número.</p>",
+   "watch": [
+    {
+     "wrong": "Il a quatre-vingts-deux ans.",
+     "right": "Il a quatre-vingt-deux ans.",
+     "why": "La <em>s</em> de <em>vingts</em> desaparece si sigue otro número."
+    },
+    {
+     "wrong": "septante-un",
+     "right": "septante et un",
+     "why": "Con 1 se usa <em>et</em>."
+    },
+    {
+     "wrong": "En France on dit souvent « nonante ».",
+     "right": "En France on dit « quatre-vingt-dix ».",
+     "why": "<em>Nonante</em> es sobre todo belga y suizo."
+    }
+   ]
+  },
+  {
+   "id": "g-quebec",
+   "kind": "grammar",
+   "title": "Français du Québec",
+   "html": "<p>Rasgos frecuentes (a menudo familiares):</p><table><thead><tr><th>Québec</th><th>France</th><th>Español</th></tr></thead><tbody><tr><td>un dépanneur</td><td>une supérette</td><td>tienda de la esquina</td></tr><tr><td>magasiner</td><td>faire les magasins</td><td>ir de compras</td></tr><tr><td>un char</td><td>une voiture</td><td>coche</td></tr><tr><td>une blonde / un chum</td><td>une petite amie / un petit ami</td><td>novia / novio</td></tr><tr><td>un courriel</td><td>un e-mail, un mail</td><td>correo electrónico</td></tr><tr><td>il fait frette</td><td>il fait très froid</td><td>hace un frío tremendo</td></tr><tr><td>pantoute</td><td>pas du tout</td><td>para nada</td></tr><tr><td>Bienvenue ! (tras merci)</td><td>De rien !</td><td>de nada</td></tr><tr><td>Tu viens-tu?</td><td>Est-ce que tu viens?</td><td>¿vienes?</td></tr></tbody></table><p>Las comidas: <strong>déjeuner</strong> (desayuno), <strong>dîner</strong> (comida del mediodía), <strong>souper</strong> (cena). En la pregunta familiar, la partícula <em>-tu</em> marca la interrogación aunque el sujeto sea otro: <em>Il est-tu parti?</em></p>",
+   "watch": [
+    {
+     "wrong": "Au Québec, « dîner » est le repas du soir.",
+     "right": "Au Québec, « dîner » est le repas de midi.",
+     "why": "<em>Souper</em> es la cena."
+    },
+    {
+     "wrong": "Ma blonde est brune, donc ce n'est pas ma blonde.",
+     "right": "Ma blonde est brune.",
+     "why": "<em>Blonde</em> significa novia, sin importar el color del pelo."
+    },
+    {
+     "wrong": "J'ai magasiné hier à le dépanneur.",
+     "right": "J'ai magasiné hier au dépanneur.",
+     "why": "<em>à + le</em> se contrae en <em>au</em> en todas las variedades."
+    }
+   ]
+  },
+  {
+   "id": "g-belsui",
+   "kind": "grammar",
+   "title": "Belgique et Suisse",
+   "html": "<p>Además de los números, hay léxico y usos propios.</p><table><thead><tr><th>Palabra</th><th>Dónde</th><th>Sentido</th></tr></thead><tbody><tr><td>une drache</td><td>Belgique</td><td>un aguacero</td></tr><tr><td>un essuie</td><td>Belgique</td><td>una toalla</td></tr><tr><td>un kot</td><td>Belgique</td><td>cuarto de estudiante</td></tr><tr><td>un GSM</td><td>Belgique</td><td>un celular</td></tr><tr><td>à tantôt</td><td>Belgique</td><td>hasta luego</td></tr><tr><td>savoir (+ inf.)</td><td>Belgique</td><td>poder: je ne sais pas venir</td></tr><tr><td>un cornet</td><td>Suisse</td><td>una bolsa de plástico</td></tr><tr><td>s'encoubler</td><td>Suisse</td><td>tropezar</td></tr><tr><td>un foehn</td><td>Suisse</td><td>una secadora de pelo</td></tr><tr><td>déjeuner / dîner / souper</td><td>Belgique et Suisse</td><td>desayuno / comida / cena</td></tr></tbody></table><p><em>S'il vous plaît</em> en Bélgica se oye también al entregar algo (= <em>voici</em>).</p>",
+   "watch": [
+    {
+     "wrong": "En Belgique, « je ne sais pas venir » = je ignore comment venir.",
+     "right": "En Belgique, « je ne sais pas venir » = je ne peux pas venir.",
+     "why": "<em>Savoir</em> con sentido de <em>pouvoir</em>."
+    },
+    {
+     "wrong": "un essuie = un borrador",
+     "right": "un essuie = une serviette (de bain)",
+     "why": "Aquí <em>essuie</em> es la toalla."
+    },
+    {
+     "wrong": "Il y a eu une drache, c'est à dire du soleil.",
+     "right": "Il y a eu une drache, c'est-à-dire une grosse pluie.",
+     "why": "<em>Drache</em> es lluvia fuerte; <em>c'est-à-dire</em> lleva guiones."
+    }
+   ]
+  },
+  {
+   "id": "g-afrique",
+   "kind": "grammar",
+   "title": "Français d'Afrique francophone",
+   "html": "<p>África es hoy el continente con más hablantes de francés. Cada país crea palabras con gran vitalidad. Son usos habituales, no errores.</p><table><thead><tr><th>Expresión</th><th>Dónde (sobre todo)</th><th>Sentido</th></tr></thead><tbody><tr><td>une essencerie</td><td>Sénégal</td><td>gasolinera</td></tr><tr><td>cadeauter</td><td>varios países</td><td>regalar</td></tr><tr><td>un maquis</td><td>Côte d'Ivoire</td><td>restaurante popular</td></tr><tr><td>s'enjailler</td><td>Côte d'Ivoire</td><td>divertirse</td></tr><tr><td>Bonne arrivée !</td><td>Burkina Faso, Bénin, Côte d'Ivoire</td><td>¡bienvenido!</td></tr><tr><td>Ça va aller.</td><td>varios países</td><td>todo saldrá bien, ánimo</td></tr><tr><td>présentement</td><td>Afrique (et Québec)</td><td>ahora mismo</td></tr><tr><td>un pagne</td><td>Afrique de l'Ouest</td><td>tela que se ata</td></tr></tbody></table><p>Los sufijos productivos son frecuentes: <em>essence → essencerie</em>, <em>cadeau → cadeauter</em>.</p>",
+   "watch": [
+    {
+     "wrong": "S'enjailler est une faute à corriger.",
+     "right": "S'enjailler est un mot d'argot ivoirien devenu courant.",
+     "why": "Las variedades no son errores: son usos propios."
+    },
+    {
+     "wrong": "Je lui ai cadeauté à un livre.",
+     "right": "Je lui ai cadeauté un livre.",
+     "why": "<em>Cadeauter</em> funciona como <em>offrir</em>: quelque chose à quelqu'un."
+    },
+    {
+     "wrong": "Ça va aller = ça va partir",
+     "right": "Ça va aller = tout ira bien",
+     "why": "No es un calco de <em>ir</em>: es una fórmula de consuelo."
+    }
+   ]
+  },
+  {
+   "id": "v-quebec",
+   "kind": "vocab",
+   "title": "Del Québec",
+   "words": [
+    {
+     "id": "w-depanneur",
+     "en": "le dépanneur",
+     "es": "la tienda de la esquina",
+     "example": "Je passe au dépanneur acheter du lait."
+    },
+    {
+     "id": "w-magasiner",
+     "en": "magasiner",
+     "es": "ir de compras",
+     "example": "On va magasiner samedi."
+    },
+    {
+     "id": "w-char",
+     "en": "le char",
+     "es": "el coche (fam.)",
+     "example": "Il a un vieux char rouge."
+    },
+    {
+     "id": "w-blonde",
+     "en": "la blonde",
+     "es": "la novia",
+     "example": "Il est parti avec sa blonde."
+    },
+    {
+     "id": "w-chum",
+     "en": "le chum",
+     "es": "el novio, el amigo",
+     "example": "Mon chum cuisine très bien."
+    },
+    {
+     "id": "w-courriel",
+     "en": "le courriel",
+     "es": "el correo electrónico",
+     "example": "Envoie-moi un courriel."
+    },
+    {
+     "id": "w-clavarder",
+     "en": "clavarder",
+     "es": "chatear",
+     "example": "Ils ont clavardé toute la soirée."
+    },
+    {
+     "id": "w-frette",
+     "en": "frette",
+     "es": "helado (fam.)",
+     "example": "Il fait frette ce matin."
+    },
+    {
+     "id": "w-tuque",
+     "en": "la tuque",
+     "es": "el gorro de lana",
+     "example": "Mets ta tuque !"
+    },
+    {
+     "id": "w-bleuet",
+     "en": "le bleuet",
+     "es": "el arándano",
+     "example": "Une tarte aux bleuets."
+    },
+    {
+     "id": "w-jaser",
+     "en": "jaser",
+     "es": "platicar",
+     "example": "On a jasé une heure."
+    },
+    {
+     "id": "w-souper",
+     "en": "le souper",
+     "es": "la cena",
+     "example": "Le souper est prêt."
+    }
+   ]
+  },
+  {
+   "id": "v-francophonie",
+   "kind": "vocab",
+   "title": "Europa y África",
+   "words": [
+    {
+     "id": "w-septante",
+     "en": "septante",
+     "es": "setenta",
+     "example": "Il a septante ans."
+    },
+    {
+     "id": "w-nonante",
+     "en": "nonante",
+     "es": "noventa",
+     "example": "Nonante euros, s'il vous plaît."
+    },
+    {
+     "id": "w-drache",
+     "en": "la drache",
+     "es": "el aguacero",
+     "example": "Quelle drache !"
+    },
+    {
+     "id": "w-essuie",
+     "en": "l'essuie (m.)",
+     "es": "la toalla",
+     "example": "Prends un essuie propre."
+    },
+    {
+     "id": "w-kot",
+     "en": "le kot",
+     "es": "el cuarto de estudiante",
+     "example": "Elle loue un kot à Louvain."
+    },
+    {
+     "id": "w-tantot",
+     "en": "à tantôt",
+     "es": "hasta luego",
+     "example": "Allez, à tantôt !"
+    },
+    {
+     "id": "w-cornet",
+     "en": "le cornet",
+     "es": "la bolsa de plástico",
+     "example": "Vous voulez un cornet ?"
+    },
+    {
+     "id": "w-encoubler",
+     "en": "s'encoubler",
+     "es": "tropezar",
+     "example": "Je me suis encoublé dans le tapis."
+    },
+    {
+     "id": "w-essencerie",
+     "en": "l'essencerie (f.)",
+     "es": "la gasolinera",
+     "example": "L'essencerie est au bout de la rue."
+    },
+    {
+     "id": "w-maquis",
+     "en": "le maquis",
+     "es": "el restaurante popular",
+     "example": "On mange au maquis ce soir."
+    },
+    {
+     "id": "w-enjailler",
+     "en": "s'enjailler",
+     "es": "divertirse",
+     "example": "Ils s'enjaillent jusqu'à l'aube."
+    },
+    {
+     "id": "w-pagne",
+     "en": "le pagne",
+     "es": "el paño, tela atada",
+     "example": "Elle porte un pagne coloré."
+    },
+    {
+     "id": "w-cadeauter",
+     "en": "cadeauter",
+     "es": "regalar",
+     "example": "Mon oncle m'a cadeauté un vélo."
+    }
+   ]
+  },
+  {
+   "id": "e-variantes",
+   "kind": "expressions",
+   "title": "Expresiones para hablar de variedades",
+   "words": [
+    {
+     "id": "w-chez-nous",
+     "en": "Chez nous, on dit…",
+     "es": "En mi tierra decimos…",
+     "example": "Chez nous, on dit « septante »."
+    },
+    {
+     "id": "w-comment-dit",
+     "en": "Comment dit-on… chez vous ?",
+     "es": "¿Cómo se dice … allá?",
+     "example": "Comment dit-on « serviette » chez vous ?"
+    },
+    {
+     "id": "w-veut-dire",
+     "en": "Ça veut dire quoi, au juste ?",
+     "es": "¿Qué significa exactamente?",
+     "example": "« Pantoute », ça veut dire quoi, au juste ?"
+    },
+    {
+     "id": "w-sentend",
+     "en": "ça s'entend surtout",
+     "es": "se oye sobre todo",
+     "example": "Ça s'entend surtout à l'oral."
+    },
+    {
+     "id": "w-registre",
+     "en": "dans le langage familier",
+     "es": "en lenguaje familiar",
+     "example": "Dans le langage familier, on dit « char »."
+    },
+    {
+     "id": "w-repandu",
+     "en": "un usage très répandu",
+     "es": "un uso muy extendido",
+     "example": "C'est un usage très répandu à Abidjan."
+    },
+    {
+     "id": "w-tenir",
+     "en": "tenir à (une façon de parler)",
+     "es": "tener apego a",
+     "example": "Les Québécois tiennent à leur langue."
+    },
+    {
+     "id": "w-pas-faute",
+     "en": "Ce n'est pas une faute.",
+     "es": "No es un error.",
+     "example": "Ce n'est pas une faute, c'est une variante."
+    },
+    {
+     "id": "w-de-meme",
+     "en": "de même que",
+     "es": "al igual que",
+     "example": "Le belge, de même que le suisse, dit « nonante »."
+    },
+    {
+     "id": "w-contrairement",
+     "en": "contrairement à",
+     "es": "a diferencia de",
+     "example": "Contrairement à la France, on dit « huitante »."
+    },
+    {
+     "id": "w-faire-comprendre",
+     "en": "se faire comprendre",
+     "es": "hacerse entender",
+     "example": "Il a réussi à se faire comprendre."
+    },
+    {
+     "id": "w-preter",
+     "en": "prêter à confusion",
+     "es": "prestarse a confusión",
+     "example": "Ce mot prête à confusion."
+    }
+   ]
+  },
+  {
+   "id": "s-accents",
+   "kind": "strategy",
+   "title": "Reconocer acentos",
+   "html": "<p>Entender los acentos es cuestión de saber qué esperar.</p><table><thead><tr><th>Rasgo</th><th>Variedad</th><th>Ejemplo</th></tr></thead><tbody><tr><td>t y d suenan [ts] y [dz] ante i, u</td><td>Québec</td><td>tu dis [tsy dzi]</td></tr><tr><td>vocales largas diptongadas</td><td>Québec</td><td>fête [faɪt]</td></tr><tr><td>distinción brun / brin conservada</td><td>Belgique, Suisse, Québec</td><td>un / in</td></tr><tr><td>vocales largas finales</td><td>Belgique, Suisse</td><td>amie [a.miː]</td></tr><tr><td>r vibrante o apical</td><td>varias regiones de África</td><td>bonjour</td></tr><tr><td>ritmo más silábico</td><td>Afrique de l'Ouest</td><td>sílabas de igual peso</td></tr></tbody></table><p>No imites por burla: aprende a reconocer y conserva tu pronunciación estándar.</p>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Los números",
+   "instructions": "Escribe el número en letras.",
+   "topic": "g-nombres",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Belgique : 70 = ___",
+     "answers": [
+      "septante"
+     ],
+     "explain": "Septante."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Belgique : 90 = ___",
+     "answers": [
+      "nonante"
+     ],
+     "explain": "Nonante."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Canton de Vaud : 80 = ___",
+     "answers": [
+      "huitante"
+     ],
+     "explain": "Huitante."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "France : 70 = ___",
+     "answers": [
+      "soixante-dix"
+     ],
+     "explain": "Sesenta más diez."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Suisse : 72 = ___",
+     "answers": [
+      "septante-deux"
+     ],
+     "explain": "Septante + deux."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "France : 91 = ___",
+     "answers": [
+      "quatre-vingt-onze"
+     ],
+     "explain": "Sin s antes de otro número."
+    },
+    {
+     "id": "A7",
+     "type": "choice",
+     "prompt": "Laquelle est correcte ?",
+     "options": [
+      "septante et un",
+      "septante-un",
+      "septante et une ans"
+     ],
+     "answer": 0,
+     "explain": "Con 1 se usa et."
+    },
+    {
+     "id": "A8",
+     "type": "fix",
+     "prompt": "Ma grand-mère a quatre-vingts-cinq ans.",
+     "answers": [
+      "Ma grand-mère a quatre-vingt-cinq ans."
+     ],
+     "explain": "Se quita la s ante otro número."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Québec",
+   "instructions": "Elige o completa.",
+   "topic": "g-quebec",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "Au Québec, « dîner » désigne le repas…",
+     "options": [
+      "de midi",
+      "du soir",
+      "du matin"
+     ],
+     "answer": 0,
+     "explain": "El dîner es al mediodía."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "« Ma blonde » signifie :",
+     "options": [
+      "ma petite amie",
+      "ma voisine aux cheveux clairs",
+      "ma bière"
+     ],
+     "answer": 0,
+     "explain": "Novia."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Québec : « faire les magasins » = « ___ ».",
+     "answers": [
+      "magasiner"
+     ],
+     "explain": "Magasiner."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Québec : « merci » — « ___ ! » (de rien)",
+     "answers": [
+      "Bienvenue"
+     ],
+     "explain": "Bienvenue como respuesta."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "« Il fait frette » =",
+     "options": [
+      "il fait très froid",
+      "il fait chaud",
+      "il pleut"
+     ],
+     "answer": 0,
+     "explain": "Frío tremendo."
+    },
+    {
+     "id": "B6",
+     "type": "gap",
+     "prompt": "Québec : « Tu viens-___? » (partícula interrogativa)",
+     "answers": [
+      "tu"
+     ],
+     "explain": "Partícula -tu."
+    },
+    {
+     "id": "B7",
+     "type": "gap",
+     "prompt": "Québec : une voiture, familièrement, c'est un ___.",
+     "answers": [
+      "char"
+     ],
+     "explain": "Un char."
+    },
+    {
+     "id": "B8",
+     "type": "choice",
+     "prompt": "« Je n'aime pas ça pantoute » =",
+     "options": [
+      "pas du tout",
+      "un peu",
+      "beaucoup"
+     ],
+     "answer": 0,
+     "explain": "Pantoute = pas du tout."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Belgique et Suisse",
+   "instructions": "Elige o completa.",
+   "topic": "g-belsui",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "« Une drache » est…",
+     "options": [
+      "une forte pluie",
+      "un gâteau",
+      "un vélo"
+     ],
+     "answer": 0,
+     "explain": "Aguacero."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Belgique : « je ne ___ pas venir ce soir » (= je ne peux pas)",
+     "answers": [
+      "sais"
+     ],
+     "explain": "Savoir por pouvoir."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Belgique : une serviette de bain, c'est un ___.",
+     "answers": [
+      "essuie"
+     ],
+     "explain": "Un essuie."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "Au supermarché en Suisse, on vous propose « un cornet » :",
+     "options": [
+      "un sac en plastique",
+      "une glace",
+      "un instrument"
+     ],
+     "answer": 0,
+     "explain": "Bolsa."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Suisse : « trébucher » peut se dire « s'___ ».",
+     "answers": [
+      "encoubler"
+     ],
+     "explain": "S'encoubler."
+    },
+    {
+     "id": "C6",
+     "type": "choice",
+     "prompt": "« Un kot » est…",
+     "options": [
+      "une chambre d'étudiant",
+      "un manteau",
+      "un plat"
+     ],
+     "answer": 0,
+     "explain": "Cuarto de estudiante."
+    },
+    {
+     "id": "C7",
+     "type": "gap",
+     "prompt": "Belgique : « au revoir, à ___ ! » (à plus tard)",
+     "answers": [
+      "tantôt"
+     ],
+     "explain": "À tantôt."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Afrique francophone",
+   "instructions": "Elige o completa.",
+   "topic": "g-afrique",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Au Sénégal, « une essencerie » est…",
+     "options": [
+      "une station-service",
+      "une parfumerie",
+      "une usine"
+     ],
+     "answer": 0,
+     "explain": "Gasolinera."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "« Elle m'a ___ un beau tissu » (= offert). (cadeauter, participe passé)",
+     "answers": [
+      "cadeauté"
+     ],
+     "explain": "Cadeauter."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "« Un maquis », à Abidjan, c'est souvent…",
+     "options": [
+      "un restaurant populaire",
+      "une forêt dense",
+      "un marché"
+     ],
+     "answer": 0,
+     "explain": "Restaurante popular."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Côte d'Ivoire : « on va s'___ ce soir » (= s'amuser)",
+     "answers": [
+      "enjailler"
+     ],
+     "explain": "S'enjailler."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "À l'arrivée d'un visiteur : « Bonne ___ ! »",
+     "answers": [
+      "arrivée"
+     ],
+     "explain": "Bonne arrivée."
+    },
+    {
+     "id": "D6",
+     "type": "choice",
+     "prompt": "« Ça va aller » sert souvent à…",
+     "options": [
+      "réconforter",
+      "refuser",
+      "dire au revoir"
+     ],
+     "answer": 0,
+     "explain": "Ánimo, todo saldrá bien."
+    },
+    {
+     "id": "D7",
+     "type": "fix",
+     "prompt": "Il m'a cadeauté à un sac.",
+     "answers": [
+      "Il m'a cadeauté un sac."
+     ],
+     "explain": "Cadeauter + objeto directo."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Vocabulario del Québec",
+   "instructions": "Escribe la palabra.",
+   "topic": "v-quebec",
+   "items": [
+    {
+     "id": "E1",
+     "type": "gap",
+     "prompt": "Envoie-moi un ___ (= e-mail, mot québécois).",
+     "answers": [
+      "courriel"
+     ],
+     "explain": "Courriel."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Il fait froid : mets ta ___. (gorro de lana)",
+     "answers": [
+      "tuque"
+     ],
+     "explain": "La tuque."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "Une tarte aux ___ du lac Saint-Jean. (arándanos)",
+     "answers": [
+      "bleuets"
+     ],
+     "explain": "Les bleuets."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Ils ont ___ toute la soirée sur Internet. (clavarder, participe passé)",
+     "answers": [
+      "clavardé"
+     ],
+     "explain": "Clavarder = chatear."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "On a ___ de tout et de rien. (jaser, participe passé)",
+     "answers": [
+      "jasé"
+     ],
+     "explain": "Jaser = platicar."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "Un « dépanneur » québécois est surtout…",
+     "options": [
+      "une petite épicerie",
+      "un mécanicien",
+      "un pompier"
+     ],
+     "answer": 0,
+     "explain": "Tienda de la esquina."
+    },
+    {
+     "id": "E7",
+     "type": "gap",
+     "prompt": "Le repas du soir au Québec : le ___.",
+     "answers": [
+      "souper"
+     ],
+     "explain": "Le souper."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Hablar de variedades",
+   "instructions": "Completa las expresiones.",
+   "topic": "e-variantes",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "___ nous, on dit « septante ».",
+     "answers": [
+      "Chez"
+     ],
+     "explain": "Chez nous."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Ce mot prête à ___.",
+     "answers": [
+      "confusion"
+     ],
+     "explain": "Prêter à confusion."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "___ à la France, on dit « huitante » à Lausanne.",
+     "answers": [
+      "Contrairement"
+     ],
+     "explain": "Contrairement à."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Il a réussi à se faire ___.",
+     "answers": [
+      "comprendre"
+     ],
+     "explain": "Se faire + infinitivo."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Les Québécois tiennent ___ leur langue.",
+     "answers": [
+      "à"
+     ],
+     "explain": "Tenir à."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "Ce n'est pas une ___, c'est une variante. (error)",
+     "answers": [
+      "faute"
+     ],
+     "explain": "La faute."
+    },
+    {
+     "id": "F7",
+     "type": "choice",
+     "prompt": "« Un usage très répandu » est un usage…",
+     "options": [
+      "fréquent",
+      "interdit",
+      "disparu"
+     ],
+     "answer": 0,
+     "explain": "Répandu = extendido."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "vous",
+      "comment",
+      "dit-on",
+      "serviette",
+      "une",
+      "chez"
+     ],
+     "answers": [
+      "Comment dit-on une serviette chez vous ?",
+      "Chez vous comment dit-on une serviette ?"
+     ],
+     "explain": "Comment dit-on… chez vous."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "fait",
+      "à",
+      "en",
+      "Montréal",
+      "il",
+      "frette",
+      "janvier"
+     ],
+     "answers": [
+      "Il fait frette à Montréal en janvier.",
+      "En janvier il fait frette à Montréal."
+     ],
+     "explain": "Il fait + adjetivo."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "huit",
+      "ne",
+      "heures",
+      "pas",
+      "avant",
+      "je",
+      "venir",
+      "sais"
+     ],
+     "answers": [
+      "Je ne sais pas venir avant huit heures."
+     ],
+     "explain": "Savoir = pouvoir (Belgique)."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "n'est",
+      "faute",
+      "variante",
+      "une",
+      "pas",
+      "une",
+      "mais",
+      "ce"
+     ],
+     "answers": [
+      "Ce n'est pas une faute mais une variante."
+     ],
+     "explain": "Pas… mais."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "oncle",
+      "beau",
+      "m'a",
+      "vélo",
+      "cadeauté",
+      "un",
+      "mon"
+     ],
+     "answers": [
+      "Mon oncle m'a cadeauté un beau vélo."
+     ],
+     "explain": "Cadeauter."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "répandu",
+      "usage",
+      "Dakar",
+      "très",
+      "est",
+      "à",
+      "cet"
+     ],
+     "answers": [
+      "Cet usage est très répandu à Dakar.",
+      "À Dakar cet usage est très répandu."
+     ],
+     "explain": "Répandu à + ciudad."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Traduce al francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "¿Qué significa exactamente «pantoute»?",
+     "answers": [
+      "« Pantoute », ça veut dire quoi, au juste ?",
+      "Que veut dire « pantoute » au juste ?",
+      "Que signifie exactement « pantoute » ?",
+      "Ça veut dire quoi, au juste, « pantoute » ?"
+     ],
+     "explain": "Au juste = exactamente."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Tiene noventa y un años (él, en Bélgica).",
+     "answers": [
+      "Il a nonante et un ans."
+     ],
+     "explain": "Nonante et un."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "En mi tierra decimos «septante».",
+     "answers": [
+      "Chez nous, on dit « septante ».",
+      "Chez moi, on dit « septante ».",
+      "Chez nous, nous disons « septante »."
+     ],
+     "explain": "Chez nous."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "No puedo venir esta noche. (francés estándar)",
+     "answers": [
+      "Je ne peux pas venir ce soir.",
+      "Je ne pourrai pas venir ce soir."
+     ],
+     "explain": "En estándar, pouvoir."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Vamos de compras el sábado. (Québec, con on)",
+     "answers": [
+      "On va magasiner samedi.",
+      "On magasine samedi."
+     ],
+     "explain": "Magasiner."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Se hace entender muy bien (ella).",
+     "answers": [
+      "Elle se fait très bien comprendre.",
+      "Elle se fait comprendre très bien."
+     ],
+     "explain": "Se faire comprendre."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Mezcla",
+   "instructions": "Repasa esta unidad y las anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "Il neige à gros flocons à Québec : « Quelle belle journée de plage ! » C'est…",
+     "options": [
+      "de l'ironie",
+      "un québécisme",
+      "un euphémisme"
+     ],
+     "answer": 0,
+     "explain": "Repaso: antífrasis."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Peut-être ___-t-elle « septante ». (dire, futur)",
+     "answers": [
+      "dira"
+     ],
+     "explain": "Inversión: dira-t-elle."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Le ministre ___ visité Dakar, selon la radio. (avoir, conditionnel, 3.ª persona)",
+     "answers": [
+      "aurait"
+     ],
+     "explain": "Condicional de rumor."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "« Il a arrêté de dire nonante » présuppose qu'il…",
+     "options": [
+      "le disait auparavant",
+      "ne l'a jamais dit",
+      "le dira"
+     ],
+     "answer": 0,
+     "explain": "Arrêter de presupone."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Force est de constater ___ le français varie.",
+     "answers": [
+      "que"
+     ],
+     "explain": "Force est de constater que."
+    },
+    {
+     "id": "M6",
+     "type": "gap",
+     "prompt": "Il fallait qu'il ___ (être, imparfait du subjonctif) compris.",
+     "answers": [
+      "fût"
+     ],
+     "explain": "Qu'il fût compris (pasiva)."
+    },
+    {
+     "id": "M7",
+     "type": "choice",
+     "prompt": "Lequel est propre à la Belgique et à la Suisse ?",
+     "options": [
+      "nonante",
+      "magasiner",
+      "s'enjailler"
+     ],
+     "answer": 0,
+     "explain": "Nonante."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "No está nada mal, tu acento. (litote)",
+     "answers": [
+      "Il n'est pas mauvais, ton accent.",
+      "Ton accent n'est pas mauvais.",
+      "Il n'est pas mal, ton accent.",
+      "Ton accent n'est pas mal."
+     ],
+     "explain": "Litote."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Relata la primera semana de un estudiante en Montreal, Bruselas o Abidjan y los malentendidos por el vocabulario. 300–400 palabras.",
+   "targets": [
+    "variedades",
+    "comidas",
+    "registro"
+   ],
+   "checklist": [
+    "Al menos cinco palabras de la variedad elegida",
+    "Explicas un malentendido",
+    "Usas 'Chez nous, on dit' o 'contrairement à'",
+    "Muestras respeto por las variantes",
+    "300–400 palabras"
+   ],
+   "model": "Lorsque j'ai débarqué à Montréal, au début de janvier, je croyais parler français. Il m'a suffi d'une semaine pour comprendre que je n'en parlais qu'une version parmi d'autres.\n\nLe premier matin, ma propriétaire m'a conseillé de mettre ma tuque parce qu'il faisait frette. J'ai souri poliment et je suis sorti tête nue. Au bout de trois minutes, mes oreilles m'avaient appris les deux mots mieux que n'importe quel dictionnaire. Je me suis réfugié dans un dépanneur, que j'avais d'abord pris pour un garage, et j'y ai acheté un bonnet à un prix fort raisonnable.\n\nLe mardi, une camarade m'a proposé de dîner avec elle. Ravi, je me suis préparé toute la journée et j'ai même repassé une chemise. À sept heures du soir, j'ai sonné à sa porte. Elle avait déjà soupé, naturellement, et m'attendait depuis midi. Chez moi, comme en France, on dîne le soir ; ici, c'est le repas du milieu du jour. Elle a beaucoup ri, moi un peu moins, puis elle m'a servi ce qui restait de la tarte aux bleuets.\n\nLe vendredi, un étudiant m'a parlé de sa blonde pendant une demi-heure. Quand elle est arrivée, brune comme une châtaigne, j'ai failli demander où était l'autre. Heureusement, je commençais à me méfier de mes certitudes et je me suis tu.\n\nCe qui m'a frappé, c'est la patience des gens. Personne ne m'a traité d'ignorant. On m'expliquait, on répétait, on me demandait comment nous disions les mêmes choses. Contrairement à ce que j'avais imaginé, mon accent les intriguait autant que le leur me déroutait. Aujourd'hui, je magasine, je clavarde et je réponds « bienvenue » quand on me remercie. Je ne cherche pas à imiter tout le monde, ce qui serait ridicule. J'ai simplement admis qu'une langue parlée sur plusieurs continents ne saurait avoir une seule manière d'être juste, et cette découverte, à elle seule, valait bien deux oreilles gelées."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un artículo de opinión: ¿existe un «buen francés»? 300–400 palabras.",
+   "targets": [
+    "argumentación",
+    "concesión",
+    "variedades"
+   ],
+   "checklist": [
+    "Planteas una tesis",
+    "Concedes una objeción",
+    "Das ejemplos de al menos dos regiones",
+    "Usas una construcción culta (encore faut-il, force est de)",
+    "300–400 palabras"
+   ],
+   "model": "Existe-t-il un bon français ? La question revient avec la régularité des saisons, et ceux qui la posent ont généralement la réponse dans leur poche : le bon français serait celui qu'ils parlent. Cette conviction, pour répandue qu'elle soit, résiste mal à l'examen.\n\nConsidérons les nombres. Un Parisien dit « quatre-vingt-dix », un Bruxellois « nonante ». Le second mot est ancien, clair et parfaitement régulier. Au nom de quoi le tiendrait-on pour une curiosité, tandis que le calcul mental exigé par le premier passerait pour la norme ? La réponse tient moins à la logique qu'à l'histoire : un certain usage, celui d'une capitale, a occupé les écoles, les journaux et les ondes.\n\nOn objectera, non sans raison, qu'une norme commune est indispensable. Un contrat, un article scientifique ou un mode d'emploi doivent être compris à Genève comme à Kinshasa. J'en conviens volontiers. Encore faut-il distinguer cette langue écrite partagée des parlers quotidiens, qui remplissent une autre fonction : dire l'appartenance, plaisanter, consoler. Lorsqu'un Ivoirien promet à ses amis qu'ils vont s'enjailler, il ne trahit aucune grammaire ; il enrichit le lexique d'un mot que le verbe « s'amuser » ne remplacerait pas tout à fait.\n\nLe véritable savoir-faire consiste à passer d'un registre à l'autre. L'étudiante de Montréal qui écrit un courriel impeccable à son professeur et demande à sa sœur « Tu viens-tu ? » ne se contredit nullement. Elle maîtrise deux instruments au lieu d'un.\n\nForce est de constater, enfin, que l'avenir du français se joue en grande partie en Afrique, où naissent chaque jour des locuteurs et des tournures. Vouloir figer la langue sur un modèle unique reviendrait à la priver de ceux qui la feront vivre demain. Mieux vaut donc enseigner une norme avec rigueur et accueillir les variantes avec curiosité : on peut fort bien tenir à l'orthographe sans mépriser l'accent de son voisin."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Trois mots pour un même repas",
+   "intro": "Lee sobre las variedades del francés y lo que revelan.",
+   "paragraphs": [
+    "Un soir, à la sortie d'un colloque, quatre participants conviennent de partager un repas. La Parisienne propose de « dîner » vers vingt heures. Le Québécois, poli mais perplexe, fait remarquer qu'il a dîné à midi et qu'il préférerait souper. La Genevoise, qui soupe également, demande si dix-neuf heures conviendrait. Le quatrième, venu de Dakar, sourit et déclare que l'essentiel est qu'il y ait du riz. Personne ne s'est trompé. Chacun a simplement apporté à table la langue de chez lui.",
+    "On imagine volontiers le français comme une maison dont la porte d'entrée serait à Paris et dont les autres pièces ne seraient que des annexes. L'image est commode, mais fausse. Certaines formes que l'on juge exotiques sont tout bonnement anciennes. « Septante » et « nonante » se rencontraient autrefois bien au-delà de la Belgique et de la Suisse ; le « déjeuner » du matin, qui rompt le jeûne de la nuit, est resté fidèle à son étymologie plus longtemps à Liège ou à Trois-Rivières qu'à Paris, où les horaires ont glissé vers le soir.",
+    "D'autres formes sont au contraire des inventions, et des plus vivantes. Faute d'un mot satisfaisant pour le courrier électronique, les Québécois ont fabriqué « courriel », que bien des administrations francophones ont adopté. À Abidjan, à Dakar, à Kinshasa, la jeunesse croise le français avec les langues du quotidien et produit des verbes, des images, des tournures qui voyagent par les chansons avant d'entrer, parfois, dans les dictionnaires. La langue ne s'y contente pas de survivre : elle s'y amuse.",
+    "Faut-il s'inquiéter de cette diversité ? Certains redoutent que les francophones finissent par ne plus se comprendre. La crainte paraît exagérée. Entre nos quatre convives, la conversation n'a connu que de brefs accrocs, vite réparés par la question la plus utile qui soit : « Qu'est-ce que ça veut dire, chez vous ? » La grammaire reste largement commune, l'écrit plus encore, et chacun dispose, à côté de ses mots familiers, d'un registre partagé qu'il mobilise dès que la situation l'exige. Le Québécois qui parle de son « char » à ses amis écrira « véhicule » à son assureur.",
+    "La véritable difficulté est ailleurs : dans le jugement porté sur les accents. Il arrive encore qu'un candidat soit écouté avec condescendance parce que ses voyelles trahissent une origine, ou qu'un comédien doive gommer la sienne pour obtenir un rôle. On admire la diversité des paysages et l'on se moque de celle des bouches. Cette contradiction n'a rien d'une fatalité. Elle recule à mesure que la radio, les séries et les voyages habituent les oreilles à d'autres musiques.",
+    "Au dessert, la Genevoise a proposé de se revoir « d'ici septante jours ». La Parisienne a commencé à compter sur ses doigts, s'est arrêtée et a ri. Elle a noté la date en ajoutant que, tout compte fait, le mot lui plaisait.",
+    "On peut tirer de cette soirée une règle de conduite assez simple. Devant un mot inconnu, mieux vaut la curiosité que le sourire en coin. Celui qui demande ce que signifie « s'encoubler » apprend un verbe ; celui qui s'en moque n'apprend rien et blesse son voisin. Il en va de même pour l'étranger qui étudie la langue. Nul n'exige qu'il maîtrise tous les usages de la planète, ni qu'il les imite, ce qui tournerait vite à la caricature. Qu'il parle avec soin la variété qu'il a apprise, et qu'il garde l'oreille ouverte aux autres : on ne lui en demandera pas davantage. La maison, finalement, compte beaucoup de portes, et aucune n'est réservée au service. Encore faut-il accepter d'en franchir le seuil."
+   ],
+   "glossary": [
+    {
+     "en": "le colloque",
+     "es": "el coloquio, congreso"
+    },
+    {
+     "en": "tout bonnement",
+     "es": "sencillamente"
+    },
+    {
+     "en": "le jeûne",
+     "es": "el ayuno"
+    },
+    {
+     "en": "faute de",
+     "es": "a falta de"
+    },
+    {
+     "en": "redouter",
+     "es": "temer"
+    },
+    {
+     "en": "un accroc",
+     "es": "un tropiezo"
+    },
+    {
+     "en": "la condescendance",
+     "es": "la condescendencia"
+    },
+    {
+     "en": "gommer",
+     "es": "borrar"
+    },
+    {
+     "en": "tout compte fait",
+     "es": "a fin de cuentas"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Pourquoi le Québécois est-il perplexe ?",
+     "options": [
+      "Pour lui, « dîner » désigne le repas de midi.",
+      "Il n'a pas faim.",
+      "Il ne comprend pas l'heure."
+     ],
+     "answer": 0,
+     "explain": "Ya había « dîné »."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Selon le texte, « septante » est une invention récente.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Es una forma antigua."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "« Courriel » a été adopté par de nombreuses administrations francophones.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Tercer párrafo."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "La crainte que les francophones ne se comprennent plus est, pour l'auteur,…",
+     "options": [
+      "exagérée",
+      "fondée",
+      "certaine"
+     ],
+     "answer": 0,
+     "explain": "Cuarto párrafo."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "La vraie difficulté, selon l'auteur, concerne…",
+     "options": [
+      "le jugement porté sur les accents",
+      "la grammaire écrite",
+      "l'orthographe"
+     ],
+     "answer": 0,
+     "explain": "Quinto párrafo."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Le Québécois écrira « ___ » à son assureur au lieu de « char ».",
+     "answers": [
+      "véhicule"
+     ],
+     "explain": "Cambio de registro."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "À la fin, la Parisienne…",
+     "options": [
+      "trouve finalement le mot agréable",
+      "refuse de revoir les autres",
+      "corrige la Genevoise"
+     ],
+     "answer": 0,
+     "explain": "Le plaisait."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "Traduce: Nadie se equivocó.",
+     "answers": [
+      "Personne ne s'est trompé."
+     ],
+     "explain": "Personne ne + verbo."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Appel vidéo entre cousins",
+   "intro": "Léa (Francia) habla con su primo Karim, que vive en Bruselas.",
+   "lines": [
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Alors, cette première semaine à Bruxelles ? Tu t'en sors ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Très bien, sauf qu'hier j'ai essuyé une drache et que je n'avais pas d'essuie au bureau."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Une quoi ? Un essuie quoi ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Une grosse pluie, et une serviette. Tu vois, je m'intègre."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Et ton logement, tu as trouvé ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Un kot, avec deux étudiants. Le loyer est de nonante euros par semaine."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Nonante ! Ça fait combien, ça, déjà ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Quatre-vingt-dix. Avoue que c'est plus simple comme ça."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Et tu viens toujours pour mon anniversaire, samedi ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Je ne sais pas venir samedi, je travaille."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Comment ça, tu ne sais pas ? Tu connais le chemin !"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Je veux dire que je ne peux pas. Mais je passe dimanche, promis."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "D'accord. À dimanche, alors."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "À tantôt, comme on dit ici."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Que s'est-il passé hier ?",
+     "options": [
+      "Karim a reçu une forte pluie.",
+      "Karim a perdu son logement.",
+      "Karim a raté son train."
+     ],
+     "answer": 0,
+     "explain": "Une drache."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "« Un essuie » désigne ici…",
+     "options": [
+      "une serviette",
+      "un parapluie",
+      "un chiffon pour lunettes"
+     ],
+     "answer": 0,
+     "explain": "Toalla."
+    },
+    {
+     "id": "L3",
+     "type": "gap",
+     "prompt": "Le loyer du kot est de ___ euros par semaine (chiffre en France).",
+     "answers": [
+      "quatre-vingt-dix",
+      "90"
+     ],
+     "explain": "Nonante = 90."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "« Je ne sais pas venir samedi » signifie que Karim…",
+     "options": [
+      "ne peut pas venir",
+      "ignore la route",
+      "n'a pas envie d'y penser"
+     ],
+     "answer": 0,
+     "explain": "Belgicismo."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Karim passera dimanche.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Lo promete."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Léa connaissait déjà tous les mots belges de Karim.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Pregunta por varios."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Hier, j'ai essuyé une drache.",
+     "answers": [
+      "Hier, j'ai essuyé une drache."
+     ],
+     "explain": "Essuyer: aguantar la lluvia."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Le loyer est de nonante euros.",
+     "answers": [
+      "Le loyer est de nonante euros."
+     ],
+     "explain": "Nonante."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Je ne sais pas venir samedi.",
+     "answers": [
+      "Je ne sais pas venir samedi."
+     ],
+     "explain": "Savoir por pouvoir."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Je passe dimanche, promis.",
+     "answers": [
+      "Je passe dimanche, promis."
+     ],
+     "explain": "Presente con valor de futuro."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Explica a un extranjero tres diferencias entre variedades del francés.",
+     "questions": [
+      "Comment dit-on 90 en Belgique ?",
+      "Quel repas est le « souper » au Québec ?"
+     ],
+     "model": "En Belgique et en Suisse, on dit nonante pour quatre-vingt-dix. Au Québec, le souper est le repas du soir. Et à Abidjan, on peut aller s'enjailler, c'est-à-dire s'amuser.",
+     "checklist": [
+      "Tres diferencias",
+      "Indicas dónde",
+      "Explicas en francés estándar"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Pregunta a un interlocutor de otra región por el significado de una palabra que no entiendes.",
+     "questions": [
+      "Comment demandez-vous une explication poliment ?",
+      "Que dites-vous pour confirmer ?"
+     ],
+     "model": "Excusez-moi, vous avez parlé d'un cornet. Qu'est-ce que ça veut dire, chez vous, au juste ? Ah, un sac ! Chez nous, un cornet, c'est plutôt une glace. Merci pour l'explication.",
+     "checklist": [
+      "Pregunta cortés",
+      "Comparas con tu uso",
+      "Agradeces"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Argumenta si todos los acentos deberían valer lo mismo en el trabajo.",
+     "questions": [
+      "Les accents influencent-ils le jugement ?",
+      "Que proposez-vous ?"
+     ],
+     "model": "Force est de constater qu'un accent peut encore susciter des préjugés. Pourtant, ce qui compte, c'est de se faire comprendre. Sans doute faudrait-il sensibiliser les recruteurs et faire entendre davantage de voix différentes dans les médias.",
+     "checklist": [
+      "Una opinión",
+      "Una razón",
+      "Una propuesta"
+     ]
+    }
+   ],
+   "repeat": [
+    "Il a nonante et un ans.",
+    "Il fait frette ce matin.",
+    "Je ne sais pas venir ce soir.",
+    "Bonne arrivée chez nous !",
+    "Comment dit-on ça chez vous ?",
+    "Nous allons souper à sept heures."
+   ]
+  }
+ }
+}

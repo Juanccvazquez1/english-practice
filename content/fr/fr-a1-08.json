@@ -1,0 +1,1509 @@
+{
+ "id": "fr-a1-08",
+ "level": "A1",
+ "n": 8,
+ "title": "Les vêtements",
+ "goals": [
+  "Nombrar la ropa y los accesorios.",
+  "Conjugar verbos en -ir como finir y choisir.",
+  "Usar prendre, mettre, vouloir y pouvoir en presente.",
+  "Comparar cosas con plus, moins y aussi… que.",
+  "Pedir tu talla, probarte ropa y preguntar precios."
+ ],
+ "learn": [
+  {
+   "id": "g-ir",
+   "kind": "grammar",
+   "title": "Verbos en -ir como finir y choisir",
+   "html": "<p>Muchos verbos en <em>-ir</em> quitan la <em>-r</em> en singular y añaden <strong>-iss-</strong> en plural.</p><table><thead><tr><th>Sujeto</th><th>finir (terminar)</th><th>choisir (elegir)</th></tr></thead><tbody><tr><td>je</td><td>finis</td><td>choisis</td></tr><tr><td>tu</td><td>finis</td><td>choisis</td></tr><tr><td>il / elle / on</td><td>finit</td><td>choisit</td></tr><tr><td>nous</td><td>finissons</td><td>choisissons</td></tr><tr><td>vous</td><td>finissez</td><td>choisissez</td></tr><tr><td>ils / elles</td><td>finissent</td><td>choisissent</td></tr></tbody></table><p>Igual: <em>réfléchir</em> (pensar), <em>grandir</em> (crecer), <em>rougir</em> (sonrojarse). En <em>finis, finit</em> la consonante final no suena; en <em>finissent</em> sí suena la <em>ss</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Nous choisons une robe.",
+     "right": "Nous choisissons une robe.",
+     "why": "En plural se añade <em>-iss-</em>."
+    },
+    {
+     "wrong": "Il finis à six heures.",
+     "right": "Il finit à six heures.",
+     "why": "Con il / elle la terminación es <em>-t</em>."
+    },
+    {
+     "wrong": "Finis à six heures.",
+     "right": "Je finis à six heures.",
+     "why": "En francés el sujeto es obligatorio."
+    }
+   ]
+  },
+  {
+   "id": "g-prendre",
+   "kind": "grammar",
+   "title": "prendre y mettre",
+   "html": "<p><em>prendre</em> (tomar, llevarse) y <em>mettre</em> (ponerse, poner) son irregulares.</p><table><thead><tr><th>Sujeto</th><th>prendre</th><th>mettre</th></tr></thead><tbody><tr><td>je</td><td>prends</td><td>mets</td></tr><tr><td>tu</td><td>prends</td><td>mets</td></tr><tr><td>il / elle / on</td><td>prend</td><td>met</td></tr><tr><td>nous</td><td>prenons</td><td>mettons</td></tr><tr><td>vous</td><td>prenez</td><td>mettez</td></tr><tr><td>ils / elles</td><td>prennent</td><td>mettent</td></tr></tbody></table><ul><li>En una tienda: <em>Je prends cette chemise.</em> (Me llevo esta camisa.)</li><li>Para la ropa: <em>Je mets un pull.</em> (Me pongo un suéter.)</li></ul>",
+   "watch": [
+    {
+     "wrong": "Ils prendent le pantalon.",
+     "right": "Ils prennent le pantalon.",
+     "why": "Plural con doble <em>n</em> y sin <em>d</em>."
+    },
+    {
+     "wrong": "Je me mets mon manteau.",
+     "right": "Je mets mon manteau.",
+     "why": "Para ponerse ropa no se usa <em>me</em>: se usa el posesivo."
+    },
+    {
+     "wrong": "Nous prendons la veste.",
+     "right": "Nous prenons la veste.",
+     "why": "Con nous la <em>d</em> desaparece."
+    }
+   ]
+  },
+  {
+   "id": "g-vouloir",
+   "kind": "grammar",
+   "title": "vouloir y pouvoir",
+   "html": "<p><em>vouloir</em> (querer) y <em>pouvoir</em> (poder) van seguidos de un sustantivo o un infinitivo.</p><table><thead><tr><th>Sujeto</th><th>vouloir</th><th>pouvoir</th></tr></thead><tbody><tr><td>je</td><td>veux</td><td>peux</td></tr><tr><td>tu</td><td>veux</td><td>peux</td></tr><tr><td>il / elle / on</td><td>veut</td><td>peut</td></tr><tr><td>nous</td><td>voulons</td><td>pouvons</td></tr><tr><td>vous</td><td>voulez</td><td>pouvez</td></tr><tr><td>ils / elles</td><td>veulent</td><td>peuvent</td></tr></tbody></table><ul><li><em>Je voudrais…</em> (quisiera) es la forma amable para pedir.</li><li><em>Est-ce que je peux essayer ?</em> (¿Puedo probármelo?)</li></ul>",
+   "watch": [
+    {
+     "wrong": "Je peux à essayer ?",
+     "right": "Je peux essayer ?",
+     "why": "Después de <em>pouvoir</em> va el infinitivo sin preposición."
+    },
+    {
+     "wrong": "Je veut cette robe.",
+     "right": "Je veux cette robe.",
+     "why": "Con je y tu la terminación es <em>-x</em>."
+    },
+    {
+     "wrong": "Bonjour, je veux un pantalon.",
+     "right": "Bonjour, je voudrais un pantalon.",
+     "why": "En una tienda es más cortés <em>je voudrais</em>."
+    }
+   ]
+  },
+  {
+   "id": "g-comparatif",
+   "kind": "grammar",
+   "title": "Comparar: plus, moins, aussi… que",
+   "html": "<p>Para comparar cualidades se pone la palabra antes del adjetivo y <em>que</em> después.</p><table><thead><tr><th>Idea</th><th>Estructura</th><th>Ejemplo</th></tr></thead><tbody><tr><td>más</td><td>plus + adjetivo + que</td><td>Ce pull est <strong>plus chaud que</strong> ce tee-shirt.</td></tr><tr><td>menos</td><td>moins + adjetivo + que</td><td>La jupe est <strong>moins chère que</strong> la robe.</td></tr><tr><td>igual</td><td>aussi + adjetivo + que</td><td>Ces bottes sont <strong>aussi jolies que</strong> les baskets.</td></tr></tbody></table><p>El adjetivo concuerda con el primer elemento. 'Mejor' (de <em>bon</em>) es <strong>meilleur / meilleure</strong>.</p>",
+   "watch": [
+    {
+     "wrong": "La robe est plus chère de la jupe.",
+     "right": "La robe est plus chère que la jupe.",
+     "why": "La comparación usa <em>que</em>, no <em>de</em>."
+    },
+    {
+     "wrong": "Ce magasin est plus bon.",
+     "right": "Ce magasin est meilleur.",
+     "why": "No se dice <em>plus bon</em>."
+    },
+    {
+     "wrong": "Il est aussi grand comme moi.",
+     "right": "Il est aussi grand que moi.",
+     "why": "<em>aussi… que</em>, nunca <em>comme</em>."
+    }
+   ]
+  },
+  {
+   "id": "v-vetements",
+   "kind": "vocab",
+   "title": "La ropa",
+   "words": [
+    {
+     "id": "w-vetement",
+     "en": "le vêtement",
+     "es": "la prenda de ropa",
+     "example": "Ce vêtement est neuf."
+    },
+    {
+     "id": "w-tshirt",
+     "en": "le tee-shirt",
+     "es": "la playera",
+     "example": "Je mets un tee-shirt blanc."
+    },
+    {
+     "id": "w-chemise",
+     "en": "la chemise",
+     "es": "la camisa",
+     "example": "La chemise est bleue."
+    },
+    {
+     "id": "w-pull",
+     "en": "le pull",
+     "es": "el suéter",
+     "example": "Ce pull est chaud."
+    },
+    {
+     "id": "w-pantalon",
+     "en": "le pantalon",
+     "es": "el pantalón",
+     "example": "Je prends ce pantalon."
+    },
+    {
+     "id": "w-jean",
+     "en": "le jean",
+     "es": "los jeans",
+     "example": "Mon jean est noir."
+    },
+    {
+     "id": "w-short",
+     "en": "le short",
+     "es": "el short",
+     "example": "Il met un short."
+    },
+    {
+     "id": "w-jupe",
+     "en": "la jupe",
+     "es": "la falda",
+     "example": "La jupe est courte."
+    },
+    {
+     "id": "w-robe",
+     "en": "la robe",
+     "es": "el vestido",
+     "example": "Elle choisit une robe rouge."
+    },
+    {
+     "id": "w-veste",
+     "en": "la veste",
+     "es": "el saco, la chamarra ligera",
+     "example": "Ta veste est jolie."
+    },
+    {
+     "id": "w-manteau",
+     "en": "le manteau",
+     "es": "el abrigo",
+     "example": "En hiver, je mets un manteau."
+    },
+    {
+     "id": "w-chaussettes",
+     "en": "les chaussettes (f.)",
+     "es": "los calcetines",
+     "example": "Mes chaussettes sont grises."
+    },
+    {
+     "id": "w-chaussures",
+     "en": "les chaussures (f.)",
+     "es": "los zapatos",
+     "example": "Ces chaussures sont chères."
+    },
+    {
+     "id": "w-baskets",
+     "en": "les baskets (f.)",
+     "es": "los tenis",
+     "example": "Je cours avec mes baskets."
+    },
+    {
+     "id": "w-bottes",
+     "en": "les bottes (f.)",
+     "es": "las botas",
+     "example": "Elle veut des bottes noires."
+    }
+   ]
+  },
+  {
+   "id": "v-accessoires",
+   "kind": "vocab",
+   "title": "Accesorios y características",
+   "words": [
+    {
+     "id": "w-chapeau",
+     "en": "le chapeau",
+     "es": "el sombrero",
+     "example": "Il porte un chapeau."
+    },
+    {
+     "id": "w-casquette",
+     "en": "la casquette",
+     "es": "la gorra",
+     "example": "Ma casquette est verte."
+    },
+    {
+     "id": "w-echarpe",
+     "en": "l'écharpe (f.)",
+     "es": "la bufanda",
+     "example": "Prends ton écharpe !"
+    },
+    {
+     "id": "w-gants",
+     "en": "les gants (m.)",
+     "es": "los guantes",
+     "example": "J'ai des gants noirs."
+    },
+    {
+     "id": "w-ceinture",
+     "en": "la ceinture",
+     "es": "el cinturón",
+     "example": "La ceinture est marron."
+    },
+    {
+     "id": "w-sac",
+     "en": "le sac",
+     "es": "la bolsa, el bolso",
+     "example": "Son sac est petit."
+    },
+    {
+     "id": "w-lunettes",
+     "en": "les lunettes (f.)",
+     "es": "los lentes",
+     "example": "Je cherche mes lunettes."
+    },
+    {
+     "id": "w-cravate",
+     "en": "la cravate",
+     "es": "la corbata",
+     "example": "Il met une cravate."
+    },
+    {
+     "id": "w-court",
+     "en": "court / courte",
+     "es": "corto",
+     "example": "une jupe courte"
+    },
+    {
+     "id": "w-long",
+     "en": "long / longue",
+     "es": "largo",
+     "example": "un manteau long"
+    },
+    {
+     "id": "w-large",
+     "en": "large",
+     "es": "ancho, holgado",
+     "example": "un pantalon large"
+    },
+    {
+     "id": "w-serre",
+     "en": "serré / serrée",
+     "es": "apretado",
+     "example": "un jean serré"
+    },
+    {
+     "id": "w-chaud",
+     "en": "chaud / chaude",
+     "es": "abrigador, caliente",
+     "example": "un pull chaud"
+    }
+   ]
+  },
+  {
+   "id": "v-magasin",
+   "kind": "vocab",
+   "title": "En la tienda",
+   "words": [
+    {
+     "id": "w-magasin",
+     "en": "le magasin",
+     "es": "la tienda",
+     "example": "Ce magasin est grand."
+    },
+    {
+     "id": "w-vendeur",
+     "en": "le vendeur / la vendeuse",
+     "es": "el vendedor / la vendedora",
+     "example": "La vendeuse est aimable."
+    },
+    {
+     "id": "w-client",
+     "en": "le client / la cliente",
+     "es": "el cliente / la clienta",
+     "example": "Le client veut une chemise."
+    },
+    {
+     "id": "w-taille",
+     "en": "la taille",
+     "es": "la talla",
+     "example": "Quelle est votre taille ?"
+    },
+    {
+     "id": "w-pointure",
+     "en": "la pointure",
+     "es": "el número de calzado",
+     "example": "Ma pointure est le 40."
+    },
+    {
+     "id": "w-cabine",
+     "en": "la cabine d'essayage",
+     "es": "el probador",
+     "example": "La cabine est libre."
+    },
+    {
+     "id": "w-caisse",
+     "en": "la caisse",
+     "es": "la caja",
+     "example": "Vous payez à la caisse."
+    },
+    {
+     "id": "w-prix",
+     "en": "le prix",
+     "es": "el precio",
+     "example": "Le prix est bon."
+    },
+    {
+     "id": "w-soldes",
+     "en": "les soldes (m.)",
+     "es": "las rebajas",
+     "example": "Ce sont les soldes !"
+    },
+    {
+     "id": "w-cher",
+     "en": "cher / chère",
+     "es": "caro",
+     "example": "La veste est chère."
+    },
+    {
+     "id": "w-essayer",
+     "en": "essayer",
+     "es": "probarse, intentar",
+     "example": "Je peux essayer ce pull ?"
+    },
+    {
+     "id": "w-acheter",
+     "en": "acheter",
+     "es": "comprar",
+     "example": "Nous achetons des chaussures."
+    },
+    {
+     "id": "w-porter",
+     "en": "porter",
+     "es": "llevar puesto",
+     "example": "Elle porte une robe jaune."
+    },
+    {
+     "id": "w-payer",
+     "en": "payer",
+     "es": "pagar",
+     "example": "Je paie par carte."
+    }
+   ]
+  },
+  {
+   "id": "e-boutique",
+   "kind": "expressions",
+   "title": "Comprar ropa",
+   "html": "<p>Frases útiles para una tienda:</p><table><thead><tr><th>Expresión</th><th>Significado</th></tr></thead><tbody><tr><td>Je peux vous aider ?</td><td>¿Le puedo ayudar?</td></tr><tr><td>Je cherche une veste.</td><td>Busco una chamarra.</td></tr><tr><td>Je regarde, merci.</td><td>Solo estoy viendo, gracias.</td></tr><tr><td>Quelle taille faites-vous ?</td><td>¿Qué talla es usted?</td></tr><tr><td>Je fais du 38.</td><td>Soy talla 38.</td></tr><tr><td>Je peux essayer ?</td><td>¿Me lo puedo probar?</td></tr><tr><td>C'est trop petit / trop grand.</td><td>Me queda muy chico / muy grande.</td></tr><tr><td>Ça coûte combien ?</td><td>¿Cuánto cuesta?</td></tr><tr><td>Ça coûte vingt euros.</td><td>Cuesta veinte euros.</td></tr><tr><td>Je le prends / Je la prends.</td><td>Me lo llevo / Me la llevo.</td></tr></tbody></table>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "finir y choisir",
+   "instructions": "Conjuga el verbo entre paréntesis en presente.",
+   "topic": "g-ir",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Je ___ (choisir) la robe bleue.",
+     "answers": [
+      "choisis"
+     ],
+     "explain": "je + -is."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Tu ___ (finir) à quelle heure ?",
+     "answers": [
+      "finis"
+     ],
+     "explain": "tu + -is."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Elle ___ (choisir) un pull gris.",
+     "answers": [
+      "choisit"
+     ],
+     "explain": "elle + -it."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Nous ___ (finir) nos achats.",
+     "answers": [
+      "finissons"
+     ],
+     "explain": "nous + -issons."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Vous ___ (choisir) la taille 40 ?",
+     "answers": [
+      "choisissez"
+     ],
+     "explain": "vous + -issez."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Les clients ___ (réfléchir) devant les chaussures.",
+     "answers": [
+      "réfléchissent"
+     ],
+     "explain": "ils + -issent."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Ils choisent des bottes.",
+     "answers": [
+      "Ils choisissent des bottes."
+     ],
+     "explain": "Falta <em>-iss-</em>."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "prendre y mettre",
+   "instructions": "Completa con prendre o mettre en presente.",
+   "topic": "g-prendre",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Je ___ (prendre) cette chemise.",
+     "answers": [
+      "prends"
+     ],
+     "explain": "je prends."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Il ___ (mettre) sa cravate.",
+     "answers": [
+      "met"
+     ],
+     "explain": "il met."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Nous ___ (prendre) deux tee-shirts.",
+     "answers": [
+      "prenons"
+     ],
+     "explain": "nous prenons, sin <em>d</em>."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Vous ___ (mettre) un manteau en hiver.",
+     "answers": [
+      "mettez"
+     ],
+     "explain": "vous mettez."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "Elles ___ (prendre) le bus pour aller au magasin.",
+     "answers": [
+      "prennent"
+     ],
+     "explain": "ils / elles prennent."
+    },
+    {
+     "id": "B6",
+     "type": "gap",
+     "prompt": "Tu ___ (mettre) tes baskets ?",
+     "answers": [
+      "mets"
+     ],
+     "explain": "tu mets."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Il prends ses gants.",
+     "answers": [
+      "Il prend ses gants."
+     ],
+     "explain": "il prend, sin <em>s</em>."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "vouloir y pouvoir",
+   "instructions": "Completa o corrige.",
+   "topic": "g-vouloir",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Je ___ (vouloir) une jupe noire.",
+     "answers": [
+      "veux",
+      "voudrais"
+     ],
+     "explain": "je veux."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Est-ce que je ___ (pouvoir) essayer ?",
+     "answers": [
+      "peux"
+     ],
+     "explain": "je peux."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Elle ___ (vouloir) des lunettes.",
+     "answers": [
+      "veut"
+     ],
+     "explain": "elle veut."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Nous ne ___ (pouvoir) pas payer par carte.",
+     "answers": [
+      "pouvons"
+     ],
+     "explain": "nous pouvons."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Qu'est-ce que vous ___ (vouloir) ?",
+     "answers": [
+      "voulez"
+     ],
+     "explain": "vous voulez."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "Ils ___ (pouvoir) entrer dans la cabine.",
+     "answers": [
+      "peuvent"
+     ],
+     "explain": "ils peuvent."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Tu peux de m'aider ?",
+     "answers": [
+      "Tu peux m'aider ?"
+     ],
+     "explain": "<em>pouvoir</em> + infinitivo, sin preposición."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Comparar",
+   "instructions": "Completa o elige la comparación correcta.",
+   "topic": "g-comparatif",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "La robe coûte 50 euros, la jupe 30. La jupe est ___ chère que la robe.",
+     "answers": [
+      "moins"
+     ],
+     "explain": "30 es menos que 50."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Le manteau est ___ (más) chaud que la veste.",
+     "answers": [
+      "plus"
+     ],
+     "explain": "plus… que."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Mon sac est ___ (tan) joli que ton sac.",
+     "answers": [
+      "aussi"
+     ],
+     "explain": "aussi… que."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "Ces bottes sont plus chères ___ les baskets.",
+     "options": [
+      "de",
+      "que",
+      "comme"
+     ],
+     "answer": 1,
+     "explain": "La comparación usa <em>que</em>."
+    },
+    {
+     "id": "D5",
+     "type": "choice",
+     "prompt": "Ce magasin est ___ que l'autre.",
+     "options": [
+      "plus bon",
+      "meilleur",
+      "plus meilleur"
+     ],
+     "answer": 1,
+     "explain": "<em>bon</em> → <em>meilleur</em>."
+    },
+    {
+     "id": "D6",
+     "type": "choice",
+     "prompt": "La jupe est courte, la robe est longue. La robe est…",
+     "options": [
+      "plus longue que la jupe.",
+      "moins longue que la jupe.",
+      "aussi longue que la jupe."
+     ],
+     "answer": 0,
+     "explain": "La robe es larga y la falda corta."
+    },
+    {
+     "id": "D7",
+     "type": "fix",
+     "prompt": "La veste est plus petit que le manteau.",
+     "answers": [
+      "La veste est plus petite que le manteau."
+     ],
+     "explain": "El adjetivo concuerda con <em>la veste</em>."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Ropa y accesorios",
+   "instructions": "Elige o escribe la palabra.",
+   "topic": "v-vetements",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "En hiver, il fait froid : je mets…",
+     "options": [
+      "un short.",
+      "un manteau.",
+      "un tee-shirt."
+     ],
+     "answer": 1,
+     "explain": "El abrigo es para el frío."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Pour courir, je mets mes…",
+     "options": [
+      "bottes",
+      "baskets",
+      "cravates"
+     ],
+     "answer": 1,
+     "explain": "Para correr, tenis."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Sur la tête, il porte…",
+     "options": [
+      "une ceinture",
+      "une casquette",
+      "des chaussettes"
+     ],
+     "answer": 1,
+     "explain": "La gorra va en la cabeza."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Aux mains, je mets des…",
+     "options": [
+      "gants",
+      "lunettes",
+      "chaussures"
+     ],
+     "answer": 0,
+     "explain": "Los guantes van en las manos."
+    },
+    {
+     "id": "E5",
+     "type": "translate",
+     "prompt": "la falda",
+     "answers": [
+      "la jupe"
+     ],
+     "explain": "<em>la jupe</em>."
+    },
+    {
+     "id": "E6",
+     "type": "translate",
+     "prompt": "los zapatos",
+     "answers": [
+      "les chaussures"
+     ],
+     "explain": "<em>les chaussures</em>, femenino."
+    },
+    {
+     "id": "E7",
+     "type": "gap",
+     "prompt": "Autour du cou, je porte une ___ (bufanda).",
+     "answers": [
+      "écharpe"
+     ],
+     "explain": "<em>une écharpe</em>, con é."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "En la tienda",
+   "instructions": "Elige o completa la expresión.",
+   "topic": "e-boutique",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "La vendeuse dit : « Je peux vous aider ? » Tu réponds :",
+     "options": [
+      "Je regarde, merci.",
+      "Je fais beau.",
+      "J'ai trente ans."
+     ],
+     "answer": 0,
+     "explain": "Solo estás viendo."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "Pour demander le prix :",
+     "options": [
+      "Ça coûte combien ?",
+      "Vous êtes combien ?",
+      "C'est quelle heure ?"
+     ],
+     "answer": 0,
+     "explain": "<em>Ça coûte combien ?</em>"
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Quelle ___ (talla) faites-vous ?",
+     "answers": [
+      "taille"
+     ],
+     "explain": "<em>la taille</em>."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Je ___ (faire) du 38.",
+     "answers": [
+      "fais"
+     ],
+     "explain": "<em>Je fais du 38</em> = soy talla 38."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Je peux ___ (probármelo) ce pantalon ?",
+     "answers": [
+      "essayer"
+     ],
+     "explain": "<em>essayer</em>."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "La chemise est très grande. Tu dis :",
+     "options": [
+      "C'est trop grand.",
+      "C'est trop petit.",
+      "C'est très cher."
+     ],
+     "answer": 0,
+     "explain": "<em>trop grand</em> = demasiado grande."
+    },
+    {
+     "id": "F7",
+     "type": "translate",
+     "prompt": "¿Me lo puedo probar?",
+     "answers": [
+      "Je peux essayer ?",
+      "Est-ce que je peux essayer ?",
+      "Puis-je essayer ?",
+      "Je peux l'essayer ?",
+      "Est-ce que je peux l'essayer ?",
+      "Puis-je l'essayer ?"
+     ],
+     "explain": "<em>Je peux essayer ?</em>"
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Ordena las palabras para formar una frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "cette",
+      "Je",
+      "robe",
+      "prends"
+     ],
+     "answers": [
+      "Je prends cette robe."
+     ],
+     "explain": "Sujeto + verbo + complemento."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "une",
+      "voudrais",
+      "chemise",
+      "Je",
+      "blanche"
+     ],
+     "answers": [
+      "Je voudrais une chemise blanche."
+     ],
+     "explain": "El color va después."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "peux",
+      "Je",
+      "ce",
+      "essayer",
+      "pull"
+     ],
+     "answers": [
+      "Je peux essayer ce pull."
+     ],
+     "explain": "pouvoir + infinitivo."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "plus",
+      "Le",
+      "est",
+      "manteau",
+      "cher",
+      "que",
+      "veste",
+      "la"
+     ],
+     "answers": [
+      "Le manteau est plus cher que la veste."
+     ],
+     "explain": "plus + adjetivo + que."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "choisissons",
+      "Nous",
+      "chaussures",
+      "des"
+     ],
+     "answers": [
+      "Nous choisissons des chaussures."
+     ],
+     "explain": "nous + -issons."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ça",
+      "Combien",
+      "coûte"
+     ],
+     "answers": [
+      "Combien ça coûte.",
+      "Ça coûte combien."
+     ],
+     "explain": "Las dos posiciones de <em>combien</em> son válidas."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Escribe en francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Quisiera un suéter negro.",
+     "answers": [
+      "Je voudrais un pull noir."
+     ],
+     "explain": "<em>je voudrais</em> es cortés."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "¿Cuánto cuesta esta falda?",
+     "answers": [
+      "Combien coûte cette jupe ?",
+      "Cette jupe coûte combien ?",
+      "Elle coûte combien, cette jupe ?",
+      "Combien coûte cette jupe-ci ?",
+      "Combien est-ce que cette jupe coûte ?"
+     ],
+     "explain": "<em>coûter combien</em>."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Me llevo estos zapatos.",
+     "answers": [
+      "Je prends ces chaussures."
+     ],
+     "explain": "<em>prendre</em> = llevarse."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Mi abrigo es más largo que tu abrigo.",
+     "answers": [
+      "Mon manteau est plus long que ton manteau.",
+      "Mon manteau est plus long que le tien."
+     ],
+     "explain": "plus long que."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Elegimos una camisa azul.",
+     "answers": [
+      "Nous choisissons une chemise bleue.",
+      "On choisit une chemise bleue."
+     ],
+     "explain": "nous + -issons; on + -it."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Ella no quiere pagar.",
+     "answers": [
+      "Elle ne veut pas payer."
+     ],
+     "explain": "ne… pas alrededor del verbo conjugado."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Repasa la unidad y lo anterior.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "___ (este) imperméable est très long.",
+     "answers": [
+      "Cet"
+     ],
+     "explain": "Masculino con vocal: <em>cet</em>."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Elle porte une ___ (beau) robe.",
+     "answers": [
+      "belle"
+     ],
+     "explain": "Femenino: <em>belle</em>."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Vous ___ (être) la vendeuse ?",
+     "answers": [
+      "êtes"
+     ],
+     "explain": "vous êtes."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Je ___ (s'appeler) Karim et je cherche une veste.",
+     "answers": [
+      "m'appelle"
+     ],
+     "explain": "je m'appelle."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "Il a des chaussures…",
+     "options": [
+      "noirs",
+      "noires",
+      "noir"
+     ],
+     "answer": 1,
+     "explain": "<em>chaussures</em> es femenino plural."
+    },
+    {
+     "id": "M6",
+     "type": "fix",
+     "prompt": "Nous finissons à le magasin à six heures.",
+     "answers": [
+      "Nous finissons au magasin à six heures."
+     ],
+     "explain": "à + le = au."
+    },
+    {
+     "id": "M7",
+     "type": "translate",
+     "prompt": "No tengo sombrero.",
+     "answers": [
+      "Je n'ai pas de chapeau."
+     ],
+     "explain": "Negación: <em>pas de</em>."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "Mon pull est ___ (tan) chaud que ta veste.",
+     "answers": [
+      "aussi"
+     ],
+     "explain": "aussi… que."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Describe en 30 a 60 palabras la ropa que te pones un día normal y un día de frío.",
+   "targets": [
+    "ropa",
+    "mettre",
+    "colores"
+   ],
+   "checklist": [
+    "Usa je mets",
+    "Al menos cuatro prendas",
+    "Dos colores concordados",
+    "Una frase sobre el invierno o el frío",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "Pour aller au travail, je mets une chemise blanche, un pantalon noir et des chaussures noires. Le week-end, je mets un jean et des baskets. Quand il fait froid, je mets un gros pull gris, un long manteau et une écharpe rouge."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un mensaje de 30 a 60 palabras a un amigo: fuiste a ver ropa en rebajas. Di qué quieres comprar y compara dos prendas.",
+   "targets": [
+    "vouloir",
+    "comparativo",
+    "precios"
+   ],
+   "checklist": [
+    "Saluda a tu amigo",
+    "Usa je veux o je voudrais",
+    "Una comparación con plus, moins o aussi… que",
+    "Un precio en euros",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "Salut Léa ! Ce sont les soldes et je voudrais une veste. La veste noire coûte quarante euros. La veste bleue est plus jolie, mais elle est plus chère que la noire. Qu'est-ce que tu penses ? À bientôt !"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Samedi au magasin",
+   "intro": "Lee el texto y contesta.",
+   "paragraphs": [
+    "C'est samedi et ce sont les soldes. Inès et son frère Karim vont dans un grand magasin du centre-ville. Inès veut une robe pour une fête. Karim cherche des chaussures pour son nouveau travail.",
+    "Au premier étage, Inès regarde les robes. Elle essaie une robe verte et une robe rouge. La verte est jolie, mais elle est un peu serrée. La rouge est plus longue et plus confortable. Elle coûte trente-cinq euros. Inès choisit la rouge.",
+    "Au deuxième étage, Karim trouve des chaussures noires. Il fait du 43. Les chaussures sont élégantes, mais elles coûtent quatre-vingt-dix euros. C'est trop cher ! Il prend des chaussures marron : elles sont moins chères et aussi jolies que les noires.",
+    "À la caisse, Inès paie par carte. Ensuite, les deux prennent un café."
+   ],
+   "glossary": [
+    {
+     "en": "la fête",
+     "es": "la fiesta"
+    },
+    {
+     "en": "chercher",
+     "es": "buscar"
+    },
+    {
+     "en": "un peu",
+     "es": "un poco"
+    },
+    {
+     "en": "trouver",
+     "es": "encontrar"
+    },
+    {
+     "en": "élégant",
+     "es": "elegante"
+    },
+    {
+     "en": "trop",
+     "es": "demasiado"
+    },
+    {
+     "en": "ensuite",
+     "es": "después"
+    },
+    {
+     "en": "par carte",
+     "es": "con tarjeta"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Inès veut une robe pour le travail.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "La quiere para una fiesta."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Que cherche Karim ?",
+     "options": [
+      "Une chemise",
+      "Des chaussures",
+      "Un manteau"
+     ],
+     "answer": 1,
+     "explain": "Karim cherche des chaussures."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "La robe verte est un peu serrée.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Dice: <em>elle est un peu serrée</em>."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Quelle robe choisit Inès ?",
+     "options": [
+      "La verte",
+      "La rouge",
+      "La noire"
+     ],
+     "answer": 1,
+     "explain": "Elige la roja."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "La robe rouge coûte ___ euros.",
+     "answers": [
+      "trente-cinq",
+      "35"
+     ],
+     "explain": "trente-cinq = 35."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Pourquoi Karim ne prend pas les chaussures noires ?",
+     "options": [
+      "Elles sont trop chères.",
+      "Elles sont trop petites.",
+      "Elles sont laides."
+     ],
+     "answer": 0,
+     "explain": "C'est trop cher."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Les chaussures marron sont…",
+     "options": [
+      "plus chères que les noires.",
+      "moins chères que les noires.",
+      "aussi chères que les noires."
+     ],
+     "answer": 1,
+     "explain": "moins chères."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Dans la boutique",
+   "intro": "Escucha la conversación. Puedes repetirla.",
+   "lines": [
+    {
+     "who": "Vendeuse",
+     "voice": "glassy",
+     "text": "Bonjour, monsieur ! Je peux vous aider ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Bonjour ! Oui, je voudrais un pull, s'il vous plaît."
+    },
+    {
+     "who": "Vendeuse",
+     "voice": "glassy",
+     "text": "Quelle couleur voulez-vous ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Bleu ou gris."
+    },
+    {
+     "who": "Vendeuse",
+     "voice": "glassy",
+     "text": "Et quelle taille faites-vous ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Je fais du M."
+    },
+    {
+     "who": "Vendeuse",
+     "voice": "glassy",
+     "text": "Voilà un pull bleu et un pull gris."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Je peux essayer le bleu ?"
+    },
+    {
+     "who": "Vendeuse",
+     "voice": "glassy",
+     "text": "Bien sûr. La cabine est à droite."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Il est un peu petit. Vous avez la taille L ?"
+    },
+    {
+     "who": "Vendeuse",
+     "voice": "glassy",
+     "text": "Oui, la voilà. C'est mieux ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Oui, parfait. Ça coûte combien ?"
+    },
+    {
+     "who": "Vendeuse",
+     "voice": "glassy",
+     "text": "Vingt-cinq euros."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Très bien, je le prends."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Qu'est-ce que Thomas veut ?",
+     "options": [
+      "Un pantalon",
+      "Un pull",
+      "Une veste"
+     ],
+     "answer": 1,
+     "explain": "je voudrais un pull."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Quelles couleurs demande-t-il ?",
+     "options": [
+      "Bleu ou gris",
+      "Noir ou vert",
+      "Rouge ou bleu"
+     ],
+     "answer": 0,
+     "explain": "Bleu ou gris."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "La cabine est à gauche.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "La cabine est à droite."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "La première taille est…",
+     "options": [
+      "trop grande",
+      "un peu petite",
+      "parfaite"
+     ],
+     "answer": 1,
+     "explain": "Il est un peu petit."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Le pull coûte ___ euros.",
+     "answers": [
+      "vingt-cinq",
+      "25"
+     ],
+     "explain": "vingt-cinq = 25."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Thomas achète le pull.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "<em>je le prends</em>."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Je voudrais un pull, s'il vous plaît.",
+     "answers": [
+      "Je voudrais un pull, s'il vous plaît."
+     ],
+     "explain": "<em>je voudrais</em> termina en -s."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Quelle taille faites-vous ?",
+     "answers": [
+      "Quelle taille faites-vous ?"
+     ],
+     "explain": "<em>quelle</em> concuerda con <em>la taille</em>."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Je peux essayer le bleu ?",
+     "answers": [
+      "Je peux essayer le bleu ?"
+     ],
+     "explain": "<em>peux</em> termina en -x."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Ça coûte combien ?",
+     "answers": [
+      "Ça coûte combien ?"
+     ],
+     "explain": "<em>ça</em> con cedilla y <em>coûte</em> con circunflejo."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Di qué ropa llevas puesta hoy.",
+     "questions": [
+      "Qu'est-ce que tu portes aujourd'hui ?",
+      "De quelle couleur sont tes chaussures ?"
+     ],
+     "model": "Aujourd'hui, je porte un tee-shirt blanc, un jean bleu et des baskets noires.",
+     "checklist": [
+      "Usa je porte",
+      "Tres prendas",
+      "Colores concordados"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Estás en una tienda: pide una prenda, di tu talla y pregunta el precio.",
+     "questions": [
+      "Bonjour, je peux vous aider ?",
+      "Quelle taille faites-vous ?",
+      "Vous prenez la veste ?"
+     ],
+     "model": "Bonjour ! Je voudrais une veste noire. Je fais du 40. Je peux essayer ? Ça coûte combien ? Très bien, je la prends.",
+     "checklist": [
+      "Saluda",
+      "Usa je voudrais",
+      "Di tu talla",
+      "Pregunta el precio"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Compara dos prendas que tengas.",
+     "questions": [
+      "Tu préfères un jean ou un short ? Pourquoi ?",
+      "Un manteau est plus chaud qu'un pull ?"
+     ],
+     "model": "Je préfère le jean. Il est plus long que le short et il est aussi confortable. Mon manteau est plus chaud que mon pull.",
+     "checklist": [
+      "Usa plus… que",
+      "Usa moins… que o aussi… que",
+      "Concuerda el adjetivo"
+     ]
+    }
+   ],
+   "repeat": [
+    "Je voudrais une chemise blanche.",
+    "Nous choisissons des chaussures.",
+    "Ils prennent le pantalon.",
+    "Est-ce que je peux essayer ?",
+    "Elle veut une jupe bleue.",
+    "Ce manteau est plus long que la veste."
+   ]
+  }
+ }
+}

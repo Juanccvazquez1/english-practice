@@ -1,0 +1,1364 @@
+{
+ "id": "fr-a2-05",
+ "level": "A2",
+ "n": 5,
+ "title": "Au travail",
+ "goals": [
+  "Decir tu profesión y dónde trabajas.",
+  "Usar los pronombres de objeto directo (me, te, le, la, nous, vous, les).",
+  "Colocar el pronombre con negación, infinitivo e imperativo.",
+  "Llamar por teléfono, dejar y tomar un recado.",
+  "Escribir un correo de trabajo sencillo.",
+  "Distinguir los sonidos u y ou."
+ ],
+ "learn": [
+  {
+   "id": "g-professions",
+   "kind": "grammar",
+   "title": "Decir la profesión: il est / c'est un",
+   "html": "<p>Con <strong>être</strong>, la profesión va <strong>sin artículo</strong>: <em>Je suis infirmière. Il est avocat.</em> Con <strong>c'est</strong> se usa el artículo: <em>C'est un avocat. C'est une très bonne infirmière.</em></p><table><thead><tr><th>Masculino</th><th>Femenino</th></tr></thead><tbody><tr><td>un vendeur</td><td>une vendeuse</td></tr><tr><td>un infirmier</td><td>une infirmière</td></tr><tr><td>un informaticien</td><td>une informaticienne</td></tr><tr><td>un directeur</td><td>une directrice</td></tr><tr><td>un secrétaire</td><td>une secrétaire</td></tr></tbody></table><ul><li>Preguntar: <em>Qu'est-ce que vous faites dans la vie ? Quel est votre métier ?</em></li><li>El lugar: <em>Je travaille <strong>dans</strong> une banque, <strong>à</strong> l'hôpital, <strong>chez</strong> un architecte.</em></li></ul>",
+   "watch": [
+    {
+     "wrong": "Je suis un professeur.",
+     "right": "Je suis professeur.",
+     "why": "Después de être la profesión va sin artículo."
+    },
+    {
+     "wrong": "Il est un bon médecin.",
+     "right": "C'est un bon médecin.",
+     "why": "Si la profesión lleva adjetivo, se usa c'est un / une."
+    },
+    {
+     "wrong": "Je travaille en une banque.",
+     "right": "Je travaille dans une banque.",
+     "why": "Antes de un/une se usa dans, no en."
+    }
+   ]
+  },
+  {
+   "id": "g-cod",
+   "kind": "grammar",
+   "title": "Pronombres de objeto directo (COD)",
+   "html": "<p>Sustituyen a una persona o cosa que recibe directamente la acción. Van <strong>antes del verbo conjugado</strong>.</p><table><thead><tr><th>Pronombre</th><th>Significa</th><th>Ejemplo</th></tr></thead><tbody><tr><td>me / m'</td><td>me</td><td>Tu <strong>m'</strong>entends ?</td></tr><tr><td>te / t'</td><td>te</td><td>Je <strong>t'</strong>appelle ce soir.</td></tr><tr><td>le / l'</td><td>lo</td><td>Le rapport ? Je <strong>le</strong> lis.</td></tr><tr><td>la / l'</td><td>la</td><td>La réunion ? Je <strong>la</strong> prépare.</td></tr><tr><td>nous</td><td>nos</td><td>Elle <strong>nous</strong> invite.</td></tr><tr><td>vous</td><td>los, las, le (usted)</td><td>Je <strong>vous</strong> écoute.</td></tr><tr><td>les</td><td>los, las</td><td>Les dossiers ? Je <strong>les</strong> range.</td></tr></tbody></table><ul><li>Delante de vocal o h muda: <em>me, te, le, la</em> → <em>m', t', l'</em>.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Je lis le.",
+     "right": "Je le lis.",
+     "why": "El pronombre va antes del verbo conjugado."
+    },
+    {
+     "wrong": "Les clients ? Je les appelle à eux.",
+     "right": "Les clients ? Je les appelle.",
+     "why": "No se repite el objeto con «à eux»."
+    },
+    {
+     "wrong": "Le dossier ? Je lo cherche.",
+     "right": "Le dossier ? Je le cherche.",
+     "why": "El pronombre francés es le, no lo."
+    }
+   ]
+  },
+  {
+   "id": "g-cod-position",
+   "kind": "grammar",
+   "title": "COD con negación, infinitivo e imperativo",
+   "html": "<table><thead><tr><th>Caso</th><th>Posición</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Negación</td><td>ne + pronombre + verbo + pas</td><td>Je <strong>ne le</strong> connais <strong>pas</strong>.</td></tr><tr><td>Verbo + infinitivo</td><td>antes del infinitivo</td><td>Je vais <strong>l'</strong>appeler. Tu peux <strong>me</strong> rappeler ?</td></tr><tr><td>Imperativo afirmativo</td><td>después, con guion</td><td>Appelle-<strong>le</strong>. Écoutez-<strong>moi</strong>.</td></tr><tr><td>Imperativo negativo</td><td>antes del verbo</td><td>Ne <strong>l'</strong>appelle pas.</td></tr></tbody></table><p>En el imperativo afirmativo, <em>me</em> se convierte en <strong>moi</strong>.</p>",
+   "watch": [
+    {
+     "wrong": "Je le vais appeler.",
+     "right": "Je vais l'appeler.",
+     "why": "El pronombre va pegado al infinitivo del que depende."
+    },
+    {
+     "wrong": "Je le ne connais pas.",
+     "right": "Je ne le connais pas.",
+     "why": "ne va antes del pronombre."
+    },
+    {
+     "wrong": "Rappelez-me demain.",
+     "right": "Rappelez-moi demain.",
+     "why": "En imperativo afirmativo me pasa a moi."
+    }
+   ]
+  },
+  {
+   "id": "v-metiers",
+   "kind": "vocab",
+   "title": "Profesiones",
+   "words": [
+    {
+     "id": "w-metiers-1",
+     "en": "l'infirmier / l'infirmière",
+     "es": "el enfermero / la enfermera",
+     "example": "Ma tante est infirmière."
+    },
+    {
+     "id": "w-metiers-2",
+     "en": "l'avocat / l'avocate",
+     "es": "el abogado / la abogada",
+     "example": "L'avocate reçoit un client."
+    },
+    {
+     "id": "w-metiers-3",
+     "en": "l'ingénieur / l'ingénieure",
+     "es": "el ingeniero / la ingeniera",
+     "example": "Il est ingénieur chez Renault."
+    },
+    {
+     "id": "w-metiers-4",
+     "en": "le vendeur / la vendeuse",
+     "es": "el vendedor / la vendedora",
+     "example": "La vendeuse est très aimable."
+    },
+    {
+     "id": "w-metiers-5",
+     "en": "le serveur / la serveuse",
+     "es": "el mesero / la mesera",
+     "example": "Le serveur apporte la carte."
+    },
+    {
+     "id": "w-metiers-6",
+     "en": "le cuisinier / la cuisinière",
+     "es": "el cocinero / la cocinera",
+     "example": "Le cuisinier prépare le déjeuner."
+    },
+    {
+     "id": "w-metiers-7",
+     "en": "le comptable / la comptable",
+     "es": "el contador / la contadora",
+     "example": "Notre comptable arrive à neuf heures."
+    },
+    {
+     "id": "w-metiers-8",
+     "en": "l'informaticien / l'informaticienne",
+     "es": "el informático / la informática",
+     "example": "L'informaticien répare l'ordinateur."
+    },
+    {
+     "id": "w-metiers-9",
+     "en": "le facteur / la factrice",
+     "es": "el cartero / la cartera",
+     "example": "Le facteur passe le matin."
+    },
+    {
+     "id": "w-metiers-10",
+     "en": "le pompier",
+     "es": "el bombero",
+     "example": "Les pompiers arrivent vite."
+    },
+    {
+     "id": "w-metiers-11",
+     "en": "le coiffeur / la coiffeuse",
+     "es": "el peluquero / la peluquera",
+     "example": "Je vais chez le coiffeur."
+    },
+    {
+     "id": "w-metiers-12",
+     "en": "le directeur / la directrice",
+     "es": "el director / la directora",
+     "example": "La directrice est en réunion."
+    },
+    {
+     "id": "w-metiers-13",
+     "en": "le stagiaire / la stagiaire",
+     "es": "el practicante / la practicante",
+     "example": "Le stagiaire apprend vite."
+    }
+   ]
+  },
+  {
+   "id": "v-bureau",
+   "kind": "vocab",
+   "title": "La oficina, el teléfono y el correo",
+   "words": [
+    {
+     "id": "w-bureau-1",
+     "en": "le bureau",
+     "es": "la oficina, el escritorio",
+     "example": "Mon bureau est au deuxième étage."
+    },
+    {
+     "id": "w-bureau-2",
+     "en": "l'entreprise (f.)",
+     "es": "la empresa",
+     "example": "Elle travaille dans une petite entreprise."
+    },
+    {
+     "id": "w-bureau-3",
+     "en": "le collègue / la collègue",
+     "es": "el colega / la colega",
+     "example": "Mes collègues sont sympathiques."
+    },
+    {
+     "id": "w-bureau-4",
+     "en": "le patron / la patronne",
+     "es": "el jefe / la jefa",
+     "example": "Le patron est absent."
+    },
+    {
+     "id": "w-bureau-5",
+     "en": "la réunion",
+     "es": "la reunión",
+     "example": "La réunion commence à dix heures."
+    },
+    {
+     "id": "w-bureau-6",
+     "en": "l'ordinateur (m.)",
+     "es": "la computadora",
+     "example": "Mon ordinateur est lent."
+    },
+    {
+     "id": "w-bureau-7",
+     "en": "le dossier",
+     "es": "el expediente, la carpeta",
+     "example": "Je cherche le dossier Martin."
+    },
+    {
+     "id": "w-bureau-8",
+     "en": "le courriel",
+     "es": "el correo electrónico",
+     "example": "J'envoie un courriel au client."
+    },
+    {
+     "id": "w-bureau-9",
+     "en": "la pièce jointe",
+     "es": "el archivo adjunto",
+     "example": "La pièce jointe est trop lourde."
+    },
+    {
+     "id": "w-bureau-10",
+     "en": "le numéro",
+     "es": "el número",
+     "example": "Quel est votre numéro ?"
+    },
+    {
+     "id": "w-bureau-11",
+     "en": "rappeler",
+     "es": "devolver la llamada",
+     "example": "Je vous rappelle cet après-midi."
+    },
+    {
+     "id": "w-bureau-12",
+     "en": "envoyer",
+     "es": "enviar",
+     "example": "Tu peux m'envoyer le document ?"
+    },
+    {
+     "id": "w-bureau-13",
+     "en": "laisser un message",
+     "es": "dejar un recado",
+     "example": "Voulez-vous laisser un message ?"
+    },
+    {
+     "id": "w-bureau-14",
+     "en": "le salaire",
+     "es": "el sueldo",
+     "example": "Le salaire est correct."
+    },
+    {
+     "id": "w-bureau-15",
+     "en": "l'horaire (m.)",
+     "es": "el horario",
+     "example": "J'ai un horaire flexible."
+    }
+   ]
+  },
+  {
+   "id": "e-telephone",
+   "kind": "expressions",
+   "title": "Hablar por teléfono y escribir un correo",
+   "html": "<p><strong>Por teléfono</strong></p><table><thead><tr><th>Francés</th><th>Español</th></tr></thead><tbody><tr><td>Allô ?</td><td>¿Bueno?</td></tr><tr><td>Bonjour, je voudrais parler à madame Roux.</td><td>Quisiera hablar con la señora Roux.</td></tr><tr><td>C'est de la part de qui ?</td><td>¿De parte de quién?</td></tr><tr><td>Ne quittez pas, je vous la passe.</td><td>No cuelgue, se la comunico.</td></tr><tr><td>Elle n'est pas disponible.</td><td>No está disponible.</td></tr><tr><td>Vous pouvez me rappeler ?</td><td>¿Puede devolverme la llamada?</td></tr></tbody></table><p><strong>Correo sencillo</strong></p><ul><li>Inicio: <em>Bonjour Madame, / Bonjour Monsieur,</em></li><li>Cuerpo: <em>Je vous écris pour… Veuillez trouver ci-joint… / Je vous envoie le document en pièce jointe.</em></li><li>Cierre: <em>Merci d'avance. Cordialement,</em></li></ul>"
+  },
+  {
+   "id": "s-u-ou",
+   "kind": "strategy",
+   "title": "Pronunciación: u y ou",
+   "html": "<p>Son dos vocales distintas y cambian el significado.</p><table><thead><tr><th>Grafía</th><th>Sonido</th><th>Cómo hacerlo</th><th>Ejemplos</th></tr></thead><tbody><tr><td><strong>ou</strong></td><td>como la u del español</td><td>labios redondos, lengua atrás</td><td><em>vous, tout, jour, nous</em></td></tr><tr><td><strong>u</strong></td><td>no existe en español</td><td>di «i» y redondea los labios sin mover la lengua</td><td><em>tu, bureau, une, salut</em></td></tr></tbody></table><p>Compara: <em>dessous / dessus</em> (debajo / encima), <em>roue / rue</em> (rueda / calle), <em>vous / vu</em>.</p>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Profesiones con être y c'est",
+   "instructions": "Completa o elige la forma correcta.",
+   "topic": "g-professions",
+   "items": [
+    {
+     "id": "A1",
+     "type": "choice",
+     "prompt": "Ma mère est ___.",
+     "options": [
+      "une avocate",
+      "avocate",
+      "la avocate"
+     ],
+     "answer": 1,
+     "explain": "Con être, sin artículo."
+    },
+    {
+     "id": "A2",
+     "type": "choice",
+     "prompt": "___ un très bon cuisinier.",
+     "options": [
+      "Il est",
+      "C'est",
+      "Elle est"
+     ],
+     "answer": 1,
+     "explain": "Con artículo y adjetivo: c'est."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Il est vendeur ; elle est ___.",
+     "answers": [
+      "vendeuse"
+     ],
+     "explain": "-eur → -euse."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Il est infirmier ; elle est ___.",
+     "answers": [
+      "infirmière"
+     ],
+     "explain": "-ier → -ière."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Il est directeur ; elle est ___.",
+     "answers": [
+      "directrice"
+     ],
+     "explain": "-teur → -trice en directeur."
+    },
+    {
+     "id": "A6",
+     "type": "fix",
+     "prompt": "Je suis un comptable.",
+     "answers": [
+      "Je suis comptable."
+     ],
+     "explain": "La profesión va sin artículo después de être."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Je travaille ___ une petite entreprise.",
+     "answers": [
+      "dans"
+     ],
+     "explain": "dans + un/une."
+    },
+    {
+     "id": "A8",
+     "type": "choice",
+     "prompt": "Pauline travaille ___ un dentiste.",
+     "options": [
+      "chez",
+      "en",
+      "à"
+     ],
+     "answer": 0,
+     "explain": "chez + persona."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Pronombres COD",
+   "instructions": "Sustituye la palabra entre paréntesis por un pronombre.",
+   "topic": "g-cod",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Je ___ prépare. (la réunion)",
+     "answers": [
+      "la"
+     ],
+     "explain": "Femenino singular: la."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Tu ___ lis ? (le courriel)",
+     "answers": [
+      "le"
+     ],
+     "explain": "Masculino singular: le."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Nous ___ cherchons. (les clés)",
+     "answers": [
+      "les"
+     ],
+     "explain": "Plural: les."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Elle ___ appelle. (le patron)",
+     "answers": [
+      "l'"
+     ],
+     "explain": "Delante de vocal: l'."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "Allô ? Vous ___ entendez ? (moi)",
+     "answers": [
+      "m'"
+     ],
+     "explain": "me → m' delante de vocal."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "« Ce dossier, je ___ range ici. »",
+     "options": [
+      "la",
+      "le",
+      "lui"
+     ],
+     "answer": 1,
+     "explain": "Dossier es masculino."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "J'attends les.",
+     "answers": [
+      "Je les attends."
+     ],
+     "explain": "El pronombre va antes del verbo."
+    },
+    {
+     "id": "B8",
+     "type": "choice",
+     "prompt": "Mes collègues ? Je ___ aime bien.",
+     "options": [
+      "le",
+      "les",
+      "leur"
+     ],
+     "answer": 1,
+     "explain": "Objeto directo plural: les."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "La posición del pronombre",
+   "instructions": "Elige o corrige la posición del pronombre.",
+   "topic": "g-cod-position",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "¿Cuál es correcta?",
+     "options": [
+      "Je ne la connais pas.",
+      "Je la ne connais pas.",
+      "Je ne connais la pas."
+     ],
+     "answer": 0,
+     "explain": "ne + pronombre + verbo + pas."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "Le client ? Je vais ___.",
+     "options": [
+      "appeler le",
+      "l'appeler",
+      "le appeler"
+     ],
+     "answer": 1,
+     "explain": "Antes del infinitivo, con elisión."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "C'est urgent : rappelez-___, s'il vous plaît. (a mí)",
+     "answers": [
+      "moi"
+     ],
+     "explain": "Imperativo afirmativo: -moi."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Ce message est important : ne ___ effacez pas. (le message)",
+     "answers": [
+      "l'"
+     ],
+     "explain": "Negativo: pronombre antes del verbo; l' delante de vocal."
+    },
+    {
+     "id": "C5",
+     "type": "fix",
+     "prompt": "Je le veux voir demain.",
+     "answers": [
+      "Je veux le voir demain."
+     ],
+     "explain": "El pronombre va antes del infinitivo."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "La pièce jointe ? Envoie-___ maintenant.",
+     "answers": [
+      "la"
+     ],
+     "explain": "Afirmativo: verbo + -la."
+    },
+    {
+     "id": "C7",
+     "type": "choice",
+     "prompt": "Tu peux ___ ce soir ?",
+     "options": [
+      "m'appeler",
+      "me appeler",
+      "appeler moi"
+     ],
+     "answer": 0,
+     "explain": "me → m' antes del infinitivo."
+    },
+    {
+     "id": "C8",
+     "type": "gap",
+     "prompt": "Ce client, je ne ___ connais pas.",
+     "answers": [
+      "le"
+     ],
+     "explain": "Masculino singular: le, entre ne y el verbo."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "¿Quién hace qué?",
+   "instructions": "Elige la profesión correcta.",
+   "topic": "v-metiers",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Il prépare les plats au restaurant.",
+     "options": [
+      "le cuisinier",
+      "le facteur",
+      "le comptable"
+     ],
+     "answer": 0,
+     "explain": "El cocinero prepara los platos."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "Elle apporte le courrier à la maison.",
+     "options": [
+      "la coiffeuse",
+      "la factrice",
+      "la serveuse"
+     ],
+     "answer": 1,
+     "explain": "La cartera lleva el correo."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "Il éteint les incendies.",
+     "options": [
+      "le pompier",
+      "l'avocat",
+      "le vendeur"
+     ],
+     "answer": 0,
+     "explain": "Los bomberos apagan incendios."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "Elle s'occupe des comptes de l'entreprise.",
+     "options": [
+      "la comptable",
+      "l'infirmière",
+      "la serveuse"
+     ],
+     "answer": 0,
+     "explain": "La contadora lleva las cuentas."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Je voudrais une nouvelle coupe : je vais chez le ___.",
+     "answers": [
+      "coiffeur"
+     ],
+     "explain": "Peluquero: coiffeur."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Au café, le ___ apporte les boissons. (mesero)",
+     "answers": [
+      "serveur"
+     ],
+     "explain": "Mesero: serveur."
+    },
+    {
+     "id": "D7",
+     "type": "translate",
+     "prompt": "la abogada (con artículo)",
+     "answers": [
+      "l'avocate"
+     ],
+     "explain": "Femenino de avocat."
+    },
+    {
+     "id": "D8",
+     "type": "choice",
+     "prompt": "Il répare les ordinateurs de l'entreprise.",
+     "options": [
+      "l'informaticien",
+      "le facteur",
+      "le coiffeur"
+     ],
+     "answer": 0,
+     "explain": "El informático."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "La oficina y el teléfono",
+   "instructions": "Completa o elige la palabra correcta.",
+   "topic": "v-bureau",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Le document est en pièce ___.",
+     "options": [
+      "ajoutée",
+      "jointe",
+      "attachée au mur"
+     ],
+     "answer": 1,
+     "explain": "Archivo adjunto: pièce jointe."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Madame Roux n'est pas là. Voulez-vous laisser un ___ ?",
+     "answers": [
+      "message"
+     ],
+     "explain": "laisser un message."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Notre ___ commence à dix heures.",
+     "options": [
+      "réunion",
+      "dossier",
+      "salaire"
+     ],
+     "answer": 0,
+     "explain": "Lo que empieza a una hora: la reunión."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "« C'est de la part de qui ? » significa…",
+     "options": [
+      "¿De parte de quién?",
+      "¿Quién se va?",
+      "¿Dónde está?"
+     ],
+     "answer": 0,
+     "explain": "Fórmula telefónica."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Ne ___ pas, je vous passe monsieur Petit.",
+     "answers": [
+      "quittez"
+     ],
+     "explain": "Ne quittez pas = no cuelgue."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Lina travaille avec moi : c'est ma ___.",
+     "answers": [
+      "collègue"
+     ],
+     "explain": "Colega: collègue."
+    },
+    {
+     "id": "E7",
+     "type": "gap",
+     "prompt": "Quel est votre ___ de téléphone ?",
+     "answers": [
+      "numéro"
+     ],
+     "explain": "Número: numéro."
+    },
+    {
+     "id": "E8",
+     "type": "translate",
+     "prompt": "Voy a devolverle la llamada. (usted)",
+     "answers": [
+      "Je vais vous rappeler.",
+      "Je vais te rappeler."
+     ],
+     "explain": "rappeler = devolver la llamada."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Ordena las palabras para formar la oración.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vais",
+      "Je",
+      "l'appeler",
+      "demain"
+     ],
+     "answers": [
+      "Je vais l'appeler demain.",
+      "Demain, je vais l'appeler."
+     ],
+     "explain": "El pronombre va antes del infinitivo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ne",
+      "pas",
+      "Je",
+      "connais",
+      "la"
+     ],
+     "answers": [
+      "Je ne la connais pas."
+     ],
+     "explain": "ne + la + verbo + pas."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "parler",
+      "voudrais",
+      "Je",
+      "à",
+      "Roux",
+      "madame"
+     ],
+     "answers": [
+      "Je voudrais parler à madame Roux."
+     ],
+     "explain": "Fórmula para pedir a alguien."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "pouvez",
+      "rappeler",
+      "Vous",
+      "me"
+     ],
+     "answers": [
+      "Vous pouvez me rappeler ?",
+      "Pouvez-vous me rappeler ?"
+     ],
+     "explain": "El pronombre va antes del infinitivo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vais",
+      "envoyer",
+      "les",
+      "Je"
+     ],
+     "answers": [
+      "Je vais les envoyer."
+     ],
+     "explain": "Pronombre antes del infinitivo."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "un",
+      "C'est",
+      "très",
+      "informaticien",
+      "bon"
+     ],
+     "answers": [
+      "C'est un très bon informaticien."
+     ],
+     "explain": "c'est un + adjetivo + profesión."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Traduce al francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Soy enfermero.",
+     "answers": [
+      "Je suis infirmier."
+     ],
+     "explain": "Profesión sin artículo."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Las llaves, las estoy buscando.",
+     "answers": [
+      "Les clés, je les cherche.",
+      "Je les cherche, les clés.",
+      "Les clés, je suis en train de les chercher."
+     ],
+     "explain": "les antes del verbo."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "No lo conozco. (a ese señor)",
+     "answers": [
+      "Je ne le connais pas."
+     ],
+     "explain": "connaître para personas."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Te llamo esta noche.",
+     "answers": [
+      "Je t'appelle ce soir."
+     ],
+     "explain": "te → t'."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "¿Puede usted escucharme?",
+     "answers": [
+      "Vous pouvez m'écouter ?",
+      "Pouvez-vous m'écouter ?",
+      "Est-ce que vous pouvez m'écouter ?"
+     ],
+     "explain": "m' antes del infinitivo."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Trabajo en un hospital.",
+     "answers": [
+      "Je travaille dans un hôpital.",
+      "Je travaille à l'hôpital."
+     ],
+     "explain": "dans un / à l'."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Responde. Incluye temas de unidades anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Hier, la directrice est ___ (partir) à six heures.",
+     "answers": [
+      "partie"
+     ],
+     "explain": "Passé composé con être: concuerda en femenino."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "J'ai mal ___ dos à cause de ma chaise.",
+     "answers": [
+      "au"
+     ],
+     "explain": "à + le = au."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Vous ___ (devoir) envoyer le dossier aujourd'hui.",
+     "answers": [
+      "devez"
+     ],
+     "explain": "vous devez."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Il est trois heures : ___ (se reposer, vous) un peu !",
+     "answers": [
+      "reposez-vous"
+     ],
+     "explain": "Imperativo afirmativo con pronombre."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "Ma sœur est ___.",
+     "options": [
+      "informaticienne",
+      "un informaticienne",
+      "informaticien"
+     ],
+     "answer": 0,
+     "explain": "Femenino y sin artículo."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "Mon patron ? Je ___ vois tous les jours.",
+     "options": [
+      "lui",
+      "le",
+      "la"
+     ],
+     "answer": 1,
+     "explain": "Objeto directo masculino."
+    },
+    {
+     "id": "M7",
+     "type": "fix",
+     "prompt": "Ne appelle-le pas.",
+     "answers": [
+      "Ne l'appelle pas."
+     ],
+     "explain": "En negativo el pronombre va antes del verbo."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Ayer trabajé en la oficina.",
+     "answers": [
+      "Hier, j'ai travaillé au bureau.",
+      "J'ai travaillé au bureau hier."
+     ],
+     "explain": "travailler usa avoir."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe un correo de 60 a 100 palabras a un cliente, la señora Girard: mándale un documento, explica qué es y pide que te llame.",
+   "targets": [
+    "pronombres COD",
+    "fórmulas de correo"
+   ],
+   "checklist": [
+    "Saludo formal (Bonjour Madame)",
+    "Menciona la pieza adjunta",
+    "Al menos dos pronombres COD (le, la, les, me…)",
+    "Pide que te devuelva la llamada",
+    "Cierre con Cordialement",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "Bonjour Madame Girard, je vous écris au sujet de votre réservation de salle. Je vous envoie le contrat en pièce jointe. Vous pouvez le lire tranquillement et le signer. Il y a aussi les prix des repas : je les ai ajoutés à la dernière page. Si vous avez une question, appelez-moi au 01 45 20 36 18. Je suis au bureau du lundi au vendredi. Merci d'avance. Cordialement, Julien Martin"
+  },
+  {
+   "id": "W2",
+   "prompt": "Describe en 60 a 100 palabras tu trabajo (o el que te gustaría tener) y el de una persona de tu familia.",
+   "targets": [
+    "profesiones",
+    "c'est un / une",
+    "lugar de trabajo"
+   ],
+   "checklist": [
+    "Di tu profesión sin artículo",
+    "Di dónde trabajas (dans, à, chez)",
+    "Una frase con c'est un / une + adjetivo",
+    "Al menos un pronombre COD",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "Je suis comptable dans une petite entreprise de transport. J'aime bien mon travail parce que mes collègues sont gentils. Le matin, je lis les courriels et je les classe. Ensuite, je prépare les factures. Ma sœur, Ana, est infirmière à l'hôpital. C'est une très bonne infirmière. Ses horaires sont difficiles, mais elle adore son métier. Ses patients l'aiment beaucoup. Le week-end, je l'invite souvent à déjeuner."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Le premier stage de Mathis",
+   "intro": "Lee el texto sobre las prácticas de Mathis y contesta.",
+   "paragraphs": [
+    "Mathis a vingt et un ans et il est étudiant. Depuis le mois de mars, il est aussi stagiaire dans une entreprise de Lille qui vend des meubles. Son bureau est petit mais très clair, et il le partage avec une collègue, Sonia.",
+    "La première semaine a été un peu difficile. Mathis ne connaissait personne et il avait peur du téléphone. Quand le téléphone sonnait, il le regardait sans répondre et il attendait. Il pensait : « Je ne vais pas comprendre ! » Sonia lui a dit : « Ce n'est pas compliqué. Tu dis bonjour, tu demandes le nom de la personne et tu notes son message. » Maintenant, Mathis répond à tous les appels.",
+    "Le matin, il lit les courriels des clients. Il les classe et il envoie les plus urgents à la directrice, madame Perrin. L'après-midi, il prépare les dossiers pour les réunions. Le vendredi, il les range dans la grande armoire.",
+    "Madame Perrin est une patronne exigeante mais juste. Elle corrige son travail et elle explique toujours ses corrections. Mathis l'apprécie beaucoup. Le stage finit en juin. Après, il voudrait travailler dans cette entreprise, et il va demander à la directrice si c'est possible. Sonia pense qu'elle va dire oui."
+   ],
+   "glossary": [
+    {
+     "en": "le stage",
+     "es": "las prácticas profesionales"
+    },
+    {
+     "en": "partager",
+     "es": "compartir"
+    },
+    {
+     "en": "sonner",
+     "es": "sonar"
+    },
+    {
+     "en": "classer",
+     "es": "clasificar"
+    },
+    {
+     "en": "l'armoire (f.)",
+     "es": "el armario"
+    },
+    {
+     "en": "exigeant(e)",
+     "es": "exigente"
+    },
+    {
+     "en": "apprécier",
+     "es": "apreciar"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Où travaille Mathis ?",
+     "options": [
+      "Dans un hôpital",
+      "Dans une entreprise de meubles",
+      "Dans une banque"
+     ],
+     "answer": 1,
+     "explain": "Vende muebles."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Mathis a son bureau pour lui tout seul.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Lo comparte con Sonia."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Au début, Mathis avait peur…",
+     "options": [
+      "de la directrice",
+      "de l'ordinateur",
+      "du téléphone"
+     ],
+     "answer": 2,
+     "explain": "«il avait peur du téléphone»."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Mathis envoie les courriels urgents à madame Perrin.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Lo dice el tercer párrafo."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "Le vendredi, il range les dossiers dans la grande ___.",
+     "answers": [
+      "armoire"
+     ],
+     "explain": "El armario."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Dans « Mathis l'apprécie beaucoup », l' remplace…",
+     "options": [
+      "le stage",
+      "madame Perrin",
+      "le travail"
+     ],
+     "answer": 1,
+     "explain": "Se habla de la jefa."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Le stage finit en juin.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Se dice en el último párrafo."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Un appel au bureau",
+   "intro": "Escucha la llamada telefónica.",
+   "lines": [
+    {
+     "who": "Secrétaire",
+     "voice": "airy",
+     "text": "Société Duval, bonjour !"
+    },
+    {
+     "who": "M. Lemaire",
+     "voice": "buttery",
+     "text": "Bonjour madame. Je voudrais parler à madame Faure, s'il vous plaît."
+    },
+    {
+     "who": "Secrétaire",
+     "voice": "airy",
+     "text": "C'est de la part de qui ?"
+    },
+    {
+     "who": "M. Lemaire",
+     "voice": "buttery",
+     "text": "De monsieur Lemaire, de l'agence Horizon."
+    },
+    {
+     "who": "Secrétaire",
+     "voice": "airy",
+     "text": "Ne quittez pas, je vais voir. Désolée, elle est en réunion."
+    },
+    {
+     "who": "M. Lemaire",
+     "voice": "buttery",
+     "text": "Elle finit à quelle heure ?"
+    },
+    {
+     "who": "Secrétaire",
+     "voice": "airy",
+     "text": "Vers onze heures et demie. Voulez-vous laisser un message ?"
+    },
+    {
+     "who": "M. Lemaire",
+     "voice": "buttery",
+     "text": "Oui. J'ai envoyé un dossier hier. Elle doit le signer avant vendredi."
+    },
+    {
+     "who": "Secrétaire",
+     "voice": "airy",
+     "text": "Très bien, je le note. Quel est votre numéro ?"
+    },
+    {
+     "who": "M. Lemaire",
+     "voice": "buttery",
+     "text": "C'est le 06 12 48 30 15."
+    },
+    {
+     "who": "Secrétaire",
+     "voice": "airy",
+     "text": "Parfait. Elle va vous rappeler cet après-midi."
+    },
+    {
+     "who": "M. Lemaire",
+     "voice": "buttery",
+     "text": "Merci beaucoup. Au revoir !"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "M. Lemaire veut parler à…",
+     "options": [
+      "madame Duval",
+      "madame Faure",
+      "la secrétaire"
+     ],
+     "answer": 1,
+     "explain": "Pide a madame Faure."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Pourquoi ne peut-elle pas répondre ?",
+     "options": [
+      "Elle est en réunion",
+      "Elle est en vacances",
+      "Elle est malade"
+     ],
+     "answer": 0,
+     "explain": "«elle est en réunion»."
+    },
+    {
+     "id": "L3",
+     "type": "gap",
+     "prompt": "La réunion finit vers onze heures et ___.",
+     "answers": [
+      "demie"
+     ],
+     "explain": "Once y media."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Madame Faure doit signer le dossier avant…",
+     "options": [
+      "lundi",
+      "mercredi",
+      "vendredi"
+     ],
+     "answer": 2,
+     "explain": "Antes del viernes."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Madame Faure va rappeler cet après-midi.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Lo promete la secretaria."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Je voudrais parler à madame Faure.",
+     "answers": [
+      "Je voudrais parler à madame Faure."
+     ],
+     "explain": "Fórmula telefónica."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "C'est de la part de qui ?",
+     "answers": [
+      "C'est de la part de qui ?"
+     ],
+     "explain": "¿De parte de quién?"
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Voulez-vous laisser un message ?",
+     "answers": [
+      "Voulez-vous laisser un message ?"
+     ],
+     "explain": "laisser un message."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Elle va vous rappeler cet après-midi.",
+     "answers": [
+      "Elle va vous rappeler cet après-midi."
+     ],
+     "explain": "vous antes del infinitivo."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Preséntate profesionalmente: tu profesión, dónde trabajas y qué haces.",
+     "questions": [
+      "Qu'est-ce que vous faites dans la vie ?",
+      "Où travaillez-vous ?"
+     ],
+     "model": "Je suis ingénieur. Je travaille dans une entreprise de Guadalajara. Le matin, je lis mes courriels et, l'après-midi, je suis souvent en réunion.",
+     "checklist": [
+      "Profesión sin artículo",
+      "Lugar con dans, à o chez",
+      "Dos actividades del día"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Llamas a una empresa y pides hablar con el señor Morel. No está: deja un recado.",
+     "questions": [
+      "Société Bernard, bonjour !",
+      "C'est de la part de qui ?",
+      "Voulez-vous laisser un message ?"
+     ],
+     "model": "Bonjour, je voudrais parler à monsieur Morel. C'est de la part de madame Lopez. Oui, il peut me rappeler cet après-midi ? Mon numéro est le 06 22 15 40 08. Merci, au revoir.",
+     "checklist": [
+      "Saluda",
+      "Di de parte de quién",
+      "Pide que te llamen con me rappeler"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Responde con pronombres para no repetir el sustantivo.",
+     "questions": [
+      "Vous lisez vos courriels le matin ?",
+      "Vous aimez votre travail ?",
+      "Vous connaissez bien vos collègues ?"
+     ],
+     "model": "Oui, je les lis à huit heures. Oui, je l'aime beaucoup. Je les connais assez bien, mais je ne connais pas encore la nouvelle stagiaire.",
+     "checklist": [
+      "Usa les o l'",
+      "Pronombre antes del verbo",
+      "Añade un detalle"
+     ]
+    }
+   ],
+   "repeat": [
+    "Tu as vu mon bureau ?",
+    "Vous travaillez où ?",
+    "Salut, tout va bien ?",
+    "J'ai une réunion à une heure.",
+    "Nous avons beaucoup de travail.",
+    "La voiture est dans la rue."
+   ]
+  }
+ }
+}

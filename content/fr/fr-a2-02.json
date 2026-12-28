@@ -1,0 +1,1428 @@
+{
+ "id": "fr-a2-02",
+ "level": "A2",
+ "n": 2,
+ "title": "Quand j'étais petit",
+ "goals": [
+  "Formar el imparfait de verbos regulares y de être.",
+  "Describir personas, lugares y situaciones del pasado.",
+  "Contar hábitos de la infancia.",
+  "Usar il y avait y c'était.",
+  "Comparar cómo eran las cosas antes y cómo son ahora."
+ ],
+ "learn": [
+  {
+   "id": "g-imparfait",
+   "kind": "grammar",
+   "title": "El imparfait: formación",
+   "html": "<p>El <strong>imparfait</strong> describe cómo eran las cosas o lo que se hacía antes. Se forma con la raíz de <em>nous</em> en presente (sin -ons) + las terminaciones.</p><p><em>nous jouons → jou- · nous finissons → finiss- · nous avons → av-</em></p><table><thead><tr><th>Sujeto</th><th>Terminación</th><th>jouer</th><th>finir</th><th>avoir</th></tr></thead><tbody><tr><td>je</td><td>-ais</td><td>jouais</td><td>finissais</td><td>avais</td></tr><tr><td>tu</td><td>-ais</td><td>jouais</td><td>finissais</td><td>avais</td></tr><tr><td>il / elle / on</td><td>-ait</td><td>jouait</td><td>finissait</td><td>avait</td></tr><tr><td>nous</td><td>-ions</td><td>jouions</td><td>finissions</td><td>avions</td></tr><tr><td>vous</td><td>-iez</td><td>jouiez</td><td>finissiez</td><td>aviez</td></tr><tr><td>ils / elles</td><td>-aient</td><td>jouaient</td><td>finissaient</td><td>avaient</td></tr></tbody></table><p>Único irregular: <strong>être</strong> (raíz <em>ét-</em>): <em>j'étais, tu étais, il était, nous étions, vous étiez, ils étaient</em>. Con -ger se añade e: <em>je mangeais</em>; con -cer, ç: <em>je commençais</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Quand j'étais petit, je jouait dehors.",
+     "right": "Quand j'étais petit, je jouais dehors.",
+     "why": "Con je la terminación es -ais."
+    },
+    {
+     "wrong": "Nous étaions contents.",
+     "right": "Nous étions contents.",
+     "why": "Être: ét- + -ions."
+    },
+    {
+     "wrong": "Je mangais à midi.",
+     "right": "Je mangeais à midi.",
+     "why": "-ger conserva la e antes de a."
+    }
+   ]
+  },
+  {
+   "id": "g-usages",
+   "kind": "grammar",
+   "title": "¿Cuándo se usa el imparfait?",
+   "html": "<table><thead><tr><th>Uso</th><th>Ejemplo</th></tr></thead><tbody><tr><td>descripción</td><td>La maison était grande.</td></tr><tr><td>hábitos del pasado</td><td>Tous les étés, on allait à la mer.</td></tr><tr><td>edad, gustos, sentimientos</td><td>J'avais sept ans et j'adorais les chats.</td></tr><tr><td>clima y situación</td><td>Il faisait chaud.</td></tr></tbody></table><p>Marcadores: <em>quand j'étais petit(e), à cette époque, avant, souvent, toujours, tous les jours, le mercredi</em> (= los miércoles).</p><p>Para comparar antes y ahora: <em>Avant, je détestais les légumes; maintenant, je les aime.</em></p>",
+   "watch": [
+    {
+     "wrong": "Quand j'avais huit ans, je suis allé à l'école à pied tous les jours.",
+     "right": "Quand j'avais huit ans, j'allais à l'école à pied tous les jours.",
+     "why": "Un hábito va en imparfait."
+    },
+    {
+     "wrong": "J'étais dix ans.",
+     "right": "J'avais dix ans.",
+     "why": "La edad se dice con avoir."
+    },
+    {
+     "wrong": "Toujours je jouais au foot.",
+     "right": "Je jouais toujours au foot.",
+     "why": "El adverbio va después del verbo."
+    }
+   ]
+  },
+  {
+   "id": "g-ilyavait",
+   "kind": "grammar",
+   "title": "Il y avait, c'était y la negación",
+   "html": "<p><strong>Il y avait</strong> = había. <strong>C'était</strong> = era. No cambian en plural.</p><table><thead><tr><th>Forma</th><th>Ejemplo</th></tr></thead><tbody><tr><td>il y avait</td><td>Il y avait un grand arbre.</td></tr><tr><td>negación</td><td>Il n'y avait pas de tablette.</td></tr><tr><td>c'était</td><td>C'était génial!</td></tr><tr><td>ne… jamais</td><td>Je ne regardais jamais la télé le matin.</td></tr><tr><td>ne… pas beaucoup</td><td>On n'avait pas beaucoup de devoirs.</td></tr></tbody></table><p>En la negación, <em>un, une, des</em> se convierten en <em>de</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Il y avaient trois chiens.",
+     "right": "Il y avait trois chiens.",
+     "why": "Il y avait es siempre singular."
+    },
+    {
+     "wrong": "Il n'y avait pas des ordinateurs.",
+     "right": "Il n'y avait pas d'ordinateurs.",
+     "why": "Después de pas: de / d'."
+    },
+    {
+     "wrong": "Avait une cour à l'école.",
+     "right": "Il y avait une cour à l'école.",
+     "why": "No se puede omitir il y."
+    }
+   ]
+  },
+  {
+   "id": "v-enfance",
+   "kind": "vocab",
+   "title": "La infancia",
+   "words": [
+    {
+     "id": "w-enfance",
+     "en": "l'enfance (f.)",
+     "es": "la infancia",
+     "example": "J'ai eu une enfance heureuse."
+    },
+    {
+     "id": "w-jouet",
+     "en": "le jouet",
+     "es": "el juguete",
+     "example": "Mon jouet préféré était un robot."
+    },
+    {
+     "id": "w-poupee",
+     "en": "la poupée",
+     "es": "la muñeca",
+     "example": "Elle avait une vieille poupée."
+    },
+    {
+     "id": "w-ballon",
+     "en": "le ballon",
+     "es": "el balón",
+     "example": "On jouait au ballon dans la rue."
+    },
+    {
+     "id": "w-dessinanime",
+     "en": "le dessin animé",
+     "es": "la caricatura",
+     "example": "Je regardais des dessins animés le samedi."
+    },
+    {
+     "id": "w-bd",
+     "en": "la bande dessinée",
+     "es": "el cómic",
+     "example": "Il lisait des bandes dessinées."
+    },
+    {
+     "id": "w-cachecache",
+     "en": "le cache-cache",
+     "es": "las escondidas",
+     "example": "Nous jouions à cache-cache."
+    },
+    {
+     "id": "w-bonbon",
+     "en": "le bonbon",
+     "es": "el dulce",
+     "example": "Ma grand-mère me donnait des bonbons."
+    },
+    {
+     "id": "w-doudou",
+     "en": "le doudou",
+     "es": "el peluche o mantita preferida",
+     "example": "Mon doudou était un lapin."
+    },
+    {
+     "id": "w-betise",
+     "en": "la bêtise",
+     "es": "la travesura",
+     "example": "Je faisais souvent des bêtises."
+    },
+    {
+     "id": "w-sage",
+     "en": "sage",
+     "es": "bien portado",
+     "example": "Ma sœur était très sage."
+    },
+    {
+     "id": "w-timide",
+     "en": "timide",
+     "es": "tímido",
+     "example": "J'étais un enfant timide."
+    },
+    {
+     "id": "w-grandir",
+     "en": "grandir",
+     "es": "crecer",
+     "example": "J'ai grandi dans un village."
+    },
+    {
+     "id": "w-cabane",
+     "en": "la cabane",
+     "es": "la casita de madera",
+     "example": "Il y avait une cabane dans le jardin."
+    }
+   ]
+  },
+  {
+   "id": "v-ecole",
+   "kind": "vocab",
+   "title": "La escuela",
+   "words": [
+    {
+     "id": "w-ecole",
+     "en": "l'école primaire (f.)",
+     "es": "la escuela primaria",
+     "example": "L'école primaire était près de chez moi."
+    },
+    {
+     "id": "w-college",
+     "en": "le collège",
+     "es": "la secundaria",
+     "example": "Au collège, j'avais de bons amis."
+    },
+    {
+     "id": "w-maitre",
+     "en": "la maîtresse",
+     "es": "la maestra (de primaria)",
+     "example": "La maîtresse était très gentille."
+    },
+    {
+     "id": "w-eleve",
+     "en": "l'élève (m./f.)",
+     "es": "el alumno, la alumna",
+     "example": "Il y avait vingt-cinq élèves."
+    },
+    {
+     "id": "w-classe",
+     "en": "la salle de classe",
+     "es": "el salón",
+     "example": "La salle de classe était petite."
+    },
+    {
+     "id": "w-cour",
+     "en": "la cour de récréation",
+     "es": "el patio de recreo",
+     "example": "On courait dans la cour de récréation."
+    },
+    {
+     "id": "w-recre",
+     "en": "la récréation",
+     "es": "el recreo",
+     "example": "La récréation durait quinze minutes."
+    },
+    {
+     "id": "w-cartable",
+     "en": "le cartable",
+     "es": "la mochila escolar",
+     "example": "Mon cartable était très lourd."
+    },
+    {
+     "id": "w-devoirs",
+     "en": "les devoirs (m.)",
+     "es": "la tarea",
+     "example": "Je faisais mes devoirs après le goûter."
+    },
+    {
+     "id": "w-gouter",
+     "en": "le goûter",
+     "es": "la merienda",
+     "example": "Au goûter, je mangeais du pain avec du chocolat."
+    },
+    {
+     "id": "w-cantine",
+     "en": "la cantine",
+     "es": "el comedor escolar",
+     "example": "Je déjeunais à la cantine."
+    },
+    {
+     "id": "w-note",
+     "en": "la note",
+     "es": "la calificación",
+     "example": "J'avais de bonnes notes en maths."
+    },
+    {
+     "id": "w-matiere",
+     "en": "la matière",
+     "es": "la materia",
+     "example": "Ma matière préférée était le dessin."
+    },
+    {
+     "id": "w-cahier",
+     "en": "le cahier",
+     "es": "el cuaderno",
+     "example": "J'oubliais souvent mon cahier."
+    }
+   ]
+  },
+  {
+   "id": "e-souvenirs",
+   "kind": "expressions",
+   "title": "Hablar de recuerdos",
+   "html": "<table><thead><tr><th>Para…</th><th>Di…</th></tr></thead><tbody><tr><td>empezar</td><td>Quand j'étais petit(e)…</td></tr><tr><td>situar en el tiempo</td><td>À cette époque, …</td></tr><tr><td>recordar</td><td>Je me souviens de ma maîtresse.</td></tr><tr><td>preguntar</td><td>Comment tu étais, enfant?</td></tr><tr><td>comparar</td><td>Avant, …, mais maintenant, …</td></tr><tr><td>valorar</td><td>C'était génial! / C'était difficile.</td></tr><tr><td>frecuencia</td><td>souvent · parfois · ne… jamais</td></tr></tbody></table>"
+  },
+  {
+   "id": "s-ais",
+   "kind": "strategy",
+   "title": "Pronunciación: las terminaciones -ais, -ait, -aient",
+   "html": "<ul><li><em>jouais, jouait, jouaient</em> suenan exactamente igual, como [è].</li><li><em>-ions</em> y <em>-iez</em> sí se distinguen: <em>nous jouions, vous jouiez</em>.</li><li><em>j'ai joué</em> (é cerrada) frente a <em>je jouais</em> (è más abierta).</li><li><em>il avait</em> / <em>ils avaient</em>: igual salvo la liaison: <em>ils‿avaient</em> lleva z.</li><li><em>ils étaient</em>: la -ent no se pronuncia.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Pronunciar \"ils jouaient\" con [ent]",
+     "right": "ils jouaient suena [ils jouè]",
+     "why": "La -ent verbal es muda."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Formar el imparfait",
+   "instructions": "Escribe el imparfait del verbo entre paréntesis.",
+   "topic": "g-imparfait",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Quand j'étais petit, je ___ (habiter) à Toluca.",
+     "answers": [
+      "habitais"
+     ],
+     "explain": "Je → -ais."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Mon père ___ (travailler) beaucoup.",
+     "answers": [
+      "travaillait"
+     ],
+     "explain": "Il → -ait."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Nous ___ (avoir) un petit chien.",
+     "answers": [
+      "avions"
+     ],
+     "explain": "Nous → -ions."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Les enfants ___ (finir) l'école à quatre heures.",
+     "answers": [
+      "finissaient"
+     ],
+     "explain": "Raíz finiss- + -aient."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Tu ___ (être) sage en classe?",
+     "answers": [
+      "étais"
+     ],
+     "explain": "Être: ét- + -ais."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Vous ___ (faire) du vélo le dimanche?",
+     "answers": [
+      "faisiez"
+     ],
+     "explain": "Raíz fais- + -iez."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Je mangais des bonbons tous les jours.",
+     "answers": [
+      "Je mangeais des bonbons tous les jours."
+     ],
+     "explain": "-ger: mange- antes de a."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Usos del imparfait",
+   "instructions": "Elige la forma adecuada o completa.",
+   "topic": "g-usages",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "Avant, je ___ les légumes.",
+     "options": [
+      "déteste",
+      "détestais",
+      "détesterai"
+     ],
+     "answer": 1,
+     "explain": "Situación de antes."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Tous les étés, on ___ (aller) chez ma grand-mère.",
+     "answers": [
+      "allait"
+     ],
+     "explain": "Hábito: imparfait."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "Quand elle ___ six ans, elle avait un chat.",
+     "options": [
+      "était",
+      "avait",
+      "faisait"
+     ],
+     "answer": 1,
+     "explain": "Edad con avoir."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Il ___ (faire) très chaud dans ma ville.",
+     "answers": [
+      "faisait"
+     ],
+     "explain": "Clima: imparfait."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Maintenant, j'aime le sport, mais avant, je ___ le sport.",
+     "options": [
+      "n'aimais pas",
+      "n'aime pas",
+      "n'aimerai pas"
+     ],
+     "answer": 0,
+     "explain": "Antes: imparfait."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "À cette époque, ma maison est très petite.",
+     "answers": [
+      "À cette époque, ma maison était très petite."
+     ],
+     "explain": "Descripción en el pasado."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "J'étais huit ans.",
+     "answers": [
+      "J'avais huit ans."
+     ],
+     "explain": "La edad con avoir."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Il y avait y la negación",
+   "instructions": "Completa o corrige.",
+   "topic": "g-ilyavait",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Dans le jardin, il y ___ une cabane.",
+     "answers": [
+      "avait"
+     ],
+     "explain": "Il y avait = había."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "Il n'y avait pas ___ ordinateur chez nous.",
+     "options": [
+      "un",
+      "d'",
+      "des"
+     ],
+     "answer": 1,
+     "explain": "Negación: de → d' ante vocal."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Les vacances à la mer, ___ génial!",
+     "answers": [
+      "c'était"
+     ],
+     "explain": "C'était = era."
+    },
+    {
+     "id": "C4",
+     "type": "fix",
+     "prompt": "Il y avaient beaucoup d'élèves.",
+     "answers": [
+      "Il y avait beaucoup d'élèves."
+     ],
+     "explain": "Invariable."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Je ne regardais ___ la télé avant l'école. (nunca)",
+     "answers": [
+      "jamais"
+     ],
+     "explain": "Ne… jamais."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Il n'y avait pas des jouets électroniques.",
+     "answers": [
+      "Il n'y avait pas de jouets électroniques."
+     ],
+     "explain": "Pas de."
+    },
+    {
+     "id": "C7",
+     "type": "choice",
+     "prompt": "___ une grande cour avec deux arbres.",
+     "options": [
+      "Il y avait",
+      "C'était",
+      "Il était"
+     ],
+     "answer": 0,
+     "explain": "Existencia: il y avait."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "La infancia",
+   "instructions": "Completa con: jouet, cache-cache, bêtises, timide, grandi, bande dessinée, sage.",
+   "topic": "v-enfance",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Mon ___ préféré était un petit train.",
+     "answers": [
+      "jouet"
+     ],
+     "explain": "Juguete."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Nous jouions à ___ dans le jardin: je comptais jusqu'à vingt.",
+     "answers": [
+      "cache-cache"
+     ],
+     "explain": "Las escondidas."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Je faisais beaucoup de ___ et mes parents n'étaient pas contents.",
+     "answers": [
+      "bêtises"
+     ],
+     "explain": "Travesuras."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "J'étais ___: je ne parlais pas aux adultes.",
+     "answers": [
+      "timide"
+     ],
+     "explain": "Tímido."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Ma sœur a ___ à la campagne.",
+     "answers": [
+      "grandi"
+     ],
+     "explain": "Grandir → grandi."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Une histoire avec des dessins et des bulles, c'est une ___.",
+     "answers": [
+      "bande dessinée"
+     ],
+     "explain": "Cómic."
+    },
+    {
+     "id": "D7",
+     "type": "gap",
+     "prompt": "Mon frère était très ___: il obéissait toujours.",
+     "answers": [
+      "sage"
+     ],
+     "explain": "Bien portado."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "La escuela",
+   "instructions": "Elige la palabra correcta.",
+   "topic": "v-ecole",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Je mettais mes cahiers dans mon ___.",
+     "options": [
+      "cartable",
+      "goûter",
+      "cantine"
+     ],
+     "answer": 0,
+     "explain": "Mochila escolar."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "À midi, on mangeait à la ___.",
+     "options": [
+      "cantine",
+      "cour",
+      "matière"
+     ],
+     "answer": 0,
+     "explain": "Comedor."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "La ___ expliquait les leçons avec patience.",
+     "options": [
+      "maîtresse",
+      "note",
+      "récréation"
+     ],
+     "answer": 0,
+     "explain": "Maestra."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Après l'école, je faisais mes ___.",
+     "options": [
+      "devoirs",
+      "élèves",
+      "notes"
+     ],
+     "answer": 0,
+     "explain": "Tarea."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Pendant la récréation, on courait dans la ___.",
+     "options": [
+      "cour",
+      "cantine",
+      "note"
+     ],
+     "answer": 0,
+     "explain": "Patio."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "Ma ___ préférée était l'histoire.",
+     "options": [
+      "matière",
+      "salle",
+      "récréation"
+     ],
+     "answer": 0,
+     "explain": "Materia."
+    },
+    {
+     "id": "E7",
+     "type": "choice",
+     "prompt": "À cinq heures, je prenais mon ___: du pain et du chocolat.",
+     "options": [
+      "goûter",
+      "cartable",
+      "devoir"
+     ],
+     "answer": 0,
+     "explain": "Merienda."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Recuerdos",
+   "instructions": "Completa la expresión.",
+   "topic": "e-souvenirs",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Quand j'___ petite, je voulais être astronaute.",
+     "answers": [
+      "étais"
+     ],
+     "explain": "Quand j'étais petit(e)."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "À cette ___, il n'y avait pas de portable.",
+     "answers": [
+      "époque"
+     ],
+     "explain": "À cette époque."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Je me ___ de ma première maîtresse.",
+     "answers": [
+      "souviens"
+     ],
+     "explain": "Se souvenir de."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "___ tu étais, enfant?",
+     "options": [
+      "Comment",
+      "Combien",
+      "Quel"
+     ],
+     "answer": 0,
+     "explain": "Cómo eras."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "Avant, je buvais du lait; ___, je bois du café.",
+     "options": [
+      "maintenant",
+      "hier",
+      "à cette époque"
+     ],
+     "answer": 0,
+     "explain": "Contraste con hoy."
+    },
+    {
+     "id": "F6",
+     "type": "fix",
+     "prompt": "Je me souviens mon école.",
+     "answers": [
+      "Je me souviens de mon école."
+     ],
+     "explain": "Se souvenir de."
+    },
+    {
+     "id": "F7",
+     "type": "gap",
+     "prompt": "Les anniversaires, ___ magnifique!",
+     "answers": [
+      "c'était"
+     ],
+     "explain": "Valorar en pasado."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Ordena las palabras para formar la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Remets les mots dans l'ordre.",
+     "words": [
+      "jouais",
+      "au",
+      "je",
+      "parc",
+      "souvent"
+     ],
+     "answers": [
+      "Je jouais souvent au parc."
+     ],
+     "explain": "Adverbio después del verbo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Remets les mots dans l'ordre.",
+     "words": [
+      "petit",
+      "quand",
+      "j'étais",
+      "un",
+      "chat",
+      "j'avais"
+     ],
+     "answers": [
+      "Quand j'étais petit j'avais un chat.",
+      "Quand j'avais un chat j'étais petit.",
+      "J'avais un chat quand j'étais petit."
+     ],
+     "explain": "Imparfait en ambas partes."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Remets les mots dans l'ordre.",
+     "words": [
+      "avait",
+      "il",
+      "arbre",
+      "un",
+      "y",
+      "grand"
+     ],
+     "answers": [
+      "Il y avait un grand arbre."
+     ],
+     "explain": "Il y avait + nombre."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Remets les mots dans l'ordre.",
+     "words": [
+      "ne",
+      "nous",
+      "jamais",
+      "la",
+      "regardions",
+      "télé"
+     ],
+     "answers": [
+      "Nous ne regardions jamais la télé."
+     ],
+     "explain": "Ne + verbo + jamais."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Remets les mots dans l'ordre.",
+     "words": [
+      "était",
+      "maîtresse",
+      "très",
+      "ma",
+      "gentille"
+     ],
+     "answers": [
+      "Ma maîtresse était très gentille."
+     ],
+     "explain": "Sujeto + être + adjetivo."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Remets les mots dans l'ordre.",
+     "words": [
+      "faisiez",
+      "qu'est-ce",
+      "que",
+      "vous",
+      "l'été"
+     ],
+     "answers": [
+      "Qu'est-ce que vous faisiez l'été?"
+     ],
+     "explain": "Pregunta con qu'est-ce que."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Traduce las frases.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Cuando yo era niño, vivía en un pueblo.",
+     "answers": [
+      "Quand j'étais petit, j'habitais dans un village.",
+      "Quand j'étais enfant, j'habitais dans un village.",
+      "Quand j'étais petit, je vivais dans un village.",
+      "Quand j'étais enfant, je vivais dans un village."
+     ],
+     "explain": "Imparfait en las dos partes."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Tenía diez años.",
+     "answers": [
+      "J'avais dix ans."
+     ],
+     "explain": "La edad con avoir."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Había muchos árboles.",
+     "answers": [
+      "Il y avait beaucoup d'arbres."
+     ],
+     "explain": "Beaucoup d'."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Jugábamos en el patio. (usa nous)",
+     "answers": [
+      "Nous jouions dans la cour."
+     ],
+     "explain": "Jou- + -ions."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Mi abuela hacía pasteles.",
+     "answers": [
+      "Ma grand-mère faisait des gâteaux.",
+      "Ma grand-mère préparait des gâteaux."
+     ],
+     "explain": "Faire → faisait."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Era muy divertido.",
+     "answers": [
+      "C'était très amusant.",
+      "C'était très drôle."
+     ],
+     "explain": "C'était."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Mezcla de la unidad y de lo que ya sabes.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "Mes cousins ___ tous les week-ends.",
+     "options": [
+      "venaient",
+      "venait",
+      "venions"
+     ],
+     "answer": 0,
+     "explain": "Ils → -aient."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Il y ___ un marché près de l'école.",
+     "answers": [
+      "avait"
+     ],
+     "explain": "Il y avait."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Nous ___ (commencer) la classe à huit heures.",
+     "answers": [
+      "commencions"
+     ],
+     "explain": "Ante -ions no hace falta ç."
+    },
+    {
+     "id": "M4",
+     "type": "fix",
+     "prompt": "Tu avait un vélo rouge.",
+     "answers": [
+      "Tu avais un vélo rouge."
+     ],
+     "explain": "Tu → -ais."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "L'année dernière, je ___ (aller) à Paris en avion. (passé composé, hombre)",
+     "answers": [
+      "suis allé"
+     ],
+     "explain": "Repaso: hecho puntual con être."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "Léa est ___ en train hier.",
+     "options": [
+      "parti",
+      "partie",
+      "partis"
+     ],
+     "answer": 1,
+     "explain": "Repaso: concordancia con être."
+    },
+    {
+     "id": "M7",
+     "type": "choice",
+     "prompt": "Nous nous sommes ___ à sept heures. (grupo mixto)",
+     "options": [
+      "levé",
+      "levés",
+      "levées"
+     ],
+     "answer": 1,
+     "explain": "Repaso: pronominal plural."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "¿Cómo eras de niña?",
+     "answers": [
+      "Comment tu étais enfant?",
+      "Comment étais-tu enfant?",
+      "Comment est-ce que tu étais enfant?",
+      "Comment tu étais quand tu étais petite?",
+      "Comment étais-tu quand tu étais petite?",
+      "Comment étais-tu petite?"
+     ],
+     "explain": "Imparfait de être."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Describe tu infancia (60 a 100 palabras): dónde vivías, cómo eras y qué te gustaba.",
+   "targets": [
+    "imparfait",
+    "il y avait",
+    "infancia"
+   ],
+   "checklist": [
+    "Verbos en imparfait",
+    "Tu edad o una época (Quand j'avais… ans)",
+    "Una frase con il y avait",
+    "Una comparación con ahora",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "Quand j'étais petite, j'habitais dans un quartier calme de Puebla. J'étais timide, mais très curieuse. Chez nous, il y avait un petit jardin avec un citronnier. L'après-midi, je jouais à cache-cache avec mes voisins et je lisais des bandes dessinées. J'adorais les dessins animés du samedi matin. Je n'aimais pas du tout les légumes. Maintenant, je les mange avec plaisir! C'était une époque très heureuse."
+  },
+  {
+   "id": "W2",
+   "prompt": "Cuenta cómo era un día normal en tu escuela primaria (60 a 100 palabras).",
+   "targets": [
+    "hábitos en imparfait",
+    "la escuela"
+   ],
+   "checklist": [
+    "Al menos cinco verbos en imparfait",
+    "Vocabulario de la escuela",
+    "Una frecuencia (souvent, parfois, ne… jamais)",
+    "Una valoración con c'était",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "À l'école primaire, ma journée commençait à huit heures. J'allais à l'école à pied avec ma mère. La maîtresse était sévère, mais juste. Nous faisions des maths, du dessin et de la lecture. À la récréation, on jouait au ballon dans la cour. Je mangeais toujours un sandwich. Parfois, j'oubliais mon cahier. Je ne déjeunais jamais à la cantine. Les devoirs, c'était long, mais j'aimais beaucoup mes amis."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Les souvenirs de Monsieur Morel",
+   "intro": "Lee lo que cuenta un abuelo sobre su infancia y responde.",
+   "paragraphs": [
+    "Quand j'étais petit, j'habitais dans un village près de Tours. La vie était simple. Nous avions une vieille maison avec un grand jardin. Il y avait des poules, un chien qui s'appelait Filou et un pommier où je montais souvent. Mon père travaillait dans une ferme et ma mère vendait des œufs et des légumes au marché le samedi.",
+    "Le matin, je me levais à six heures et demie. J'aidais ma mère et, ensuite, je partais à l'école à pied avec ma sœur Jeanne. Le chemin était long: trois kilomètres! En hiver, il faisait très froid et mes mains étaient rouges. Au printemps, au contraire, nous marchions lentement, nous regardions les fleurs et nous arrivions parfois en retard.",
+    "Notre classe était petite. Il y avait vingt élèves de six à dix ans. Le maître était sévère, mais il expliquait très bien. À la récréation, les garçons jouaient au ballon et les filles sautaient à la corde. Moi, j'aimais beaucoup la géographie parce que je rêvais de voyager.",
+    "Le soir, nous n'avions pas de télévision. Ma grand-mère racontait des histoires et mon père réparait des vélos. Le dimanche, on mangeait une tarte aux pommes. Aujourd'hui, mes petits-enfants ont des tablettes et des jeux vidéo. Moi, je n'avais presque rien, mais je ne m'ennuyais jamais."
+   ],
+   "glossary": [
+    {
+     "en": "la poule",
+     "es": "la gallina"
+    },
+    {
+     "en": "le pommier",
+     "es": "el manzano"
+    },
+    {
+     "en": "le chemin",
+     "es": "el camino"
+    },
+    {
+     "en": "le maître",
+     "es": "el maestro"
+    },
+    {
+     "en": "sauter à la corde",
+     "es": "saltar la cuerda"
+    },
+    {
+     "en": "réparer",
+     "es": "reparar"
+    },
+    {
+     "en": "les petits-enfants",
+     "es": "los nietos"
+    },
+    {
+     "en": "s'ennuyer",
+     "es": "aburrirse"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "M. Morel habitait dans une grande ville.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Vivía en un pueblo."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Comment s'appelait le chien?",
+     "options": [
+      "Filou",
+      "Jeanne",
+      "Morel"
+     ],
+     "answer": 0,
+     "explain": "El perro se llamaba Filou."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Comment allait-il à l'école?",
+     "options": [
+      "En bus",
+      "À pied",
+      "À vélo"
+     ],
+     "answer": 1,
+     "explain": "Iba a pie con su hermana."
+    },
+    {
+     "id": "R4",
+     "type": "gap",
+     "prompt": "Il y avait ___ élèves dans la classe.",
+     "answers": [
+      "vingt",
+      "20"
+     ],
+     "explain": "Veinte alumnos."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Le maître expliquait mal.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Explicaba muy bien."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Qui racontait des histoires?",
+     "options": [
+      "Sa mère",
+      "Sa grand-mère",
+      "Son père"
+     ],
+     "answer": 1,
+     "explain": "La abuela."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Le petit Morel s'ennuyait souvent.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Ne… jamais: nunca se aburría."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "No teníamos televisión. (usa nous)",
+     "answers": [
+      "Nous n'avions pas de télévision.",
+      "Nous n'avions pas de télé."
+     ],
+     "explain": "Pas de."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Tu étais comment, enfant?",
+   "intro": "Escucha a dos amigos hablar de su infancia.",
+   "lines": [
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Karim, tu étais comment quand tu étais petit?"
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Oh, j'étais terrible! Je faisais beaucoup de bêtises."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Toi? Je ne te crois pas."
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Si! Et toi?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Moi, j'étais très sage et un peu timide."
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Tu habitais déjà à Lyon?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Non, à cette époque, nous habitions à la campagne."
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Et qu'est-ce que tu faisais le mercredi?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Je faisais du vélo et je jouais avec mon cousin."
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Moi, je regardais des dessins animés toute la matinée."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Tu aimais l'école?"
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "J'aimais la récréation. Pour les maths, c'était différent!"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Enfant, Karim était…",
+     "options": [
+      "terrible",
+      "sage",
+      "timide"
+     ],
+     "answer": 0,
+     "explain": "Lo dice él mismo."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Chloé était sage et timide.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Lo dice Chloé."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Où habitait Chloé?",
+     "options": [
+      "À Lyon",
+      "À la campagne",
+      "À Paris"
+     ],
+     "answer": 1,
+     "explain": "Vivían en el campo."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Le mercredi, Chloé faisait…",
+     "options": [
+      "du vélo",
+      "du ski",
+      "du théâtre"
+     ],
+     "answer": 0,
+     "explain": "Andaba en bici."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Que regardait Karim?",
+     "options": [
+      "Des films",
+      "Des dessins animés",
+      "Le foot"
+     ],
+     "answer": 1,
+     "explain": "Caricaturas."
+    },
+    {
+     "id": "L6",
+     "type": "gap",
+     "prompt": "Karim aimait la ___.",
+     "answers": [
+      "récréation"
+     ],
+     "explain": "Le gustaba el recreo."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Je faisais beaucoup de bêtises.",
+     "answers": [
+      "Je faisais beaucoup de bêtises."
+     ],
+     "explain": "Faire → faisais."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "J'étais très sage et un peu timide.",
+     "answers": [
+      "J'étais très sage et un peu timide."
+     ],
+     "explain": "Être → étais."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Nous habitions à la campagne.",
+     "answers": [
+      "Nous habitions à la campagne."
+     ],
+     "explain": "Habiter → habitions."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Tu aimais l'école?",
+     "answers": [
+      "Tu aimais l'école?"
+     ],
+     "explain": "Tu → -ais."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta cómo eras de pequeño o pequeña.",
+     "questions": [
+      "Comment tu étais quand tu étais petit?",
+      "Où habitais-tu?",
+      "Qu'est-ce que tu aimais?"
+     ],
+     "model": "Quand j'étais petit, j'étais très actif. J'habitais à Morelia avec mes parents. J'aimais le foot et les bonbons.",
+     "checklist": [
+      "J'étais…",
+      "J'habitais…",
+      "Un gusto en imparfait"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Habla de tu escuela primaria.",
+     "questions": [
+      "Comment était ton école?",
+      "Qui était ta maîtresse ou ton maître?",
+      "Qu'est-ce que tu faisais à la récréation?"
+     ],
+     "model": "Mon école était petite et jolie. Ma maîtresse s'appelait Rosa et elle était très gentille. À la récréation, je jouais avec mes amis.",
+     "checklist": [
+      "Était",
+      "Il y avait",
+      "Un hábito"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Compara tu infancia con tu vida de ahora.",
+     "questions": [
+      "Qu'est-ce que tu faisais le week-end?",
+      "Et maintenant?",
+      "Qu'est-ce qui a changé?"
+     ],
+     "model": "Avant, je regardais des dessins animés le samedi. Maintenant, je travaille ou je fais du sport. Avant, je détestais les légumes; maintenant, je les adore.",
+     "checklist": [
+      "Avant… maintenant",
+      "Imparfait para antes",
+      "Presente para ahora"
+     ]
+    }
+   ],
+   "repeat": [
+    "Quand j'étais petit, j'avais un chien.",
+    "Ils jouaient dans la cour.",
+    "Nous étions très sages.",
+    "Il y avait un grand arbre.",
+    "Vous alliez à l'école à pied?",
+    "C'était une belle époque."
+   ]
+  }
+ }
+}

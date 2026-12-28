@@ -1,0 +1,1393 @@
+{
+ "id": "fr-b2-02",
+ "level": "B2",
+ "n": 2,
+ "title": "La planète",
+ "goals": [
+  "Usar la voz pasiva en distintos tiempos, con su concordancia.",
+  "Elegir entre par y de para introducir el agente o complemento.",
+  "Nominalizar verbos y adjetivos en textos formales y titulares.",
+  "Hablar del clima y de los problemas ambientales.",
+  "Alertar sobre un problema y proponer medidas."
+ ],
+ "learn": [
+  {
+   "id": "g-passif",
+   "kind": "grammar",
+   "title": "La voz pasiva en todos los tiempos",
+   "html": "<p><strong>être</strong> (en el tiempo necesario) + <strong>participio</strong>, que concuerda con el sujeto. El complemento directo de la activa pasa a ser sujeto: <em>La mairie plante des arbres → Des arbres sont plantés par la mairie.</em></p><table><thead><tr><th>Tiempo</th><th>Ejemplo</th></tr></thead><tbody><tr><td>présent</td><td>La forêt est protégée.</td></tr><tr><td>passé composé</td><td>La forêt a été protégée.</td></tr><tr><td>imparfait</td><td>La forêt était protégée.</td></tr><tr><td>futur</td><td>La forêt sera protégée.</td></tr><tr><td>conditionnel</td><td>La forêt serait protégée.</td></tr><tr><td>subjonctif</td><td>Il faut que la forêt soit protégée.</td></tr><tr><td>modal + infinitivo</td><td>La forêt doit être protégée.</td></tr></tbody></table><p>En francés solo pueden ir en pasiva los verbos con complemento directo. Para evitarla se usa mucho <em>on</em> (<em>On a fermé l'usine</em>).</p>",
+   "watch": [
+    {
+     "wrong": "Les rivières ont été pollué.",
+     "right": "Les rivières ont été polluées.",
+     "why": "El participio concuerda con el sujeto: femenino plural."
+    },
+    {
+     "wrong": "Le maire a été demandé de partir.",
+     "right": "On a demandé au maire de partir.",
+     "why": "Demander à quelqu'un no tiene complemento directo de persona: usa on."
+    }
+   ]
+  },
+  {
+   "id": "g-par-de",
+   "kind": "grammar",
+   "title": "El agente: par o de",
+   "html": "<p><strong>par</strong> introduce a quien hace una acción concreta. <strong>de</strong> se usa sobre todo con verbos que describen un estado, un sentimiento o una posición.</p><table><thead><tr><th>par (acción)</th><th>de (estado)</th></tr></thead><tbody><tr><td>L'arbre a été abattu par la tempête.</td><td>La colline est couverte de forêts.</td></tr><tr><td>La loi a été votée par les députés.</td><td>Elle est respectée de tous.</td></tr><tr><td>Le site a été nettoyé par des bénévoles.</td><td>La place est entourée de platanes.</td></tr></tbody></table><p>Verbos con <em>de</em>: <em>couvert, entouré, rempli, composé, accompagné, aimé, connu</em> (en sentido de estado).</p>",
+   "watch": [
+    {
+     "wrong": "La plage est couverte par déchets.",
+     "right": "La plage est couverte de déchets.",
+     "why": "Couvert de + sustantivo sin artículo."
+    },
+    {
+     "wrong": "Le rapport a été écrit de un chercheur.",
+     "right": "Le rapport a été écrit par un chercheur.",
+     "why": "Autor de una acción concreta: par."
+    }
+   ]
+  },
+  {
+   "id": "g-nominal",
+   "kind": "grammar",
+   "title": "Nominalización",
+   "html": "<p>Convertir un verbo o adjetivo en sustantivo es típico de titulares y textos formales: <em>On protège la nature → la protection de la nature.</em></p><table><thead><tr><th>Sufijo</th><th>Género</th><th>Ejemplos</th></tr></thead><tbody><tr><td>-tion / -sion</td><td>femenino</td><td>protéger → la protection ; émettre → l'émission</td></tr><tr><td>-ment</td><td>masculino</td><td>réchauffer → le réchauffement ; changer → le changement</td></tr><tr><td>-age</td><td>masculino</td><td>recycler → le recyclage ; gaspiller → le gaspillage</td></tr><tr><td>-ure</td><td>femenino</td><td>fermer → la fermeture</td></tr><tr><td>-té</td><td>femenino</td><td>rare → la rareté ; biodivers → la biodiversité</td></tr><tr><td>sin sufijo</td><td>varía</td><td>baisser → la baisse ; augmenter → l'augmentation</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "la recyclage",
+     "right": "le recyclage",
+     "why": "Los sustantivos en -age son casi siempre masculinos."
+    },
+    {
+     "wrong": "le protection",
+     "right": "la protection",
+     "why": "Los sustantivos en -tion son femeninos."
+    }
+   ]
+  },
+  {
+   "id": "v-climat",
+   "kind": "vocab",
+   "title": "Clima y medio ambiente",
+   "html": "<p>Los grandes problemas ambientales.</p>",
+   "words": [
+    {
+     "id": "w-rechauffement",
+     "en": "le réchauffement climatique",
+     "es": "el calentamiento global",
+     "example": "Le réchauffement climatique touche toute la planète."
+    },
+    {
+     "id": "w-gaz",
+     "en": "les gaz à effet de serre (m.)",
+     "es": "los gases de efecto invernadero",
+     "example": "Il faut réduire les gaz à effet de serre."
+    },
+    {
+     "id": "w-secheresse",
+     "en": "la sécheresse",
+     "es": "la sequía",
+     "example": "La sécheresse menace les récoltes."
+    },
+    {
+     "id": "w-inondation",
+     "en": "l'inondation (f.)",
+     "es": "la inundación",
+     "example": "Une inondation a coupé la route."
+    },
+    {
+     "id": "w-canicule",
+     "en": "la canicule",
+     "es": "la ola de calor",
+     "example": "La canicule a duré dix jours."
+    },
+    {
+     "id": "w-incendie",
+     "en": "l'incendie (m.)",
+     "es": "el incendio",
+     "example": "L'incendie a détruit la forêt."
+    },
+    {
+     "id": "w-fonte",
+     "en": "la fonte des glaces",
+     "es": "el deshielo",
+     "example": "La fonte des glaces s'accélère."
+    },
+    {
+     "id": "w-niveau",
+     "en": "la montée des eaux",
+     "es": "la subida del nivel del mar",
+     "example": "La montée des eaux inquiète les habitants des côtes."
+    },
+    {
+     "id": "w-biodiversite",
+     "en": "la biodiversité",
+     "es": "la biodiversidad",
+     "example": "La biodiversité est en danger."
+    },
+    {
+     "id": "w-espece",
+     "en": "l'espèce (f.)",
+     "es": "la especie",
+     "example": "Cette espèce est protégée."
+    },
+    {
+     "id": "w-disparition",
+     "en": "la disparition",
+     "es": "la desaparición",
+     "example": "La disparition des abeilles est inquiétante."
+    },
+    {
+     "id": "w-empreinte",
+     "en": "l'empreinte carbone (f.)",
+     "es": "la huella de carbono",
+     "example": "Prendre l'avion augmente l'empreinte carbone."
+    },
+    {
+     "id": "w-source",
+     "en": "la nappe phréatique",
+     "es": "el manto freático",
+     "example": "La nappe phréatique baisse chaque été."
+    }
+   ]
+  },
+  {
+   "id": "v-agir",
+   "kind": "vocab",
+   "title": "Actuar por el planeta",
+   "html": "<p>Verbos y sustantivos para proponer soluciones.</p>",
+   "words": [
+    {
+     "id": "w-preserver",
+     "en": "préserver",
+     "es": "preservar",
+     "example": "Nous devons préserver les zones humides."
+    },
+    {
+     "id": "w-reduire",
+     "en": "réduire",
+     "es": "reducir",
+     "example": "La ville veut réduire ses déchets."
+    },
+    {
+     "id": "w-gaspiller",
+     "en": "gaspiller",
+     "es": "desperdiciar",
+     "example": "Il ne faut pas gaspiller l'eau."
+    },
+    {
+     "id": "w-trier",
+     "en": "trier",
+     "es": "separar la basura",
+     "example": "Chez nous, on trie le verre et le papier."
+    },
+    {
+     "id": "w-deboisement",
+     "en": "la déforestation",
+     "es": "la deforestación",
+     "example": "La déforestation détruit des habitats."
+    },
+    {
+     "id": "w-renouvelable",
+     "en": "les énergies renouvelables (f.)",
+     "es": "las energías renovables",
+     "example": "La région investit dans les énergies renouvelables."
+    },
+    {
+     "id": "w-eolienne",
+     "en": "l'éolienne (f.)",
+     "es": "el aerogenerador",
+     "example": "Des éoliennes ont été installées au large."
+    },
+    {
+     "id": "w-panneau",
+     "en": "le panneau solaire",
+     "es": "el panel solar",
+     "example": "L'école a posé des panneaux solaires."
+    },
+    {
+     "id": "w-interdire",
+     "en": "interdire",
+     "es": "prohibir",
+     "example": "La loi interdit certains emballages."
+    },
+    {
+     "id": "w-taxe",
+     "en": "la taxe",
+     "es": "el impuesto",
+     "example": "Une nouvelle taxe vise les gros pollueurs."
+    },
+    {
+     "id": "w-sensibiliser",
+     "en": "sensibiliser",
+     "es": "concientizar",
+     "example": "Ce film sensibilise le public."
+    },
+    {
+     "id": "w-mesure",
+     "en": "la mesure",
+     "es": "la medida",
+     "example": "Le gouvernement annonce des mesures urgentes."
+    }
+   ]
+  },
+  {
+   "id": "e-alerte",
+   "kind": "expressions",
+   "title": "Alertar y proponer soluciones",
+   "html": "<table><thead><tr><th>Función</th><th>Expresión</th></tr></thead><tbody><tr><td>Alertar</td><td>Il est urgent de… / Si rien n'est fait, …</td></tr><tr><td>Señalar una causa</td><td>C'est dû à… / Cela provient de…</td></tr><tr><td>Señalar una consecuencia</td><td>Cela entraîne… / Il en résulte…</td></tr><tr><td>Proponer</td><td>Il faudrait… / Pourquoi ne pas… ?</td></tr><tr><td>Exigir</td><td>Il est indispensable que + subj.</td></tr><tr><td>Valorar</td><td>C'est un pas dans la bonne direction.</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "C'est dû de la pollution.",
+     "right": "C'est dû à la pollution.",
+     "why": "Dû à, como «debido a»."
+    },
+    {
+     "wrong": "Il est urgent agir.",
+     "right": "Il est urgent d'agir.",
+     "why": "Il est + adjetivo + de + infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "s-participe",
+   "kind": "strategy",
+   "title": "Ortografía: -é, -er y la concordancia",
+   "html": "<p><em>protégé, protégée, protégés, protégées, protéger, protégez</em> suenan igual. Truco: sustituye por <em>vendre / vendu</em>.</p><table><thead><tr><th>Prueba</th><th>Se escribe</th></tr></thead><tbody><tr><td>Il faut protéger (vendre)</td><td>-er: infinitivo</td></tr><tr><td>La zone a été protégée (vendue)</td><td>-é, con concordancia</td></tr><tr><td>Vous protégez (vendez)</td><td>-ez: con vous</td></tr></tbody></table>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Voz pasiva",
+   "instructions": "Completa la pasiva en el tiempo indicado.",
+   "topic": "g-passif",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Chaque année, des milliers d'arbres ___ (être, présent) plantés.",
+     "answers": [
+      "sont"
+     ],
+     "explain": "Sujeto plural en presente: sont."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Hier, l'autoroute a ___ (être, participio) coupée par les inondations.",
+     "answers": [
+      "été"
+     ],
+     "explain": "Passé composé pasivo: a été."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Ces mesures ___ (être, futur) appliquées dès janvier.",
+     "answers": [
+      "seront"
+     ],
+     "explain": "Futuro pasivo: seront."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "La rivière a été ___ (polluer) par une usine.",
+     "answers": [
+      "polluée"
+     ],
+     "explain": "Femenino singular."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Les espèces rares doivent être ___ (protéger).",
+     "answers": [
+      "protégées"
+     ],
+     "explain": "Modal + être + participio concordado."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Autrefois, ces champs ___ (être, imparfait) arrosés à la main.",
+     "answers": [
+      "étaient"
+     ],
+     "explain": "Imparfait pasivo."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Il faut que la forêt ___ (être, subjonctif) préservée.",
+     "answers": [
+      "soit"
+     ],
+     "explain": "Il faut que + subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Par o de",
+   "instructions": "Elige la preposición.",
+   "topic": "g-par-de",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "Le sommet est couvert ___ neige.",
+     "options": [
+      "de",
+      "par",
+      "à"
+     ],
+     "answer": 0,
+     "explain": "Estado: couvert de."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "La loi a été votée ___ les députés.",
+     "options": [
+      "de",
+      "par",
+      "à"
+     ],
+     "answer": 1,
+     "explain": "Acción concreta: par."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "Le village est entouré ___ vignes.",
+     "options": [
+      "de",
+      "avec",
+      "à"
+     ],
+     "answer": 0,
+     "explain": "Entouré de."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "La maison a été détruite ___ un incendie.",
+     "options": [
+      "à",
+      "de",
+      "par"
+     ],
+     "answer": 2,
+     "explain": "Agente de la acción: par."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Le parc était rempli ___ visiteurs.",
+     "options": [
+      "de",
+      "par",
+      "en"
+     ],
+     "answer": 0,
+     "explain": "Rempli de."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "Les déchets ont été ramassés ___ des bénévoles.",
+     "options": [
+      "de",
+      "par",
+      "chez"
+     ],
+     "answer": 1,
+     "explain": "Quien actúa: par."
+    },
+    {
+     "id": "B7",
+     "type": "choice",
+     "prompt": "Cette scientifique est respectée ___ tous ses collègues.",
+     "options": [
+      "de",
+      "à",
+      "chez"
+     ],
+     "answer": 0,
+     "explain": "Sentimiento: de."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Nominalización",
+   "instructions": "Escribe el sustantivo con su artículo.",
+   "topic": "g-nominal",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "protéger → ___ protection",
+     "answers": [
+      "la"
+     ],
+     "explain": "-tion: femenino."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "recycler → le ___",
+     "answers": [
+      "recyclage"
+     ],
+     "explain": "Recyclage, masculino."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "réchauffer → le ___",
+     "answers": [
+      "réchauffement"
+     ],
+     "explain": "-ment, masculino."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "disparaître → la ___",
+     "answers": [
+      "disparition"
+     ],
+     "explain": "La disparition."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "gaspiller → le ___",
+     "answers": [
+      "gaspillage"
+     ],
+     "explain": "-age."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "fermer une usine → la ___ d'une usine",
+     "answers": [
+      "fermeture"
+     ],
+     "explain": "-ure, femenino."
+    },
+    {
+     "id": "C7",
+     "type": "gap",
+     "prompt": "augmenter les prix → l'___ des prix",
+     "answers": [
+      "augmentation"
+     ],
+     "explain": "L'augmentation."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Problemas ambientales",
+   "instructions": "Elige la palabra.",
+   "topic": "v-climat",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Il n'a pas plu depuis trois mois: c'est la ___.",
+     "options": [
+      "inondation",
+      "sécheresse",
+      "fonte"
+     ],
+     "answer": 1,
+     "explain": "Falta de lluvia: sequía."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "Avec 40 degrés pendant une semaine, on parle de ___.",
+     "options": [
+      "canicule",
+      "incendie",
+      "montée"
+     ],
+     "answer": 0,
+     "explain": "Ola de calor."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "Après les pluies, le fleuve a débordé: quelle ___ !",
+     "options": [
+      "espèce",
+      "empreinte",
+      "inondation"
+     ],
+     "answer": 2,
+     "explain": "Desbordamiento: inundación."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "La ___ des glaces fait monter le niveau de la mer.",
+     "answers": [
+      "fonte"
+     ],
+     "explain": "Fonte: derretimiento."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Le dioxyde de carbone est un gaz à effet de ___.",
+     "answers": [
+      "serre"
+     ],
+     "explain": "Serre: invernadero."
+    },
+    {
+     "id": "D6",
+     "type": "choice",
+     "prompt": "Le tigre est une ___ menacée.",
+     "options": [
+      "espèce",
+      "source",
+      "nappe"
+     ],
+     "answer": 0,
+     "explain": "Especie."
+    },
+    {
+     "id": "D7",
+     "type": "gap",
+     "prompt": "Prendre moins l'avion réduit son ___ carbone.",
+     "answers": [
+      "empreinte"
+     ],
+     "explain": "Empreinte: huella."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Soluciones",
+   "instructions": "Elige o completa.",
+   "topic": "v-agir",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Laisser couler l'eau pour rien, c'est ___ cette ressource.",
+     "options": [
+      "trier",
+      "gaspiller",
+      "sensibiliser"
+     ],
+     "answer": 1,
+     "explain": "Desperdiciar."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Le verre va dans une poubelle, le papier dans une autre: on ___.",
+     "options": [
+      "trie",
+      "interdit",
+      "taxe"
+     ],
+     "answer": 0,
+     "explain": "Trier: separar."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "Les énergies ___ viennent du soleil, du vent ou de l'eau.",
+     "answers": [
+      "renouvelables"
+     ],
+     "explain": "Renovables."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Une ___ produit de l'électricité grâce au vent.",
+     "options": [
+      "serre",
+      "éolienne",
+      "taxe"
+     ],
+     "answer": 1,
+     "explain": "Aerogenerador."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "La ville ___ (interdire, présent) les voitures dans le centre.",
+     "answers": [
+      "interdit"
+     ],
+     "explain": "Il/elle interdit."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "Cette campagne veut ___ les jeunes au problème.",
+     "options": [
+      "sensibiliser",
+      "gaspiller",
+      "déborder"
+     ],
+     "answer": 0,
+     "explain": "Sensibiliser à: concientizar."
+    },
+    {
+     "id": "E7",
+     "type": "gap",
+     "prompt": "Nous devons ___ (conservar) les zones humides pour les oiseaux.",
+     "answers": [
+      "préserver",
+      "protéger",
+      "conserver"
+     ],
+     "explain": "Préserver."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Alertar y proponer",
+   "instructions": "Completa la expresión.",
+   "topic": "e-alerte",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Il est urgent ___ agir.",
+     "answers": [
+      "d'"
+     ],
+     "explain": "De + vocal: d'."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "La pollution de l'air est due ___ trafic (à + le).",
+     "answers": [
+      "au"
+     ],
+     "explain": "à + le = au."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "La sécheresse ___ de mauvaises récoltes.",
+     "options": [
+      "provient",
+      "entraîne",
+      "résulte"
+     ],
+     "answer": 1,
+     "explain": "Entraîner: provocar."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "___ rien n'est fait, la situation va empirer.",
+     "options": [
+      "Si",
+      "Que",
+      "Quand bien"
+     ],
+     "answer": 0,
+     "explain": "Si + presente."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Il est indispensable que chacun ___ (faire) un effort.",
+     "answers": [
+      "fasse"
+     ],
+     "explain": "Subjuntivo de faire."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "Pourquoi ne pas ___ des arbres dans la cour ?",
+     "options": [
+      "planté",
+      "plantons",
+      "planter"
+     ],
+     "answer": 2,
+     "explain": "Pourquoi ne pas + infinitivo."
+    },
+    {
+     "id": "F7",
+     "type": "gap",
+     "prompt": "C'est un pas dans la bonne ___.",
+     "answers": [
+      "direction"
+     ],
+     "explain": "Expresión fija."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la oración.",
+   "topic": "g-passif",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "la",
+      "été",
+      "forêt",
+      "a",
+      "détruite"
+     ],
+     "answers": [
+      "La forêt a été détruite"
+     ],
+     "explain": "Passé composé pasivo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "seront",
+      "les",
+      "interdits",
+      "plastiques"
+     ],
+     "answers": [
+      "Les plastiques seront interdits"
+     ],
+     "explain": "Futuro pasivo."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "doit",
+      "l'eau",
+      "être",
+      "économisée"
+     ],
+     "answers": [
+      "L'eau doit être économisée"
+     ],
+     "explain": "Modal + être + participio."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "par",
+      "installés",
+      "la",
+      "panneaux",
+      "sont",
+      "mairie",
+      "les"
+     ],
+     "answers": [
+      "Les panneaux sont installés par la mairie"
+     ],
+     "explain": "Agente con par."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "est",
+      "la",
+      "couverte",
+      "de",
+      "plage",
+      "déchets"
+     ],
+     "answers": [
+      "La plage est couverte de déchets"
+     ],
+     "explain": "Couvert de."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras",
+     "words": [
+      "urgent",
+      "il",
+      "de",
+      "est",
+      "la",
+      "protéger",
+      "nature"
+     ],
+     "answers": [
+      "Il est urgent de protéger la nature"
+     ],
+     "explain": "Il est + adj. + de."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Escribe en francés.",
+   "topic": "g-passif",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "El bosque fue destruido por un incendio.",
+     "answers": [
+      "La forêt a été détruite par un incendie."
+     ],
+     "explain": "Passé composé pasivo, femenino."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Los árboles serán plantados el año que viene.",
+     "answers": [
+      "Les arbres seront plantés l'année prochaine.",
+      "Les arbres seront plantés l'an prochain."
+     ],
+     "explain": "Futuro pasivo."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Hay que proteger la biodiversidad.",
+     "answers": [
+      "Il faut protéger la biodiversité.",
+      "On doit protéger la biodiversité.",
+      "La biodiversité doit être protégée.",
+      "Nous devons protéger la biodiversité."
+     ],
+     "explain": "Il faut + infinitivo."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "La montaña está cubierta de nieve.",
+     "answers": [
+      "La montagne est couverte de neige."
+     ],
+     "explain": "Couvert de."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "El agua no debe desperdiciarse.",
+     "answers": [
+      "L'eau ne doit pas être gaspillée.",
+      "Il ne faut pas gaspiller l'eau.",
+      "On ne doit pas gaspiller l'eau."
+     ],
+     "explain": "Pasiva o on / il faut."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "La protección de la naturaleza es urgente.",
+     "answers": [
+      "La protection de la nature est urgente."
+     ],
+     "explain": "Nominalización: la protection."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Incluye temas anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Des mesures ont été ___ (prendre) par la région.",
+     "answers": [
+      "prises"
+     ],
+     "explain": "Participio de prendre, femenino plural."
+    },
+    {
+     "id": "M2",
+     "type": "fix",
+     "prompt": "Les plages ont été nettoyé par des bénévoles.",
+     "answers": [
+      "Les plages ont été nettoyées par des bénévoles."
+     ],
+     "explain": "Concordancia femenino plural."
+    },
+    {
+     "id": "M3",
+     "type": "fix",
+     "prompt": "Le jardin est rempli par fleurs.",
+     "answers": [
+      "Le jardin est rempli de fleurs."
+     ],
+     "explain": "Rempli de."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "On parle beaucoup ___ (de + le) réchauffement climatique.",
+     "answers": [
+      "du"
+     ],
+     "explain": "de + le = du."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "La nominalisation de « baisser » est ___.",
+     "options": [
+      "le baissement",
+      "la baisse",
+      "la baissure"
+     ],
+     "answer": 1,
+     "explain": "La baisse."
+    },
+    {
+     "id": "M6",
+     "type": "gap",
+     "prompt": "Il est évident que la sécheresse ___ (être) un problème grave.",
+     "answers": [
+      "est"
+     ],
+     "explain": "Repaso: certeza + indicativo."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Je ne pense pas que ces mesures ___ (suffire).",
+     "answers": [
+      "suffisent"
+     ],
+     "explain": "Repaso: opinión negada + subjuntivo."
+    },
+    {
+     "id": "M8",
+     "type": "choice",
+     "prompt": "Je doute que la taxe ___ tout le problème.",
+     "options": [
+      "résout",
+      "résoudra",
+      "résolve"
+     ],
+     "answer": 2,
+     "explain": "Repaso: douter que + subjuntivo."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Redacta una noticia (180–250 palabras) sobre un problema ambiental en una localidad imaginaria y las medidas tomadas.",
+   "targets": [
+    "voz pasiva",
+    "nominalización"
+   ],
+   "checklist": [
+    "Título corto con una nominalización",
+    "Al menos cuatro verbos en pasiva",
+    "Usa par y de",
+    "Explica causa y consecuencia",
+    "Anuncia una medida futura"
+   ],
+   "model": "Fermeture de la plage de Port-Clair : la mer doit être protégée\n\nDepuis lundi, la plage de Port-Clair est interdite au public. Après les fortes pluies de la semaine dernière, le sable a été recouvert de bouteilles, de sacs et de branches. L'eau de la baie a aussi été polluée par les rejets d'une ancienne canalisation. Selon la mairie, ces dégâts sont dus à un réseau mal entretenu et à l'abandon de déchets dans la rivière.\n\nDès mardi, une opération de nettoyage a été organisée. Près de cent bénévoles, accompagnés d'agents municipaux, ont ramassé deux tonnes d'ordures. Plusieurs oiseaux blessés ont été soignés par une association locale.\n\nLa maire, entourée de commerçants inquiets, a promis des mesures rapides. La canalisation sera remplacée avant l'été et des filets seront installés à l'embouchure de la rivière. Une campagne de sensibilisation sera également menée dans les écoles. Les pêcheurs demandent en outre que la qualité de l'eau soit contrôlée chaque semaine et que les résultats soient publiés.\n\nLa réouverture de la plage est prévue dans quinze jours, à la seule condition que les résultats des analyses soient jugés satisfaisants."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe a la alcaldía para proponer dos medidas ecológicas en tu barrio (180–250 palabras).",
+   "targets": [
+    "registro formal",
+    "il faudrait, il est indispensable que"
+   ],
+   "checklist": [
+    "Saludo y despedida formales",
+    "Describe el problema",
+    "Dos propuestas con il faudrait o pourquoi ne pas",
+    "Un il est indispensable que + subjuntivo",
+    "Una frase en pasiva"
+   ],
+   "model": "Madame la Maire,\n\nHabitante du quartier des Tilleuls depuis six ans, je souhaite attirer votre attention sur la chaleur qui y règne en été. Pendant la canicule de juillet, la place centrale, entièrement couverte de béton, était devenue presque impraticable. Les personnes âgées ne sortaient plus et l'aire de jeux restait vide.\n\nJe me permets de vous proposer deux mesures. Tout d'abord, il faudrait planter des arbres autour de la place et dans la cour de l'école. Leur ombre ferait baisser la température et favoriserait le retour des oiseaux. Ensuite, pourquoi ne pas installer des réservoirs pour récupérer l'eau de pluie ? Les jardins pourraient ainsi être arrosés sans gaspiller l'eau potable.\n\nIl est indispensable que les habitants soient consultés avant le début des travaux. Plusieurs voisins sont d'ailleurs prêts à participer à l'entretien et à l'arrosage des nouvelles plantations. Une réunion pourrait être organisée à la rentrée afin de présenter le projet et de recueillir d'autres idées.\n\nJe vous remercie de l'attention que vous porterez à ma demande et vous prie d'agréer, Madame la Maire, l'expression de mes salutations distinguées.\n\nInès Morel"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "La rivière revient",
+   "intro": "Lee el reportaje sobre la recuperación de un río y responde.",
+   "paragraphs": [
+    "Il y a quinze ans, personne n'aurait eu l'idée de se promener au bord de la Vire-Basse, une petite rivière qui traverse la ville imaginaire de Saint-Aubrac. Ses rives étaient couvertes d'ordures et ses eaux, d'une couleur douteuse, étaient évitées par les habitants. Les poissons avaient presque tous disparu. « On nous disait que la rivière était morte », se souvient Paul Girard, un ancien instituteur.",
+    "Les causes étaient connues. Pendant des décennies, les déchets d'une tannerie avaient été rejetés directement dans l'eau. Plus en amont, les pesticides utilisés dans les champs étaient entraînés par la pluie. La fermeture de l'usine n'a pas suffi : le fond de la rivière restait contaminé.",
+    "Tout a changé lorsqu'une association, fondée par quelques riverains, a demandé une étude. Le rapport, rédigé par une équipe de biologistes, a convaincu la région d'agir. Les boues polluées ont été retirées, une station d'épuration a été construite et des haies ont été plantées entre les champs et la rive. Les agriculteurs ont d'abord protesté, car une partie de leurs terres ne pouvait plus être cultivée. Après de longues discussions, des compensations leur ont été accordées.",
+    "Les résultats n'ont pas été immédiats. La première sécheresse a fait craindre le pire et plusieurs arbres ont dû être remplacés. Aujourd'hui, pourtant, vingt espèces de poissons sont recensées par les scientifiques, et la loutre, absente depuis les années soixante-dix, a été observée l'an dernier. Le chemin qui longe l'eau est très fréquenté.",
+    "Faut-il parler de victoire ? Paul Girard reste prudent. « La nature est capable de se réparer, à condition qu'on lui en laisse le temps. » Selon lui, la préservation de la rivière ne sera jamais terminée. Le réchauffement climatique fait baisser le niveau de l'eau chaque été, et de nouveaux efforts seront nécessaires. Les élèves de la ville, eux, sont déjà mobilisés : une fois par mois, des analyses sont effectuées avec leurs professeurs.",
+    "L'expérience de Saint-Aubrac intéresse désormais d'autres communes de la vallée. Des élus sont venus visiter le site et plusieurs questions ont été posées : combien les travaux ont-ils coûté ? Qui les a financés ? La facture, partagée entre la région, la ville et l'État, a été élevée. L'association répond que l'inaction aurait coûté encore plus cher, car l'eau potable de milliers de personnes était menacée. Elle rappelle aussi qu'aucune solution ne peut être copiée telle quelle : chaque rivière a son histoire, ses habitants et ses difficultés."
+   ],
+   "glossary": [
+    {
+     "en": "la rive",
+     "es": "la orilla"
+    },
+    {
+     "en": "la tannerie",
+     "es": "la curtiduría"
+    },
+    {
+     "en": "en amont",
+     "es": "río arriba"
+    },
+    {
+     "en": "les boues (f.)",
+     "es": "los lodos"
+    },
+    {
+     "en": "la haie",
+     "es": "el seto"
+    },
+    {
+     "en": "recenser",
+     "es": "registrar, censar"
+    },
+    {
+     "en": "la loutre",
+     "es": "la nutria"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Il y a quinze ans, les habitants aimaient se promener au bord de la rivière.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Entonces la evitaban."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "D'où venaient les pollutions ?",
+     "options": [
+      "D'une autoroute",
+      "D'une tannerie et des pesticides",
+      "D'un port"
+     ],
+     "answer": 1,
+     "explain": "Curtiduría y campos."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "La fermeture de l'usine a suffi à nettoyer la rivière.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "El fondo seguía contaminado."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Pourquoi les agriculteurs ont-ils protesté ?",
+     "options": [
+      "Ils perdaient une partie de terres cultivables",
+      "La station d'épuration sentait mauvais",
+      "Les loutres mangeaient leurs récoltes"
+     ],
+     "answer": 0,
+     "explain": "Parte de sus tierras ya no se podía cultivar."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "Des ___ ont été plantées entre les champs et la rive.",
+     "answers": [
+      "haies"
+     ],
+     "explain": "Haies: setos."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Que pense Paul Girard ?",
+     "options": [
+      "Que le travail est terminé",
+      "Qu'il faudra continuer à protéger la rivière",
+      "Que la nature ne peut pas se réparer"
+     ],
+     "answer": 1,
+     "explain": "La preservación nunca termina."
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "Los lodos contaminados fueron retirados.",
+     "answers": [
+      "Les boues polluées ont été retirées.",
+      "Les boues contaminées ont été retirées."
+     ],
+     "explain": "Pasiva, femenino plural."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Une émission sur la canicule",
+   "intro": "Escucha la entrevista de radio y responde.",
+   "lines": [
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Bonjour à tous. Aujourd'hui, nous parlons de la canicule avec le climatologue Karim Haddad."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Bonjour. Merci de m'avoir invité."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Cet été, plusieurs records ont été battus. Est-ce vraiment exceptionnel ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Moins qu'avant. Ces épisodes sont devenus plus fréquents à cause du réchauffement."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Quelles sont les conséquences les plus graves ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "La santé d'abord. Les personnes âgées sont particulièrement touchées. Puis les incendies et les récoltes."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Que peut faire une ville ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Beaucoup de choses. Des arbres doivent être plantés et les bâtiments mieux isolés."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "La climatisation n'est-elle pas la solution ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Elle est utile dans les hôpitaux, mais elle consomme de l'énergie et réchauffe les rues."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Et chacun de nous ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Prenez des nouvelles de vos voisins. C'est simple et cela peut sauver des vies."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Merci beaucoup pour ces conseils."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Quel est le métier de Karim ?",
+     "options": [
+      "Médecin",
+      "Climatologue",
+      "Maire"
+     ],
+     "answer": 1,
+     "explain": "Se presenta como climatólogo."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Selon lui, les canicules sont devenues plus fréquentes.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Por el calentamiento."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Qui est particulièrement touché ?",
+     "options": [
+      "Les étudiants",
+      "Les agriculteurs seulement",
+      "Les personnes âgées"
+     ],
+     "answer": 2,
+     "explain": "Lo dice sobre la salud."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Quel est le défaut de la climatisation ?",
+     "options": [
+      "Elle est interdite",
+      "Elle consomme de l'énergie et réchauffe les rues",
+      "Elle ne fonctionne pas dans les hôpitaux"
+     ],
+     "answer": 1,
+     "explain": "Gasta energía y calienta las calles."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Prenez des nouvelles de vos ___.",
+     "answers": [
+      "voisins"
+     ],
+     "explain": "Vecinos."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Que faut-il améliorer dans les bâtiments ?",
+     "options": [
+      "L'isolation",
+      "La décoration",
+      "Les ascenseurs"
+     ],
+     "answer": 0,
+     "explain": "Mejor aislados."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Plusieurs records ont été battus.",
+     "answers": [
+      "Plusieurs records ont été battus."
+     ],
+     "explain": "Battus concuerda con records."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Les personnes âgées sont particulièrement touchées.",
+     "answers": [
+      "Les personnes âgées sont particulièrement touchées."
+     ],
+     "explain": "Femenino plural."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Des arbres doivent être plantés.",
+     "answers": [
+      "Des arbres doivent être plantés."
+     ],
+     "explain": "Modal + pasiva."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Cela peut sauver des vies.",
+     "answers": [
+      "Cela peut sauver des vies."
+     ],
+     "explain": "Pouvoir + infinitivo."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Describe un problema ambiental de tu región: causas y consecuencias.",
+     "questions": [
+      "Quel problème environnemental touche ta région ?",
+      "Quelles en sont les conséquences ?"
+     ],
+     "model": "Dans ma région, le principal problème est la sécheresse. Elle est due au manque de pluie et au gaspillage. Elle entraîne de mauvaises récoltes et des coupures d'eau.",
+     "checklist": [
+      "Nombra el problema",
+      "Da una causa con dû à",
+      "Da una consecuencia con entraîner"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Propón medidas para tu ciudad usando la voz pasiva.",
+     "questions": [
+      "Qu'est-ce qui devrait être fait dans ta ville ?"
+     ],
+     "model": "À mon avis, plus d'arbres devraient être plantés. Les transports publics devraient être améliorés et l'eau de pluie devrait être récupérée.",
+     "checklist": [
+      "Tres medidas",
+      "Modal + être + participio",
+      "Concordancia correcta"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Cuenta qué haces tú para cuidar el planeta y qué podrías hacer mejor.",
+     "questions": [
+      "Que fais-tu pour l'environnement ?",
+      "Que pourrais-tu faire de plus ?"
+     ],
+     "model": "Je trie mes déchets et je prends le bus. Je pourrais manger moins de viande et acheter moins de vêtements neufs.",
+     "checklist": [
+      "Verbos como trier, réduire, gaspiller",
+      "Usa je pourrais",
+      "Explica por qué"
+     ]
+    }
+   ],
+   "repeat": [
+    "La forêt a été détruite.",
+    "Les plastiques seront interdits.",
+    "L'eau doit être économisée.",
+    "La montagne est couverte de neige.",
+    "Il est urgent d'agir.",
+    "Le réchauffement climatique est une réalité."
+   ]
+  }
+ }
+}

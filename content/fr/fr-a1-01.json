@@ -1,0 +1,1470 @@
+{
+ "id": "fr-a1-01",
+ "level": "A1",
+ "n": 1,
+ "title": "Bonjour !",
+ "goals": [
+  "Saludar y despedirte según la hora y la situación.",
+  "Distinguir cuándo usar tu y vous.",
+  "Presentarte y preguntar el nombre con s'appeler.",
+  "Usar être para decir quién eres y de dónde eres, también en negativo.",
+  "Decir nacionalidades en masculino y femenino.",
+  "Contar del 0 al 20 y deletrear tu nombre."
+ ],
+ "learn": [
+  {
+   "id": "g-pronoms",
+   "kind": "grammar",
+   "title": "Pronombres sujeto: tu y vous",
+   "html": "<p>En francés el verbo casi siempre necesita su <strong>sujeto</strong>.</p><table><thead><tr><th>Francés</th><th>Español</th><th>Ejemplo</th></tr></thead><tbody><tr><td>je (j')</td><td>yo</td><td><em>Je suis Léa.</em></td></tr><tr><td>tu</td><td>tú</td><td><em>Tu es français ?</em></td></tr><tr><td>il / elle</td><td>él / ella</td><td><em>Elle est mexicaine.</em></td></tr><tr><td>on</td><td>nosotros (coloquial)</td><td><em>On est amis.</em></td></tr><tr><td>nous</td><td>nosotros</td><td><em>Nous sommes à Paris.</em></td></tr><tr><td>vous</td><td>usted / ustedes</td><td><em>Vous êtes Monsieur Petit ?</em></td></tr><tr><td>ils / elles</td><td>ellos / ellas</td><td><em>Ils sont belges.</em></td></tr></tbody></table><ul><li><strong>tu</strong>: amigos, familia, niños.</li><li><strong>vous</strong>: desconocidos, trato formal y también cualquier grupo.</li><li><strong>on</strong> se conjuga como <em>il</em>: <em>on est</em>.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Suis mexicain.",
+     "right": "Je suis mexicain.",
+     "why": "En francés no se omite el sujeto."
+    },
+    {
+     "wrong": "Bonjour, Madame. Tu es la directrice ?",
+     "right": "Bonjour, Madame. Vous êtes la directrice ?",
+     "why": "Con desconocidos y en trato formal se usa vous."
+    }
+   ]
+  },
+  {
+   "id": "g-etre",
+   "kind": "grammar",
+   "title": "El verbo être (ser / estar)",
+   "html": "<p><strong>Être</strong> sirve para decir quién eres, de dónde eres y dónde estás.</p><table><thead><tr><th>Sujeto</th><th>être</th><th>Ejemplo</th></tr></thead><tbody><tr><td>je</td><td>suis</td><td><em>Je suis étudiant.</em></td></tr><tr><td>tu</td><td>es</td><td><em>Tu es à l'école ?</em></td></tr><tr><td>il / elle / on</td><td>est</td><td><em>Il est canadien.</em></td></tr><tr><td>nous</td><td>sommes</td><td><em>Nous sommes mexicains.</em></td></tr><tr><td>vous</td><td>êtes</td><td><em>Vous êtes français ?</em></td></tr><tr><td>ils / elles</td><td>sont</td><td><em>Elles sont à Lyon.</em></td></tr></tbody></table><ul><li>Negación: <strong>ne</strong> + verbo + <strong>pas</strong>: <em>Je ne suis pas français.</em> Ante vocal, <em>ne</em> se vuelve <em>n'</em>: <em>Il n'est pas là.</em></li><li>Pregunta sencilla: sube la voz: <em>Tu es prêt ?</em></li></ul>",
+   "watch": [
+    {
+     "wrong": "Nous somos mexicains.",
+     "right": "Nous sommes mexicains.",
+     "why": "La forma de nous es sommes."
+    },
+    {
+     "wrong": "Je ne suis français.",
+     "right": "Je ne suis pas français.",
+     "why": "La negación lleva las dos partes: ne ... pas."
+    }
+   ]
+  },
+  {
+   "id": "g-appeler",
+   "kind": "grammar",
+   "title": "Decir el nombre: s'appeler",
+   "html": "<p><strong>S'appeler</strong> significa llamarse. Lleva un pronombre que cambia con la persona.</p><table><thead><tr><th>Persona</th><th>Forma</th><th>Ejemplo</th></tr></thead><tbody><tr><td>je</td><td>je m'appelle</td><td><em>Je m'appelle Inès.</em></td></tr><tr><td>tu</td><td>tu t'appelles</td><td><em>Tu t'appelles comment ?</em></td></tr><tr><td>il / elle</td><td>il s'appelle</td><td><em>Elle s'appelle Chloé.</em></td></tr><tr><td>nous</td><td>nous nous appelons</td><td><em>Nous nous appelons Petit.</em></td></tr><tr><td>vous</td><td>vous vous appelez</td><td><em>Vous vous appelez comment ?</em></td></tr><tr><td>ils / elles</td><td>ils s'appellent</td><td><em>Ils s'appellent Karim et Hugo.</em></td></tr></tbody></table><p>Se escribe con <strong>ll</strong> cuando la e suena abierta (<em>appelle</em>) y con una sola <strong>l</strong> en <em>appelons, appelez</em>. La <em>-s</em> y la <em>-ent</em> finales no suenan.</p>",
+   "watch": [
+    {
+     "wrong": "Je me appelle Thomas.",
+     "right": "Je m'appelle Thomas.",
+     "why": "Ante vocal, me se convierte en m'."
+    },
+    {
+     "wrong": "Mon nom s'appelle Léa.",
+     "right": "Je m'appelle Léa.",
+     "why": "La persona se llama, no el nombre."
+    }
+   ]
+  },
+  {
+   "id": "g-nationalites",
+   "kind": "grammar",
+   "title": "Nacionalidades: masculino y femenino",
+   "html": "<p>Normalmente el femenino añade <strong>-e</strong>; el plural añade <strong>-s</strong>.</p><table><thead><tr><th>Masculino</th><th>Femenino</th><th>Regla</th></tr></thead><tbody><tr><td>mexicain</td><td>mexicaine</td><td>+ e (ahora suena la n)</td></tr><tr><td>français</td><td>française</td><td>+ e (ahora suena la s)</td></tr><tr><td>espagnol</td><td>espagnole</td><td>+ e</td></tr><tr><td>canadien</td><td>canadienne</td><td>-ien → -ienne</td></tr><tr><td>italien</td><td>italienne</td><td>-ien → -ienne</td></tr><tr><td>belge</td><td>belge</td><td>ya termina en -e: no cambia</td></tr></tbody></table><p>Las nacionalidades como adjetivo van en <strong>minúscula</strong>: <em>Elle est française.</em> Los países llevan mayúscula: <em>le Mexique, la France</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Elle est mexicain.",
+     "right": "Elle est mexicaine.",
+     "why": "El adjetivo concuerda en femenino."
+    },
+    {
+     "wrong": "Je suis Mexicain de nationalité et elle est Français.",
+     "right": "Je suis mexicain de nationalité et elle est française.",
+     "why": "Como adjetivo va en minúscula y concuerda."
+    }
+   ]
+  },
+  {
+   "id": "v-salutations",
+   "kind": "vocab",
+   "title": "Saludos y despedidas",
+   "words": [
+    {
+     "id": "w-bonjour",
+     "en": "bonjour",
+     "es": "buenos días, hola",
+     "example": "Bonjour, Madame."
+    },
+    {
+     "id": "w-bonsoir",
+     "en": "bonsoir",
+     "es": "buenas tardes o noches (al llegar)",
+     "example": "Bonsoir, Monsieur."
+    },
+    {
+     "id": "w-salut",
+     "en": "salut",
+     "es": "hola / chao (informal)",
+     "example": "Salut, Hugo !"
+    },
+    {
+     "id": "w-aurevoir",
+     "en": "au revoir",
+     "es": "adiós",
+     "example": "Au revoir et merci."
+    },
+    {
+     "id": "w-bientot",
+     "en": "à bientôt",
+     "es": "hasta pronto",
+     "example": "Merci, à bientôt !"
+    },
+    {
+     "id": "w-demain",
+     "en": "à demain",
+     "es": "hasta mañana",
+     "example": "Salut, à demain !"
+    },
+    {
+     "id": "w-plustard",
+     "en": "à plus tard",
+     "es": "hasta más tarde",
+     "example": "Je pars, à plus tard."
+    },
+    {
+     "id": "w-bonnejournee",
+     "en": "bonne journée",
+     "es": "que tengas buen día",
+     "example": "Au revoir, bonne journée !"
+    },
+    {
+     "id": "w-bonnenuit",
+     "en": "bonne nuit",
+     "es": "buenas noches (al dormir)",
+     "example": "Bonne nuit, Chloé."
+    },
+    {
+     "id": "w-merci",
+     "en": "merci",
+     "es": "gracias",
+     "example": "Merci beaucoup."
+    },
+    {
+     "id": "w-svp",
+     "en": "s'il vous plaît",
+     "es": "por favor (formal)",
+     "example": "Votre nom, s'il vous plaît ?"
+    },
+    {
+     "id": "w-derien",
+     "en": "de rien",
+     "es": "de nada",
+     "example": "Merci ! De rien."
+    },
+    {
+     "id": "w-pardon",
+     "en": "pardon",
+     "es": "perdón",
+     "example": "Pardon, Madame."
+    },
+    {
+     "id": "w-cava",
+     "en": "ça va",
+     "es": "¿qué tal? / bien",
+     "example": "Salut, ça va ?"
+    }
+   ]
+  },
+  {
+   "id": "v-pays",
+   "kind": "vocab",
+   "title": "Países y nacionalidades",
+   "words": [
+    {
+     "id": "w-mexique",
+     "en": "le Mexique",
+     "es": "México",
+     "example": "Je suis de Mexico, au Mexique."
+    },
+    {
+     "id": "w-france",
+     "en": "la France",
+     "es": "Francia",
+     "example": "Paris est en France."
+    },
+    {
+     "id": "w-canada",
+     "en": "le Canada",
+     "es": "Canadá",
+     "example": "Québec est au Canada."
+    },
+    {
+     "id": "w-espagne",
+     "en": "l'Espagne (f.)",
+     "es": "España",
+     "example": "Madrid est en Espagne."
+    },
+    {
+     "id": "w-italie",
+     "en": "l'Italie (f.)",
+     "es": "Italia",
+     "example": "Rome est en Italie."
+    },
+    {
+     "id": "w-belgique",
+     "en": "la Belgique",
+     "es": "Bélgica",
+     "example": "Bruxelles est en Belgique."
+    },
+    {
+     "id": "w-mexicain",
+     "en": "mexicain / mexicaine",
+     "es": "mexicano / mexicana",
+     "example": "Elle est mexicaine."
+    },
+    {
+     "id": "w-francais",
+     "en": "français / française",
+     "es": "francés / francesa",
+     "example": "Il est français."
+    },
+    {
+     "id": "w-canadien",
+     "en": "canadien / canadienne",
+     "es": "canadiense",
+     "example": "Julie est canadienne."
+    },
+    {
+     "id": "w-espagnol",
+     "en": "espagnol / espagnole",
+     "es": "español / española",
+     "example": "Pablo est espagnol."
+    },
+    {
+     "id": "w-italien",
+     "en": "italien / italienne",
+     "es": "italiano / italiana",
+     "example": "Marco est italien."
+    },
+    {
+     "id": "w-belge",
+     "en": "belge",
+     "es": "belga",
+     "example": "Hugo est belge."
+    }
+   ]
+  },
+  {
+   "id": "v-nombres",
+   "kind": "vocab",
+   "title": "Números del 0 al 20",
+   "words": [
+    {
+     "id": "w-zero",
+     "en": "zéro",
+     "es": "cero",
+     "example": "Zéro faute !"
+    },
+    {
+     "id": "w-un",
+     "en": "un, deux, trois",
+     "es": "uno, dos, tres",
+     "example": "Un, deux, trois, partez !"
+    },
+    {
+     "id": "w-quatre",
+     "en": "quatre, cinq, six",
+     "es": "cuatro, cinco, seis",
+     "example": "La salle numéro cinq."
+    },
+    {
+     "id": "w-sept",
+     "en": "sept",
+     "es": "siete",
+     "example": "Elle habite au numéro sept."
+    },
+    {
+     "id": "w-huit",
+     "en": "huit",
+     "es": "ocho",
+     "example": "Huit euros."
+    },
+    {
+     "id": "w-neuf",
+     "en": "neuf",
+     "es": "nueve",
+     "example": "Le bus neuf."
+    },
+    {
+     "id": "w-dix",
+     "en": "dix",
+     "es": "diez",
+     "example": "Dix sur dix !"
+    },
+    {
+     "id": "w-onze",
+     "en": "onze",
+     "es": "once",
+     "example": "La salle onze."
+    },
+    {
+     "id": "w-douze",
+     "en": "douze",
+     "es": "doce",
+     "example": "Douze élèves."
+    },
+    {
+     "id": "w-treize",
+     "en": "treize, quatorze",
+     "es": "trece, catorce",
+     "example": "La page treize."
+    },
+    {
+     "id": "w-quinze",
+     "en": "quinze, seize",
+     "es": "quince, dieciséis",
+     "example": "Le numéro quinze."
+    },
+    {
+     "id": "w-dixsept",
+     "en": "dix-sept, dix-huit, dix-neuf",
+     "es": "diecisiete, dieciocho, diecinueve",
+     "example": "La page dix-huit."
+    },
+    {
+     "id": "w-vingt",
+     "en": "vingt",
+     "es": "veinte",
+     "example": "Vingt personnes."
+    }
+   ]
+  },
+  {
+   "id": "e-presenter",
+   "kind": "expressions",
+   "title": "Presentarse, saludar y deletrear",
+   "html": "<p>Frases útiles para un primer encuentro:</p><table><thead><tr><th>Informal (tu)</th><th>Formal (vous)</th><th>Para qué</th></tr></thead><tbody><tr><td><em>Tu t'appelles comment ?</em></td><td><em>Vous vous appelez comment ?</em></td><td>preguntar el nombre</td></tr><tr><td><em>Comment ça va ?</em></td><td><em>Comment allez-vous ?</em></td><td>¿cómo estás?</td></tr><tr><td><em>Et toi ?</em></td><td><em>Et vous ?</em></td><td>¿y tú / usted?</td></tr><tr><td><em>Tu es d'où ?</em></td><td><em>Vous êtes d'où ?</em></td><td>preguntar el origen</td></tr></tbody></table><p>Responde: <em>Ça va bien, merci.</em> / <em>Enchanté(e).</em> (mucho gusto) / <em>Je suis de Puebla.</em></p><p><strong>Deletrear:</strong> <em>Ça s'écrit comment ?</em> Algunas letras: A (a), E (suena parecido a una o con labios redondeados), É (e), G (yé), J (yi), H (ash), R (er), U (u francesa), W (double vé), Y (i grec).</p>",
+   "watch": [
+    {
+     "wrong": "Comment tu appelles ?",
+     "right": "Comment tu t'appelles ?",
+     "why": "S'appeler necesita su pronombre: tu t'appelles."
+    },
+    {
+     "wrong": "Bonne nuit ! (al llegar a una cena)",
+     "right": "Bonsoir !",
+     "why": "Bonne nuit solo se usa al irse a dormir o despedirse de noche."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Pronombres sujeto",
+   "instructions": "Elige el pronombre correcto.",
+   "topic": "g-pronoms",
+   "items": [
+    {
+     "id": "A1",
+     "type": "choice",
+     "prompt": "Léa est française. ___ est de Lyon.",
+     "options": [
+      "Il",
+      "Elle",
+      "Elles"
+     ],
+     "answer": 1,
+     "explain": "Léa es una mujer: elle."
+    },
+    {
+     "id": "A2",
+     "type": "choice",
+     "prompt": "Karim et Hugo sont amis. ___ sont à Paris.",
+     "options": [
+      "Ils",
+      "Elles",
+      "Il"
+     ],
+     "answer": 0,
+     "explain": "Dos hombres: ils."
+    },
+    {
+     "id": "A3",
+     "type": "choice",
+     "prompt": "Bonjour, Monsieur. ___ êtes Monsieur Moreau ?",
+     "options": [
+      "Tu",
+      "Vous",
+      "Nous"
+     ],
+     "answer": 1,
+     "explain": "Trato formal y forma êtes: vous."
+    },
+    {
+     "id": "A4",
+     "type": "choice",
+     "prompt": "Salut, Chloé ! ___ es prête ?",
+     "options": [
+      "Vous",
+      "Elle",
+      "Tu"
+     ],
+     "answer": 2,
+     "explain": "A una amiga se le habla de tu."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Thomas et moi, ___ sommes belges.",
+     "answers": [
+      "nous"
+     ],
+     "explain": "Thomas y yo = nous."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Inès et Chloé sont canadiennes. ___ sont étudiantes.",
+     "answers": [
+      "Elles"
+     ],
+     "explain": "Grupo solo de mujeres: elles."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "___ suis Hugo. (yo)",
+     "answers": [
+      "Je"
+     ],
+     "explain": "El sujeto yo es je."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "El verbo être",
+   "instructions": "Completa con la forma correcta de être o corrige la oración.",
+   "topic": "g-etre",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Je ___ (être) mexicain.",
+     "answers": [
+      "suis"
+     ],
+     "explain": "Je suis."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Tu ___ (être) à Paris ?",
+     "answers": [
+      "es"
+     ],
+     "explain": "Tu es."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Elle ___ (être) étudiante.",
+     "answers": [
+      "est"
+     ],
+     "explain": "Elle est."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Nous ___ (être) amis.",
+     "answers": [
+      "sommes"
+     ],
+     "explain": "Nous sommes."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "Vous ___ (être) français ?",
+     "answers": [
+      "êtes"
+     ],
+     "explain": "Vous êtes, con acento circunflejo."
+    },
+    {
+     "id": "B6",
+     "type": "gap",
+     "prompt": "Hugo et Léa ___ (être) à l'école.",
+     "answers": [
+      "sont"
+     ],
+     "explain": "Ils sont."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Il ne est pas espagnol.",
+     "answers": [
+      "Il n'est pas espagnol."
+     ],
+     "explain": "Ante vocal, ne se vuelve n'."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "S'appeler",
+   "instructions": "Completa o corrige para decir nombres.",
+   "topic": "g-appeler",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Je ___ (s'appeler) Inès.",
+     "answers": [
+      "m'appelle"
+     ],
+     "explain": "Je m'appelle."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Tu ___ (s'appeler) comment ?",
+     "answers": [
+      "t'appelles"
+     ],
+     "explain": "Tu t'appelles, con -s."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Il ___ (s'appeler) Karim.",
+     "answers": [
+      "s'appelle"
+     ],
+     "explain": "Il s'appelle."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Vous vous ___ (appeler) comment, Madame ?",
+     "answers": [
+      "appelez"
+     ],
+     "explain": "Con vous: appelez, con una sola l."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Nous nous ___ (appeler) Julie et Marc.",
+     "answers": [
+      "appelons"
+     ],
+     "explain": "Con nous: appelons, con una sola l."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Elle se appelle Chloé.",
+     "answers": [
+      "Elle s'appelle Chloé."
+     ],
+     "explain": "Se + vocal = s'."
+    },
+    {
+     "id": "C7",
+     "type": "choice",
+     "prompt": "Mes amis ___ Hugo et Pablo.",
+     "options": [
+      "s'appelle",
+      "s'appellent",
+      "vous appelez"
+     ],
+     "answer": 1,
+     "explain": "Plural (ellos): s'appellent."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Nacionalidades",
+   "instructions": "Escribe la nacionalidad en la forma correcta.",
+   "topic": "g-nationalites",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Pablo est mexicain. Lucía est ___ aussi.",
+     "answers": [
+      "mexicaine"
+     ],
+     "explain": "Femenino: + e."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Marc est français. Julie est ___ aussi.",
+     "answers": [
+      "française"
+     ],
+     "explain": "Femenino: + e."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Paul est canadien. Emma est ___ aussi.",
+     "answers": [
+      "canadienne"
+     ],
+     "explain": "-ien → -ienne."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Sofia est italienne. Marco est ___ aussi.",
+     "answers": [
+      "italien"
+     ],
+     "explain": "Masculino de italienne: italien."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Hugo est belge. Zoé est ___ aussi.",
+     "answers": [
+      "belge"
+     ],
+     "explain": "Belge no cambia en femenino."
+    },
+    {
+     "id": "D6",
+     "type": "fix",
+     "prompt": "Ana est espagnol.",
+     "answers": [
+      "Ana est espagnole."
+     ],
+     "explain": "Femenino: espagnole."
+    },
+    {
+     "id": "D7",
+     "type": "choice",
+     "prompt": "Léa et Inès sont ___.",
+     "options": [
+      "français",
+      "françaises",
+      "française"
+     ],
+     "answer": 1,
+     "explain": "Femenino plural: françaises."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Saludos y despedidas",
+   "instructions": "Elige o escribe la expresión adecuada.",
+   "topic": "v-salutations",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Son las nueve de la mañana y saludas a tu profesora.",
+     "options": [
+      "Bonne nuit, Madame.",
+      "Bonjour, Madame.",
+      "Salut, ma belle."
+     ],
+     "answer": 1,
+     "explain": "De día y con respeto: bonjour."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Te vas a dormir.",
+     "options": [
+      "Bonne nuit !",
+      "Bonsoir !",
+      "Bonjour !"
+     ],
+     "answer": 0,
+     "explain": "Al ir a dormir: bonne nuit."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Saludas a un amigo de forma informal.",
+     "options": [
+      "Au revoir !",
+      "Salut !",
+      "De rien !"
+     ],
+     "answer": 1,
+     "explain": "Informal: salut."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Alguien te dice « Merci beaucoup ». Respondes:",
+     "options": [
+      "Pardon.",
+      "À demain.",
+      "De rien."
+     ],
+     "answer": 2,
+     "explain": "De rien = de nada."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Au revoir, à ___ ! (hasta mañana)",
+     "answers": [
+      "demain"
+     ],
+     "explain": "À demain = hasta mañana."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Votre nom, s'il vous ___ ? (por favor)",
+     "answers": [
+      "plaît"
+     ],
+     "explain": "S'il vous plaît lleva î."
+    },
+    {
+     "id": "E7",
+     "type": "gap",
+     "prompt": "Salut, ça ___ ? (¿qué tal?)",
+     "answers": [
+      "va"
+     ],
+     "explain": "Ça va ?"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Números del 0 al 20",
+   "instructions": "Escribe el número con letras.",
+   "topic": "v-nombres",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "cinq + deux = ___",
+     "answers": [
+      "sept"
+     ],
+     "explain": "5 + 2 = 7."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "trois + trois = ___",
+     "answers": [
+      "six"
+     ],
+     "explain": "3 + 3 = 6."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "dix + un = ___",
+     "answers": [
+      "onze"
+     ],
+     "explain": "11 es onze."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "sept + cinq = ___",
+     "answers": [
+      "douze"
+     ],
+     "explain": "12 es douze."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "huit + huit = ___",
+     "answers": [
+      "seize"
+     ],
+     "explain": "16 es seize."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "dix + huit = ___",
+     "answers": [
+      "dix-huit"
+     ],
+     "explain": "18 es dix-huit, con guion."
+    },
+    {
+     "id": "F7",
+     "type": "gap",
+     "prompt": "quatre + onze = ___",
+     "answers": [
+      "quinze"
+     ],
+     "explain": "15 es quinze."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las oraciones",
+   "instructions": "Pon las palabras en orden.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar una oración o pregunta.",
+     "words": [
+      "m'appelle",
+      "je",
+      "Thomas"
+     ],
+     "answers": [
+      "Je m'appelle Thomas."
+     ],
+     "explain": "Sujeto + pronombre y verbo + nombre."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar una oración o pregunta.",
+     "words": [
+      "suis",
+      "ne",
+      "je",
+      "pas",
+      "français"
+     ],
+     "answers": [
+      "Je ne suis pas français."
+     ],
+     "explain": "ne + verbo + pas."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar una oración o pregunta.",
+     "words": [
+      "comment",
+      "tu",
+      "t'appelles"
+     ],
+     "answers": [
+      "Comment tu t'appelles?",
+      "Tu t'appelles comment?"
+     ],
+     "explain": "La palabra interrogativa puede ir al principio o al final en la lengua hablada."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar una oración o pregunta.",
+     "words": [
+      "est",
+      "mexicaine",
+      "elle"
+     ],
+     "answers": [
+      "Elle est mexicaine."
+     ],
+     "explain": "Sujeto + être + nacionalidad."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar una oración o pregunta.",
+     "words": [
+      "êtes",
+      "vous",
+      "d'où"
+     ],
+     "answers": [
+      "Vous êtes d'où?",
+      "D'où êtes-vous?",
+      "D'où vous êtes?"
+     ],
+     "explain": "D'où = de dónde."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar una oración o pregunta.",
+     "words": [
+      "sommes",
+      "à",
+      "nous",
+      "Paris"
+     ],
+     "answers": [
+      "Nous sommes à Paris."
+     ],
+     "explain": "À + ciudad."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Escribe la oración en francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Buenos días, señora.",
+     "answers": [
+      "Bonjour, Madame."
+     ],
+     "explain": "Bonjour + Madame."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Me llamo Carlos.",
+     "answers": [
+      "Je m'appelle Carlos."
+     ],
+     "explain": "Je m'appelle."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Soy mexicano.",
+     "answers": [
+      "Je suis mexicain."
+     ],
+     "explain": "El sujeto je es obligatorio."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Ella no es francesa.",
+     "answers": [
+      "Elle n'est pas française."
+     ],
+     "explain": "n' + est + pas."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Nosotros somos estudiantes.",
+     "answers": [
+      "Nous sommes étudiants.",
+      "On est étudiants.",
+      "Nous sommes des étudiants.",
+      "Nous sommes étudiantes.",
+      "On est étudiantes."
+     ],
+     "explain": "Con être, la profesión o estado no necesita artículo."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "¿Cómo te llamas?",
+     "answers": [
+      "Comment tu t'appelles?",
+      "Tu t'appelles comment?",
+      "Comment t'appelles-tu?",
+      "Comment est-ce que tu t'appelles?"
+     ],
+     "explain": "Tu t'appelles."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Resuelve ejercicios de toda la unidad.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Bonsoir ! Je ___ (s'appeler) Hugo.",
+     "answers": [
+      "m'appelle"
+     ],
+     "explain": "Je m'appelle."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Julie et moi, nous ___ (être) canadiennes.",
+     "answers": [
+      "sommes"
+     ],
+     "explain": "Julie y yo = nous sommes."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "Un saludo formal a un señor por la noche:",
+     "options": [
+      "Salut, Monsieur.",
+      "Bonsoir, Monsieur.",
+      "Bonne journée, Monsieur."
+     ],
+     "answer": 1,
+     "explain": "Por la noche, al llegar: bonsoir."
+    },
+    {
+     "id": "M4",
+     "type": "fix",
+     "prompt": "Tu est italien ?",
+     "answers": [
+      "Tu es italien?"
+     ],
+     "explain": "Con tu: es."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "Suis de Puebla.",
+     "answers": [
+      "Je suis de Puebla."
+     ],
+     "explain": "El sujeto es obligatorio en francés."
+    },
+    {
+     "id": "M6",
+     "type": "gap",
+     "prompt": "Lucía est du Mexique : elle est ___.",
+     "answers": [
+      "mexicaine"
+     ],
+     "explain": "Femenino."
+    },
+    {
+     "id": "M7",
+     "type": "choice",
+     "prompt": "neuf + onze =",
+     "options": [
+      "dix-neuf",
+      "vingt",
+      "douze"
+     ],
+     "answer": 1,
+     "explain": "9 + 11 = 20: vingt."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Adiós, hasta pronto.",
+     "answers": [
+      "Au revoir, à bientôt."
+     ],
+     "explain": "À bientôt = hasta pronto."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Preséntate en francés (30 a 60 palabras): saluda, di tu nombre, tu nacionalidad, de qué ciudad eres y qué eres (estudiante, etc.). Despídete.",
+   "targets": [
+    "être",
+    "s'appeler",
+    "nacionalidades"
+   ],
+   "checklist": [
+    "Empiezas con un saludo.",
+    "Usas Je m'appelle.",
+    "Usas Je suis con la nacionalidad en la forma correcta.",
+    "Todas las oraciones tienen sujeto.",
+    "Te despides.",
+    "Entre 30 y 60 palabras."
+   ],
+   "model": "Bonjour ! Je m'appelle Sofia. Je suis mexicaine. Je suis de Puebla, au Mexique. Je ne suis pas française, mais je suis étudiante de français. Je suis très contente d'être ici. Au revoir et à bientôt !"
+  },
+  {
+   "id": "W2",
+   "prompt": "Presenta a dos amigos (30 a 60 palabras): sus nombres, sus nacionalidades y de dónde son.",
+   "targets": [
+    "il/elle/ils",
+    "être",
+    "nacionalidades"
+   ],
+   "checklist": [
+    "Presentas a dos personas.",
+    "Usas s'appelle o s'appellent.",
+    "Usas est y sont correctamente.",
+    "Las nacionalidades concuerdan en género y número.",
+    "Al menos una oración negativa.",
+    "Entre 30 y 60 palabras."
+   ],
+   "model": "Voici mes amis. Elle s'appelle Julie. Elle est canadienne, de Montréal. Il s'appelle Marco. Il est italien, mais il n'est pas de Rome : il est de Milan. Julie et Marco sont étudiants. Ils sont très sympathiques."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Le premier jour du cours",
+   "intro": "Lee el mensaje de Inès sobre su nueva clase de francés y contesta.",
+   "paragraphs": [
+    "Salut, maman ! Ça va ? Moi, ça va très bien. Aujourd'hui, c'est le premier jour du cours. Nous sommes douze dans la classe. Le professeur s'appelle Monsieur Laurent. Il est français, de Lyon, et il est très sympathique.",
+    "Ma voisine s'appelle Julie. Elle est canadienne, de Québec. Elle n'est pas timide ! Il y a aussi Marco et Sofia. Ils sont italiens. Pablo est espagnol et Hugo est belge.",
+    "Moi, je suis la seule Mexicaine. Au début, je dis : « Bonjour, je m'appelle Inès, je suis de Guadalajara. » Le professeur répond : « Enchanté, Inès ! Ça s'écrit comment ? » J'épelle : I, N, E accent grave, S.",
+    "Demain, le cours est à neuf heures, dans la salle quinze. Bonne nuit et à bientôt ! Inès"
+   ],
+   "glossary": [
+    {
+     "en": "le premier jour",
+     "es": "el primer día"
+    },
+    {
+     "en": "le cours",
+     "es": "el curso, la clase"
+    },
+    {
+     "en": "sympathique",
+     "es": "simpático, amable"
+    },
+    {
+     "en": "la voisine",
+     "es": "la vecina (aquí: la compañera de al lado)"
+    },
+    {
+     "en": "timide",
+     "es": "tímido"
+    },
+    {
+     "en": "la seule",
+     "es": "la única"
+    },
+    {
+     "en": "j'épelle",
+     "es": "deletreo"
+    },
+    {
+     "en": "la salle",
+     "es": "el salón"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Inès est de quelle ville ?",
+     "options": [
+      "Lyon",
+      "Québec",
+      "Guadalajara"
+     ],
+     "answer": 2,
+     "explain": "Inès dice que es de Guadalajara."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Monsieur Laurent est français.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Es francés, de Lyon."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Julie est très timide.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "El texto dice que no es tímida."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Qui sont italiens ?",
+     "options": [
+      "Pablo et Hugo",
+      "Marco et Sofia",
+      "Julie et Inès"
+     ],
+     "answer": 1,
+     "explain": "Marco y Sofia son italianos."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "Il y a ___ (en lettres) élèves dans la classe.",
+     "answers": [
+      "douze"
+     ],
+     "explain": "Nous sommes douze."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Hugo est ___.",
+     "answers": [
+      "belge"
+     ],
+     "explain": "Hugo est belge."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Le cours de demain est dans la salle…",
+     "options": [
+      "neuf",
+      "quinze",
+      "douze"
+     ],
+     "answer": 1,
+     "explain": "À neuf heures, dans la salle quinze."
+    }
+   ]
+  },
+  "listening": {
+   "title": "À l'accueil",
+   "intro": "Escucha la conversación en la recepción de una escuela de idiomas. Puedes repetirla.",
+   "lines": [
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Bonjour, Monsieur !"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Bonjour, Madame. Je suis un nouvel élève."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Très bien. Vous vous appelez comment ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Je m'appelle Karim Benali."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Benali, ça s'écrit comment ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "B, E, N, A, L, I."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Merci. Vous êtes français ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Non, je ne suis pas français. Je suis belge."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "D'accord. Vous êtes dans la salle douze."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "La salle deux ?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Non, douze ! Avec Madame Petit."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Merci beaucoup. Au revoir !"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "De rien. Bonne journée !"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Karim est…",
+     "options": [
+      "un professeur",
+      "un nouvel élève",
+      "un voisin"
+     ],
+     "answer": 1,
+     "explain": "Dice que es un alumno nuevo."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "La nationalité de Karim :",
+     "options": [
+      "française",
+      "belge",
+      "canadienne"
+     ],
+     "answer": 1,
+     "explain": "Je suis belge."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "La salle de Karim :",
+     "options": [
+      "la salle deux",
+      "la salle dix",
+      "la salle douze"
+     ],
+     "answer": 2,
+     "explain": "Chloé corrige: douze."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Chloé et Karim se parlent avec « vous ».",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Es un trato formal."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "La professeure s'appelle Madame ___.",
+     "answers": [
+      "Petit"
+     ],
+     "explain": "Avec Madame Petit."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "À la fin, Chloé dit :",
+     "options": [
+      "Bonne nuit !",
+      "Bonne journée !",
+      "À demain !"
+     ],
+     "answer": 1,
+     "explain": "Se despide deseando buen día."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Je suis un nouvel élève.",
+     "answers": [
+      "Je suis un nouvel élève."
+     ],
+     "explain": "Nouvel se usa ante vocal."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Vous vous appelez comment ?",
+     "answers": [
+      "Vous vous appelez comment ?"
+     ],
+     "explain": "Vous vous appelez: pronombre repetido."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Je ne suis pas français.",
+     "answers": [
+      "Je ne suis pas français."
+     ],
+     "explain": "ne ... pas."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Merci beaucoup, au revoir !",
+     "answers": [
+      "Merci beaucoup, au revoir !"
+     ],
+     "explain": "Beaucoup termina en p muda."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Preséntate: saluda, di tu nombre, tu nacionalidad y tu ciudad.",
+     "questions": [
+      "Vous vous appelez comment ?",
+      "Vous êtes d'où ?",
+      "Vous êtes français ?"
+     ],
+     "model": "Bonjour ! Je m'appelle Diego. Je suis de Monterrey. Non, je ne suis pas français, je suis mexicain.",
+     "checklist": [
+      "Saludaste.",
+      "Usaste Je m'appelle.",
+      "Usaste Je suis.",
+      "Hiciste una negación completa."
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Saluda a un amigo de manera informal, pregúntale cómo está y despídete.",
+     "questions": [
+      "Salut, ça va ?",
+      "Tu t'appelles comment ?"
+     ],
+     "model": "Salut ! Ça va bien, merci. Et toi ? Je m'appelle Ana. À demain, salut !",
+     "checklist": [
+      "Usaste salut.",
+      "Devolviste la pregunta con Et toi ?",
+      "Te despediste."
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Presenta a una persona: nombre, nacionalidad y ciudad. Deletrea su nombre.",
+     "questions": [
+      "Il ou elle s'appelle comment ?",
+      "Il ou elle est d'où ?",
+      "Ça s'écrit comment ?"
+     ],
+     "model": "Elle s'appelle Léa. Elle est française, de Nantes. Ça s'écrit L, E accent aigu, A.",
+     "checklist": [
+      "Usaste Il/Elle s'appelle.",
+      "La nacionalidad concuerda.",
+      "Deletreaste el nombre."
+     ]
+    }
+   ],
+   "repeat": [
+    "Bonjour, comment allez-vous ?",
+    "Je m'appelle Thomas.",
+    "Vous êtes d'où ?",
+    "Je suis mexicaine.",
+    "Ils sont français.",
+    "Au revoir et à bientôt !"
+   ]
+  }
+ }
+}

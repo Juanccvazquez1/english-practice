@@ -1,0 +1,1513 @@
+{
+ "id": "fr-a1-05",
+ "level": "A1",
+ "n": 5,
+ "title": "Au marché",
+ "goals": [
+  "Hablar de comida y bebida con du, de la, de l', des.",
+  "Negar con ne… pas y pas de.",
+  "Expresar cantidades (un kilo de, beaucoup de, un peu de).",
+  "Comprar en un mercado con je voudrais.",
+  "Preguntar y entender precios en euros."
+ ],
+ "learn": [
+  {
+   "id": "g-partitifs",
+   "kind": "grammar",
+   "title": "Partitivos: du, de la, de l', des",
+   "html": "<p>Cuando hablas de una cantidad <strong>no contada</strong> (algo de pan, agua), en español no pones nada; en francés <strong>necesitas un partitivo</strong>.</p><table><thead><tr><th>Partitivo</th><th>Uso</th><th>Ejemplo</th></tr></thead><tbody><tr><td><strong>du</strong></td><td>masculino</td><td><em>Je mange du pain.</em></td></tr><tr><td><strong>de la</strong></td><td>femenino</td><td><em>Tu bois de la limonade.</em></td></tr><tr><td><strong>de l'</strong></td><td>ante vocal o h muda</td><td><em>Il boit de l'eau.</em></td></tr><tr><td><strong>des</strong></td><td>plural</td><td><em>Nous achetons des tomates.</em></td></tr></tbody></table><p>Con verbos de gusto (<em>aimer, adorer, détester</em>) se usa <strong>le, la, les</strong>: <em>J'aime le fromage.</em></p>",
+   "watch": [
+    {
+     "wrong": "Je mange pain.",
+     "right": "Je mange du pain.",
+     "why": "En francés el sustantivo casi nunca va sin artículo."
+    },
+    {
+     "wrong": "Je bois de le lait.",
+     "right": "Je bois du lait.",
+     "why": "de + le = du. Además, le lait es masculino, aunque en español 'la leche' sea femenino."
+    },
+    {
+     "wrong": "J'aime du chocolat.",
+     "right": "J'aime le chocolat.",
+     "why": "Los gustos generales llevan le, la, les."
+    }
+   ]
+  },
+  {
+   "id": "g-negation",
+   "kind": "grammar",
+   "title": "La negación: ne… pas y pas de",
+   "html": "<p>La negación rodea al verbo: <strong>ne + verbo + pas</strong>. Ante vocal, <em>ne</em> → <em>n'</em>.</p><table><thead><tr><th>Afirmativa</th><th>Negativa</th></tr></thead><tbody><tr><td>Je mange <em>du</em> pain.</td><td>Je <strong>ne</strong> mange <strong>pas de</strong> pain.</td></tr><tr><td>Elle boit <em>de l'</em>eau.</td><td>Elle <strong>ne</strong> boit <strong>pas d'</strong>eau.</td></tr><tr><td>Il y a <em>des</em> pommes.</td><td>Il <strong>n'</strong>y a <strong>pas de</strong> pommes.</td></tr><tr><td>C'est <em>du</em> lait.</td><td>Ce <strong>n'</strong>est <strong>pas du</strong> lait.</td></tr></tbody></table><p>Tras la negación, <em>un, une, du, de la, des</em> pasan a <strong>de / d'</strong>. Excepción: con <em>être</em> no cambian. Y <em>le, la, les</em> nunca cambian: <em>Je n'aime pas le café.</em></p>",
+   "watch": [
+    {
+     "wrong": "Je ne mange pas du pain.",
+     "right": "Je ne mange pas de pain.",
+     "why": "Negación de cantidad: pas de."
+    },
+    {
+     "wrong": "Je ne pas aime le poisson.",
+     "right": "Je n'aime pas le poisson.",
+     "why": "El verbo va entre ne y pas."
+    },
+    {
+     "wrong": "Je n'aime pas de poisson.",
+     "right": "Je n'aime pas le poisson.",
+     "why": "Con los gustos se conserva el artículo definido."
+    }
+   ]
+  },
+  {
+   "id": "g-quantites",
+   "kind": "grammar",
+   "title": "Cantidades + de",
+   "html": "<p>Después de una expresión de cantidad se usa solo <strong>de</strong> (o <strong>d'</strong>), sin artículo.</p><table><thead><tr><th>Cantidad</th><th>Ejemplo</th></tr></thead><tbody><tr><td>beaucoup de (mucho)</td><td><em>beaucoup de fruits</em></td></tr><tr><td>un peu de (un poco de)</td><td><em>un peu de sel</em></td></tr><tr><td>assez de (suficiente)</td><td><em>assez d'argent</em></td></tr><tr><td>un kilo de</td><td><em>un kilo de pommes</em></td></tr><tr><td>une bouteille de</td><td><em>une bouteille d'eau</em></td></tr><tr><td>une douzaine de</td><td><em>une douzaine d'œufs</em></td></tr></tbody></table><p><em>Trop de</em> = demasiado. No uses <em>très</em> con sustantivos.</p>",
+   "watch": [
+    {
+     "wrong": "un kilo des tomates",
+     "right": "un kilo de tomates",
+     "why": "Tras una cantidad: de, sin artículo."
+    },
+    {
+     "wrong": "J'ai très faim et je mange beaucoup des fruits.",
+     "right": "J'ai très faim et je mange beaucoup de fruits.",
+     "why": "Beaucoup de, nunca beaucoup des en este uso."
+    },
+    {
+     "wrong": "beaucoup gens",
+     "right": "beaucoup de gens",
+     "why": "Beaucoup siempre necesita de ante un sustantivo."
+    }
+   ]
+  },
+  {
+   "id": "g-acheter",
+   "kind": "grammar",
+   "title": "Verbos útiles en el mercado: acheter, manger, boire",
+   "html": "<p>Tres verbos para comprar y comer. <em>Acheter</em> cambia <em>e</em> por <em>è</em> cuando la sílaba siguiente es muda; <em>manger</em> conserva la <em>e</em> en <em>nous</em>.</p><table><thead><tr><th>Sujeto</th><th>acheter</th><th>manger</th><th>boire</th></tr></thead><tbody><tr><td>je</td><td>achète</td><td>mange</td><td>bois</td></tr><tr><td>tu</td><td>achètes</td><td>manges</td><td>bois</td></tr><tr><td>il / elle / on</td><td>achète</td><td>mange</td><td>boit</td></tr><tr><td>nous</td><td>achetons</td><td>mangeons</td><td>buvons</td></tr><tr><td>vous</td><td>achetez</td><td>mangez</td><td>buvez</td></tr><tr><td>ils / elles</td><td>achètent</td><td>mangent</td><td>boivent</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Nous mangons du riz.",
+     "right": "Nous mangeons du riz.",
+     "why": "La e mantiene el sonido suave de la g."
+    },
+    {
+     "wrong": "J'achete des œufs.",
+     "right": "J'achète des œufs.",
+     "why": "Acheter lleva acento grave en je, tu, il, ils."
+    },
+    {
+     "wrong": "Ils buvent du jus.",
+     "right": "Ils boivent du jus.",
+     "why": "Boire es irregular: ils boivent."
+    }
+   ]
+  },
+  {
+   "id": "v-aliments",
+   "kind": "vocab",
+   "title": "Alimentos",
+   "words": [
+    {
+     "id": "w-pain",
+     "en": "le pain",
+     "es": "el pan",
+     "example": "J'achète du pain le matin."
+    },
+    {
+     "id": "w-fromage",
+     "en": "le fromage",
+     "es": "el queso",
+     "example": "J'adore le fromage."
+    },
+    {
+     "id": "w-lait",
+     "en": "le lait",
+     "es": "la leche",
+     "example": "Il y a du lait dans le frigo."
+    },
+    {
+     "id": "w-oeuf",
+     "en": "l'œuf (m.)",
+     "es": "el huevo",
+     "example": "Je mange un œuf."
+    },
+    {
+     "id": "w-viande",
+     "en": "la viande",
+     "es": "la carne",
+     "example": "Il ne mange pas de viande."
+    },
+    {
+     "id": "w-poulet",
+     "en": "le poulet",
+     "es": "el pollo",
+     "example": "Nous mangeons du poulet."
+    },
+    {
+     "id": "w-poisson",
+     "en": "le poisson",
+     "es": "el pescado",
+     "example": "Le poisson est très frais."
+    },
+    {
+     "id": "w-riz",
+     "en": "le riz",
+     "es": "el arroz",
+     "example": "Je voudrais un kilo de riz."
+    },
+    {
+     "id": "w-pates",
+     "en": "les pâtes (f.)",
+     "es": "la pasta",
+     "example": "Les enfants aiment les pâtes."
+    },
+    {
+     "id": "w-beurre",
+     "en": "le beurre",
+     "es": "la mantequilla",
+     "example": "Il n'y a pas de beurre."
+    },
+    {
+     "id": "w-sel",
+     "en": "le sel",
+     "es": "la sal",
+     "example": "Un peu de sel, s'il vous plaît."
+    },
+    {
+     "id": "w-sucre",
+     "en": "le sucre",
+     "es": "el azúcar",
+     "example": "Je ne mets pas de sucre."
+    },
+    {
+     "id": "w-eau",
+     "en": "l'eau (f.)",
+     "es": "el agua",
+     "example": "Tu bois de l'eau?"
+    },
+    {
+     "id": "w-jus",
+     "en": "le jus d'orange",
+     "es": "el jugo de naranja",
+     "example": "Je bois du jus d'orange."
+    },
+    {
+     "id": "w-cafe",
+     "en": "le café",
+     "es": "el café",
+     "example": "Mon père boit du café."
+    },
+    {
+     "id": "w-gateau",
+     "en": "le gâteau",
+     "es": "el pastel",
+     "example": "C'est un gâteau au chocolat."
+    }
+   ]
+  },
+  {
+   "id": "v-marche",
+   "kind": "vocab",
+   "title": "Frutas, verduras y cantidades",
+   "words": [
+    {
+     "id": "w-pomme",
+     "en": "la pomme",
+     "es": "la manzana",
+     "example": "Un kilo de pommes, s'il vous plaît."
+    },
+    {
+     "id": "w-banane",
+     "en": "la banane",
+     "es": "el plátano",
+     "example": "Elle mange une banane."
+    },
+    {
+     "id": "w-orange",
+     "en": "l'orange (f.)",
+     "es": "la naranja",
+     "example": "Ces oranges sont bonnes."
+    },
+    {
+     "id": "w-fraise",
+     "en": "la fraise",
+     "es": "la fresa",
+     "example": "J'adore les fraises."
+    },
+    {
+     "id": "w-tomate",
+     "en": "la tomate",
+     "es": "el jitomate",
+     "example": "Il y a des tomates au marché."
+    },
+    {
+     "id": "w-carotte",
+     "en": "la carotte",
+     "es": "la zanahoria",
+     "example": "Je n'aime pas les carottes."
+    },
+    {
+     "id": "w-pommeterre",
+     "en": "la pomme de terre",
+     "es": "la papa",
+     "example": "Deux kilos de pommes de terre."
+    },
+    {
+     "id": "w-salade",
+     "en": "la salade",
+     "es": "la lechuga, la ensalada",
+     "example": "Je voudrais une salade."
+    },
+    {
+     "id": "w-oignon",
+     "en": "l'oignon (m.)",
+     "es": "la cebolla",
+     "example": "Il y a un oignon sur la table."
+    },
+    {
+     "id": "w-legumes",
+     "en": "les légumes (m.)",
+     "es": "las verduras",
+     "example": "Nous mangeons beaucoup de légumes."
+    },
+    {
+     "id": "w-fruits",
+     "en": "les fruits (m.)",
+     "es": "las frutas",
+     "example": "Les fruits sont chers."
+    },
+    {
+     "id": "w-bouteille",
+     "en": "une bouteille de",
+     "es": "una botella de",
+     "example": "Une bouteille d'eau, s'il vous plaît."
+    },
+    {
+     "id": "w-paquet",
+     "en": "un paquet de",
+     "es": "un paquete de",
+     "example": "Un paquet de pâtes."
+    },
+    {
+     "id": "w-douzaine",
+     "en": "une douzaine de",
+     "es": "una docena de",
+     "example": "Une douzaine d'œufs."
+    },
+    {
+     "id": "w-tranche",
+     "en": "une tranche de",
+     "es": "una rebanada de",
+     "example": "Une tranche de pain."
+    }
+   ]
+  },
+  {
+   "id": "e-achats",
+   "kind": "expressions",
+   "title": "Comprar en el mercado",
+   "html": "<p><strong>Je voudrais</strong> es la forma cortés de pedir. Los precios se dicen así: <em>2,50 €</em> = <em>deux euros cinquante</em>.</p>",
+   "words": [
+    {
+     "id": "w-voudrais",
+     "en": "Je voudrais…",
+     "es": "Quisiera…",
+     "example": "Je voudrais un kilo de tomates."
+    },
+    {
+     "id": "w-bonjour",
+     "en": "Vous désirez?",
+     "es": "¿Qué desea?",
+     "example": "Bonjour, madame. Vous désirez?"
+    },
+    {
+     "id": "w-avecceci",
+     "en": "Et avec ceci?",
+     "es": "¿Algo más?",
+     "example": "Voilà vos pommes. Et avec ceci?"
+    },
+    {
+     "id": "w-ceseratout",
+     "en": "C'est tout, merci.",
+     "es": "Es todo, gracias.",
+     "example": "Non, c'est tout, merci."
+    },
+    {
+     "id": "w-combien",
+     "en": "C'est combien?",
+     "es": "¿Cuánto es?",
+     "example": "C'est combien, les fraises?"
+    },
+    {
+     "id": "w-coute",
+     "en": "Ça coûte combien?",
+     "es": "¿Cuánto cuesta?",
+     "example": "Ce fromage, ça coûte combien?"
+    },
+    {
+     "id": "w-euros",
+     "en": "Ça fait dix euros.",
+     "es": "Son diez euros.",
+     "example": "Alors, ça fait dix euros."
+    },
+    {
+     "id": "w-voila",
+     "en": "Voilà.",
+     "es": "Aquí tiene.",
+     "example": "Voilà votre monnaie."
+    },
+    {
+     "id": "w-monnaie",
+     "en": "la monnaie",
+     "es": "el cambio",
+     "example": "Vous avez la monnaie?"
+    },
+    {
+     "id": "w-cher",
+     "en": "C'est cher.",
+     "es": "Es caro.",
+     "example": "Ce poisson, c'est cher."
+    },
+    {
+     "id": "w-pascher",
+     "en": "Ce n'est pas cher.",
+     "es": "No es caro.",
+     "example": "Les carottes, ce n'est pas cher."
+    },
+    {
+     "id": "w-donnez",
+     "en": "Donnez-moi…",
+     "es": "Deme…",
+     "example": "Donnez-moi deux bananes, s'il vous plaît."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Partitivos",
+   "instructions": "Completa con du, de la, de l' o des.",
+   "topic": "g-partitifs",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Au petit-déjeuner, je mange ___ pain.",
+     "answers": [
+      "du"
+     ],
+     "explain": "Pain es masculino."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Tu bois ___ eau?",
+     "answers": [
+      "de l'"
+     ],
+     "explain": "Ante vocal: de l'."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Elle achète ___ viande.",
+     "answers": [
+      "de la"
+     ],
+     "explain": "Viande es femenino."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Nous achetons ___ tomates.",
+     "answers": [
+      "des"
+     ],
+     "explain": "Plural: des."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Il boit ___ lait.",
+     "answers": [
+      "du"
+     ],
+     "explain": "Lait es masculino en francés."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "J'adore ___ fromage.",
+     "options": [
+      "le",
+      "du",
+      "de"
+     ],
+     "answer": 0,
+     "explain": "Con adorer: artículo definido."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Je mange de le poulet.",
+     "answers": [
+      "Je mange du poulet."
+     ],
+     "explain": "de + le = du."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Negación",
+   "instructions": "Completa o corrige.",
+   "topic": "g-negation",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Je ne mange pas ___ viande.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Pas de."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Il n'y a pas ___ oranges.",
+     "answers": [
+      "d'"
+     ],
+     "explain": "Ante vocal: d'."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Nous ___ mangeons pas de poisson.",
+     "answers": [
+      "ne"
+     ],
+     "explain": "ne + verbo + pas."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "Je n'aime pas ___ carottes.",
+     "options": [
+      "les",
+      "de",
+      "des"
+     ],
+     "answer": 0,
+     "explain": "Con gustos se conserva les."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Ce n'est pas ___ lait, c'est de la crème.",
+     "options": [
+      "du",
+      "de",
+      "d'"
+     ],
+     "answer": 0,
+     "explain": "Con être el partitivo no cambia."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Elle ne boit pas du café.",
+     "answers": [
+      "Elle ne boit pas de café."
+     ],
+     "explain": "Tras la negación: de."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Je ne pas mange de sucre.",
+     "answers": [
+      "Je ne mange pas de sucre."
+     ],
+     "explain": "El verbo va entre ne y pas."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Cantidades",
+   "instructions": "Completa las cantidades.",
+   "topic": "g-quantites",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Je voudrais un kilo ___ pommes.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Cantidad + de."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Une bouteille ___ eau, s'il vous plaît.",
+     "answers": [
+      "d'"
+     ],
+     "explain": "Ante vocal: d'."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Nous mangeons beaucoup ___ légumes.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Beaucoup de."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Un ___ de sel, s'il vous plaît. (un poco)",
+     "answers": [
+      "peu"
+     ],
+     "explain": "Un peu de."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "Une ___ d'œufs, c'est douze œufs.",
+     "options": [
+      "douzaine",
+      "bouteille",
+      "tranche"
+     ],
+     "answer": 0,
+     "explain": "Douzaine = docena."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "un paquet des pâtes",
+     "answers": [
+      "un paquet de pâtes"
+     ],
+     "explain": "Sin artículo tras la cantidad."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Il y a beaucoup des gens au marché.",
+     "answers": [
+      "Il y a beaucoup de gens au marché."
+     ],
+     "explain": "Beaucoup de."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Acheter, manger, boire",
+   "instructions": "Conjuga el verbo.",
+   "topic": "g-acheter",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "J'___ (acheter) des fraises.",
+     "answers": [
+      "achète"
+     ],
+     "explain": "Acento grave en je."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Nous ___ (manger) du riz.",
+     "answers": [
+      "mangeons"
+     ],
+     "explain": "Se conserva la e."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Vous ___ (boire) du jus d'orange?",
+     "answers": [
+      "buvez"
+     ],
+     "explain": "Vous buvez."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Mes parents ___ (boire) du café.",
+     "answers": [
+      "boivent"
+     ],
+     "explain": "Ils boivent."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Nous ___ (acheter) le pain à la boulangerie.",
+     "answers": [
+      "achetons"
+     ],
+     "explain": "En nous no lleva acento."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Tu ___ (boire) de l'eau.",
+     "answers": [
+      "bois"
+     ],
+     "explain": "Tu bois."
+    },
+    {
+     "id": "D7",
+     "type": "fix",
+     "prompt": "Elle achete du beurre.",
+     "answers": [
+      "Elle achète du beurre."
+     ],
+     "explain": "Acheter: elle achète."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Alimentos",
+   "instructions": "Elige o escribe la palabra.",
+   "topic": "v-aliments",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "La vache donne du ___.",
+     "options": [
+      "lait",
+      "jus",
+      "sel"
+     ],
+     "answer": 0,
+     "explain": "La vaca da leche."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Dans un sandwich, il y a du ___.",
+     "options": [
+      "pain",
+      "riz",
+      "café"
+     ],
+     "answer": 0,
+     "explain": "El sándwich lleva pan."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Avec les frites, je mets du ___.",
+     "options": [
+      "sel",
+      "lait",
+      "riz"
+     ],
+     "answer": 0,
+     "explain": "Sal en las papas."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Le matin, mon père boit un ___ (café) noir.",
+     "answers": [
+      "café"
+     ],
+     "explain": "Le café."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "La poule donne des ___ (huevos).",
+     "answers": [
+      "œufs",
+      "oeufs"
+     ],
+     "explain": "L'œuf, les œufs."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Pour un anniversaire, on mange un ___ (pastel).",
+     "answers": [
+      "gâteau"
+     ],
+     "explain": "Le gâteau."
+    },
+    {
+     "id": "E7",
+     "type": "choice",
+     "prompt": "Quel aliment est du poisson?",
+     "options": [
+      "le saumon",
+      "le poulet",
+      "le beurre"
+     ],
+     "answer": 0,
+     "explain": "Le saumon es pescado."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "En el mercado",
+   "instructions": "Elige o completa la expresión.",
+   "topic": "e-achats",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Je ___ un kilo de carottes, s'il vous plaît. (quisiera)",
+     "answers": [
+      "voudrais"
+     ],
+     "explain": "Je voudrais."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "El vendedor pregunta si quieres algo más:",
+     "options": [
+      "Et avec ceci?",
+      "C'est combien?",
+      "C'est tout."
+     ],
+     "answer": 0,
+     "explain": "Et avec ceci?"
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "Ya no quieres nada más:",
+     "options": [
+      "C'est tout, merci.",
+      "Vous désirez?",
+      "Ça coûte combien?"
+     ],
+     "answer": 0,
+     "explain": "C'est tout."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Ça coûte ___? — Trois euros.",
+     "answers": [
+      "combien"
+     ],
+     "explain": "Combien = cuánto."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Ça fait cinq ___.",
+     "answers": [
+      "euros"
+     ],
+     "explain": "Plural: euros."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "Dix euros pour un kilo de pommes, c'est ___.",
+     "options": [
+      "cher",
+      "pas cher",
+      "gratuit"
+     ],
+     "answer": 0,
+     "explain": "Caro: cher."
+    },
+    {
+     "id": "F7",
+     "type": "fix",
+     "prompt": "C'est combien les banane?",
+     "answers": [
+      "C'est combien les bananes?"
+     ],
+     "explain": "Plural: les bananes."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las oraciones",
+   "instructions": "Forma oraciones.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "voudrais",
+      "je",
+      "de",
+      "kilo",
+      "un",
+      "tomates"
+     ],
+     "answers": [
+      "Je voudrais un kilo de tomates."
+     ],
+     "explain": "Je voudrais + cantidad."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ne",
+      "je",
+      "mange",
+      "de",
+      "pas",
+      "viande"
+     ],
+     "answers": [
+      "Je ne mange pas de viande."
+     ],
+     "explain": "ne + verbo + pas de."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "boit",
+      "elle",
+      "d'eau",
+      "beaucoup"
+     ],
+     "answers": [
+      "Elle boit beaucoup d'eau."
+     ],
+     "explain": "Beaucoup d'."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "coûte",
+      "ça",
+      "combien"
+     ],
+     "answers": [
+      "Ça coûte combien?",
+      "Combien ça coûte?"
+     ],
+     "explain": "Pregunta por el precio."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "a",
+      "il",
+      "n'y",
+      "de",
+      "pas",
+      "beurre"
+     ],
+     "answers": [
+      "Il n'y a pas de beurre."
+     ],
+     "explain": "Il n'y a pas de."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "du",
+      "achetons",
+      "nous",
+      "et",
+      "fromage",
+      "pain",
+      "du"
+     ],
+     "answers": [
+      "Nous achetons du pain et du fromage.",
+      "Nous achetons du fromage et du pain."
+     ],
+     "explain": "El partitivo se repite."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Escribe la oración en francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Quisiera un poco de queso.",
+     "answers": [
+      "Je voudrais un peu de fromage."
+     ],
+     "explain": "Un peu de."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "No bebo leche.",
+     "answers": [
+      "Je ne bois pas de lait."
+     ],
+     "explain": "Pas de."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Compramos fruta en el mercado.",
+     "answers": [
+      "Nous achetons des fruits au marché.",
+      "On achète des fruits au marché.",
+      "Au marché, nous achetons des fruits.",
+      "Au marché, on achète des fruits."
+     ],
+     "explain": "Des fruits; au marché."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "¿Cuánto es?",
+     "answers": [
+      "C'est combien?",
+      "Combien ça coûte?",
+      "Ça coûte combien?",
+      "Ça fait combien?"
+     ],
+     "explain": "Combien."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "No me gusta el pescado.",
+     "answers": [
+      "Je n'aime pas le poisson."
+     ],
+     "explain": "Gustos: le."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Hay mucho arroz.",
+     "answers": [
+      "Il y a beaucoup de riz."
+     ],
+     "explain": "Beaucoup de."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Mezcla de la unidad y de unidades anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "Je bois ___ eau.",
+     "options": [
+      "de l'",
+      "de la",
+      "du"
+     ],
+     "answer": 0,
+     "explain": "Ante vocal: de l'."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Il ne mange pas ___ pain.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Pas de."
+    },
+    {
+     "id": "M3",
+     "type": "fix",
+     "prompt": "Je voudrais une bouteille du jus.",
+     "answers": [
+      "Je voudrais une bouteille de jus."
+     ],
+     "explain": "Cantidad + de."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Nous ___ (aller) au marché le samedi.",
+     "answers": [
+      "allons"
+     ],
+     "explain": "Aller: nous allons."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "___ un marché sur la place.",
+     "options": [
+      "Il y a",
+      "Il a",
+      "Ils ont"
+     ],
+     "answer": 0,
+     "explain": "Il y a = hay."
+    },
+    {
+     "id": "M6",
+     "type": "translate",
+     "prompt": "La panadería está al lado del supermercado.",
+     "answers": [
+      "La boulangerie est à côté du supermarché."
+     ],
+     "explain": "À côté du."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Ma sœur ___ (avoir) quinze ans et elle adore les fraises.",
+     "answers": [
+      "a"
+     ],
+     "explain": "Edad con avoir."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "Vous ___ (manger) à midi?",
+     "answers": [
+      "mangez"
+     ],
+     "explain": "Vous mangez."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Cuenta qué comes y bebes en un día (30 a 60 palabras). Incluye algo que no comes.",
+   "targets": [
+    "partitivos",
+    "negación",
+    "alimentos"
+   ],
+   "checklist": [
+    "Usaste du, de la, de l' o des al menos tres veces",
+    "Usaste una negación con pas de",
+    "Usaste un verbo como manger o boire",
+    "Escribiste entre 30 y 60 palabras"
+   ],
+   "model": "Le matin, je bois du café et je mange du pain avec du beurre. À midi, je mange du riz, du poulet et des légumes. Le soir, je bois de l'eau et je mange de la salade. Je ne mange pas de viande rouge."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un diálogo corto en el mercado (30 a 60 palabras): pide dos productos, pregunta el precio y despídete.",
+   "targets": [
+    "je voudrais",
+    "cantidades",
+    "combien"
+   ],
+   "checklist": [
+    "Usaste je voudrais",
+    "Usaste dos cantidades con de",
+    "Preguntaste el precio",
+    "Saludaste y te despediste"
+   ],
+   "model": "Bonjour, madame! Je voudrais un kilo de pommes et une bouteille d'eau, s'il vous plaît. — Voilà. Et avec ceci? — C'est tout, merci. C'est combien? — Ça fait quatre euros. — Voilà. Merci, au revoir!"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Le marché du dimanche",
+   "intro": "Lee lo que cuenta Karim sobre el mercado.",
+   "paragraphs": [
+    "Le dimanche matin, Karim va au marché avec sa mère. Le marché est sur la place, en face de la mairie. Il y a beaucoup de monde et beaucoup de couleurs.",
+    "D'abord, ils achètent des fruits et des légumes: un kilo de tomates, deux kilos de pommes de terre et une salade. Les fraises sont très bonnes, mais elles sont chères: cinq euros!",
+    "Après, ils vont chez le marchand de fromage. La mère de Karim achète du fromage et une douzaine d'œufs. Karim adore le fromage, mais il n'aime pas le poisson.",
+    "Ils n'achètent pas de viande, parce que la sœur de Karim ne mange pas de viande. À midi, ils rentrent à la maison et ils préparent une grande salade. C'est délicieux!"
+   ],
+   "glossary": [
+    {
+     "en": "beaucoup de monde",
+     "es": "mucha gente"
+    },
+    {
+     "en": "les couleurs",
+     "es": "los colores"
+    },
+    {
+     "en": "le marchand",
+     "es": "el vendedor"
+    },
+    {
+     "en": "d'abord",
+     "es": "primero"
+    },
+    {
+     "en": "après",
+     "es": "después"
+    },
+    {
+     "en": "ils rentrent",
+     "es": "regresan"
+    },
+    {
+     "en": "parce que",
+     "es": "porque"
+    },
+    {
+     "en": "délicieux",
+     "es": "delicioso"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Quand est-ce que Karim va au marché?",
+     "options": [
+      "Le samedi soir",
+      "Le dimanche matin",
+      "Le lundi matin"
+     ],
+     "answer": 1,
+     "explain": "Le dimanche matin."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Le marché est en face de la mairie.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Sur la place, en face de la mairie."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Combien de kilos de pommes de terre achètent-ils?",
+     "options": [
+      "Un",
+      "Deux",
+      "Cinq"
+     ],
+     "answer": 1,
+     "explain": "Deux kilos."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Les fraises ne sont pas chères.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Elles sont chères."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Karim aime le poisson.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Il n'aime pas le poisson."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "La mère de Karim achète une ___ d'œufs.",
+     "answers": [
+      "douzaine"
+     ],
+     "explain": "Une douzaine d'œufs."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Pourquoi n'achètent-ils pas de viande?",
+     "options": [
+      "La sœur ne mange pas de viande.",
+      "La viande est chère.",
+      "Il n'y a pas de viande."
+     ],
+     "answer": 0,
+     "explain": "La sœur de Karim ne mange pas de viande."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "A Karim le encanta el queso.",
+     "answers": [
+      "Karim adore le fromage."
+     ],
+     "explain": "Adorer + le."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Chez la marchande",
+   "intro": "Escucha a Thomas comprar fruta. Puedes repetir.",
+   "lines": [
+    {
+     "who": "La marchande",
+     "voice": "airy",
+     "text": "Bonjour, monsieur. Vous désirez?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "Bonjour. Je voudrais un kilo de pommes, s'il vous plaît."
+    },
+    {
+     "who": "La marchande",
+     "voice": "airy",
+     "text": "Voilà. Et avec ceci?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "Des bananes. Quatre bananes."
+    },
+    {
+     "who": "La marchande",
+     "voice": "airy",
+     "text": "Très bien. Vous voulez des fraises? Elles sont très bonnes."
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "C'est combien, les fraises?"
+    },
+    {
+     "who": "La marchande",
+     "voice": "airy",
+     "text": "Trois euros la barquette."
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "D'accord, une barquette de fraises."
+    },
+    {
+     "who": "La marchande",
+     "voice": "airy",
+     "text": "C'est tout?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "Est-ce que vous avez du fromage?"
+    },
+    {
+     "who": "La marchande",
+     "voice": "airy",
+     "text": "Ah non, il n'y a pas de fromage ici. Allez chez le fromager."
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "Alors c'est tout. Ça fait combien?"
+    },
+    {
+     "who": "La marchande",
+     "voice": "airy",
+     "text": "Ça fait huit euros, monsieur."
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "Voilà dix euros."
+    },
+    {
+     "who": "La marchande",
+     "voice": "airy",
+     "text": "Et deux euros de monnaie. Merci, au revoir!"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Qu'est-ce que Thomas demande d'abord?",
+     "options": [
+      "Des pommes",
+      "Des bananes",
+      "Des fraises"
+     ],
+     "answer": 0,
+     "explain": "Un kilo de pommes."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Combien de bananes achète-t-il?",
+     "options": [
+      "Deux",
+      "Quatre",
+      "Six"
+     ],
+     "answer": 1,
+     "explain": "Quatre bananes."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Les fraises coûtent ___.",
+     "options": [
+      "deux euros",
+      "trois euros",
+      "huit euros"
+     ],
+     "answer": 1,
+     "explain": "Trois euros la barquette."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "La marchande vend du fromage.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Il n'y a pas de fromage ici."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Au total, ça fait ___ euros.",
+     "answers": [
+      "huit",
+      "8"
+     ],
+     "explain": "Ça fait huit euros."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Je voudrais un kilo de pommes.",
+     "answers": [
+      "Je voudrais un kilo de pommes."
+     ],
+     "explain": "Voudrais suena 'vudré'."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Et avec ceci?",
+     "answers": [
+      "Et avec ceci?"
+     ],
+     "explain": "Fórmula para '¿algo más?'."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "C'est combien, les fraises?",
+     "answers": [
+      "C'est combien, les fraises?"
+     ],
+     "explain": "Fraises: la s final no se pronuncia."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Il n'y a pas de fromage ici.",
+     "answers": [
+      "Il n'y a pas de fromage ici."
+     ],
+     "explain": "Negación: pas de."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Di qué comes y bebes en el desayuno.",
+     "questions": [
+      "Qu'est-ce que tu manges le matin?",
+      "Qu'est-ce que tu bois?"
+     ],
+     "model": "Le matin, je mange du pain avec du beurre et une banane. Je bois du café avec un peu de lait. Je ne bois pas de jus.",
+     "checklist": [
+      "Usa du o de la",
+      "Usa una negación con pas de",
+      "Usa un peu de o beaucoup de"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Compra tres productos en el mercado.",
+     "questions": [
+      "Bonjour, vous désirez?",
+      "Et avec ceci?"
+     ],
+     "model": "Bonjour! Je voudrais un kilo de tomates, une salade et une douzaine d'œufs, s'il vous plaît. C'est tout, merci. Ça fait combien?",
+     "checklist": [
+      "Saluda",
+      "Usa je voudrais",
+      "Pide cantidades",
+      "Pregunta el precio"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Cuenta qué te gusta y qué no te gusta comer.",
+     "questions": [
+      "Tu aimes le poisson?",
+      "Qu'est-ce que tu détestes?"
+     ],
+     "model": "J'adore les fraises et le fromage. J'aime le poulet, mais je n'aime pas le poisson. Je déteste les oignons.",
+     "checklist": [
+      "Usa le, la o les con gustos",
+      "Usa una negación",
+      "Menciona al menos cuatro alimentos"
+     ]
+    }
+   ],
+   "repeat": [
+    "Je voudrais du pain, s'il vous plaît.",
+    "Une bouteille d'eau.",
+    "Je ne mange pas de viande.",
+    "C'est combien?",
+    "Il y a beaucoup de fruits.",
+    "Ça fait deux euros cinquante."
+   ]
+  }
+ }
+}

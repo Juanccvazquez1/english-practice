@@ -1,0 +1,1429 @@
+{
+ "id": "fr-c1-01",
+ "level": "C1",
+ "n": 1,
+ "title": "Nuances",
+ "goals": [
+  "Formar y usar el subjonctif passé.",
+  "Modalizar con il se peut que, il semblerait que, sans doute y peut-être.",
+  "Elegir indicativo o subjuntivo según el grado de certeza.",
+  "Usar el condicional para información no confirmada.",
+  "Matizar opiniones con prudencia y precisión."
+ ],
+ "learn": [
+  {
+   "id": "g-subj-passe",
+   "kind": "grammar",
+   "title": "El subjonctif passé",
+   "html": "<p>Se usa igual que el subjuntivo presente (tras duda, emoción, juicio…), pero la acción ya está <strong>terminada</strong> respecto del verbo principal. Se forma con <strong>avoir</strong> o <strong>être en subjuntivo presente + participio</strong>.</p><table><thead><tr><th>Sujeto</th><th>con avoir</th><th>con être</th></tr></thead><tbody><tr><td>que je / j'</td><td>que j'<strong>aie</strong> compris</td><td>que je <strong>sois</strong> parti(e)</td></tr><tr><td>que tu</td><td>que tu <strong>aies</strong> compris</td><td>que tu <strong>sois</strong> parti(e)</td></tr><tr><td>qu'il / elle</td><td>qu'il <strong>ait</strong> compris</td><td>qu'elle <strong>soit</strong> partie</td></tr><tr><td>que nous</td><td>que nous <strong>ayons</strong> compris</td><td>que nous <strong>soyons</strong> partis(es)</td></tr><tr><td>que vous</td><td>que vous <strong>ayez</strong> compris</td><td>que vous <strong>soyez</strong> parti(e)(s)</td></tr><tr><td>qu'ils / elles</td><td>qu'ils <strong>aient</strong> compris</td><td>qu'elles <strong>soient</strong> parties</td></tr></tbody></table><ul><li><em>Je doute qu'il <strong>ait reçu</strong> le message.</em> (Dudo que haya recibido el mensaje.)</li><li>La concordancia del participio es la misma que en el passé composé: <em>Je regrette qu'elle soit <strong>venue</strong> seule.</em></li><li>También tras <em>bien que, avant que, sans que, à moins que</em>.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Je doute qu'il a compris.",
+     "right": "Je doute qu'il ait compris.",
+     "why": "Tras la duda va subjuntivo: «dudo que haya entendido»."
+    },
+    {
+     "wrong": "Je suis ravi qu'elle a venu.",
+     "right": "Je suis ravi qu'elle soit venue.",
+     "why": "Venir usa être y el participio concuerda; en español siempre usamos «haber»."
+    },
+    {
+     "wrong": "C'est dommage que vous avez raté la réunion.",
+     "right": "C'est dommage que vous ayez raté la réunion.",
+     "why": "C'est dommage que exige subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "g-modal",
+   "kind": "grammar",
+   "title": "Modalizar: posibilidad, apariencia y duda",
+   "html": "<p>Modalizar es mostrar <strong>cuánto crees</strong> lo que dices. Fíjate en el modo que pide cada expresión.</p><table><thead><tr><th>Expresión</th><th>Modo</th><th>Ejemplo</th></tr></thead><tbody><tr><td>il se peut que / il est possible que</td><td>subjuntivo</td><td><em>Il se peut qu'elle <strong>soit</strong> en retard.</em></td></tr><tr><td>il est peu probable que</td><td>subjuntivo</td><td><em>Il est peu probable qu'il <strong>vienne</strong>.</em></td></tr><tr><td>il semble que</td><td>subjuntivo (normalmente)</td><td><em>Il semble que les prix <strong>aient</strong> baissé.</em></td></tr><tr><td>il semblerait que</td><td>subjuntivo o indicativo</td><td><em>Il semblerait que ce <strong>soit</strong> vrai.</em></td></tr><tr><td>il me semble que</td><td>indicativo</td><td><em>Il me semble que tu <strong>as</strong> raison.</em></td></tr><tr><td>il est probable que</td><td>indicativo</td><td><em>Il est probable qu'il <strong>viendra</strong>.</em></td></tr></tbody></table><ul><li><strong>Sans doute</strong> significa «probablemente», no «sin duda». «Sin duda alguna» es <em>sans aucun doute</em>.</li><li>Al inicio de la frase, <em>sans doute</em> y <em>peut-être</em> piden inversión (<em>Peut-être a-t-il oublié</em>) o <em>que</em> (<em>Peut-être qu'il a oublié</em>).</li><li>El <strong>condicional</strong> marca información no confirmada: <em>Le ministre <strong>aurait démissionné</strong></em> (al parecer dimitió).</li></ul>",
+   "watch": [
+    {
+     "wrong": "Il se peut qu'il est malade.",
+     "right": "Il se peut qu'il soit malade.",
+     "why": "Il se peut que pide subjuntivo."
+    },
+    {
+     "wrong": "Peut-être il a oublié.",
+     "right": "Peut-être qu'il a oublié.",
+     "why": "Peut-être al inicio necesita que o inversión; no basta como «quizá» en español."
+    },
+    {
+     "wrong": "Il est probable qu'il vienne demain.",
+     "right": "Il est probable qu'il viendra demain.",
+     "why": "Probable que + indicativo, a diferencia de «es probable que venga»."
+    }
+   ]
+  },
+  {
+   "id": "g-certitude",
+   "kind": "grammar",
+   "title": "La escala de certeza: indicativo o subjuntivo",
+   "html": "<p>Regla práctica: si presentas algo como <strong>real o muy probable</strong>, indicativo; si es <strong>dudoso o solo posible</strong>, subjuntivo.</p><table><thead><tr><th>Grado</th><th>Expresiones</th><th>Modo</th></tr></thead><tbody><tr><td>Certeza</td><td>il est certain que, il est évident que, nul doute que</td><td>indicativo (tras <em>nul doute que</em> también subjuntivo)</td></tr><tr><td>Probabilidad</td><td>il est probable que, je suppose que, je parie que</td><td>indicativo</td></tr><tr><td>Posibilidad</td><td>il est possible que, il arrive que</td><td>subjuntivo</td></tr><tr><td>Duda</td><td>je doute que, il n'est pas sûr que</td><td>subjuntivo</td></tr><tr><td>Negación de opinión</td><td>je ne crois pas que</td><td>subjuntivo</td></tr></tbody></table><ul><li><em>Je ne pense pas que ce <strong>soit</strong> une bonne idée.</em> / <em>Je pense que c'<strong>est</strong> une bonne idée.</em></li><li><em>Je me doute que</em> = «me imagino que» (indicativo). <em>Je doute que</em> = «dudo que» (subjuntivo).</li></ul>",
+   "watch": [
+    {
+     "wrong": "Je me doute qu'il soit fatigué.",
+     "right": "Je me doute qu'il est fatigué.",
+     "why": "Se douter significa «imaginarse», no «dudar»."
+    },
+    {
+     "wrong": "Il n'est pas certain que le projet sera accepté.",
+     "right": "Il n'est pas certain que le projet soit accepté.",
+     "why": "La certeza negada pide subjuntivo, aunque en español digamos «que se acepte» o «que se aceptará»."
+    }
+   ]
+  },
+  {
+   "id": "v-certitude",
+   "kind": "vocab",
+   "title": "Certeza y duda",
+   "words": [
+    {
+     "id": "w-certitude-1",
+     "en": "la certitude",
+     "es": "la certeza",
+     "example": "Je n'ai aucune certitude sur ce point."
+    },
+    {
+     "id": "w-certitude-2",
+     "en": "le doute",
+     "es": "la duda",
+     "example": "Ses explications laissent un doute."
+    },
+    {
+     "id": "w-certitude-3",
+     "en": "l'hypothèse (f.)",
+     "es": "la hipótesis",
+     "example": "Ce n'est qu'une hypothèse."
+    },
+    {
+     "id": "w-certitude-4",
+     "en": "la vraisemblance",
+     "es": "la verosimilitud",
+     "example": "La vraisemblance de ce récit est faible."
+    },
+    {
+     "id": "w-certitude-5",
+     "en": "vraisemblable",
+     "es": "verosímil, probable",
+     "example": "C'est l'explication la plus vraisemblable."
+    },
+    {
+     "id": "w-certitude-6",
+     "en": "douteux",
+     "es": "dudoso",
+     "example": "Ce chiffre me paraît douteux."
+    },
+    {
+     "id": "w-certitude-7",
+     "en": "incontestable",
+     "es": "indiscutible",
+     "example": "Le progrès est incontestable."
+    },
+    {
+     "id": "w-certitude-8",
+     "en": "soupçonner",
+     "es": "sospechar",
+     "example": "Je soupçonne qu'il ne dit pas tout."
+    },
+    {
+     "id": "w-certitude-9",
+     "en": "présumer",
+     "es": "presumir, suponer",
+     "example": "Je présume que vous êtes au courant."
+    },
+    {
+     "id": "w-certitude-10",
+     "en": "prétendre",
+     "es": "afirmar (sin pruebas)",
+     "example": "Il prétend avoir tout vu."
+    },
+    {
+     "id": "w-certitude-11",
+     "en": "démentir",
+     "es": "desmentir",
+     "example": "L'entreprise a démenti la rumeur."
+    },
+    {
+     "id": "w-certitude-12",
+     "en": "avérer (s'avérer)",
+     "es": "resultar",
+     "example": "La nouvelle s'est avérée fausse."
+    },
+    {
+     "id": "w-certitude-13",
+     "en": "la rumeur",
+     "es": "el rumor",
+     "example": "La rumeur circule depuis lundi."
+    },
+    {
+     "id": "w-certitude-14",
+     "en": "l'indice (m.)",
+     "es": "el indicio, la pista",
+     "example": "Un seul indice ne suffit pas."
+    }
+   ]
+  },
+  {
+   "id": "v-nuance",
+   "kind": "vocab",
+   "title": "Palabras para matizar",
+   "words": [
+    {
+     "id": "w-nuance-1",
+     "en": "apparemment",
+     "es": "al parecer",
+     "example": "Apparemment, la séance est annulée."
+    },
+    {
+     "id": "w-nuance-2",
+     "en": "vraisemblablement",
+     "es": "probablemente",
+     "example": "Il arrivera vraisemblablement ce soir."
+    },
+    {
+     "id": "w-nuance-3",
+     "en": "éventuellement",
+     "es": "llegado el caso, posiblemente",
+     "example": "On pourrait éventuellement reporter la date."
+    },
+    {
+     "id": "w-nuance-4",
+     "en": "forcément",
+     "es": "necesariamente",
+     "example": "Plus cher ne veut pas forcément dire meilleur."
+    },
+    {
+     "id": "w-nuance-5",
+     "en": "en quelque sorte",
+     "es": "en cierto modo",
+     "example": "C'est, en quelque sorte, un nouveau départ."
+    },
+    {
+     "id": "w-nuance-6",
+     "en": "à première vue",
+     "es": "a primera vista",
+     "example": "À première vue, le plan tient debout."
+    },
+    {
+     "id": "w-nuance-7",
+     "en": "dans une certaine mesure",
+     "es": "en cierta medida",
+     "example": "Vous avez raison, dans une certaine mesure."
+    },
+    {
+     "id": "w-nuance-8",
+     "en": "pour autant",
+     "es": "sin embargo, por ello",
+     "example": "Il est doué, sans être infaillible pour autant."
+    },
+    {
+     "id": "w-nuance-9",
+     "en": "à vrai dire",
+     "es": "a decir verdad",
+     "example": "À vrai dire, je n'en sais rien."
+    },
+    {
+     "id": "w-nuance-10",
+     "en": "du moins",
+     "es": "al menos (es decir)",
+     "example": "C'est fini, du moins je l'espère."
+    },
+    {
+     "id": "w-nuance-11",
+     "en": "la nuance",
+     "es": "el matiz",
+     "example": "Il y a une nuance importante."
+    },
+    {
+     "id": "w-nuance-12",
+     "en": "nuancer",
+     "es": "matizar",
+     "example": "Il faut nuancer ce jugement."
+    }
+   ]
+  },
+  {
+   "id": "e-nuancer",
+   "kind": "expressions",
+   "title": "Opinar con prudencia",
+   "html": "<table><thead><tr><th>Función</th><th>Expresión</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Prudencia</td><td>J'aurais tendance à penser que…</td><td><em>J'aurais tendance à penser qu'il a raison.</em></td></tr><tr><td>Apariencia</td><td>Tout porte à croire que…</td><td><em>Tout porte à croire qu'ils ont renoncé.</em></td></tr><tr><td>Reserva</td><td>Rien ne prouve que… (+ subj.)</td><td><em>Rien ne prouve qu'il ait menti.</em></td></tr><tr><td>Concesión suave</td><td>Je veux bien que… (+ subj.), mais…</td><td><em>Je veux bien qu'il soit prudent, mais il exagère.</em></td></tr><tr><td>Límite</td><td>Pour autant que je sache,…</td><td><em>Pour autant que je sache, rien n'est décidé.</em></td></tr><tr><td>Certeza</td><td>Il ne fait aucun doute que…</td><td><em>Il ne fait aucun doute que le climat change.</em></td></tr></tbody></table>"
+  },
+  {
+   "id": "s-homophones",
+   "kind": "strategy",
+   "title": "Ortografía: aie, aies, ait, aient y es, est",
+   "html": "<p>En el subjuntivo de <em>avoir</em>, cuatro formas suenan casi igual [ɛ]. Solo el sujeto te dice cómo escribirlas.</p><table><thead><tr><th>Forma</th><th>Ejemplo</th></tr></thead><tbody><tr><td>que j'<strong>aie</strong></td><td><em>Il faut que j'aie fini.</em></td></tr><tr><td>que tu <strong>aies</strong></td><td><em>Je doute que tu aies lu.</em></td></tr><tr><td>qu'il <strong>ait</strong></td><td><em>Bien qu'il ait plu.</em></td></tr><tr><td>qu'ils <strong>aient</strong></td><td><em>Avant qu'ils aient signé.</em></td></tr></tbody></table><ul><li>Truco: cambia el sujeto a <em>nous</em>. Si oyes <em>ayons</em>, es subjuntivo de avoir: <em>qu'il ait → que nous ayons</em>.</li><li><em>Ait</em> (subjuntivo) no es <em>est</em> (indicativo de être): <em>qu'il ait dit / il est parti</em>.</li></ul>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Forma el subjonctif passé",
+   "instructions": "Escribe el verbo entre paréntesis en subjonctif passé.",
+   "topic": "g-subj-passe",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Je doute qu'il ___ (comprendre) la consigne.",
+     "answers": [
+      "ait compris"
+     ],
+     "explain": "Duda + subjuntivo pasado con avoir."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "C'est dommage que vous ___ (manquer) le début.",
+     "answers": [
+      "ayez manqué"
+     ],
+     "explain": "Vous → ayez."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Je suis ravie qu'elle ___ (venir) malgré la pluie.",
+     "answers": [
+      "soit venue"
+     ],
+     "explain": "Venir usa être; participio en femenino."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Il se peut qu'ils ___ (partir) avant l'aube.",
+     "answers": [
+      "soient partis"
+     ],
+     "explain": "Être + concordancia masculina plural."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Bien que j'___ (lire) le rapport, plusieurs points m'échappent.",
+     "answers": [
+      "aie lu"
+     ],
+     "explain": "J' → aie."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Je ne pense pas que tu ___ (avoir) le temps de tout vérifier hier.",
+     "answers": [
+      "aies eu"
+     ],
+     "explain": "Tu → aies + eu."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Nous regrettons que la réunion ___ (être) annulée la semaine dernière.",
+     "answers": [
+      "ait été"
+     ],
+     "explain": "Être en pasado: ait été."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Subjuntivo, presente o pasado",
+   "instructions": "Elige la forma correcta.",
+   "topic": "g-subj-passe",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "Je suis surpris qu'il ___ hier sans prévenir.",
+     "options": [
+      "soit parti",
+      "ait parti",
+      "est parti"
+     ],
+     "answer": 0,
+     "explain": "Partir usa être y la emoción pide subjuntivo."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "Attends qu'elle ___ avant de partir : elle est encore en route.",
+     "options": [
+      "soit arrivée",
+      "est arrivée",
+      "a arrivé"
+     ],
+     "answer": 0,
+     "explain": "Attendre que + subjuntivo."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "C'est le seul témoignage que nous ___ recueilli jusqu'ici.",
+     "options": [
+      "ayons",
+      "avons eu",
+      "soyons"
+     ],
+     "answer": 0,
+     "explain": "Tras «le seul… que» es habitual el subjuntivo."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "Il est parti sans qu'on l'___.",
+     "options": [
+      "ait remarqué",
+      "a remarqué",
+      "avait remarqué"
+     ],
+     "answer": 0,
+     "explain": "Sans que + subjuntivo."
+    },
+    {
+     "id": "B5",
+     "type": "fix",
+     "prompt": "Je doute qu'elles ont reçu notre lettre.",
+     "answers": [
+      "Je doute qu'elles aient reçu notre lettre."
+     ],
+     "explain": "Duda + subjuntivo: aient."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Je suis content que tu as réussi ton entretien.",
+     "answers": [
+      "Je suis content que tu aies réussi ton entretien."
+     ],
+     "explain": "Emoción + subjuntivo: aies."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Bien qu'ils ont travaillé toute la nuit, rien n'est prêt.",
+     "answers": [
+      "Bien qu'ils aient travaillé toute la nuit, rien n'est prêt."
+     ],
+     "explain": "Bien que + subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Modaliza",
+   "instructions": "Completa con la forma correcta.",
+   "topic": "g-modal",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Il se peut que la direction ___ (changer, présent) d'avis.",
+     "answers": [
+      "change"
+     ],
+     "explain": "Il se peut que + subjuntivo presente."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Il est peu probable qu'il ___ (pouvoir) nous recevoir.",
+     "answers": [
+      "puisse"
+     ],
+     "explain": "Poca probabilidad + subjuntivo."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Il est probable qu'elle ___ (revenir, futur simple) lundi.",
+     "answers": [
+      "reviendra"
+     ],
+     "explain": "Probable que + indicativo."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "D'après la radio, l'incendie ___ (faire, conditionnel passé) deux blessés ; rien n'est confirmé.",
+     "answers": [
+      "aurait fait"
+     ],
+     "explain": "Condicional de información no confirmada."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "« Il viendra sans doute » signifie :",
+     "options": [
+      "il viendra probablement",
+      "il viendra, c'est absolument sûr",
+      "il ne viendra pas"
+     ],
+     "answer": 0,
+     "explain": "Sans doute = probablemente."
+    },
+    {
+     "id": "C6",
+     "type": "choice",
+     "prompt": "Peut-être ___ raison.",
+     "options": [
+      "a-t-il",
+      "il a",
+      "qu'a-t-il"
+     ],
+     "answer": 0,
+     "explain": "Peut-être inicial + inversión."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Sans doute que il a raté son train.",
+     "answers": [
+      "Sans doute qu'il a raté son train."
+     ],
+     "explain": "Que + il se elide."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "El modo según la expresión",
+   "instructions": "Elige la opción correcta.",
+   "topic": "g-modal",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Il me semble que vous ___ déjà ce film.",
+     "options": [
+      "connaissez",
+      "connaissiez",
+      "ayez connu"
+     ],
+     "answer": 0,
+     "explain": "Il me semble que + indicativo."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "Il semble que la situation ___ améliorée.",
+     "options": [
+      "se soit",
+      "se soient",
+      "s'ait"
+     ],
+     "answer": 0,
+     "explain": "Il semble que + subjuntivo; pronominal con être."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "Le suspect ___ quitté le pays, selon une source non confirmée.",
+     "options": [
+      "aurait",
+      "a sûrement",
+      "aie"
+     ],
+     "answer": 0,
+     "explain": "Condicional = al parecer."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "Il est possible que nous ___ en retard.",
+     "options": [
+      "soyons",
+      "sommes",
+      "serons"
+     ],
+     "answer": 0,
+     "explain": "Posibilidad + subjuntivo."
+    },
+    {
+     "id": "D5",
+     "type": "fix",
+     "prompt": "Peut-être nous partirons demain.",
+     "answers": [
+      "Peut-être que nous partirons demain.",
+      "Peut-être partirons-nous demain."
+     ],
+     "explain": "Añade que o invierte."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "___ doute, c'est un peu cher, mais la qualité est là. (= probablemente, sí)",
+     "answers": [
+      "Sans"
+     ],
+     "explain": "Sans doute introduce una concesión."
+    },
+    {
+     "id": "D7",
+     "type": "gap",
+     "prompt": "Il n'y a pas le moindre doute : c'est lui, sans ___ doute. (= sin duda alguna)",
+     "answers": [
+      "aucun"
+     ],
+     "explain": "Sans aucun doute = certeza total."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "La escala de certeza",
+   "instructions": "Conjuga el verbo en indicativo o subjuntivo presente.",
+   "topic": "g-certitude",
+   "items": [
+    {
+     "id": "E1",
+     "type": "gap",
+     "prompt": "Il est évident que ce projet ___ (être) ambitieux.",
+     "answers": [
+      "est"
+     ],
+     "explain": "Certeza + indicativo."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Je ne crois pas que cette solution ___ (suffire).",
+     "answers": [
+      "suffise"
+     ],
+     "explain": "Opinión negada + subjuntivo."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "Je me doute bien que tu ___ (être) épuisé.",
+     "answers": [
+      "es"
+     ],
+     "explain": "Se douter que = imaginarse; indicativo."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Je doute que nous ___ (avoir) assez de preuves.",
+     "answers": [
+      "ayons"
+     ],
+     "explain": "Douter que + subjuntivo."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Je suppose que vous ___ (savoir) pourquoi je vous appelle.",
+     "answers": [
+      "savez"
+     ],
+     "explain": "Suponer + indicativo."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Il n'est pas sûr qu'elle ___ (vouloir) témoigner.",
+     "answers": [
+      "veuille"
+     ],
+     "explain": "Certeza negada + subjuntivo."
+    },
+    {
+     "id": "E7",
+     "type": "gap",
+     "prompt": "Il arrive que les experts ___ (se tromper).",
+     "answers": [
+      "se trompent"
+     ],
+     "explain": "Il arrive que + subjuntivo (forma igual al presente)."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Vocabulario para matizar",
+   "instructions": "Elige la palabra adecuada.",
+   "topic": "v-nuance",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "Un produit cher n'est pas ___ un bon produit.",
+     "options": [
+      "forcément",
+      "à vrai dire",
+      "apparemment"
+     ],
+     "answer": 0,
+     "explain": "Pas forcément = no necesariamente."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "La rumeur s'est ___ totalement fausse.",
+     "options": [
+      "avérée",
+      "démentie de",
+      "soupçonnée"
+     ],
+     "answer": 0,
+     "explain": "S'avérer = resultar."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "La porte-parole a ___ l'information : rien de tout cela n'est vrai.",
+     "options": [
+      "démenti",
+      "présumé",
+      "nuancé"
+     ],
+     "answer": 0,
+     "explain": "Démentir = desmentir."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "___, je ne me souviens plus de son nom.",
+     "options": [
+      "À vrai dire",
+      "En quelque sorte",
+      "Pour autant"
+     ],
+     "answer": 0,
+     "explain": "À vrai dire = a decir verdad."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "On pourrait ___ repousser la date, si nécessaire.",
+     "options": [
+      "éventuellement",
+      "forcément",
+      "incontestablement"
+     ],
+     "answer": 0,
+     "explain": "Éventuellement = llegado el caso."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "Vous avez raison, dans une certaine ___.",
+     "answers": [
+      "mesure"
+     ],
+     "explain": "Dans une certaine mesure = en cierta medida."
+    },
+    {
+     "id": "F7",
+     "type": "gap",
+     "prompt": "Il ___ avoir assisté à la scène, mais personne ne le croit. (affirmer sans preuves, présent)",
+     "answers": [
+      "prétend"
+     ],
+     "explain": "Prétendre = asegurar sin pruebas."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la oración.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vérité",
+      "ait",
+      "la",
+      "Je doute",
+      "qu'il",
+      "dit"
+     ],
+     "answers": [
+      "Je doute qu'il ait dit la vérité."
+     ],
+     "explain": "Duda + subjuntivo pasado."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "partis",
+      "Il se peut",
+      "trop",
+      "nous",
+      "tôt",
+      "soyons",
+      "que"
+     ],
+     "answers": [
+      "Il se peut que nous soyons partis trop tôt."
+     ],
+     "explain": "Il se peut que + subjuntivo pasado."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "menti",
+      "qu'elle",
+      "ait",
+      "ne",
+      "Rien",
+      "prouve"
+     ],
+     "answers": [
+      "Rien ne prouve qu'elle ait menti."
+     ],
+     "explain": "Rien ne prouve que + subjuntivo."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "d'avis",
+      "ont",
+      "changé",
+      "Peut-être",
+      "qu'ils"
+     ],
+     "answers": [
+      "Peut-être qu'ils ont changé d'avis."
+     ],
+     "explain": "Peut-être que + indicativo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "raison",
+      "Il ne fait",
+      "que",
+      "vous",
+      "avez",
+      "aucun",
+      "doute"
+     ],
+     "answers": [
+      "Il ne fait aucun doute que vous avez raison."
+     ],
+     "explain": "Certeza + indicativo."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "tard",
+      "C'est",
+      "sois",
+      "arrivé",
+      "dommage",
+      "si",
+      "tu",
+      "que"
+     ],
+     "answers": [
+      "C'est dommage que tu sois arrivé si tard."
+     ],
+     "explain": "Juicio + subjuntivo pasado."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Escribe la oración en francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Dudo que él haya entendido.",
+     "answers": [
+      "Je doute qu'il ait compris."
+     ],
+     "explain": "Douter que + subjuntivo pasado."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Puede que ella esté enferma.",
+     "answers": [
+      "Il se peut qu'elle soit malade.",
+      "Il est possible qu'elle soit malade.",
+      "Elle est peut-être malade.",
+      "Peut-être qu'elle est malade."
+     ],
+     "explain": "Posibilidad."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Probablemente tienes razón.",
+     "answers": [
+      "Tu as sans doute raison.",
+      "Tu as probablement raison.",
+      "Vous avez sans doute raison.",
+      "Vous avez probablement raison.",
+      "Tu as vraisemblablement raison."
+     ],
+     "explain": "Sans doute = probablemente."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "No creo que sea verdad.",
+     "answers": [
+      "Je ne crois pas que ce soit vrai.",
+      "Je ne pense pas que ce soit vrai.",
+      "Je ne crois pas que cela soit vrai.",
+      "Je ne pense pas que cela soit vrai."
+     ],
+     "explain": "Opinión negada + subjuntivo."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Es una lástima que no hayan venido.",
+     "answers": [
+      "C'est dommage qu'ils ne soient pas venus.",
+      "C'est dommage qu'elles ne soient pas venues.",
+      "Il est dommage qu'ils ne soient pas venus.",
+      "Il est dommage qu'elles ne soient pas venues."
+     ],
+     "explain": "Venir con être."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "No necesariamente.",
+     "answers": [
+      "Pas forcément.",
+      "Pas nécessairement."
+     ],
+     "explain": "Forcément = necesariamente."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Combina todo lo de la unidad.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Je regrette que vous n'___ pas pu nous rejoindre.",
+     "answers": [
+      "ayez"
+     ],
+     "explain": "Subjuntivo pasado: ayez pu."
+    },
+    {
+     "id": "M2",
+     "type": "choice",
+     "prompt": "Il est certain qu'il ___ la vérité.",
+     "options": [
+      "connaît",
+      "connaisse",
+      "ait connu"
+     ],
+     "answer": 0,
+     "explain": "Certeza + indicativo."
+    },
+    {
+     "id": "M3",
+     "type": "fix",
+     "prompt": "Il se peut qu'il a oublié notre rendez-vous.",
+     "answers": [
+      "Il se peut qu'il ait oublié notre rendez-vous."
+     ],
+     "explain": "Subjuntivo pasado."
+    },
+    {
+     "id": "M4",
+     "type": "translate",
+     "prompt": "Al parecer, la reunión se canceló.",
+     "answers": [
+      "Apparemment, la réunion a été annulée.",
+      "La réunion aurait été annulée.",
+      "Il semblerait que la réunion ait été annulée.",
+      "Il semble que la réunion ait été annulée."
+     ],
+     "explain": "Apariencia o condicional."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Pour autant que je ___ (savoir), rien n'est encore décidé.",
+     "answers": [
+      "sache"
+     ],
+     "explain": "Expresión fija con subjuntivo."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "Laquelle exprime la plus grande certitude ?",
+     "options": [
+      "Il ne fait aucun doute qu'il viendra.",
+      "Il viendra sans doute.",
+      "Il se peut qu'il vienne."
+     ],
+     "answer": 0,
+     "explain": "Aucun doute = certeza."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Bien qu'elle ___ (étudier) la question à fond, elle reste prudente.",
+     "answers": [
+      "ait étudié"
+     ],
+     "explain": "Repaso: bien que + subjuntivo."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "Si nous avions eu des preuves, nous ___ (porter) plainte.",
+     "answers": [
+      "aurions porté"
+     ],
+     "explain": "Repaso: si + plus-que-parfait → condicional pasado."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe de 250 a 350 palabras: un vecino de tu calle cerró de repente su tienda. Formula varias hipótesis sobre lo que pudo pasar, con distintos grados de certeza.",
+   "targets": [
+    "subjonctif passé",
+    "modalización",
+    "condicional de información",
+    "vocabulario de certeza"
+   ],
+   "checklist": [
+    "Tres subjuntivos pasados",
+    "Sans doute o peut-être bien construidos",
+    "Un condicional de información no confirmada",
+    "Una expresión de certeza con indicativo",
+    "Una conclusión matizada",
+    "Entre 250 y 350 palabras"
+   ],
+   "model": "Depuis lundi, le rideau de la petite librairie du coin reste baissé, et aucune affiche n'explique pourquoi. Dans le quartier, chacun a sa théorie, mais, à vrai dire, personne ne sait grand-chose.\n\nLa première hypothèse est la plus simple : il se peut que monsieur Aubert soit tout simplement parti en vacances. Pourtant, cela m'étonnerait. Je ne crois pas qu'il ait fermé une seule semaine en dix ans, et il aurait sans doute prévenu ses clients les plus fidèles.\n\nSelon la boulangère, il aurait reçu une offre très intéressante pour vendre son local. Je doute cependant qu'il ait accepté aussi vite. Il aime trop son métier, et rien ne prouve que cette offre ait réellement existé. Ce n'est peut-être qu'une rumeur de plus.\n\nUne autre explication me paraît plus vraisemblable. Ces derniers mois, les clients se sont faits rares et le loyer a beaucoup augmenté. Il est donc probable que les difficultés financières ont pesé lourd. Bien qu'il n'en ait jamais parlé ouvertement, il avait l'air préoccupé la dernière fois que je l'ai vu.\n\nIl est également possible qu'il soit tombé malade ou qu'un proche ait eu besoin de lui. Dans ce cas, on comprend qu'il n'ait pas pensé à laisser un mot.\n\nQuoi qu'il en soit, il ne fait aucun doute que sa librairie manque au quartier. J'aurais tendance à penser qu'elle rouvrira, du moins je l'espère. En attendant, mieux vaut ne pas tirer de conclusions trop rapides : nos suppositions en disent peut-être plus sur nos inquiétudes que sur la réalité."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe de 250 a 350 palabras: responde en un foro a alguien que afirma que «dentro de diez años nadie trabajará en una oficina». Matiza la afirmación.",
+   "targets": [
+    "escala de certeza",
+    "concesión",
+    "expresiones de prudencia"
+   ],
+   "checklist": [
+    "Retoma la afirmación antes de matizarla",
+    "Al menos dos expresiones con subjuntivo y dos con indicativo",
+    "Un ejemplo concreto",
+    "Palabras como forcément, pour autant o dans une certaine mesure",
+    "Entre 250 y 350 palabras"
+   ],
+   "model": "Bonjour à tous,\n\nJ'ai lu avec intérêt le message selon lequel, dans dix ans, plus personne ne travaillera dans un bureau. L'idée est séduisante, mais elle me semble un peu rapide.\n\nIl est évident que le télétravail a profondément changé nos habitudes. Beaucoup d'entreprises ont découvert que leurs équipes pouvaient être efficaces à distance, et il est probable que cette tendance se poursuivra. Dans une certaine mesure, je partage donc votre point de vue.\n\nPour autant, je ne pense pas que le bureau soit condamné à disparaître. D'abord, de nombreux métiers ne peuvent pas s'exercer depuis son salon : une infirmière, un cuisinier ou un électricien ne sont pas concernés. Ensuite, travailler chez soi n'est pas forcément un avantage. Dans un petit appartement, avec des voisins bruyants, la situation devient vite pénible.\n\nPrenons l'exemple de ma sœur, qui est graphiste. Elle a travaillé chez elle pendant deux ans. Bien qu'elle ait gagné beaucoup de temps de transport, elle a fini par demander à revenir trois jours par semaine. Les échanges avec ses collègues lui manquaient, et il lui semblait que les nouveaux employés apprenaient moins bien.\n\nIl se peut, bien sûr, que les outils numériques deviennent si performants que ces difficultés disparaissent. Rien ne prouve cependant que ce soit le cas aussi vite. J'aurais plutôt tendance à imaginer des formules mixtes, différentes d'un secteur à l'autre.\n\nEn résumé, le bureau va sans doute se transformer, probablement rétrécir, mais de là à affirmer qu'il n'existera plus, il y a une nuance importante.\n\nBien cordialement,\nAlex"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Ce que nous croyons savoir",
+   "intro": "Lee este artículo sobre cómo expresamos la certeza y contesta.",
+   "paragraphs": [
+    "« Il paraît que le vieux cinéma va fermer. » La phrase, entendue un matin à la terrasse d'un café, ne semblait pas bien grave. Trois jours plus tard, toute la ville était persuadée que le bâtiment serait démoli avant l'été pour laisser place à un parking. Des habitants avaient lancé une pétition, un élu avait promis de s'y opposer, et la directrice de la salle, qui n'avait rien annoncé de tel, passait ses journées à répondre au téléphone. En réalité, elle envisageait seulement de fermer deux semaines, en août, pour remplacer les fauteuils.",
+    "Comment une information aussi modeste a-t-elle pu prendre de telles proportions ? L'explication tient peut-être moins à la mauvaise foi qu'à la manière dont nos phrases se transforment en passant d'une bouche à l'autre. Au départ, il y a une réserve : « il paraît que », « il se pourrait que », « j'ai cru comprendre que ». Ces petits mots signalent que l'on n'est pas sûr. Or ce sont les premiers à disparaître. Celui qui répète l'histoire la raccourcit, et le conditionnel cède la place à l'indicatif : « le cinéma fermerait » devient « le cinéma ferme ».",
+    "Les journalistes connaissent bien ce danger. Lorsqu'un fait n'est pas vérifié, ils emploient le conditionnel : « le maire aurait rencontré les investisseurs ». La formule permet de rapporter une information sans la garantir. Certains lui reprochent d'être trop commode, car elle autorise à publier à peu près n'importe quoi tout en se protégeant. La critique n'est pas sans fondement. Pourtant, il serait injuste de condamner la prudence elle-même : entre affirmer et se taire, il existe une zone dans laquelle il est honnête de dire que l'on ne sait pas encore.",
+    "Le problème vient aussi du fait que le doute est mal vu. Dans une réunion comme à la télévision, la personne qui déclare « il n'y a aucun doute » paraît plus compétente que celle qui répond « cela dépend ». Nous confondons volontiers l'assurance avec le savoir. Il arrive pourtant que les spécialistes les plus sérieux soient précisément ceux qui multiplient les nuances. Un médecin prudent ne promet pas qu'un traitement réussira ; il explique qu'il a de bonnes chances de réussir, et dans quelles conditions.",
+    "Faut-il pour autant douter de tout ? Sans doute pas. Une méfiance systématique est aussi paresseuse qu'une confiance aveugle, puisqu'elle dispense d'examiner les preuves. Nuancer ne consiste pas à ajouter « peut-être » à chaque phrase, mais à accorder à chaque affirmation le degré de confiance qu'elle mérite. Que la Terre soit ronde ne se discute pas ; qu'un voisin ait vendu sa maison demande, au minimum, confirmation.",
+    "Chacun peut d'ailleurs faire l'expérience à petite échelle. Avant de répéter une nouvelle, il suffit de se poser trois questions : qui l'a dit le premier ? Cette personne l'a-t-elle vu elle-même ou le tient-elle d'un autre ? Qu'est-ce qui prouverait que c'est faux ? La démarche prend une minute à peine. Elle n'empêche personne de bavarder au café, mais elle oblige à conserver, en chemin, les précieux « il paraît » que nous abandonnons si vite.",
+    "Quant au cinéma, il a rouvert en septembre. La directrice affirme que les nouveaux fauteuils sont très confortables. Quelques habitants, paraît-il, restent convaincus que la mobilisation a sauvé la salle."
+   ],
+   "glossary": [
+    {
+     "en": "persuadé",
+     "es": "convencido"
+    },
+    {
+     "en": "un élu",
+     "es": "un representante electo"
+    },
+    {
+     "en": "envisager",
+     "es": "plantearse"
+    },
+    {
+     "en": "la mauvaise foi",
+     "es": "la mala fe"
+    },
+    {
+     "en": "céder la place à",
+     "es": "dar paso a"
+    },
+    {
+     "en": "commode",
+     "es": "cómodo, conveniente"
+    },
+    {
+     "en": "un fondement",
+     "es": "un fundamento"
+    },
+    {
+     "en": "volontiers",
+     "es": "fácilmente, de buen grado"
+    },
+    {
+     "en": "dispenser de",
+     "es": "eximir de"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Que voulait réellement faire la directrice ?",
+     "options": [
+      "Fermer deux semaines pour changer les fauteuils",
+      "Vendre la salle à un promoteur",
+      "Construire un parking"
+     ],
+     "answer": 0,
+     "explain": "Primer párrafo."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "La directrice avait annoncé la démolition du bâtiment.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "No había anunciado nada parecido."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Selon l'auteur, qu'est-ce qui disparaît en premier quand une rumeur circule ?",
+     "options": [
+      "Les marques de doute",
+      "Les noms propres",
+      "Les dates"
+     ],
+     "answer": 0,
+     "explain": "Segundo párrafo."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "À quoi sert le conditionnel dans la presse ?",
+     "options": [
+      "Rapporter un fait sans le garantir",
+      "Donner un ordre",
+      "Raconter un souvenir"
+     ],
+     "answer": 0,
+     "explain": "Tercer párrafo."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "L'auteur rejette entièrement la prudence des journalistes.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Admite la crítica pero defiende la prudencia."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "D'après le texte, les spécialistes sérieux nuancent souvent leurs propos.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Cuarto párrafo."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Pour l'auteur, nuancer, c'est :",
+     "options": [
+      "donner à chaque affirmation le bon degré de confiance",
+      "ajouter « peut-être » partout",
+      "ne croire personne"
+     ],
+     "answer": 0,
+     "explain": "Quinto párrafo."
+    },
+    {
+     "id": "R8",
+     "type": "gap",
+     "prompt": "Que la Terre ___ ronde ne se discute pas. (être)",
+     "answers": [
+      "soit"
+     ],
+     "explain": "Que inicial + subjuntivo."
+    }
+   ]
+  },
+  "listening": {
+   "title": "La lettre qui n'arrive pas",
+   "intro": "Dos compañeros intentan explicar por qué no ha llegado una respuesta.",
+   "lines": [
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Toujours aucune réponse de la mairie ? Ça fait trois semaines qu'on a envoyé le dossier."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Rien. Il se peut qu'il se soit perdu, mais j'en doute."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Tu l'as bien envoyé en recommandé, au moins ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Je crois que oui. Enfin, c'est Thomas qui devait passer à la poste."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Alors il est possible qu'il ait oublié. Il était débordé ce jour-là."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Je ne pense pas qu'il ait oublié. Il m'a montré le reçu, du moins je crois que c'était celui-là."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Peut-être que le service est simplement en retard."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "C'est probable. Une voisine m'a dit que deux employés seraient en arrêt maladie."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Seraient ou sont ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Seraient. Je n'ai rien vérifié, je te répète ce qu'on m'a raconté."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Dans ce cas, mieux vaut les appeler avant de nous inquiéter."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Sans aucun doute. Je m'en occupe demain matin, à la première heure."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Depuis combien de temps le dossier est-il parti ?",
+     "options": [
+      "Trois semaines",
+      "Trois jours",
+      "Trois mois"
+     ],
+     "answer": 0,
+     "explain": "Lo dice Chloé al inicio."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Qui devait aller à la poste ?",
+     "options": [
+      "Thomas",
+      "Karim",
+      "Chloé"
+     ],
+     "answer": 0,
+     "explain": "Era Thomas."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Karim est certain que Thomas a oublié.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "No cree que lo haya olvidado."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Qu'a montré Thomas à Karim ?",
+     "options": [
+      "Un reçu",
+      "Une réponse de la mairie",
+      "Le dossier signé"
+     ],
+     "answer": 0,
+     "explain": "Il m'a montré le reçu."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "L'information sur les employés malades est confirmée.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Karim no ha verificado nada."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Que vont-ils faire ?",
+     "options": [
+      "Appeler la mairie",
+      "Renvoyer le dossier",
+      "Attendre un mois"
+     ],
+     "answer": 0,
+     "explain": "Llamar antes de preocuparse."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Il se peut qu'il se soit perdu.",
+     "answers": [
+      "Il se peut qu'il se soit perdu."
+     ],
+     "explain": "Subjuntivo pasado pronominal."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Je ne pense pas qu'il ait oublié.",
+     "answers": [
+      "Je ne pense pas qu'il ait oublié."
+     ],
+     "explain": "Ait, subjuntivo de avoir."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Peut-être que le service est en retard.",
+     "answers": [
+      "Peut-être que le service est en retard."
+     ],
+     "explain": "Peut-être que + indicativo."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Deux employés seraient en arrêt maladie.",
+     "answers": [
+      "Deux employés seraient en arrêt maladie."
+     ],
+     "explain": "Condicional de información no confirmada."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Un amigo no llegó a la cita y no contesta. Formula hipótesis con distintos grados de certeza.",
+     "questions": [
+      "Qu'est-ce qui a bien pu se passer ?",
+      "Est-ce que tu en es sûr ?",
+      "Que devrait-on faire ?"
+     ],
+     "model": "Il se peut qu'il ait oublié l'heure, mais ça m'étonnerait. Il est plus probable qu'il est coincé dans les transports et que son téléphone n'a plus de batterie. Je ne pense pas qu'il lui soit arrivé quelque chose de grave. Attendons un quart d'heure, puis appelons sa sœur.",
+     "checklist": [
+      "Un subjuntivo pasado",
+      "Il est probable que + indicativo",
+      "Una propuesta final"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Opina con prudencia sobre si la inteligencia artificial cambiará tu profesión.",
+     "questions": [
+      "Votre métier va-t-il changer ?",
+      "Dans quelle mesure ?",
+      "Qu'est-ce qui vous paraît certain ?"
+     ],
+     "model": "J'aurais tendance à penser que mon métier va évoluer, sans disparaître pour autant. Il est évident que certaines tâches seront automatisées. En revanche, je doute qu'une machine puisse remplacer le contact humain. Peut-être que je me trompe, bien sûr.",
+     "checklist": [
+      "J'aurais tendance à…",
+      "Una certeza y una duda",
+      "Un matiz (pour autant, forcément…)"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Cuenta una noticia que no está confirmada y explica por qué hay que ser prudente.",
+     "questions": [
+      "Qu'avez-vous entendu ?",
+      "Qui l'a dit ?",
+      "Faut-il le croire ?"
+     ],
+     "model": "D'après une collègue, notre bureau déménagerait au printemps. La direction n'aurait pas encore signé le contrat. Pour autant que je sache, rien n'est officiel. Il vaut mieux attendre une annonce avant de chercher un nouveau logement.",
+     "checklist": [
+      "Dos condicionales de información",
+      "Pour autant que je sache",
+      "Una recomendación"
+     ]
+    }
+   ],
+   "repeat": [
+    "Je doute qu'il ait compris.",
+    "Il se peut qu'elle soit déjà partie.",
+    "Peut-être qu'ils ont changé d'avis.",
+    "Il ne fait aucun doute que vous avez raison.",
+    "Pour autant que je sache, rien n'est décidé.",
+    "C'est dommage que tu n'aies pas pu venir."
+   ]
+  }
+ }
+}

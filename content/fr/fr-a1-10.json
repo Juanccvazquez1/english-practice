@@ -1,0 +1,1350 @@
+{
+ "id": "fr-a1-10",
+ "level": "A1",
+ "n": 10,
+ "title": "Le week-end dernier",
+ "goals": [
+  "Contar acciones pasadas con el passé composé y avoir.",
+  "Formar participios regulares y los irregulares más usados.",
+  "Negar y preguntar en pasado.",
+  "Situar hechos con hier, la semaine dernière e il y a.",
+  "Preguntar y contar cómo estuvo el fin de semana."
+ ],
+ "learn": [
+  {
+   "id": "g-pc-avoir",
+   "kind": "grammar",
+   "title": "El passé composé con avoir",
+   "html": "<p>Sirve para contar acciones terminadas: <em>J'ai mangé</em> puede ser <strong>comí</strong> o <strong>he comido</strong>. Se forma con <strong>avoir en presente + participio pasado</strong>. El participio con avoir no cambia según el sujeto.</p><table><thead><tr><th>Sujeto</th><th>avoir</th><th>Ejemplo</th></tr></thead><tbody><tr><td>je</td><td>ai</td><td>J'ai regardé un film.</td></tr><tr><td>tu</td><td>as</td><td>Tu as fini.</td></tr><tr><td>il / elle / on</td><td>a</td><td>Elle a dansé.</td></tr><tr><td>nous</td><td>avons</td><td>Nous avons choisi.</td></tr><tr><td>vous</td><td>avez</td><td>Vous avez travaillé.</td></tr><tr><td>ils / elles</td><td>ont</td><td>Ils ont chanté.</td></tr></tbody></table><p>Participios regulares: <em>-er → -é</em> (parler → parlé) · <em>-ir → -i</em> (finir → fini) · muchos <em>-re → -u</em> (attendre → attendu).</p>",
+   "watch": [
+    {
+     "wrong": "Je regardé un film.",
+     "right": "J'ai regardé un film.",
+     "why": "Falta el auxiliar avoir."
+    },
+    {
+     "wrong": "J'ai regarder la télé.",
+     "right": "J'ai regardé la télé.",
+     "why": "Después de avoir va el participio (-é), no el infinitivo."
+    },
+    {
+     "wrong": "Elle a dansée.",
+     "right": "Elle a dansé.",
+     "why": "Con avoir el participio no concuerda con el sujeto."
+    }
+   ]
+  },
+  {
+   "id": "g-participes",
+   "kind": "grammar",
+   "title": "Participios irregulares frecuentes",
+   "html": "<table><thead><tr><th>Infinitivo</th><th>Participio</th><th>Ejemplo</th></tr></thead><tbody><tr><td>faire</td><td>fait</td><td>J'ai fait du vélo.</td></tr><tr><td>prendre</td><td>pris</td><td>Tu as pris des photos.</td></tr><tr><td>voir</td><td>vu</td><td>Nous avons vu un film.</td></tr><tr><td>avoir</td><td>eu</td><td>Il a eu un problème.</td></tr><tr><td>être</td><td>été</td><td>J'ai été malade.</td></tr><tr><td>boire</td><td>bu</td><td>Elle a bu un café.</td></tr><tr><td>lire</td><td>lu</td><td>Ils ont lu le journal.</td></tr><tr><td>mettre</td><td>mis</td><td>J'ai mis un pull.</td></tr><tr><td>pouvoir</td><td>pu</td><td>Je n'ai pas pu venir.</td></tr><tr><td>vouloir</td><td>voulu</td><td>Il a voulu rester.</td></tr></tbody></table><p><em>Été</em> (de être) usa <strong>avoir</strong>: <em>J'ai été</em> = estuve / fui.</p>",
+   "watch": [
+    {
+     "wrong": "J'ai faisé les courses.",
+     "right": "J'ai fait les courses.",
+     "why": "Faire es irregular: fait."
+    },
+    {
+     "wrong": "Tu as prendu le bus.",
+     "right": "Tu as pris le bus.",
+     "why": "Prendre → pris."
+    },
+    {
+     "wrong": "Je suis été au cinéma.",
+     "right": "J'ai été au cinéma.",
+     "why": "Être forma su pasado con avoir."
+    }
+   ]
+  },
+  {
+   "id": "g-pc-negation",
+   "kind": "grammar",
+   "title": "Negación y preguntas en pasado",
+   "html": "<p>En la negación, <em>ne … pas</em> rodea <strong>solo el auxiliar</strong>: <em>Je <strong>n'</strong>ai <strong>pas</strong> mangé.</em></p><table><thead><tr><th>Tipo</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Negación</td><td>Il n'a pas travaillé.</td></tr><tr><td>Cantidad</td><td>Je n'ai pas bu de café.</td></tr><tr><td>Pregunta por entonación</td><td>Tu as bien dormi ?</td></tr><tr><td>Con est-ce que</td><td>Est-ce que vous avez fini ?</td></tr><tr><td>Con palabra interrogativa</td><td>Qu'est-ce que tu as fait ?</td></tr></tbody></table><p>Nunca / nada: <em>Je n'ai <strong>jamais</strong> vu ça. Je n'ai <strong>rien</strong> fait.</em></p>",
+   "watch": [
+    {
+     "wrong": "Je n'ai mangé pas.",
+     "right": "Je n'ai pas mangé.",
+     "why": "pas va antes del participio."
+    },
+    {
+     "wrong": "Je pas ai dormi.",
+     "right": "Je n'ai pas dormi.",
+     "why": "El orden es ne + auxiliar + pas."
+    },
+    {
+     "wrong": "Je n'ai pas rien fait.",
+     "right": "Je n'ai rien fait.",
+     "why": "Con rien no se usa pas."
+    }
+   ]
+  },
+  {
+   "id": "g-marqueurs",
+   "kind": "grammar",
+   "title": "Marcadores del pasado",
+   "html": "<table><thead><tr><th>Francés</th><th>Español</th></tr></thead><tbody><tr><td>hier</td><td>ayer</td></tr><tr><td>hier soir</td><td>anoche</td></tr><tr><td>avant-hier</td><td>antier</td></tr><tr><td>samedi dernier</td><td>el sábado pasado</td></tr><tr><td>la semaine dernière</td><td>la semana pasada</td></tr><tr><td>il y a deux jours</td><td>hace dos días</td></tr></tbody></table><p><strong>il y a + tiempo</strong> = hace…: va <strong>antes</strong> de la cantidad. Con palabras femeninas se usa <em>dernière</em>: <em>la semaine dernière</em>, pero <em>le mois dernier</em>.</p>",
+   "watch": [
+    {
+     "wrong": "J'ai vu Léa fait deux jours.",
+     "right": "J'ai vu Léa il y a deux jours.",
+     "why": "'Hace dos días' es il y a deux jours."
+    },
+    {
+     "wrong": "la semaine dernier",
+     "right": "la semaine dernière",
+     "why": "semaine es femenino."
+    },
+    {
+     "wrong": "J'ai travaillé le passé samedi.",
+     "right": "J'ai travaillé samedi dernier.",
+     "why": "Se usa dernier, después del día."
+    }
+   ]
+  },
+  {
+   "id": "v-weekend",
+   "kind": "vocab",
+   "title": "Actividades del fin de semana",
+   "words": [
+    {
+     "id": "w-courses",
+     "en": "faire les courses",
+     "es": "hacer las compras",
+     "example": "Samedi, j'ai fait les courses."
+    },
+    {
+     "id": "w-menage",
+     "en": "faire le ménage",
+     "es": "hacer la limpieza",
+     "example": "J'ai fait le ménage hier."
+    },
+    {
+     "id": "w-grasse",
+     "en": "faire la grasse matinée",
+     "es": "levantarse tarde",
+     "example": "Dimanche, j'ai fait la grasse matinée."
+    },
+    {
+     "id": "w-dormir",
+     "en": "dormir",
+     "es": "dormir",
+     "example": "J'ai dormi dix heures."
+    },
+    {
+     "id": "w-cuisiner",
+     "en": "cuisiner",
+     "es": "cocinar",
+     "example": "Il a cuisiné pour nous."
+    },
+    {
+     "id": "w-inviter",
+     "en": "inviter",
+     "es": "invitar",
+     "example": "Nous avons invité des amis."
+    },
+    {
+     "id": "w-amis",
+     "en": "voir des amis",
+     "es": "ver a unos amigos",
+     "example": "J'ai vu des amis."
+    },
+    {
+     "id": "w-film",
+     "en": "regarder un film",
+     "es": "ver una película",
+     "example": "On a regardé un film."
+    },
+    {
+     "id": "w-photos",
+     "en": "prendre des photos",
+     "es": "tomar fotos",
+     "example": "Elle a pris des photos."
+    },
+    {
+     "id": "w-velo",
+     "en": "faire du vélo",
+     "es": "andar en bici",
+     "example": "Nous avons fait du vélo."
+    },
+    {
+     "id": "w-musee",
+     "en": "visiter un musée",
+     "es": "visitar un museo",
+     "example": "Ils ont visité un musée."
+    },
+    {
+     "id": "w-roman",
+     "en": "lire un roman",
+     "es": "leer una novela",
+     "example": "J'ai lu un roman."
+    },
+    {
+     "id": "w-danser",
+     "en": "danser",
+     "es": "bailar",
+     "example": "Vous avez bien dansé !"
+    },
+    {
+     "id": "w-jouer",
+     "en": "jouer au foot",
+     "es": "jugar futbol",
+     "example": "Il a joué au foot."
+    }
+   ]
+  },
+  {
+   "id": "v-temps",
+   "kind": "vocab",
+   "title": "Para situar en el tiempo",
+   "words": [
+    {
+     "id": "w-hier",
+     "en": "hier",
+     "es": "ayer",
+     "example": "Hier, j'ai travaillé."
+    },
+    {
+     "id": "w-hiersoir",
+     "en": "hier soir",
+     "es": "anoche",
+     "example": "Hier soir, on a dîné tard."
+    },
+    {
+     "id": "w-avanthier",
+     "en": "avant-hier",
+     "es": "antier",
+     "example": "J'ai vu Karim avant-hier."
+    },
+    {
+     "id": "w-weekend",
+     "en": "le week-end dernier",
+     "es": "el fin de semana pasado",
+     "example": "Le week-end dernier, j'ai dormi."
+    },
+    {
+     "id": "w-semaine",
+     "en": "la semaine dernière",
+     "es": "la semana pasada",
+     "example": "La semaine dernière, il a plu."
+    },
+    {
+     "id": "w-mois",
+     "en": "le mois dernier",
+     "es": "el mes pasado",
+     "example": "Le mois dernier, j'ai eu un examen."
+    },
+    {
+     "id": "w-an",
+     "en": "l'année dernière",
+     "es": "el año pasado",
+     "example": "L'année dernière, nous avons visité Lyon."
+    },
+    {
+     "id": "w-ilya",
+     "en": "il y a trois jours",
+     "es": "hace tres días",
+     "example": "J'ai fini il y a trois jours."
+    },
+    {
+     "id": "w-matin",
+     "en": "le matin",
+     "es": "en la mañana",
+     "example": "Le matin, j'ai lu."
+    },
+    {
+     "id": "w-apresmidi",
+     "en": "l'après-midi (m.)",
+     "es": "la tarde",
+     "example": "L'après-midi, on a marché."
+    },
+    {
+     "id": "w-puis",
+     "en": "puis",
+     "es": "luego",
+     "example": "J'ai mangé, puis j'ai dormi."
+    },
+    {
+     "id": "w-ensuite",
+     "en": "ensuite",
+     "es": "después",
+     "example": "Ensuite, nous avons dansé."
+    }
+   ]
+  },
+  {
+   "id": "e-raconter",
+   "kind": "expressions",
+   "title": "Contar tu fin de semana y reaccionar",
+   "html": "<table><thead><tr><th>Función</th><th>Francés</th></tr></thead><tbody><tr><td>Preguntar</td><td>Tu as passé un bon week-end ? / Qu'est-ce que tu as fait ?</td></tr><tr><td>Responder</td><td>Oui, très bon ! / Pas mal. / Bof, pas terrible.</td></tr><tr><td>Contar en orden</td><td>D'abord…, puis…, ensuite…</td></tr><tr><td>Valorar (frase hecha)</td><td>C'était super ! / C'était nul.</td></tr><tr><td>Reaccionar</td><td>Ah bon ? / Quelle chance ! / Oh, dommage !</td></tr></tbody></table><p><em>C'était</em> significa <strong>fue / estuvo</strong>; apréndela como frase hecha.</p>",
+   "watch": [
+    {
+     "wrong": "J'ai passé une bonne fin de semaine dernier.",
+     "right": "J'ai passé un bon week-end.",
+     "why": "Se dice passer un bon week-end."
+    },
+    {
+     "wrong": "Quel chance !",
+     "right": "Quelle chance !",
+     "why": "chance es femenino (y significa suerte)."
+    },
+    {
+     "wrong": "Qu'est-ce que tu as fais ?",
+     "right": "Qu'est-ce que tu as fait ?",
+     "why": "El participio de faire es fait."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Participios regulares",
+   "instructions": "Completa en passé composé (auxiliar y participio) o corrige.",
+   "topic": "g-pc-avoir",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Hier, j'___ regardé un film.",
+     "answers": [
+      "ai"
+     ],
+     "explain": "je → j'ai."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Samedi, nous ___ (inviter) des amis.",
+     "answers": [
+      "avons invité"
+     ],
+     "explain": "nous avons + invité."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Tu ___ (finir) tes devoirs ?",
+     "answers": [
+      "as fini"
+     ],
+     "explain": "-ir → -i."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Mes voisins ___ (danser) toute la nuit.",
+     "answers": [
+      "ont dansé"
+     ],
+     "explain": "ils → ont + dansé."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Léa ___ (choisir) une robe rouge.",
+     "answers": [
+      "a choisi"
+     ],
+     "explain": "elle → a + choisi."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "Nous avons ___ le bus pendant dix minutes.",
+     "options": [
+      "attendu",
+      "attendre",
+      "attendé"
+     ],
+     "answer": 0,
+     "explain": "attendre → attendu."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Il a travailler samedi.",
+     "answers": [
+      "Il a travaillé samedi."
+     ],
+     "explain": "Participio en -é, no infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Participios irregulares",
+   "instructions": "Completa en passé composé o corrige.",
+   "topic": "g-participes",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "J'___ (faire) les courses ce matin.",
+     "answers": [
+      "ai fait"
+     ],
+     "explain": "faire → fait."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Nous ___ (voir) un beau film hier.",
+     "answers": [
+      "avons vu"
+     ],
+     "explain": "voir → vu."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Elle ___ (prendre) beaucoup de photos.",
+     "answers": [
+      "a pris"
+     ],
+     "explain": "prendre → pris."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Tu ___ (boire) du thé ?",
+     "answers": [
+      "as bu"
+     ],
+     "explain": "boire → bu."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "Ils ___ (lire) le message.",
+     "answers": [
+      "ont lu"
+     ],
+     "explain": "lire → lu."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "Hier, Karim a ___ un problème avec son vélo.",
+     "options": [
+      "eu",
+      "avu",
+      "avé"
+     ],
+     "answer": 0,
+     "explain": "avoir → eu."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Je suis été malade.",
+     "answers": [
+      "J'ai été malade."
+     ],
+     "explain": "été usa avoir."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Negación y preguntas",
+   "instructions": "Escribe la forma correcta o elige.",
+   "topic": "g-pc-negation",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "¿Cuál es correcta?",
+     "options": [
+      "Je n'ai pas dormi.",
+      "Je n'ai dormi pas.",
+      "Je ne pas ai dormi."
+     ],
+     "answer": 0,
+     "explain": "ne + auxiliar + pas + participio."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Nous n'___ pas mangé à midi.",
+     "answers": [
+      "avons"
+     ],
+     "explain": "nous n'avons pas."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Elle n'a ___ fait dimanche : elle a dormi. (nada)",
+     "answers": [
+      "rien"
+     ],
+     "explain": "n'… rien = nada."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "Je n'ai pas bu ___ café aujourd'hui.",
+     "options": [
+      "de",
+      "du",
+      "le"
+     ],
+     "answer": 0,
+     "explain": "En negación, el partitivo pasa a de."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Qu'est-ce que tu ___ fait hier ?",
+     "answers": [
+      "as"
+     ],
+     "explain": "tu → as."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Ils n'ont vu pas le film.",
+     "answers": [
+      "Ils n'ont pas vu le film."
+     ],
+     "explain": "pas va antes del participio."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Marcadores del pasado",
+   "instructions": "Completa con la palabra correcta.",
+   "topic": "g-marqueurs",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "J'ai vu mon frère ___ deux jours.",
+     "options": [
+      "il y a",
+      "depuis",
+      "dans"
+     ],
+     "answer": 0,
+     "explain": "il y a = hace."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "La semaine ___, j'ai eu un examen. (pasada)",
+     "answers": [
+      "dernière"
+     ],
+     "explain": "femenino: dernière."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Le mois ___, nous avons visité Québec. (pasado)",
+     "answers": [
+      "dernier"
+     ],
+     "explain": "mois es masculino."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "Si hoy es martes, lundi c'est ___.",
+     "options": [
+      "hier",
+      "demain",
+      "avant-hier"
+     ],
+     "answer": 0,
+     "explain": "hier = ayer."
+    },
+    {
+     "id": "D5",
+     "type": "choice",
+     "prompt": "Si hoy es viernes, mercredi c'est ___.",
+     "options": [
+      "avant-hier",
+      "hier",
+      "après-demain"
+     ],
+     "answer": 0,
+     "explain": "avant-hier = antier."
+    },
+    {
+     "id": "D6",
+     "type": "fix",
+     "prompt": "Il y a la semaine dernière, j'ai travaillé.",
+     "answers": [
+      "La semaine dernière, j'ai travaillé.",
+      "Il y a une semaine, j'ai travaillé."
+     ],
+     "explain": "No se combinan il y a y dernière."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Contar y reaccionar",
+   "instructions": "Elige la mejor respuesta o completa.",
+   "topic": "e-raconter",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Tu as passé un bon week-end ?",
+     "options": [
+      "Oui, très bon !",
+      "À demain !",
+      "Il est midi."
+     ],
+     "answer": 0,
+     "explain": "Respuesta a la pregunta."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "J'ai gagné un voyage ! — ___",
+     "options": [
+      "Quelle chance !",
+      "Oh, dommage !",
+      "De rien."
+     ],
+     "answer": 0,
+     "explain": "Quelle chance = ¡Qué suerte!"
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "J'ai perdu mon téléphone. — ___",
+     "options": [
+      "Oh, dommage !",
+      "Quelle chance !",
+      "Bonne idée !"
+     ],
+     "answer": 0,
+     "explain": "Dommage = qué lástima."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Qu'est-ce que tu as ___ ce week-end ? (faire)",
+     "answers": [
+      "fait"
+     ],
+     "explain": "participio de faire."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "D'abord, j'ai mangé, ___ j'ai fait la sieste. (luego)",
+     "answers": [
+      "puis"
+     ],
+     "explain": "puis = luego."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "J'ai adoré le concert : c'___ super ! (estuvo)",
+     "answers": [
+      "était"
+     ],
+     "explain": "C'était super = estuvo genial."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Actividades",
+   "instructions": "Completa con: ménage, matinée, courses, vélo, roman, photos.",
+   "topic": "v-weekend",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "J'ai nettoyé la maison : j'ai fait le ___.",
+     "answers": [
+      "ménage"
+     ],
+     "explain": "faire le ménage."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "J'ai dormi jusqu'à onze heures : une grasse ___ !",
+     "answers": [
+      "matinée"
+     ],
+     "explain": "faire la grasse matinée."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Au supermarché, nous avons fait les ___.",
+     "answers": [
+      "courses"
+     ],
+     "explain": "faire les courses."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Ils ont fait du ___ dans le parc, avec leurs casques.",
+     "answers": [
+      "vélo"
+     ],
+     "explain": "faire du vélo."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Elle a lu un ___ de trois cents pages.",
+     "answers": [
+      "roman"
+     ],
+     "explain": "roman = novela."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "Avec mon téléphone, j'ai pris des ___.",
+     "answers": [
+      "photos"
+     ],
+     "explain": "prendre des photos."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena la frase",
+   "instructions": "Ordena las palabras.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar la frase.",
+     "words": [
+      "fait",
+      "courses",
+      "J'ai",
+      "les"
+     ],
+     "answers": [
+      "J'ai fait les courses."
+     ],
+     "explain": "avoir + participio + complemento."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar la frase.",
+     "words": [
+      "n'ai",
+      "je",
+      "pas",
+      "dormi"
+     ],
+     "answers": [
+      "Je n'ai pas dormi."
+     ],
+     "explain": "n'ai pas + participio."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar la frase.",
+     "words": [
+      "tu",
+      "qu'est-ce que",
+      "fait",
+      "as"
+     ],
+     "answers": [
+      "Qu'est-ce que tu as fait?"
+     ],
+     "explain": "Qu'est-ce que + sujeto + verbo."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar la frase.",
+     "words": [
+      "vu",
+      "avons",
+      "film",
+      "un",
+      "nous"
+     ],
+     "answers": [
+      "Nous avons vu un film."
+     ],
+     "explain": "Sujeto + avons + vu."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar la frase.",
+     "words": [
+      "ont",
+      "ils",
+      "hier",
+      "travaillé"
+     ],
+     "answers": [
+      "Ils ont travaillé hier.",
+      "Hier ils ont travaillé."
+     ],
+     "explain": "Marcador al inicio o al final."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar la frase.",
+     "words": [
+      "a",
+      "elle",
+      "trois",
+      "fini",
+      "il y a",
+      "jours"
+     ],
+     "answers": [
+      "Elle a fini il y a trois jours."
+     ],
+     "explain": "il y a + cantidad de tiempo."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Escribe en francés, en passé composé.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Ayer trabajé.",
+     "answers": [
+      "Hier, j'ai travaillé.",
+      "J'ai travaillé hier."
+     ],
+     "explain": "j'ai + travaillé."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "No comí.",
+     "answers": [
+      "Je n'ai pas mangé."
+     ],
+     "explain": "n'ai pas mangé."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Vimos una película anoche.",
+     "answers": [
+      "Nous avons vu un film hier soir.",
+      "On a vu un film hier soir.",
+      "Hier soir, nous avons vu un film.",
+      "Hier soir, on a vu un film."
+     ],
+     "explain": "voir → vu."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "¿Qué hiciste el fin de semana pasado? (tú)",
+     "answers": [
+      "Qu'est-ce que tu as fait le week-end dernier?",
+      "Le week-end dernier, qu'est-ce que tu as fait?",
+      "Tu as fait quoi le week-end dernier?",
+      "Qu'as-tu fait le week-end dernier?"
+     ],
+     "explain": "faire → fait."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Ella tomó el tren hace dos días.",
+     "answers": [
+      "Elle a pris le train il y a deux jours.",
+      "Il y a deux jours, elle a pris le train."
+     ],
+     "explain": "prendre → pris."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "No hicimos nada.",
+     "answers": [
+      "Nous n'avons rien fait.",
+      "On n'a rien fait."
+     ],
+     "explain": "rien sustituye a pas."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Ejercicios de esta unidad y de unidades anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Hier, il ___ (pleuvoir) toute la journée.",
+     "answers": [
+      "a plu"
+     ],
+     "explain": "pleuvoir → plu."
+    },
+    {
+     "id": "M2",
+     "type": "choice",
+     "prompt": "Demain, je ___ faire le ménage.",
+     "options": [
+      "vais",
+      "ai",
+      "viens"
+     ],
+     "answer": 0,
+     "explain": "Futuro próximo."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Tu as faim ? — Non, je viens ___ manger.",
+     "answers": [
+      "de"
+     ],
+     "explain": "venir de + infinitivo."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "Aujourd'hui, il fait beau, mais hier il a fait ___.",
+     "options": [
+      "mauvais",
+      "mauvaise",
+      "mal de"
+     ],
+     "answer": 0,
+     "explain": "il fait mauvais."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Nous ___ (avoir) une grande cuisine dans notre appartement. (presente)",
+     "answers": [
+      "avons"
+     ],
+     "explain": "nous avons."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "Elle a acheté ___ nouvelle lampe.",
+     "options": [
+      "une",
+      "un",
+      "des"
+     ],
+     "answer": 0,
+     "explain": "la lampe es femenino."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "La gare est à côté ___ musée. (de + le)",
+     "answers": [
+      "du"
+     ],
+     "explain": "de + le → du."
+    },
+    {
+     "id": "M8",
+     "type": "fix",
+     "prompt": "J'ai vu Léa le 5 de mai.",
+     "answers": [
+      "J'ai vu Léa le 5 mai."
+     ],
+     "explain": "La fecha no lleva de."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Cuenta tu último fin de semana en 30 a 60 palabras.",
+   "targets": [
+    "passé composé",
+    "marcadores de tiempo"
+   ],
+   "checklist": [
+    "Usa al menos cuatro verbos en passé composé",
+    "Incluye un participio irregular (fait, vu, pris…)",
+    "Usa un marcador (samedi, hier, dimanche…)",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "Le week-end dernier, j'ai fait beaucoup de choses. Samedi matin, j'ai fait les courses, puis j'ai cuisiné. Le soir, j'ai vu un film avec des amis. Dimanche, j'ai fait la grasse matinée et j'ai lu un roman. C'était super !"
+  },
+  {
+   "id": "W2",
+   "prompt": "Responde en 30 a 60 palabras al mensaje de un amigo: di qué no pudiste hacer ayer, por qué, y pregúntale qué hizo.",
+   "targets": [
+    "negación en pasado",
+    "preguntas"
+   ],
+   "checklist": [
+    "Incluye una negación con n'… pas en pasado",
+    "Explica la razón",
+    "Haz una pregunta con Qu'est-ce que…",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "Salut Thomas ! Désolé, hier je n'ai pas pu venir au parc. J'ai eu un problème avec mon vélo et j'ai pris le bus très tard. Ensuite, j'ai fait le ménage. Et toi, qu'est-ce que tu as fait ? Tu as joué au foot ?"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Le samedi de Karim",
+   "intro": "Lee el texto de Karim y contesta.",
+   "paragraphs": [
+    "Le week-end dernier, j'ai passé un très bon samedi. Le matin, j'ai fait la grasse matinée. J'ai pris mon petit-déjeuner à onze heures : du pain, du fromage et un grand café.",
+    "Ensuite, j'ai fait les courses au marché avec ma voisine, madame Petit. Nous avons acheté des tomates, des pommes et un poulet. Il a fait beau, alors nous avons marché.",
+    "L'après-midi, mon amie Inès a téléphoné. Nous avons visité un petit musée près de la gare. J'ai pris beaucoup de photos, mais Inès n'a pas aimé les tableaux modernes.",
+    "Le soir, j'ai cuisiné le poulet et j'ai invité trois amis. On a mangé, on a écouté de la musique et on a dansé. Je n'ai pas fait la vaisselle ! C'était une belle journée."
+   ],
+   "glossary": [
+    {
+     "en": "le petit-déjeuner",
+     "es": "el desayuno"
+    },
+    {
+     "en": "la voisine",
+     "es": "la vecina"
+    },
+    {
+     "en": "le poulet",
+     "es": "el pollo"
+    },
+    {
+     "en": "marcher",
+     "es": "caminar"
+    },
+    {
+     "en": "le tableau",
+     "es": "el cuadro"
+    },
+    {
+     "en": "la vaisselle",
+     "es": "los trastes"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Karim a pris son petit-déjeuner à onze heures.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Lo dice en el primer párrafo."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Avec qui est-ce qu'il a fait les courses ?",
+     "options": [
+      "Avec sa voisine",
+      "Avec Inès",
+      "Avec trois amis"
+     ],
+     "answer": 0,
+     "explain": "Con madame Petit."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Où est le musée ?",
+     "options": [
+      "Près de la gare",
+      "Près du marché",
+      "Chez Karim"
+     ],
+     "answer": 0,
+     "explain": "près de la gare."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Inès a beaucoup aimé les tableaux modernes.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Inès n'a pas aimé."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "Le soir, Karim a ___ trois amis.",
+     "answers": [
+      "invité"
+     ],
+     "explain": "j'ai invité trois amis."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Karim a fait la vaisselle le soir.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Je n'ai pas fait la vaisselle."
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "Caminamos.",
+     "answers": [
+      "Nous avons marché.",
+      "On a marché."
+     ],
+     "explain": "marcher → marché."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Lundi au bureau",
+   "intro": "Escucha la conversación. Puedes repetirla.",
+   "lines": [
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Salut Thomas ! Tu as passé un bon week-end ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Bof, pas terrible. Et toi ?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Moi, oui ! Samedi, j'ai fait du vélo avec ma sœur."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Quelle chance ! Il a fait beau ?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Oui, très beau. Et toi, qu'est-ce que tu as fait ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "J'ai travaillé samedi matin."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Oh, dommage ! Et l'après-midi ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "J'ai voulu jouer au foot, mais il y a eu un orage."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Et dimanche ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Dimanche, j'ai dormi et j'ai regardé deux films."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Tu n'as pas vu tes amis ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Non, je n'ai vu personne. Mais j'ai bien mangé !"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Comment est le week-end de Thomas ?",
+     "options": [
+      "Pas terrible",
+      "Super",
+      "Très long"
+     ],
+     "answer": 0,
+     "explain": "Bof, pas terrible."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Qu'est-ce que Chloé a fait samedi ?",
+     "options": [
+      "Du vélo",
+      "Le ménage",
+      "Du foot"
+     ],
+     "answer": 0,
+     "explain": "J'ai fait du vélo."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Quand est-ce que Thomas a travaillé ?",
+     "options": [
+      "Samedi matin",
+      "Dimanche",
+      "Vendredi soir"
+     ],
+     "answer": 0,
+     "explain": "J'ai travaillé samedi matin."
+    },
+    {
+     "id": "L4",
+     "type": "gap",
+     "prompt": "Thomas n'a pas joué au foot parce qu'il y a eu un ___.",
+     "answers": [
+      "orage"
+     ],
+     "explain": "orage = tormenta."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Dimanche, Thomas a vu ses amis.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Je n'ai vu personne."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Tu as passé un bon week-end ?",
+     "answers": [
+      "Tu as passé un bon week-end ?"
+     ],
+     "explain": "passé lleva acento."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "J'ai fait du vélo avec ma sœur.",
+     "answers": [
+      "J'ai fait du vélo avec ma sœur."
+     ],
+     "explain": "sœur se escribe con œ."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "J'ai travaillé samedi matin.",
+     "answers": [
+      "J'ai travaillé samedi matin."
+     ],
+     "explain": "travaillé: participio en -é."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Je n'ai vu personne.",
+     "answers": [
+      "Je n'ai vu personne."
+     ],
+     "explain": "ne … personne = nadie, sin pas."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta qué hiciste el sábado, en orden.",
+     "questions": [
+      "Qu'est-ce que tu as fait samedi matin ?",
+      "Et l'après-midi ?",
+      "Et le soir ?"
+     ],
+     "model": "Samedi matin, j'ai fait le ménage. Puis, l'après-midi, j'ai vu des amis. Le soir, nous avons regardé un film.",
+     "checklist": [
+      "Usa passé composé",
+      "Usa puis o ensuite",
+      "Menciona los momentos del día"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Di tres cosas que no hiciste la semana pasada.",
+     "questions": [
+      "Est-ce que tu as fait du sport la semaine dernière ?",
+      "Est-ce que tu as lu un roman ?"
+     ],
+     "model": "La semaine dernière, je n'ai pas fait de sport. Je n'ai pas lu de roman et je n'ai pas visité de musée.",
+     "checklist": [
+      "ne … pas rodea a avoir",
+      "Usa pas de con sustantivos"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Habla de tus últimas vacaciones o de un día especial.",
+     "questions": [
+      "Où est-ce que tu as passé tes vacances ?",
+      "Qu'est-ce que tu as vu ?",
+      "Tu as pris des photos ?"
+     ],
+     "model": "L'année dernière, j'ai passé mes vacances à Puebla. J'ai visité des églises, j'ai pris des photos et j'ai bien mangé. C'était super !",
+     "checklist": [
+      "Usa un marcador de tiempo",
+      "Al menos dos participios irregulares",
+      "Da una opinión con C'était"
+     ]
+    }
+   ],
+   "repeat": [
+    "J'ai fini. Tu as fini ?",
+    "Nous avons vu un film.",
+    "Je n'ai pas compris.",
+    "Il y a deux jours.",
+    "La semaine dernière.",
+    "C'était vraiment super !"
+   ]
+  }
+ }
+}

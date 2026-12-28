@@ -1,0 +1,1475 @@
+{
+ "id": "fr-a1-02",
+ "level": "A1",
+ "n": 2,
+ "title": "Ma famille",
+ "goals": [
+  "Usar avoir para hablar de lo que tienes y de la edad.",
+  "Elegir le, la, l', les, un, une, des según el género y el número.",
+  "Usar los posesivos (mon, ma, mes, son, leur…).",
+  "Nombrar a los miembros de la familia y a las mascotas.",
+  "Contar del 20 al 69.",
+  "Presentar a tu familia y preguntar por la de otra persona."
+ ],
+ "learn": [
+  {
+   "id": "g-avoir",
+   "kind": "grammar",
+   "title": "El verbo avoir (tener) y la edad",
+   "html": "<p><strong>Avoir</strong> significa tener.</p><table><thead><tr><th>Sujeto</th><th>avoir</th><th>Ejemplo</th></tr></thead><tbody><tr><td>j'</td><td>ai</td><td><em>J'ai un frère.</em></td></tr><tr><td>tu</td><td>as</td><td><em>Tu as une sœur ?</em></td></tr><tr><td>il / elle / on</td><td>a</td><td><em>Elle a deux enfants.</em></td></tr><tr><td>nous</td><td>avons</td><td><em>Nous avons un chien.</em></td></tr><tr><td>vous</td><td>avez</td><td><em>Vous avez des cousins ?</em></td></tr><tr><td>ils / elles</td><td>ont</td><td><em>Ils ont une grande famille.</em></td></tr></tbody></table><ul><li>La <strong>edad</strong> se dice con avoir y con la palabra <strong>ans</strong>: <em>J'ai trente ans.</em></li><li>Preguntar: <em>Tu as quel âge ?</em> / <em>Vous avez quel âge ?</em></li><li>Haz la liaison: <em>ils‿ont</em> suena con z; <em>ils sont</em> suena con s.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Je suis 30 ans.",
+     "right": "J'ai 30 ans.",
+     "why": "La edad usa avoir, nunca être."
+    },
+    {
+     "wrong": "J'ai vingt.",
+     "right": "J'ai vingt ans.",
+     "why": "La palabra ans es obligatoria."
+    },
+    {
+     "wrong": "Je ai une sœur.",
+     "right": "J'ai une sœur.",
+     "why": "Je se elide ante vocal: j'."
+    }
+   ]
+  },
+  {
+   "id": "g-articles",
+   "kind": "grammar",
+   "title": "Artículos y género de los sustantivos",
+   "html": "<p>Todo sustantivo es masculino o femenino. Apréndelo <strong>con su artículo</strong>.</p><table><thead><tr><th></th><th>Masculino</th><th>Femenino</th><th>Ante vocal o h muda</th><th>Plural</th></tr></thead><tbody><tr><td>Definido</td><td><em>le père</em></td><td><em>la mère</em></td><td><em>l'oncle, l'amie</em></td><td><em>les parents</em></td></tr><tr><td>Indefinido</td><td><em>un fils</em></td><td><em>une fille</em></td><td><em>un enfant, une amie</em></td><td><em>des cousins</em></td></tr></tbody></table><ul><li>El plural suele añadir <strong>-s</strong>, que no suena; el artículo avisa: <em>le chien / les chiens</em>.</li><li>Algunos géneros cambian respecto al español: <em>la voiture</em> (el coche), <em>le sel</em> (la sal), <em>le lait</em> (la leche), <em>la mer</em> (el mar).</li></ul>",
+   "watch": [
+    {
+     "wrong": "La lait est bon.",
+     "right": "Le lait est bon.",
+     "why": "En francés lait es masculino."
+    },
+    {
+     "wrong": "Le voiture de mon père.",
+     "right": "La voiture de mon père.",
+     "why": "Voiture es femenino."
+    },
+    {
+     "wrong": "Les parent de Léa.",
+     "right": "Les parents de Léa.",
+     "why": "En plural se escribe -s aunque no suene."
+    }
+   ]
+  },
+  {
+   "id": "g-possessifs",
+   "kind": "grammar",
+   "title": "Adjetivos posesivos",
+   "html": "<p>El posesivo concuerda con la <strong>cosa o persona poseída</strong>, no con el dueño.</p><table><thead><tr><th>Dueño</th><th>Masc.</th><th>Fem.</th><th>Plural</th></tr></thead><tbody><tr><td>yo</td><td>mon</td><td>ma</td><td>mes</td></tr><tr><td>tú</td><td>ton</td><td>ta</td><td>tes</td></tr><tr><td>él / ella</td><td>son</td><td>sa</td><td>ses</td></tr><tr><td>nosotros</td><td>notre</td><td>notre</td><td>nos</td></tr><tr><td>ustedes / usted</td><td>votre</td><td>votre</td><td>vos</td></tr><tr><td>ellos / ellas</td><td>leur</td><td>leur</td><td>leurs</td></tr></tbody></table><ul><li><em>son frère</em> = el hermano de él <strong>o</strong> de ella; <em>sa sœur</em> = la hermana de él o de ella.</li><li>Ante vocal, un femenino usa <strong>mon, ton, son</strong>: <em>mon amie, son école</em>.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Ma amie s'appelle Inès.",
+     "right": "Mon amie s'appelle Inès.",
+     "why": "Ante vocal se usa mon aunque sea femenino."
+    },
+    {
+     "wrong": "Karim aime son mère.",
+     "right": "Karim aime sa mère.",
+     "why": "El posesivo concuerda con mère (femenino), no con Karim."
+    },
+    {
+     "wrong": "Les enfants et ses parents.",
+     "right": "Les enfants et leurs parents.",
+     "why": "Varios dueños: leur / leurs."
+    }
+   ]
+  },
+  {
+   "id": "v-famille",
+   "kind": "vocab",
+   "title": "La familia",
+   "words": [
+    {
+     "id": "w-famille",
+     "en": "la famille",
+     "es": "la familia",
+     "example": "J'ai une grande famille."
+    },
+    {
+     "id": "w-pere",
+     "en": "le père",
+     "es": "el padre",
+     "example": "Mon père a cinquante ans."
+    },
+    {
+     "id": "w-mere",
+     "en": "la mère",
+     "es": "la madre",
+     "example": "Sa mère est mexicaine."
+    },
+    {
+     "id": "w-parents",
+     "en": "les parents",
+     "es": "los padres",
+     "example": "Mes parents sont à Puebla."
+    },
+    {
+     "id": "w-frere",
+     "en": "le frère",
+     "es": "el hermano",
+     "example": "J'ai un frère."
+    },
+    {
+     "id": "w-soeur",
+     "en": "la sœur",
+     "es": "la hermana",
+     "example": "Ma sœur s'appelle Léa."
+    },
+    {
+     "id": "w-fils",
+     "en": "le fils",
+     "es": "el hijo",
+     "example": "Leur fils a six ans."
+    },
+    {
+     "id": "w-fille",
+     "en": "la fille",
+     "es": "la hija; la niña",
+     "example": "Notre fille est petite."
+    },
+    {
+     "id": "w-enfant",
+     "en": "l'enfant (m./f.)",
+     "es": "el niño, la niña; el hijo",
+     "example": "Ils ont deux enfants."
+    },
+    {
+     "id": "w-grandpere",
+     "en": "le grand-père",
+     "es": "el abuelo",
+     "example": "Mon grand-père est drôle."
+    },
+    {
+     "id": "w-grandmere",
+     "en": "la grand-mère",
+     "es": "la abuela",
+     "example": "Ta grand-mère a quel âge ?"
+    },
+    {
+     "id": "w-oncle",
+     "en": "l'oncle (m.)",
+     "es": "el tío",
+     "example": "Son oncle est à Lyon."
+    },
+    {
+     "id": "w-tante",
+     "en": "la tante",
+     "es": "la tía",
+     "example": "Ma tante a un chat."
+    },
+    {
+     "id": "w-cousin",
+     "en": "le cousin / la cousine",
+     "es": "el primo / la prima",
+     "example": "Ma cousine est belge."
+    },
+    {
+     "id": "w-mari",
+     "en": "le mari",
+     "es": "el marido",
+     "example": "Voici son mari."
+    },
+    {
+     "id": "w-femme",
+     "en": "la femme",
+     "es": "la esposa; la mujer",
+     "example": "La femme de mon oncle."
+    }
+   ]
+  },
+  {
+   "id": "v-nombres-69",
+   "kind": "vocab",
+   "title": "Números del 20 al 69",
+   "words": [
+    {
+     "id": "w-vingt",
+     "en": "vingt",
+     "es": "veinte",
+     "example": "J'ai vingt ans."
+    },
+    {
+     "id": "w-vingtetun",
+     "en": "vingt et un",
+     "es": "veintiuno",
+     "example": "Vingt et un élèves."
+    },
+    {
+     "id": "w-vingtdeux",
+     "en": "vingt-deux",
+     "es": "veintidós",
+     "example": "Elle a vingt-deux ans."
+    },
+    {
+     "id": "w-vingtcinq",
+     "en": "vingt-cinq",
+     "es": "veinticinco",
+     "example": "La salle vingt-cinq."
+    },
+    {
+     "id": "w-trente",
+     "en": "trente",
+     "es": "treinta",
+     "example": "Il a trente ans."
+    },
+    {
+     "id": "w-trenteetun",
+     "en": "trente et un",
+     "es": "treinta y uno",
+     "example": "Le numéro trente et un."
+    },
+    {
+     "id": "w-trentecinq",
+     "en": "trente-cinq",
+     "es": "treinta y cinco",
+     "example": "Ma tante a trente-cinq ans."
+    },
+    {
+     "id": "w-quarante",
+     "en": "quarante",
+     "es": "cuarenta",
+     "example": "Quarante euros."
+    },
+    {
+     "id": "w-quaranteset",
+     "en": "quarante-sept",
+     "es": "cuarenta y siete",
+     "example": "Le bus quarante-sept."
+    },
+    {
+     "id": "w-cinquante",
+     "en": "cinquante",
+     "es": "cincuenta",
+     "example": "Mon père a cinquante ans."
+    },
+    {
+     "id": "w-cinquantedeux",
+     "en": "cinquante-deux",
+     "es": "cincuenta y dos",
+     "example": "La page cinquante-deux."
+    },
+    {
+     "id": "w-soixante",
+     "en": "soixante",
+     "es": "sesenta",
+     "example": "Il y a soixante minutes."
+    },
+    {
+     "id": "w-soixanteneuf",
+     "en": "soixante-neuf",
+     "es": "sesenta y nueve",
+     "example": "Soixante-neuf personnes."
+    }
+   ]
+  },
+  {
+   "id": "v-animaux",
+   "kind": "vocab",
+   "title": "Mascotas y descripción",
+   "words": [
+    {
+     "id": "w-chien",
+     "en": "le chien",
+     "es": "el perro",
+     "example": "Notre chien s'appelle Max."
+    },
+    {
+     "id": "w-chat",
+     "en": "le chat",
+     "es": "el gato",
+     "example": "J'ai un chat noir."
+    },
+    {
+     "id": "w-oiseau",
+     "en": "l'oiseau (m.)",
+     "es": "el pájaro",
+     "example": "Elle a un oiseau."
+    },
+    {
+     "id": "w-poisson",
+     "en": "le poisson",
+     "es": "el pez",
+     "example": "Ils ont trois poissons."
+    },
+    {
+     "id": "w-lapin",
+     "en": "le lapin",
+     "es": "el conejo",
+     "example": "Mon lapin est blanc."
+    },
+    {
+     "id": "w-animal",
+     "en": "l'animal (m.)",
+     "es": "el animal",
+     "example": "Tu as un animal ?"
+    },
+    {
+     "id": "w-grand",
+     "en": "grand / grande",
+     "es": "grande, alto",
+     "example": "Une grande famille."
+    },
+    {
+     "id": "w-petit",
+     "en": "petit / petite",
+     "es": "pequeño, bajo",
+     "example": "Mon petit frère."
+    },
+    {
+     "id": "w-jeune",
+     "en": "jeune",
+     "es": "joven",
+     "example": "Ma mère est jeune."
+    },
+    {
+     "id": "w-age",
+     "en": "âgé / âgée",
+     "es": "mayor, de edad",
+     "example": "Mon grand-père est âgé."
+    },
+    {
+     "id": "w-gentil",
+     "en": "gentil / gentille",
+     "es": "amable, bueno",
+     "example": "Ta sœur est gentille."
+    },
+    {
+     "id": "w-drole",
+     "en": "drôle",
+     "es": "chistoso",
+     "example": "Mon oncle est très drôle."
+    }
+   ]
+  },
+  {
+   "id": "e-famille",
+   "kind": "expressions",
+   "title": "Hablar de tu familia",
+   "html": "<p>Frases para presentar y preguntar:</p><table><thead><tr><th>Para qué</th><th>Frase</th></tr></thead><tbody><tr><td>presentar a alguien</td><td><em>Voici ma mère. / C'est mon frère.</em></td></tr><tr><td>presentar a varios</td><td><em>Voici mes parents. / Ce sont mes cousins.</em></td></tr><tr><td>preguntar por hermanos</td><td><em>Tu as des frères et sœurs ?</em></td></tr><tr><td>preguntar la edad</td><td><em>Il a quel âge ?</em></td></tr><tr><td>preguntar quién es</td><td><em>C'est qui ?</em></td></tr><tr><td>hijo único</td><td><em>Je suis fils unique. / Je suis fille unique.</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "C'est mes parents.",
+     "right": "Ce sont mes parents.",
+     "why": "Con plural, en lengua cuidada se usa ce sont."
+    },
+    {
+     "wrong": "Je suis le seul fils unique.",
+     "right": "Je suis fils unique.",
+     "why": "Fils unique ya significa hijo único."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "El verbo avoir",
+   "instructions": "Completa con la forma correcta de avoir.",
+   "topic": "g-avoir",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "J'___ (avoir) une sœur.",
+     "answers": [
+      "ai"
+     ],
+     "explain": "J'ai."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Tu ___ (avoir) des cousins ?",
+     "answers": [
+      "as"
+     ],
+     "explain": "Tu as."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Mon frère ___ (avoir) un chien.",
+     "answers": [
+      "a"
+     ],
+     "explain": "Il a."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Nous ___ (avoir) une grande famille.",
+     "answers": [
+      "avons"
+     ],
+     "explain": "Nous avons."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Vous ___ (avoir) quel âge ?",
+     "answers": [
+      "avez"
+     ],
+     "explain": "Vous avez."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Mes parents ___ (avoir) trois enfants.",
+     "answers": [
+      "ont"
+     ],
+     "explain": "Ils ont (no confundir con sont)."
+    },
+    {
+     "id": "A7",
+     "type": "choice",
+     "prompt": "Mon grand-père ___ soixante ans.",
+     "options": [
+      "est",
+      "a",
+      "ont"
+     ],
+     "answer": 1,
+     "explain": "La edad usa avoir: il a."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "La edad",
+   "instructions": "Corrige la oración o completa.",
+   "topic": "g-avoir",
+   "items": [
+    {
+     "id": "B1",
+     "type": "fix",
+     "prompt": "Je suis vingt-cinq ans.",
+     "answers": [
+      "J'ai vingt-cinq ans."
+     ],
+     "explain": "La edad se dice con avoir."
+    },
+    {
+     "id": "B2",
+     "type": "fix",
+     "prompt": "Elle a douze.",
+     "answers": [
+      "Elle a douze ans."
+     ],
+     "explain": "Falta ans."
+    },
+    {
+     "id": "B3",
+     "type": "fix",
+     "prompt": "Tu es quel âge ?",
+     "answers": [
+      "Tu as quel âge ?",
+      "Quel âge as-tu ?"
+     ],
+     "explain": "Para la edad, avoir."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Ma fille a cinq ___.",
+     "answers": [
+      "ans"
+     ],
+     "explain": "Edad: número + ans."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "Paul a quel ___ ? Il a huit ans.",
+     "answers": [
+      "âge"
+     ],
+     "explain": "Quel âge ? con acento circunflejo."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Ils sont quarante ans.",
+     "answers": [
+      "Ils ont quarante ans."
+     ],
+     "explain": "Ils ont, no ils sont."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Artículos y género",
+   "instructions": "Elige o escribe el artículo correcto.",
+   "topic": "g-articles",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "___ père de Julie est français.",
+     "options": [
+      "La",
+      "Le",
+      "Les"
+     ],
+     "answer": 1,
+     "explain": "Père es masculino."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "___ mère de Pablo est espagnole.",
+     "options": [
+      "La",
+      "Le",
+      "Un"
+     ],
+     "answer": 0,
+     "explain": "Mère es femenino."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "___ parents de Marc sont italiens. (artículo definido)",
+     "answers": [
+      "Les"
+     ],
+     "explain": "Plural: les."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "___ oncle de Léa a un chat. (artículo definido)",
+     "answers": [
+      "L'"
+     ],
+     "explain": "Ante vocal: l'."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "J'ai ___ sœur.",
+     "options": [
+      "un",
+      "une",
+      "des"
+     ],
+     "answer": 1,
+     "explain": "Sœur es femenino."
+    },
+    {
+     "id": "C6",
+     "type": "choice",
+     "prompt": "Elle a ___ lapins.",
+     "options": [
+      "un",
+      "une",
+      "des"
+     ],
+     "answer": 2,
+     "explain": "Plural indefinido: des."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Le voiture de ma tante est petite.",
+     "answers": [
+      "La voiture de ma tante est petite."
+     ],
+     "explain": "Voiture es femenino."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Posesivos",
+   "instructions": "Completa con el posesivo correcto.",
+   "topic": "g-possessifs",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "J'ai un frère. ___ frère s'appelle Hugo.",
+     "answers": [
+      "Mon"
+     ],
+     "explain": "Frère es masculino: mon."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "J'ai une tante. ___ tante est drôle.",
+     "answers": [
+      "Ma"
+     ],
+     "explain": "Tante es femenino: ma."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Tu as des cousins ? ___ cousins sont à Lyon ? (tus)",
+     "answers": [
+      "Tes"
+     ],
+     "explain": "Plural: tes."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Karim a une sœur. ___ sœur a dix ans.",
+     "answers": [
+      "Sa"
+     ],
+     "explain": "Sœur es femenino: sa."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Inès a un fils. ___ fils est gentil.",
+     "answers": [
+      "Son"
+     ],
+     "explain": "Fils es masculino: son."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Nous avons deux chats. ___ chats sont noirs.",
+     "answers": [
+      "Nos"
+     ],
+     "explain": "Plural: nos."
+    },
+    {
+     "id": "D7",
+     "type": "gap",
+     "prompt": "Les Petit ont un chien. ___ chien est grand.",
+     "answers": [
+      "Leur"
+     ],
+     "explain": "Varios dueños, una cosa: leur."
+    },
+    {
+     "id": "D8",
+     "type": "fix",
+     "prompt": "Ma amie s'appelle Chloé.",
+     "answers": [
+      "Mon amie s'appelle Chloé."
+     ],
+     "explain": "Ante vocal, mon."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "La familia",
+   "instructions": "Elige o escribe la palabra correcta.",
+   "topic": "v-famille",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Le père de mon père est mon…",
+     "options": [
+      "oncle",
+      "grand-père",
+      "cousin"
+     ],
+     "answer": 1,
+     "explain": "Abuelo: grand-père."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "La sœur de ma mère est ma…",
+     "options": [
+      "tante",
+      "cousine",
+      "fille"
+     ],
+     "answer": 0,
+     "explain": "Tía: tante."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Le fils de mon oncle est mon…",
+     "options": [
+      "frère",
+      "neveu",
+      "cousin"
+     ],
+     "answer": 2,
+     "explain": "Primo: cousin."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Mon père et ma mère sont mes ___.",
+     "answers": [
+      "parents"
+     ],
+     "explain": "Parents = los padres."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Je suis une femme. Je suis la ___ de mes parents.",
+     "answers": [
+      "fille"
+     ],
+     "explain": "Hija: fille."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Le père de ma cousine est mon ___.",
+     "answers": [
+      "oncle"
+     ],
+     "explain": "El padre de tu prima es tu tío: oncle."
+    },
+    {
+     "id": "E7",
+     "type": "translate",
+     "prompt": "mi hermana",
+     "answers": [
+      "ma sœur"
+     ],
+     "explain": "Sœur es femenino."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Números del 20 al 69",
+   "instructions": "Escribe el número con letras.",
+   "topic": "v-nombres-69",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "vingt + un = ___",
+     "answers": [
+      "vingt et un"
+     ],
+     "explain": "21 lleva et."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "vingt + deux = ___",
+     "answers": [
+      "vingt-deux"
+     ],
+     "explain": "22 con guion."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "quinze + quinze = ___",
+     "answers": [
+      "trente"
+     ],
+     "explain": "30."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "vingt + vingt = ___",
+     "answers": [
+      "quarante"
+     ],
+     "explain": "40."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "quarante + dix = ___",
+     "answers": [
+      "cinquante"
+     ],
+     "explain": "50."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "trente + trente = ___",
+     "answers": [
+      "soixante"
+     ],
+     "explain": "60."
+    },
+    {
+     "id": "F7",
+     "type": "choice",
+     "prompt": "soixante-neuf =",
+     "options": [
+      "96",
+      "69",
+      "59"
+     ],
+     "answer": 1,
+     "explain": "soixante (60) + neuf (9)."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las oraciones",
+   "instructions": "Pon las palabras en orden.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar una oración o pregunta.",
+     "words": [
+      "une",
+      "j'ai",
+      "sœur"
+     ],
+     "answers": [
+      "J'ai une sœur."
+     ],
+     "explain": "Sujeto + avoir + artículo + sustantivo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar una oración o pregunta.",
+     "words": [
+      "a",
+      "frère",
+      "ans",
+      "mon",
+      "douze"
+     ],
+     "answers": [
+      "Mon frère a douze ans."
+     ],
+     "explain": "Posesivo + nombre + a + número + ans."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar una oración o pregunta.",
+     "words": [
+      "âge",
+      "tu",
+      "quel",
+      "as"
+     ],
+     "answers": [
+      "Tu as quel âge?",
+      "Quel âge as-tu?"
+     ],
+     "explain": "Pregunta por la edad."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar una oración o pregunta.",
+     "words": [
+      "parents",
+      "sont",
+      "mes",
+      "Puebla",
+      "à"
+     ],
+     "answers": [
+      "Mes parents sont à Puebla."
+     ],
+     "explain": "Sujeto plural + sont."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar una oración o pregunta.",
+     "words": [
+      "petite",
+      "est",
+      "leur",
+      "fille"
+     ],
+     "answers": [
+      "Leur fille est petite."
+     ],
+     "explain": "Leur + nombre + être + adjetivo."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar una oración o pregunta.",
+     "words": [
+      "vous",
+      "des",
+      "avez",
+      "enfants"
+     ],
+     "answers": [
+      "Vous avez des enfants?",
+      "Avez-vous des enfants?"
+     ],
+     "explain": "Des para el plural."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Escribe la oración en francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Tengo un hermano.",
+     "answers": [
+      "J'ai un frère."
+     ],
+     "explain": "J'ai + un."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Mi madre tiene cuarenta años.",
+     "answers": [
+      "Ma mère a quarante ans.",
+      "Ma mère a 40 ans."
+     ],
+     "explain": "Avoir + ans."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "¿Tienes hermanos y hermanas?",
+     "answers": [
+      "Tu as des frères et sœurs?",
+      "Est-ce que tu as des frères et sœurs?",
+      "As-tu des frères et sœurs?",
+      "Tu as des frères et des sœurs?",
+      "Est-ce que tu as des frères et des sœurs?",
+      "As-tu des frères et des sœurs?"
+     ],
+     "explain": "Des para cantidad no precisada."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Su perro (de ellos) se llama Max.",
+     "answers": [
+      "Leur chien s'appelle Max."
+     ],
+     "explain": "Varios dueños: leur."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Ella es mi amiga.",
+     "answers": [
+      "C'est mon amie.",
+      "Elle est mon amie."
+     ],
+     "explain": "Ante vocal: mon amie."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Tenemos dos gatos.",
+     "answers": [
+      "Nous avons deux chats.",
+      "On a deux chats."
+     ],
+     "explain": "Avoir: nous avons."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Ejercicios de esta unidad y de la anterior.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Voici ___ (mis) parents.",
+     "answers": [
+      "mes"
+     ],
+     "explain": "Plural: mes."
+    },
+    {
+     "id": "M2",
+     "type": "fix",
+     "prompt": "Ma sœur est dix ans.",
+     "answers": [
+      "Ma sœur a dix ans."
+     ],
+     "explain": "La edad usa avoir."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "Ils ___ deux fils.",
+     "options": [
+      "sont",
+      "ont",
+      "avons"
+     ],
+     "answer": 1,
+     "explain": "Ils ont = tienen."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "___ fille de Marc est très gentille.",
+     "options": [
+      "Le",
+      "La",
+      "L'"
+     ],
+     "answer": 1,
+     "explain": "Fille es femenino."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Son mari ___ (s'appeler) Thomas.",
+     "answers": [
+      "s'appelle"
+     ],
+     "explain": "Il s'appelle."
+    },
+    {
+     "id": "M6",
+     "type": "gap",
+     "prompt": "Ma cousine ___ (être) canadienne.",
+     "answers": [
+      "est"
+     ],
+     "explain": "Elle est."
+    },
+    {
+     "id": "M7",
+     "type": "translate",
+     "prompt": "Mi padre es mexicano.",
+     "answers": [
+      "Mon père est mexicain."
+     ],
+     "explain": "Posesivo mon + être + nacionalidad."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Buenas noches, señor (al llegar).",
+     "answers": [
+      "Bonsoir, Monsieur."
+     ],
+     "explain": "Al llegar se dice bonsoir."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Describe tu familia (30 a 60 palabras): quiénes son, cómo se llaman y qué edad tienen.",
+   "targets": [
+    "avoir",
+    "posesivos",
+    "edad"
+   ],
+   "checklist": [
+    "Usas J'ai al menos una vez.",
+    "Mencionas al menos tres familiares.",
+    "Dices una edad con avoir y ans.",
+    "Los posesivos concuerdan (mon, ma, mes).",
+    "Entre 30 y 60 palabras."
+   ],
+   "model": "J'ai une petite famille. Mon père s'appelle Luis et il a cinquante-deux ans. Ma mère, Rosa, a quarante-neuf ans. J'ai une sœur, Ana. Elle a vingt ans et elle est très drôle. Nous avons aussi un chien : il s'appelle Toby."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un mensaje a un nuevo amigo (30 a 60 palabras): di tu edad, habla de un familiar y de una mascota, y hazle dos preguntas.",
+   "targets": [
+    "avoir",
+    "preguntas",
+    "posesivos"
+   ],
+   "checklist": [
+    "Saludas y te despides.",
+    "Dices tu edad con J'ai … ans.",
+    "Hablas de un familiar y una mascota.",
+    "Haces dos preguntas.",
+    "Entre 30 y 60 palabras."
+   ],
+   "model": "Salut ! J'ai vingt-huit ans. Mon frère s'appelle Mario et il est étudiant. J'ai un chat, il est noir et très petit. Et toi ? Tu as des frères et sœurs ? Tu as un animal ? À bientôt, Carla"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "La famille de Thomas",
+   "intro": "Lee cómo Thomas presenta a su familia y contesta.",
+   "paragraphs": [
+    "Bonjour ! Je m'appelle Thomas, j'ai vingt-quatre ans et je suis de Bruxelles. Voici ma famille.",
+    "Mon père s'appelle Pierre. Il a cinquante-cinq ans. Il est belge. Ma mère s'appelle Carmen. Elle est mexicaine et elle a cinquante ans. Mes parents sont très gentils.",
+    "J'ai une sœur et un frère. Ma sœur, Emma, a vingt-sept ans. Elle a un mari, David, et une fille, Lola. Lola est la petite princesse de la famille : elle a trois ans. Elle est très drôle ! Mon frère Lucas a dix-huit ans. Il est étudiant.",
+    "Nous avons aussi un chien et deux chats. Notre chien s'appelle Filou. Il est vieux, mais il est très gentil. Les chats s'appellent Mimi et Zoé. Et toi, tu as une grande famille ?"
+   ],
+   "glossary": [
+    {
+     "en": "voici",
+     "es": "aquí está, te presento"
+    },
+    {
+     "en": "le mari",
+     "es": "el marido"
+    },
+    {
+     "en": "la princesse",
+     "es": "la princesa"
+    },
+    {
+     "en": "aussi",
+     "es": "también"
+    },
+    {
+     "en": "vieux",
+     "es": "viejo"
+    },
+    {
+     "en": "mais",
+     "es": "pero"
+    },
+    {
+     "en": "gentil",
+     "es": "amable, bueno"
+    },
+    {
+     "en": "grande",
+     "es": "grande, numerosa"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Thomas a quel âge ?",
+     "options": [
+      "18 ans",
+      "24 ans",
+      "27 ans"
+     ],
+     "answer": 1,
+     "explain": "J'ai vingt-quatre ans."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "La mère de Thomas est mexicaine.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Carmen es mexicana."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "David est…",
+     "options": [
+      "le frère de Thomas",
+      "le père de Lola",
+      "le cousin d'Emma"
+     ],
+     "answer": 1,
+     "explain": "David es el marido de Emma y Lola es su hija."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Lola a dix ans.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Lola tiene tres años."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "Le chien de la famille s'appelle ___.",
+     "answers": [
+      "Filou"
+     ],
+     "explain": "Notre chien s'appelle Filou."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Lucas a ___ (en lettres) ans.",
+     "answers": [
+      "dix-huit"
+     ],
+     "explain": "18."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "La famille a combien de chats ?",
+     "options": [
+      "un",
+      "deux",
+      "trois"
+     ],
+     "answer": 1,
+     "explain": "Un chien et deux chats."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Une photo de famille",
+   "intro": "Inès mira una foto de Karim. Escucha y contesta.",
+   "lines": [
+    {
+     "who": "Inès",
+     "voice": "airy",
+     "text": "C'est ta famille sur la photo ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Oui, voici mes parents."
+    },
+    {
+     "who": "Inès",
+     "voice": "airy",
+     "text": "Ta mère a quel âge ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Elle a quarante-six ans."
+    },
+    {
+     "who": "Inès",
+     "voice": "airy",
+     "text": "Et la jeune fille, c'est qui ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "C'est ma sœur, Nadia. Elle a seize ans."
+    },
+    {
+     "who": "Inès",
+     "voice": "airy",
+     "text": "Et le petit garçon ? C'est ton frère ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Non, c'est mon cousin. Il s'appelle Sami."
+    },
+    {
+     "who": "Inès",
+     "voice": "airy",
+     "text": "Il a quel âge ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Il a sept ans. Et toi, tu as des frères et sœurs ?"
+    },
+    {
+     "who": "Inès",
+     "voice": "airy",
+     "text": "Non, je suis fille unique. Mais j'ai un chat !"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Il s'appelle comment ?"
+    },
+    {
+     "who": "Inès",
+     "voice": "airy",
+     "text": "Il s'appelle Mimi."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "La mère de Karim a…",
+     "options": [
+      "36 ans",
+      "46 ans",
+      "56 ans"
+     ],
+     "answer": 1,
+     "explain": "Quarante-six ans."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Nadia est la sœur de Karim.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "C'est ma sœur."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Sami est…",
+     "options": [
+      "le frère de Karim",
+      "le cousin de Karim",
+      "l'oncle de Karim"
+     ],
+     "answer": 1,
+     "explain": "C'est mon cousin."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Inès a des frères.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Es hija única."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Le chat d'Inès s'appelle ___.",
+     "answers": [
+      "Mimi"
+     ],
+     "explain": "Il s'appelle Mimi."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Sami a quel âge ?",
+     "options": [
+      "six ans",
+      "sept ans",
+      "seize ans"
+     ],
+     "answer": 1,
+     "explain": "Il a sept ans."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Voici mes parents.",
+     "answers": [
+      "Voici mes parents."
+     ],
+     "explain": "Voici = aquí están."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Ta mère a quel âge ?",
+     "answers": [
+      "Ta mère a quel âge ?"
+     ],
+     "explain": "Avoir para la edad."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Je suis fille unique.",
+     "answers": [
+      "Je suis fille unique."
+     ],
+     "explain": "Hija única."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Il a sept ans.",
+     "answers": [
+      "Il a sept ans."
+     ],
+     "explain": "Liaison en sept ans."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Presenta a tu familia: di quiénes son y cómo se llaman.",
+     "questions": [
+      "Vous avez une grande famille ?",
+      "Vos parents s'appellent comment ?"
+     ],
+     "model": "J'ai une grande famille. Mon père s'appelle Jorge et ma mère s'appelle Elena. J'ai deux frères.",
+     "checklist": [
+      "Usaste J'ai.",
+      "Usaste posesivos.",
+      "Nombraste al menos dos personas."
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Di tu edad y la de dos familiares.",
+     "questions": [
+      "Tu as quel âge ?",
+      "Ton frère ou ta sœur a quel âge ?"
+     ],
+     "model": "J'ai trente ans. Ma sœur a vingt-six ans et mon père a soixante ans.",
+     "checklist": [
+      "Usaste avoir para la edad.",
+      "Dijiste ans.",
+      "Los números son correctos."
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Habla de una mascota (real o inventada) y describe cómo es.",
+     "questions": [
+      "Tu as un animal ?",
+      "Il s'appelle comment ?"
+     ],
+     "model": "Oui, j'ai un chien. Il s'appelle Rocky. Il est petit et très drôle.",
+     "checklist": [
+      "Usaste un artículo correcto.",
+      "Usaste Il s'appelle.",
+      "Añadiste un adjetivo."
+     ]
+    }
+   ],
+   "repeat": [
+    "J'ai une grande famille.",
+    "Ils ont deux enfants.",
+    "Mon oncle a quarante ans.",
+    "Ma sœur est très gentille.",
+    "Voici mon ami.",
+    "Tu as quel âge ?"
+   ]
+  }
+ }
+}

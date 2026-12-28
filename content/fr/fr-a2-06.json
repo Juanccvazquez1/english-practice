@@ -1,0 +1,1389 @@
+{
+ "id": "fr-a2-06",
+ "level": "A2",
+ "n": 6,
+ "title": "Entre amis",
+ "goals": [
+  "Usar lui y leur (y me, te, nous, vous) como objeto indirecto.",
+  "Distinguir los verbos con à de los verbos con objeto directo.",
+  "Colocar el pronombre con negación, infinitivo, passé composé e imperativo.",
+  "Invitar, aceptar y rechazar con una excusa.",
+  "Hablar de amistades y relaciones.",
+  "Reconocer la e que no se pronuncia."
+ ],
+ "learn": [
+  {
+   "id": "g-coi",
+   "kind": "grammar",
+   "title": "Pronombres de objeto indirecto: lui y leur",
+   "html": "<p>Sustituyen a <strong>à + persona</strong>. Van antes del verbo conjugado.</p><table><thead><tr><th>Pronombre</th><th>Significa</th><th>Ejemplo</th></tr></thead><tbody><tr><td>me / m'</td><td>a mí</td><td>Elle <strong>me</strong> parle.</td></tr><tr><td>te / t'</td><td>a ti</td><td>Je <strong>te</strong> donne mon numéro.</td></tr><tr><td><strong>lui</strong></td><td>a él, a ella</td><td>Paul ? Je <strong>lui</strong> téléphone.</td></tr><tr><td>nous</td><td>a nosotros</td><td>Ils <strong>nous</strong> écrivent.</td></tr><tr><td>vous</td><td>a ustedes, a usted</td><td>Je <strong>vous</strong> réponds demain.</td></tr><tr><td><strong>leur</strong></td><td>a ellos, a ellas</td><td>Mes parents ? Je <strong>leur</strong> dis tout.</td></tr></tbody></table><ul><li><em>Lui</em> sirve para hombre y mujer.</li><li><em>Leur</em> pronombre nunca lleva <em>-s</em> (distinto del posesivo <em>leurs amis</em>).</li></ul>",
+   "watch": [
+    {
+     "wrong": "Je téléphone lui.",
+     "right": "Je lui téléphone.",
+     "why": "El pronombre va antes del verbo."
+    },
+    {
+     "wrong": "Mes amis ? Je leurs écris.",
+     "right": "Mes amis ? Je leur écris.",
+     "why": "El pronombre leur es invariable."
+    },
+    {
+     "wrong": "Je lui téléphone à Marie ce soir.",
+     "right": "Je téléphone à Marie ce soir.",
+     "why": "No dupliques el complemento como en «le llamo a María»."
+    }
+   ]
+  },
+  {
+   "id": "g-verbes-a",
+   "kind": "grammar",
+   "title": "Verbos con à y verbos con objeto directo",
+   "html": "<p>Fíjate en la preposición del verbo francés: decide qué pronombre usar.</p><table><thead><tr><th>Con <strong>à</strong> → lui / leur</th><th>Sin preposición → le / la / les</th></tr></thead><tbody><tr><td>parler à, téléphoner à</td><td>voir, connaître</td></tr><tr><td>écrire à, répondre à</td><td>inviter, attendre</td></tr><tr><td>donner à, offrir à, prêter à</td><td>aider, écouter</td></tr><tr><td>dire à, demander à</td><td>appeler, remercier</td></tr></tbody></table><p>Ojo: en español «llamo <em>a</em> Ana» y «espero <em>a</em> Ana» llevan <em>a</em>, pero en francés <em>J'appelle Ana</em> y <em>J'attends Ana</em> no llevan <em>à</em>. En cambio, <em>Je téléphone <strong>à</strong> Ana</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Je lui invite samedi.",
+     "right": "Je l'invite samedi.",
+     "why": "inviter lleva objeto directo."
+    },
+    {
+     "wrong": "Je l'ai téléphoné.",
+     "right": "Je lui ai téléphoné.",
+     "why": "téléphoner à → objeto indirecto."
+    },
+    {
+     "wrong": "Je réponds le message.",
+     "right": "Je réponds au message.",
+     "why": "répondre lleva à."
+    }
+   ]
+  },
+  {
+   "id": "g-coi-position",
+   "kind": "grammar",
+   "title": "lui y leur: negación, infinitivo, pasado e imperativo",
+   "html": "<table><thead><tr><th>Caso</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Negación</td><td>Je <strong>ne lui</strong> parle <strong>pas</strong>.</td></tr><tr><td>Verbo + infinitivo</td><td>Je vais <strong>leur</strong> écrire.</td></tr><tr><td>Passé composé</td><td>Je <strong>lui</strong> ai téléphoné. Je <strong>ne leur</strong> ai <strong>pas</strong> répondu.</td></tr><tr><td>Imperativo afirmativo</td><td>Réponds-<strong>lui</strong>. Donne-<strong>moi</strong> ton adresse.</td></tr><tr><td>Imperativo negativo</td><td>Ne <strong>lui</strong> dis rien.</td></tr></tbody></table><p>Con el objeto indirecto, el participio <strong>no concuerda</strong>: <em>Je leur ai parlé.</em></p>",
+   "watch": [
+    {
+     "wrong": "J'ai lui parlé hier.",
+     "right": "Je lui ai parlé hier.",
+     "why": "El pronombre va antes del auxiliar."
+    },
+    {
+     "wrong": "Je vais dire leur la vérité.",
+     "right": "Je vais leur dire la vérité.",
+     "why": "Va antes del infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "v-relations",
+   "kind": "vocab",
+   "title": "Amigos y relaciones",
+   "words": [
+    {
+     "id": "w-relations-1",
+     "en": "l'ami / l'amie",
+     "es": "el amigo / la amiga",
+     "example": "C'est mon amie d'enfance."
+    },
+    {
+     "id": "w-relations-2",
+     "en": "le copain / la copine",
+     "es": "el cuate, la amiga; también novio/a",
+     "example": "Je sors avec des copains."
+    },
+    {
+     "id": "w-relations-3",
+     "en": "le petit ami / la petite amie",
+     "es": "el novio / la novia",
+     "example": "Elle a un petit ami."
+    },
+    {
+     "id": "w-relations-4",
+     "en": "le couple",
+     "es": "la pareja",
+     "example": "Ils forment un beau couple."
+    },
+    {
+     "id": "w-relations-5",
+     "en": "l'amitié (f.)",
+     "es": "la amistad",
+     "example": "Notre amitié est ancienne."
+    },
+    {
+     "id": "w-relations-6",
+     "en": "s'entendre bien",
+     "es": "llevarse bien",
+     "example": "Je m'entends bien avec lui."
+    },
+    {
+     "id": "w-relations-7",
+     "en": "se disputer",
+     "es": "pelearse, discutir",
+     "example": "Ils se disputent souvent."
+    },
+    {
+     "id": "w-relations-8",
+     "en": "se réconcilier",
+     "es": "reconciliarse",
+     "example": "Ils se sont réconciliés."
+    },
+    {
+     "id": "w-relations-9",
+     "en": "faire la connaissance de",
+     "es": "conocer a (por primera vez)",
+     "example": "J'ai fait la connaissance de Paul."
+    },
+    {
+     "id": "w-relations-10",
+     "en": "prêter",
+     "es": "prestar",
+     "example": "Tu me prêtes ton vélo ?"
+    },
+    {
+     "id": "w-relations-11",
+     "en": "offrir",
+     "es": "regalar, ofrecer",
+     "example": "Je lui offre un livre."
+    },
+    {
+     "id": "w-relations-12",
+     "en": "présenter",
+     "es": "presentar",
+     "example": "Je te présente Karim."
+    },
+    {
+     "id": "w-relations-13",
+     "en": "remercier",
+     "es": "agradecer",
+     "example": "Je te remercie pour ton aide."
+    },
+    {
+     "id": "w-relations-14",
+     "en": "sympa",
+     "es": "buena onda",
+     "example": "Ton frère est très sympa."
+    },
+    {
+     "id": "w-relations-15",
+     "en": "fidèle",
+     "es": "fiel",
+     "example": "C'est un ami fidèle."
+    }
+   ]
+  },
+  {
+   "id": "v-invitations",
+   "kind": "vocab",
+   "title": "Invitar y quedar",
+   "words": [
+    {
+     "id": "w-invitations-1",
+     "en": "la soirée",
+     "es": "la velada, la fiesta (de noche)",
+     "example": "Je fais une soirée chez moi."
+    },
+    {
+     "id": "w-invitations-2",
+     "en": "la fête",
+     "es": "la fiesta",
+     "example": "La fête commence à huit heures."
+    },
+    {
+     "id": "w-invitations-3",
+     "en": "l'anniversaire (m.)",
+     "es": "el cumpleaños",
+     "example": "C'est mon anniversaire samedi."
+    },
+    {
+     "id": "w-invitations-4",
+     "en": "le cadeau",
+     "es": "el regalo",
+     "example": "J'ai un cadeau pour toi."
+    },
+    {
+     "id": "w-invitations-5",
+     "en": "l'invitation (f.)",
+     "es": "la invitación",
+     "example": "Merci pour ton invitation."
+    },
+    {
+     "id": "w-invitations-6",
+     "en": "inviter",
+     "es": "invitar",
+     "example": "Nous invitons les voisins."
+    },
+    {
+     "id": "w-invitations-7",
+     "en": "accepter",
+     "es": "aceptar",
+     "example": "J'accepte avec plaisir."
+    },
+    {
+     "id": "w-invitations-8",
+     "en": "refuser",
+     "es": "rechazar",
+     "example": "Il a refusé poliment."
+    },
+    {
+     "id": "w-invitations-9",
+     "en": "être libre",
+     "es": "estar libre",
+     "example": "Tu es libre vendredi ?"
+    },
+    {
+     "id": "w-invitations-10",
+     "en": "être pris / prise",
+     "es": "estar ocupado / ocupada",
+     "example": "Désolée, je suis prise ce soir."
+    },
+    {
+     "id": "w-invitations-11",
+     "en": "prendre un verre",
+     "es": "tomar algo",
+     "example": "On prend un verre après le cours ?"
+    },
+    {
+     "id": "w-invitations-12",
+     "en": "se retrouver",
+     "es": "encontrarse, quedar",
+     "example": "On se retrouve devant le cinéma."
+    },
+    {
+     "id": "w-invitations-13",
+     "en": "ça me dit",
+     "es": "se me antoja",
+     "example": "Un pique-nique ? Ça me dit bien !"
+    }
+   ]
+  },
+  {
+   "id": "e-inviter",
+   "kind": "grammar",
+   "title": "Invitar, aceptar y rechazar",
+   "html": "<table><thead><tr><th>Para…</th><th>Francés</th><th>Español</th></tr></thead><tbody><tr><td>invitar</td><td>Tu veux venir chez moi samedi ?</td><td>¿Quieres venir a mi casa el sábado?</td></tr><tr><td>proponer</td><td>Ça te dit d'aller au parc ?</td><td>¿Se te antoja ir al parque?</td></tr><tr><td>aceptar</td><td>Oui, avec plaisir ! / Bonne idée !</td><td>¡Sí, con gusto!</td></tr><tr><td>rechazar</td><td>Désolé, je ne peux pas, je dois travailler.</td><td>Lo siento, no puedo, tengo que trabajar.</td></tr><tr><td>excusarse</td><td>J'ai déjà quelque chose de prévu.</td><td>Ya tengo un plan.</td></tr><tr><td>proponer otro día</td><td>Une autre fois, peut-être ?</td><td>¿Otro día, tal vez?</td></tr></tbody></table><p>Para estar de acuerdo se dice <em>Je suis d'accord</em>; para aceptar un plan, simplemente <em>D'accord !</em></p>",
+   "watch": [
+    {
+     "wrong": "Je ne peux pas, j'ai un compromis.",
+     "right": "Je ne peux pas, j'ai un empêchement.",
+     "why": "compromis es un acuerdo con concesiones, no un compromiso de agenda."
+    },
+    {
+     "wrong": "J'accorde.",
+     "right": "Je suis d'accord.",
+     "why": "Estar de acuerdo: être d'accord."
+    }
+   ]
+  },
+  {
+   "id": "s-e-muet",
+   "kind": "strategy",
+   "title": "Pronunciación: la e que desaparece",
+   "html": "<p>La <em>e</em> sin acento muchas veces no se pronuncia, sobre todo al hablar rápido.</p><table><thead><tr><th>Se escribe</th><th>Suena aproximadamente</th></tr></thead><tbody><tr><td>sam<strong>e</strong>di</td><td>sam'di</td></tr><tr><td>je <strong>te</strong> téléphone</td><td>je t'téléphone</td></tr><tr><td>un<strong>e</strong> petit<strong>e</strong> fête</td><td>un p'tit' fête</td></tr><tr><td>je ne sais pas</td><td>je sais pas (familiar, sin ne)</td></tr></tbody></table><p>Al escribir se conservan todas las letras. La <em>é</em> con acento siempre se pronuncia: <em>invité, fête, désolé</em>.</p>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "lui o leur",
+   "instructions": "Sustituye las palabras entre paréntesis por lui o leur.",
+   "topic": "g-coi",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Je ___ téléphone ce soir. (à Julie)",
+     "answers": [
+      "lui"
+     ],
+     "explain": "Una persona: lui."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Nous ___ écrivons une carte. (à nos grands-parents)",
+     "answers": [
+      "leur"
+     ],
+     "explain": "Varias personas: leur."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Tu ___ offres un cadeau ? (à ton frère)",
+     "answers": [
+      "lui"
+     ],
+     "explain": "A él: lui."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Elle ___ prête sa voiture. (à ses voisins)",
+     "answers": [
+      "leur"
+     ],
+     "explain": "A ellos: leur, sin -s."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Malik a une question pour moi : il ___ demande mon adresse. (a mí)",
+     "answers": [
+      "me"
+     ],
+     "explain": "demander à moi → me."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "Mes copines ? Je ___ envoie des photos.",
+     "options": [
+      "les",
+      "leurs",
+      "leur"
+     ],
+     "answer": 2,
+     "explain": "envoyer à → leur."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Je parle lui tous les jours.",
+     "answers": [
+      "Je lui parle tous les jours."
+     ],
+     "explain": "El pronombre va antes del verbo."
+    },
+    {
+     "id": "A8",
+     "type": "choice",
+     "prompt": "Mon père ? Je ___ montre mes photos.",
+     "options": [
+      "le",
+      "lui",
+      "leur"
+     ],
+     "answer": 1,
+     "explain": "montrer quelque chose à quelqu'un: lui."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "¿Directo o indirecto?",
+   "instructions": "Elige el pronombre correcto.",
+   "topic": "g-verbes-a",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "Paul ? Je ___ invite à la fête.",
+     "options": [
+      "lui",
+      "l'",
+      "leur"
+     ],
+     "answer": 1,
+     "explain": "inviter: objeto directo."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "Ma sœur ? Je ___ réponds tout de suite.",
+     "options": [
+      "la",
+      "lui",
+      "l'"
+     ],
+     "answer": 1,
+     "explain": "répondre à: indirecto."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "Les voisins ? Je ___ connais bien.",
+     "options": [
+      "les",
+      "leur",
+      "lui"
+     ],
+     "answer": 0,
+     "explain": "connaître: directo."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "Tes parents ? Tu ___ demandes la permission ?",
+     "options": [
+      "les",
+      "leur",
+      "leurs"
+     ],
+     "answer": 1,
+     "explain": "demander à: indirecto."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Ta grand-mère ? Tu ___ remercies pour le cadeau ?",
+     "options": [
+      "lui",
+      "la",
+      "leur"
+     ],
+     "answer": 1,
+     "explain": "remercier lleva objeto directo."
+    },
+    {
+     "id": "B6",
+     "type": "gap",
+     "prompt": "Marie est en retard. Nous ___ attendons devant le cinéma.",
+     "answers": [
+      "l'"
+     ],
+     "explain": "attendre: directo, l' delante de vocal."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Je lui aide à faire la cuisine.",
+     "answers": [
+      "Je l'aide à faire la cuisine."
+     ],
+     "explain": "aider lleva objeto directo."
+    },
+    {
+     "id": "B8",
+     "type": "fix",
+     "prompt": "Je réponds le courriel.",
+     "answers": [
+      "Je réponds au courriel."
+     ],
+     "explain": "répondre à."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Posición de lui y leur",
+   "instructions": "Elige o corrige la posición.",
+   "topic": "g-coi-position",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "¿Cuál es correcta?",
+     "options": [
+      "Je lui ai téléphoné.",
+      "J'ai lui téléphoné.",
+      "J'ai téléphoné lui."
+     ],
+     "answer": 0,
+     "explain": "Antes del auxiliar."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "¿Cuál es correcta?",
+     "options": [
+      "Je leur ne parle pas.",
+      "Je ne leur parle pas.",
+      "Je ne parle leur pas."
+     ],
+     "answer": 1,
+     "explain": "ne + pronombre + verbo + pas."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "C'est l'anniversaire de Léa : je vais ___ acheter des fleurs.",
+     "answers": [
+      "lui"
+     ],
+     "explain": "Antes del infinitivo: acheter des fleurs à Léa."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Ton père attend. Réponds-___ !",
+     "answers": [
+      "lui"
+     ],
+     "explain": "Imperativo afirmativo: -lui."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "C'est un secret : ne ___ dis rien ! (à eux)",
+     "answers": [
+      "leur"
+     ],
+     "explain": "Negativo: antes del verbo."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Je vais écrire leur demain.",
+     "answers": [
+      "Je vais leur écrire demain."
+     ],
+     "explain": "Antes del infinitivo."
+    },
+    {
+     "id": "C7",
+     "type": "gap",
+     "prompt": "Donne-___ ton adresse, s'il te plaît. (a mí)",
+     "answers": [
+      "moi"
+     ],
+     "explain": "Imperativo afirmativo: -moi."
+    },
+    {
+     "id": "C8",
+     "type": "gap",
+     "prompt": "Mes parents m'ont écrit, mais je ne ___ ai pas encore répondu.",
+     "answers": [
+      "leur"
+     ],
+     "explain": "répondre à eux → leur, antes del auxiliar."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Amistad y relaciones",
+   "instructions": "Completa o elige la palabra correcta.",
+   "topic": "v-relations",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Ils se ___ souvent : ils ne sont jamais d'accord.",
+     "options": [
+      "disputent",
+      "réconcilient",
+      "entendent"
+     ],
+     "answer": 0,
+     "explain": "Si no están de acuerdo, discuten."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Je m'___ très bien avec ma colocataire.",
+     "answers": [
+      "entends"
+     ],
+     "explain": "s'entendre bien = llevarse bien."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "Tu me ___ ton livre ? Je te le rends lundi.",
+     "options": [
+      "prêtes",
+      "refuses",
+      "présentes"
+     ],
+     "answer": 0,
+     "explain": "Prestar: prêter."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "Je te ___ mon ami Karim.",
+     "options": [
+      "présente",
+      "remercie",
+      "prête"
+     ],
+     "answer": 0,
+     "explain": "Presentar a alguien."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Nous sommes amis depuis dix ans ; notre ___ est solide.",
+     "answers": [
+      "amitié"
+     ],
+     "explain": "Amistad."
+    },
+    {
+     "id": "D6",
+     "type": "choice",
+     "prompt": "« Il est très sympa » significa…",
+     "options": [
+      "Es muy triste.",
+      "Es muy buena onda.",
+      "Es muy tímido."
+     ],
+     "answer": 1,
+     "explain": "sympa = buena onda."
+    },
+    {
+     "id": "D7",
+     "type": "translate",
+     "prompt": "la pareja (dos personas)",
+     "answers": [
+      "le couple"
+     ],
+     "explain": "Couple es masculino."
+    },
+    {
+     "id": "D8",
+     "type": "choice",
+     "prompt": "« J'ai fait la connaissance de Sarah » significa…",
+     "options": [
+      "Conocí a Sarah.",
+      "Reconocí a Sarah.",
+      "Sé mucho sobre Sarah."
+     ],
+     "answer": 0,
+     "explain": "faire la connaissance = conocer por primera vez."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Invitaciones",
+   "instructions": "Completa o elige la opción correcta.",
+   "topic": "v-invitations",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Samedi, j'ai trente ans : c'est mon ___.",
+     "options": [
+      "anniversaire",
+      "invitation",
+      "soirée"
+     ],
+     "answer": 0,
+     "explain": "Cumpleaños."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Pour son anniversaire, j'ai acheté un ___ à Inès.",
+     "answers": [
+      "cadeau"
+     ],
+     "explain": "Regalo."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Tu es ___ vendredi soir ?",
+     "options": [
+      "libre",
+      "sympa",
+      "fidèle"
+     ],
+     "answer": 0,
+     "explain": "être libre."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Désolée, je ne peux pas, je suis ___ ce soir.",
+     "options": [
+      "libre",
+      "prise",
+      "sympa"
+     ],
+     "answer": 1,
+     "explain": "être pris = estar ocupado."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "On se ___ devant la gare à sept heures ?",
+     "answers": [
+      "retrouve"
+     ],
+     "explain": "se retrouver = quedar."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "« Ça te dit d'aller au concert ? » — ¿Cómo aceptas?",
+     "options": [
+      "Avec plaisir !",
+      "Une autre fois.",
+      "Je suis pris."
+     ],
+     "answer": 0,
+     "explain": "Fórmula de aceptación."
+    },
+    {
+     "id": "E7",
+     "type": "translate",
+     "prompt": "No estoy de acuerdo.",
+     "answers": [
+      "Je ne suis pas d'accord."
+     ],
+     "explain": "être d'accord."
+    },
+    {
+     "id": "E8",
+     "type": "choice",
+     "prompt": "Merci pour l'invitation, mais je dois ___ : je travaille samedi.",
+     "options": [
+      "accepter",
+      "refuser",
+      "inviter"
+     ],
+     "answer": 1,
+     "explain": "Si trabaja, tiene que rechazar."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Ordena las palabras para formar la oración.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "lui",
+      "Je",
+      "téléphoné",
+      "hier",
+      "ai"
+     ],
+     "answers": [
+      "Je lui ai téléphoné hier.",
+      "Hier, je lui ai téléphoné."
+     ],
+     "explain": "lui antes del auxiliar."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "leur",
+      "Nous",
+      "répondre",
+      "allons"
+     ],
+     "answers": [
+      "Nous allons leur répondre."
+     ],
+     "explain": "Antes del infinitivo."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ne",
+      "pas",
+      "Il",
+      "me",
+      "parle"
+     ],
+     "answers": [
+      "Il ne me parle pas."
+     ],
+     "explain": "ne + pronombre + verbo + pas."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "dit",
+      "te",
+      "d'aller",
+      "Ça",
+      "au",
+      "parc"
+     ],
+     "answers": [
+      "Ça te dit d'aller au parc ?"
+     ],
+     "explain": "Fórmula para proponer."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "peux",
+      "pas",
+      "Je",
+      "ne",
+      "samedi",
+      "venir"
+     ],
+     "answers": [
+      "Je ne peux pas venir samedi.",
+      "Samedi, je ne peux pas venir."
+     ],
+     "explain": "ne + peux + pas + infinitivo."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "cadeau",
+      "offre",
+      "lui",
+      "Je",
+      "un"
+     ],
+     "answers": [
+      "Je lui offre un cadeau."
+     ],
+     "explain": "Pronombre antes del verbo."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Traduce al francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Le escribo. (a mi amiga)",
+     "answers": [
+      "Je lui écris."
+     ],
+     "explain": "écrire à → lui."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Les hablo mañana. (a ellos)",
+     "answers": [
+      "Je leur parle demain.",
+      "Demain, je leur parle."
+     ],
+     "explain": "parler à → leur."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "¿Estás libre el sábado?",
+     "answers": [
+      "Tu es libre samedi ?",
+      "Es-tu libre samedi ?",
+      "Est-ce que tu es libre samedi ?",
+      "Vous êtes libre samedi ?",
+      "Êtes-vous libre samedi ?"
+     ],
+     "explain": "être libre."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Lo siento, no puedo.",
+     "answers": [
+      "Désolé, je ne peux pas.",
+      "Désolée, je ne peux pas.",
+      "Je suis désolé, je ne peux pas.",
+      "Je suis désolée, je ne peux pas."
+     ],
+     "explain": "Forma de rechazar."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "¿Me prestas tu bicicleta?",
+     "answers": [
+      "Tu me prêtes ton vélo ?",
+      "Peux-tu me prêter ton vélo ?",
+      "Tu peux me prêter ton vélo ?",
+      "Est-ce que tu me prêtes ton vélo ?"
+     ],
+     "explain": "me antes del verbo."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "No le contesté. (a él)",
+     "answers": [
+      "Je ne lui ai pas répondu."
+     ],
+     "explain": "ne + lui + auxiliar + pas."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Responde. Incluye temas de unidades anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Mon courriel ? Je ___ envoie tout de suite. (el correo)",
+     "answers": [
+      "l'"
+     ],
+     "explain": "COD: le → l'."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Hier soir, Inès est ___ (venir) à la maison.",
+     "answers": [
+      "venue"
+     ],
+     "explain": "Con être concuerda en femenino."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Quand j'étais petit, je ___ (jouer) avec mes voisins.",
+     "answers": [
+      "jouais"
+     ],
+     "explain": "Hábito en el pasado: imparfait."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Tu as mal à la tête ? Tu ___ (devoir) te reposer.",
+     "answers": [
+      "dois"
+     ],
+     "explain": "tu dois."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "Ta mère est inquiète : appelle-___ !",
+     "options": [
+      "la",
+      "lui",
+      "elle"
+     ],
+     "answer": 0,
+     "explain": "appeler lleva objeto directo."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "Ta mère est inquiète : téléphone-___ !",
+     "options": [
+      "la",
+      "lui",
+      "elle"
+     ],
+     "answer": 1,
+     "explain": "téléphoner à lleva indirecto."
+    },
+    {
+     "id": "M7",
+     "type": "fix",
+     "prompt": "Mes amis ? J'ai leur parlé.",
+     "answers": [
+      "Mes amis ? Je leur ai parlé."
+     ],
+     "explain": "Pronombre antes del auxiliar."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Tengo una reunión a las nueve.",
+     "answers": [
+      "J'ai une réunion à neuf heures.",
+      "J'ai une réunion à 9 heures."
+     ],
+     "explain": "avoir une réunion."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Vas a hacer una fiesta. Escribe una invitación de 60 a 100 palabras a un amigo: cuándo, dónde, qué van a hacer y pide que te conteste.",
+   "targets": [
+    "invitar",
+    "pronombres COI"
+   ],
+   "checklist": [
+    "Saludo y despedida",
+    "Día, hora y lugar",
+    "Una invitación (Tu veux venir ? / Ça te dit ?)",
+    "Al menos un pronombre COI o COD (te, lui, leur, les)",
+    "Pide respuesta",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "Salut Hugo ! Samedi prochain, c'est mon anniversaire et je fais une petite fête chez moi, à partir de huit heures. Ça te dit de venir ? On va manger des pizzas, écouter de la musique et danser. J'ai aussi invité Sarah et Malik : je leur ai envoyé un message ce matin. Tu peux apporter une boisson. Réponds-moi avant jeudi, s'il te plaît. À bientôt, Camille"
+  },
+  {
+   "id": "W2",
+   "prompt": "Contesta en 60 a 100 palabras a una invitación que no puedes aceptar: agradece, di que no, da una excusa y propón otro día.",
+   "targets": [
+    "rechazar con excusa",
+    "devoir",
+    "proponer otro plan"
+   ],
+   "checklist": [
+    "Agradece la invitación",
+    "Di que no con amabilidad",
+    "Da una excusa con devoir o parce que",
+    "Propón otro día",
+    "Un pronombre (te, lui, leur…)",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "Chère Camille, je te remercie pour ton invitation, c'est très gentil. Malheureusement, je ne peux pas venir samedi. Ma cousine se marie à Lyon et je dois partir vendredi soir. Je lui ai promis de l'aider à préparer la salle. Je suis vraiment désolé ! On peut se voir la semaine prochaine ? Je t'invite à prendre un verre mercredi après le travail. Je vais t'appeler. Bon anniversaire et à bientôt, Hugo"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Deux amies et une dispute",
+   "intro": "Lee la historia de Sarah y Manon y contesta.",
+   "paragraphs": [
+    "Sarah et Manon se connaissent depuis l'école primaire. Elles habitent maintenant dans deux villes différentes, mais elles se parlent presque tous les jours. Sarah envoie des photos à Manon, et Manon lui raconte sa journée le soir au téléphone. L'été, elles partent ensemble en vacances au bord de la mer. Leurs familles disent qu'elles sont comme deux sœurs.",
+    "Le mois dernier, elles se sont disputées. Manon a fêté son anniversaire et Sarah n'est pas venue. Elle ne lui a même pas téléphoné ! Manon était très triste. Pendant deux semaines, elle n'a pas répondu à ses messages.",
+    "En réalité, Sarah avait un gros problème : sa mère était à l'hôpital et elle devait s'occuper de ses petits frères. Elle ne voulait pas inquiéter son amie, alors elle ne lui a rien expliqué. Un soir, leur ami Malik a appelé Manon et il lui a tout raconté.",
+    "Manon a tout de suite pris le train pour aller voir Sarah. Elle lui a apporté des fleurs et un gâteau. Les deux amies ont beaucoup parlé et elles se sont réconciliées. Depuis ce jour, elles ont une nouvelle règle : quand quelque chose ne va pas, on le dit à l'autre. Et pour remercier Malik, elles lui ont offert une place de concert."
+   ],
+   "glossary": [
+    {
+     "en": "se connaître",
+     "es": "conocerse"
+    },
+    {
+     "en": "raconter",
+     "es": "contar, narrar"
+    },
+    {
+     "en": "fêter",
+     "es": "festejar"
+    },
+    {
+     "en": "même pas",
+     "es": "ni siquiera"
+    },
+    {
+     "en": "s'occuper de",
+     "es": "encargarse de, cuidar"
+    },
+    {
+     "en": "inquiéter",
+     "es": "preocupar"
+    },
+    {
+     "en": "la règle",
+     "es": "la regla"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Depuis quand Sarah et Manon se connaissent-elles ?",
+     "options": [
+      "Depuis l'école primaire",
+      "Depuis le collège",
+      "Depuis le mois dernier"
+     ],
+     "answer": 0,
+     "explain": "Primer párrafo."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Sarah et Manon habitent dans la même ville.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Viven en ciudades distintas."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Pourquoi Manon était-elle triste ?",
+     "options": [
+      "Sarah a oublié un cadeau",
+      "Sarah n'est pas venue à son anniversaire",
+      "Malik ne l'a pas appelée"
+     ],
+     "answer": 1,
+     "explain": "Ni fue ni llamó."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Quel était le problème de Sarah ?",
+     "options": [
+      "Elle était malade",
+      "Elle n'avait pas d'argent",
+      "Sa mère était à l'hôpital"
+     ],
+     "answer": 2,
+     "explain": "Tercer párrafo."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Dans « il lui a tout raconté », lui représente…",
+     "options": [
+      "Malik",
+      "Manon",
+      "Sarah"
+     ],
+     "answer": 1,
+     "explain": "Malik llamó a Manon y se lo contó a ella."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Manon a apporté des fleurs et un ___ à Sarah.",
+     "answers": [
+      "gâteau"
+     ],
+     "explain": "Un pastel."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "À la fin, les deux amies se sont réconciliées.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Último párrafo."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Tu es libre samedi ?",
+   "intro": "Escucha la conversación entre dos amigos.",
+   "lines": [
+    {
+     "who": "Malik",
+     "voice": "rounded",
+     "text": "Salut Camille ! Tu es libre samedi ?"
+    },
+    {
+     "who": "Camille",
+     "voice": "airy",
+     "text": "Samedi ? Ça dépend. Pourquoi ?"
+    },
+    {
+     "who": "Malik",
+     "voice": "rounded",
+     "text": "On organise un pique-nique au parc. Ça te dit de venir ?"
+    },
+    {
+     "who": "Camille",
+     "voice": "airy",
+     "text": "Bonne idée ! À quelle heure ?"
+    },
+    {
+     "who": "Malik",
+     "voice": "rounded",
+     "text": "On se retrouve à midi, devant l'entrée."
+    },
+    {
+     "who": "Camille",
+     "voice": "airy",
+     "text": "Ah, à midi, je ne peux pas. Je dois aider ma grand-mère."
+    },
+    {
+     "who": "Malik",
+     "voice": "rounded",
+     "text": "Dommage ! Tu peux venir après ?"
+    },
+    {
+     "who": "Camille",
+     "voice": "airy",
+     "text": "Oui, vers trois heures. Je lui ai promis de faire ses courses."
+    },
+    {
+     "who": "Malik",
+     "voice": "rounded",
+     "text": "Pas de problème. Tu as invité Hugo ?"
+    },
+    {
+     "who": "Camille",
+     "voice": "airy",
+     "text": "Non. Je vais lui envoyer un message."
+    },
+    {
+     "who": "Malik",
+     "voice": "rounded",
+     "text": "Super. Et tu peux apporter un gâteau ?"
+    },
+    {
+     "who": "Camille",
+     "voice": "airy",
+     "text": "D'accord. Je vous prépare un gâteau au chocolat."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Malik propose…",
+     "options": [
+      "un concert",
+      "un pique-nique",
+      "une soirée au cinéma"
+     ],
+     "answer": 1,
+     "explain": "Un picnic en el parque."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Pourquoi Camille ne peut-elle pas venir à midi ?",
+     "options": [
+      "Elle doit aider sa grand-mère",
+      "Elle travaille",
+      "Elle est malade"
+     ],
+     "answer": 0,
+     "explain": "Su excusa."
+    },
+    {
+     "id": "L3",
+     "type": "gap",
+     "prompt": "Camille va arriver vers ___ heures.",
+     "answers": [
+      "trois",
+      "3"
+     ],
+     "explain": "Hacia las tres."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Camille va envoyer un message à Hugo.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "«Je vais lui envoyer un message»."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Camille va apporter…",
+     "options": [
+      "des boissons",
+      "des fleurs",
+      "un gâteau au chocolat"
+     ],
+     "answer": 2,
+     "explain": "Última réplica."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Ça te dit de venir ?",
+     "answers": [
+      "Ça te dit de venir ?"
+     ],
+     "explain": "Fórmula para proponer."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "On se retrouve à midi devant l'entrée.",
+     "answers": [
+      "On se retrouve à midi devant l'entrée."
+     ],
+     "explain": "se retrouver = quedar."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Je vais lui envoyer un message.",
+     "answers": [
+      "Je vais lui envoyer un message."
+     ],
+     "explain": "lui antes del infinitivo."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Je dois aider ma grand-mère.",
+     "answers": [
+      "Je dois aider ma grand-mère."
+     ],
+     "explain": "devoir + infinitivo."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Un amigo te invita. Acepta y pregunta los detalles.",
+     "questions": [
+      "Tu es libre vendredi soir ?",
+      "Ça te dit d'aller au cinéma ?"
+     ],
+     "model": "Oui, je suis libre vendredi. Bonne idée, avec plaisir ! On va voir quel film ? On se retrouve à quelle heure ?",
+     "checklist": [
+      "Acepta con una fórmula",
+      "Haz dos preguntas sobre hora o lugar"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Rechaza una invitación con una excusa y propón otro día.",
+     "questions": [
+      "Tu veux venir à ma fête samedi ?"
+     ],
+     "model": "C'est gentil, merci ! Mais je suis désolée, je ne peux pas. J'ai déjà quelque chose de prévu : je dois voir mes parents. On peut se voir dimanche ?",
+     "checklist": [
+      "Agradece",
+      "Di que no amablemente",
+      "Da una excusa",
+      "Propón otro día"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Habla de tu mejor amigo o amiga y de cómo se comunican.",
+     "questions": [
+      "Comment s'appelle ton meilleur ami ?",
+      "Tu lui téléphones souvent ?",
+      "Qu'est-ce que tu lui offres pour son anniversaire ?"
+     ],
+     "model": "Mon meilleur ami s'appelle Diego. Je m'entends très bien avec lui. Je lui envoie des messages tous les jours et je lui téléphone le dimanche. Pour son anniversaire, je lui offre souvent un livre.",
+     "checklist": [
+      "Usa lui al menos dos veces",
+      "Menciona cómo se llevan",
+      "Habla de un regalo"
+     ]
+    }
+   ],
+   "repeat": [
+    "Samedi, je te téléphone.",
+    "Je ne sais pas encore.",
+    "Ça te dit de venir ?",
+    "Une petite fête chez nous.",
+    "Désolé, je suis pris.",
+    "On se retrouve devant le théâtre."
+   ]
+  }
+ }
+}

@@ -11,7 +11,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="English">
+<meta name="apple-mobile-web-app-title" content="Idiomas">
 <title>English from scratch</title>
 <meta name="claude:search" content="An English course app from beginner to mastery (A1 to C2) with units, grammar topics, reviews and progress tracking. You learn each topic, then practice with gap fills, multiple choice, word order, translation, dictation and flashcards. It looks like a native phone app with a tab bar, grouped lists and a full-screen lesson view. Also a language-learning app, ESL course or grammar trainer.">
 <style>
@@ -262,11 +262,73 @@ main{animation:vt-fade-in .2s ease}
 
 <script>
 "use strict";
+/* ================= Curso: idioma que se estudia (inglés o francés) =================
+   Cada curso tiene su contenido (content/ o content/fr/), su avance local y en la nube (docs con prefijo "fr-")
+   y su propia racha. Cambiar de curso recarga la app. */
+const COURSE_KEY="idiomas-curso";
+const LG=(()=>{ try{ return localStorage.getItem(COURSE_KEY)==="fr"?"fr":"en"; }catch{ return "en"; } })();
+const LC= LG==="fr"
+  ? {id:"fr",name:"Français",base:"content/fr/",voice:"fr-FR",vre:/^fr(-|_)/i,order:["fr-fr","fr-ca","fr-be","fr-ch"],ls:"frances-desde-cero-v1",doc:"fr-",title:"Français depuis zéro",locale:"es-MX"}
+  : {id:"en",name:"English",base:"content/",voice:"en-US",vre:/^en(-|_)/i,order:["en-us","en-gb","en-au","en-ie","en-ca","en-za","en-in"],ls:"ingles-desde-cero-v1",doc:"",title:"English from scratch",locale:"en-US"};
+function setCourse(id){ if(id===LG) return; try{ localStorage.setItem(COURSE_KEY,id); }catch{} history.replaceState(null,"","#inicio"); location.reload(); }
+document.documentElement.lang=LG; document.title=LC.title;
+/* En el curso de francés la interfaz va en español: cada texto que se pinta pasa por tr(). */
+const UI_ES={" (recommended)":" (recomendado)"," · mistakes":" · errores","Add mistakes from a conversation":"Agregar errores de una conversación","Add to My mistakes":"Agregar a Mis errores","After each answer":"Después de cada respuesta","Almost: check the capitalization":"Casi: revisa las mayúsculas","Almost: check the spelling":"Casi: revisa la ortografía","Also correct: ":"También es correcto: ","Always start a NEW chat. A long chat uses more with every message.":"Empieza siempre un chat NUEVO. Un chat largo gasta más con cada mensaje.","Always write the answer yourself: no options, no word tiles, flashcards typed.":"Escribe siempre tú la respuesta: sin opciones, sin fichas de palabras y con tarjetas escritas.","Answer":"Responde","Answer out loud and repeat phrases":"Responde en voz alta y repite frases","At the end (uses less)":"Al final (gasta menos)","Back":"Atrás","Based on what you practice in the app":"Según lo que practicas en la app","By skill":"Por habilidad","By the end of this unit you can…":"Al terminar esta unidad podrás…","Check":"Comprobar","Check my text":"Revisar mi texto","Choose from options and tap word tiles.":"Elige entre opciones y toca las fichas de palabras.","Code copied. Now open the other app and paste it here.":"Código copiado. Ahora abre la otra app y pégalo aquí.","Coming back in your next review":"Volverá en tu próximo repaso","Coming soon":"Próximamente","Complete":"Completa","Complete it yourself (no options)":"Complétalo tú (sin opciones)","Continue":"Continuar","Continue lesson":"Continuar la lección","Conversation and dictation":"Conversación y dictado","Conversation prompt":"Instrucciones para conversar","Copied! Open a NEW chat in Claude, paste it, send it, and talk with the voice button.":"¡Copiado! Abre un chat NUEVO en Claude, pégalo, envíalo y habla con el botón de voz.","Correct answer:":"Respuesta correcta:","Correct!":"¡Correcto!","Correct, it will come back soon":"Correcto, volverá pronto","Corrected version: ":"Versión corregida: ","Corrections":"Correcciones","Couldn't save to the cloud: ":"No se pudo guardar en la nube: ","Daily goal reached.":"Cumpliste tu meta diaria.","Daily practice: use the Speak exercises here. They use nothing.":"Práctica diaria: usa aquí los ejercicios de Hablar. No gastan nada.","Did you include…?":"¿Incluiste…?","Difficulty":"Dificultad","Don't ask for files, pages or web searches in that chat.":"No pidas archivos, páginas ni búsquedas web en ese chat.","Don't be fooled":"No te dejes engañar","End of audio. Again?":"Fin del audio. ¿Otra vez?","Exit":"Salir","Exit lesson":"Salir de la lección","Exit lesson?":"¿Salir de la lección?","Explain to someone":"Explicarle a alguien","Expressions":"Expresiones","Extra practice":"Práctica extra","Finish":"Terminar","First time as normal. When you already got it right, you write the answer yourself.":"La primera vez, normal. Cuando ya la acertaste, escribes tú la respuesta.","Fix the sentence":"Corrige la oración","For all levels":"Para todos los niveles","Free practice":"Práctica libre","Glossary":"Glosario","Good progress":"Buen avance","Grammar":"Gramática","Grammar and usage":"Gramática y uso","Grammar points by level":"Puntos de gramática por nivel","Grammar syllabus":"Temario de gramática","Great job!":"¡Muy bien!","Hard":"Difícil","Here you keep the mistakes from your conversations and texts, to practice them until they are gone.":"Aquí guardas los errores de tus conversaciones y textos para practicarlos hasta que desaparezcan.","How do you say it in English?":"¿Cómo se dice en francés?","How long? (number of your answers)":"¿Qué tan larga? (número de tus respuestas)","I didn't know it":"No la sabía","I knew it":"La sabía","I speak Spanish. Use clear, simple English.":"Hablo español. Usa un francés claro y sencillo.","If I make a mistake, first say the correct sentence in a few words, then continue.":"Si me equivoco, primero di la oración correcta en pocas palabras y luego continúa.","If you can choose the model, a lighter one is enough for conversation.":"Si puedes elegir el modelo, uno más ligero basta para conversar.","In your writing: ":"En tu texto: ","Keep practicing":"Sigue practicando","Learn":"Aprender","Learn 15 new words in the Library.":"Aprende 15 palabras nuevas en la Biblioteca.","Let's practice speaking English in a voice chat. Be my friendly conversation partner.":"Vamos a practicar francés hablado en un chat de voz. Sé mi compañero de conversación y háblame con amabilidad.","Level according to Oxford 3000/5000":"Nivel según Oxford 3000/5000","Library":"Biblioteca","Listen":"Escuchar","Listen and choose":"Escucha y elige","Listen and compare":"Escucha y compara","Listen and repeat":"Escucha y repite","Listen and write":"Escucha y escribe","Listen and write what you hear":"Escucha y escribe lo que oyes","Listen first, then answer":"Primero escucha, luego responde","Listen to the conversation":"Escucha la conversación","Listen to the conversation (as many times as you like)":"Escucha la conversación (las veces que quieras)","Listen to the text":"Escucha el texto","Listen: ":"Escucha: ","Listening":"Comprensión auditiva","Loading…":"Cargando…","Match the spelling to the sound":"Relaciona la escritura con el sonido","Mixed review":"Repaso mixto","Move your progress":"Mueve tu avance","Mute":"Silenciar","My answer is also correct":"Mi respuesta también es correcta","My answer is also correct\\\".":"Mi respuesta también es correcta\\\".","My mistakes":"Mis errores","No common mistakes found":"No se encontraron errores comunes","No mistakes!":"¡Sin errores!","Normal":"Normal","Normal speed":"Velocidad normal","Not available yet.":"Aún no disponible.","Not quite":"Casi, pero no","Not sure":"No estoy seguro","Not sure\\\": that exercise will come back sooner in your reviews.":"No estoy seguro\\\": ese ejercicio volverá antes en tus repasos.","Nothing due right now":"No hay nada pendiente por ahora","On iPhone: tap the field and use the keyboard microphone 🎤 (with the English keyboard).":"En iPhone: toca el campo y usa el micrófono del teclado 🎤 (con el teclado en francés).","Open the app inside Claude to sync":"Abre la app dentro de Claude para sincronizar","Outside the app":"Fuera de la app","Paste a progress code":"Pega un código de avance","Paste your mistakes":"Pega tus errores","Perfect!":"¡Perfecto!","Personal analysis":"Análisis personal","Plan for this week":"Plan para esta semana","Play":"Reproducir","Playing…":"Reproduciendo…","Practice":"Practicar","Practice them in “My mistakes” until they are all correct. Talk with Claude will watch for them too.":"Practícalos en “Mis errores” hasta que todos estén correctos. Habla con Claude también estará al pendiente de ellos.","Progress":"Progreso","Pronunciation":"Pronunciación","Put the words in order":"Ordena las palabras","Random vocabulary":"Vocabulario al azar","Read":"Leer","Read your next text again looking only for this before you check it.":"Vuelve a leer tu próximo texto buscando solo esto antes de revisarlo.","Reading":"Comprensión de lectura","Readings":"Lecturas","Remove":"Quitar","Remove this mistake":"Quitar este error","Repeated words":"Palabras repetidas","The same word is repeated.":"La misma palabra está repetida.","Capital letters at the start":"Mayúsculas al inicio","Retry mistakes":"Reintentar errores","Review":"Repasar","Reviews show up after you practice":"Los repasos aparecen después de practicar","Rules: English only. Reply in 1-2 short sentences and end with ONE question. No lists, no long explanations.":"Reglas: solo en francés. Responde con 1 o 2 oraciones cortas y termina con UNA pregunta. Sin listas ni explicaciones largas.","Search words":"Buscar palabras","Search words…":"Buscar palabras…","See results":"Ver resultados","Short sessions and corrections at the end use the least.":"Las sesiones cortas con correcciones al final son las que menos gastan.","Show answer":"Ver respuesta","Show model text":"Ver texto modelo","Show the script":"Ver el guion","Show the text":"Ver el texto","Skills":"Habilidades","Slow speed":"Velocidad lenta","Slower":"Más lento","Smart":"Inteligente","Something went wrong (tap to close). Send a screenshot: ":"Algo salió mal (toca para cerrar). Envía una captura de pantalla: ","Sounds":"Sonidos","Speak":"Hablar","Speaking":"Expresión oral","Start now: a short greeting and your first question.":"Empieza ya: un saludo corto y tu primera pregunta.","Start review":"Empezar repaso","Stopped.":"Detenido.","Stories, articles and everyday texts":"Cuentos, artículos y textos cotidianos","Strategy":"Estrategia","Talk with Claude":"Habla con Claude","Tap it in “What needs the most work” to practice it again, and read the explanation in its unit.":"Tócalo en “Lo que más necesitas trabajar” para practicarlo de nuevo y lee la explicación en su unidad.","Text with questions":"Texto con preguntas","This is a mistake you made. Say it the right way.":"Este es un error que cometiste. Dilo correctamente.","To strengthen":"Por reforzar","Today":"Hoy","Today's review":"Repaso de hoy","Tricky sounds for Spanish speakers":"Sonidos difíciles para hispanohablantes","Turn sound on":"Activar sonido","Type the word you hear":"Escribe la palabra que oyes","Type what you heard…":"Escribe lo que oíste…","Unit":"Unidad","Use less of your Claude plan":"Gasta menos de tu plan de Claude","Vocabulary":"Vocabulario","Vocabulary, sentences, pronunciation, and readings":"Vocabulario, oraciones, pronunciación y lecturas","Watch out for these mistakes":"Cuidado con estos errores","What does it mean?":"¿Qué significa?","What needs the most work":"Lo que más necesitas trabajar","What to listen for":"En qué fijarte al escuchar","What you heard":"Lo que oíste","What you said: ":"Lo que dijiste: ","Which word did you hear?":"¿Qué palabra oíste?","Which word has the sound?":"¿Qué palabra tiene el sonido?","Write":"Escribir","Write and check your text":"Escribe y revisa tu texto","Write here in English…":"Escribe aquí en francés…","Write it in English":"Escríbelo en francés","Write one text in a unit's Writing section and check it.":"Escribe un texto en la sección de Escritura de una unidad y revísalo.","Write the full sentence…":"Escribe la oración completa…","Write the sentence with these words":"Escribe la oración con estas palabras","Write the whole sentence…":"Escribe toda la oración…","Writing":"Escritura","Your answer":"Tu respuesta","Your answer (speak or type)…":"Tu respuesta (habla o escribe)…","Your own mistakes (conversations and texts)":"Tus propios errores (conversaciones y textos)","Your progress code":"Tu código de avance","Your progress is saved to your Claude account":"Tu avance se guarda en tu cuenta de Claude","Your sentence":"Tu oración","Your spoken answer":"Tu respuesta hablada","Your text":"Tu texto","Your toughest exercises":"Tus ejercicios más difíciles","everyday life (you choose the situation)":"vida cotidiana (tú eliges la situación)","exercise is":"ejercicio está","exercises are":"ejercicios están","Course":"Curso","Watch the accents: ":"Ojo con los acentos: ","Choose what you study. Each course keeps its own progress and streak.":"Elige qué estudias. Cada curso guarda su propio avance y su propia racha.","Home":"Inicio","Sections":"Secciones","Synced":"Sincronizado","On this device":"En este dispositivo","Offline · saved here":"Sin conexión · guardado aquí","This device":"Este dispositivo"," day streak":" días de racha","Couldn't load":"No se pudo cargar","This unit has no reading yet.":"Esta unidad aún no tiene lectura.","This unit has no audio yet.":"Esta unidad aún no tiene audio.","Listen without reading. You can replay the audio as many times as you like.":"Escucha sin leer. Puedes repetir el audio las veces que quieras.","Your browser has no voice available.":"Tu navegador no tiene voces disponibles.","Comprehension questions":"Preguntas de comprensión","Dictation":"Dictado","Read it after answering to find what you missed.":"Léelo después de responder para encontrar lo que se te escapó.","This unit has no speaking practice yet.":"Esta unidad aún no tiene práctica oral."," Then check your answer and compare it with the model.":" Luego revisa tu respuesta y compárala con el modelo.","Listen to all questions":"Escuchar todas las preguntas","Repeat out loud…":"Repite en voz alta…","Answer before you check. If you're unsure, tap \"Not sure\": that exercise will come back sooner in your reviews.":"Responde antes de comprobar. Si dudas, toca \"No estoy seguro\": ese ejercicio volverá antes en tus repasos.","Automatic check of frequent mistakes. It can't see everything: compare with the model text too.":"Revisión automática de errores frecuentes. No lo ve todo: compara también con el texto modelo.","Try to use some words from this unit.":"Intenta usar algunas palabras de esta unidad.","Write at least one or two full sentences.":"Escribe al menos una o dos oraciones completas.","Tip: ":"Consejo: ","Writing the answer from memory is harder than choosing it, and it helps you remember for longer.":"Escribir la respuesta de memoria cuesta más que elegirla, y te ayuda a recordar por más tiempo.","Paste a progress code here…":"Pega aquí un código de avance…","Select all the text in the box and copy it.":"Selecciona todo el texto del cuadro y cópialo.","Copy my progress code":"Copiar mi código de avance","That code doesn't look right. Copy it again, all of it.":"Ese código no parece correcto. Cópialo otra vez, completo.","Add this progress":"Agregar este avance","This is the offline app: your progress is saved on this device. To join it with the app inside Claude, copy your code here and paste it there (or the other way around).":"Esta es la app sin conexión: tu avance se guarda en este dispositivo. Para unirlo con la app dentro de Claude, copia aquí tu código y pégalo allá (o al revés).","Use this to join your progress with the offline app: copy your code here and paste it there (or the other way around). Both apps keep everything; nothing is deleted.":"Úsalo para unir tu avance con la app sin conexión: copia aquí tu código y pégalo allá (o al revés). Las dos apps conservan todo; no se borra nada.","Select all the text in the box and copy it. Then open a new chat in Claude and paste it.":"Selecciona todo el texto del cuadro y cópialo. Luego abre un chat nuevo en Claude y pégalo.","Copy conversation prompt":"Copiar instrucciones de conversación","A real conversation about this topic in the Claude app, with your voice. This app uses no tokens, but the chat in Claude uses your Claude plan.":"Una conversación real sobre este tema en la app de Claude, con tu voz. Esta app no gasta tokens, pero el chat en Claude sí usa tu plan de Claude.","When you finish: ":"Al terminar: ","copy Claude's last message (the MISTAKE lines) and paste it here. Your mistakes become exercises in My mistakes and in Review.":"copia el último mensaje de Claude (las líneas MISTAKE) y pégalo aquí. Tus errores se vuelven ejercicios en Mis errores y en Repasar.","You already had these mistakes. They will come back more often.":"Ya tenías estos errores. Volverán con más frecuencia.","No data yet. Practice a few units and you'll see here what you've mastered and what needs work.":"Aún no hay datos. Practica algunas unidades y aquí verás lo que dominas y lo que necesitas trabajar."," exercises mastered":" ejercicios dominados","No weak topics for now. Keep it up!":"Por ahora no hay temas débiles. ¡Sigue así!","Made from your answers and your texts in this app. It updates every time you practice.":"Hecho con tus respuestas y tus textos en esta app. Se actualiza cada vez que practicas.","A mix of exercises from all your units, readings, and vocabulary flashcards.":"Una mezcla de ejercicios de todas tus unidades, lecturas y tarjetas de vocabulario.","Practice a unit and what's due for review will show up here each day.":"Practica una unidad y aquí aparecerá cada día lo que toca repasar.","15 flashcards from all units":"15 tarjetas de todas las unidades","Meaning quiz: 15 words":"Quiz de significado: 15 palabras","Learn 15 new words":"Aprende 15 palabras nuevas","In order of usefulness":"En orden de utilidad","Translate 10 sentences":"Traduce 10 oraciones","From Spanish to English":"Del español al francés","Dictation: 10 sentences":"Dictado: 10 oraciones","The translations come from real speakers. If your answer is valid but different, tap \"My answer is also correct\".":"Las traducciones vienen de hablantes reales. Si tu respuesta es válida pero distinta, toca \"Mi respuesta también es correcta\".","Questions and dictation":"Preguntas y dictado","Practice exercises":"Ejercicios de práctica","Flashcards":"Tarjetas","Level vocabulary":"Vocabulario del nivel","Words with pronunciation and examples":"Palabras con pronunciación y ejemplos","Real sentences":"Oraciones reales","Translation and dictation":"Traducción y dictado","What you learn at each level":"Lo que aprendes en cada nivel","Couldn't load the material.":"No se pudo cargar el material.","Paste here: MISTAKE: what I said => correct sentence | reason":"Pega aquí: MISTAKE: lo que dije => frase correcta | razón","Paste the MISTAKE lines that Claude gives you at the end of a conversation (or any list with => between the mistake and the correct sentence).":"Pega las líneas MISTAKE que Claude te da al final de una conversación (o cualquier lista con => entre el error y la frase correcta).","On iPhone: tap the field and use the keyboard microphone 🎤 (with the English keyboard). Then check your answer and compare it with the model.":"En iPhone: toca el campo y usa el micrófono del teclado 🎤 (con el teclado en francés). Luego revisa tu respuesta y compárala con el modelo."};
+const UI_RE=[
+  [/^of (\d+)$/,"de $1"],[/^Review (\d+) due$/,"Repasar $1 pendientes"],[/^(\d+) more exercises? to reach today's goal\.$/,"Te faltan $1 para la meta de hoy."],
+  [/^(\d+) reviews due$/,"$1 repasos pendientes"],[/^Next review (.+)$/,"Próximo repaso: $1"],[/^Your next review is (.+)\.$/,"Tu próximo repaso es $1."],
+  [/^(\d+) of (\d+) exercises$/,"$1 de $2 ejercicios"],[/^(\d+) topics · (\d+) of (\d+) exercises$/,"$1 temas · $2 de $3 ejercicios"],
+  [/^Practice · /,"Práctica · "],[/^(.+) · Unit (\d+)$/,"$1 · Unidad $2"],[/^(\d+)\/(\d+) questions$/,"$1/$2 preguntas"],
+  [/^(\d+)\/(\d+) exercises$/,"$1/$2 ejercicios"],[/^(\d+)\/(\d+) texts$/,"$1/$2 textos"],
+  [/^Reading · /,"Lectura · "],[/^Listening · /,"Escuchar · "],[/^Dictation · /,"Dictado · "],[/^Vocabulary · /,"Vocabulario · "],
+  [/^Flashcards · /,"Tarjetas · "],[/^Review · /,"Repaso · "],[/^(.+) · mixed review$/,"$1 · repaso mezclado"],
+  [/^Answer (\d+) questions$/,"Responde $1 preguntas"],[/^Listen and write · /,"Escucha y escribe · "],
+  [/^Practice (\d+) flashcards$/,"Practicar $1 tarjetas"],[/^(\d+) exercises$/,"$1 ejercicios"],
+  [/^(\d+) words · aim for (\d+)–(\d+)$/,"$1 palabras · procura $2–$3"],[/^(\d+) words · a little long \(max (\d+)\)$/,"$1 palabras · un poco largo (máx. $2)"],
+  [/^Unit words you used \((\d+)\): $/,"Palabras de la unidad que usaste ($1): "],
+  [/^Done\. Progress added \((\d+) new exercises\)\. Nothing was deleted\.$/,"Listo. Se agregó tu avance ($1 ejercicios nuevos). No se borró nada."],
+  [/^Short · (\d+)$/,"Corta · $1"],[/^Normal · (\d+)$/,"Normal · $1"],[/^Long · (\d+)$/,"Larga · $1"],
+  [/^(\d+) mistakes? from your conversations and texts · (\d+) to practice\.$/,"$1 errores de tus conversaciones y textos · $2 por practicar."],
+  [/^Practice my mistakes \((\d+)\)$/,"Practicar mis errores ($1)"],[/^(\d+) exercises · (\d+)% correct$/,"$1 ejercicios · $2% correctos"],
+  [/^(\d+) unresolved · (\d+) mistakes in total$/,"$1 sin resolver · $2 errores en total"],[/^(\d+) unresolved$/,"$1 sin resolver"],
+  [/^You have answered (\d+) exercises with (\d+)% correct\.$/,"Has respondido $1 ejercicios con $2% de aciertos."],
+  [/^ Your strongest skill is (.+) and the one that needs most work is (.+)\.$/," Tu habilidad más fuerte: $1. La que más necesita trabajo: $2."],
+  [/^(\d+) saved, (\d+) still to practice\. These come from what you said and wrote, so they matter most\.$/,"$1 guardados, $2 por practicar. Vienen de lo que dijiste y escribiste: son los más importantes."],
+  [/^(\d+) mistakes? in this topic, and (\d+) exercises? (is|are) still wrong\.$/,"$1 errores en este tema; $2 ejercicios siguen mal."],
+  [/^Found (\d+) times? in your texts\. /,"Aparece $1 veces en tus textos. "],
+  [/^Do your reviews: (\d+) exercises? (is|are) waiting in Review\.$/,"Haz tus repasos: $1 ejercicios esperan en Repasar."],
+  [/^Practice My mistakes: (\d+) still to fix\.$/,"Practica Mis errores: faltan $1 por corregir."],
+  [/^Practice “(.+)” until all its exercises are correct\.$/,"Practica «$1» hasta que todos sus ejercicios estén bien."],
+  [/^Do more (.+) practice: it is at (\d+)%\.$/,"Practica más $1: vas en $2%."],
+  [/^(\d+) exercises due$/,"$1 ejercicios pendientes"],[/^Up to 12 of your (\d+) missed exercises$/,"Hasta 12 de tus $1 ejercicios fallados"],
+  [/^What does “(.+)” mean\?$/,"¿Qué significa «$1»?"],
+  [/^(\d+) words · (\d+) exercises · (\d+) correct · (\d+) to review$/,"$1 palabras · $2 ejercicios · $3 correctos · $4 por repasar"],
+  [/^Meaning quiz /,"Quiz de significado "],[/^What does it mean\? · /,"¿Qué significa? · "],[/^New words /,"Palabras nuevas "],
+  [/^Vocabulary review /,"Repaso de vocabulario "],[/^Review (\d+) words$/,"Repasar $1 palabras"],[/^(\d+) due$/,"$1 pendientes"],
+  [/^(\d+) real sentences · (\d+) to review$/,"$1 oraciones reales · $2 por repasar"],[/^Sentence review /,"Repaso de oraciones "],
+  [/^Review (\d+)$/,"Repasar $1"],[/^Which word has the sound (.+)\?$/,"¿Qué palabra tiene el sonido $1?"],
+  [/^This device has no voice for: (.+?)\. .*$/,"Este dispositivo no tiene voz para: $1. En iPhone puedes agregar voces en Ajustes › Accesibilidad › Contenido leído › Voces › Francés."],
+  [/^Review (\d+) exercises$/,"Repasar $1 ejercicios"],[/^(\d+) items · (\d+)\/(\d+) exercises$/,"$1 elementos · $2/$3 ejercicios"],
+  [/^No (.+) voice on this device: you'll hear an American voice\.$/,"Este dispositivo no tiene voz de $1: escucharás otra voz francesa."],
+  [/^Practice all (\d+) exercises$/,"Practicar los $1 ejercicios"],[/^(\d+) cards · Spanish → English$/,"$1 tarjetas · Español → francés"],
+  [/^(\d+) texts · (\d+)\/(\d+) questions$/,"$1 textos · $2/$3 preguntas"],
+  [/^You're at (\d+) of (\d+)\. Your answers are already saved\.$/,"Vas en $1 de $2. Tus respuestas ya están guardadas."],
+  [/^Question (\d+) of (\d+)$/,"Pregunta $1 de $2"],[/^Starts with “(.+)”…$/,"Empieza con «$1»…"],[/^(.+) \(starts with “(.+)”\)$/,"$1 (empieza con «$2»)"],
+  [/^(\d+) of (\d+) correct · (\d+) min · (\d+) of (\d+) today$/,"$1 de $2 correctas · $3 min · $4 de $5 hoy"],
+  [/^Analysis from /,"Análisis del "],[/^Listen: /,"Escuchar: "],[/^On iPhone: tap the field and use the keyboard microphone 🎤 \(with the English keyboard\)\./,"En iPhone: toca el campo y usa el micrófono del teclado 🎤 (con el teclado en francés)."],[/^(\d+) words$/,"$1 palabras"],[/^(\d+) flashcards from all units$/,"$1 tarjetas de todas las unidades"],[/^Couldn't save to the cloud: /,"No se pudo guardar en la nube: "],[/^(\d+) reviews? due$/,"$1 repasos pendientes"]
+];
+function tr(s){ if(LG!=="fr"||typeof s!=="string"||!s) return s; const o=UI_ES[s]; if(o!=null) return o; for(const [re,to] of UI_RE){ if(re.test(s)) return s.replace(re,to); } return s; }
+if (LG==="fr"){
+  const ctn=Document.prototype.createTextNode; Document.prototype.createTextNode=function(t){ return ctn.call(this,tr(t)); };
+  const tc=Object.getOwnPropertyDescriptor(Node.prototype,"textContent");
+  Object.defineProperty(Node.prototype,"textContent",{configurable:true,get(){ return tc.get.call(this); },set(v){ tc.set.call(this, typeof v==="string"? tr(v):v); }});
+  const sa=Element.prototype.setAttribute; Element.prototype.setAttribute=function(k,v){ return sa.call(this,k,(k==="placeholder"||k==="aria-label"||k==="title")? tr(v):v); };
+}
 /* ================= Utilidades ================= */
 // append/replaceChildren convierten null en el texto "null": filtrarlos en toda la app.
 for (const m of ["append","prepend","replaceChildren"]){
   const orig=Element.prototype[m];
-  Element.prototype[m]=function(...kids){ return orig.apply(this, kids.filter(k=>k!=null && k!==false)); };
+  Element.prototype[m]=function(...kids){ return orig.apply(this, kids.filter(k=>k!=null && k!==false).map(k=>typeof k==="string"? tr(k):k)); };
 }
 const $ = (s, el=document) => el.querySelector(s);
 function h(tag, attrs={}, ...kids){
@@ -297,7 +359,7 @@ const IC = {
 const DAY = 86400000, BOXES = [0,1,3,7,14,30,60], GOAL = 20;
 function norm(s, keepCase){
   s = String(s||""); if(!keepCase) s = s.toLowerCase();
-  return s.replace(/[’‘`´]/g,"'").replace(/[“”]/g,'"').replace(/[.,!?;:"¡¿()—–-]/g," ").replace(/\s+/g," ").trim();
+  return s.replace(/[’‘`´]/g,"'").replace(/[“”]/g,'"').replace(/[.,!?;:"«»¡¿()—–-]/g," ").replace(/\s+/g," ").trim();
 }
 function lev(a,b){ const m=a.length,n=b.length; if(Math.abs(m-n)>2) return 9; const d=Array.from({length:m+1},(_,i)=>[i]); for(let j=1;j<=n;j++)d[0][j]=j; for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1)); return d[m][n]; }
 function grade(item, given){
@@ -305,11 +367,13 @@ function grade(item, given){
   const g = norm(given, item.case); if(!g) return {ok:false};
   const answers = (item.answers||[]).map(a=>norm(a, item.case));
   if (answers.includes(g)) return {ok:true};
+  if (LG==="fr"){ const da=x=>x.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/œ/g,"oe").replace(/æ/g,"ae"), gd=da(g);
+    const k=answers.findIndex(a=>da(a)===gd); if (k>=0) return {ok:true, accent:String(item.answers[k])}; }
   if (item.case && answers.map(a=>a.toLowerCase()).includes(g.toLowerCase())) return {ok:false, caseOnly:true};
   return {ok:false, close: answers.some(a => a.length>5 && lev(a,g)<=1)};
 }
 function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
-function fmtDays(ts){ const d=Math.round((ts-Date.now())/DAY); return d<=0?"today":d===1?"tomorrow":`in ${d} days`; }
+function fmtDays(ts){ const d=Math.round((ts-Date.now())/DAY); if(LG==="fr") return d<=0?"hoy":d===1?"mañana":`en ${d} días`; return d<=0?"today":d===1?"tomorrow":`in ${d} days`; }
 function dayKey(t=Date.now()){ const d=new Date(t); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`; }
 function ring(pct, size=92, stroke=10, color="var(--accent)"){
   const r=(size-stroke)/2, c=2*Math.PI*r, s=document.createElementNS("http://www.w3.org/2000/svg","svg");
@@ -328,7 +392,7 @@ function rec(level,key){ return lp(level).items[key]; }
 function stats(){ return S.prog._stats ||= {days:{}}; }
 
 /* ================= Guardado ================= */
-const LS = "ingles-desde-cero-v1", LSM = "ingles-desde-cero-mute";
+const LS = LC.ls, LSM = "ingles-desde-cero-mute";
 function localLoad(){ try{ return JSON.parse(localStorage.getItem(LS)||"{}"); }catch{ return {}; } }
 function localSave(){ try{ localStorage.setItem(LS, JSON.stringify(S.prog)); }catch{} }
 const dirty = new Set(); let saving=false, saveT=null;
@@ -338,7 +402,7 @@ async function flush(){
   try{
     while(dirty.size){ const k=[...dirty][0]; dirty.delete(k);
       if (navigator.onLine===false){ dirty.add(k); break; }   // sin red: se guarda en el dispositivo y se sube al volver la conexión
-      try{ await S.cloud.doc(k).set(JSON.parse(JSON.stringify(S.prog[k]||{}))); S.cloudErr=null; }
+      try{ await S.cloud.doc(LC.doc+k).set(JSON.parse(JSON.stringify(S.prog[k]||{}))); S.cloudErr=null; }
       catch(e){ dirty.add(k); if(e&&e.code==="unavailable"){ await new Promise(r=>setTimeout(r,800+Math.random()*800)); } else { console.warn(e); S.cloudErr=e.code||"error"; break; } }
     }
   } finally { saving=false; setSync(); }
@@ -420,17 +484,17 @@ const ODD_VOICE=/^(albert|bad news|bahh|bells|boing|bubbles|cellos|deranged|good
 function goodVoices(list){ const ok=list.filter(v=>!ODD_VOICE.test(v.name));
   const rank=v=>(/premium|enhanced|neural|natural|siri/i.test(v.name)?0:2)+(v.default?0:1);
   return (ok.length?ok:list).slice().sort((a,b)=>rank(a)-rank(b)); }
-function voicesFor(lang){ const ss=window.speechSynthesis; if(!ss) return []; const all=ss.getVoices(), L=(lang||"en-US").toLowerCase().replace("_","-");
+function voicesFor(lang){ const ss=window.speechSynthesis; if(!ss) return []; const all=ss.getVoices(), L=(lang||LC.voice).toLowerCase().replace("_","-");
   return goodVoices(all.filter(v=>v.lang.toLowerCase().replace("_","-")===L)); }
 try{ window.speechSynthesis && window.speechSynthesis.addEventListener("voiceschanged", ()=>{ if(S.catalog && S.packs && !S.session && /^#(ext|exs)-/.test(location.hash)) render(); }); }catch{}
 function voicesReady(){ const ss=window.speechSynthesis; return !!(ss && ss.getVoices().length); }
 function hasVoice(lang){ return !voicesReady() || voicesFor(lang).length>0; }  // sin lista aún: no avisar
 function pickVoice(lang,n=0){ const vs=voicesFor(lang); if(vs.length) return vs[n%vs.length];
-  const ss=window.speechSynthesis; const en=ss? goodVoices(ss.getVoices().filter(v=>/^en(-|_)US/i.test(v.lang))) : []; return en[n%Math.max(1,en.length)]||null; }
+  const ss=window.speechSynthesis; const en=ss? goodVoices(ss.getVoices().filter(v=>LC.vre.test(v.lang))) : []; return en[n%Math.max(1,en.length)]||null; }
 async function speak(text, lang){
-  try{ if (S.tts && !lang){ await S.tts.speak(text,{language:"en"}); return; } }catch(e){ if(e&&e.code==="not_granted") S.tts=null; }
-  try{ const ss=window.speechSynthesis; if(!ss) return; ss.cancel(); const u=new SpeechSynthesisUtterance(text); u.lang=lang||"en-US"; u.rate=.92;
-    const v=pickVoice(lang||"en-US"); if(v) u.voice=v; ss.speak(u); }catch{}
+  try{ if (S.tts && !lang && LG==="en"){ await S.tts.speak(text,{language:"en"}); return; } }catch(e){ if(e&&e.code==="not_granted") S.tts=null; }
+  try{ const ss=window.speechSynthesis; if(!ss) return; ss.cancel(); const u=new SpeechSynthesisUtterance(text); u.lang=lang||LC.voice; u.rate=.92;
+    const v=pickVoice(lang||LC.voice); if(v) u.voice=v; ss.speak(u); }catch{}
 }
 const canSpeak = () => !!(S.tts || window.speechSynthesis);
 let speakingNow=false;
@@ -438,7 +502,7 @@ function stopSpeaking(){ speakingNow=false; try{ S.tts&&S.tts.stop(); }catch{} t
 /* Lee una conversación con voces distintas. rate: 1 normal, 0.8 lento. */
 async function speakLines(lines, rate=1, onLine){
   stopSpeaking(); speakingNow=true;
-  if (S.tts && !lines.some(l=>l.lang)){
+  if (S.tts && LG==="en" && !lines.some(l=>l.lang)){
     try{
       const ids=lines.map((l,i)=>({text:l.text, voice:l.voice||"buttery", language:"en", rate, id:"l"+i}));
       S.lineCb = onLine? (id)=>{ if(id) onLine(+String(id).slice(1)); } : null;
@@ -447,12 +511,12 @@ async function speakLines(lines, rate=1, onLine){
   }
   const ss=window.speechSynthesis; if(!ss){ speakingNow=false; return; }
   // Voces naturales: primero las de EE. UU., luego Reino Unido, Australia… (acentos distintos = personajes fáciles de distinguir)
-  const ORDER=["en-us","en-gb","en-au","en-ie","en-ca","en-za","en-in"], lk=v=>{ const i=ORDER.indexOf(v.lang.toLowerCase().replace("_","-")); return i<0?9:i; };
-  const voices=goodVoices(ss.getVoices().filter(v=>/^en(-|_)/i.test(v.lang))).sort((a,b)=>lk(a)-lk(b));
+  const ORDER=LC.order, lk=v=>{ const i=ORDER.indexOf(v.lang.toLowerCase().replace("_","-")); return i<0?9:i; };
+  const voices=goodVoices(ss.getVoices().filter(v=>LC.vre.test(v.lang))).sort((a,b)=>lk(a)-lk(b));
   const byName={}; let k=0;
   for (let i=0;i<lines.length && speakingNow;i++){
     const l=lines[i]; if(!(l.who in byName)) byName[l.who]=k++;
-    await new Promise(res=>{ const u=new SpeechSynthesisUtterance(l.text); u.lang=l.lang||"en-US"; u.rate=.95*rate;
+    await new Promise(res=>{ const u=new SpeechSynthesisUtterance(l.text); u.lang=l.lang||LC.voice; u.rate=.95*rate;
       const n=byName[l.who];
       // Tono normal; solo si no hay voz distinta para este personaje se cambia un poco (sin sonar a caricatura)
       if (l.lang){ const vs=voicesFor(l.lang); const v=pickVoice(l.lang,n); if(v) u.voice=v; u.pitch= vs.length>n? 1 : (n%2? 1.08 : .95); }
@@ -549,9 +613,15 @@ window.addEventListener("hashchange", ()=>{
 });
 
 /* ================= Inicio ================= */
+function courseSwitch(){
+  const box=h("div",{class:"seg",role:"radiogroup","aria-label":"Course",style:"grid-template-columns:1fr 1fr"},
+    ...[["en","🇬🇧 English"],["fr","🇫🇷 Français"]].map(([id,t])=>h("button",{type:"button",role:"radio","aria-checked":String(LG===id),"aria-selected":String(LG===id),onclick:()=>setCourse(id)},t)));
+  return h("section",{}, box);
+}
 function renderHome(){
-  const now=new Date(), fecha=now.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});
+  const now=new Date(), fecha=now.toLocaleDateString(LC.locale,{weekday:"long",month:"long",day:"numeric"});
   const v=frame("Today",{sub: fecha.charAt(0).toUpperCase()+fecha.slice(1)});
+  v.append(courseSwitch());
   const due=dueEntries().length, done=todayCount(), st=streak(), nb=nextBlock();
   const rg=h("div",{class:"ring"}, ring(done/GOAL), h("div",{class:"lbl"}, h("div",{}, String(done), h("small",{},`of ${GOAL}`))));
   const primary = due? h("button",{class:"btn primary",onclick:()=>go("repaso")},`Review ${due} due`)
@@ -809,15 +879,40 @@ const RULES=[
     fix:m=>`${m[1].toLowerCase()==="a"?"an":"a"} ${m[2]}`,why:"Use an before a vowel sound (an apple, an hour) and a before a consonant sound (a car, a university)."},
   {id:"double-word",re:/(?<![\w'’])([\w'’]+) \1\b/gi,test:m=>!/^(that|had|very|so|bye|ha|no)$/i.test(m[1]),fix:m=>m[1],why:"The same word is repeated."},
 ];
+/* Corrector del curso de francés: errores típicos de hispanohablantes. Explicaciones en español. */
+const FR_ETRE={"j'ai":"je suis","tu as":"tu es","il a":"il est","elle a":"elle est","on a":"on est","nous avons":"nous sommes","vous avez":"vous êtes","ils ont":"ils sont","elles ont":"elles sont"};
+const FR_FUT={serai:"suis",seras:"es",sera:"est",serons:"sommes",serez:"êtes",seront:"sont",aurai:"ai",auras:"as",aura:"a",aurons:"avons",aurez:"avez",auront:"ont",irai:"vais",iras:"vas",ira:"va",irons:"allons",irez:"allez",iront:"vont",ferai:"fais",feras:"fais",fera:"fait",ferons:"faisons",ferez:"faites",feront:"font",pourrai:"peux",pourras:"peux",pourra:"peut",pourrons:"pouvons",pourrez:"pouvez",pourront:"peuvent"};
+const FR_AVOIR={je:"j'ai",tu:"tu as",il:"il a",elle:"elle a",on:"on a",nous:"nous avons",vous:"vous avez",ils:"ils ont",elles:"elles ont"};
+const RULES_FR=[
+  {id:"fr-start-lower",cap:1,re:/(^|[.!?]\s+)([a-zàâçéèêëîïôûùüÿœ])([\wàâçéèêëîïôûùüÿœ']*)/g,test:(m,before)=>!/(\.\.|…|\b(etc|p\.ex|M|Mme|Dr)\.?)$/i.test(before+m[1].trim()),fix:m=>m[2].toUpperCase()+m[3],wrong:m=>m[2]+m[3],why:"Cada oración empieza con mayúscula."},
+  {id:"fr-names-upper",cap:1,re:/(?<=[\wàâçéèêëîïôûùüÿœ,] )(Lundi|Mardi|Mercredi|Jeudi|Vendredi|Samedi|Dimanche|Janvier|Février|Mars|Avril|Mai|Juin|Juillet|Août|Septembre|Octobre|Novembre|Décembre|Français|Anglais|Espagnol|Mexicain|Mexicaine)\b/g,fix:m=>m[1].toLowerCase(),why:"En francés los días, los meses y los idiomas van con minúscula (como en español)."},
+  {id:"fr-age-etre",re:/\b(je suis|tu es|il est|elle est|on est|nous sommes|vous êtes|ils sont|elles sont) (\d+|[a-zéè-]+) ans\b/gi,test:m=>!/^(tous|depuis|là)$/i.test(m[2]),fix:m=>`${FR_AVOIR[m[1].split(" ")[0].toLowerCase()]||"j'ai"} ${m[2]} ans`,why:"La edad va con avoir: J'ai 30 ans (no je suis)."},
+  {id:"fr-avoir-sensation",re:/\b(je suis|tu es|il est|elle est|on est|nous sommes|vous êtes|ils sont|elles sont) (faim|soif|froid|chaud|peur|sommeil|raison|tort|besoin)\b/gi,fix:m=>`${FR_AVOIR[m[1].split(" ")[0].toLowerCase()]||"j'ai"} ${m[2]}`,why:"Faim, soif, froid, chaud, peur, sommeil, raison, besoin van con avoir: j'ai faim."},
+  {id:"fr-elision",re:/\b(je|me|te|se|le|la|de|ne|que) ([aeiouyàâéèêîôûœ][\wàâçéèêëîïôûùüÿœ]*)/gi,test:m=>!/^(oui|onze|ouate|yaourt|yoga)$/i.test(m[2]) && !(/^la$/i.test(m[1]) && /^(une)$/i.test(m[2])),fix:m=>`${m[1].slice(0,-1)}'${m[2]}`,why:"Ante vocal, je, le, la, de, ne, que… pierden la vocal: j'aime, l'école, qu'il."},
+  {id:"fr-si-il",re:/\bsi (il|ils)\b/gi,fix:m=>`s'${m[1]}`,why:"Si + il/ils se contrae: s'il, s'ils."},
+  {id:"fr-contraction",re:/\b(de|à) (le|les)\b(?! (le|la|les|lui|leur|y|en)\b)/gi,test:(m,before)=>!/\b(commencer|continuer|essayer|arrêter|finir|oublier|décider|apprendre|aider|penser|réussir|chercher)\s*$/i.test(before),fix:m=>({"de le":"du","de les":"des","à le":"au","à les":"aux"})[(m[1]+" "+m[2]).toLowerCase()],why:"De + le = du, de + les = des, à + le = au, à + les = aux."},
+  {id:"fr-pas-de",re:/\b(n'|ne )?(\w+) pas (du|de la|de l'|des|un|une) /gi,test:m=>!/^(est|suis|es|sommes|êtes|sont|était|étais|c'est)$/i.test(m[2]),fix:m=>`${m[1]||""}${m[2]} pas de `,wrong:m=>m[0],why:"Después de una negación, un/une/du/de la/des se vuelven de (d'): je n'ai pas de voiture."},
+  {id:"fr-pc-etre",re:/\b(j'ai|tu as|il a|elle a|on a|nous avons|vous avez|ils ont|elles ont) (allé|venu|arrivé|parti|sorti|entré|resté|né|mort|tombé|retourné|devenu|revenu|rentré)(e?s?)(?![\wàâçéèêëîïôûùüÿœ])/gi,fix:m=>`${FR_ETRE[m[1].toLowerCase()]} ${m[2]}${m[3]}`,why:"Estos verbos de movimiento forman el passé composé con être: je suis allé(e)."},
+  {id:"fr-si-futur",re:/\bsi (je|j'|tu|il|elle|on|nous|vous|ils|elles) ?(serai|seras|sera|serons|serez|seront|aurai|auras|aura|aurons|aurez|auront|irai|iras|ira|irons|irez|iront|ferai|feras|fera|ferons|ferez|feront|pourrai|pourras|pourra|pourrons|pourrez|pourront)\b/gi,fix:m=>`si ${m[1]}${m[1].endsWith("'")?"":" "}${FR_FUT[m[2].toLowerCase()]}`,why:"Después de si (condición) va presente, no futuro: si j'ai le temps, je viendrai."},
+  {id:"fr-plus-bon",re:/\bplus (bon|bonne|bons|bonnes|bien)\b/gi,fix:m=>({bon:"meilleur",bonne:"meilleure",bons:"meilleurs",bonnes:"meilleures",bien:"mieux"})[m[1].toLowerCase()],why:"Plus bon → meilleur; plus bien → mieux."},
+  {id:"fr-tres-beaucoup",re:/\btrès beaucoup\b/gi,fix:()=>"beaucoup",why:"Beaucoup no lleva très: j'aime beaucoup."},
+  {id:"fr-a-lieu",re:/\b(vais|vas|va|allons|allez|vont|suis|es|est|habite|habites|habitons|habitez|habitent|travaille|travailles|travaillons|travaillez|travaillent) a (?=[A-ZÀ-Ö]|la |l'|Paris|Mexico)/g,fix:m=>`${m[1]} à`,why:"La preposición de lugar es à (con acento); a sin acento es el verbo avoir."},
+  {id:"fr-ou-question",re:/(^|[.!?]\s+)(ou|Ou) (est|sont|habites|habitez|vas|allez|travailles|travaillez|es-tu|êtes-vous)\b/g,fix:m=>`${m[1]}Où ${m[3]}`,wrong:m=>m[0].trim(),why:"Où (dónde) lleva acento; ou sin acento significa o."},
+  {id:"fr-genre-m",re:/\b(la|une|cette) (lait|miel|sel|nez|sang|lit|fromage|légume|lycée|musée|silence|sourire)(?![\wàâçéèêëîïôûùüÿœ])/gi,fix:m=>`${({la:"le",une:"un",cette:"ce"})[m[1].toLowerCase()]} ${m[2]}`,why:"Este sustantivo es masculino en francés aunque en español sea femenino o distinto."},
+  {id:"fr-genre-f",re:/\b(le|un|ce) (mer|dent|couleur|douleur|méthode|équipe|peur|valeur|fleur|planète|voiture)\b/gi,fix:m=>`${({le:"la",un:"une",ce:"cette"})[m[1].toLowerCase()]} ${m[2]}`,why:"Este sustantivo es femenino en francés aunque en español sea masculino."},
+  {id:"fr-gens-sing",re:/\bles gens (est|a|était|fait|va)\b/gi,fix:m=>`les gens ${({est:"sont",a:"ont",était:"étaient",fait:"font",va:"vont"})[m[1].toLowerCase()]}`,why:"Les gens es plural: les gens sont."},
+  {id:"fr-double-word",re:/(?<![\wàâçéèêëîïôûùüÿœ'])([\wàâçéèêëîïôûùüÿœ']+) \1\b/gi,test:m=>!/^(nous|vous|si|très|non|oui|bon)$/i.test(m[1]),fix:m=>m[1],why:"Se repite la misma palabra."},
+];
 function localCheck(text,{spoken}={}){
   const errs=[], seen=new Set();
-  for (const R of RULES){
+  for (const R of (LG==="fr"? RULES_FR : RULES)){
     if (spoken && R.cap) continue;
     R.re.lastIndex=0; let m;
     while ((m=R.re.exec(text))){
       if (m[0]==="" ) { R.re.lastIndex++; continue; }
       if (R.test && !R.test(m, text.slice(0,m.index))) continue;
-      const wrong=(R.wrong? R.wrong(m) : m[0]).trim(), right=R.fix(m).trim();
+      const wrong=(R.wrong? R.wrong(m) : m[0]).trim(); let right=R.fix(m).trim();
+      if (LG==="fr" && /^[A-ZÀ-Ö]/.test(wrong) && /^[a-zà-ÿ]/.test(right)) right=right[0].toUpperCase()+right.slice(1);
       if (!wrong || wrong===right) continue;
       const k=R.id+"|"+wrong.toLowerCase(); if(seen.has(k)) continue; seen.add(k);
       errs.push({r:R.id, wrong, right, why:R.why, _a:m.index, _b:m.index+m[0].length, _cap:!!R.cap});
@@ -957,6 +1052,19 @@ function mistakesOf(ents,max=4){
 }
 function talkPrompt(c,p){
   const n=TALK_LEN[p.len]||6, L=c.level;
+  if (LG==="fr") return [
+    "Practiquemos francés hablado en un chat de voz. Sé mi compañero de conversación, amable y paciente.",
+    L? `Mi nivel de francés: ${L} (hablo español). Usa francés sencillo de nivel ${L}.` : "Hablo español. Usa francés claro y sencillo.",
+    `Tema: ${c.topic}.` + (c.focus? ` Hazme usar: ${c.focus}.` : ""),
+    c.words&&c.words.length? `Usa algunas de estas palabras: ${c.words.slice(0,8).join(", ")}.` : null,
+    c.mistakes&&c.mistakes.length? `Mis errores recientes, vigílalos: ${c.mistakes.join("; ")}.` : null,
+    mineTop(4).length? `Errores que cometo seguido: ${mineTop(4).join("; ")}.` : null,
+    "Reglas: solo francés. Responde en 1-2 frases cortas y termina con UNA pregunta. Sin listas ni explicaciones largas. Si no te entiendo, repite más despacio y con palabras más sencillas.",
+    p.fb==="turn"? "Si me equivoco, primero di la frase correcta en pocas palabras y luego sigue." : "No me corrijas durante la conversación; solo recuerda mis errores.",
+    `Después de mi respuesta número ${n} (o si digo "stop"), termina con mis 3 errores más importantes corregidos y 1 consejo, en español. Breve.`,
+    "Luego escribe cada error que cometí en su propia línea, exactamente así: MISTAKE: lo que dije => frase correcta | razón breve",
+    "Empieza ya: un saludo corto en francés y tu primera pregunta."
+  ].filter(Boolean).join("\n");
   return [
     "Let's practice speaking English in a voice chat. Be my friendly conversation partner.",
     L? `My level: ${L} (I speak Spanish). Use simple ${L} English.` : "I speak Spanish. Use clear, simple English.",
@@ -1064,6 +1172,7 @@ function renderProgress(){
     h("div",{class:"stats"}, h("div",{class:"stat"}, h("b",{},A.answered)," answers"), h("div",{class:"stat"}, h("b",{},A.mastered)," exercises mastered"),
       h("div",{class:"stat"}, svg(IC.flame,"svg"), h("b",{},streak())," day streak")))));
   v.append(difficultyCard());
+  v.append(h("section",{}, h("h2",{class:"section-h"},"Course"), courseSwitch(), h("p",{class:"tiny muted",style:"padding:6px 16px 0"},"Choose what you study. Each course keeps its own progress and streak.")));
   v.append(h("section",{}, h("h2",{class:"section-h"},"By skill"), h("div",{class:"list plain"},
     ...Object.entries(A.skills).map(([k,s])=>{ const p=s.n? s.k/s.n:0; return h("div",{class:"row"}, h("div",{class:"grow"}, h("div",{class:"t"},k), h("div",{class:"d"},`${s.items} exercises · ${Math.round(p*100)}% correct`)),
       h("div",{class:"mini-ring"}, ring(p,30,4,p>=.8?"var(--ok)":p>=.6?"var(--accent)":"var(--bad)"))); }))));
@@ -1113,7 +1222,7 @@ function analysisView(a){
     ...(a.patrones||[]).map(p=>h("div",{class:"fbw bad"}, h("strong",{},p.titulo), h("p",{class:"small"},p.explicacion),
       ...(p.ejemplos||[]).slice(0,3).map(x=>h("div",{class:"tiny"},x)), p.consejo? h("p",{class:"small"},h("strong",{},"Tip: "),p.consejo):null)),
     (a.plan||[]).length? h("div",{class:"fbw ok"}, h("strong",{},"Plan for this week"), h("ol",{style:"margin:0;padding-left:1.2rem"},...a.plan.map(s=>h("li",{class:"small"},s)))):null,
-    a.t? h("p",{class:"tiny muted"},"Analysis from "+new Date(a.t).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})):null);
+    a.t? h("p",{class:"tiny muted"},"Analysis from "+new Date(a.t).toLocaleDateString(LC.locale,{month:"short",day:"numeric",year:"numeric"})):null);
 }
 
 /* ================= Repasar ================= */
@@ -1237,10 +1346,10 @@ async function renderTemario(){
   v.append(h("p",{class:"tiny muted",style:"text-align:center"},d.attribution||""));
 }
 /* ---------- Práctica extra (packs): phrasal verbs, collocations, conectores, falsos amigos, acentos ---------- */
-const PACKS=["more-anglo","anglo-gb","anglo-gi","more-a1","more-a2","more-b1","more-b2","more-c1","more-c2","phrasal","collocations","linking","falsefriends","accents"];
-const PACK_SKILL={"more-anglo":"Grammar and usage","more-a1":"Grammar and usage","more-a2":"Grammar and usage","more-b1":"Grammar and usage","more-b2":"Grammar and usage","more-c1":"Grammar and usage","more-c2":"Grammar and usage","anglo-gb":"Grammar and usage","anglo-gi":"Grammar and usage",phrasal:"Vocabulary",collocations:"Vocabulary",falsefriends:"Vocabulary",linking:"Grammar and usage",accents:"Listening"};
-const PACK_ICON={"more-anglo":"+","more-a1":"+","more-a2":"+","more-b1":"+","more-b2":"+","more-c1":"+","more-c2":"+","anglo-gb":"G1","anglo-gi":"G2",phrasal:"↗",collocations:"⧉",linking:"∞",falsefriends:"≠",accents:"🌎"};
-const ACCENT_NAME={"en-US":"American","en-GB":"British","en-AU":"Australian","en-IE":"Irish","en-IN":"Indian","en-ZA":"South African"};
+const PACKS= LG==="fr"? ["more-a1","more-a2","more-b1","more-b2","more-c1","more-c2","fauxamis","expressions","connecteurs","accents"] : ["more-anglo","anglo-gb","anglo-gi","more-a1","more-a2","more-b1","more-b2","more-c1","more-c2","phrasal","collocations","linking","falsefriends","accents"];
+const PACK_SKILL={"more-anglo":"Grammar and usage","more-a1":"Grammar and usage","more-a2":"Grammar and usage","more-b1":"Grammar and usage","more-b2":"Grammar and usage","more-c1":"Grammar and usage","more-c2":"Grammar and usage","anglo-gb":"Grammar and usage","anglo-gi":"Grammar and usage",phrasal:"Vocabulary",collocations:"Vocabulary",falsefriends:"Vocabulary",linking:"Grammar and usage",accents:"Listening",fauxamis:"Vocabulary",expressions:"Vocabulary",connecteurs:"Grammar and usage"};
+const PACK_ICON={"more-anglo":"+","more-a1":"+","more-a2":"+","more-b1":"+","more-b2":"+","more-c1":"+","more-c2":"+","anglo-gb":"G1","anglo-gi":"G2",phrasal:"↗",collocations:"⧉",linking:"∞",falsefriends:"≠",accents:"🌎",fauxamis:"≠",expressions:"✦",connecteurs:"∞"};
+const ACCENT_NAME={"fr-FR":"France","fr-CA":"Québec","fr-BE":"Belgique","fr-CH":"Suisse","en-US":"American","en-GB":"British","en-AU":"Australian","en-IE":"Irish","en-IN":"Indian","en-ZA":"South African"};
 function packEntries(pk,st,which){
   const where=`${pk.title} · ${st.title}`, base={where, topic:where, skill:PACK_SKILL[pk.id]};
   const fl=(st.learn||[]).map(w=>({...base,level:"lib-ext",key:`ext:${w.id}`,item:{type:"flash",id:w.id,en:w.en,es:w.es||"",
@@ -1314,13 +1423,14 @@ function renderResources(){
       return h("button",{class:"row",type:"button",onclick:()=>go(`ext-${pk.id}`)}, h("span",{class:"badge-n"},PACK_ICON[pk.id]||"•"),
         h("div",{class:"grow"},h("div",{class:"t"},pk.title),h("div",{class:"d"},`${pk.desc||""} · ${doneOf(e)}/${e.length}`)), svg(IC.chev,"chev")); }))));
   for (const lv of S.catalog.levels){
+    if (LG!=="en" && !lv.vocab && !lv.oraciones) continue;
     v.append(h("section",{}, h("h2",{class:"section-h"},lv.title), h("div",{class:"list"},
-      h("button",{class:"row",type:"button",onclick:()=>go(`lib-vocab-${lv.id}`)}, h("span",{class:"badge-n"},"Aa"), h("div",{class:"grow"},h("div",{class:"t"},"Level vocabulary"),h("div",{class:"d"},"Words with pronunciation and examples")), svg(IC.chev,"chev")),
-      h("button",{class:"row",type:"button",onclick:()=>go(`lib-oraciones-${lv.id}`)}, h("span",{class:"badge-n"},"“”"), h("div",{class:"grow"},h("div",{class:"t"},"Real sentences"),h("div",{class:"d"},"Translation and dictation")), svg(IC.chev,"chev")))));
+      LG!=="en" && !lv.vocab? null : h("button",{class:"row",type:"button",onclick:()=>go(`lib-vocab-${lv.id}`)}, h("span",{class:"badge-n"},"Aa"), h("div",{class:"grow"},h("div",{class:"t"},"Level vocabulary"),h("div",{class:"d"},"Words with pronunciation and examples")), svg(IC.chev,"chev")),
+      LG!=="en" && !lv.oraciones? null : h("button",{class:"row",type:"button",onclick:()=>go(`lib-oraciones-${lv.id}`)}, h("span",{class:"badge-n"},"“”"), h("div",{class:"grow"},h("div",{class:"t"},"Real sentences"),h("div",{class:"d"},"Translation and dictation")), svg(IC.chev,"chev")))));
   }
-  v.append(h("section",{}, h("h2",{class:"section-h"},"For all levels"), h("div",{class:"list"},
-    h("button",{class:"row",type:"button",onclick:()=>go("pronunciacion")}, h("span",{class:"badge-n"},svg(IC.ear)), h("div",{class:"grow"},h("div",{class:"t"},"Pronunciation"),h("div",{class:"d"},"Tricky sound pairs: ship / sheep, very / berry…")), svg(IC.chev,"chev")),
-    h("button",{class:"row",type:"button",onclick:()=>go("temario")}, h("span",{class:"badge-n"},svg(IC.read)), h("div",{class:"grow"},h("div",{class:"t"},"Grammar syllabus"),h("div",{class:"d"},"What you learn at each level")), svg(IC.chev,"chev")))));
+  if (LG==="en" || S.catalog.pron || S.catalog.temario) v.append(h("section",{}, h("h2",{class:"section-h"},"For all levels"), h("div",{class:"list"},
+    LG!=="en" && !S.catalog.pron? null : h("button",{class:"row",type:"button",onclick:()=>go("pronunciacion")}, h("span",{class:"badge-n"},svg(IC.ear)), h("div",{class:"grow"},h("div",{class:"t"},"Pronunciation"),h("div",{class:"d"},S.catalog.pronDesc||"Tricky sound pairs: ship / sheep, very / berry…")), svg(IC.chev,"chev")),
+    LG!=="en" && !S.catalog.temario? null : h("button",{class:"row",type:"button",onclick:()=>go("temario")}, h("span",{class:"badge-n"},svg(IC.read)), h("div",{class:"grow"},h("div",{class:"t"},"Grammar syllabus"),h("div",{class:"d"},"What you learn at each level")), svg(IC.chev,"chev")))));
   const cols=S.lecturas?.collections||[];
   if (cols.length){ const lvls=[...new Set(cols.map(c=>c.level))].sort();
     v.append(h("section",{}, h("h2",{class:"section-h"},"Readings"), h("div",{class:"list"}, ...lvls.map(L=>{ const cs=cols.filter(c=>c.level===L), e=cs.flatMap(c=>c.parts.flatMap(p=>lecturaEntries({...p,_col:c})));
@@ -1377,7 +1487,7 @@ function sessionShell(){
 const DIFF_KEY="ingles-desde-cero-diff";
 function diff(){ try{ return localStorage.getItem(DIFF_KEY)||"smart"; }catch{ return "smart"; } }
 function setDiff(d){ try{ localStorage.setItem(DIFF_KEY,d); }catch{} }
-const FIXED_OPTS=/^(true|false|both|neither|all of|none of|a and b|yes|no)\b/i;
+const FIXED_OPTS=/^(true|false|both|neither|all of|none of|a and b|yes|no|vrai|faux|oui|non|les deux|aucun)\b/i;
 function wantsHard(e){ const d=diff(); if(d==="hard") return true; if(d!=="smart") return false; const r=rec(e.level,e.key); return !!(r&&r.r===1); }
 function harden(it){
   if (it.type==="choice"){
@@ -1459,7 +1569,7 @@ function drawItem(){
     if (it.audio){ const pb=h("button",{class:"play","aria-label":"Listen"}, svg(IC.play)); pb.onclick=()=>speak(it.audio);
       task.append(h("div",{class:"player"}, pb, h("span",{class:"small muted"},"Listen and choose"))); setTimeout(()=>speak(it.audio),250); }
     // Orden aleatorio de las opciones (la respuesta correcta no siempre en el mismo lugar), salvo True/False y "all/both/none".
-    const fixedOrder = it.options.some(o=>/^(true|false|both|neither|all of|none of|a and b|yes|no)\b/i.test(String(o).trim()));
+    const fixedOrder = it.options.some(o=>/^(true|false|both|neither|all of|none of|a and b|yes|no|vrai|faux|oui|non|les deux|aucun)\b/i.test(String(o).trim()));
     const order = fixedOrder? it.options.map((_,k)=>k) : shuffle(it.options.map((_,k)=>k));
     const opts=h("div",{class:"opts"}, ...order.map(k=>[it.options[k],k]).map(([o,k])=>h("button",{class:"opt",type:"button","aria-pressed":"false",onclick:(ev)=>{ sel=k; opts.querySelectorAll(".opt").forEach(b=>b.setAttribute("aria-pressed","false")); ev.currentTarget.setAttribute("aria-pressed","true"); setReady(true); }},o)));
     body.append(opts); getAnswer=()=>sel;
@@ -1516,6 +1626,7 @@ function drawItem(){
     foot.replaceChildren(
       h("div",{class:"ttl fb-pop"}, svg(g.ok?IC.check:IC.cross), g.ok? (sure?"Correct!":"Correct, it will come back soon") : g.caseOnly? "Almost: check the capitalization" : g.close? "Almost: check the spelling" : "Correct answer:"),
       !g.ok? h("div",{class:"ans row",style:"padding:0;min-height:0"}, h("strong",{class:"grow"},full), spk(full)) : (others.length? h("div",{class:"tiny muted"},"Also correct: "+others.join(" · ")):null),
+      g.accent? h("div",{class:"exp"},"Watch the accents: "+g.accent):null,
       it.explain? h("div",{class:"exp"},it.explain):null, cont, override);
     setTimeout(()=>cont.focus(),30);
   }
@@ -1544,7 +1655,7 @@ function showError(err){
 addEventListener("error", e=>showError(e.error||e.message));
 addEventListener("unhandledrejection", e=>{ const r=e.reason; if(r&&/abort|NotAllowed|interrupted|canceled/i.test(String(r.name||r))) return; showError(r); });
 /* ================= Arranque ================= */
-async function loadJSON(f){ const r=await fetch("content/"+f,{cache:"no-cache"}); if(!r.ok) throw new Error(f+" "+r.status); return r.json(); }
+async function loadJSON(f){ const r=await fetch(LC.base+f,{cache:"no-cache"}); if(!r.ok) throw new Error(f+" "+r.status); return r.json(); }
 async function boot(){
   S.prog=localLoad();
   try{
@@ -1557,9 +1668,13 @@ async function boot(){
         await Promise.all(lv.units.map(async u=>{ try{ const d=await loadJSON(u.file); d._level=u.store||lv.id; d._lv=lv; d.n=u.n; S.units[d.id]=d; }catch(e){ console.warn(e); } }));
       })]);
   }catch(e){ view().replaceChildren(h("section",{class:"card"},h("p",{style:"color:var(--bad)"},"Couldn't load the material."),h("p",{class:"tiny muted"},String(e.message||e)))); return; }
+  if (LG==="fr") document.querySelector(".tabbar").setAttribute("aria-label","Sections");
+  if (LG==="fr") document.querySelectorAll(".tabbar a").forEach(a=>{ const t=[...a.childNodes].find(n=>n.nodeType===3&&n.nodeValue.trim()); if(t) t.nodeValue=tr(t.nodeValue); });
   setSync(); render(); connect();
   // Precarga en segundo plano lo de Library para poder usarlo después sin conexión.
-  setTimeout(()=>{ for (const f of ["pronunciacion.json","gramatica-perfil.json",...S.catalog.levels.filter(l=>l.id!=="anglo").flatMap(l=>[`vocab-${l.id}.json`,`oraciones-${l.id}.json`])]) lib(f); }, 2500);
+  setTimeout(()=>{ const libFiles= LG==="en"? ["pronunciacion.json","gramatica-perfil.json",...S.catalog.levels.filter(l=>l.id!=="anglo").flatMap(l=>[`vocab-${l.id}.json`,`oraciones-${l.id}.json`])]
+      : [S.catalog.pron&&"pronunciacion.json", S.catalog.temario&&"gramatica-perfil.json", ...S.catalog.levels.flatMap(l=>[l.vocab&&`vocab-${l.id}.json`, l.oraciones&&`oraciones-${l.id}.json`])].filter(Boolean);
+    for (const f of libFiles) lib(f); }, 2500);
 }
 async function connect(){
   const C=window.claude; if(!C||!C.use) return;
@@ -1571,7 +1686,7 @@ async function connect(){
     const stores=new Set(["lect","_stats","lib-pron","lib-ext","mine"]);
     for (const lv of S.catalog.levels){ stores.add(lv.id); stores.add("lib-"+lv.id); for (const u of lv.units) stores.add(u.store||lv.id); }
     for (const id of stores){
-      try{ const snap=await col.doc(id).get(); if(snap.exists){ S.prog[id] = id==="_stats"? mergeStats(stats(),snap.data()) : mergeProg(lp(id),snap.data()); } }catch(e){ console.warn(e); }
+      try{ const snap=await col.doc(LC.doc+id).get(); if(snap.exists){ S.prog[id] = id==="_stats"? mergeStats(stats(),snap.data()) : mergeProg(lp(id),snap.data()); } }catch(e){ console.warn(e); }
     }
     S.cloud=col; localSave();
     for (const k of Object.keys(S.prog)) dirty.add(k);

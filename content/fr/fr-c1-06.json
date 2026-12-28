@@ -1,0 +1,1451 @@
+{
+ "id": "fr-c1-06",
+ "level": "C1",
+ "n": 6,
+ "title": "Écrits professionnels",
+ "goals": [
+  "Enlazar ideas con conectores lógicos precisos.",
+  "Condensar frases mediante nominalización y verbos exactos.",
+  "Sintetizar y atribuir posturas con neutralidad.",
+  "Redactar un correo formal complejo y un compte rendu.",
+  "Manejar el vocabulario de reuniones, proyectos y plazos."
+ ],
+ "learn": [
+  {
+   "id": "g-connecteurs",
+   "kind": "grammar",
+   "title": "Conectores lógicos sofisticados",
+   "html": "<p>En un informe o una síntesis, el conector muestra la relación exacta entre dos ideas. Elige por función y respeta la construcción.</p><table><thead><tr><th>Función</th><th>Conectores</th><th>Ejemplo</th></tr></thead><tbody><tr><td>añadir</td><td>de surcroît, par ailleurs, qui plus est</td><td><em>Le coût est élevé; <strong>de surcroît</strong>, les délais sont longs.</em></td></tr><tr><td>oponer</td><td>néanmoins, toutefois, en revanche</td><td><em>Les ventes baissent; <strong>en revanche</strong>, la marge progresse.</em></td></tr><tr><td>causa</td><td>dans la mesure où, étant donné que, du fait de + sust.</td><td><em><strong>Du fait de</strong> la grève, la réunion est reportée.</em></td></tr><tr><td>consecuencia</td><td>par conséquent, dès lors, si bien que + ind.</td><td><em>Le budget est gelé, <strong>si bien que</strong> rien n'avance.</em></td></tr><tr><td>precisar</td><td>en l'occurrence, à savoir, notamment</td><td><em>Un service, <strong>à savoir</strong> la logistique, est concerné.</em></td></tr></tbody></table><ul><li>Tras <em>par conséquent</em> o <em>néanmoins</em> al inicio va una coma.</li><li><em>Au contraire</em> corrige una idea; <em>en revanche</em> compara dos aspectos.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Du fait que la grève, la réunion est annulée.",
+     "right": "Du fait de la grève, la réunion est annulée.",
+     "why": "Ante sustantivo se usa du fait de; du fait que lleva oración."
+    },
+    {
+     "wrong": "Le projet est cher; sin embargo, il est utile.",
+     "right": "Le projet est cher; néanmoins, il est utile.",
+     "why": "Sin embargo = néanmoins o cependant."
+    },
+    {
+     "wrong": "En consecuence, nous annulons.",
+     "right": "Par conséquent, nous annulons.",
+     "why": "«En consecuencia» no se calca: par conséquent."
+    }
+   ]
+  },
+  {
+   "id": "g-concision",
+   "kind": "grammar",
+   "title": "Precisión y concisión: nominalizar y condensar",
+   "html": "<p>El estilo profesional evita repeticiones y verbos vagos.</p><table><thead><tr><th>Largo</th><th>Conciso</th></tr></thead><tbody><tr><td><em>Quand nous aurons reçu le devis…</em></td><td><em>Dès réception du devis…</em></td></tr><tr><td><em>Il faut que l'on réduise les coûts.</em></td><td><em>La réduction des coûts s'impose.</em></td></tr><tr><td><em>les gens qui utilisent le service</em></td><td><em>les usagers</em></td></tr><tr><td><em>faire une augmentation de</em></td><td><em>augmenter</em></td></tr><tr><td><em>après avoir examiné le dossier</em></td><td><em>après examen du dossier</em></td></tr></tbody></table><ul><li>Sufijos frecuentes: <em>-tion</em> (f.), <em>-ment</em> (m.), <em>-age</em> (m.), <em>-ure</em> (f.): <em>la suppression, le recrutement, le stockage, l'ouverture</em>.</li><li>Sustituye <em>faire, mettre, avoir</em> por un verbo preciso: <em>établir un planning, déposer une demande</em>.</li></ul>",
+   "watch": [
+    {
+     "wrong": "la augmentation des prix",
+     "right": "l'augmentation des prix",
+     "why": "Elisión ante vocal."
+    },
+    {
+     "wrong": "la recrutement de deux techniciens",
+     "right": "le recrutement de deux techniciens",
+     "why": "Los nombres en -ment son masculinos."
+    },
+    {
+     "wrong": "Après avoir examen du dossier, nous répondrons.",
+     "right": "Après examen du dossier, nous répondrons.",
+     "why": "Con sustantivo no se usa avoir: après examen."
+    }
+   ]
+  },
+  {
+   "id": "g-attribution",
+   "kind": "grammar",
+   "title": "Sintetizar: atribuir y reformular sin opinar",
+   "html": "<p>Una síntesis o un <em>compte rendu</em> reporta con neutralidad.</p><table><thead><tr><th>Recurso</th><th>Ejemplo</th></tr></thead><tbody><tr><td>selon / d'après + sust.</td><td><em><strong>Selon</strong> la directrice, le bilan est positif.</em></td></tr><tr><td>verbos de reporte</td><td><em>Elle <strong>souligne</strong> que… / Il <strong>fait valoir</strong> que… / Ils <strong>préconisent</strong> + sust.</em></td></tr><tr><td>condicional de rumor</td><td><em>Le site <strong>fermerait</strong> en juin.</em> (según se dice)</td></tr><tr><td>pasado</td><td><em>Il a indiqué que l'équipe <strong>était</strong> prête et qu'elle <strong>commencerait</strong> lundi.</em></td></tr><tr><td>voz impersonal</td><td><em>Il a été décidé de reporter la séance.</em></td></tr></tbody></table><p>En francés los informes suelen redactarse en presente o passé composé, sin <em>je pense</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Selon à la directrice, tout va bien.",
+     "right": "Selon la directrice, tout va bien.",
+     "why": "selon no lleva preposición."
+    },
+    {
+     "wrong": "Il a expliqué que le service sera fermé.",
+     "right": "Il a expliqué que le service serait fermé.",
+     "why": "En pasado, el futuro pasa a condicional."
+    }
+   ]
+  },
+  {
+   "id": "v-reunion",
+   "kind": "vocab",
+   "title": "Reuniones e informes",
+   "words": [
+    {
+     "id": "w-compterendu",
+     "en": "le compte rendu",
+     "es": "la minuta, el informe de reunión",
+     "example": "Le compte rendu sera envoyé vendredi."
+    },
+    {
+     "id": "w-synthese",
+     "en": "la synthèse",
+     "es": "la síntesis",
+     "example": "Préparez une synthèse de deux pages."
+    },
+    {
+     "id": "w-ordredujour",
+     "en": "l'ordre du jour (m.)",
+     "es": "el orden del día",
+     "example": "Ce point figure à l'ordre du jour."
+    },
+    {
+     "id": "w-echeance",
+     "en": "l'échéance (f.)",
+     "es": "la fecha límite, vencimiento",
+     "example": "L'échéance est fixée au 15 mars."
+    },
+    {
+     "id": "w-devis",
+     "en": "le devis",
+     "es": "el presupuesto (cotización)",
+     "example": "Nous attendons le devis du fournisseur."
+    },
+    {
+     "id": "w-fournisseur",
+     "en": "le fournisseur",
+     "es": "el proveedor",
+     "example": "Le fournisseur a accusé du retard."
+    },
+    {
+     "id": "w-bilan",
+     "en": "le bilan",
+     "es": "el balance",
+     "example": "Le bilan de l'année est positif."
+    },
+    {
+     "id": "w-enjeu",
+     "en": "l'enjeu (m.)",
+     "es": "lo que está en juego, el reto",
+     "example": "L'enjeu principal est la sécurité."
+    },
+    {
+     "id": "w-preconiser",
+     "en": "préconiser",
+     "es": "recomendar, proponer",
+     "example": "Le rapport préconise une formation."
+    },
+    {
+     "id": "w-entériner",
+     "en": "entériner",
+     "es": "ratificar, aprobar",
+     "example": "Le comité a entériné la décision."
+    },
+    {
+     "id": "w-reporter",
+     "en": "reporter",
+     "es": "aplazar (no «reportar»)",
+     "example": "La séance est reportée à jeudi."
+    },
+    {
+     "id": "w-valider",
+     "en": "valider",
+     "es": "aprobar, dar el visto bueno",
+     "example": "Merci de valider ce planning."
+    },
+    {
+     "id": "w-piece",
+     "en": "la pièce jointe",
+     "es": "el archivo adjunto",
+     "example": "Vous trouverez le devis en pièce jointe."
+    },
+    {
+     "id": "w-relance",
+     "en": "la relance",
+     "es": "el recordatorio de seguimiento",
+     "example": "Une relance a été envoyée au client."
+    }
+   ]
+  },
+  {
+   "id": "v-gestion",
+   "kind": "vocab",
+   "title": "Proyectos y gestión",
+   "words": [
+    {
+     "id": "w-chantier",
+     "en": "le chantier",
+     "es": "la obra; el proyecto en curso",
+     "example": "Le chantier numérique avance bien."
+    },
+    {
+     "id": "w-delai",
+     "en": "le délai",
+     "es": "el plazo (no «el retraso»)",
+     "example": "Le délai de livraison est de dix jours."
+    },
+    {
+     "id": "w-retard",
+     "en": "le retard",
+     "es": "el retraso",
+     "example": "Le projet a pris du retard."
+    },
+    {
+     "id": "w-effectif",
+     "en": "l'effectif (m.)",
+     "es": "la plantilla, el personal",
+     "example": "L'effectif passera à trente personnes."
+    },
+    {
+     "id": "w-recettes",
+     "en": "les recettes (f.)",
+     "es": "los ingresos",
+     "example": "Les recettes ont progressé."
+    },
+    {
+     "id": "w-depense",
+     "en": "la dépense",
+     "es": "el gasto",
+     "example": "Il faut limiter les dépenses."
+    },
+    {
+     "id": "w-appeloffres",
+     "en": "l'appel d'offres (m.)",
+     "es": "la licitación",
+     "example": "Nous lançons un appel d'offres."
+    },
+    {
+     "id": "w-cahier",
+     "en": "le cahier des charges",
+     "es": "el pliego de requisitos",
+     "example": "Le cahier des charges est précis."
+    },
+    {
+     "id": "w-tenircompte",
+     "en": "tenir compte de",
+     "es": "tener en cuenta",
+     "example": "Il faut tenir compte du budget."
+    },
+    {
+     "id": "w-mettreenoeuvre",
+     "en": "mettre en œuvre",
+     "es": "implementar, poner en marcha",
+     "example": "La mesure sera mise en œuvre en mai."
+    },
+    {
+     "id": "w-pallier",
+     "en": "pallier",
+     "es": "suplir, remediar",
+     "example": "Une aide temporaire pallie le manque de personnel."
+    },
+    {
+     "id": "w-requerir",
+     "en": "requérir",
+     "es": "requerir",
+     "example": "Cette tâche requiert de la précision."
+    }
+   ]
+  },
+  {
+   "id": "e-courriel",
+   "kind": "expressions",
+   "title": "El correo profesional complejo",
+   "html": "<table><thead><tr><th>Momento</th><th>Fórmulas</th></tr></thead><tbody><tr><td>abrir</td><td><em>Madame, Monsieur, / Bonjour Madame Roux,</em></td></tr><tr><td>contexto</td><td><em>Comme suite à notre échange du… / Je fais suite à…</em></td></tr><tr><td>pedir</td><td><em>Je vous serais reconnaissant(e) de bien vouloir… / Pourriez-vous me faire parvenir…?</em></td></tr><tr><td>problema</td><td><em>Sauf erreur de ma part, … / Nous avons le regret de constater que…</em></td></tr><tr><td>adjuntar</td><td><em>Veuillez trouver ci-joint…</em></td></tr><tr><td>cerrar</td><td><em>Dans l'attente de votre retour, je vous prie d'agréer, Madame, mes salutations distinguées.</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Veuillez trouver ci-jointe le devis.",
+     "right": "Veuillez trouver ci-joint le devis.",
+     "why": "ci-joint antes del sustantivo es invariable."
+    },
+    {
+     "wrong": "Je reste à l'attente de votre réponse.",
+     "right": "Je reste dans l'attente de votre réponse.",
+     "why": "Se dice dans l'attente de."
+    },
+    {
+     "wrong": "Je vous remercie pour votre attention et je vous salue atentamente.",
+     "right": "Je vous remercie de votre attention et vous prie d'agréer mes salutations distinguées.",
+     "why": "El cierre francés tiene su propia fórmula."
+    }
+   ]
+  },
+  {
+   "id": "s-ortho-pro",
+   "kind": "strategy",
+   "title": "Ortografía que delata: homófonos en un correo",
+   "html": "<table><thead><tr><th>Par</th><th>Diferencia</th><th>Ejemplo</th></tr></thead><tbody><tr><td>a / à</td><td>verbo / preposición</td><td><em>Il <strong>a</strong> écrit <strong>à</strong> Paul.</em></td></tr><tr><td>ces / ses</td><td>estos / sus</td><td><em><strong>Ces</strong> chiffres, <strong>ses</strong> collègues</em></td></tr><tr><td>quelle / qu'elle</td><td>cuál / que ella</td><td><em><strong>Quelle</strong> date? Je crois <strong>qu'elle</strong> vient.</em></td></tr><tr><td>quant à / quand</td><td>en cuanto a / cuando</td><td><em><strong>Quant au</strong> budget…</em></td></tr><tr><td>prêt / près</td><td>listo / cerca</td><td><em>Le dossier est <strong>prêt</strong>.</em></td></tr><tr><td>voire / voir</td><td>e incluso / ver</td><td><em>un mois, <strong>voire</strong> deux</em></td></tr></tbody></table><p><em>Quant à</em> se pronuncia con la <em>t</em> enlazada: [kɑ̃-ta].</p>",
+   "watch": [
+    {
+     "wrong": "Quand au budget, il est validé.",
+     "right": "Quant au budget, il est validé.",
+     "why": "En cuanto a = quant à."
+    },
+    {
+     "wrong": "Je vous envois le devis.",
+     "right": "Je vous envoie le devis.",
+     "why": "1.ª persona de envoyer: j'envoie."
+    },
+    {
+     "wrong": "Il faudra un mois, voir deux.",
+     "right": "Il faudra un mois, voire deux.",
+     "why": "voire = e incluso."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Conectores lógicos",
+   "instructions": "Elige el conector adecuado.",
+   "topic": "g-connecteurs",
+   "items": [
+    {
+     "id": "A1",
+     "type": "choice",
+     "prompt": "Les ventes reculent; ___, la rentabilité s'améliore.",
+     "options": [
+      "par conséquent",
+      "de surcroît",
+      "en revanche"
+     ],
+     "answer": 2,
+     "explain": "Compara dos aspectos opuestos."
+    },
+    {
+     "id": "A2",
+     "type": "choice",
+     "prompt": "Le local est trop petit; ___, il est mal chauffé.",
+     "options": [
+      "en revanche",
+      "qui plus est",
+      "pourtant"
+     ],
+     "answer": 1,
+     "explain": "Añade un argumento del mismo signo."
+    },
+    {
+     "id": "A3",
+     "type": "choice",
+     "prompt": "___ la panne, la livraison est reportée.",
+     "options": [
+      "Bien que",
+      "Du fait de",
+      "Du fait que"
+     ],
+     "answer": 1,
+     "explain": "Ante sustantivo: du fait de."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Les crédits ont été supprimés, si ___ que le chantier est à l'arrêt.",
+     "answers": [
+      "bien"
+     ],
+     "explain": "si bien que = de modo que."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Le devis n'est pas signé; par ___, nous ne pouvons pas commander.",
+     "answers": [
+      "conséquent"
+     ],
+     "explain": "par conséquent."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "Un seul service, ___ la comptabilité, est concerné.",
+     "options": [
+      "à savoir",
+      "néanmoins",
+      "dès lors"
+     ],
+     "answer": 0,
+     "explain": "à savoir = a saber."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Nous acceptons votre offre dans la ___ où les délais sont respectés.",
+     "answers": [
+      "mesure"
+     ],
+     "explain": "dans la mesure où."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Concisión",
+   "instructions": "Transforma o completa con la forma concisa.",
+   "topic": "g-concision",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Dès ___ du devis, nous passerons commande. (recevoir → sustantivo)",
+     "answers": [
+      "réception"
+     ],
+     "explain": "recevoir → la réception."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "La ___ des dépenses s'impose. (réduire → sustantivo)",
+     "answers": [
+      "réduction"
+     ],
+     "explain": "réduire → la réduction."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Le ___ de trois ingénieurs est prévu. (recruter → sustantivo)",
+     "answers": [
+      "recrutement"
+     ],
+     "explain": "recruter → le recrutement."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "Les personnes qui utilisent ce service sont les ___.",
+     "options": [
+      "usures",
+      "usages",
+      "usagers"
+     ],
+     "answer": 2,
+     "explain": "L'usager = usuario de un servicio."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Il faut ___ un planning avant lundi.",
+     "options": [
+      "être",
+      "établir",
+      "faire exister"
+     ],
+     "answer": 1,
+     "explain": "Verbo preciso: établir un planning."
+    },
+    {
+     "id": "B6",
+     "type": "gap",
+     "prompt": "Après ___ du dossier, la commission a refusé. (examiner → sustantivo)",
+     "answers": [
+      "examen"
+     ],
+     "explain": "examiner → l'examen."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "L'ouverture du nouveau site a été fait en mai.",
+     "answers": [
+      "L'ouverture du nouveau site a été faite en mai."
+     ],
+     "explain": "ouverture es femenino: faite."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Atribuir y sintetizar",
+   "instructions": "Completa o corrige.",
+   "topic": "g-attribution",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "___ le directeur, le bilan est encourageant.",
+     "options": [
+      "Selon",
+      "Selon à",
+      "D'après à"
+     ],
+     "answer": 0,
+     "explain": "selon sin preposición."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Le rapport ___ (préconiser, présent) une formation annuelle.",
+     "answers": [
+      "préconise"
+     ],
+     "explain": "3.ª singular de préconiser."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "D'après des sources internes, l'usine ___ (fermer, condicional) en juin.",
+     "answers": [
+      "fermerait"
+     ],
+     "explain": "Condicional de información no confirmada."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Il a indiqué que les travaux ___ (commencer, futuro en el pasado) lundi.",
+     "answers": [
+      "commenceraient"
+     ],
+     "explain": "Concordancia: futur → conditionnel."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "Elle ___ valoir que le coût reste raisonnable.",
+     "options": [
+      "donne",
+      "met",
+      "fait"
+     ],
+     "answer": 2,
+     "explain": "faire valoir = argumentar."
+    },
+    {
+     "id": "C6",
+     "type": "choice",
+     "prompt": "___ a été décidé de reporter la séance.",
+     "options": [
+      "Ce",
+      "Ça",
+      "Il"
+     ],
+     "answer": 2,
+     "explain": "Impersonal: il a été décidé de."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "La responsable souligne que l'équipe a besoin à renforts.",
+     "answers": [
+      "La responsable souligne que l'équipe a besoin de renforts."
+     ],
+     "explain": "avoir besoin de."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Reuniones e informes",
+   "instructions": "Elige o escribe la palabra.",
+   "topic": "v-reunion",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "La liste des points à traiter en réunion est l'___.",
+     "options": [
+      "échéance",
+      "enjeu",
+      "ordre du jour"
+     ],
+     "answer": 2,
+     "explain": "Orden del día."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "Le document qui résume ce qui a été dit est le ___.",
+     "options": [
+      "fournisseur",
+      "compte rendu",
+      "devis"
+     ],
+     "answer": 1,
+     "explain": "Compte rendu = minuta."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "La réunion est ___ à jeudi prochain.",
+     "options": [
+      "rapportée",
+      "reportée",
+      "remportée"
+     ],
+     "answer": 1,
+     "explain": "reporter = aplazar."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "L'___ pour rendre le dossier est fixée au 30. (fecha límite)",
+     "answers": [
+      "échéance"
+     ],
+     "explain": "L'échéance."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Vous trouverez le document en pièce ___.",
+     "answers": [
+      "jointe"
+     ],
+     "explain": "pièce jointe = adjunto."
+    },
+    {
+     "id": "D6",
+     "type": "choice",
+     "prompt": "Le conseil a ___ la décision prise en avril.",
+     "options": [
+      "enterré",
+      "entamé",
+      "entériné"
+     ],
+     "answer": 2,
+     "explain": "entériner = ratificar."
+    },
+    {
+     "id": "D7",
+     "type": "gap",
+     "prompt": "Avant de commander, demandez un ___ au fournisseur. (cotización)",
+     "answers": [
+      "devis"
+     ],
+     "explain": "le devis."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Proyectos y gestión",
+   "instructions": "Completa con la palabra adecuada.",
+   "topic": "v-gestion",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Vous avez dix jours: c'est le ___ fixé par le contrat.",
+     "options": [
+      "chantier",
+      "délai",
+      "retard"
+     ],
+     "answer": 1,
+     "explain": "délai = plazo."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Le train est arrivé avec une heure de ___.",
+     "options": [
+      "devis",
+      "retard",
+      "délai"
+     ],
+     "answer": 1,
+     "explain": "retard = retraso."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "La mairie lance un appel d'___ pour les travaux.",
+     "options": [
+      "ordres",
+      "offres",
+      "œuvres"
+     ],
+     "answer": 1,
+     "explain": "appel d'offres = licitación."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "La réforme sera mise en ___ en septembre.",
+     "answers": [
+      "œuvre"
+     ],
+     "explain": "mettre en œuvre."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Il faut tenir ___ des remarques des clients.",
+     "answers": [
+      "compte"
+     ],
+     "explain": "tenir compte de."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "L'___ est passé de vingt à vingt-cinq salariés.",
+     "options": [
+      "effectif",
+      "efficacité",
+      "effet"
+     ],
+     "answer": 0,
+     "explain": "effectif = plantilla."
+    },
+    {
+     "id": "E7",
+     "type": "choice",
+     "prompt": "Des stagiaires viennent ___ l'absence de deux collègues.",
+     "options": [
+      "parler à",
+      "pallier",
+      "palier à"
+     ],
+     "answer": 1,
+     "explain": "pallier lleva objeto directo."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "El correo profesional",
+   "instructions": "Completa o corrige las fórmulas.",
+   "topic": "e-courriel",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Comme ___ à notre échange de lundi, voici le devis.",
+     "answers": [
+      "suite"
+     ],
+     "explain": "comme suite à."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Veuillez ___ ci-joint le compte rendu.",
+     "answers": [
+      "trouver"
+     ],
+     "explain": "Veuillez trouver ci-joint."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "Je vous serais reconnaissant de bien ___ confirmer la date.",
+     "options": [
+      "vouloir",
+      "voulu",
+      "voulez"
+     ],
+     "answer": 0,
+     "explain": "de bien vouloir + infinitivo."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Sauf erreur de ma ___, la facture n'a pas été réglée.",
+     "answers": [
+      "part"
+     ],
+     "explain": "sauf erreur de ma part."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Dans l'___ de votre retour, je vous salue cordialement.",
+     "answers": [
+      "attente"
+     ],
+     "explain": "dans l'attente de."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "Je vous prie d'___, Madame, mes salutations distinguées.",
+     "options": [
+      "agréger",
+      "agréer",
+      "aggraver"
+     ],
+     "answer": 1,
+     "explain": "Fórmula de cierre."
+    },
+    {
+     "id": "F7",
+     "type": "fix",
+     "prompt": "Pourriez-vous me faire parvenir de le contrat?",
+     "answers": [
+      "Pourriez-vous me faire parvenir le contrat?"
+     ],
+     "explain": "faire parvenir + objeto directo."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Ordena las palabras para formar la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Veuillez",
+      "le",
+      "devis",
+      "demandé",
+      "trouver",
+      "ci-joint"
+     ],
+     "answers": [
+      "Veuillez trouver ci-joint le devis demandé."
+     ],
+     "explain": "ci-joint antes del sustantivo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "une",
+      "ultérieure",
+      "La",
+      "date",
+      "est",
+      "réunion",
+      "à",
+      "reportée"
+     ],
+     "answers": [
+      "La réunion est reportée à une date ultérieure."
+     ],
+     "explain": "ultérieure = posterior."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "compte",
+      "délais",
+      "tenir",
+      "Il",
+      "convient",
+      "des",
+      "de"
+     ],
+     "answers": [
+      "Il convient de tenir compte des délais."
+     ],
+     "explain": "Il convient de + infinitivo."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "auraient",
+      "recettes",
+      "rapport",
+      "baissé",
+      "le",
+      "Selon",
+      "les"
+     ],
+     "answers": [
+      "Selon le rapport, les recettes auraient baissé."
+     ],
+     "explain": "Condicional de atribución."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "confiance",
+      "de",
+      "Nous",
+      "vous",
+      "votre",
+      "remercions"
+     ],
+     "answers": [
+      "Nous vous remercions de votre confiance."
+     ],
+     "explain": "remercier de."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "choix",
+      "des",
+      "faire",
+      "limité",
+      "nous",
+      "devons",
+      "budget",
+      "étant",
+      "Le"
+     ],
+     "answers": [
+      "Le budget étant limité, nous devons faire des choix."
+     ],
+     "explain": "Participio absoluto de causa."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traducción",
+   "instructions": "Traduce al francés con registro profesional.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Le envío adjunto el informe.",
+     "answers": [
+      "Veuillez trouver ci-joint le compte rendu.",
+      "Veuillez trouver ci-joint le rapport.",
+      "Je vous envoie ci-joint le rapport.",
+      "Je vous envoie ci-joint le compte rendu.",
+      "Je vous envoie le rapport en pièce jointe.",
+      "Je vous envoie le compte rendu en pièce jointe.",
+      "Vous trouverez ci-joint le rapport.",
+      "Vous trouverez ci-joint le compte rendu."
+     ],
+     "explain": "ci-joint / en pièce jointe."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "En cuanto al presupuesto, está aprobado.",
+     "answers": [
+      "Quant au budget, il est validé.",
+      "Quant au budget, il est approuvé.",
+      "En ce qui concerne le budget, il est validé.",
+      "En ce qui concerne le budget, il est approuvé."
+     ],
+     "explain": "Quant à + le = quant au."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Hay que tener en cuenta los plazos.",
+     "answers": [
+      "Il faut tenir compte des délais.",
+      "Il convient de tenir compte des délais.",
+      "On doit tenir compte des délais."
+     ],
+     "explain": "tenir compte de."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "La reunión se aplazó hasta el viernes.",
+     "answers": [
+      "La réunion a été reportée à vendredi.",
+      "La réunion est reportée à vendredi."
+     ],
+     "explain": "reporter à."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Según el director, el balance es positivo.",
+     "answers": [
+      "Selon le directeur, le bilan est positif.",
+      "D'après le directeur, le bilan est positif."
+     ],
+     "explain": "selon / d'après."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Por consiguiente, debemos reducir los gastos.",
+     "answers": [
+      "Par conséquent, nous devons réduire les dépenses.",
+      "Par conséquent, il faut réduire les dépenses.",
+      "Par conséquent, on doit réduire les dépenses."
+     ],
+     "explain": "par conséquent."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Mezcla",
+   "instructions": "Ejercicios mezclados, con repaso.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "Le dossier est ___ à être envoyé.",
+     "options": [
+      "prêt",
+      "près",
+      "pré"
+     ],
+     "answer": 0,
+     "explain": "prêt à = listo para."
+    },
+    {
+     "id": "M2",
+     "type": "choice",
+     "prompt": "Cela prendra une semaine, ___ deux.",
+     "options": [
+      "voirie",
+      "voir",
+      "voire"
+     ],
+     "answer": 2,
+     "explain": "voire = e incluso."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Il se peut que le fournisseur ___ (être) en retard.",
+     "answers": [
+      "soit"
+     ],
+     "explain": "Il se peut que + subjuntivo."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Il convient ___ vérifier les chiffres.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Il convient de."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "Quand le directeur ___ signé, il quitta la salle. (relato)",
+     "options": [
+      "aurait",
+      "eût",
+      "eut"
+     ],
+     "answer": 2,
+     "explain": "Passé antérieur: eut signé."
+    },
+    {
+     "id": "M6",
+     "type": "fix",
+     "prompt": "Bien que les délais sont courts, nous acceptons.",
+     "answers": [
+      "Bien que les délais soient courts, nous acceptons."
+     ],
+     "explain": "Bien que + subjuntivo."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Les pièces que vous nous avez ___ (envoyer) sont incomplètes.",
+     "answers": [
+      "envoyées"
+     ],
+     "explain": "Concordancia con el COD antepuesto."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Les agradecería que confirmaran la fecha.",
+     "answers": [
+      "Je vous serais reconnaissant de bien vouloir confirmer la date.",
+      "Je vous serais reconnaissante de bien vouloir confirmer la date.",
+      "Je vous serais reconnaissant de confirmer la date.",
+      "Je vous serais reconnaissante de confirmer la date.",
+      "Merci de bien vouloir confirmer la date."
+     ],
+     "explain": "Fórmula de cortesía."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe de 250 a 350 palabras: un correo formal a un proveedor que entregó tarde un pedido incompleto. Recuerda los hechos, explica las consecuencias, pide una solución con plazo y despídete formalmente.",
+   "targets": [
+    "fórmulas de correo",
+    "conectores",
+    "registro formal"
+   ],
+   "checklist": [
+    "Saludo y cierre formales",
+    "Los hechos se presentan con precisión",
+    "Usas al menos cuatro conectores lógicos",
+    "Pides una solución con un plazo",
+    "Entre 250 y 350 palabras"
+   ],
+   "model": "Objet : livraison incomplète et tardive de la commande du 3 mars\n\nMadame, Monsieur,\n\nJe fais suite à notre commande du 3 mars, qui portait sur quarante chaises et dix bureaux destinés à nos nouveaux locaux. Selon les termes de votre devis, la livraison devait intervenir au plus tard le 20 mars.\n\nOr, le transporteur ne s'est présenté que le 29, soit avec neuf jours de retard. De surcroît, seules trente chaises nous ont été remises et deux bureaux présentent des rayures importantes. Sauf erreur de ma part, aucun message ne nous avait prévenus de ces difficultés.\n\nCette situation a des conséquences sérieuses pour notre activité. Dix salariés travaillent actuellement dans des conditions provisoires, si bien que nous avons dû reporter l'ouverture officielle de nos bureaux, initialement prévue le 2 avril. Par ailleurs, la location d'un mobilier de remplacement entraîne une dépense qui n'était pas inscrite à notre budget.\n\nPar conséquent, je vous serais reconnaissant de bien vouloir nous faire parvenir les dix chaises manquantes et de remplacer les bureaux abîmés avant le 10 avril. Nous souhaitons également obtenir une remise sur le montant total, à titre de compensation. Dans la mesure où nous travaillons avec votre entreprise depuis plusieurs années, je ne doute pas que vous tiendrez compte de notre demande. À défaut de réponse avant vendredi prochain, nous serions toutefois contraints d'annuler le solde de la commande.\n\nVeuillez trouver ci-joint le bon de livraison ainsi que des photographies des articles endommagés.\n\nDans l'attente de votre retour, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\nJulien Mercier\nResponsable administratif"
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe de 250 a 350 palabras: el compte rendu de una reunión (inventada) sobre un cambio en el trabajo. Indica asistentes por función, orden del día, puntos tratados, decisiones, responsables y plazos, sin opinar.",
+   "targets": [
+    "atribución neutra",
+    "nominalización",
+    "vocabulario de reuniones"
+   ],
+   "checklist": [
+    "Encabezado con asistentes y orden del día",
+    "Las posturas se atribuyen con selon o verbos de reporte",
+    "No hay opiniones personales",
+    "Las decisiones indican responsable y plazo",
+    "Entre 250 y 350 palabras"
+   ],
+   "model": "Compte rendu de la réunion du 12 septembre\n\nParticipants : la directrice du service, la responsable des ressources humaines, deux chefs d'équipe et le responsable informatique.\n\nOrdre du jour : extension du télétravail ; équipement des salariés ; calendrier.\n\n1. Extension du télétravail\nLa directrice rappelle que l'essai mené depuis janvier concerne douze personnes. Selon la responsable des ressources humaines, le bilan est globalement positif : les absences ont diminué et la satisfaction a progressé. Un chef d'équipe fait toutefois valoir que l'intégration des nouveaux arrivants est plus difficile à distance. Le second souligne, en revanche, que les délais de traitement des dossiers se sont raccourcis. Après discussion, il est décidé de porter le télétravail à deux jours par semaine, avec une journée commune obligatoire le mardi.\n\n2. Équipement\nLe responsable informatique indique que huit ordinateurs portables devront être remplacés. Il préconise l'achat d'écrans supplémentaires. Le coût n'étant pas encore connu, la décision est reportée à la prochaine séance. Un devis sera demandé à trois fournisseurs.\n\n3. Calendrier\nLa nouvelle organisation entrera en vigueur le 1er novembre. Une évaluation aura lieu au bout de six mois.\n\nDécisions et responsables\nPréparation de l'avenant au contrat : ressources humaines, avant le 30 septembre.\nDemande de devis : service informatique, avant le 25 septembre.\nPlanning des présences : chefs d'équipe, avant le 15 octobre.\nRédaction d'un guide d'accueil pour les nouveaux salariés : les deux chefs d'équipe, d'ici la fin octobre.\n\nLes participants sont priés de transmettre leurs remarques sur ce compte rendu avant vendredi.\n\nProchaine réunion : le 3 octobre, à dix heures."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "La semaine de quatre jours à la médiathèque",
+   "intro": "Lee esta síntesis de un informe interno ficticio y responde.",
+   "paragraphs": [
+    "Le présent document synthétise le bilan de l'expérimentation menée pendant neuf mois à la médiathèque municipale de Vallorme, ville imaginaire de vingt mille habitants. Depuis janvier, les quatorze agents de l'établissement travaillent quatre jours au lieu de cinq, sans réduction du volume hebdomadaire ni de la rémunération. La journée de travail s'est donc allongée d'environ une heure trois quarts.",
+    "L'objectif affiché était triple : améliorer les conditions de travail, faciliter le recrutement et élargir les horaires d'ouverture au public. Sur ce dernier point, le résultat est net. La médiathèque accueille désormais les usagers jusqu'à dix-neuf heures trois jours par semaine. La fréquentation en soirée a augmenté, notamment chez les actifs et les étudiants.",
+    "Concernant les agents, le bilan est plus nuancé. La majorité d'entre eux apprécie la journée libre supplémentaire et déclare mieux concilier vie professionnelle et vie privée. Plusieurs signalent néanmoins une fatigue marquée en fin de journée, en particulier à l'accueil. Deux agents, parents de jeunes enfants, indiquent que les horaires tardifs compliquent la garde, si bien qu'ils ont demandé un aménagement.",
+    "Du côté de l'organisation, des difficultés sont apparues. La réunion d'équipe, qui rassemblait tout le personnel le mardi matin, n'a plus pu se tenir, faute d'un créneau commun. Les informations circulent moins bien et certaines tâches internes, tel le classement des nouvelles acquisitions, ont pris du retard. Quant au recrutement, deux postes restés vacants depuis un an ont été pourvus, sans qu'il soit possible d'attribuer ce résultat à la seule réforme.",
+    "Les usagers, interrogés au moyen d'un questionnaire disponible à l'accueil pendant le mois d'octobre, se déclarent en grande majorité satisfaits des nouveaux horaires. Les commentaires libres saluent la possibilité d'emprunter des ouvrages après le travail. Quelques personnes âgées regrettent cependant la suppression de l'ouverture matinale du jeudi, qu'elles utilisaient pour consulter la presse au calme. Des enseignants font également valoir que les visites de classes sont devenues plus difficiles à programmer, dans la mesure où les animateurs ne sont plus tous présents les mêmes jours.",
+    "Sur le plan financier, la réforme a eu peu d'effets. L'allongement des horaires a entraîné une hausse modérée des dépenses d'électricité et de gardiennage, en partie compensée par la diminution des remplacements de courte durée. En revanche, l'achat d'un logiciel de planification, qui n'avait pas été prévu au budget initial, s'est révélé indispensable pour coordonner les présences.",
+    "Au vu de ces éléments, le groupe de suivi préconise de prolonger l'expérimentation d'un an plutôt que de l'entériner immédiatement. Il propose trois mesures : instaurer une réunion commune toutes les deux semaines; permettre aux agents qui le souhaitent de revenir à cinq jours; limiter à quatre heures consécutives la présence à l'accueil. Un nouveau bilan, fondé sur les mêmes indicateurs, sera présenté au conseil municipal en décembre prochain.",
+    "Il convient enfin de rappeler les limites de cette évaluation. L'effectif concerné est réduit, la période observée ne couvre pas un été complet et aucune mesure de la fatigue n'avait été réalisée avant la réforme. Toute généralisation à d'autres services de la commune serait dès lors prématurée. Les responsables du service technique, dont les contraintes diffèrent sensiblement, ont d'ailleurs demandé à être consultés avant toute décision les concernant."
+   ],
+   "glossary": [
+    {
+     "en": "la rémunération",
+     "es": "el sueldo"
+    },
+    {
+     "en": "les actifs",
+     "es": "las personas que trabajan"
+    },
+    {
+     "en": "concilier",
+     "es": "conciliar"
+    },
+    {
+     "en": "un créneau",
+     "es": "un hueco de horario"
+    },
+    {
+     "en": "pourvoir un poste",
+     "es": "cubrir un puesto"
+    },
+    {
+     "en": "au vu de",
+     "es": "en vista de"
+    },
+    {
+     "en": "le groupe de suivi",
+     "es": "el grupo de seguimiento"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Les agents gagnent moins depuis la réforme.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Sin reducción del sueldo."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Quel objectif est clairement atteint ?",
+     "options": [
+      "l'élargissement des horaires",
+      "la baisse de la fatigue",
+      "la circulation de l'information"
+     ],
+     "answer": 0,
+     "explain": "Sur ce point, le résultat est net."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Pourquoi la réunion du mardi a-t-elle disparu ?",
+     "options": [
+      "Il n'y a plus de créneau commun.",
+      "La directrice l'a interdite.",
+      "Elle durait trop longtemps."
+     ],
+     "answer": 0,
+     "explain": "faute d'un créneau commun."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Le rapport affirme que la réforme explique à elle seule les recrutements.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "No se puede atribuir solo a la reforma."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Que préconise le groupe de suivi ?",
+     "options": [
+      "prolonger l'essai d'un an",
+      "revenir à cinq jours pour tous",
+      "généraliser la réforme"
+     ],
+     "answer": 0,
+     "explain": "Prolongar antes de ratificar."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "La présence à l'accueil serait limitée à quatre heures ___.",
+     "answers": [
+      "consécutives"
+     ],
+     "explain": "Quinto párrafo."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Pourquoi toute généralisation serait-elle prématurée ?",
+     "options": [
+      "L'évaluation a des limites.",
+      "Le conseil s'y oppose.",
+      "Le public se plaint."
+     ],
+     "answer": 0,
+     "explain": "Último párrafo."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Point d'équipe",
+   "intro": "Escucha una reunión breve sobre un proyecto atrasado.",
+   "lines": [
+    {
+     "who": "Madame Roux",
+     "voice": "glassy",
+     "text": "Merci d'être là. Premier point : la refonte de notre site. Karim, où en sommes-nous ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Nous avons trois semaines de retard, essentiellement du fait du prestataire."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Je nuancerais. Nous avons aussi modifié le cahier des charges à deux reprises."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "C'est juste. La seconde modification nous a coûté dix jours."
+    },
+    {
+     "who": "Madame Roux",
+     "voice": "glassy",
+     "text": "Quelles conséquences pour la mise en ligne prévue le premier mai ?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Elle n'est plus réaliste. Nous proposons le vingt-deux, avec une version allégée."
+    },
+    {
+     "who": "Madame Roux",
+     "voice": "glassy",
+     "text": "Allégée, c'est-à-dire ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Sans la boutique en ligne, qui serait ajoutée en septembre."
+    },
+    {
+     "who": "Madame Roux",
+     "voice": "glassy",
+     "text": "Et le budget ?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Inchangé, à condition que nous ne demandions plus de modifications."
+    },
+    {
+     "who": "Madame Roux",
+     "voice": "glassy",
+     "text": "Entendu. Karim, envoyez une relance au prestataire. Chloé, vous rédigez le compte rendu."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Vous l'aurez demain matin."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Quel est le retard du projet ?",
+     "options": [
+      "un mois",
+      "trois semaines",
+      "dix jours"
+     ],
+     "answer": 1,
+     "explain": "Karim dice tres semanas."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Selon Chloé, le prestataire est le seul responsable.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "También cambiaron el pliego."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Quelle nouvelle date propose Chloé ?",
+     "options": [
+      "le premier mai",
+      "en septembre",
+      "le vingt-deux mai"
+     ],
+     "answer": 2,
+     "explain": "El 22."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Qu'est-ce qui sera ajouté en septembre ?",
+     "options": [
+      "le budget",
+      "la boutique en ligne",
+      "le cahier des charges"
+     ],
+     "answer": 1,
+     "explain": "La tienda en línea."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Le budget reste inchangé à ___ qu'on ne demande plus de modifications.",
+     "answers": [
+      "condition"
+     ],
+     "explain": "à condition que."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Qui rédige le compte rendu ?",
+     "options": [
+      "Madame Roux",
+      "Karim",
+      "Chloé"
+     ],
+     "answer": 2,
+     "explain": "Se lo encargan a Chloé."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Nous avons trois semaines de retard.",
+     "answers": [
+      "Nous avons trois semaines de retard."
+     ],
+     "explain": "avoir du retard."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "La mise en ligne n'est plus réaliste.",
+     "answers": [
+      "La mise en ligne n'est plus réaliste."
+     ],
+     "explain": "ne… plus."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Envoyez une relance au prestataire.",
+     "answers": [
+      "Envoyez une relance au prestataire."
+     ],
+     "explain": "Imperativo formal."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Vous l'aurez demain matin.",
+     "answers": [
+      "Vous l'aurez demain matin."
+     ],
+     "explain": "Futur simple de avoir."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Informa a tu jefa de que un proyecto lleva retraso: causas, consecuencias y propuesta.",
+     "questions": [
+      "Où en est le projet ?",
+      "Quelles sont les causes du retard ?",
+      "Que proposez-vous ?"
+     ],
+     "model": "Je dois vous signaler que le projet a pris deux semaines de retard. Cela s'explique d'abord par l'absence d'un collègue, et ensuite par la livraison tardive du matériel. Par conséquent, la présentation au client ne pourra pas avoir lieu le dix. Je propose de la reporter au vingt-quatre et de lui envoyer dès aujourd'hui une version provisoire. Le budget ne serait pas modifié.",
+     "checklist": [
+      "Presentas la situación con precisión",
+      "Explicas causas con du fait de o dans la mesure où",
+      "Indicas consecuencias",
+      "Propones una solución con fecha"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Resume oralmente la síntesis de la mediateca en menos de un minuto, sin dar tu opinión.",
+     "questions": [
+      "Quel est le sujet du document ?",
+      "Quelles sont les conclusions ?"
+     ],
+     "model": "Le document dresse le bilan d'une expérimentation de la semaine de quatre jours dans une médiathèque. Les horaires d'ouverture ont été élargis et la plupart des agents sont satisfaits. Néanmoins, certains signalent de la fatigue et la communication interne s'est dégradée. Le groupe de suivi préconise donc de prolonger l'essai d'un an, avec quelques ajustements.",
+     "checklist": [
+      "Anuncias el tema",
+      "Mencionas resultados positivos y negativos",
+      "Usas un verbo de reporte",
+      "No añades tu opinión"
+     ]
+    }
+   ],
+   "repeat": [
+    "Veuillez trouver ci-joint le compte rendu.",
+    "Quant au budget, il reste inchangé.",
+    "Nous vous saurions gré de confirmer la date.",
+    "Il convient de tenir compte des délais.",
+    "La séance est reportée à une date ultérieure.",
+    "Dans l'attente de votre retour, je vous salue."
+   ]
+  }
+ }
+}

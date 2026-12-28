@@ -1,0 +1,1436 @@
+{
+ "id": "fr-a2-03",
+ "level": "A2",
+ "n": 3,
+ "title": "Une drôle d'histoire",
+ "goals": [
+  "Elegir entre passé composé e imparfait al contar un relato.",
+  "Describir la escena y contar lo que pasó.",
+  "Expresar una acción interrumpida con quand y pendant que.",
+  "Ordenar una anécdota con conectores.",
+  "Reaccionar a la historia de otra persona."
+ ],
+ "learn": [
+  {
+   "id": "g-pc-imp",
+   "kind": "grammar",
+   "title": "Passé composé o imparfait",
+   "html": "<p>En un relato se combinan los dos tiempos. El <strong>imparfait</strong> pinta la escena; el <strong>passé composé</strong> cuenta lo que pasó.</p><table><thead><tr><th>Imparfait (escena)</th><th>Passé composé (hechos)</th></tr></thead><tbody><tr><td>descripción: <em>Il faisait nuit.</em></td><td>hecho puntual: <em>J'ai entendu un bruit.</em></td></tr><tr><td>estado o sentimiento: <em>J'avais peur.</em></td><td>reacción: <em>J'ai crié.</em></td></tr><tr><td>hábito: <em>Je sortais le soir.</em></td><td>una vez concreta: <em>Un soir, je suis sorti.</em></td></tr><tr><td>situación: <em>Nous dormions.</em></td><td>cambio: <em>Le téléphone a sonné.</em></td></tr></tbody></table><p>Pista: <em>un jour, hier, soudain, tout à coup</em> suelen pedir passé composé; <em>d'habitude, tous les jours</em> piden imparfait.</p>",
+   "watch": [
+    {
+     "wrong": "Il a fait beau quand je me promenais tous les jours.",
+     "right": "Il faisait beau quand je me promenais.",
+     "why": "La escena va en imparfait."
+    },
+    {
+     "wrong": "Soudain, le chien aboyait une fois.",
+     "right": "Soudain, le chien a aboyé.",
+     "why": "Hecho puntual: passé composé."
+    },
+    {
+     "wrong": "Hier, j'allais au cinéma une fois.",
+     "right": "Hier, je suis allé au cinéma.",
+     "why": "Acción terminada y contada una vez."
+    }
+   ]
+  },
+  {
+   "id": "g-interruption",
+   "kind": "grammar",
+   "title": "La acción en curso y la interrupción",
+   "html": "<p>Lo que <strong>estaba pasando</strong> va en imparfait; lo que <strong>interrumpe</strong> va en passé composé.</p><table><thead><tr><th>Fondo (imparfait)</th><th>Interrupción (passé composé)</th></tr></thead><tbody><tr><td>Je dormais</td><td>quand le téléphone a sonné.</td></tr><tr><td>Nous mangions</td><td>quand Karim est arrivé.</td></tr><tr><td>Pendant qu'elle lisait,</td><td>la lumière s'est éteinte.</td></tr></tbody></table><ul><li><em>quand</em> = cuando.</li><li><em>pendant que</em> = mientras; suele ir con imparfait.</li><li><em>être en train de</em> insiste en la acción: <em>J'étais en train de cuisiner.</em></li></ul>",
+   "watch": [
+    {
+     "wrong": "Je dormais quand le téléphone sonnait.",
+     "right": "Je dormais quand le téléphone a sonné.",
+     "why": "La interrupción va en passé composé."
+    },
+    {
+     "wrong": "Pendant je cuisinais, il est arrivé.",
+     "right": "Pendant que je cuisinais, il est arrivé.",
+     "why": "Mientras = pendant que."
+    },
+    {
+     "wrong": "J'étais cuisinant.",
+     "right": "J'étais en train de cuisiner.",
+     "why": "El \"estaba + gerundio\" no se calca."
+    }
+   ]
+  },
+  {
+   "id": "g-connecteurs",
+   "kind": "grammar",
+   "title": "Conectores del relato",
+   "html": "<table><thead><tr><th>Función</th><th>Conector</th><th>Ejemplo</th></tr></thead><tbody><tr><td>empezar</td><td>d'abord</td><td>D'abord, j'ai pris mon sac.</td></tr><tr><td>seguir</td><td>ensuite, puis</td><td>Puis je suis sorti.</td></tr><tr><td>sorprender</td><td>soudain, tout à coup</td><td>Soudain, tout est devenu noir.</td></tr><tr><td>después</td><td>après, après ça</td><td>Après, on a ri.</td></tr><tr><td>terminar</td><td>enfin, finalement</td><td>Enfin, je suis rentré.</td></tr><tr><td>explicar</td><td>parce que, alors</td><td>J'avais faim, alors j'ai mangé.</td></tr></tbody></table><p><em>Puis</em> no lleva <em>et</em> obligatorio. <em>Alors</em> = así que, entonces.</p>",
+   "watch": [
+    {
+     "wrong": "Premier, j'ai arrivé.",
+     "right": "D'abord, je suis arrivé.",
+     "why": "Para empezar un relato: d'abord."
+    },
+    {
+     "wrong": "Finalement de, je suis parti.",
+     "right": "Finalement, je suis parti.",
+     "why": "Finalement no lleva de."
+    },
+    {
+     "wrong": "J'avais froid, entonces j'ai mis un pull.",
+     "right": "J'avais froid, alors j'ai mis un pull.",
+     "why": "Entonces = alors."
+    }
+   ]
+  },
+  {
+   "id": "v-anecdote",
+   "kind": "vocab",
+   "title": "Palabras para una anécdota",
+   "words": [
+    {
+     "id": "w-histoire",
+     "en": "l'histoire (f.)",
+     "es": "la historia",
+     "example": "C'est une histoire incroyable."
+    },
+    {
+     "id": "w-bruit",
+     "en": "le bruit",
+     "es": "el ruido",
+     "example": "J'ai entendu un bruit bizarre."
+    },
+    {
+     "id": "w-lumiere",
+     "en": "la lumière",
+     "es": "la luz",
+     "example": "La lumière s'est éteinte."
+    },
+    {
+     "id": "w-orage",
+     "en": "l'orage (m.)",
+     "es": "la tormenta",
+     "example": "Il y avait un gros orage."
+    },
+    {
+     "id": "w-voisin",
+     "en": "le voisin",
+     "es": "el vecino",
+     "example": "Mon voisin a frappé à la porte."
+    },
+    {
+     "id": "w-portefeuille",
+     "en": "le portefeuille",
+     "es": "la cartera",
+     "example": "J'ai perdu mon portefeuille."
+    },
+    {
+     "id": "w-portable",
+     "en": "le portable",
+     "es": "el celular",
+     "example": "Mon portable a sonné."
+    },
+    {
+     "id": "w-cri",
+     "en": "le cri",
+     "es": "el grito",
+     "example": "Nous avons entendu un cri."
+    },
+    {
+     "id": "w-peur",
+     "en": "la peur",
+     "es": "el miedo",
+     "example": "J'avais très peur."
+    },
+    {
+     "id": "w-surprise",
+     "en": "la surprise",
+     "es": "la sorpresa",
+     "example": "Quelle surprise!"
+    },
+    {
+     "id": "w-erreur",
+     "en": "l'erreur (f.)",
+     "es": "el error",
+     "example": "C'était une erreur."
+    },
+    {
+     "id": "w-chance",
+     "en": "la chance",
+     "es": "la suerte",
+     "example": "Tu as eu de la chance!"
+    },
+    {
+     "id": "w-drole",
+     "en": "drôle",
+     "es": "gracioso, curioso",
+     "example": "C'est une drôle d'histoire."
+    },
+    {
+     "id": "w-bizarre",
+     "en": "bizarre",
+     "es": "raro",
+     "example": "J'ai trouvé ça bizarre."
+    }
+   ]
+  },
+  {
+   "id": "v-actions",
+   "kind": "vocab",
+   "title": "Acciones que pasan de repente",
+   "words": [
+    {
+     "id": "w-tomber",
+     "en": "tomber",
+     "es": "caerse",
+     "example": "Je suis tombé dans l'escalier."
+    },
+    {
+     "id": "w-perdre",
+     "en": "perdre",
+     "es": "perder",
+     "example": "Elle a perdu ses clés."
+    },
+    {
+     "id": "w-trouver",
+     "en": "trouver",
+     "es": "encontrar",
+     "example": "Nous avons trouvé un chaton."
+    },
+    {
+     "id": "w-oublier",
+     "en": "oublier",
+     "es": "olvidar",
+     "example": "J'ai oublié mon sac dans le train."
+    },
+    {
+     "id": "w-casser",
+     "en": "casser",
+     "es": "romper",
+     "example": "Il a cassé un verre."
+    },
+    {
+     "id": "w-sonner",
+     "en": "sonner",
+     "es": "sonar, tocar el timbre",
+     "example": "Le téléphone a sonné à minuit."
+    },
+    {
+     "id": "w-crier",
+     "en": "crier",
+     "es": "gritar",
+     "example": "Elle a crié très fort."
+    },
+    {
+     "id": "w-rire",
+     "en": "rire",
+     "es": "reír",
+     "example": "Tout le monde a ri."
+    },
+    {
+     "id": "w-entendre",
+     "en": "entendre",
+     "es": "oír",
+     "example": "J'ai entendu des pas."
+    },
+    {
+     "id": "w-voir",
+     "en": "voir",
+     "es": "ver",
+     "example": "Soudain, j'ai vu une ombre."
+    },
+    {
+     "id": "w-eteindre",
+     "en": "s'éteindre",
+     "es": "apagarse",
+     "example": "La télé s'est éteinte."
+    },
+    {
+     "id": "w-arriver",
+     "en": "se passer",
+     "es": "pasar, ocurrir",
+     "example": "Qu'est-ce qui s'est passé?"
+    },
+    {
+     "id": "w-rendrecompte",
+     "en": "se rendre compte",
+     "es": "darse cuenta",
+     "example": "Je me suis rendu compte de mon erreur."
+    },
+    {
+     "id": "w-courir",
+     "en": "courir",
+     "es": "correr",
+     "example": "Le chien a couru vers moi."
+    }
+   ]
+  },
+  {
+   "id": "e-raconter",
+   "kind": "expressions",
+   "title": "Contar y reaccionar a una anécdota",
+   "html": "<table><thead><tr><th>Para…</th><th>Di…</th></tr></thead><tbody><tr><td>empezar</td><td>Tu sais quoi? / Il m'est arrivé une drôle d'histoire.</td></tr><tr><td>pedir que sigan</td><td>Et alors? / Qu'est-ce qui s'est passé ensuite?</td></tr><tr><td>reaccionar</td><td>C'est pas vrai! / Sans blague!</td></tr><tr><td>mostrar sorpresa</td><td>Incroyable!</td></tr><tr><td>lamentar</td><td>Oh, quel dommage! / Ma pauvre! / Mon pauvre!</td></tr><tr><td>alegrarse</td><td>Heureusement! / Tu as eu de la chance!</td></tr><tr><td>terminar</td><td>Et voilà! / À la fin, tout s'est bien passé.</td></tr></tbody></table>"
+  },
+  {
+   "id": "s-passe",
+   "kind": "strategy",
+   "title": "Pronunciación: j'ai mangé o je mangeais",
+   "html": "<ul><li><em>j'ai mangé</em>: empieza con [jé] y termina en é cerrada.</li><li><em>je mangeais</em>: empieza con [je] (e muy débil) y termina en è abierta.</li><li>En el habla rápida, <em>je</em> se reduce: <em>je partais</em> suena casi [ch-partè].</li><li><em>soudain</em> termina en vocal nasal: la n no se pronuncia.</li><li><em>tout à coup</em> se une: [tu-ta-ku].</li></ul>",
+   "watch": [
+    {
+     "wrong": "Pronunciar \"j'ai\" y \"je\" igual",
+     "right": "j'ai [jé] / je [je]",
+     "why": "Cambia el tiempo verbal que se entiende."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Escena o hecho",
+   "instructions": "Escribe el verbo en passé composé o imparfait según el sentido.",
+   "topic": "g-pc-imp",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Hier soir, il ___ (faire) très froid et le ciel était noir.",
+     "answers": [
+      "faisait"
+     ],
+     "explain": "Descripción de la escena."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Un jour, je ___ (trouver) un portefeuille dans la rue.",
+     "answers": [
+      "ai trouvé"
+     ],
+     "explain": "Hecho puntual."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Quand j'étais étudiant, je ___ (prendre) le métro tous les jours.",
+     "answers": [
+      "prenais"
+     ],
+     "explain": "Hábito."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Soudain, nous ___ (entendre) un cri.",
+     "answers": [
+      "avons entendu"
+     ],
+     "explain": "Soudain: hecho puntual."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "Elle ___ peur parce qu'il n'y avait pas de lumière.",
+     "options": [
+      "avait",
+      "aura",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "Estado: imparfait."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "La semaine dernière, Karim ___ son portable une fois.",
+     "options": [
+      "perdait",
+      "a perdu",
+      "perd"
+     ],
+     "answer": 1,
+     "explain": "Una vez concreta."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Soudain, la porte s'ouvrait.",
+     "answers": [
+      "Soudain, la porte s'est ouverte."
+     ],
+     "explain": "Soudain pide passé composé."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Acción en curso e interrupción",
+   "instructions": "Completa o corrige.",
+   "topic": "g-interruption",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Je ___ (dormir) quand le téléphone a sonné.",
+     "answers": [
+      "dormais"
+     ],
+     "explain": "Acción en curso."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Nous regardions la télé quand la lumière ___ (s'éteindre).",
+     "answers": [
+      "s'est éteinte"
+     ],
+     "explain": "Interrupción; femenino."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Pendant ___ tu cuisinais, je lisais.",
+     "answers": [
+      "que"
+     ],
+     "explain": "Pendant que = mientras."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "Il traversait la rue quand il ___.",
+     "options": [
+      "tombait",
+      "est tombé",
+      "tombe"
+     ],
+     "answer": 1,
+     "explain": "Interrupción."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "J'étais en train de ___ quand tu es arrivé.",
+     "options": [
+      "cuisiner",
+      "cuisiné",
+      "cuisinais"
+     ],
+     "answer": 0,
+     "explain": "En train de + infinitivo."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Elle lisait quand son frère criait une fois.",
+     "answers": [
+      "Elle lisait quand son frère a crié."
+     ],
+     "explain": "La interrupción va en passé composé."
+    },
+    {
+     "id": "B7",
+     "type": "gap",
+     "prompt": "Vous ___ (manger) quand je suis entré.",
+     "answers": [
+      "mangiez"
+     ],
+     "explain": "Fondo: imparfait."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Conectores",
+   "instructions": "Elige o escribe el conector.",
+   "topic": "g-connecteurs",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "___, je me suis levé; ensuite, je me suis douché.",
+     "options": [
+      "D'abord",
+      "Enfin",
+      "Soudain"
+     ],
+     "answer": 0,
+     "explain": "Inicio del relato."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "Je marchais tranquillement quand, ___, un chien a couru vers moi.",
+     "options": [
+      "tout à coup",
+      "d'abord",
+      "enfin"
+     ],
+     "answer": 0,
+     "explain": "Sorpresa."
+    },
+    {
+     "id": "C3",
+     "type": "choice",
+     "prompt": "J'avais faim, ___ j'ai acheté un sandwich.",
+     "options": [
+      "alors",
+      "soudain",
+      "pourtant"
+     ],
+     "answer": 0,
+     "explain": "Consecuencia."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "Nous avons cherché pendant une heure et, ___, nous avons trouvé les clés.",
+     "options": [
+      "enfin",
+      "d'abord",
+      "d'habitude"
+     ],
+     "answer": 0,
+     "explain": "Resultado final."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Il est resté chez lui ___ qu'il pleuvait.",
+     "answers": [
+      "parce"
+     ],
+     "explain": "Parce que = porque."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "D'abord, j'ai mangé; en___, j'ai fait la vaisselle.",
+     "answers": [
+      "suite"
+     ],
+     "explain": "Ensuite = luego."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Puis de, nous sommes partis.",
+     "answers": [
+      "Puis, nous sommes partis."
+     ],
+     "explain": "Puis no lleva de."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "La anécdota",
+   "instructions": "Completa con: orage, bruit, portefeuille, voisin, chance, lumière, bizarre.",
+   "topic": "v-anecdote",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Il pleuvait beaucoup: c'était un gros ___.",
+     "answers": [
+      "orage"
+     ],
+     "explain": "Tormenta."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "J'ai entendu un ___ dans la cuisine: boum!",
+     "answers": [
+      "bruit"
+     ],
+     "explain": "Ruido."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Mon argent et ma carte étaient dans mon ___.",
+     "answers": [
+      "portefeuille"
+     ],
+     "explain": "Cartera."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Le ___ habite à côté de chez moi.",
+     "answers": [
+      "voisin"
+     ],
+     "explain": "Vecino."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "J'ai retrouvé mon passeport: quelle ___!",
+     "answers": [
+      "chance"
+     ],
+     "explain": "Suerte."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Sans électricité, il n'y avait plus de ___.",
+     "answers": [
+      "lumière"
+     ],
+     "explain": "Luz."
+    },
+    {
+     "id": "D7",
+     "type": "gap",
+     "prompt": "Un chat avec des chaussures? C'est très ___!",
+     "answers": [
+      "bizarre"
+     ],
+     "explain": "Raro."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Acciones",
+   "instructions": "Elige el verbo correcto.",
+   "topic": "v-actions",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "J'ai ___ mon verre: il y a des morceaux partout.",
+     "options": [
+      "cassé",
+      "sonné",
+      "ri"
+     ],
+     "answer": 0,
+     "explain": "Romper."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Quelqu'un a ___ à la porte à minuit.",
+     "options": [
+      "sonné",
+      "perdu",
+      "oublié"
+     ],
+     "answer": 0,
+     "explain": "Tocar el timbre."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Elle a ___ ses clés et elle ne peut pas entrer.",
+     "options": [
+      "perdu",
+      "couru",
+      "ri"
+     ],
+     "answer": 0,
+     "explain": "Perder."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "La blague était drôle et nous avons ___.",
+     "options": [
+      "ri",
+      "couru",
+      "cassé"
+     ],
+     "answer": 0,
+     "explain": "Reír."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Qu'est-ce qui s'est ___?",
+     "options": [
+      "passé",
+      "passée",
+      "passer"
+     ],
+     "answer": 0,
+     "explain": "Se passer: qué pasó."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "J'ai ___ des pas derrière moi.",
+     "options": [
+      "entendu",
+      "sonné",
+      "tombé"
+     ],
+     "answer": 0,
+     "explain": "Oír."
+    },
+    {
+     "id": "E7",
+     "type": "choice",
+     "prompt": "Il s'est ___ compte de son erreur.",
+     "options": [
+      "rendu",
+      "fait",
+      "donné"
+     ],
+     "answer": 0,
+     "explain": "Se rendre compte."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Contar y reaccionar",
+   "instructions": "Completa la expresión.",
+   "topic": "e-raconter",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Il m'est arrivé une drôle d'___.",
+     "answers": [
+      "histoire"
+     ],
+     "explain": "Para empezar."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Et ___? Qu'est-ce que tu as fait?",
+     "answers": [
+      "alors"
+     ],
+     "explain": "Pedir que sigan."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "— J'ai perdu mon portable. — Oh, quel ___!",
+     "options": [
+      "dommage",
+      "bonheur",
+      "plaisir"
+     ],
+     "answer": 0,
+     "explain": "Lamentar."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "— J'ai retrouvé mes clés. — ___!",
+     "options": [
+      "Heureusement",
+      "Malheureusement",
+      "Quel dommage"
+     ],
+     "answer": 0,
+     "explain": "Alegrarse."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Sans ___! Tu as vu un renard en ville?",
+     "answers": [
+      "blague"
+     ],
+     "explain": "Sans blague = no inventes."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "Qu'est-ce qui s'est ___ ensuite?",
+     "answers": [
+      "passé"
+     ],
+     "explain": "Qué pasó."
+    },
+    {
+     "id": "F7",
+     "type": "gap",
+     "prompt": "Tu as eu de la ___!",
+     "answers": [
+      "chance"
+     ],
+     "explain": "Tener suerte."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Ordena las palabras para formar la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Remets les mots dans l'ordre.",
+     "words": [
+      "dormais",
+      "quand",
+      "je",
+      "sonné",
+      "téléphone",
+      "le",
+      "a"
+     ],
+     "answers": [
+      "Je dormais quand le téléphone a sonné.",
+      "Quand le téléphone a sonné je dormais."
+     ],
+     "explain": "Fondo + interrupción."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Remets les mots dans l'ordre.",
+     "words": [
+      "soudain",
+      "la",
+      "s'est",
+      "lumière",
+      "éteinte"
+     ],
+     "answers": [
+      "Soudain la lumière s'est éteinte."
+     ],
+     "explain": "Soudain al inicio."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Remets les mots dans l'ordre.",
+     "words": [
+      "qu'est-ce",
+      "qui",
+      "passé",
+      "s'est"
+     ],
+     "answers": [
+      "Qu'est-ce qui s'est passé?"
+     ],
+     "explain": "Qué pasó."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Remets les mots dans l'ordre.",
+     "words": [
+      "nous",
+      "très",
+      "avions",
+      "peur"
+     ],
+     "answers": [
+      "Nous avions très peur."
+     ],
+     "explain": "Avoir peur."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Remets les mots dans l'ordre.",
+     "words": [
+      "sommes",
+      "enfin",
+      "nous",
+      "rentrés",
+      "maison",
+      "à",
+      "la"
+     ],
+     "answers": [
+      "Enfin nous sommes rentrés à la maison.",
+      "Nous sommes enfin rentrés à la maison."
+     ],
+     "explain": "Enfin antes o tras el auxiliar."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Remets les mots dans l'ordre.",
+     "words": [
+      "faisait",
+      "il",
+      "sorti",
+      "quand",
+      "suis",
+      "nuit",
+      "je"
+     ],
+     "answers": [
+      "Il faisait nuit quand je suis sorti.",
+      "Quand je suis sorti il faisait nuit."
+     ],
+     "explain": "Escena + hecho."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Traduce las frases.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Yo estaba durmiendo cuando llegaste.",
+     "answers": [
+      "Je dormais quand tu es arrivé.",
+      "Je dormais quand tu es arrivée.",
+      "J'étais en train de dormir quand tu es arrivé.",
+      "J'étais en train de dormir quand tu es arrivée."
+     ],
+     "explain": "Imparfait + passé composé."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "De repente, oímos un ruido. (usa nous)",
+     "answers": [
+      "Soudain, nous avons entendu un bruit.",
+      "Tout à coup, nous avons entendu un bruit."
+     ],
+     "explain": "Hecho puntual."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Hacía frío y llovía.",
+     "answers": [
+      "Il faisait froid et il pleuvait."
+     ],
+     "explain": "Escena."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Primero, perdí mi cartera.",
+     "answers": [
+      "D'abord, j'ai perdu mon portefeuille."
+     ],
+     "explain": "D'abord."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "¿Qué pasó?",
+     "answers": [
+      "Qu'est-ce qui s'est passé?",
+      "Que s'est-il passé?"
+     ],
+     "explain": "Se passer."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Mientras yo cocinaba, él leía.",
+     "answers": [
+      "Pendant que je cuisinais, il lisait.",
+      "Pendant que je faisais la cuisine, il lisait."
+     ],
+     "explain": "Dos acciones simultáneas."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Mezcla de la unidad y de las anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "Quand nous ___ petits, nous jouions dehors.",
+     "options": [
+      "étions",
+      "avons été",
+      "serons"
+     ],
+     "answer": 0,
+     "explain": "Descripción: imparfait."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Il y ___ un orage quand nous sommes arrivés.",
+     "answers": [
+      "avait"
+     ],
+     "explain": "Il y avait."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Elle ___ (partir) à six heures hier matin.",
+     "answers": [
+      "est partie"
+     ],
+     "explain": "Repaso: être y concordancia."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "Tu ___ levé tard ce matin, Thomas?",
+     "options": [
+      "t'es",
+      "t'as",
+      "es te"
+     ],
+     "answer": 0,
+     "explain": "Repaso: pronominal con être."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "J'étais sept ans quand j'ai vu la mer.",
+     "answers": [
+      "J'avais sept ans quand j'ai vu la mer."
+     ],
+     "explain": "Repaso: edad con avoir."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "Le train avait du ___, alors nous avons attendu.",
+     "options": [
+      "retard",
+      "quai",
+      "billet"
+     ],
+     "answer": 0,
+     "explain": "Repaso: avoir du retard."
+    },
+    {
+     "id": "M7",
+     "type": "translate",
+     "prompt": "Cuando era niña, tenía miedo de las tormentas.",
+     "answers": [
+      "Quand j'étais petite, j'avais peur des orages.",
+      "Quand j'étais enfant, j'avais peur des orages."
+     ],
+     "explain": "Imparfait."
+    },
+    {
+     "id": "M8",
+     "type": "choice",
+     "prompt": "Hier, Léa ___ un chaton devant la gare.",
+     "options": [
+      "trouvait",
+      "a trouvé",
+      "trouvera"
+     ],
+     "answer": 1,
+     "explain": "Hecho puntual."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Cuenta una anécdota curiosa o divertida (60 a 100 palabras). Describe la escena y luego lo que pasó.",
+   "targets": [
+    "passé composé vs imparfait",
+    "conectores"
+   ],
+   "checklist": [
+    "La escena en imparfait",
+    "Los hechos en passé composé",
+    "Al menos tres conectores (d'abord, puis, soudain, enfin)",
+    "Un final claro",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "Un soir, je rentrais chez moi à pied. Il faisait nuit et il n'y avait personne dans la rue. Soudain, j'ai entendu un bruit derrière moi. J'avais très peur, alors j'ai marché plus vite. Le bruit me suivait! Finalement, je me suis retourné et j'ai vu un petit chien avec une chaussure dans la bouche. J'ai ri. Puis, le chien est venu avec moi jusqu'à la porte."
+  },
+  {
+   "id": "W2",
+   "prompt": "Cuenta un día en que algo salió mal (60 a 100 palabras), usando quand o pendant que.",
+   "targets": [
+    "acción en curso e interrupción",
+    "reacciones"
+   ],
+   "checklist": [
+    "Una acción en curso en imparfait",
+    "Una interrupción en passé composé",
+    "quand o pendant que",
+    "Cómo te sentiste",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "Samedi dernier, j'ai préparé un dîner pour mes amis. Pendant que je cuisinais, la lumière s'est éteinte. C'était terrible! J'étais en train de chercher une bougie quand on a sonné à la porte. C'étaient mes amis. D'abord, ils ont ri. Ensuite, ils ont commandé des pizzas avec leur portable. Nous avons mangé dans le noir. Finalement, c'était une soirée très drôle."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "La nuit du chat",
+   "intro": "Lee la anécdota de Thomas y responde.",
+   "paragraphs": [
+    "L'hiver dernier, il m'est arrivé une drôle d'histoire. C'était un mardi soir. Il pleuvait très fort et le vent était violent. J'étais seul chez moi et je regardais un film dans le salon. J'avais une tasse de thé chaud et une couverture, et je me sentais très bien.",
+    "Soudain, la télévision s'est éteinte et toutes les lumières aussi. D'abord, je n'ai pas bougé. Ensuite, j'ai entendu un bruit dans la cuisine: quelque chose est tombé. Mon cœur battait très vite. J'ai pris mon portable pour faire de la lumière et j'ai avancé doucement. Je me demandais s'il y avait quelqu'un chez moi.",
+    "La fenêtre était ouverte et il y avait de l'eau partout. Par terre, j'ai vu une tasse cassée. Puis, sous la table, deux yeux verts me regardaient. J'ai crié! Mais ce n'était pas un monstre: c'était un petit chat gris, tout mouillé, qui tremblait de froid. Il avait sûrement peur de l'orage, comme moi.",
+    "Je lui ai donné une serviette et un peu de thon. Il a mangé, puis il s'est endormi sur le canapé. Le lendemain, j'ai demandé à tous mes voisins, mais personne ne le connaissait. Alors, il est resté. Aujourd'hui, il s'appelle Orage et il dort toujours sur mon canapé."
+   ],
+   "glossary": [
+    {
+     "en": "le vent",
+     "es": "el viento"
+    },
+    {
+     "en": "bouger",
+     "es": "moverse"
+    },
+    {
+     "en": "le cœur",
+     "es": "el corazón"
+    },
+    {
+     "en": "avancer",
+     "es": "avanzar"
+    },
+    {
+     "en": "par terre",
+     "es": "en el suelo"
+    },
+    {
+     "en": "mouillé",
+     "es": "mojado"
+    },
+    {
+     "en": "la serviette",
+     "es": "la toalla"
+    },
+    {
+     "en": "le lendemain",
+     "es": "al día siguiente"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Quand l'histoire a commencé, il faisait beau.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Llovía y había viento."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Que faisait Thomas quand la télé s'est éteinte?",
+     "options": [
+      "Il dormait",
+      "Il regardait un film",
+      "Il cuisinait"
+     ],
+     "answer": 1,
+     "explain": "Veía una película."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Où a-t-il entendu un bruit?",
+     "options": [
+      "Dans la cuisine",
+      "Dans la chambre",
+      "Dans la rue"
+     ],
+     "answer": 0,
+     "explain": "En la cocina."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Qu'est-ce qu'il a vu par terre?",
+     "options": [
+      "Une tasse cassée",
+      "Un portable",
+      "Des clés"
+     ],
+     "answer": 0,
+     "explain": "Una taza rota."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Sous la table, il y avait un chien.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Era un gato."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Le chat a mangé un peu de ___.",
+     "answers": [
+      "thon"
+     ],
+     "explain": "Atún."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Un voisin a reconnu le chat.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Nadie lo conocía."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "El gato se llama Orage.",
+     "answers": [
+      "Le chat s'appelle Orage."
+     ],
+     "explain": "S'appeler."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Tu sais quoi?",
+   "intro": "Escucha a Léa contarle algo a Karim.",
+   "lines": [
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Karim, tu sais quoi? Ce matin, il m'est arrivé une drôle d'histoire."
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Ah bon? Raconte!"
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "J'étais dans le métro et je lisais un message sur mon portable."
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Et alors?"
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Soudain, un monsieur a crié: « Madame, votre portefeuille! »"
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Oh non! Tu as perdu ton portefeuille?"
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Oui, il est tombé de mon sac, et je n'ai rien vu."
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Et le monsieur, qu'est-ce qu'il a fait?"
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Il a couru derrière moi et il me l'a rendu."
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Sans blague! Tu as eu de la chance."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Oui! Et le plus drôle, c'est que c'était mon ancien voisin."
+    },
+    {
+     "who": "Karim",
+     "voice": "buttery",
+     "text": "Incroyable! Le monde est petit."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Quand l'histoire s'est passée?",
+     "options": [
+      "Ce matin",
+      "Hier soir",
+      "La semaine dernière"
+     ],
+     "answer": 0,
+     "explain": "Léa dit ce matin."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Où était Léa?",
+     "options": [
+      "Dans le bus",
+      "Dans le métro",
+      "Dans un café"
+     ],
+     "answer": 1,
+     "explain": "En el metro."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Que faisait-elle?",
+     "options": [
+      "Elle lisait un message",
+      "Elle dormait",
+      "Elle téléphonait"
+     ],
+     "answer": 0,
+     "explain": "Leía un mensaje."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Elle a perdu son portable.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Se le cayó la cartera."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Qui était le monsieur?",
+     "options": [
+      "Son père",
+      "Son ancien voisin",
+      "Un collègue"
+     ],
+     "answer": 1,
+     "explain": "Antiguo vecino."
+    },
+    {
+     "id": "L6",
+     "type": "gap",
+     "prompt": "Karim dit: « Tu as eu de la ___. »",
+     "answers": [
+      "chance"
+     ],
+     "explain": "Suerte."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Je lisais un message sur mon portable.",
+     "answers": [
+      "Je lisais un message sur mon portable."
+     ],
+     "explain": "Acción en curso."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Soudain, un monsieur a crié.",
+     "answers": [
+      "Soudain, un monsieur a crié."
+     ],
+     "explain": "Hecho puntual."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Il a couru derrière moi.",
+     "answers": [
+      "Il a couru derrière moi."
+     ],
+     "explain": "Courir → a couru."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Tu as eu de la chance.",
+     "answers": [
+      "Tu as eu de la chance."
+     ],
+     "explain": "Tener suerte."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta algo raro que te haya pasado.",
+     "questions": [
+      "Quand est-ce que ça s'est passé?",
+      "Où étais-tu?",
+      "Qu'est-ce qui s'est passé ensuite?"
+     ],
+     "model": "L'année dernière, j'étais au parc. Il faisait beau. Soudain, un oiseau a pris mon sandwich! D'abord, j'ai crié, puis j'ai ri.",
+     "checklist": [
+      "Escena en imparfait",
+      "Hecho en passé composé",
+      "Un conector"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Cuenta qué estabas haciendo cuando algo te interrumpió.",
+     "questions": [
+      "Qu'est-ce que tu faisais hier soir?",
+      "Qu'est-ce qui t'a interrompu?",
+      "Qu'est-ce que tu as fait après?"
+     ],
+     "model": "Hier soir, je cuisinais quand ma mère a téléphoné. Nous avons parlé pendant une heure. Après, mon dîner était froid.",
+     "checklist": [
+      "Imparfait + quand + passé composé",
+      "Un conector",
+      "El final"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Reacciona a la historia de un amigo y haz preguntas.",
+     "questions": [
+      "J'ai perdu mes clés ce matin.",
+      "Et puis un chien les a trouvées!",
+      "Tu me crois?"
+     ],
+     "model": "Oh non, quel dommage! Et alors, qu'est-ce que tu as fait? Sans blague! Tu as eu beaucoup de chance.",
+     "checklist": [
+      "Una reacción",
+      "Una pregunta",
+      "Una expresión de sorpresa o alegría"
+     ]
+    }
+   ],
+   "repeat": [
+    "Je dormais quand il est arrivé.",
+    "Soudain, la lumière s'est éteinte.",
+    "Qu'est-ce qui s'est passé?",
+    "J'ai mangé et puis je suis sorti.",
+    "Il faisait nuit et il pleuvait.",
+    "C'est pas vrai!"
+   ]
+  }
+ }
+}

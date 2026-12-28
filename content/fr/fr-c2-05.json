@@ -1,0 +1,1436 @@
+{
+ "id": "fr-c2-05",
+ "level": "C2",
+ "n": 5,
+ "title": "La précision",
+ "goals": [
+  "Distinguir parónimos que se confunden con frecuencia.",
+  "Elegir el verbo exacto en lugar de faire, avoir o dire.",
+  "Evitar construcciones erróneas como pallier à o se rappeler de.",
+  "Aplicar la puntuación y la tipografía francesas.",
+  "Precisar, rectificar y disipar ambigüedades al hablar y escribir."
+ ],
+ "learn": [
+  {
+   "id": "g-paronymes",
+   "kind": "grammar",
+   "title": "Parónimos: parecidos pero no iguales",
+   "html": "<p>Los <strong>paronymes</strong> suenan o se escriben casi igual y significan cosas distintas.</p><table><thead><tr><th>Par</th><th>Sentido</th><th>Ejemplo</th></tr></thead><tbody><tr><td>éminent / imminent</td><td>insigne / inminente</td><td>un éminent juriste ; un départ imminent</td></tr><tr><td>conjecture / conjoncture</td><td>suposición / coyuntura</td><td>se perdre en conjectures ; la conjoncture économique</td></tr><tr><td>évoquer / invoquer</td><td>mencionar / alegar en su favor</td><td>évoquer un souvenir ; invoquer une loi</td></tr><tr><td>collision / collusion</td><td>choque / contubernio</td><td>la collusion entre deux candidats</td></tr><tr><td>prolifique / prolixe</td><td>productivo / verboso</td><td>un auteur prolifique ; un orateur prolixe</td></tr><tr><td>allocation / allocution</td><td>subsidio / discurso breve</td><td>une allocution télévisée</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Un orage éminent menace la côte.",
+     "right": "Un orage imminent menace la côte.",
+     "why": "Inminente = imminent."
+    },
+    {
+     "wrong": "La conjecture économique est mauvaise.",
+     "right": "La conjoncture économique est mauvaise.",
+     "why": "La situación del momento es la conjoncture."
+    },
+    {
+     "wrong": "Le président a prononcé une brève allocation.",
+     "right": "Le président a prononcé une brève allocution.",
+     "why": "Un discurso es une allocution."
+    }
+   ]
+  },
+  {
+   "id": "g-verbes-precis",
+   "kind": "grammar",
+   "title": "Sinonimia fina: sustituir los verbos comodín",
+   "html": "<p>Un estilo preciso evita abusar de <em>faire, avoir, dire, mettre</em>.</p><table><thead><tr><th>Comodín</th><th>Verbo preciso</th><th>Ejemplo</th></tr></thead><tbody><tr><td>faire une erreur</td><td>commettre</td><td>commettre une erreur</td></tr><tr><td>faire un métier</td><td>exercer</td><td>exercer un métier</td></tr><tr><td>avoir un succès</td><td>remporter, connaître</td><td>remporter un vif succès</td></tr><tr><td>avoir une bonne réputation</td><td>jouir de</td><td>jouir d'une bonne réputation</td></tr><tr><td>dire un secret</td><td>confier, révéler</td><td>confier un secret</td></tr><tr><td>mettre un vêtement</td><td>revêtir, enfiler</td><td>revêtir un uniforme</td></tr><tr><td>poser un problème</td><td>soulever</td><td>soulever une difficulté</td></tr></tbody></table><p>Cada sinónimo tiene su registro y sus colocaciones: no son intercambiables.</p>",
+   "watch": [
+    {
+     "wrong": "Il a fait un crime.",
+     "right": "Il a commis un crime.",
+     "why": "Los delitos y errores se «cometen»."
+    },
+    {
+     "wrong": "Elle jouit une excellente réputation.",
+     "right": "Elle jouit d'une excellente réputation.",
+     "why": "Jouir pide de."
+    },
+    {
+     "wrong": "Il a commis un grand succès.",
+     "right": "Il a remporté un grand succès.",
+     "why": "Commettre es solo para lo reprochable."
+    }
+   ]
+  },
+  {
+   "id": "g-regime",
+   "kind": "grammar",
+   "title": "Construcciones que exigen precisión",
+   "html": "<table><thead><tr><th>Construcción</th><th>Calco que hay que evitar</th><th>Ejemplo correcto</th></tr></thead><tbody><tr><td>pallier + COD</td><td>pallier à</td><td>pallier un manque</td></tr><tr><td>se rappeler + COD</td><td>se rappeler de</td><td>Je me rappelle cette date.</td></tr><tr><td>se souvenir de</td><td>—</td><td>Je m'en souviens.</td></tr><tr><td>après que + indicativo</td><td>après que + subj.</td><td>après qu'il est parti</td></tr><tr><td>préférer A à B</td><td>préférer A que B</td><td>Je préfère le thé au café.</td></tr><tr><td>enjoindre à qqn de + inf.</td><td>enjoindre qqn à</td><td>Il lui enjoint de se taire.</td></tr></tbody></table><p>También la concordancia: <em>les lettres que j'ai écrites</em> (COD antepuesto); <em>elles se sont succédé</em> (sin concordancia: se es indirecto).</p>",
+   "watch": [
+    {
+     "wrong": "Il faut pallier à ce manque.",
+     "right": "Il faut pallier ce manque.",
+     "why": "Pallier es transitivo directo."
+    },
+    {
+     "wrong": "Je me rappelle de son visage.",
+     "right": "Je me rappelle son visage.",
+     "why": "Se rappeler + complemento directo."
+    },
+    {
+     "wrong": "Les reines se sont succédées.",
+     "right": "Les reines se sont succédé.",
+     "why": "Succéder à alguien: se es complemento indirecto."
+    }
+   ]
+  },
+  {
+   "id": "g-typographie",
+   "kind": "grammar",
+   "title": "Puntuación y tipografía francesas",
+   "html": "<table><thead><tr><th>Regla</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Espacio antes de ; : ! ?</td><td>Vraiment ? Oui : c'est ainsi !</td></tr><tr><td>Sin espacio antes de . ,</td><td>Il vient, puis il repart.</td></tr><tr><td>Comillas « » con espacio interior</td><td>Elle a dit : « Entrez. »</td></tr><tr><td>Minúscula en idiomas, meses y días</td><td>le français, en mars, lundi</td></tr><tr><td>Mayúscula en gentilicios (personas)</td><td>un Français, une Mexicaine</td></tr><tr><td>Minúscula en gentilicio adjetivo</td><td>un auteur français</td></tr><tr><td>Sin coma antes de « et » en una enumeración simple</td><td>des livres, des revues et des cartes</td></tr></tbody></table><p>La coma cambia el sentido: <em>Les élèves qui ont travaillé réussiront</em> (solo algunos) / <em>Les élèves, qui ont travaillé, réussiront</em> (todos).</p>",
+   "watch": [
+    {
+     "wrong": "Il parle le Français.",
+     "right": "Il parle le français.",
+     "why": "El idioma va en minúscula."
+    },
+    {
+     "wrong": "Nous partons en Mars, un Lundi.",
+     "right": "Nous partons en mars, un lundi.",
+     "why": "Meses y días en minúscula."
+    },
+    {
+     "wrong": "Elle a épousé un mexicain.",
+     "right": "Elle a épousé un Mexicain.",
+     "why": "Como sustantivo de persona lleva mayúscula."
+    }
+   ]
+  },
+  {
+   "id": "v-paronymes",
+   "kind": "vocab",
+   "title": "Parejas peligrosas",
+   "words": [
+    {
+     "id": "w-eminent",
+     "en": "éminent",
+     "es": "eminente, insigne",
+     "example": "Un éminent linguiste ouvre le colloque."
+    },
+    {
+     "id": "w-imminent",
+     "en": "imminent",
+     "es": "inminente",
+     "example": "La publication est imminente."
+    },
+    {
+     "id": "w-conjecture",
+     "en": "la conjecture",
+     "es": "la conjetura",
+     "example": "Ce n'est qu'une conjecture."
+    },
+    {
+     "id": "w-conjoncture",
+     "en": "la conjoncture",
+     "es": "la coyuntura",
+     "example": "La conjoncture impose la prudence."
+    },
+    {
+     "id": "w-infraction",
+     "en": "l'infraction (f.)",
+     "es": "la infracción",
+     "example": "Le conducteur a commis une infraction."
+    },
+    {
+     "id": "w-effraction",
+     "en": "l'effraction (f.)",
+     "es": "el allanamiento con fuerza",
+     "example": "Les voleurs sont entrés par effraction."
+    },
+    {
+     "id": "w-eruption",
+     "en": "l'éruption (f.)",
+     "es": "la erupción",
+     "example": "L'éruption du volcan a surpris le village."
+    },
+    {
+     "id": "w-irruption",
+     "en": "l'irruption (f.)",
+     "es": "la irrupción",
+     "example": "Son irruption a interrompu la réunion."
+    },
+    {
+     "id": "w-acception",
+     "en": "l'acception (f.)",
+     "es": "la acepción",
+     "example": "Ce mot a plusieurs acceptions."
+    },
+    {
+     "id": "w-acceptation",
+     "en": "l'acceptation (f.)",
+     "es": "la aceptación",
+     "example": "Nous attendons son acceptation."
+    },
+    {
+     "id": "w-perpetrer",
+     "en": "perpétrer",
+     "es": "perpetrar (un crimen)",
+     "example": "Le crime a été perpétré de nuit."
+    },
+    {
+     "id": "w-perpetuer",
+     "en": "perpétuer",
+     "es": "perpetuar",
+     "example": "La fête perpétue une tradition."
+    },
+    {
+     "id": "w-notable",
+     "en": "notable",
+     "es": "notable, apreciable",
+     "example": "On note un progrès notable."
+    },
+    {
+     "id": "w-notoire",
+     "en": "notoire",
+     "es": "notorio, conocido de todos (a menudo en mal)",
+     "example": "C'est un menteur notoire."
+    }
+   ]
+  },
+  {
+   "id": "v-precision",
+   "kind": "vocab",
+   "title": "El oficio de la precisión",
+   "words": [
+    {
+     "id": "w-mot-juste",
+     "en": "le mot juste",
+     "es": "la palabra exacta",
+     "example": "Il cherche toujours le mot juste."
+    },
+    {
+     "id": "w-nuance",
+     "en": "la nuance",
+     "es": "el matiz",
+     "example": "La nuance est subtile."
+    },
+    {
+     "id": "w-ambiguite",
+     "en": "l'ambiguïté (f.)",
+     "es": "la ambigüedad",
+     "example": "La virgule lève l'ambiguïté."
+    },
+    {
+     "id": "w-equivoque",
+     "en": "équivoque",
+     "es": "equívoco",
+     "example": "Sa réponse reste équivoque."
+    },
+    {
+     "id": "w-rigueur",
+     "en": "la rigueur",
+     "es": "el rigor",
+     "example": "Ce travail exige de la rigueur."
+    },
+    {
+     "id": "w-a-bon-escient",
+     "en": "à bon escient",
+     "es": "con acierto, a propósito",
+     "example": "Employez ce terme à bon escient."
+    },
+    {
+     "id": "w-pleonasme",
+     "en": "le pléonasme",
+     "es": "el pleonasmo",
+     "example": "« Monter en haut » est un pléonasme."
+    },
+    {
+     "id": "w-solecisme",
+     "en": "le solécisme",
+     "es": "el solecismo (error de construcción)",
+     "example": "« Pallier à » est un solécisme."
+    },
+    {
+     "id": "w-barbarisme",
+     "en": "le barbarisme",
+     "es": "el barbarismo (forma inexistente)",
+     "example": "« Ils croivent » est un barbarisme."
+    },
+    {
+     "id": "w-coquille",
+     "en": "la coquille",
+     "es": "la errata",
+     "example": "Une coquille s'est glissée dans le titre."
+    },
+    {
+     "id": "w-relecture",
+     "en": "la relecture",
+     "es": "la revisión, relectura",
+     "example": "Une dernière relecture s'impose."
+    },
+    {
+     "id": "w-lever",
+     "en": "lever un doute",
+     "es": "despejar una duda",
+     "example": "Un exemple suffit à lever le doute."
+    },
+    {
+     "id": "w-a-proprement",
+     "en": "à proprement parler",
+     "es": "propiamente dicho",
+     "example": "Ce n'est pas, à proprement parler, une erreur."
+    }
+   ]
+  },
+  {
+   "id": "e-clarifier",
+   "kind": "expressions",
+   "title": "Precisar y corregirse con elegancia",
+   "html": "<table><thead><tr><th>Función</th><th>Expresión</th></tr></thead><tbody><tr><td>Precisar</td><td><em>Plus exactement,… / Pour être précis,…</em></td></tr><tr><td>Rectificar</td><td><em>Ou plutôt… / Je devrais dire…</em></td></tr><tr><td>Delimitar</td><td><em>Au sens strict / Au sens large</em></td></tr><tr><td>Pedir aclaración</td><td><em>Qu'entendez-vous par là ?</em></td></tr><tr><td>Distinguir</td><td><em>Il ne faut pas confondre… avec…</em></td></tr><tr><td>Evitar un malentendido</td><td><em>Entendons-nous bien :…</em></td></tr></tbody></table>"
+  },
+  {
+   "id": "s-accents",
+   "kind": "strategy",
+   "title": "Acentos que cambian la palabra",
+   "html": "<table><thead><tr><th>Sin acento</th><th>Con acento circunflejo o grave</th></tr></thead><tbody><tr><td>du (del)</td><td>dû (debido; participio de devoir)</td></tr><tr><td>sur (sobre)</td><td>sûr (seguro)</td></tr><tr><td>la tache (mancha)</td><td>la tâche (tarea)</td></tr><tr><td>la cote (cotización)</td><td>la côte (costa, cuesta)</td></tr><tr><td>le jeune (joven)</td><td>le jeûne (ayuno)</td></tr><tr><td>il croit (cree)</td><td>il croît (crece)</td></tr><tr><td>ou (o)</td><td>où (donde)</td></tr></tbody></table><p>El participio <em>dû</em> pierde el acento en femenino y plural: <em>due, dus, dues</em>.</p>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Parónimos en contexto",
+   "instructions": "Elige la opción correcta.",
+   "topic": "g-paronymes",
+   "items": [
+    {
+     "id": "A1",
+     "type": "choice",
+     "prompt": "Les experts se perdent en ___ sur les causes de l'accident.",
+     "options": [
+      "conjonctures",
+      "confitures",
+      "conjectures"
+     ],
+     "answer": 2,
+     "explain": "Suposiciones: conjectures."
+    },
+    {
+     "id": "A2",
+     "type": "choice",
+     "prompt": "La loi qu'il ___ pour se défendre n'existe plus.",
+     "options": [
+      "évoque",
+      "invoque",
+      "convoque"
+     ],
+     "answer": 1,
+     "explain": "Alegar en su favor: invoquer."
+    },
+    {
+     "id": "A3",
+     "type": "choice",
+     "prompt": "Le discours dura trois heures : quel orateur ___ !",
+     "options": [
+      "prolifique",
+      "prolongé",
+      "prolixe"
+     ],
+     "answer": 2,
+     "explain": "Verboso: prolixe."
+    },
+    {
+     "id": "A4",
+     "type": "choice",
+     "prompt": "On soupçonne une ___ entre l'arbitre et l'un des clubs.",
+     "options": [
+      "collusion",
+      "collision",
+      "conclusion"
+     ],
+     "answer": 0,
+     "explain": "Acuerdo secreto: collusion."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Le chef de l'État prononcera ce soir une brève ___ télévisée.",
+     "answers": [
+      "allocution"
+     ],
+     "explain": "Discurso breve: allocution."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "La parution du dictionnaire est ___ : il sortira demain.",
+     "answers": [
+      "imminente"
+     ],
+     "explain": "Femenino por parution."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Un imminent historien donnera la conférence.",
+     "answers": [
+      "Un éminent historien donnera la conférence."
+     ],
+     "explain": "Insigne: éminent."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "El verbo exacto",
+   "instructions": "Completa con un verbo preciso conjugado en presente, salvo indicación.",
+   "topic": "g-verbes-precis",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Depuis trente ans, elle ___ (verbo preciso para « faire ») le métier de traductrice.",
+     "answers": [
+      "exerce"
+     ],
+     "explain": "Un oficio se ejerce."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Ce quartier ___ (jouir) d'une excellente réputation.",
+     "answers": [
+      "jouit"
+     ],
+     "explain": "Jouir de."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "Le spectacle a ___ un vif succès.",
+     "options": [
+      "commis",
+      "exercé",
+      "remporté"
+     ],
+     "answer": 2,
+     "explain": "Remporter un succès."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "Ce rapport ___ plusieurs questions délicates.",
+     "options": [
+      "élève",
+      "soulève",
+      "enlève"
+     ],
+     "answer": 1,
+     "explain": "Soulever une question."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "Nul n'est à l'abri : chacun peut ___ une erreur.",
+     "answers": [
+      "commettre"
+     ],
+     "explain": "Commettre une erreur."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "Elle m'a ___ son secret à voix basse.",
+     "options": [
+      "dit sur",
+      "confié",
+      "parlé"
+     ],
+     "answer": 1,
+     "explain": "Confier un secret à quelqu'un."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Il jouit une grande liberté.",
+     "answers": [
+      "Il jouit d'une grande liberté."
+     ],
+     "explain": "Jouir + de."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Construcciones exactas",
+   "instructions": "Corrige o completa.",
+   "topic": "g-regime",
+   "items": [
+    {
+     "id": "C1",
+     "type": "fix",
+     "prompt": "Cette aide permet de pallier aux difficultés.",
+     "answers": [
+      "Cette aide permet de pallier les difficultés."
+     ],
+     "explain": "Pallier sin preposición."
+    },
+    {
+     "id": "C2",
+     "type": "fix",
+     "prompt": "Je ne me rappelle plus de ce détail.",
+     "answers": [
+      "Je ne me rappelle plus ce détail.",
+      "Je ne me souviens plus de ce détail."
+     ],
+     "explain": "Se rappeler + COD; se souvenir de."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Les erreurs que nous avons ___ (commettre) sont réparables.",
+     "answers": [
+      "commises"
+     ],
+     "explain": "COD antepuesto: femenino plural."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Elles se sont ___ (parler) pendant des heures.",
+     "answers": [
+      "parlé"
+     ],
+     "explain": "Parler à: se es indirecto, sin concordancia."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "Après qu'il ___, le silence s'installa.",
+     "options": [
+      "fut parti",
+      "soit parti",
+      "parte"
+     ],
+     "answer": 0,
+     "explain": "Après que rige indicativo."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Je préfère la précision que l'élégance.",
+     "answers": [
+      "Je préfère la précision à l'élégance."
+     ],
+     "explain": "Préférer A à B."
+    },
+    {
+     "id": "C7",
+     "type": "choice",
+     "prompt": "Le juge lui enjoint ___ quitter la salle.",
+     "options": [
+      "à",
+      "pour",
+      "de"
+     ],
+     "answer": 2,
+     "explain": "Enjoindre à quelqu'un de."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Tipografía y puntuación",
+   "instructions": "Elige la opción correcta.",
+   "topic": "g-typographie",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Quelle phrase respecte la typographie française ?",
+     "options": [
+      "Pourquoi partir ?",
+      "Pourquoi partir?",
+      "Pourquoi partir  ?!"
+     ],
+     "answer": 0,
+     "explain": "Espacio antes del signo de interrogación."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "Dans « elle étudie le japonais en avril », quels mots, hormis le premier, prennent une majuscule ?",
+     "options": [
+      "aucun",
+      "japonais et avril",
+      "seulement japonais"
+     ],
+     "answer": 0,
+     "explain": "Idiomas y meses en minúscula."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "Dans quel cas le mot « belge » prend-il une majuscule ?",
+     "options": [
+      "quand il qualifie un artiste",
+      "quand il désigne une personne",
+      "quand il qualifie une ville"
+     ],
+     "answer": 1,
+     "explain": "Sustantivo de persona: un Belge; adjetivo: un artiste belge."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "« Les députés, qui étaient absents, n'ont pas voté. » Que comprend-on ?",
+     "options": [
+      "Seuls certains députés étaient absents.",
+      "Tous les députés étaient absents.",
+      "Aucun député n'était absent."
+     ],
+     "answer": 1,
+     "explain": "La relativa entre comas es explicativa."
+    },
+    {
+     "id": "D5",
+     "type": "choice",
+     "prompt": "Quels guillemets emploie-t-on d'abord en français ?",
+     "options": [
+      "“ ”",
+      "‘ ’",
+      "« »"
+     ],
+     "answer": 2,
+     "explain": "Comillas angulares."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Elle a écrit un roman ___ (de France; adjectif).",
+     "answers": [
+      "français"
+     ],
+     "explain": "Adjetivo en minúscula.",
+     "case": true
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Parejas peligrosas",
+   "instructions": "Completa el hueco.",
+   "topic": "v-paronymes",
+   "items": [
+    {
+     "id": "E1",
+     "type": "gap",
+     "prompt": "Les cambrioleurs sont entrés par ___.",
+     "answers": [
+      "effraction"
+     ],
+     "explain": "Entrar forzando: par effraction."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Griller un feu rouge est une ___ au code de la route.",
+     "answers": [
+      "infraction"
+     ],
+     "explain": "Violación de una norma."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "L'___ soudaine des manifestants a suspendu la séance.",
+     "answers": [
+      "irruption"
+     ],
+     "explain": "Entrada brusca: irruption."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Dans quelle ___ employez-vous le mot « fortune » ?",
+     "options": [
+      "acceptation",
+      "exception",
+      "acception"
+     ],
+     "answer": 2,
+     "explain": "Acepción = acception."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "La statue ___ le souvenir des victimes.",
+     "options": [
+      "perpètre",
+      "perpétré",
+      "perpétue"
+     ],
+     "answer": 2,
+     "explain": "Perpetuar."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "C'est un tricheur ___ : tout le village le sait.",
+     "options": [
+      "notable",
+      "notoire",
+      "notifié"
+     ],
+     "answer": 1,
+     "explain": "Conocido de todos: notoire."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Acentos",
+   "instructions": "Elige la opción correcta.",
+   "topic": "s-accents",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "Ranger les archives est une longue ___.",
+     "options": [
+      "tâche",
+      "tache",
+      "tâchée"
+     ],
+     "answer": 0,
+     "explain": "Tarea: tâche."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "Le nombre d'abonnés ___ chaque mois.",
+     "options": [
+      "croit",
+      "croît",
+      "croie"
+     ],
+     "answer": 1,
+     "explain": "Crecer: croître."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "La somme qui vous est ___ sera versée lundi.",
+     "options": [
+      "dûe",
+      "due",
+      "du"
+     ],
+     "answer": 1,
+     "explain": "Femenino de dû: due."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Êtes-vous bien ___ (seguro) de la date ?",
+     "answers": [
+      "sûr",
+      "sûre",
+      "sûrs",
+      "sûres"
+     ],
+     "explain": "Seguro lleva acento circunflejo."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Le retard est ___ (debido) à la grève.",
+     "answers": [
+      "dû"
+     ],
+     "explain": "Participio de devoir: dû."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "Voici le village ___ il est né.",
+     "options": [
+      "où",
+      "ou",
+      "oú"
+     ],
+     "answer": 0,
+     "explain": "Lugar: où, con acento grave; « ou » significa « o»."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena la frase",
+   "instructions": "Ordena las palabras.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Il",
+      "ne",
+      "faut",
+      "pas",
+      "confondre",
+      "conjecture",
+      "et",
+      "conjoncture"
+     ],
+     "answers": [
+      "Il ne faut pas confondre conjecture et conjoncture.",
+      "Il ne faut pas confondre conjoncture et conjecture."
+     ],
+     "explain": "Confondre A et B."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Cette",
+      "mesure",
+      "ne",
+      "pallie",
+      "en",
+      "rien",
+      "le",
+      "manque",
+      "de",
+      "personnel"
+     ],
+     "answers": [
+      "Cette mesure ne pallie en rien le manque de personnel."
+     ],
+     "explain": "Ne… en rien + pallier sin preposición."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Encore",
+      "faut-il",
+      "employer",
+      "ce",
+      "terme",
+      "à",
+      "bon",
+      "escient"
+     ],
+     "answers": [
+      "Encore faut-il employer ce terme à bon escient."
+     ],
+     "explain": "Encore faut-il con inversión."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Ce",
+      "n'est",
+      "pas",
+      "à",
+      "proprement",
+      "parler",
+      "une",
+      "faute"
+     ],
+     "answers": [
+      "Ce n'est pas à proprement parler une faute."
+     ],
+     "explain": "Locución à proprement parler."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Une",
+      "dernière",
+      "relecture",
+      "permet",
+      "de",
+      "lever",
+      "toute",
+      "ambiguïté"
+     ],
+     "answers": [
+      "Une dernière relecture permet de lever toute ambiguïté."
+     ],
+     "explain": "Lever une ambiguïté."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Qu'entendez-vous",
+      "exactement",
+      "par",
+      "ce",
+      "mot"
+     ],
+     "answers": [
+      "Qu'entendez-vous exactement par ce mot ?"
+     ],
+     "explain": "Pedir aclaración."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Traduce buscando la palabra exacta.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "La salida del informe es inminente.",
+     "answers": [
+      "La publication du rapport est imminente.",
+      "La sortie du rapport est imminente."
+     ],
+     "explain": "Imminent, con concordancia."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Entendámonos bien: no es una crítica.",
+     "answers": [
+      "Entendons-nous bien : ce n'est pas une critique."
+     ],
+     "explain": "Imperativo pronominal."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Me acuerdo perfectamente de ese día.",
+     "answers": [
+      "Je me souviens parfaitement de ce jour.",
+      "Je me rappelle parfaitement ce jour.",
+      "Je me souviens parfaitement de ce jour-là.",
+      "Je me rappelle parfaitement ce jour-là."
+     ],
+     "explain": "Se souvenir de / se rappeler sin de."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Ella goza de una gran reputación.",
+     "answers": [
+      "Elle jouit d'une grande réputation."
+     ],
+     "explain": "Jouir de."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Los ladrones entraron forzando la puerta.",
+     "answers": [
+      "Les voleurs sont entrés par effraction.",
+      "Les cambrioleurs sont entrés par effraction.",
+      "Les voleurs sont entrés en forçant la porte."
+     ],
+     "explain": "Par effraction."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Propiamente dicho, no es un error.",
+     "answers": [
+      "À proprement parler, ce n'est pas une erreur.",
+      "Ce n'est pas, à proprement parler, une erreur.",
+      "À proprement parler, ce n'est pas une faute.",
+      "Ce n'est pas une erreur à proprement parler."
+     ],
+     "explain": "À proprement parler."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Mezcla",
+   "instructions": "Repaso de esta unidad y de las anteriores del nivel.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "L'orateur sut ___ son auditoire jusqu'aux larmes.",
+     "options": [
+      "mouvoir",
+      "émerger",
+      "émouvoir"
+     ],
+     "answer": 2,
+     "explain": "Conmover: émouvoir."
+    },
+    {
+     "id": "M2",
+     "type": "choice",
+     "prompt": "Quelle phrase contient un pléonasme ?",
+     "options": [
+      "Nous montons au grenier.",
+      "Nous montons en haut.",
+      "Nous montons l'escalier."
+     ],
+     "answer": 1,
+     "explain": "Monter ya implica ir arriba."
+    },
+    {
+     "id": "M3",
+     "type": "fix",
+     "prompt": "Selon nos sources, le contrat aurait pas été signé.",
+     "answers": [
+      "Selon nos sources, le contrat n'aurait pas été signé."
+     ],
+     "explain": "Negación completa en registro escrito."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Encore eût-il fallu qu'il le ___ (savoir; imparfait du subjonctif).",
+     "answers": [
+      "sût"
+     ],
+     "explain": "Imparfait du subjonctif de savoir: sût."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "Dire « Quelle ponctualité ! » à quelqu'un qui a une heure de retard, c'est…",
+     "options": [
+      "un compliment",
+      "de l'ironie",
+      "une litote"
+     ],
+     "answer": 1,
+     "explain": "Se dice lo contrario de lo que se piensa."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "En Suisse et en Belgique, « nonante » signifie…",
+     "options": [
+      "quatre-vingts",
+      "quatre-vingt-dix",
+      "dix-neuf"
+     ],
+     "answer": 1,
+     "explain": "Nonante = 90."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "___ la conjoncture soit difficile, l'entreprise embauche.",
+     "answers": [
+      "Bien que",
+      "Quoique"
+     ],
+     "explain": "Concesión + subjuntivo."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Según se dice, el acuerdo es inminente.",
+     "answers": [
+      "L'accord serait imminent."
+     ],
+     "explain": "El condicional ya expresa «según se dice»."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "F1",
+   "prompt": "Escribe una carta formal (300–340 palabras) a la redacción de una revista: en su último número aparecían errores de lengua y de tipografía. Señala al menos tres con precisión, explica por qué importan y propón una solución, sin agresividad.",
+   "targets": [
+    "parónimos",
+    "precisar y rectificar",
+    "tipografía"
+   ],
+   "checklist": [
+    "Fórmula de apertura y de despedida formales",
+    "Tres errores identificados y corregidos",
+    "Al menos una expresión para precisar",
+    "Tono cortés y constructivo",
+    "Comillas « » y espacios ante ; : ! ?"
+   ],
+   "model": "Madame, Monsieur,\n\nAbonné depuis de nombreuses années à votre revue, j'en apprécie la curiosité et la tenue. C'est précisément parce que je la lis avec attention que je me permets de vous signaler quelques inexactitudes relevées dans votre dernier numéro.\n\nL'article consacré à l'économie régionale évoque d'abord « la conjecture actuelle ». Il s'agit évidemment de la conjoncture : une conjecture est une supposition, et la phrase laisse croire que la crise n'existerait qu'en imagination. Plus loin, un chercheur est qualifié d'« imminent spécialiste ». Je ne doute pas qu'il soit éminent ; sa venue, en revanche, n'a rien d'imminent. Enfin, la légende d'une photographie annonce des mesures destinées à « pallier aux inondations », alors que le verbe pallier se construit sans préposition. J'ajouterai, pour être complet, que plusieurs noms de mois portent une majuscule qui n'a pas lieu d'être.\n\nEntendons-nous bien : mon intention n'est nullement de jouer les censeurs. Personne n'est à l'abri d'une coquille, et je sais dans quelles conditions se prépare parfois un numéro. Toutefois, ces confusions ne sont pas de simples détails. Elles modifient le sens, obligent le lecteur à s'arrêter et, à la longue, fragilisent la confiance qu'il accorde aux informations elles-mêmes. Comment être sûr des chiffres, lorsque les mots sont employés au hasard ?\n\nPeut-être une seconde relecture, confiée à une personne qui n'a pas rédigé le texte, suffirait-elle à lever la plupart de ces difficultés. Une courte liste des confusions les plus fréquentes, mise à la disposition de vos collaborateurs, rendrait également service à tous, à commencer par les nouveaux venus.\n\nJe vous remercie de l'attention que vous voudrez bien porter à ces remarques et vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."
+  },
+  {
+   "id": "F2",
+   "prompt": "Ensaya (300–350 palabras): ¿la corrección lingüística sigue importando cuando los programas corrigen por nosotros?",
+   "targets": [
+    "nuance",
+    "sinonimia fina",
+    "construcciones exactas"
+   ],
+   "checklist": [
+    "Planteas la cuestión sin responderla de golpe",
+    "Distingues al menos dos sentidos de «corrección»",
+    "Un ejemplo preciso",
+    "Vocabulario variado (evitas faire/avoir/dire repetidos)",
+    "Conclusión matizada"
+   ],
+   "model": "À quoi bon soigner sa langue, lorsqu'un logiciel souligne nos fautes avant même que nous ayons achevé la phrase ? La question mérite mieux qu'un haussement d'épaules, car elle repose sur une confusion entre deux choses que l'on range volontiers sous le même mot.\n\nAu sens strict, écrire correctement consiste à respecter l'orthographe et la grammaire. Sur ce terrain, il faut le reconnaître, les outils rendent des services considérables. Ils repèrent l'accord oublié, rétablissent l'accent absent et épargnent à l'auteur pressé quelques humiliations. Refuser leur aide par principe relèverait d'une coquetterie assez vaine.\n\nMais il est une autre correction, plus exigeante, qui tient à la justesse de la pensée. Aucun programme ne sait avec certitude ce que nous voulons dire. Si j'écris qu'une décision est « notoire » alors qu'elle est « notable », la phrase demeure irréprochable en apparence ; elle n'en affirme pas moins le contraire de mon intention, ou presque. De même, une virgule déplacée peut laisser entendre que tous les employés seront licenciés, et non quelques-uns seulement. La machine approuve, le lecteur s'inquiète.\n\nEntendons-nous bien : il ne s'agit pas de transformer chaque message en exercice de style. Un mot griffonné sur la porte du réfrigérateur n'appelle pas la même rigueur qu'un contrat ou qu'une notice médicale. La précision n'est pas la raideur ; elle consiste à mesurer ce qu'une ambiguïté pourrait coûter à celui qui nous lit.\n\nLes correcteurs automatiques nous délivrent donc d'une partie de la tâche, mais non de la responsabilité. Ils proposent, nous choisissons. Encore faut-il être capable de choisir, ce qui suppose d'avoir lu, hésité, consulté un dictionnaire et parfois recommencé. Celui qui délègue entièrement ce travail ne gagne pas seulement du temps : il risque de perdre, sans s'en apercevoir, la faculté de reconnaître ce qu'il voulait exprimer."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "La virgule du testament",
+   "intro": "Lee este relato ensayístico sobre lo que puede cambiar un signo de puntuación.",
+   "paragraphs": [
+    "On se moque volontiers des amoureux de la virgule. Ils passent pour des maniaques, occupés à déplacer des signes minuscules pendant que le monde brûle. Il suffit pourtant d'avoir assisté à l'ouverture d'un testament mal rédigé pour changer d'avis. Imaginons une vieille dame qui lègue sa maison « à mes neveux qui se sont occupés de moi ». Sans virgule, seuls les neveux attentionnés héritent. Que l'on ajoute une virgule après le mot « neveux », et la phrase les désigne tous, en affirmant au passage, avec une générosité peut-être involontaire, que tous ont pris soin d'elle. Une famille entière peut se déchirer sur ce trait d'encre.",
+    "L'exemple est inventé, mais le mécanisme ne l'est pas. La ponctuation n'est pas un ornement que l'on saupoudre à la fin, comme du sucre sur un gâteau. Elle indique où s'arrête un ensemble, ce qui dépend de quoi, et si une précision restreint le sens ou se contente de l'enrichir. À l'oral, la voix se charge de ces distinctions : une pause, une inflexion, un regard suffisent. L'écrit, privé de ces secours, doit les reconstituer avec des moyens pauvres. Encore faut-il les employer à bon escient.",
+    "Le choix des mots réclame la même vigilance. Un notaire qui confondrait l'acception d'un terme avec son acceptation, un journaliste qui annoncerait l'irruption d'un volcan, un élu qui promettrait de « pallier à » la pénurie ne commettent pas des fautes de même gravité. La dernière fait grincer des dents ; la deuxième prête à sourire ; la première peut finir devant un tribunal. La précision ne consiste donc pas à traquer toutes les erreurs avec une égale fureur, mais à savoir lesquelles modifient ce qui est dit.",
+    "On aurait tort de croire ces pièges réservés aux juristes. Chacun de nous rédige des messages dont dépend quelque chose : une demande de congé, une annonce de location, une consigne laissée à la personne qui gardera les enfants. « Ne pas donner le sirop et attendre » n'a pas tout à fait le même sens que « ne pas donner le sirop, et attendre », et moins encore que « ne pas attendre : donner le sirop ». La hâte aggrave tout. Nous écrivons en marchant, nous envoyons sans relire, puis nous nous étonnons d'avoir été mal compris. Celui qui reçoit le message ne peut pas nous interrompre pour demander ce que nous entendions par là ; il devine, et il devine parfois de travers. Les quelques secondes épargnées à l'envoi se paient alors en explications, en excuses et en rendez-vous manqués.",
+    "C'est là que le puriste se fourvoie parfois. À force de reprendre son interlocuteur sur des détails sans conséquence, il donne à la rigueur un visage déplaisant et dégoûte ceux qu'il prétend instruire. Il oublie que la langue évolue, que certaines tournures jadis condamnées se sont imposées, et que les meilleurs écrivains ont pris avec les règles des libertés considérables. Ces libertés, toutefois, supposaient la connaissance de ce dont ils s'écartaient. On ne désobéit avec élégance qu'à une règle que l'on a comprise.",
+    "Que faire, alors ? Relire, d'abord, et de préférence à voix haute, car l'oreille surprend ce que l'œil laisse passer. Laisser reposer le texte, ensuite, une nuit s'il se peut, afin de le lire comme le ferait un inconnu. Se demander enfin, devant chaque phrase douteuse, non pas seulement si elle est correcte, mais si quelqu'un de mauvaise foi pourrait lui faire dire autre chose. L'épreuve est sévère. La vieille dame de notre exemple, qui n'aurait eu qu'à la subir, aurait sans doute légué à sa famille une maison plutôt qu'un procès."
+   ],
+   "glossary": [
+    {
+     "en": "le testament",
+     "es": "testamento"
+    },
+    {
+     "en": "léguer",
+     "es": "legar"
+    },
+    {
+     "en": "saupoudrer",
+     "es": "espolvorear"
+    },
+    {
+     "en": "se fourvoyer",
+     "es": "extraviarse, equivocarse"
+    },
+    {
+     "en": "grincer des dents",
+     "es": "rechinar los dientes (dar dentera)"
+    },
+    {
+     "en": "jadis",
+     "es": "antaño"
+    },
+    {
+     "en": "traquer",
+     "es": "perseguir, rastrear"
+    },
+    {
+     "en": "la mauvaise foi",
+     "es": "mala fe"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Dans l'exemple du testament, que produit la virgule après « neveux » ?",
+     "options": [
+      "Elle exclut tous les neveux.",
+      "Elle fait hériter tous les neveux.",
+      "Elle ne change rien au sens."
+     ],
+     "answer": 1,
+     "explain": "La relativa se vuelve explicativa."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Selon l'auteur, la ponctuation…",
+     "options": [
+      "sert surtout à décorer le texte.",
+      "organise les rapports de sens.",
+      "reproduit fidèlement toute l'intonation."
+     ],
+     "answer": 1,
+     "explain": "Indica qué depende de qué."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Pour l'auteur, toutes les fautes ont la même gravité.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Importa saber cuáles cambian lo que se dice."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Quelle critique adresse-t-il au puriste ?",
+     "options": [
+      "Il ignore toutes les règles.",
+      "Il écrit trop peu.",
+      "Il rend la rigueur antipathique."
+     ],
+     "answer": 2,
+     "explain": "Corrige detalles sin consecuencia."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "L'auteur estime qu'on peut s'écarter d'une règle avec élégance quand on la comprend.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Última frase del cuarto párrafo."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Il conseille de relire à voix haute, car l'___ surprend ce que l'œil laisse passer.",
+     "answers": [
+      "oreille"
+     ],
+     "explain": "El oído detecta lo que el ojo no."
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "El testamento está mal redactado.",
+     "answers": [
+      "Le testament est mal rédigé."
+     ],
+     "explain": "Participio de rédiger."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Avant d'envoyer le texte",
+   "intro": "Escucha a una autora y a su corrector revisando un manuscrito.",
+   "lines": [
+    {
+     "who": "Inès",
+     "voice": "airy",
+     "text": "Vous avez couvert ma première page de rouge. C'est si grave que ça ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "Rassurez-vous, la plupart des remarques sont des détails. Il y en a trois auxquelles je tiens."
+    },
+    {
+     "who": "Inès",
+     "voice": "airy",
+     "text": "Commençons par celles-là."
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "Vous écrivez que votre héros est un imminent chirurgien. À moins qu'il ne soit sur le point d'arriver, il est éminent."
+    },
+    {
+     "who": "Inès",
+     "voice": "airy",
+     "text": "Ah, quelle honte ! Ensuite ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "Page quatre : les trois sœurs « se sont succédées » au chevet du père. Ici, le participe reste invariable."
+    },
+    {
+     "who": "Inès",
+     "voice": "airy",
+     "text": "J'aurais juré le contraire. Et la troisième ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "La dernière phrase. « Il quitta sa femme qu'il aimait. » Voulez-vous dire qu'il en avait plusieurs ?"
+    },
+    {
+     "who": "Inès",
+     "voice": "airy",
+     "text": "Évidemment que non ! Il faut une virgule, c'est cela ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "Exactement. Avec la virgule, il n'a qu'une femme, et il l'aime."
+    },
+    {
+     "who": "Inès",
+     "voice": "airy",
+     "text": "Et si je voulais laisser planer le doute ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "buttery",
+     "text": "Alors gardez l'ambiguïté, mais que ce soit un choix, pas un accident."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Combien de remarques Thomas juge-t-il importantes ?",
+     "options": [
+      "une seule",
+      "trois",
+      "toutes"
+     ],
+     "answer": 1,
+     "explain": "«Il y en a trois auxquelles je tiens»."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Quel est le premier problème ?",
+     "options": [
+      "un verbe mal conjugué",
+      "une confusion entre deux paronymes",
+      "un mot anglais"
+     ],
+     "answer": 1,
+     "explain": "Imminent por éminent."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Inès savait que le participe devait rester invariable.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Habría jurado lo contrario."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Sans virgule, la dernière phrase laisse entendre que…",
+     "options": [
+      "l'homme n'est pas marié.",
+      "l'homme pourrait avoir plusieurs femmes.",
+      "la femme a quitté l'homme."
+     ],
+     "answer": 1,
+     "explain": "La relativa especificativa distingue entre varias."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Pour Thomas, l'ambiguïté doit être un choix, pas un ___.",
+     "answers": [
+      "accident"
+     ],
+     "explain": "Última réplica."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Quel est le ton de Thomas ?",
+     "options": [
+      "méprisant",
+      "rassurant et précis",
+      "indifférent"
+     ],
+     "answer": 1,
+     "explain": "Tranquiliza y explica."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "La plupart des remarques sont des détails.",
+     "answers": [
+      "La plupart des remarques sont des détails."
+     ],
+     "explain": "Presta atención a la ortografía y a los acordes gramaticales que no se oyen."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Les trois sœurs se sont succédé au chevet du père.",
+     "answers": [
+      "Les trois sœurs se sont succédé au chevet du père."
+     ],
+     "explain": "Presta atención a la ortografía y a los acordes gramaticales que no se oyen."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "J'aurais juré le contraire.",
+     "answers": [
+      "J'aurais juré le contraire."
+     ],
+     "explain": "Presta atención a la ortografía y a los acordes gramaticales que no se oyen."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Que ce soit un choix, pas un accident.",
+     "answers": [
+      "Que ce soit un choix, pas un accident."
+     ],
+     "explain": "Presta atención a la ortografía y a los acordes gramaticales que no se oyen."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Explica a un colega la diferencia entre tres pares de parónimos, con un ejemplo de cada uno.",
+     "questions": [
+      "Quelle différence y a-t-il entre « conjecture » et « conjoncture » ?"
+     ],
+     "model": "Il ne faut pas confondre ces deux mots. Une conjecture est une supposition : on se perd en conjectures. La conjoncture, en revanche, désigne la situation à un moment donné. De même, un savant est éminent, tandis qu'un danger est imminent.",
+     "checklist": [
+      "Usas «il ne faut pas confondre»",
+      "Un ejemplo correcto por palabra"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Reformula oralmente una afirmación vaga («Il a fait une chose pas bien») hasta volverla precisa.",
+     "questions": [
+      "Qu'entendez-vous par là ?",
+      "Pouvez-vous être plus précis ?"
+     ],
+     "model": "Pour être précis, il a commis une infraction. Plus exactement, il est entré par effraction dans un local fermé. Je devrais dire : il est soupçonné de l'avoir fait, puisque rien n'est prouvé.",
+     "checklist": [
+      "Usas «pour être précis» y «plus exactement»",
+      "Sustituyes faire por un verbo exacto"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Debate: ¿hay que corregir a alguien que comete un error al hablar?",
+     "questions": [
+      "Corrigez-vous les fautes de vos amis ?",
+      "Où s'arrête la rigueur ?"
+     ],
+     "model": "Tout dépend de la situation. Entre amis, reprendre chaque tournure serait insupportable. S'il s'agit d'un contrat, en revanche, mieux vaut lever le doute, car une ambiguïté peut coûter cher.",
+     "checklist": [
+      "Das una respuesta matizada",
+      "Contrastas dos situaciones"
+     ]
+    }
+   ],
+   "repeat": [
+    "La publication est imminente.",
+    "Un éminent juriste a pris la parole.",
+    "Il ne faut pas confondre conjecture et conjoncture.",
+    "Encore faut-il l'employer à bon escient.",
+    "Elles se sont succédé à son chevet.",
+    "Entendons-nous bien."
+   ]
+  }
+ }
+}

@@ -1,0 +1,1512 @@
+{
+ "id": "fr-b1-01",
+ "level": "B1",
+ "n": 1,
+ "title": "Parcours de vie",
+ "goals": [
+  "Contar la trayectoria de una persona, del nacimiento a hoy.",
+  "Formar y usar el plus-que-parfait para lo que ocurrió antes.",
+  "Combinar passé composé, imparfait y plus-que-parfait.",
+  "Ordenar una biografía con marcadores de tiempo.",
+  "Hablar de estudios, trabajo y momentos decisivos."
+ ],
+ "learn": [
+  {
+   "id": "g-pqp",
+   "kind": "grammar",
+   "title": "El plus-que-parfait: formación",
+   "html": "<p>Expresa una acción pasada <strong>anterior a otra</strong> acción pasada (como «había hecho» en español). Se forma con <strong>avoir</strong> o <strong>être</strong> en imparfait + participio pasado.</p><table><thead><tr><th>Sujeto</th><th>avoir: travailler</th><th>être: partir</th></tr></thead><tbody><tr><td>je / j'</td><td>j'avais travaillé</td><td>j'étais parti(e)</td></tr><tr><td>tu</td><td>tu avais travaillé</td><td>tu étais parti(e)</td></tr><tr><td>il / elle</td><td>il avait travaillé</td><td>elle était partie</td></tr><tr><td>nous</td><td>nous avions travaillé</td><td>nous étions parti(e)s</td></tr><tr><td>vous</td><td>vous aviez travaillé</td><td>vous étiez parti(e)(s)</td></tr><tr><td>ils / elles</td><td>ils avaient travaillé</td><td>elles étaient parties</td></tr></tbody></table><p>Negación alrededor del auxiliar: <em>Je <strong>n'</strong>avais <strong>jamais</strong> voyagé.</em> Los pronominales usan être: <em>Elle s'était levée tôt.</em></p>",
+   "watch": [
+    {
+     "wrong": "Quand je suis arrivé, il a parti.",
+     "right": "Quand je suis arrivé, il était parti.",
+     "why": "«Partir» usa être, y la acción anterior va en plus-que-parfait."
+    },
+    {
+     "wrong": "J'avais pas jamais vu la mer.",
+     "right": "Je n'avais jamais vu la mer.",
+     "why": "«Jamais» ya niega: ne… jamais, sin pas."
+    },
+    {
+     "wrong": "Elle avait née à Lyon.",
+     "right": "Elle était née à Lyon.",
+     "why": "«Naître» se conjuga con être, no con avoir."
+    },
+    {
+     "wrong": "Ils avaient allés au Canada.",
+     "right": "Ils étaient allés au Canada.",
+     "why": "«Aller» usa être; en español siempre usamos «haber»."
+    }
+   ]
+  },
+  {
+   "id": "g-temps",
+   "kind": "grammar",
+   "title": "Repaso: passé composé, imparfait y plus-que-parfait",
+   "html": "<table><thead><tr><th>Tiempo</th><th>Sirve para</th><th>Ejemplo</th></tr></thead><tbody><tr><td>passé composé</td><td>un hecho puntual y terminado</td><td>En 2015, il a ouvert un restaurant.</td></tr><tr><td>imparfait</td><td>descripción, situación, costumbre</td><td>Il était timide et lisait beaucoup.</td></tr><tr><td>plus-que-parfait</td><td>algo anterior a esos hechos</td><td>Il avait étudié la cuisine avant.</td></tr></tbody></table><p>Las tres capas juntas: <em>Quand elle <strong>est arrivée</strong> à Paris, elle <strong>avait</strong> vingt ans et elle <strong>avait</strong> déjà <strong>publié</strong> un livre.</em></p><p>Con <strong>depuis</strong>, una situación que seguía en curso en el pasado va en imparfait: <em>Il vivait à Nice depuis deux ans quand il a rencontré Inès.</em></p>",
+   "watch": [
+    {
+     "wrong": "Il a vécu là depuis dix ans quand il est parti.",
+     "right": "Il vivait là depuis dix ans quand il est parti.",
+     "why": "Con «depuis», lo que seguía en curso va en imparfait."
+    },
+    {
+     "wrong": "Quand j'ai été petit, je jouais au foot.",
+     "right": "Quand j'étais petit, je jouais au foot.",
+     "why": "Una etapa de la vida se describe con imparfait."
+    },
+    {
+     "wrong": "Elle avait 20 ans quand elle avait déménagé.",
+     "right": "Elle avait 20 ans quand elle a déménagé.",
+     "why": "El hecho puntual va en passé composé; no todo lo pasado es plus-que-parfait."
+    }
+   ]
+  },
+  {
+   "id": "g-marqueurs",
+   "kind": "grammar",
+   "title": "Marcadores para contar una vida",
+   "html": "<table><thead><tr><th>Marcador</th><th>Uso</th><th>Ejemplo</th></tr></thead><tbody><tr><td>déjà / ne… jamais</td><td>antes de ese momento</td><td>Il avait déjà voyagé.</td></tr><tr><td>ne… pas encore</td><td>todavía no</td><td>Elle n'avait pas encore fini.</td></tr><tr><td>à l'âge de</td><td>edad</td><td>À l'âge de six ans, il chantait.</td></tr><tr><td>à 18 ans</td><td>edad (forma corta)</td><td>À 18 ans, elle est partie.</td></tr><tr><td>avant de + infinitivo</td><td>antes de</td><td>Avant de partir, il a travaillé.</td></tr><tr><td>après avoir / être + participe</td><td>después de</td><td>Après avoir étudié, il a enseigné.</td></tr><tr><td>au bout de</td><td>al cabo de</td><td>Au bout de deux ans, il a changé.</td></tr><tr><td>la veille / le lendemain</td><td>la víspera / al día siguiente</td><td>La veille, il avait signé.</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Avant de parti, il a travaillé.",
+     "right": "Avant de partir, il a travaillé.",
+     "why": "Después de «avant de» va infinitivo."
+    },
+    {
+     "wrong": "Après étudier, elle a enseigné.",
+     "right": "Après avoir étudié, elle a enseigné.",
+     "why": "«Après» exige el infinitivo compuesto: avoir/être + participio."
+    },
+    {
+     "wrong": "À les dix ans, il jouait du piano.",
+     "right": "À dix ans, il jouait du piano.",
+     "why": "No se dice «à les»; la edad va como «à dix ans»."
+    }
+   ]
+  },
+  {
+   "id": "v-etapes",
+   "kind": "vocab",
+   "title": "Las etapas de la vida",
+   "words": [
+    {
+     "id": "w-naissance",
+     "en": "la naissance",
+     "es": "el nacimiento",
+     "example": "Sa naissance a été une grande joie."
+    },
+    {
+     "id": "w-enfance",
+     "en": "l'enfance (f.)",
+     "es": "la infancia",
+     "example": "J'ai passé mon enfance à Puebla."
+    },
+    {
+     "id": "w-adolescence",
+     "en": "l'adolescence (f.)",
+     "es": "la adolescencia",
+     "example": "Pendant son adolescence, il était rebelle."
+    },
+    {
+     "id": "w-jeunesse",
+     "en": "la jeunesse",
+     "es": "la juventud",
+     "example": "Elle parle souvent de sa jeunesse."
+    },
+    {
+     "id": "w-vieillesse",
+     "en": "la vieillesse",
+     "es": "la vejez",
+     "example": "Il voudrait une vieillesse tranquille."
+    },
+    {
+     "id": "w-naitre",
+     "en": "naître",
+     "es": "nacer",
+     "example": "Mon père est né en 1970."
+    },
+    {
+     "id": "w-grandir",
+     "en": "grandir",
+     "es": "crecer",
+     "example": "J'ai grandi près de la mer."
+    },
+    {
+     "id": "w-demenager",
+     "en": "déménager",
+     "es": "mudarse",
+     "example": "Nous avons déménagé trois fois."
+    },
+    {
+     "id": "w-installer",
+     "en": "s'installer",
+     "es": "instalarse, establecerse",
+     "example": "Ils se sont installés à Lille."
+    },
+    {
+     "id": "w-marier",
+     "en": "se marier",
+     "es": "casarse",
+     "example": "Elle s'est mariée à trente ans."
+    },
+    {
+     "id": "w-divorcer",
+     "en": "divorcer",
+     "es": "divorciarse",
+     "example": "Ses parents ont divorcé."
+    },
+    {
+     "id": "w-retraite",
+     "en": "la retraite",
+     "es": "la jubilación",
+     "example": "Mon grand-père est à la retraite."
+    },
+    {
+     "id": "w-mourir",
+     "en": "mourir",
+     "es": "morir",
+     "example": "Ce peintre est mort très jeune."
+    },
+    {
+     "id": "w-souvenir",
+     "en": "un souvenir",
+     "es": "un recuerdo",
+     "example": "J'ai un bon souvenir de cette époque."
+    }
+   ]
+  },
+  {
+   "id": "v-parcours",
+   "kind": "vocab",
+   "title": "Estudios y trayectoria",
+   "words": [
+    {
+     "id": "w-parcours",
+     "en": "un parcours",
+     "es": "una trayectoria",
+     "example": "Elle a un parcours original."
+    },
+    {
+     "id": "w-diplome",
+     "en": "un diplôme",
+     "es": "un título (de estudios)",
+     "example": "Il a obtenu son diplôme en juin."
+    },
+    {
+     "id": "w-etudes",
+     "en": "les études (f.)",
+     "es": "los estudios",
+     "example": "J'ai arrêté mes études."
+    },
+    {
+     "id": "w-lycee",
+     "en": "le lycée",
+     "es": "la preparatoria",
+     "example": "Au lycée, j'aimais l'histoire."
+    },
+    {
+     "id": "w-formation",
+     "en": "une formation",
+     "es": "una capacitación, carrera",
+     "example": "Il a suivi une formation de boulanger."
+    },
+    {
+     "id": "w-stage",
+     "en": "un stage",
+     "es": "unas prácticas profesionales",
+     "example": "Elle a fait un stage à Lyon."
+    },
+    {
+     "id": "w-metier",
+     "en": "un métier",
+     "es": "un oficio",
+     "example": "Cuisinier, c'est un beau métier."
+    },
+    {
+     "id": "w-reussir",
+     "en": "réussir",
+     "es": "tener éxito, aprobar",
+     "example": "Il a réussi son examen."
+    },
+    {
+     "id": "w-echouer",
+     "en": "échouer",
+     "es": "fracasar, reprobar",
+     "example": "Elle avait échoué la première fois."
+    },
+    {
+     "id": "w-reve",
+     "en": "un rêve",
+     "es": "un sueño",
+     "example": "Son rêve était d'écrire."
+    },
+    {
+     "id": "w-devenir",
+     "en": "devenir",
+     "es": "llegar a ser, convertirse en",
+     "example": "Il est devenu professeur."
+    },
+    {
+     "id": "w-fonder",
+     "en": "fonder",
+     "es": "fundar",
+     "example": "Elle a fondé une association."
+    },
+    {
+     "id": "w-celebre",
+     "en": "célèbre",
+     "es": "famoso/a",
+     "example": "Il est devenu célèbre tard."
+    },
+    {
+     "id": "w-tournant",
+     "en": "un tournant",
+     "es": "un giro decisivo",
+     "example": "Ce voyage a été un tournant."
+    }
+   ]
+  },
+  {
+   "id": "x-raconter",
+   "kind": "expressions",
+   "title": "Contar y preguntar sobre una vida",
+   "words": [
+    {
+     "id": "w-ne-ou",
+     "en": "Où es-tu né(e)?",
+     "es": "¿Dónde naciste?",
+     "example": "Où es-tu née, Chloé?"
+    },
+    {
+     "id": "w-grandi-ou",
+     "en": "Où as-tu grandi?",
+     "es": "¿Dónde creciste?",
+     "example": "Et toi, où as-tu grandi?"
+    },
+    {
+     "id": "w-etudie-quoi",
+     "en": "Qu'est-ce que tu as fait comme études?",
+     "es": "¿Qué estudiaste?",
+     "example": "Qu'est-ce que tu as fait comme études?"
+    },
+    {
+     "id": "w-a-lage",
+     "en": "à l'âge de… ans",
+     "es": "a la edad de… años",
+     "example": "À l'âge de huit ans, il dessinait."
+    },
+    {
+     "id": "w-lepoque",
+     "en": "à l'époque",
+     "es": "en aquella época",
+     "example": "À l'époque, il n'y avait pas Internet."
+    },
+    {
+     "id": "w-par-la-suite",
+     "en": "par la suite",
+     "es": "posteriormente",
+     "example": "Par la suite, il est devenu chef."
+    },
+    {
+     "id": "w-depuis-toujours",
+     "en": "depuis toujours",
+     "es": "desde siempre",
+     "example": "Elle voulait voyager depuis toujours."
+    },
+    {
+     "id": "w-a-ce-moment",
+     "en": "à ce moment-là",
+     "es": "en ese momento",
+     "example": "À ce moment-là, tout a changé."
+    },
+    {
+     "id": "w-jamais-avant",
+     "en": "Je n'avais jamais… avant.",
+     "es": "Nunca había… antes.",
+     "example": "Je n'avais jamais pris l'avion avant."
+    },
+    {
+     "id": "w-sans-regret",
+     "en": "sans regret",
+     "es": "sin arrepentimiento",
+     "example": "Il a quitté son poste sans regret."
+    },
+    {
+     "id": "w-grace-a",
+     "en": "grâce à",
+     "es": "gracias a",
+     "example": "Grâce à sa tante, il a appris le français."
+    },
+    {
+     "id": "w-finalement",
+     "en": "finalement",
+     "es": "al final",
+     "example": "Finalement, elle a choisi la musique."
+    }
+   ]
+  },
+  {
+   "id": "s-ais-e",
+   "kind": "strategy",
+   "title": "Sonidos del pasado: -é, -ais, -ait y la liaison",
+   "html": "<p>El participio en <strong>-é</strong> (y la terminación -er) suena con «e» cerrada; las terminaciones <strong>-ais, -ait, -aient</strong> del imparfait suenan con «e» abierta. Las tres formas -ais, -ait, -aient suenan igual.</p><table><thead><tr><th>Se escribe</th><th>Sonido aproximado</th><th>Ejemplo</th></tr></thead><tbody><tr><td>-é, -ée, -és</td><td>e cerrada</td><td>travaillé, née</td></tr><tr><td>-ais, -ait, -aient</td><td>e abierta</td><td>j'avais, il était, ils avaient</td></tr><tr><td>liaison con -ais/-ait</td><td>se oye la consonante final</td><td>il avait‿étudié (t), nous‿avions (z)</td></tr></tbody></table><p>En <em>ils étaient partis</em>, la <strong>-ent</strong> no se pronuncia. En <em>née</em> y <em>partie</em>, la <strong>-e</strong> del femenino es muda.</p>",
+   "watch": [
+    {
+     "wrong": "Il etait ne a Lyon.",
+     "right": "Il était né à Lyon.",
+     "why": "Los acentos distinguen sonidos y palabras: était, né, à."
+    },
+    {
+     "wrong": "J'avai fini.",
+     "right": "J'avais fini.",
+     "why": "La -s no suena, pero se escribe con «je»."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Forma el plus-que-parfait",
+   "instructions": "Escribe el verbo entre paréntesis en plus-que-parfait.",
+   "topic": "g-pqp",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Quand nous sommes arrivés au cinéma, le film ___ (commencer) depuis dix minutes.",
+     "answers": [
+      "avait commencé"
+     ],
+     "explain": "commencer usa avoir: avait commencé."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Avant ce jour, personne dans ma classe n'___ (visiter) ce musée.",
+     "answers": [
+      "avait visité"
+     ],
+     "explain": "personne (singular) + n'avait + participio."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Elle était fatiguée parce qu'elle ___ (se lever) à cinq heures.",
+     "answers": [
+      "s'était levée"
+     ],
+     "explain": "Pronominal: être en imparfait y concordancia en femenino."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Quand je suis arrivé à minuit, les invités ___ (partir): la maison était vide.",
+     "answers": [
+      "étaient partis"
+     ],
+     "explain": "partir usa être: étaient partis (plural)."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Nous avons compris que nous ___ (oublier) les billets.",
+     "answers": [
+      "avions oublié"
+     ],
+     "explain": "nous + avions + participio."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Est-ce que vous ___ (finir) vos études avant de partir?",
+     "answers": [
+      "aviez fini"
+     ],
+     "explain": "vous + aviez + fini."
+    },
+    {
+     "id": "A7",
+     "type": "choice",
+     "prompt": "Il m'a dit qu'il ___ né au Québec.",
+     "options": [
+      "avait",
+      "était",
+      "a été"
+     ],
+     "answer": 1,
+     "explain": "naître se conjuga con être."
+    },
+    {
+     "id": "A8",
+     "type": "choice",
+     "prompt": "Ma grand-mère ___ jamais pris l'avion avant 1990.",
+     "options": [
+      "n'avait",
+      "n'était",
+      "n'a pas"
+     ],
+     "answer": 0,
+     "explain": "prendre usa avoir; ne… jamais sin pas."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "¿Qué tiempo va?",
+   "instructions": "Elige el tiempo correcto para cada situación.",
+   "topic": "g-temps",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "Quand j'___ petit, je passais l'été chez mes grands-parents.",
+     "options": [
+      "ai été",
+      "étais",
+      "avais été"
+     ],
+     "answer": 1,
+     "explain": "Etapa de la vida: imparfait."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "En 2018, elle ___ son premier restaurant.",
+     "options": [
+      "ouvrait",
+      "a ouvert",
+      "avait ouvert"
+     ],
+     "answer": 1,
+     "explain": "Hecho puntual con fecha: passé composé."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "Il a réussi l'examen parce qu'il ___ beaucoup avant.",
+     "options": [
+      "avait étudié",
+      "étudie",
+      "a étudiera"
+     ],
+     "answer": 0,
+     "explain": "Acción anterior a otra pasada: plus-que-parfait."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Il ___ (habiter) à Nantes depuis trois ans quand il a rencontré Léa.",
+     "answers": [
+      "habitait"
+     ],
+     "explain": "depuis + situación en curso: imparfait."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "Soudain, le téléphone ___ (sonner).",
+     "answers": [
+      "a sonné"
+     ],
+     "explain": "«Soudain» marca un hecho puntual: passé composé."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Quand elle a été enfant, elle avait un chien.",
+     "answers": [
+      "Quand elle était enfant, elle avait un chien."
+     ],
+     "explain": "Situación durante una etapa: imparfait."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Il est arrivé en retard parce qu'il a raté le bus avant.",
+     "answers": [
+      "Il est arrivé en retard parce qu'il avait raté le bus.",
+      "Il est arrivé en retard parce qu'il avait raté le bus avant."
+     ],
+     "explain": "Perder el bus fue anterior: plus-que-parfait."
+    },
+    {
+     "id": "B8",
+     "type": "choice",
+     "prompt": "Quand il est rentré, sa femme ___: elle lisait un roman.",
+     "options": [
+      "ne dormait pas",
+      "n'avait pas dormi",
+      "n'a pas dormi"
+     ],
+     "answer": 0,
+     "explain": "Describe lo que pasaba en ese momento: imparfait."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Cronología de una vida",
+   "instructions": "Completa con el marcador o la estructura correcta.",
+   "topic": "g-marqueurs",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "___ l'âge de cinq ans, il savait déjà lire.",
+     "answers": [
+      "à"
+     ],
+     "explain": "à l'âge de = a la edad de."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Avant de ___ (partir) au Canada, elle a travaillé dans un café.",
+     "answers": [
+      "partir"
+     ],
+     "explain": "avant de + infinitivo."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Après ___ fini ses études, il a cherché un emploi.",
+     "answers": [
+      "avoir"
+     ],
+     "explain": "après + infinitivo compuesto: après avoir fini."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "Après ___ arrivée à Paris, elle a suivi une formation.",
+     "options": [
+      "avoir",
+      "être",
+      "été"
+     ],
+     "answer": 1,
+     "explain": "arriver usa être: après être arrivée."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "À trente ans, il n'avait pas ___ d'enfants.",
+     "options": [
+      "déjà",
+      "encore",
+      "jamais"
+     ],
+     "answer": 1,
+     "explain": "ne… pas encore = todavía no."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "Il a commencé comme serveur; au ___ de deux ans, il est devenu chef.",
+     "answers": [
+      "bout"
+     ],
+     "explain": "au bout de = al cabo de."
+    },
+    {
+     "id": "C7",
+     "type": "choice",
+     "prompt": "Elle a signé le contrat lundi. ___, dimanche, elle avait à peine dormi.",
+     "options": [
+      "Le lendemain",
+      "La veille",
+      "Au bout"
+     ],
+     "answer": 1,
+     "explain": "La veille = la víspera."
+    },
+    {
+     "id": "C8",
+     "type": "fix",
+     "prompt": "Après étudier la musique, il a fondé un groupe.",
+     "answers": [
+      "Après avoir étudié la musique, il a fondé un groupe."
+     ],
+     "explain": "après + avoir + participio."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Vocabulario de una vida",
+   "instructions": "Elige o completa con la palabra adecuada.",
+   "topic": "v-etapes",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Mon grand-père ne travaille plus: il est à la ___.",
+     "options": [
+      "retraite",
+      "naissance",
+      "jeunesse"
+     ],
+     "answer": 0,
+     "explain": "être à la retraite = estar jubilado."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "J'ai ___ (grandir) dans un petit village.",
+     "answers": [
+      "grandi"
+     ],
+     "explain": "grandir: j'ai grandi."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "Ils ont changé d'appartement: ils ont ___.",
+     "options": [
+      "divorcé",
+      "déménagé",
+      "grandi"
+     ],
+     "answer": 1,
+     "explain": "déménager = mudarse."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "La période entre l'enfance et l'âge adulte s'appelle l'___.",
+     "answers": [
+      "adolescence"
+     ],
+     "explain": "l'adolescence (f.)."
+    },
+    {
+     "id": "D5",
+     "type": "choice",
+     "prompt": "Elle a passé un an à pratiquer dans une entreprise: elle a fait un ___.",
+     "options": [
+      "stage",
+      "lycée",
+      "souvenir"
+     ],
+     "answer": 0,
+     "explain": "un stage = prácticas."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Il a raté son examen: il a ___ (échouer).",
+     "answers": [
+      "échoué"
+     ],
+     "explain": "échouer: participio échoué."
+    },
+    {
+     "id": "D7",
+     "type": "choice",
+     "prompt": "«Devenir» veut dire…",
+     "options": [
+      "deber",
+      "convertirse en",
+      "adivinar"
+     ],
+     "answer": 1,
+     "explain": "devenir = llegar a ser."
+    },
+    {
+     "id": "D8",
+     "type": "gap",
+     "prompt": "Elle a ___ (fonder) une petite entreprise à Lille.",
+     "answers": [
+      "fondé"
+     ],
+     "explain": "fonder: participio fondé."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Preguntar y contar",
+   "instructions": "Completa las expresiones para hablar de una trayectoria.",
+   "topic": "x-raconter",
+   "items": [
+    {
+     "id": "E1",
+     "type": "gap",
+     "prompt": "Où es-tu ___? À Guadalajara. (naître)",
+     "answers": [
+      "né",
+      "née"
+     ],
+     "explain": "Participio de naître: né / née."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Qu'est-ce que tu as fait comme ___?",
+     "options": [
+      "études",
+      "étudiants",
+      "étude de"
+     ],
+     "answer": 0,
+     "explain": "faire des études = estudiar una carrera."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "À l'___, il n'y avait pas de portables.",
+     "answers": [
+      "époque"
+     ],
+     "explain": "à l'époque = en aquella época."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Je n'avais ___ pris le métro avant: c'était la première fois.",
+     "answers": [
+      "jamais"
+     ],
+     "explain": "ne… jamais = nunca."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "___ sa tante, il a appris le français.",
+     "options": [
+      "À cause",
+      "Grâce à",
+      "Malgré de"
+     ],
+     "answer": 1,
+     "explain": "grâce à = gracias a (causa positiva)."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Elle a commencé comme vendeuse; par la ___, elle est devenue directrice.",
+     "answers": [
+      "suite"
+     ],
+     "explain": "par la suite = posteriormente."
+    },
+    {
+     "id": "E7",
+     "type": "choice",
+     "prompt": "Elle adore le dessin depuis ___.",
+     "options": [
+      "toujours",
+      "jamais",
+      "encore"
+     ],
+     "answer": 0,
+     "explain": "depuis toujours = desde siempre."
+    },
+    {
+     "id": "E8",
+     "type": "translate",
+     "prompt": "¿Dónde creciste? (tú)",
+     "answers": [
+      "Où as-tu grandi?",
+      "Où est-ce que tu as grandi?",
+      "Tu as grandi où?"
+     ],
+     "explain": "grandir: tu as grandi."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena la frase",
+   "instructions": "Forma una oración correcta.",
+   "topic": "g-pqp",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "j'avais",
+      "déjà",
+      "mangé",
+      "à",
+      "midi"
+     ],
+     "answers": [
+      "J'avais déjà mangé à midi.",
+      "À midi, j'avais déjà mangé."
+     ],
+     "explain": "déjà va entre el auxiliar y el participio."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "elle",
+      "n'avait",
+      "jamais",
+      "voyagé",
+      "seule"
+     ],
+     "answers": [
+      "Elle n'avait jamais voyagé seule."
+     ],
+     "explain": "ne + auxiliar + jamais + participio."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ils",
+      "étaient",
+      "partis",
+      "avant",
+      "midi"
+     ],
+     "answers": [
+      "Ils étaient partis avant midi.",
+      "Avant midi, ils étaient partis."
+     ],
+     "explain": "partir con être."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "il",
+      "est",
+      "né",
+      "en",
+      "1985"
+     ],
+     "answers": [
+      "Il est né en 1985.",
+      "En 1985, il est né."
+     ],
+     "explain": "en + año."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "à",
+      "vingt",
+      "ans,",
+      "elle",
+      "a",
+      "quitté",
+      "son",
+      "village"
+     ],
+     "answers": [
+      "À vingt ans, elle a quitté son village.",
+      "Elle a quitté son village à vingt ans."
+     ],
+     "explain": "Edad: à vingt ans."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "nous",
+      "ne",
+      "nous",
+      "étions",
+      "pas",
+      "vus",
+      "depuis",
+      "longtemps"
+     ],
+     "answers": [
+      "Nous ne nous étions pas vus depuis longtemps."
+     ],
+     "explain": "ne + pronombre + auxiliar + pas + participio."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Escribe la oración en francés.",
+   "topic": "g-temps",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Él nació en México en 1990.",
+     "answers": [
+      "Il est né au Mexique en 1990.",
+      "Il est né à Mexico en 1990."
+     ],
+     "explain": "au Mexique (país masculino); à Mexico (ciudad)."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Cuando llegué, ella ya se había ido.",
+     "answers": [
+      "Quand je suis arrivé, elle était déjà partie.",
+      "Quand je suis arrivée, elle était déjà partie.",
+      "Lorsque je suis arrivé, elle était déjà partie.",
+      "Lorsque je suis arrivée, elle était déjà partie."
+     ],
+     "explain": "Anterioridad: était partie."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Cuando yo era niño, vivíamos cerca del mar.",
+     "answers": [
+      "Quand j'étais enfant, nous habitions près de la mer.",
+      "Quand j'étais petit, nous habitions près de la mer.",
+      "Quand j'étais enfant, nous vivions près de la mer.",
+      "Quand j'étais petit, nous vivions près de la mer.",
+      "Quand j'étais enfant, on habitait près de la mer.",
+      "Quand j'étais petit, on habitait près de la mer.",
+      "Quand j'étais enfant, on vivait près de la mer.",
+      "Quand j'étais petit, on vivait près de la mer."
+     ],
+     "explain": "la mer es femenino."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Nunca había visto la nieve.",
+     "answers": [
+      "Je n'avais jamais vu la neige.",
+      "Je n'avais jamais vu de neige."
+     ],
+     "explain": "ne… jamais + plus-que-parfait."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Se casaron en 2015.",
+     "answers": [
+      "Ils se sont mariés en 2015.",
+      "Elles se sont mariées en 2015."
+     ],
+     "explain": "se marier usa être."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Antes de ser profesora, había trabajado en un hotel.",
+     "answers": [
+      "Avant d'être professeure, elle avait travaillé dans un hôtel.",
+      "Avant d'être professeur, elle avait travaillé dans un hôtel.",
+      "Avant d'être prof, elle avait travaillé dans un hôtel."
+     ],
+     "explain": "avant de + infinitivo; después, plus-que-parfait."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Mezcla de todo: tiempos del pasado y repaso de niveles anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "Elle a dit qu'elle ___ ses clés.",
+     "options": [
+      "avait perdu",
+      "était perdu",
+      "avait perdre"
+     ],
+     "answer": 0,
+     "explain": "avoir en imparfait + participio."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Quand nous étions jeunes, nous ___ (aller) souvent au cinéma.",
+     "answers": [
+      "allions"
+     ],
+     "explain": "Costumbre: imparfait."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Il ___ (se marier) deux fois avant de rencontrer Inès.",
+     "answers": [
+      "s'était marié"
+     ],
+     "explain": "Pronominal en plus-que-parfait."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "J'ai déménagé ___ deux ans.",
+     "options": [
+      "depuis",
+      "il y a",
+      "pendant de"
+     ],
+     "answer": 1,
+     "explain": "il y a + duración = hace…"
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "J'ai 25 ans quand je suis arrivé ici.",
+     "answers": [
+      "J'avais 25 ans quand je suis arrivé ici."
+     ],
+     "explain": "La edad en el pasado va en imparfait."
+    },
+    {
+     "id": "M6",
+     "type": "gap",
+     "prompt": "Tu connais ce film? Oui, je ___ vu hier soir. (COD + avoir)",
+     "answers": [
+      "l'ai"
+     ],
+     "explain": "Pronombre COD ante vocal: l'ai vu."
+    },
+    {
+     "id": "M7",
+     "type": "choice",
+     "prompt": "C'est la ville ___ je suis né.",
+     "options": [
+      "qui",
+      "que",
+      "où"
+     ],
+     "answer": 2,
+     "explain": "Lugar: où."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Ella no había terminado todavía.",
+     "answers": [
+      "Elle n'avait pas encore fini.",
+      "Elle n'avait pas encore terminé."
+     ],
+     "explain": "ne… pas encore."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe la biografía (120–180 palabras) de una persona de tu familia o inventada: dónde y cuándo nació, su infancia, sus estudios, un giro en su vida y qué había hecho antes de ese momento.",
+   "targets": [
+    "plus-que-parfait",
+    "passé composé / imparfait",
+    "marcadores de tiempo"
+   ],
+   "checklist": [
+    "Nacimiento con «est né(e)»",
+    "Al menos dos verbos en imparfait para describir",
+    "Al menos dos en passé composé para los hechos",
+    "Al menos dos en plus-que-parfait",
+    "Un marcador como à l'âge de, au bout de o avant de"
+   ],
+   "model": "Ma tante Rosa est née à Oaxaca en 1968. Quand elle était petite, elle habitait dans une grande maison avec ses parents et ses cinq frères. Elle était timide, mais elle adorait cuisiner avec sa grand-mère. À l'âge de dix-huit ans, elle est partie à Mexico pour étudier la comptabilité. Elle n'avait jamais vécu loin de sa famille et, au début, elle pleurait souvent. Après avoir obtenu son diplôme, elle a travaillé dans une banque pendant dix ans. En 2001, la banque a fermé. Ce moment a été un tournant. Rosa avait économisé un peu d'argent et elle avait gardé les recettes de sa grand-mère. Elle a donc ouvert un petit restaurant. Au bout de deux ans, les clients venaient de toute la ville. Aujourd'hui, elle est à la retraite et elle dit qu'elle n'avait jamais été aussi heureuse avant ce changement."
+  },
+  {
+   "id": "W2",
+   "prompt": "Cuenta (120–180 palabras) un momento que cambió tu vida o la de un personaje. Explica qué había pasado antes, qué ocurrió y cómo era la situación.",
+   "targets": [
+    "plus-que-parfait",
+    "imparfait",
+    "passé composé"
+   ],
+   "checklist": [
+    "Describe la situación inicial en imparfait",
+    "Narra el suceso en passé composé",
+    "Explica algo anterior con plus-que-parfait",
+    "Usa «ne… jamais» o «ne… pas encore»",
+    "Cierra con una conclusión sobre el presente"
+   ],
+   "model": "Il y a cinq ans, ma vie était très calme. Je travaillais dans un bureau et je faisais toujours les mêmes choses. Je n'avais jamais voyagé à l'étranger et je ne parlais pas encore français. Un jour, mon chef m'a proposé un stage de six mois à Lyon. J'ai d'abord eu peur, parce que je n'avais pas préparé ce type de projet. Pourtant, j'ai accepté. Quand je suis arrivé, il pleuvait et j'ai découvert que j'avais oublié l'adresse de mon appartement. Une voisine très gentille, Chloé, m'a aidé. Elle avait vécu au Mexique et elle parlait un peu espagnol. Grâce à elle, je me suis vite installé. Au bout de trois mois, je comprenais les conversations et j'avais de nouveaux amis. Ce voyage a changé mon parcours. Aujourd'hui, je travaille avec des clients francophones et je ne regrette rien."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Une boulangère pas comme les autres",
+   "intro": "Lee el retrato de Nadia y contesta.",
+   "paragraphs": [
+    "Nadia Berger est née à Marseille en 1982. Quand elle était enfant, elle vivait dans un petit appartement au-dessus du magasin de ses parents. Elle était curieuse et bavarde, et elle posait des questions à tous les clients. Le dimanche, son grand-père préparait du pain dans la cuisine. Nadia le regardait sans bouger pendant des heures.",
+    "Pourtant, à dix-huit ans, elle a choisi des études de droit. Ses parents étaient très fiers: personne dans la famille n'était allé à l'université. Nadia a obtenu son diplôme en 2005 et elle est devenue juriste dans une grande entreprise à Paris. Elle gagnait bien sa vie, mais elle s'ennuyait. Le soir, elle rentrait tard et elle n'avait plus le temps de cuisiner.",
+    "En 2012, son grand-père est mort. Dans une vieille boîte, elle a trouvé un cahier où il avait écrit toutes ses recettes. À ce moment-là, elle a compris qu'elle n'avait jamais oublié l'odeur du pain chaud. Au bout de quelques mois, elle a quitté son poste et elle a suivi une formation de boulangère. Ses collègues pensaient qu'elle avait perdu la tête.",
+    "La première année a été difficile: elle se levait à trois heures et elle avait souvent mal au dos. Elle avait aussi dépensé presque toutes ses économies. Mais les habitants du quartier ont adoré son pain. Aujourd'hui, Nadia dirige deux boulangeries et elle forme des jeunes qui n'ont pas de diplôme. Elle dit toujours qu'on peut recommencer à n'importe quel âge.",
+    "L'année dernière, une de ses élèves, Inès, a ouvert sa propre boulangerie dans un village. Avant de rencontrer Nadia, cette jeune femme avait abandonné le lycée et elle n'avait jamais travaillé plus de trois mois au même endroit. Le jour de l'ouverture, Nadia est arrivée très tôt avec le vieux cahier de son grand-père. Elle avait copié une recette à la main sur une feuille et elle l'a offerte à Inès. «Quand j'ai commencé, personne ne croyait en moi», lui a-t-elle dit."
+   ],
+   "glossary": [
+    {
+     "en": "au-dessus de",
+     "es": "encima de"
+    },
+    {
+     "en": "bavarde",
+     "es": "platicadora"
+    },
+    {
+     "en": "le droit",
+     "es": "la carrera de Derecho"
+    },
+    {
+     "en": "fier",
+     "es": "orgulloso"
+    },
+    {
+     "en": "s'ennuyer",
+     "es": "aburrirse"
+    },
+    {
+     "en": "un cahier",
+     "es": "un cuaderno"
+    },
+    {
+     "en": "une odeur",
+     "es": "un olor"
+    },
+    {
+     "en": "perdre la tête",
+     "es": "perder la cabeza"
+    },
+    {
+     "en": "des économies",
+     "es": "ahorros"
+    },
+    {
+     "en": "n'importe quel",
+     "es": "cualquier"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Les parents de Nadia avaient un magasin.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Elle vivait au-dessus du magasin de ses parents."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Qui préparait du pain le dimanche?",
+     "options": [
+      "Sa mère",
+      "Son grand-père",
+      "Une voisine"
+     ],
+     "answer": 1,
+     "explain": "son grand-père préparait du pain."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Avant Nadia, plusieurs personnes de sa famille étaient allées à l'université.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Personne dans la famille n'était allé à l'université."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Qu'est-ce qu'elle a trouvé dans la boîte?",
+     "options": [
+      "De l'argent",
+      "Un cahier de recettes",
+      "Son diplôme"
+     ],
+     "answer": 1,
+     "explain": "un cahier avec les recettes."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "Dans le cahier, son grand-père ___ écrit toutes ses recettes.",
+     "answers": [
+      "avait"
+     ],
+     "explain": "Anterior al hallazgo: plus-que-parfait."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Pourquoi la première année a-t-elle été difficile?",
+     "options": [
+      "Les clients n'aimaient pas le pain",
+      "Elle se levait très tôt et avait mal au dos",
+      "Elle travaillait encore comme juriste"
+     ],
+     "answer": 1,
+     "explain": "elle se levait à trois heures."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Aujourd'hui, Nadia a deux boulangeries.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Nadia dirige deux boulangeries."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "Ella se aburría.",
+     "answers": [
+      "Elle s'ennuyait."
+     ],
+     "explain": "s'ennuyer en imparfait."
+    }
+   ]
+  },
+  "listening": {
+   "title": "L'interview de grand-père",
+   "intro": "Chloé entrevista a su abuelo para un proyecto. Escucha y contesta.",
+   "lines": [
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Papi, où est-ce que tu es né?"
+    },
+    {
+     "who": "Papi",
+     "voice": "rounded",
+     "text": "Je suis né dans un village près de Nantes, en 1950."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Tu allais à l'école dans ce village?"
+    },
+    {
+     "who": "Papi",
+     "voice": "rounded",
+     "text": "Oui, à pied. L'hiver, il faisait très froid et je détestais ça."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Et après le lycée, qu'est-ce que tu as fait?"
+    },
+    {
+     "who": "Papi",
+     "voice": "rounded",
+     "text": "Je voulais être marin, mais mon père avait déjà décidé que je serais mécanicien."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Et tu as obéi?"
+    },
+    {
+     "who": "Papi",
+     "voice": "rounded",
+     "text": "Pendant deux ans. À vingt ans, je suis parti à Brest."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Tu avais de l'argent?"
+    },
+    {
+     "who": "Papi",
+     "voice": "rounded",
+     "text": "Très peu. J'avais vendu mon vélo pour acheter le billet de train."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Et tu es devenu marin?"
+    },
+    {
+     "who": "Papi",
+     "voice": "rounded",
+     "text": "Oui. Et c'est à Brest que j'ai rencontré ta grand-mère. Elle n'avait jamais vu un bateau de près!"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Où est né le grand-père?",
+     "options": [
+      "À Brest",
+      "Près de Nantes",
+      "À Marseille"
+     ],
+     "answer": 1,
+     "explain": "près de Nantes."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Qu'est-ce qu'il voulait être?",
+     "options": [
+      "Mécanicien",
+      "Marin",
+      "Professeur"
+     ],
+     "answer": 1,
+     "explain": "Je voulais être marin."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Qui avait décidé qu'il serait mécanicien?",
+     "options": [
+      "Son père",
+      "Sa femme",
+      "Son professeur"
+     ],
+     "answer": 0,
+     "explain": "mon père avait déjà décidé."
+    },
+    {
+     "id": "L4",
+     "type": "gap",
+     "prompt": "Pour acheter le billet, il avait vendu son ___.",
+     "answers": [
+      "vélo"
+     ],
+     "explain": "J'avais vendu mon vélo."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "À quel âge est-il parti à Brest?",
+     "options": [
+      "À dix-huit ans",
+      "À vingt ans",
+      "À vingt-deux ans"
+     ],
+     "answer": 1,
+     "explain": "À vingt ans."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "La grand-mère connaissait très bien les bateaux.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Elle n'avait jamais vu un bateau de près."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Je suis né près de Nantes.",
+     "answers": [
+      "Je suis né près de Nantes."
+     ],
+     "explain": "né con acento."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "J'avais vendu mon vélo.",
+     "answers": [
+      "J'avais vendu mon vélo."
+     ],
+     "explain": "Plus-que-parfait: avais vendu."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Il faisait très froid.",
+     "answers": [
+      "Il faisait très froid."
+     ],
+     "explain": "Descripción en imparfait."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Elle n'avait jamais vu la mer.",
+     "answers": [
+      "Elle n'avait jamais vu la mer."
+     ],
+     "explain": "ne… jamais."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta tu trayectoria: nacimiento, infancia, estudios y situación actual.",
+     "questions": [
+      "Où es-tu né et où as-tu grandi?",
+      "Comment étais-tu quand tu étais enfant?",
+      "Qu'est-ce que tu as fait comme études?"
+     ],
+     "model": "Je suis né à Puebla et j'ai grandi dans un quartier tranquille. Quand j'étais enfant, j'étais curieux et je jouais souvent dehors. Après le lycée, j'ai étudié l'informatique. Aujourd'hui, je travaille dans une petite entreprise.",
+     "checklist": [
+      "Nacimiento y lugar",
+      "Imparfait para describir la infancia",
+      "Passé composé para los hechos"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Habla de algo que nunca habías hecho antes de cierta edad y que después hiciste.",
+     "questions": [
+      "Qu'est-ce que tu n'avais jamais fait avant?",
+      "Quand est-ce que tu l'as fait pour la première fois?"
+     ],
+     "model": "Avant mes vingt ans, je n'avais jamais pris l'avion. L'année dernière, je suis allé à Cancún avec des amis. J'avais un peu peur, mais tout s'est bien passé.",
+     "checklist": [
+      "ne… jamais con plus-que-parfait",
+      "Un hecho en passé composé",
+      "Cómo te sentiste"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Presenta la vida de una persona que admiras.",
+     "questions": [
+      "Qui admires-tu?",
+      "Qu'est-ce que cette personne avait fait avant de réussir?"
+     ],
+     "model": "J'admire ma mère. Elle est née dans un village et elle a dû travailler très jeune. Avant d'ouvrir sa boutique, elle avait été vendeuse pendant dix ans. Au bout de quelques années, son projet a réussi.",
+     "checklist": [
+      "Al menos un plus-que-parfait",
+      "Un marcador de tiempo",
+      "Vocabulario de estudios o trabajo"
+     ]
+    }
+   ],
+   "repeat": [
+    "Elle était née à Marseille.",
+    "Nous avions déjà fini.",
+    "Ils étaient partis avant midi.",
+    "Je n'avais jamais vu ça.",
+    "À l'époque, j'habitais à Lyon.",
+    "Qu'est-ce que tu as fait comme études?"
+   ]
+  }
+ }
+}

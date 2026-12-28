@@ -1,0 +1,1465 @@
+{
+ "id": "fr-a1-03",
+ "level": "A1",
+ "n": 3,
+ "title": "Ma journée",
+ "goals": [
+  "Conjugar en presente los verbos terminados en -er.",
+  "Contar tu rutina con verbos pronominales como se lever y se coucher.",
+  "Preguntar y decir la hora.",
+  "Nombrar los días de la semana y los momentos del día.",
+  "Decir con qué frecuencia haces algo (toujours, souvent, jamais)."
+ ],
+ "learn": [
+  {
+   "id": "g-er",
+   "kind": "grammar",
+   "title": "Presente de los verbos en -er",
+   "html": "<p>La mayoría de los verbos terminan en <strong>-er</strong>. Quita <em>-er</em> y añade la terminación.</p><table><thead><tr><th>Sujeto</th><th>Terminación</th><th>travailler</th></tr></thead><tbody><tr><td>je (j')</td><td>-e</td><td><em>je travaille</em></td></tr><tr><td>tu</td><td>-es</td><td><em>tu travailles</em></td></tr><tr><td>il / elle / on</td><td>-e</td><td><em>elle travaille</em></td></tr><tr><td>nous</td><td>-ons</td><td><em>nous travaillons</em></td></tr><tr><td>vous</td><td>-ez</td><td><em>vous travaillez</em></td></tr><tr><td>ils / elles</td><td>-ent</td><td><em>ils travaillent</em></td></tr></tbody></table><ul><li><em>-e, -es, -ent</em> <strong>no suenan</strong>.</li><li>Ante vocal: <em>j'habite, j'écoute, j'arrive</em>.</li><li>Ojo: <em>nous mangeons, nous commençons</em>.</li><li>Negación: <em>Je ne travaille pas le dimanche.</em></li></ul>",
+   "watch": [
+    {
+     "wrong": "Je habite à Puebla.",
+     "right": "J'habite à Puebla.",
+     "why": "La h de habiter es muda: je se elide."
+    },
+    {
+     "wrong": "Ils travaille.",
+     "right": "Ils travaillent.",
+     "why": "Con ils se añade -ent, aunque no suene."
+    },
+    {
+     "wrong": "Nous mangons à midi.",
+     "right": "Nous mangeons à midi.",
+     "why": "Se conserva la e para mantener el sonido de la g."
+    }
+   ]
+  },
+  {
+   "id": "g-pronominaux",
+   "kind": "grammar",
+   "title": "Verbos pronominales: se lever, se coucher",
+   "html": "<p>Llevan un pronombre que corresponde al sujeto, como en español: me levanto = <em>je me lève</em>.</p><table><thead><tr><th>Sujeto</th><th>se lever</th><th>se coucher</th></tr></thead><tbody><tr><td>je</td><td><em>je me lève</em></td><td><em>je me couche</em></td></tr><tr><td>tu</td><td><em>tu te lèves</em></td><td><em>tu te couches</em></td></tr><tr><td>il / elle</td><td><em>il se lève</em></td><td><em>il se couche</em></td></tr><tr><td>nous</td><td><em>nous nous levons</em></td><td><em>nous nous couchons</em></td></tr><tr><td>vous</td><td><em>vous vous levez</em></td><td><em>vous vous couchez</em></td></tr><tr><td>ils / elles</td><td><em>ils se lèvent</em></td><td><em>ils se couchent</em></td></tr></tbody></table><ul><li>Ante vocal: <em>je m'habille, tu t'habilles</em>.</li><li>Negación: <em>Je <strong>ne</strong> me lève <strong>pas</strong> tôt.</em></li><li>Se lever cambia: <em>je me lève</em>, pero <em>nous nous levons</em> (sin acento).</li></ul>",
+   "watch": [
+    {
+     "wrong": "Je lève à sept heures.",
+     "right": "Je me lève à sept heures.",
+     "why": "Falta el pronombre me."
+    },
+    {
+     "wrong": "Je me ne lève pas tôt.",
+     "right": "Je ne me lève pas tôt.",
+     "why": "ne va antes del pronombre."
+    }
+   ]
+  },
+  {
+   "id": "g-heure",
+   "kind": "grammar",
+   "title": "La hora",
+   "html": "<p>Se usa <strong>Il est</strong> + número + <strong>heure(s)</strong>.</p><table><thead><tr><th>Hora</th><th>Francés</th></tr></thead><tbody><tr><td>1:00</td><td><em>Il est une heure.</em></td></tr><tr><td>2:00</td><td><em>Il est deux heures.</em></td></tr><tr><td>3:15</td><td><em>Il est trois heures et quart.</em></td></tr><tr><td>4:30</td><td><em>Il est quatre heures et demie.</em></td></tr><tr><td>4:45</td><td><em>Il est cinq heures moins le quart.</em></td></tr><tr><td>5:10</td><td><em>Il est cinq heures dix.</em></td></tr><tr><td>12:00</td><td><em>Il est midi.</em></td></tr><tr><td>00:00</td><td><em>Il est minuit.</em></td></tr></tbody></table><ul><li>Preguntar: <em>Quelle heure est-il ?</em> / <em>Il est quelle heure ?</em></li><li>A qué hora: <em>À quelle heure ?</em> y se responde con <em>à</em>: <em>à huit heures</em>.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Sont huit heures.",
+     "right": "Il est huit heures.",
+     "why": "Siempre Il est, en singular."
+    },
+    {
+     "wrong": "Il est huit.",
+     "right": "Il est huit heures.",
+     "why": "La palabra heures no se omite."
+    }
+   ]
+  },
+  {
+   "id": "g-frequence",
+   "kind": "grammar",
+   "title": "Adverbios de frecuencia y días",
+   "html": "<p>Los adverbios van <strong>después del verbo</strong>: <em>Je regarde <strong>souvent</strong> des films.</em></p><table><thead><tr><th>Adverbio</th><th>Español</th></tr></thead><tbody><tr><td><em>toujours</em></td><td>siempre</td></tr><tr><td><em>souvent</em></td><td>a menudo</td></tr><tr><td><em>parfois</em></td><td>a veces</td></tr><tr><td><em>rarement</em></td><td>rara vez</td></tr><tr><td><em>ne ... jamais</em></td><td>nunca</td></tr></tbody></table><ul><li>Con <em>jamais</em> no se usa <em>pas</em>: <em>Je ne fume jamais.</em></li><li><em>Le lundi</em> = todos los lunes; <em>lundi</em> = este lunes.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Je toujours mange à midi.",
+     "right": "Je mange toujours à midi.",
+     "why": "El adverbio va después del verbo."
+    },
+    {
+     "wrong": "Je ne regarde pas jamais la télé.",
+     "right": "Je ne regarde jamais la télé.",
+     "why": "jamais sustituye a pas."
+    }
+   ]
+  },
+  {
+   "id": "v-routine",
+   "kind": "vocab",
+   "title": "La rutina diaria",
+   "words": [
+    {
+     "id": "w-selever",
+     "en": "se lever",
+     "es": "levantarse",
+     "example": "Je me lève à six heures."
+    },
+    {
+     "id": "w-secoucher",
+     "en": "se coucher",
+     "es": "acostarse",
+     "example": "Tu te couches tard."
+    },
+    {
+     "id": "w-sereveiller",
+     "en": "se réveiller",
+     "es": "despertarse",
+     "example": "Elle se réveille tôt."
+    },
+    {
+     "id": "w-sedoucher",
+     "en": "se doucher",
+     "es": "ducharse",
+     "example": "Je me douche le matin."
+    },
+    {
+     "id": "w-shabiller",
+     "en": "s'habiller",
+     "es": "vestirse",
+     "example": "Il s'habille vite."
+    },
+    {
+     "id": "w-sereposer",
+     "en": "se reposer",
+     "es": "descansar",
+     "example": "Nous nous reposons le soir."
+    },
+    {
+     "id": "w-dejeunerm",
+     "en": "prendre le petit-déjeuner",
+     "es": "desayunar",
+     "example": "Je prends le petit-déjeuner à sept heures."
+    },
+    {
+     "id": "w-dejeuner",
+     "en": "déjeuner",
+     "es": "comer (al mediodía)",
+     "example": "On déjeune à une heure."
+    },
+    {
+     "id": "w-diner",
+     "en": "dîner",
+     "es": "cenar",
+     "example": "Nous dînons à huit heures."
+    },
+    {
+     "id": "w-travailler",
+     "en": "travailler",
+     "es": "trabajar",
+     "example": "Mon père travaille beaucoup."
+    },
+    {
+     "id": "w-etudier",
+     "en": "étudier",
+     "es": "estudiar",
+     "example": "J'étudie le français."
+    },
+    {
+     "id": "w-rentrer",
+     "en": "rentrer",
+     "es": "regresar a casa",
+     "example": "Elle rentre à six heures."
+    }
+   ]
+  },
+  {
+   "id": "v-jours",
+   "kind": "vocab",
+   "title": "Días y momentos",
+   "words": [
+    {
+     "id": "w-lundi",
+     "en": "lundi",
+     "es": "lunes",
+     "example": "Lundi, je travaille."
+    },
+    {
+     "id": "w-mardi",
+     "en": "mardi",
+     "es": "martes",
+     "example": "Mardi, j'ai un cours."
+    },
+    {
+     "id": "w-mercredi",
+     "en": "mercredi",
+     "es": "miércoles",
+     "example": "Mercredi, je suis à la maison."
+    },
+    {
+     "id": "w-jeudi",
+     "en": "jeudi",
+     "es": "jueves",
+     "example": "À jeudi !"
+    },
+    {
+     "id": "w-vendredi",
+     "en": "vendredi",
+     "es": "viernes",
+     "example": "Le vendredi, je dîne avec des amis."
+    },
+    {
+     "id": "w-samedi",
+     "en": "samedi",
+     "es": "sábado",
+     "example": "Samedi, je me lève tard."
+    },
+    {
+     "id": "w-dimanche",
+     "en": "dimanche",
+     "es": "domingo",
+     "example": "Le dimanche, on se repose."
+    },
+    {
+     "id": "w-matin",
+     "en": "le matin",
+     "es": "la mañana",
+     "example": "Le matin, je me douche."
+    },
+    {
+     "id": "w-apresmidi",
+     "en": "l'après-midi (m.)",
+     "es": "la tarde",
+     "example": "L'après-midi, il étudie."
+    },
+    {
+     "id": "w-soir",
+     "en": "le soir",
+     "es": "la noche (al anochecer)",
+     "example": "Le soir, je regarde un film."
+    },
+    {
+     "id": "w-weekend",
+     "en": "le week-end",
+     "es": "el fin de semana",
+     "example": "Bon week-end !"
+    },
+    {
+     "id": "w-tot",
+     "en": "tôt",
+     "es": "temprano",
+     "example": "Je me lève tôt."
+    },
+    {
+     "id": "w-tard",
+     "en": "tard",
+     "es": "tarde",
+     "example": "Tu te couches tard."
+    }
+   ]
+  },
+  {
+   "id": "v-activites",
+   "kind": "vocab",
+   "title": "Verbos en -er frecuentes",
+   "words": [
+    {
+     "id": "w-habiter",
+     "en": "habiter",
+     "es": "vivir (en un lugar)",
+     "example": "J'habite à Lyon."
+    },
+    {
+     "id": "w-parler",
+     "en": "parler",
+     "es": "hablar",
+     "example": "Nous parlons français."
+    },
+    {
+     "id": "w-ecouter",
+     "en": "écouter",
+     "es": "escuchar",
+     "example": "Elle écoute la radio."
+    },
+    {
+     "id": "w-regarder",
+     "en": "regarder",
+     "es": "mirar, ver",
+     "example": "Il regarde la télé."
+    },
+    {
+     "id": "w-manger",
+     "en": "manger",
+     "es": "comer",
+     "example": "Nous mangeons à midi."
+    },
+    {
+     "id": "w-chanter",
+     "en": "chanter",
+     "es": "cantar",
+     "example": "Tu chantes bien."
+    },
+    {
+     "id": "w-danser",
+     "en": "danser",
+     "es": "bailar",
+     "example": "Ils dansent le samedi."
+    },
+    {
+     "id": "w-cuisiner",
+     "en": "cuisiner",
+     "es": "cocinar",
+     "example": "Mon frère cuisine bien."
+    },
+    {
+     "id": "w-marcher",
+     "en": "marcher",
+     "es": "caminar",
+     "example": "Je marche le matin."
+    },
+    {
+     "id": "w-jouer",
+     "en": "jouer",
+     "es": "jugar, tocar",
+     "example": "Les enfants jouent."
+    },
+    {
+     "id": "w-aider",
+     "en": "aider",
+     "es": "ayudar",
+     "example": "Elle aide sa mère."
+    },
+    {
+     "id": "w-commencer",
+     "en": "commencer",
+     "es": "empezar",
+     "example": "Le cours commence à neuf heures."
+    },
+    {
+     "id": "w-arriver",
+     "en": "arriver",
+     "es": "llegar",
+     "example": "J'arrive à huit heures."
+    }
+   ]
+  },
+  {
+   "id": "e-journee",
+   "kind": "expressions",
+   "title": "Hablar de tu día",
+   "html": "<p>Para preguntar y contar tu rutina:</p><table><thead><tr><th>Pregunta</th><th>Respuesta</th></tr></thead><tbody><tr><td><em>À quelle heure tu te lèves ?</em></td><td><em>Je me lève à sept heures.</em></td></tr><tr><td><em>Qu'est-ce que tu fais le soir ?</em></td><td><em>Le soir, je dîne et je regarde un film.</em></td></tr><tr><td><em>Tu travailles quel jour ?</em></td><td><em>Je travaille du lundi au vendredi.</em></td></tr></tbody></table><p>Orden del relato: <em>d'abord</em> (primero), <em>ensuite</em> (después), <em>enfin</em> (por último).</p>",
+   "watch": [
+    {
+     "wrong": "Je travaille de lundi à vendredi.",
+     "right": "Je travaille du lundi au vendredi.",
+     "why": "Para un hábito semanal: du lundi au vendredi."
+    },
+    {
+     "wrong": "À la huit heures.",
+     "right": "À huit heures.",
+     "why": "No se pone artículo antes de la hora."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Verbos en -er",
+   "instructions": "Completa con el presente del verbo entre paréntesis.",
+   "topic": "g-er",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Je ___ (travailler) à la maison.",
+     "answers": [
+      "travaille"
+     ],
+     "explain": "Je: -e."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Tu ___ (parler) français ?",
+     "answers": [
+      "parles"
+     ],
+     "explain": "Tu: -es."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Elle ___ (habiter) à Toulouse.",
+     "answers": [
+      "habite"
+     ],
+     "explain": "Elle: -e."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Nous ___ (écouter) la radio.",
+     "answers": [
+      "écoutons"
+     ],
+     "explain": "Nous: -ons."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Vous ___ (regarder) la télé ?",
+     "answers": [
+      "regardez"
+     ],
+     "explain": "Vous: -ez."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Mes amis ___ (danser) le samedi.",
+     "answers": [
+      "dansent"
+     ],
+     "explain": "Ils: -ent."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Nous ___ (manger) à midi.",
+     "answers": [
+      "mangeons"
+     ],
+     "explain": "manger conserva la e: mangeons."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Verbos pronominales",
+   "instructions": "Completa con el pronombre y el verbo, o corrige.",
+   "topic": "g-pronominaux",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Je ___ (se lever) à six heures.",
+     "answers": [
+      "me lève"
+     ],
+     "explain": "Je me lève."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Tu ___ (se coucher) tard.",
+     "answers": [
+      "te couches"
+     ],
+     "explain": "Tu te couches."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Léa ___ (s'habiller) vite.",
+     "answers": [
+      "s'habille"
+     ],
+     "explain": "Se + vocal = s'."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Nous nous ___ (lever) à huit heures.",
+     "answers": [
+      "levons"
+     ],
+     "explain": "Con nous: levons, sin acento."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "Ils ___ (se reposer) le dimanche.",
+     "answers": [
+      "se reposent"
+     ],
+     "explain": "Ils se reposent."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Je douche le matin.",
+     "answers": [
+      "Je me douche le matin."
+     ],
+     "explain": "Falta el pronombre me."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Il ne pas se couche tôt.",
+     "answers": [
+      "Il ne se couche pas tôt."
+     ],
+     "explain": "ne + se + verbo + pas."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "La hora",
+   "instructions": "Escribe o elige la hora correcta.",
+   "topic": "g-heure",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "8:00",
+     "options": [
+      "Il est huit heures.",
+      "Sont huit heures.",
+      "Il est huit."
+     ],
+     "answer": 0,
+     "explain": "Il est + número + heures."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "3:30",
+     "options": [
+      "Il est trois heures et quart.",
+      "Il est trois heures et demie.",
+      "Il est trois heures moins le quart."
+     ],
+     "answer": 1,
+     "explain": "et demie = y media."
+    },
+    {
+     "id": "C3",
+     "type": "choice",
+     "prompt": "6:45",
+     "options": [
+      "Il est six heures et quart.",
+      "Il est sept heures moins le quart.",
+      "Il est six heures moins le quart."
+     ],
+     "answer": 1,
+     "explain": "Falta un cuarto para las siete."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "2:15 → Il est deux heures et ___.",
+     "answers": [
+      "quart"
+     ],
+     "explain": "et quart = y cuarto."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "12:00 (del día) → Il est ___.",
+     "answers": [
+      "midi"
+     ],
+     "explain": "Mediodía: midi."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "1:00 → Il est une ___.",
+     "answers": [
+      "heure"
+     ],
+     "explain": "Con une, heure va en singular."
+    },
+    {
+     "id": "C7",
+     "type": "gap",
+     "prompt": "Tu te lèves à quelle ___ ?",
+     "answers": [
+      "heure"
+     ],
+     "explain": "À quelle heure ?"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Frecuencia",
+   "instructions": "Elige o corrige.",
+   "topic": "g-frequence",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Siempre = …",
+     "options": [
+      "souvent",
+      "toujours",
+      "parfois"
+     ],
+     "answer": 1,
+     "explain": "toujours = siempre."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "A veces = …",
+     "options": [
+      "parfois",
+      "jamais",
+      "rarement"
+     ],
+     "answer": 0,
+     "explain": "parfois = a veces."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Je ne cuisine ___. (nunca)",
+     "answers": [
+      "jamais"
+     ],
+     "explain": "ne ... jamais."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Elle marche ___ le matin. (a menudo)",
+     "answers": [
+      "souvent"
+     ],
+     "explain": "souvent = a menudo."
+    },
+    {
+     "id": "D5",
+     "type": "fix",
+     "prompt": "Nous souvent dînons à huit heures.",
+     "answers": [
+      "Nous dînons souvent à huit heures."
+     ],
+     "explain": "El adverbio va después del verbo."
+    },
+    {
+     "id": "D6",
+     "type": "fix",
+     "prompt": "Il ne travaille pas jamais le dimanche.",
+     "answers": [
+      "Il ne travaille jamais le dimanche."
+     ],
+     "explain": "jamais reemplaza a pas."
+    },
+    {
+     "id": "D7",
+     "type": "choice",
+     "prompt": "« Le lundi, je travaille » significa…",
+     "options": [
+      "solo este lunes",
+      "todos los lunes",
+      "el lunes pasado"
+     ],
+     "answer": 1,
+     "explain": "Con artículo indica hábito."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "La rutina",
+   "instructions": "Elige o escribe el verbo adecuado.",
+   "topic": "v-routine",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "El primer verbo del día:",
+     "options": [
+      "se coucher",
+      "se réveiller",
+      "rentrer"
+     ],
+     "answer": 1,
+     "explain": "Despertarse: se réveiller."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "La comida del mediodía:",
+     "options": [
+      "le petit-déjeuner",
+      "dîner",
+      "déjeuner"
+     ],
+     "answer": 2,
+     "explain": "Al mediodía: déjeuner."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "Le soir, à onze heures, je me ___. (acostarse)",
+     "answers": [
+      "couche"
+     ],
+     "explain": "Se coucher."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Mon père ___ à la maison à sept heures. (regresa)",
+     "answers": [
+      "rentre"
+     ],
+     "explain": "Rentrer = volver a casa."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Le matin, je prends le petit-___.",
+     "answers": [
+      "déjeuner"
+     ],
+     "explain": "Desayuno: petit-déjeuner."
+    },
+    {
+     "id": "E6",
+     "type": "translate",
+     "prompt": "estudiar",
+     "answers": [
+      "étudier"
+     ],
+     "explain": "étudier, con acento agudo."
+    },
+    {
+     "id": "E7",
+     "type": "choice",
+     "prompt": "Je me douche et après, je…",
+     "options": [
+      "m'habille",
+      "me réveille",
+      "me couche"
+     ],
+     "answer": 0,
+     "explain": "Después de la ducha: vestirse."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Días y momentos",
+   "instructions": "Completa con el día o momento correcto.",
+   "topic": "v-jours",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Le jour après lundi, c'est ___.",
+     "answers": [
+      "mardi"
+     ],
+     "explain": "Después del lunes: martes."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Le jour après mercredi, c'est ___.",
+     "answers": [
+      "jeudi"
+     ],
+     "explain": "Después del miércoles: jueves."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Le jour avant samedi, c'est ___.",
+     "answers": [
+      "vendredi"
+     ],
+     "explain": "Antes del sábado: viernes."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Le jour après samedi, c'est ___.",
+     "answers": [
+      "dimanche"
+     ],
+     "explain": "Domingo."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "Samedi et dimanche, c'est le…",
+     "options": [
+      "matin",
+      "week-end",
+      "soir"
+     ],
+     "answer": 1,
+     "explain": "Fin de semana."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "Je me lève à cinq heures : je me lève très ___. (temprano)",
+     "answers": [
+      "tôt"
+     ],
+     "explain": "tôt, con acento circunflejo."
+    },
+    {
+     "id": "F7",
+     "type": "choice",
+     "prompt": "Las tres de la tarde son…",
+     "options": [
+      "le matin",
+      "l'après-midi",
+      "le soir"
+     ],
+     "answer": 1,
+     "explain": "Tarde: l'après-midi."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las oraciones",
+   "instructions": "Pon las palabras en orden.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar una oración o pregunta.",
+     "words": [
+      "me",
+      "je",
+      "à",
+      "lève",
+      "sept",
+      "heures"
+     ],
+     "answers": [
+      "Je me lève à sept heures."
+     ],
+     "explain": "Sujeto + pronombre + verbo + hora."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar una oración o pregunta.",
+     "words": [
+      "quelle",
+      "il",
+      "heure",
+      "est"
+     ],
+     "answers": [
+      "Il est quelle heure?",
+      "Quelle heure est-il?"
+     ],
+     "explain": "Las dos formas preguntan la hora."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar una oración o pregunta.",
+     "words": [
+      "travaillons",
+      "ne",
+      "nous",
+      "pas",
+      "dimanche",
+      "le"
+     ],
+     "answers": [
+      "Nous ne travaillons pas le dimanche."
+     ],
+     "explain": "ne + verbo + pas."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar una oración o pregunta.",
+     "words": [
+      "regarde",
+      "souvent",
+      "elle",
+      "la",
+      "télé"
+     ],
+     "answers": [
+      "Elle regarde souvent la télé."
+     ],
+     "explain": "Adverbio después del verbo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar una oración o pregunta.",
+     "words": [
+      "habitez",
+      "vous",
+      "où"
+     ],
+     "answers": [
+      "Vous habitez où?",
+      "Où habitez-vous?",
+      "Où vous habitez?"
+     ],
+     "explain": "Où = dónde."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras para formar una oración o pregunta.",
+     "words": [
+      "se",
+      "couchent",
+      "ils",
+      "tard"
+     ],
+     "answers": [
+      "Ils se couchent tard."
+     ],
+     "explain": "Sujeto + se + verbo."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Escribe la oración en francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Vivo en Monterrey.",
+     "answers": [
+      "J'habite à Monterrey."
+     ],
+     "explain": "habiter à + ciudad."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Me levanto a las seis.",
+     "answers": [
+      "Je me lève à six heures.",
+      "Je me lève à 6 heures."
+     ],
+     "explain": "Se lever + à + hora."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Son las diez y media.",
+     "answers": [
+      "Il est dix heures et demie.",
+      "Il est dix heures trente."
+     ],
+     "explain": "Il est + hora."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Ella nunca cocina.",
+     "answers": [
+      "Elle ne cuisine jamais."
+     ],
+     "explain": "ne ... jamais."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "¿A qué hora cenan ustedes?",
+     "answers": [
+      "À quelle heure vous dînez?",
+      "À quelle heure dînez-vous?",
+      "Vous dînez à quelle heure?",
+      "À quelle heure est-ce que vous dînez?"
+     ],
+     "explain": "À quelle heure."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Trabajamos de lunes a viernes.",
+     "answers": [
+      "Nous travaillons du lundi au vendredi.",
+      "On travaille du lundi au vendredi."
+     ],
+     "explain": "du ... au ... para hábitos."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Ejercicios de esta unidad y de las anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Ma sœur ___ (étudier) à Paris.",
+     "answers": [
+      "étudie"
+     ],
+     "explain": "Elle: -e."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Nous ___ (commencer) à neuf heures.",
+     "answers": [
+      "commençons"
+     ],
+     "explain": "Con nous: ç."
+    },
+    {
+     "id": "M3",
+     "type": "fix",
+     "prompt": "Je ne me réveille jamais pas tôt.",
+     "answers": [
+      "Je ne me réveille jamais tôt."
+     ],
+     "explain": "jamais no lleva pas."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Tu te ___ (coucher) à quelle heure ?",
+     "answers": [
+      "couches"
+     ],
+     "explain": "Tu: -es."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "Mon frère ___ vingt ans.",
+     "options": [
+      "est",
+      "a",
+      "ont"
+     ],
+     "answer": 1,
+     "explain": "Edad con avoir (unidad 2)."
+    },
+    {
+     "id": "M6",
+     "type": "gap",
+     "prompt": "J'aide ___ mère à la maison. (mi)",
+     "answers": [
+      "ma"
+     ],
+     "explain": "Mère es femenino: ma."
+    },
+    {
+     "id": "M7",
+     "type": "translate",
+     "prompt": "Ellos tienen un perro.",
+     "answers": [
+      "Ils ont un chien."
+     ],
+     "explain": "Ils ont."
+    },
+    {
+     "id": "M8",
+     "type": "fix",
+     "prompt": "Elle est mexicain et elle habite à Puebla.",
+     "answers": [
+      "Elle est mexicaine et elle habite à Puebla."
+     ],
+     "explain": "El femenino lleva -e."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Describe un día normal de tu semana (30 a 60 palabras), con horas.",
+   "targets": [
+    "presente -er",
+    "pronominales",
+    "la hora"
+   ],
+   "checklist": [
+    "Usas al menos dos verbos pronominales.",
+    "Usas al menos tres verbos en -er.",
+    "Dices dos horas con à … heures.",
+    "Usas un adverbio de frecuencia.",
+    "Entre 30 y 60 palabras."
+   ],
+   "model": "Le lundi, je me réveille à six heures. Je me douche et je m'habille. J'arrive au travail à huit heures. Je déjeune à une heure avec des amis. Le soir, je rentre, je dîne et je regarde souvent un film. Je me couche à onze heures."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe qué haces el fin de semana (30 a 60 palabras) y di una cosa que nunca haces.",
+   "targets": [
+    "días",
+    "frecuencia",
+    "negación"
+   ],
+   "checklist": [
+    "Mencionas sábado y domingo.",
+    "Usas un pronominal.",
+    "Usas ne … jamais.",
+    "Usas un adverbio como souvent o parfois.",
+    "Entre 30 y 60 palabras."
+   ],
+   "model": "Le samedi, je me lève tard. Je marche avec mon chien et, parfois, je cuisine pour ma famille. Le soir, je danse avec des amis. Le dimanche, je me repose à la maison. Je ne travaille jamais le week-end !"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "La journée de Karim",
+   "intro": "Lee cómo es un día de Karim, cocinero, y contesta.",
+   "paragraphs": [
+    "Karim a trente-deux ans et il habite à Marseille. Il est cuisinier dans un petit restaurant. Sa journée n'est pas comme les autres !",
+    "Le matin, il se réveille à neuf heures. Il ne se lève pas tôt, parce qu'il travaille le soir. D'abord, il se douche et il s'habille. Ensuite, il prend le petit-déjeuner et il écoute la radio.",
+    "À midi, il marche dans le parc avec son chien. Il déjeune à une heure et demie. L'après-midi, il se repose un peu ou il joue de la guitare.",
+    "À cinq heures moins le quart, il arrive au restaurant. Il commence à cinq heures. Il travaille beaucoup et il rentre souvent à minuit. Enfin, il se couche à une heure du matin.",
+    "Le lundi, le restaurant est fermé. Karim dîne avec ses parents."
+   ],
+   "glossary": [
+    {
+     "en": "le cuisinier",
+     "es": "el cocinero"
+    },
+    {
+     "en": "comme les autres",
+     "es": "como los demás"
+    },
+    {
+     "en": "parce que",
+     "es": "porque"
+    },
+    {
+     "en": "d'abord",
+     "es": "primero"
+    },
+    {
+     "en": "ensuite",
+     "es": "después"
+    },
+    {
+     "en": "un peu",
+     "es": "un poco"
+    },
+    {
+     "en": "la guitare",
+     "es": "la guitarra"
+    },
+    {
+     "en": "fermé",
+     "es": "cerrado"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Karim se lève tôt.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "No se levanta temprano."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Le matin, Karim écoute…",
+     "options": [
+      "la radio",
+      "la télé",
+      "son chien"
+     ],
+     "answer": 0,
+     "explain": "Il écoute la radio."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Il déjeune à…",
+     "options": [
+      "12:00",
+      "13:30",
+      "14:30"
+     ],
+     "answer": 1,
+     "explain": "Une heure et demie."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Il arrive au restaurant à…",
+     "options": [
+      "4:45",
+      "5:15",
+      "5:45"
+     ],
+     "answer": 0,
+     "explain": "Cinq heures moins le quart."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "L'après-midi, il joue de la ___.",
+     "answers": [
+      "guitare"
+     ],
+     "explain": "Jouer de + instrumento."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Il rentre souvent à minuit.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Así lo dice el texto."
+    },
+    {
+     "id": "R7",
+     "type": "gap",
+     "prompt": "Le ___, Karim dîne avec ses parents. (día)",
+     "answers": [
+      "lundi"
+     ],
+     "explain": "El restaurante cierra los lunes."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Tu es libre quand ?",
+   "intro": "Léa y Thomas hablan de sus horarios. Escucha y contesta.",
+   "lines": [
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Salut Thomas ! Tu travailles le samedi ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Oui, je travaille le samedi matin."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Tu commences à quelle heure ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Je commence à huit heures et je termine à midi."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Et l'après-midi, tu es libre ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Oui. L'après-midi, je me repose un peu."
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Moi, je joue au tennis à trois heures. Tu joues avec moi ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Je ne joue jamais au tennis !"
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Alors, on dîne ensemble le soir ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Oui, très bonne idée. À huit heures ?"
+    },
+    {
+     "who": "Léa",
+     "voice": "airy",
+     "text": "Huit heures et demie, d'accord ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "D'accord. À samedi !"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Thomas travaille…",
+     "options": [
+      "le samedi matin",
+      "le samedi soir",
+      "le dimanche"
+     ],
+     "answer": 0,
+     "explain": "Le samedi matin."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Il termine à…",
+     "options": [
+      "huit heures",
+      "midi",
+      "trois heures"
+     ],
+     "answer": 1,
+     "explain": "Je termine à midi."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Thomas joue souvent au tennis.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Nunca juega."
+    },
+    {
+     "id": "L4",
+     "type": "gap",
+     "prompt": "Léa joue au tennis à ___ heures. (en lettres)",
+     "answers": [
+      "trois"
+     ],
+     "explain": "À trois heures."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Ils dînent à…",
+     "options": [
+      "8:00",
+      "8:30",
+      "9:30"
+     ],
+     "answer": 1,
+     "explain": "Huit heures et demie."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Ils se retrouvent…",
+     "options": [
+      "vendredi",
+      "samedi",
+      "lundi"
+     ],
+     "answer": 1,
+     "explain": "À samedi !"
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Tu commences à quelle heure ?",
+     "answers": [
+      "Tu commences à quelle heure ?"
+     ],
+     "explain": "commencer + hora."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Je termine à midi.",
+     "answers": [
+      "Je termine à midi."
+     ],
+     "explain": "midi = mediodía."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Je me repose un peu.",
+     "answers": [
+      "Je me repose un peu."
+     ],
+     "explain": "Verbo pronominal."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Huit heures et demie, d'accord ?",
+     "answers": [
+      "Huit heures et demie, d'accord ?"
+     ],
+     "explain": "et demie = y media."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta tu mañana con horas.",
+     "questions": [
+      "À quelle heure tu te réveilles ?",
+      "Qu'est-ce que tu fais le matin ?"
+     ],
+     "model": "Je me réveille à sept heures. Je me douche, je m'habille et je prends le petit-déjeuner à huit heures.",
+     "checklist": [
+      "Usaste pronominales.",
+      "Dijiste al menos una hora.",
+      "Ordenaste las acciones."
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Di qué haces normalmente por la noche y con qué frecuencia.",
+     "questions": [
+      "Qu'est-ce que tu fais le soir ?",
+      "Tu te couches à quelle heure ?"
+     ],
+     "model": "Le soir, je dîne avec ma famille. Je regarde parfois la télé. Je me couche à onze heures.",
+     "checklist": [
+      "Usaste un adverbio de frecuencia.",
+      "Usaste verbos en -er.",
+      "Dijiste a qué hora te acuestas."
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Pregunta a un amigo por su semana y contesta tú también.",
+     "questions": [
+      "Tu travailles quel jour ?",
+      "Et le week-end ?"
+     ],
+     "model": "Je travaille du lundi au vendredi. Le week-end, je me repose et je marche. Et toi ?",
+     "checklist": [
+      "Usaste días de la semana.",
+      "Usaste du … au.",
+      "Devolviste la pregunta."
+     ]
+    }
+   ],
+   "repeat": [
+    "Je me lève à six heures.",
+    "Il est huit heures et demie.",
+    "Nous travaillons le lundi.",
+    "Ils se couchent très tard.",
+    "Quelle heure est-il ?",
+    "J'habite à Lyon."
+   ]
+  }
+ }
+}

@@ -1,0 +1,1571 @@
+{
+ "id": "fr-b2-07",
+ "level": "B2",
+ "n": 7,
+ "title": "Médias et réseaux",
+ "goals": [
+  "Destacar una parte de la oración con c'est… qui / c'est… que.",
+  "Anunciar lo importante con ce qui, ce que, ce dont…, c'est.",
+  "Matizar una opinión y presentar información no confirmada.",
+  "Hablar de la prensa, las redes sociales y la desinformación.",
+  "Debatir con cortesía: conceder, limitar y discrepar."
+ ],
+ "learn": [
+  {
+   "id": "g-cest-qui-que",
+   "kind": "grammar",
+   "title": "Poner de relieve: c'est… qui / c'est… que",
+   "html": "<p>Para destacar una parte de la oración, el francés la encierra entre <strong>c'est</strong> y <strong>qui</strong> o <strong>que</strong>. El español suele resolverlo solo con la entonación o el orden (<em>Lo escribió él</em>); el francés necesita esta estructura.</p><table><thead><tr><th>Se destaca</th><th>Estructura</th><th>Ejemplo</th></tr></thead><tbody><tr><td>el sujeto</td><td>c'est… qui + verbo</td><td>C'est la journaliste <strong>qui</strong> a vérifié l'information.</td></tr><tr><td>el COD</td><td>c'est… que + sujeto + verbo</td><td>C'est cette vidéo <strong>que</strong> tout le monde partage.</td></tr><tr><td>un complemento con preposición</td><td>c'est + prep. … que</td><td>C'est <strong>à</strong> mes amis <strong>que</strong> j'envoie les articles.</td></tr><tr><td>lugar o momento</td><td>c'est… que</td><td>C'est sur ce réseau <strong>que</strong> la rumeur est née.</td></tr><tr><td>plural (registro cuidado)</td><td>ce sont… qui / que</td><td>Ce sont les lecteurs <strong>qui</strong> décident.</td></tr></tbody></table><ul><li>Después de <em>qui</em>, el verbo concuerda con lo destacado: <em>C'est <strong>moi</strong> qui <strong>ai</strong> publié ce message. C'est <strong>nous</strong> qui <strong>sommes</strong> responsables.</em></li><li>Se usan los pronombres tónicos: <em>moi, toi, lui, elle, nous, vous, eux, elles</em>.</li><li>Con <em>dont</em>: <em>C'est ce problème <strong>dont</strong> on parle.</em></li></ul>",
+   "watch": [
+    {
+     "wrong": "C'est moi qui a écrit l'article.",
+     "right": "C'est moi qui ai écrit l'article.",
+     "why": "El verbo concuerda con moi: ai (no como en «soy yo quien lo escribió»)."
+    },
+    {
+     "wrong": "C'est je qui décide.",
+     "right": "C'est moi qui décide.",
+     "why": "Después de c'est va el pronombre tónico: moi."
+    },
+    {
+     "wrong": "C'est à lui à qui je parle.",
+     "right": "C'est à lui que je parle.",
+     "why": "La preposición aparece una sola vez; después va que."
+    },
+    {
+     "wrong": "C'est sur internet où j'ai lu ça.",
+     "right": "C'est sur internet que j'ai lu ça.",
+     "why": "En la puesta de relieve no se usa où sino que."
+    }
+   ]
+  },
+  {
+   "id": "g-ce-qui-cest",
+   "kind": "grammar",
+   "title": "Ce qui / ce que…, c'est…",
+   "html": "<p>Esta estructura anuncia primero el tema y deja la información importante para el final, como <em>Lo que me preocupa es…</em></p><table><thead><tr><th>Inicio</th><th>Se usa cuando</th><th>Ejemplo</th></tr></thead><tbody><tr><td>ce qui</td><td>es el sujeto del verbo</td><td><strong>Ce qui</strong> m'inquiète, <strong>c'est</strong> la désinformation.</td></tr><tr><td>ce que / ce qu'</td><td>es el COD</td><td><strong>Ce que</strong> je déteste, <strong>ce sont</strong> les insultes.</td></tr><tr><td>ce dont</td><td>el verbo pide de</td><td><strong>Ce dont</strong> les jeunes ont besoin, <strong>c'est</strong> d'esprit critique.</td></tr><tr><td>ce à quoi</td><td>el verbo pide à</td><td><strong>Ce à quoi</strong> je tiens, <strong>c'est</strong> à ma vie privée.</td></tr></tbody></table><ul><li>Ante un infinitivo: <em>Ce que je veux, <strong>c'est</strong> comprendre.</em></li><li>Si el verbo pide <em>de</em> o <em>à</em>, la preposición se repite después de <em>c'est</em>: <em>Ce dont j'ai peur, c'est <strong>de</strong> perdre mes données.</em></li><li>Ante una oración completa: <em>Ce qui est grave, c'est <strong>que</strong> personne ne vérifie.</em></li></ul>",
+   "watch": [
+    {
+     "wrong": "Lo que me gêne, c'est la publicité.",
+     "right": "Ce qui me gêne, c'est la publicité.",
+     "why": "Lo que se traduce por ce qui o ce que, nunca por lo."
+    },
+    {
+     "wrong": "Ce que m'énerve, c'est le bruit médiatique.",
+     "right": "Ce qui m'énerve, c'est le bruit médiatique.",
+     "why": "No hay otro sujeto antes del verbo: se necesita ce qui."
+    },
+    {
+     "wrong": "Ce que j'ai besoin, c'est de temps.",
+     "right": "Ce dont j'ai besoin, c'est de temps.",
+     "why": "Avoir besoin de → ce dont."
+    },
+    {
+     "wrong": "Ce qui me plaît, est la liberté de ton.",
+     "right": "Ce qui me plaît, c'est la liberté de ton.",
+     "why": "Hay que retomar con c'est; no basta con est."
+    }
+   ]
+  },
+  {
+   "id": "g-nuancer",
+   "kind": "grammar",
+   "title": "Matizar y atribuir una información",
+   "html": "<p>En los medios es importante separar lo comprobado de lo que solo se dice.</p><table><thead><tr><th>Recurso</th><th>Ejemplo</th><th>Valor</th></tr></thead><tbody><tr><td>conditionnel (información no confirmada)</td><td>Le réseau <strong>aurait</strong> perdu des millions d'utilisateurs.</td><td>según se dice</td></tr><tr><td>selon / d'après + nombre</td><td><strong>D'après</strong> cette étude, les ados dorment moins.</td><td>atribuye la fuente</td></tr><tr><td>il semble que + subjonctif</td><td>Il semble que la photo <strong>soit</strong> fausse.</td><td>apariencia</td></tr><tr><td>il me semble que + indicatif</td><td>Il me semble que la photo <strong>est</strong> fausse.</td><td>opinión personal</td></tr><tr><td>il paraît que + indicatif</td><td>Il paraît qu'il <strong>va</strong> fermer son compte.</td><td>rumor oral</td></tr><tr><td>plutôt, en partie, dans une certaine mesure</td><td>C'est <strong>en partie</strong> vrai.</td><td>suaviza</td></tr></tbody></table><p>El conditionnel passé sirve para hechos pasados no confirmados: <em>La vidéo <strong>aurait été</strong> truquée.</em></p>",
+   "watch": [
+    {
+     "wrong": "Selon à la presse, l'affaire est close.",
+     "right": "Selon la presse, l'affaire est close.",
+     "why": "Selon va sin preposición (según la prensa)."
+    },
+    {
+     "wrong": "Il semble que la nouvelle est fausse.",
+     "right": "Il semble que la nouvelle soit fausse.",
+     "why": "Il semble que (impersonal) suele pedir subjonctif."
+    },
+    {
+     "wrong": "Selon moi, je pense que c'est exagéré.",
+     "right": "Selon moi, c'est exagéré.",
+     "why": "Selon moi y je pense que dicen lo mismo: usa uno."
+    },
+    {
+     "wrong": "D'accord à cette enquête, les jeunes lisent peu.",
+     "right": "D'après cette enquête, les jeunes lisent peu.",
+     "why": "«De acuerdo con» = d'après o selon, no d'accord à."
+    }
+   ]
+  },
+  {
+   "id": "v-medias",
+   "kind": "vocab",
+   "title": "La presse et l'information",
+   "words": [
+    {
+     "id": "w-quotidien",
+     "en": "le quotidien",
+     "es": "el periódico diario",
+     "example": "Ce quotidien existe depuis un siècle."
+    },
+    {
+     "id": "w-une",
+     "en": "la une",
+     "es": "la primera plana",
+     "example": "La nouvelle fait la une de tous les journaux."
+    },
+    {
+     "id": "w-redaction",
+     "en": "la rédaction",
+     "es": "la redacción (equipo de un medio)",
+     "example": "La rédaction se réunit chaque matin."
+    },
+    {
+     "id": "w-source",
+     "en": "la source",
+     "es": "la fuente",
+     "example": "Un bon journaliste protège ses sources."
+    },
+    {
+     "id": "w-enquete",
+     "en": "l'enquête (f.)",
+     "es": "la investigación, el reportaje; la encuesta",
+     "example": "L'enquête a duré six mois."
+    },
+    {
+     "id": "w-depeche",
+     "en": "la dépêche",
+     "es": "el cable de agencia",
+     "example": "La dépêche est tombée à midi."
+    },
+    {
+     "id": "w-emission",
+     "en": "l'émission (f.)",
+     "es": "el programa (de radio o TV)",
+     "example": "J'écoute une émission sur les sciences."
+    },
+    {
+     "id": "w-chaine",
+     "en": "la chaîne",
+     "es": "el canal",
+     "example": "Cette chaîne diffuse des documentaires."
+    },
+    {
+     "id": "w-auditeur",
+     "en": "l'auditeur (m.)",
+     "es": "el radioescucha",
+     "example": "Un auditeur a posé une question."
+    },
+    {
+     "id": "w-lectorat",
+     "en": "le lectorat",
+     "es": "el público lector",
+     "example": "Le journal veut rajeunir son lectorat."
+    },
+    {
+     "id": "w-abonnement",
+     "en": "l'abonnement (m.)",
+     "es": "la suscripción",
+     "example": "J'ai pris un abonnement numérique."
+    },
+    {
+     "id": "w-titre",
+     "en": "le gros titre",
+     "es": "el titular destacado",
+     "example": "Je ne lis pas seulement les gros titres."
+    },
+    {
+     "id": "w-diffuser",
+     "en": "diffuser",
+     "es": "difundir, transmitir",
+     "example": "La radio diffuse le débat en direct."
+    },
+    {
+     "id": "w-enqueter",
+     "en": "enquêter sur",
+     "es": "investigar sobre",
+     "example": "Elle enquête sur les fausses publicités."
+    },
+    {
+     "id": "w-actualite",
+     "en": "l'actualité (f.)",
+     "es": "la actualidad, las noticias",
+     "example": "Je suis l'actualité tous les jours."
+    }
+   ]
+  },
+  {
+   "id": "v-infox",
+   "kind": "vocab",
+   "title": "La désinformation",
+   "words": [
+    {
+     "id": "w-infox",
+     "en": "l'infox (f.)",
+     "es": "la noticia falsa",
+     "example": "Cette infox circule depuis lundi."
+    },
+    {
+     "id": "w-rumeur",
+     "en": "la rumeur",
+     "es": "el rumor",
+     "example": "La rumeur s'est répandue très vite."
+    },
+    {
+     "id": "w-canular",
+     "en": "le canular",
+     "es": "la broma o el engaño",
+     "example": "La mort de l'acteur était un canular."
+    },
+    {
+     "id": "w-trucage",
+     "en": "le trucage",
+     "es": "el truco, la manipulación de imagen",
+     "example": "Le trucage est presque invisible."
+    },
+    {
+     "id": "w-verifier",
+     "en": "vérifier",
+     "es": "verificar, comprobar",
+     "example": "Vérifie la date avant de partager."
+    },
+    {
+     "id": "w-recouper",
+     "en": "recouper",
+     "es": "contrastar (fuentes)",
+     "example": "Il faut recouper les informations."
+    },
+    {
+     "id": "w-tromper",
+     "en": "tromper",
+     "es": "engañar",
+     "example": "Ce titre cherche à tromper le public."
+    },
+    {
+     "id": "w-piege",
+     "en": "le piège",
+     "es": "la trampa",
+     "example": "Beaucoup de gens tombent dans le piège."
+    },
+    {
+     "id": "w-esprit",
+     "en": "l'esprit critique (m.)",
+     "es": "el pensamiento crítico",
+     "example": "L'école doit développer l'esprit critique."
+    },
+    {
+     "id": "w-preuve",
+     "en": "la preuve",
+     "es": "la prueba",
+     "example": "Il affirme cela sans aucune preuve."
+    },
+    {
+     "id": "w-fiable",
+     "en": "fiable",
+     "es": "confiable",
+     "example": "Ce site n'est pas fiable."
+    },
+    {
+     "id": "w-douteux",
+     "en": "douteux / douteuse",
+     "es": "dudoso",
+     "example": "La photo vient d'un compte douteux."
+    },
+    {
+     "id": "w-dementir",
+     "en": "démentir",
+     "es": "desmentir",
+     "example": "Le ministre a démenti la nouvelle."
+    },
+    {
+     "id": "w-complot",
+     "en": "la théorie du complot",
+     "es": "la teoría de conspiración",
+     "example": "Il croit à toutes les théories du complot."
+    }
+   ]
+  },
+  {
+   "id": "v-reseaux",
+   "kind": "vocab",
+   "title": "Les réseaux sociaux",
+   "words": [
+    {
+     "id": "w-reseau",
+     "en": "le réseau social",
+     "es": "la red social",
+     "example": "Je passe trop de temps sur ce réseau social."
+    },
+    {
+     "id": "w-abonne",
+     "en": "l'abonné (m.)",
+     "es": "el seguidor, el suscriptor",
+     "example": "Sa page compte dix mille abonnés."
+    },
+    {
+     "id": "w-publication",
+     "en": "la publication",
+     "es": "la publicación",
+     "example": "Ta publication a été très commentée."
+    },
+    {
+     "id": "w-partager",
+     "en": "partager",
+     "es": "compartir",
+     "example": "Ne partage pas ce message."
+    },
+    {
+     "id": "w-fil",
+     "en": "le fil d'actualité",
+     "es": "el feed, el muro",
+     "example": "Mon fil d'actualité est plein de publicités."
+    },
+    {
+     "id": "w-algo",
+     "en": "l'algorithme (m.)",
+     "es": "el algoritmo",
+     "example": "L'algorithme choisit ce que tu vois."
+    },
+    {
+     "id": "w-pseudo",
+     "en": "le pseudo",
+     "es": "el nombre de usuario",
+     "example": "Il écrit sous un pseudo."
+    },
+    {
+     "id": "w-compte",
+     "en": "le compte",
+     "es": "la cuenta",
+     "example": "J'ai fermé mon compte l'an dernier."
+    },
+    {
+     "id": "w-signaler",
+     "en": "signaler",
+     "es": "reportar, denunciar",
+     "example": "Tu peux signaler ce commentaire."
+    },
+    {
+     "id": "w-harcelement",
+     "en": "le harcèlement en ligne",
+     "es": "el ciberacoso",
+     "example": "Le harcèlement en ligne est puni par la loi."
+    },
+    {
+     "id": "w-donnees",
+     "en": "les données (f.)",
+     "es": "los datos",
+     "example": "L'application collecte mes données."
+    },
+    {
+     "id": "w-viral",
+     "en": "devenir viral",
+     "es": "volverse viral",
+     "example": "La vidéo est devenue virale en une heure."
+    },
+    {
+     "id": "w-ecran",
+     "en": "l'écran (m.)",
+     "es": "la pantalla",
+     "example": "Je coupe les écrans avant de dormir."
+    },
+    {
+     "id": "w-influenceur",
+     "en": "l'influenceur, l'influenceuse",
+     "es": "el/la influencer",
+     "example": "Cette influenceuse fait beaucoup de publicité."
+    }
+   ]
+  },
+  {
+   "id": "e-opinion",
+   "kind": "expressions",
+   "title": "Matizar una opinión en un debate",
+   "html": "<table><thead><tr><th>Función</th><th>Expresión</th><th>En español</th></tr></thead><tbody><tr><td>Opinar</td><td><em>À mon sens, …</em></td><td>A mi parecer…</td></tr><tr><td>Conceder</td><td><em>Je vous l'accorde, mais…</em></td><td>Te lo concedo, pero…</td></tr><tr><td>Matizar</td><td><em>Il faut nuancer.</em></td><td>Hay que matizar.</td></tr><tr><td>Limitar</td><td><em>Tout dépend de l'usage qu'on en fait.</em></td><td>Todo depende del uso que se le dé.</td></tr><tr><td>Discrepar con cortesía</td><td><em>Je ne suis pas tout à fait de cet avis.</em></td><td>No opino exactamente igual.</td></tr><tr><td>Destacar</td><td><em>Ce qu'il faut retenir, c'est que…</em></td><td>Lo que hay que recordar es que…</td></tr><tr><td>Dudar</td><td><em>Rien ne prouve que ce soit vrai.</em></td><td>Nada prueba que sea cierto.</td></tr><tr><td>Estar de acuerdo en parte</td><td><em>Je suis en partie d'accord.</em></td><td>Estoy de acuerdo en parte.</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Je suis partiellement de accord.",
+     "right": "Je suis partiellement d'accord.",
+     "why": "Elisión obligatoria: d'accord."
+    },
+    {
+     "wrong": "Dépend de l'usage.",
+     "right": "Ça dépend de l'usage.",
+     "why": "El francés exige sujeto: ça dépend."
+    }
+   ]
+  },
+  {
+   "id": "s-intonation",
+   "kind": "strategy",
+   "title": "Pronunciación: el acento de insistencia y los enlaces",
+   "html": "<ul><li>En <em>c'est… qui / que</em>, la voz <strong>sube</strong> al final del elemento destacado y baja después: <em>C'est LUI ↗ qui l'a dit ↘.</em></li><li>En <em>ce qui…, c'est…</em> haz una pausa breve antes de <em>c'est</em>: <em>Ce qui m'inquiète ↗ | c'est la rumeur ↘.</em></li><li>Enlace habitual tras <em>c'est</em>: <em>c'est‿une infox</em> [sé-tün], <em>c'est‿important</em>.</li><li><em>ce</em> [sə] no suena como <em>ces / c'est</em> [se / sɛ].</li><li><em>qui</em> [ki] y <em>que</em> [kə]: la <em>u</em> nunca se pronuncia.</li></ul>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "C'est… qui / que",
+   "instructions": "Completa o corrige la puesta de relieve.",
+   "topic": "g-cest-qui-que",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "C'est la rédaction ___ choisit les gros titres.",
+     "answers": [
+      "qui"
+     ],
+     "explain": "Se destaca el sujeto de choisit: qui."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "C'est cette photo ___ tout le monde commente.",
+     "answers": [
+      "que"
+     ],
+     "explain": "Se destaca el COD: que."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "C'est moi qui ___ (avoir) signalé ce compte.",
+     "answers": [
+      "ai"
+     ],
+     "explain": "El verbo concuerda con moi: ai."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "C'est nous qui ___ (être) responsables de ce que nous partageons.",
+     "answers": [
+      "sommes"
+     ],
+     "explain": "Concuerda con nous: sommes."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "C'est sur ce site ___ j'ai trouvé la dépêche.",
+     "answers": [
+      "que"
+     ],
+     "explain": "Lugar destacado: que (no où)."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "___ les abonnés qui financent ce journal.",
+     "options": [
+      "Ce sont",
+      "Il est",
+      "Ils sont"
+     ],
+     "answer": 0,
+     "explain": "Plural en registro cuidado: ce sont."
+    },
+    {
+     "id": "A7",
+     "type": "choice",
+     "prompt": "C'est à ma sœur ___ j'envoie tous les articles.",
+     "options": [
+      "que",
+      "qui",
+      "à qui que"
+     ],
+     "answer": 0,
+     "explain": "La preposición ya está antes: que."
+    },
+    {
+     "id": "A8",
+     "type": "fix",
+     "prompt": "C'est toi qui a partagé cette infox.",
+     "answers": [
+      "C'est toi qui as partagé cette infox."
+     ],
+     "explain": "Toi → as."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Ce qui / ce que…, c'est",
+   "instructions": "Completa o corrige.",
+   "topic": "g-ce-qui-cest",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "___ me dérange, c'est la publicité cachée.",
+     "answers": [
+      "Ce qui"
+     ],
+     "explain": "Sujeto de me dérange: ce qui."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "___ j'apprécie dans ce journal, ce sont les enquêtes.",
+     "answers": [
+      "Ce que"
+     ],
+     "explain": "COD de j'apprécie: ce que."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Ce ___ les internautes se plaignent, c'est du manque de modération.",
+     "answers": [
+      "dont"
+     ],
+     "explain": "Se plaindre de → ce dont."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Ce à ___ je tiens, c'est à ma vie privée.",
+     "answers": [
+      "quoi"
+     ],
+     "explain": "Tenir à → ce à quoi."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "___ est grave, c'est que personne ne vérifie.",
+     "options": [
+      "Ce qui",
+      "Ce que",
+      "Ce dont"
+     ],
+     "answer": 0,
+     "explain": "Es el sujeto de est."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "Ce dont j'ai peur, c'est ___ perdre mes données.",
+     "options": [
+      "de",
+      "à",
+      "que"
+     ],
+     "answer": 0,
+     "explain": "Avoir peur de: se repite de."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Ce que m'inquiète, c'est la vitesse des rumeurs.",
+     "answers": [
+      "Ce qui m'inquiète, c'est la vitesse des rumeurs."
+     ],
+     "explain": "Sujeto del verbo: ce qui."
+    },
+    {
+     "id": "B8",
+     "type": "fix",
+     "prompt": "Ce que nous avons besoin, c'est d'une information fiable.",
+     "answers": [
+      "Ce dont nous avons besoin, c'est d'une information fiable."
+     ],
+     "explain": "Avoir besoin de → ce dont."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Nuancer et attribuer",
+   "instructions": "Completa o elige la opción correcta.",
+   "topic": "g-nuancer",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "D'après une rumeur, la chaîne ___ (fermer) bientôt ses portes. (información no confirmada: conditionnel)",
+     "answers": [
+      "fermerait"
+     ],
+     "explain": "Conditionnel de información no confirmada."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Il semble que cette vidéo ___ (être) truquée.",
+     "answers": [
+      "soit"
+     ],
+     "explain": "Il semble que + subjonctif."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Il me semble que ce titre ___ (être) exagéré. (indicativo)",
+     "answers": [
+      "est"
+     ],
+     "explain": "Il me semble que + indicativo."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "La photo ___ (avoir) été prise il y a dix ans, mais ce n'est pas confirmé. (conditionnel)",
+     "answers": [
+      "aurait"
+     ],
+     "explain": "Conditionnel passé: aurait été prise."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "___ une enquête récente, les jeunes s'informent surtout en ligne.",
+     "options": [
+      "Selon",
+      "Selon à",
+      "D'accord avec"
+     ],
+     "answer": 0,
+     "explain": "Selon va sin preposición."
+    },
+    {
+     "id": "C6",
+     "type": "choice",
+     "prompt": "¿Qué frase presenta un hecho como NO confirmado?",
+     "options": [
+      "Le site aurait été piraté.",
+      "Le site a été piraté.",
+      "Le site sera piraté."
+     ],
+     "answer": 0,
+     "explain": "El conditionnel passé marca reserva."
+    },
+    {
+     "id": "C7",
+     "type": "choice",
+     "prompt": "Il paraît qu'il ___ fermer son compte.",
+     "options": [
+      "va",
+      "aille",
+      "allât"
+     ],
+     "answer": 0,
+     "explain": "Il paraît que + indicativo."
+    },
+    {
+     "id": "C8",
+     "type": "fix",
+     "prompt": "Il semble que les chiffres sont faux.",
+     "answers": [
+      "Il semble que les chiffres soient faux."
+     ],
+     "explain": "Il semble que + subjonctif."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "La presse et l'information",
+   "instructions": "Completa con: une, sources, abonnement, émission, rédaction, diffuse, enquête.",
+   "topic": "v-medias",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Le scandale fait la ___ de tous les journaux ce matin.",
+     "answers": [
+      "une"
+     ],
+     "explain": "La una = primera plana."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Ce reporter refuse de révéler ses ___.",
+     "answers": [
+      "sources"
+     ],
+     "explain": "Las fuentes."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "J'ai pris un ___ annuel à ce magazine.",
+     "answers": [
+      "abonnement"
+     ],
+     "explain": "Suscripción."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "À la radio, il y a une ___ sur le climat à huit heures.",
+     "answers": [
+      "émission"
+     ],
+     "explain": "Programa = émission."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "La ___ du journal compte vingt journalistes.",
+     "answers": [
+      "rédaction"
+     ],
+     "explain": "El equipo de redacción."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "La chaîne ___ le match en direct.",
+     "answers": [
+      "diffuse"
+     ],
+     "explain": "Diffuser = transmitir."
+    },
+    {
+     "id": "D7",
+     "type": "choice",
+     "prompt": "Un « quotidien » est un journal qui paraît…",
+     "options": [
+      "chaque jour",
+      "chaque semaine",
+      "chaque mois"
+     ],
+     "answer": 0,
+     "explain": "Quotidien = diario."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Désinformation et réseaux",
+   "instructions": "Elige la opción o completa la palabra.",
+   "topic": "v-infox",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Vérifier une information dans plusieurs sources, c'est la…",
+     "options": [
+      "recouper",
+      "démentir",
+      "diffuser"
+     ],
+     "answer": 0,
+     "explain": "Recouper = contrastar."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Le porte-parole a ___ la rumeur : elle est fausse.",
+     "options": [
+      "démenti",
+      "signalé",
+      "partagé"
+     ],
+     "answer": 0,
+     "explain": "Démentir = desmentir."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Un site en qui on peut avoir confiance est…",
+     "options": [
+      "fiable",
+      "douteux",
+      "viral"
+     ],
+     "answer": 0,
+     "explain": "Fiable = confiable."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Il accuse son voisin sans la moindre ___. (prueba)",
+     "answers": [
+      "preuve"
+     ],
+     "explain": "La preuve."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Si un message est insultant, tu peux le ___ à la plateforme. (reportar)",
+     "answers": [
+      "signaler"
+     ],
+     "explain": "Signaler."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "L'___ décide quelles publications apparaissent en premier. (programa que ordena)",
+     "answers": [
+      "algorithme"
+     ],
+     "explain": "L'algorithme."
+    },
+    {
+     "id": "E7",
+     "type": "gap",
+     "prompt": "En une nuit, la vidéo est devenue ___. (vista por muchísima gente)",
+     "answers": [
+      "virale"
+     ],
+     "explain": "Concuerda con la vidéo: virale."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Expressions du débat",
+   "instructions": "Elige o completa.",
+   "topic": "e-opinion",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "Quieres conceder algo antes de objetar. Dices:",
+     "options": [
+      "Je vous l'accorde, mais...",
+      "Pas du tout, jamais.",
+      "C'est à vous de voir."
+     ],
+     "answer": 0,
+     "explain": "Conceder y luego matizar."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "Para discrepar con cortesía:",
+     "options": [
+      "Je ne suis pas tout à fait de cet avis.",
+      "Tu dis n'importe quoi.",
+      "Tais-toi un peu."
+     ],
+     "answer": 0,
+     "explain": "Fórmula cortés."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Je suis en ___ d'accord avec vous.",
+     "answers": [
+      "partie"
+     ],
+     "explain": "En partie = en parte."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Tout ___ de l'usage qu'on en fait.",
+     "answers": [
+      "dépend"
+     ],
+     "explain": "Tout dépend de."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "À mon ___, les réseaux ne sont ni bons ni mauvais.",
+     "answers": [
+      "sens"
+     ],
+     "explain": "À mon sens."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "Rien ne prouve que ce ___ vrai.",
+     "answers": [
+      "soit"
+     ],
+     "explain": "Rien ne prouve que + subjonctif."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Remettre en ordre",
+   "instructions": "Ordena las palabras para formar una oración correcta.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Remettez les mots dans l'ordre.",
+     "words": [
+      "c'est",
+      "l'algorithme",
+      "qui",
+      "choisit",
+      "les",
+      "vidéos"
+     ],
+     "answers": [
+      "C'est l'algorithme qui choisit les vidéos."
+     ],
+     "explain": "C'est + sujeto + qui."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Remettez les mots dans l'ordre.",
+     "words": [
+      "ce",
+      "qui",
+      "m'inquiète",
+      "c'est",
+      "la",
+      "désinformation"
+     ],
+     "answers": [
+      "Ce qui m'inquiète, c'est la désinformation."
+     ],
+     "explain": "Ce qui..., c'est."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Remettez les mots dans l'ordre.",
+     "words": [
+      "c'est",
+      "cette",
+      "source",
+      "que",
+      "je",
+      "préfère"
+     ],
+     "answers": [
+      "C'est cette source que je préfère."
+     ],
+     "explain": "COD destacado: que."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Remettez les mots dans l'ordre.",
+     "words": [
+      "ce",
+      "que",
+      "je",
+      "veux",
+      "c'est",
+      "vérifier",
+      "les",
+      "faits"
+     ],
+     "answers": [
+      "Ce que je veux, c'est vérifier les faits."
+     ],
+     "explain": "Ce que + sujeto + verbo, c'est + infinitivo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Remettez les mots dans l'ordre.",
+     "words": [
+      "il",
+      "semble",
+      "que",
+      "ce",
+      "compte",
+      "soit",
+      "faux"
+     ],
+     "answers": [
+      "Il semble que ce compte soit faux."
+     ],
+     "explain": "Il semble que + subjonctif."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Remettez les mots dans l'ordre.",
+     "words": [
+      "le",
+      "ministre",
+      "aurait",
+      "démenti",
+      "la",
+      "rumeur"
+     ],
+     "answers": [
+      "Le ministre aurait démenti la rumeur."
+     ],
+     "explain": "Conditionnel passé de reserva."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduction",
+   "instructions": "Traduce al francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Lo que me molesta es la publicidad.",
+     "answers": [
+      "Ce qui me dérange, c'est la publicité.",
+      "Ce qui me gêne, c'est la publicité.",
+      "Ce qui m'énerve, c'est la publicité.",
+      "Ce qui m'embête, c'est la publicité."
+     ],
+     "explain": "Ce qui + verbo, c'est."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Soy yo quien verificó la información.",
+     "answers": [
+      "C'est moi qui ai vérifié l'information.",
+      "C'est moi qui ai vérifié l'info."
+     ],
+     "explain": "C'est moi qui ai."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Según este periódico, la red social habría perdido usuarios.",
+     "answers": [
+      "Selon ce journal, le réseau social aurait perdu des utilisateurs.",
+      "D'après ce journal, le réseau social aurait perdu des utilisateurs.",
+      "Selon ce journal, le réseau social aurait perdu des usagers.",
+      "D'après ce journal, le réseau social aurait perdu des usagers."
+     ],
+     "explain": "Selon / d'après + conditionnel passé."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Es en internet donde leo las noticias.",
+     "answers": [
+      "C'est sur internet que je lis les nouvelles.",
+      "C'est sur internet que je lis les informations.",
+      "C'est sur internet que je lis les infos.",
+      "C'est sur internet que je lis l'actualité."
+     ],
+     "explain": "C'est... que, no où."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Lo que necesitamos es pensamiento crítico.",
+     "answers": [
+      "Ce dont nous avons besoin, c'est d'esprit critique.",
+      "Ce dont on a besoin, c'est d'esprit critique.",
+      "Ce dont nous avons besoin, c'est d'un esprit critique.",
+      "Ce dont on a besoin, c'est d'un esprit critique."
+     ],
+     "explain": "Avoir besoin de → ce dont..., c'est de."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "No compartas esta publicación.",
+     "answers": [
+      "Ne partage pas cette publication.",
+      "Ne partagez pas cette publication."
+     ],
+     "explain": "Imperativo negativo: ne... pas."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Révision mixte",
+   "instructions": "Ejercicios de toda la unidad, con repaso de unidades anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "C'est la journaliste ___ le maire a refusé de répondre.",
+     "options": [
+      "à qui",
+      "qui",
+      "que"
+     ],
+     "answer": 0,
+     "explain": "Répondre à quelqu'un: à qui."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Ce sont les lecteurs qui ___ (décider) du succès d'un journal. (presente)",
+     "answers": [
+      "décident"
+     ],
+     "explain": "Concuerda con les lecteurs."
+    },
+    {
+     "id": "M3",
+     "type": "fix",
+     "prompt": "C'est nous qui ont trouvé l'erreur.",
+     "answers": [
+      "C'est nous qui avons trouvé l'erreur."
+     ],
+     "explain": "Nous → avons."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Ce qui me surprend le plus, ___ la naïveté du public.",
+     "answers": [
+      "c'est"
+     ],
+     "explain": "Retoma con c'est."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "Un canular est…",
+     "options": [
+      "une fausse information faite pour tromper",
+      "un programme de radio",
+      "un abonnement"
+     ],
+     "answer": 0,
+     "explain": "Canular = engaño."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "¿Qué frase es la más prudente?",
+     "options": [
+      "L'entreprise aurait vendu nos données.",
+      "L'entreprise a vendu nos données, c'est sûr.",
+      "L'entreprise vend nos données, évidemment."
+     ],
+     "answer": 0,
+     "explain": "El conditionnel no afirma."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "(Repaso) Je ne pense pas que cette solution ___ (être) suffisante.",
+     "answers": [
+      "soit"
+     ],
+     "explain": "Opinión negativa → subjonctif."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "(Repaso) Le témoin a déclaré qu'il n'___ rien vu la veille. (avoir)",
+     "answers": [
+      "avait"
+     ],
+     "explain": "Discurso indirecto en pasado: plus-que-parfait."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Las redes sociales, ¿nos informan o nos desinforman? Escribe un texto de opinión de 180 a 250 palabras, con argumentos matizados.",
+   "targets": [
+    "ce qui / ce que…, c'est",
+    "c'est… qui/que",
+    "expresiones para matizar"
+   ],
+   "checklist": [
+    "Al menos dos oraciones con ce qui / ce que / ce dont…, c'est",
+    "Al menos una con c'est… qui o c'est… que",
+    "Una concesión (je vous l'accorde, certes… mais, en partie)",
+    "Una fuente atribuida con selon o d'après",
+    "Conclusión personal",
+    "Entre 180 y 250 palabras"
+   ],
+   "model": "Les réseaux sociaux nous informent-ils vraiment? La question mérite une réponse nuancée. Certes, ils permettent d'apprendre en quelques secondes ce qui se passe à l'autre bout du monde. Lors d'une inondation, par exemple, ce sont souvent des habitants qui publient les premières images. C'est un avantage que la presse traditionnelle ne possède pas toujours.\n\nCependant, ce qui m'inquiète, c'est la vitesse à laquelle les rumeurs circulent. Selon plusieurs chercheurs, une fausse nouvelle spectaculaire serait partagée plus facilement qu'un démenti. De plus, c'est l'algorithme qui choisit les publications que nous voyons, et il préfère celles qui provoquent la colère ou la surprise. Nous finissons alors par lire toujours les mêmes opinions.\n\nFaut-il pour autant fermer tous nos comptes? Je ne le crois pas. Ce dont nous avons besoin, c'est d'esprit critique. Avant de partager un message, on peut vérifier sa date, chercher la source et comparer avec un journal fiable. Cela prend deux minutes.\n\nÀ mon sens, les réseaux ne sont ni bons ni mauvais. Tout dépend de l'usage que nous en faisons, et c'est à chacun de nous que revient la responsabilité de rester vigilant."
+  },
+  {
+   "id": "W2",
+   "prompt": "Viste un rumor falso sobre tu barrio. Escribe al responsable de una radio local (180 a 250 palabras) para aclararlo y proponer una solución.",
+   "targets": [
+    "información no confirmada (conditionnel)",
+    "puesta de relieve",
+    "registro formal"
+   ],
+   "checklist": [
+    "Saludo y despedida formales",
+    "Al menos dos verbos en conditionnel para lo no confirmado",
+    "Una oración con c'est… qui o c'est… que",
+    "Una oración con ce qui o ce que…, c'est",
+    "Una propuesta concreta",
+    "Entre 180 y 250 palabras"
+   ],
+   "model": "Madame, Monsieur,\n\nJe me permets de vous écrire au sujet d'une rumeur qui circule depuis lundi dans mon quartier. D'après un message très partagé, la mairie fermerait la bibliothèque municipale à la fin du mois et le bâtiment serait vendu à une entreprise privée. Une photo montrerait même des cartons devant l'entrée.\n\nOr, j'ai interrogé la directrice de la bibliothèque. C'est elle qui m'a expliqué la situation: l'établissement fermera seulement deux semaines pour repeindre les salles. Quant à la photo, elle daterait de l'année dernière, au moment où de nouveaux livres sont arrivés.\n\nCe qui me préoccupe, c'est que de nombreuses personnes âgées croient ce message et s'inquiètent inutilement. Certaines auraient déjà rendu leurs livres, pensant ne plus pouvoir revenir.\n\nC'est pourquoi je vous propose d'inviter la directrice dans votre émission du matin. Elle pourrait démentir la rumeur et annoncer les dates exactes des travaux. Vous pourriez aussi rappeler aux auditeurs quelques gestes simples pour vérifier une information avant de la transmettre.\n\nIl me semble qu'une intervention rapide éviterait bien des inquiétudes. Je vous remercie de votre attention et vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.\n\nKarim Benali"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Une photo, mille histoires",
+   "intro": "Lee el artículo y contesta.",
+   "paragraphs": [
+    "Un matin de janvier, une image étrange apparaît sur les téléphones des habitants d'une petite ville: on y voit un loup qui traverse la place du marché sous la neige. En quelques heures, la photo est partagée des milliers de fois. Les commentaires se multiplient. Certains parents décident de ne pas envoyer leurs enfants à l'école. Un message affirme même que l'animal aurait attaqué un chien près de la gare.",
+    "Chloé Martin, journaliste au quotidien local, n'y croit pas tout de suite. «Ce qui m'a paru bizarre, c'est la lumière», raconte-t-elle. Sur l'image, les ombres ne vont pas toutes dans la même direction. Et puis, il n'avait pas neigé depuis deux semaines. La jeune femme commence alors son enquête. Elle contacte la police, les services de la mairie et un spécialiste des animaux sauvages. Personne n'a vu de loup et aucun chien n'a été blessé.",
+    "C'est finalement un lecteur qui lui apporte la solution. La place est bien celle de la ville, mais la photo du loup vient d'un parc naturel situé à l'étranger. Quelqu'un a réuni les deux images grâce à un logiciel. L'auteur du montage, un étudiant, explique qu'il voulait seulement amuser ses amis. Il ne pensait pas que son canular deviendrait viral.",
+    "Le journal publie un démenti le lendemain. Pourtant, il sera beaucoup moins partagé que la fausse image. Pourquoi? Selon une professeure spécialiste des médias, ce sont les émotions fortes qui nous poussent à transmettre un message. La peur et la surprise vont vite; la vérification, elle, demande du temps. «Ce dont nous avons besoin, ce n'est pas d'interdire les réseaux, mais d'apprendre à attendre quelques minutes», conseille-t-elle.",
+    "L'histoire a tout de même laissé des traces. Une commerçante de la place raconte que, pendant trois jours, les clients se sont faits rares. Le maire, lui, aurait reçu des dizaines d'appels inquiets. Quant à l'étudiant, il a présenté ses excuses aux habitants. «J'ai compris qu'une blague peut faire peur à des gens qui ne me connaissent pas», reconnaît-il. Il a aussi découvert que supprimer la première publication ne servait presque à rien, puisque des inconnus l'avaient déjà copiée.",
+    "Depuis cette affaire, Chloé anime chaque mois un atelier dans un collège. Les élèves y apprennent à chercher l'origine d'une photo, à observer les détails et à comparer les sources. Ce qu'elle leur répète à chaque séance, c'est qu'une image n'est pas forcément une preuve. Et la première question à se poser reste très simple: qui a intérêt à ce que je la partage?"
+   ],
+   "glossary": [
+    {
+     "en": "le loup",
+     "es": "el lobo"
+    },
+    {
+     "en": "une ombre",
+     "es": "una sombra"
+    },
+    {
+     "en": "blessé",
+     "es": "herido"
+    },
+    {
+     "en": "un logiciel",
+     "es": "un programa informático"
+    },
+    {
+     "en": "le montage",
+     "es": "el montaje"
+    },
+    {
+     "en": "pousser à",
+     "es": "empujar a, incitar a"
+    },
+    {
+     "en": "un atelier",
+     "es": "un taller"
+    },
+    {
+     "en": "avoir intérêt à",
+     "es": "tener interés en, convenirle"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "La photo montre un loup sur la place du marché.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Se ve un lobo cruzando la plaza."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Qu'est-ce qui a d'abord éveillé les doutes de Chloé?",
+     "options": [
+      "La lumière et les ombres",
+      "La taille du chien",
+      "Un appel de la police"
+     ],
+     "answer": 0,
+     "explain": "«Ce qui m'a paru bizarre, c'est la lumière»."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Le loup a réellement attaqué un chien.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Ningún perro resultó herido."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Qui apporte la solution de l'énigme?",
+     "options": [
+      "Un lecteur",
+      "Le maire",
+      "Un spécialiste des animaux"
+     ],
+     "answer": 0,
+     "explain": "«C'est finalement un lecteur qui...»."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Le démenti a eu moins de succès que la fausse photo.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Se compartió mucho menos."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Selon la professeure, ce sont les ___ fortes qui nous poussent à transmettre un message.",
+     "answers": [
+      "émotions"
+     ],
+     "explain": "Ver el cuarto párrafo."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Que conseille la professeure?",
+     "options": [
+      "Attendre avant de partager",
+      "Interdire les réseaux",
+      "Ne plus lire les journaux"
+     ],
+     "answer": 0,
+     "explain": "Aprender a esperar unos minutos."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Débat à la radio",
+   "intro": "Escucha la conversación entre una presentadora y dos invitados. Puedes repetirla.",
+   "lines": [
+    {
+     "who": "Inès",
+     "voice": "glassy",
+     "text": "Bonsoir à tous. Ce soir, nous parlons des réseaux sociaux et de l'information. Thomas, vous êtes enseignant. Qu'est-ce qui vous préoccupe?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Ce qui me préoccupe, c'est que mes élèves lisent les titres, mais rarement les articles."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Je ne suis pas tout à fait de cet avis. Beaucoup de jeunes vérifient les informations, bien plus que leurs parents."
+    },
+    {
+     "who": "Inès",
+     "voice": "glassy",
+     "text": "Vous avez des preuves, Chloé?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "D'après une petite enquête que j'ai menée dans ma ville, sept jeunes sur dix consultent une deuxième source."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "C'est ce qu'ils disent. Mais il semble que la réalité soit un peu différente."
+    },
+    {
+     "who": "Inès",
+     "voice": "glassy",
+     "text": "Alors, à qui la faute? Aux plateformes?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "En partie. C'est l'algorithme qui met en avant les messages les plus choquants."
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Je vous l'accorde. Pourtant, c'est nous qui décidons de les partager."
+    },
+    {
+     "who": "Inès",
+     "voice": "glassy",
+     "text": "Que proposez-vous, concrètement?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Ce dont l'école a besoin, c'est d'une heure par semaine consacrée aux médias."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Et moi, ce que je voudrais, ce sont des plateformes plus transparentes."
+    },
+    {
+     "who": "Inès",
+     "voice": "glassy",
+     "text": "Merci à tous les deux. Le débat continue sur notre site."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Quelle est la profession de Thomas?",
+     "options": [
+      "Enseignant",
+      "Journaliste",
+      "Informaticien"
+     ],
+     "answer": 0,
+     "explain": "La presentadora lo dice."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Selon Thomas, ses élèves lisent surtout…",
+     "options": [
+      "les titres",
+      "les articles entiers",
+      "les démentis"
+     ],
+     "answer": 0,
+     "explain": "Leen los titulares."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Chloé est entièrement d'accord avec Thomas.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "No comparte del todo su opinión."
+    },
+    {
+     "id": "L4",
+     "type": "gap",
+     "prompt": "Dans l'enquête de Chloé, sept jeunes sur ___ consultent une deuxième source.",
+     "answers": [
+      "dix",
+      "10"
+     ],
+     "explain": "Siete de cada diez."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Qu'est-ce que Thomas demande pour l'école?",
+     "options": [
+      "Une heure par semaine sur les médias",
+      "L'interdiction des téléphones",
+      "Plus de journaux gratuits"
+     ],
+     "answer": 0,
+     "explain": "Una hora semanal."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Que voudrait Chloé?",
+     "options": [
+      "Des plateformes plus transparentes",
+      "Fermer les plateformes",
+      "Un nouvel algorithme à l'école"
+     ],
+     "answer": 0,
+     "explain": "Plataformas más transparentes."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "C'est nous qui décidons de les partager.",
+     "answers": [
+      "C'est nous qui décidons de les partager."
+     ],
+     "explain": "C'est nous qui + verbo en 1a del plural."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Ce qui me préoccupe, c'est la désinformation.",
+     "answers": [
+      "Ce qui me préoccupe, c'est la désinformation."
+     ],
+     "explain": "Ce qui..., c'est."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Il semble que la réalité soit un peu différente.",
+     "answers": [
+      "Il semble que la réalité soit un peu différente."
+     ],
+     "explain": "Il semble que + subjonctif."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Je ne suis pas tout à fait de cet avis.",
+     "answers": [
+      "Je ne suis pas tout à fait de cet avis."
+     ],
+     "explain": "Fórmula de desacuerdo cortés."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Explica cómo te informas y qué fuentes te parecen confiables.",
+     "questions": [
+      "Comment est-ce que vous vous informez?",
+      "Qu'est-ce qui vous paraît le plus fiable?",
+      "Qu'est-ce qui vous agace dans les médias?"
+     ],
+     "model": "En général, c'est le matin que je m'informe. J'écoute une émission de radio, puis je lis les gros titres sur mon téléphone. Ce qui me paraît le plus fiable, ce sont les enquêtes longues, parce que les sources sont indiquées. En revanche, ce qui m'agace, c'est la publicité et les titres exagérés.",
+     "checklist": [
+      "Una oración con c'est… que",
+      "Una con ce qui…, c'est / ce sont",
+      "Una razón con parce que",
+      "Vocabulario de medios"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Cuenta un rumor o una noticia falsa que hayas visto y cómo se descubrió.",
+     "questions": [
+      "Quelle fausse information avez-vous vue?",
+      "Qui l'avait publiée?",
+      "Comment a-t-on découvert la vérité?"
+     ],
+     "model": "L'année dernière, un message affirmait que l'eau de la ville serait dangereuse. Beaucoup de voisins ont acheté des bouteilles. C'est ma tante qui a appelé la mairie. En réalité, c'était un canular: la photo venait d'un autre pays.",
+     "checklist": [
+      "Conditionnel para lo no confirmado",
+      "C'est… qui",
+      "Tiempos del pasado",
+      "Palabras como rumeur, canular o démentir"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Debate: ¿habría que limitar las redes sociales para los menores? Matiza tu opinión.",
+     "questions": [
+      "Faut-il limiter les réseaux sociaux pour les jeunes?",
+      "Quels sont les risques?",
+      "Que proposez-vous?"
+     ],
+     "model": "Je suis en partie d'accord avec cette idée. Je vous l'accorde, il y a des risques, comme le harcèlement en ligne. Cependant, interdire ne suffit pas. Ce dont les jeunes ont besoin, c'est d'adultes qui leur expliquent comment protéger leurs données. Tout dépend de l'âge et de l'usage.",
+     "checklist": [
+      "Una concesión",
+      "Ce dont…, c'est",
+      "Una propuesta",
+      "Una expresión para matizar (en partie, tout dépend de)"
+     ]
+    }
+   ],
+   "repeat": [
+    "C'est moi qui ai vérifié l'information.",
+    "Ce qui m'inquiète, c'est la vitesse des rumeurs.",
+    "C'est une infox, c'est évident.",
+    "C'est sur ce réseau que tout a commencé.",
+    "Ce qu'il faut retenir, c'est qu'il faut vérifier.",
+    "Il semble que ce soit un canular."
+   ]
+  }
+ }
+}

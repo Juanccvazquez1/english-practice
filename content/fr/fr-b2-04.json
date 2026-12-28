@@ -1,0 +1,1395 @@
+{
+ "id": "fr-b2-04",
+ "level": "B2",
+ "n": 4,
+ "title": "Rapporter des propos",
+ "goals": [
+  "Contar en pasado lo que alguien dijo, con la concordancia de tiempos.",
+  "Adaptar los marcadores de tiempo y lugar (la veille, le lendemain…).",
+  "Reportar preguntas y órdenes sin calcar el español.",
+  "Elegir verbos introductores precisos: affirmer, prétendre, reconnaître…",
+  "Hablar de salud pública y de su impacto en la sociedad."
+ ],
+ "learn": [
+  {
+   "id": "g-concordance",
+   "kind": "grammar",
+   "title": "Discurso indirecto en pasado: concordancia de tiempos",
+   "html": "<p>Cuando el verbo que introduce las palabras está en pasado (<em>il a dit, elle a expliqué, ils affirmaient</em>), los tiempos de la frase reportada \"retroceden\", igual que en español.</p><table><thead><tr><th>Estilo directo</th><th>Estilo indirecto</th></tr></thead><tbody><tr><td>présent: « Je <strong>dors</strong> mal. »</td><td>imparfait: Il a dit qu'il <strong>dormait</strong> mal.</td></tr><tr><td>passé composé: « J'<strong>ai consulté</strong> un médecin. »</td><td>plus-que-parfait: Il a dit qu'il <strong>avait consulté</strong> un médecin.</td></tr><tr><td>futur simple: « Je <strong>reviendrai</strong>. »</td><td>conditionnel présent: Il a dit qu'il <strong>reviendrait</strong>.</td></tr><tr><td>futur proche: « Je <strong>vais</strong> arrêter. »</td><td><strong>aller</strong> en imparfait: Il a dit qu'il <strong>allait</strong> arrêter.</td></tr><tr><td>imparfait / plus-que-parfait / conditionnel</td><td>no cambian</td></tr></tbody></table><p>Si la información sigue siendo válida hoy, en la lengua hablada a veces se conserva el presente, pero en un relato o una noticia se hace la concordancia.</p>",
+   "watch": [
+    {
+     "wrong": "Elle a dit qu'elle viendra le lendemain.",
+     "right": "Elle a dit qu'elle viendrait le lendemain.",
+     "why": "Con un introductor en pasado, el futuro se vuelve condicional."
+    },
+    {
+     "wrong": "Il a dit qu'il avait 40 ans l'année prochaine.",
+     "right": "Il a dit qu'il aurait 40 ans l'année suivante.",
+     "why": "Un futuro se reporta con condicional y el marcador de tiempo cambia."
+    },
+    {
+     "wrong": "Il a expliqué que il était fatigué.",
+     "right": "Il a expliqué qu'il était fatigué.",
+     "why": "Que se elide delante de vocal: qu'il, qu'elle."
+    }
+   ]
+  },
+  {
+   "id": "g-reperes",
+   "kind": "grammar",
+   "title": "Marcadores de tiempo y lugar",
+   "html": "<p>Como se cuenta desde otro momento, también cambian las referencias de tiempo y lugar.</p><table><thead><tr><th>Directo</th><th>Indirecto</th></tr></thead><tbody><tr><td>aujourd'hui</td><td>ce jour-là</td></tr><tr><td>ce soir</td><td>ce soir-là</td></tr><tr><td>maintenant</td><td>à ce moment-là</td></tr><tr><td>hier</td><td>la veille</td></tr><tr><td>avant-hier</td><td>l'avant-veille</td></tr><tr><td>demain</td><td>le lendemain</td></tr><tr><td>après-demain</td><td>le surlendemain</td></tr><tr><td>la semaine prochaine</td><td>la semaine suivante</td></tr><tr><td>le mois dernier</td><td>le mois précédent</td></tr><tr><td>il y a deux jours</td><td>deux jours plus tôt</td></tr><tr><td>dans trois jours</td><td>trois jours plus tard</td></tr><tr><td>ici</td><td>là</td></tr></tbody></table><p>Ejemplo: « Je suis passé à l'hôpital hier. » → Il a dit qu'il était passé à l'hôpital <strong>la veille</strong>.</p>",
+   "watch": [
+    {
+     "wrong": "Elle m'a dit qu'elle partait le demain.",
+     "right": "Elle m'a dit qu'elle partait le lendemain.",
+     "why": "El día siguiente es le lendemain; demain no lleva artículo aquí."
+    },
+    {
+     "wrong": "Il a dit qu'il avait mal dormi la nuit avant.",
+     "right": "Il a dit qu'il avait mal dormi la veille.",
+     "why": "La forma natural para el día o la noche anterior es la veille."
+    }
+   ]
+  },
+  {
+   "id": "g-questions-ordres",
+   "kind": "grammar",
+   "title": "Preguntas y órdenes reportadas",
+   "html": "<p>En las preguntas indirectas no hay inversión, ni <em>est-ce que</em>, ni signo de interrogación.</p><table><thead><tr><th>Directo</th><th>Indirecto</th></tr></thead><tbody><tr><td>« Fumez-vous ? » (sí/no)</td><td>Il m'a demandé <strong>si</strong> je fumais.</td></tr><tr><td>« Qu'est-ce que vous mangez ? »</td><td>Il m'a demandé <strong>ce que</strong> je mangeais.</td></tr><tr><td>« Qu'est-ce qui vous inquiète ? »</td><td>Il m'a demandé <strong>ce qui</strong> m'inquiétait.</td></tr><tr><td>« Où habitez-vous ? »</td><td>Il m'a demandé <strong>où</strong> j'habitais.</td></tr><tr><td>« Reposez-vous ! »</td><td>Il m'a dit <strong>de</strong> me reposer.</td></tr><tr><td>« Ne fumez pas ! »</td><td>Il m'a dit <strong>de ne pas</strong> fumer.</td></tr></tbody></table><p><em>Si</em> solo se elide delante de <em>il / ils</em>: <strong>s'il</strong>, pero <strong>si elle</strong>.</p>",
+   "watch": [
+    {
+     "wrong": "Il m'a demandé qu'est-ce que je voulais.",
+     "right": "Il m'a demandé ce que je voulais.",
+     "why": "Qu'est-ce que se convierte en ce que."
+    },
+    {
+     "wrong": "Le médecin m'a dit que je me repose.",
+     "right": "Le médecin m'a dit de me reposer.",
+     "why": "La orden no se calca con que + verbo como en español: se usa de + infinitivo."
+    },
+    {
+     "wrong": "Il a demandé de ne fumer pas.",
+     "right": "Il a demandé de ne pas fumer.",
+     "why": "Con infinitivo, ne pas va junto, delante del verbo."
+    }
+   ]
+  },
+  {
+   "id": "v-verbes",
+   "kind": "vocab",
+   "title": "Verbos para reportar",
+   "words": [
+    {
+     "id": "w-verbes-01",
+     "en": "affirmer",
+     "es": "afirmar",
+     "example": "Le ministre a affirmé que la situation était stable."
+    },
+    {
+     "id": "w-verbes-02",
+     "en": "prétendre",
+     "es": "afirmar (sin pruebas), asegurar",
+     "example": "Il prétendait qu'il n'avait jamais été malade."
+    },
+    {
+     "id": "w-verbes-03",
+     "en": "reconnaître",
+     "es": "reconocer, admitir",
+     "example": "Elle a reconnu qu'elle s'était trompée."
+    },
+    {
+     "id": "w-verbes-04",
+     "en": "avouer",
+     "es": "confesar",
+     "example": "Il a avoué qu'il ne faisait aucun exercice."
+    },
+    {
+     "id": "w-verbes-05",
+     "en": "ajouter",
+     "es": "añadir",
+     "example": "La chercheuse a ajouté que l'étude continuait."
+    },
+    {
+     "id": "w-verbes-06",
+     "en": "préciser",
+     "es": "precisar, aclarar",
+     "example": "Il a précisé que le vaccin serait gratuit."
+    },
+    {
+     "id": "w-verbes-07",
+     "en": "expliquer",
+     "es": "explicar",
+     "example": "Elle a expliqué qu'elle dormait très peu."
+    },
+    {
+     "id": "w-verbes-08",
+     "en": "annoncer",
+     "es": "anunciar",
+     "example": "La mairie a annoncé qu'un centre de santé ouvrirait."
+    },
+    {
+     "id": "w-verbes-09",
+     "en": "assurer",
+     "es": "asegurar, garantizar",
+     "example": "Le médecin m'a assuré que ce n'était pas grave."
+    },
+    {
+     "id": "w-verbes-10",
+     "en": "promettre",
+     "es": "prometer",
+     "example": "J'ai promis que je reviendrais."
+    },
+    {
+     "id": "w-verbes-11",
+     "en": "nier",
+     "es": "negar",
+     "example": "Il a nié toute responsabilité."
+    },
+    {
+     "id": "w-verbes-12",
+     "en": "se demander",
+     "es": "preguntarse",
+     "example": "Je me demandais si c'était vrai."
+    },
+    {
+     "id": "w-verbes-13",
+     "en": "déclarer",
+     "es": "declarar",
+     "example": "Le syndicat a déclaré que les hôpitaux manquaient de personnel."
+    },
+    {
+     "id": "w-verbes-14",
+     "en": "répliquer",
+     "es": "replicar",
+     "example": "Elle a répliqué que ce n'était pas son problème."
+    }
+   ]
+  },
+  {
+   "id": "v-sante",
+   "kind": "vocab",
+   "title": "Salud y sociedad",
+   "words": [
+    {
+     "id": "w-sante-01",
+     "en": "la santé publique",
+     "es": "la salud pública",
+     "example": "La santé publique concerne tout le monde."
+    },
+    {
+     "id": "w-sante-02",
+     "en": "un soignant",
+     "es": "un trabajador de la salud",
+     "example": "Les soignants sont épuisés."
+    },
+    {
+     "id": "w-sante-03",
+     "en": "les soins (m.)",
+     "es": "la atención médica",
+     "example": "L'accès aux soins reste inégal."
+    },
+    {
+     "id": "w-sante-04",
+     "en": "une maladie",
+     "es": "una enfermedad",
+     "example": "C'est une maladie fréquente."
+    },
+    {
+     "id": "w-sante-05",
+     "en": "un dépistage",
+     "es": "una prueba de detección",
+     "example": "Le dépistage est gratuit après 50 ans."
+    },
+    {
+     "id": "w-sante-06",
+     "en": "une ordonnance",
+     "es": "una receta médica",
+     "example": "Sans ordonnance, pas de médicament."
+    },
+    {
+     "id": "w-sante-07",
+     "en": "un médecin traitant",
+     "es": "un médico de cabecera",
+     "example": "J'ai appelé mon médecin traitant."
+    },
+    {
+     "id": "w-sante-08",
+     "en": "la prévention",
+     "es": "la prevención",
+     "example": "La prévention coûte moins cher que les soins."
+    },
+    {
+     "id": "w-sante-09",
+     "en": "le sommeil",
+     "es": "el sueño (dormir)",
+     "example": "Le manque de sommeil abîme la mémoire."
+    },
+    {
+     "id": "w-sante-10",
+     "en": "la malbouffe",
+     "es": "la comida chatarra",
+     "example": "La malbouffe favorise l'obésité."
+    },
+    {
+     "id": "w-sante-11",
+     "en": "un désert médical",
+     "es": "una zona sin médicos",
+     "example": "Ce village est un désert médical."
+    },
+    {
+     "id": "w-sante-12",
+     "en": "une enquête",
+     "es": "una encuesta, investigación",
+     "example": "Une enquête montre que les jeunes dorment moins."
+    },
+    {
+     "id": "w-sante-13",
+     "en": "une pénurie",
+     "es": "una escasez",
+     "example": "Il y a une pénurie d'infirmières."
+    },
+    {
+     "id": "w-sante-14",
+     "en": "l'espérance de vie (f.)",
+     "es": "la esperanza de vida",
+     "example": "L'espérance de vie a augmenté."
+    }
+   ]
+  },
+  {
+   "id": "e-rapporter",
+   "kind": "expressions",
+   "title": "Expresiones para transmitir información",
+   "html": "<table><thead><tr><th>Función</th><th>Expresión</th></tr></thead><tbody><tr><td>Citar una fuente</td><td><strong>D'après</strong> le médecin, ... / <strong>Selon</strong> une enquête, ...</td></tr><tr><td>Transmitir un mensaje</td><td>Elle m'a chargé de vous dire que...</td></tr><tr><td>Resumir</td><td>En gros, il a expliqué que...</td></tr><tr><td>Poner en duda</td><td>Il prétend que..., mais rien ne le prouve.</td></tr><tr><td>Confirmar lo oído</td><td>On m'a dit que... C'est vrai ?</td></tr><tr><td>Admitir</td><td>J'avoue que... / Je reconnais que...</td></tr></tbody></table><p><em>Selon</em> y <em>d'après</em> van seguidos de un nombre, sin <em>que</em>: <em>Selon les experts, le stress augmente.</em></p>",
+   "watch": [
+    {
+     "wrong": "Selon que les experts, c'est faux.",
+     "right": "Selon les experts, c'est faux.",
+     "why": "Selon (según) no lleva que delante de un nombre."
+    }
+   ]
+  },
+  {
+   "id": "s-accord",
+   "kind": "strategy",
+   "title": "Pronunciación: las terminaciones -ais, -ait, -aient y el condicional",
+   "html": "<p>En el discurso indirecto abundan el imparfait y el conditionnel. <em>-ais, -ait, -aient</em> suenan igual: <em>il dormait / ils dormaient</em>.</p><table><thead><tr><th>Contraste</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Imparfait vs. condicional: la <strong>r</strong> marca la diferencia</td><td>je dormais / je dormirais</td></tr><tr><td>Futuro vs. condicional: <em>-ai</em> (é cerrada) vs. <em>-ais</em> (è abierta, en habla cuidada)</td><td>je viendrai / je viendrais</td></tr><tr><td>La <em>-ent</em> verbal es muda</td><td>ils affirmaient suena como il affirmait</td></tr><tr><td>Liaison con <em>ils</em> + vocal</td><td>ils‿avaient (suena z)</td></tr></tbody></table>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Cambia el tiempo verbal",
+   "instructions": "Completa en estilo indirecto, con concordancia en pasado.",
+   "topic": "g-concordance",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "« Je dors mal. » → Il a dit qu'il ___ (dormir) mal.",
+     "answers": [
+      "dormait"
+     ],
+     "explain": "Présent → imparfait."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "« J'ai pris rendez-vous. » → Elle a expliqué qu'elle ___ (prendre) rendez-vous.",
+     "answers": [
+      "avait pris"
+     ],
+     "explain": "Passé composé → plus-que-parfait."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "« Je ferai du sport. » → Il a promis qu'il ___ (faire) du sport.",
+     "answers": [
+      "ferait"
+     ],
+     "explain": "Futur → conditionnel présent."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "« Nous allons fermer le service. » → Ils ont annoncé qu'ils ___ (aller) fermer le service.",
+     "answers": [
+      "allaient"
+     ],
+     "explain": "Futur proche: aller en imparfait."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "« Les patients sont arrivés tôt. » → L'infirmière a précisé que les patients ___ (arriver) tôt.",
+     "answers": [
+      "étaient arrivés"
+     ],
+     "explain": "Arriver usa être y concuerda en plural."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "« J'étais très stressé. » → Il a reconnu qu'il...",
+     "options": [
+      "était très stressé.",
+      "a été très stressé demain.",
+      "sera très stressé."
+     ],
+     "answer": 0,
+     "explain": "El imparfait no cambia."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Elle a assuré qu'elle viendra le lendemain.",
+     "answers": [
+      "Elle a assuré qu'elle viendrait le lendemain."
+     ],
+     "explain": "Futuro reportado en pasado: conditionnel."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Tiempo y lugar",
+   "instructions": "Elige o completa el marcador correcto.",
+   "topic": "g-reperes",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "« Je vais mieux aujourd'hui. » → Elle a dit qu'elle allait mieux...",
+     "options": [
+      "ce jour-là.",
+      "demain.",
+      "la veille."
+     ],
+     "answer": 0,
+     "explain": "Aujourd'hui → ce jour-là."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "« Je suis tombé malade hier. » → Il a dit qu'il était tombé malade la ___.",
+     "answers": [
+      "veille"
+     ],
+     "explain": "Hier → la veille."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "« Je vous appellerai demain. » → Le médecin a dit qu'il m'appellerait le ___.",
+     "answers": [
+      "lendemain"
+     ],
+     "explain": "Demain → le lendemain."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "« Le centre ouvrira la semaine prochaine. » → La mairie a annoncé que le centre ouvrirait...",
+     "options": [
+      "la semaine suivante.",
+      "la semaine précédente.",
+      "la semaine dernière."
+     ],
+     "answer": 0,
+     "explain": "La semaine prochaine → la semaine suivante."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "« J'ai été opéré il y a trois jours. » → Il a expliqué qu'il avait été opéré...",
+     "options": [
+      "trois jours plus tôt.",
+      "dans trois jours.",
+      "trois jours plus tard."
+     ],
+     "answer": 0,
+     "explain": "Il y a → plus tôt."
+    },
+    {
+     "id": "B6",
+     "type": "gap",
+     "prompt": "« Je travaille beaucoup en ce moment. » → Elle a avoué qu'elle travaillait beaucoup à ce ___-là.",
+     "answers": [
+      "moment"
+     ],
+     "explain": "Maintenant / en ce moment → à ce moment-là."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Il a dit qu'il se ferait vacciner le demain.",
+     "answers": [
+      "Il a dit qu'il se ferait vacciner le lendemain."
+     ],
+     "explain": "El día siguiente: le lendemain."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Preguntas indirectas",
+   "instructions": "Completa con si, ce que, ce qui o la palabra interrogativa.",
+   "topic": "g-questions-ordres",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "« Fumez-vous ? » → Le médecin m'a demandé ___ je fumais.",
+     "answers": [
+      "si"
+     ],
+     "explain": "Pregunta de sí o no → si."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "« Qu'est-ce que vous mangez le matin ? » → Elle m'a demandé ___ je mangeais le matin.",
+     "answers": [
+      "ce que"
+     ],
+     "explain": "Qu'est-ce que → ce que."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "« Qu'est-ce qui vous inquiète ? » → Il m'a demandé ___ m'inquiétait.",
+     "answers": [
+      "ce qui"
+     ],
+     "explain": "Sujeto de cosa → ce qui."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "« Il dort assez ? » → Elle a demandé...",
+     "options": [
+      "s'il dormait assez.",
+      "si il dormait assez.",
+      "qu'il dormait assez ?"
+     ],
+     "answer": 0,
+     "explain": "Si + il → s'il."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "« Depuis quand avez-vous mal ? » → Il a demandé depuis ___ j'avais mal.",
+     "answers": [
+      "quand"
+     ],
+     "explain": "Se conserva la palabra interrogativa."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Il m'a demandé qu'est-ce que je prenais comme médicaments.",
+     "answers": [
+      "Il m'a demandé ce que je prenais comme médicaments."
+     ],
+     "explain": "En indirecto: ce que."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Elle a voulu savoir où est-ce que j'habitais.",
+     "answers": [
+      "Elle a voulu savoir où j'habitais."
+     ],
+     "explain": "Sin est-ce que en la pregunta indirecta."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Órdenes y consejos",
+   "instructions": "Pasa la orden al estilo indirecto.",
+   "topic": "g-questions-ordres",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "« Reposez-vous ! » → Il m'a dit de ___ reposer.",
+     "answers": [
+      "me"
+     ],
+     "explain": "El pronominal concuerda con quien recibe la orden."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "« Ne fumez plus ! » → Le médecin m'a demandé de ne ___ fumer.",
+     "answers": [
+      "plus"
+     ],
+     "explain": "Ne plus junto, delante del infinitivo."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "« Buvez de l'eau. » → L'infirmière nous a conseillé...",
+     "options": [
+      "de boire de l'eau.",
+      "que buvez de l'eau.",
+      "à boire de l'eau."
+     ],
+     "answer": 0,
+     "explain": "Conseiller de + infinitivo."
+    },
+    {
+     "id": "D4",
+     "type": "fix",
+     "prompt": "Il m'a dit que je prenne ce médicament.",
+     "answers": [
+      "Il m'a dit de prendre ce médicament."
+     ],
+     "explain": "Orden reportada: de + infinitivo."
+    },
+    {
+     "id": "D5",
+     "type": "fix",
+     "prompt": "Elle nous a demandé de ne toucher pas le matériel.",
+     "answers": [
+      "Elle nous a demandé de ne pas toucher le matériel.",
+      "Elle nous a demandé de ne pas toucher au matériel."
+     ],
+     "explain": "Ne pas delante del infinitivo."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "« Revenez dans un mois. » → Il m'a dit ___ revenir un mois plus tard.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Dire de + infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Verbos para reportar",
+   "instructions": "Elige el verbo que mejor conviene.",
+   "topic": "v-verbes",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "« Oui, c'est vrai, je me suis trompé. » Il...",
+     "options": [
+      "a reconnu son erreur.",
+      "a nié son erreur.",
+      "s'est demandé son erreur."
+     ],
+     "answer": 0,
+     "explain": "Reconnaître: admitir."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Il dit qu'il guérit tout avec du citron, sans aucune preuve. Il...",
+     "options": [
+      "prétend guérir tout avec du citron.",
+      "avoue guérir tout avec du citron.",
+      "nie guérir tout avec du citron."
+     ],
+     "answer": 0,
+     "explain": "Prétendre: afirmar algo dudoso."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "« Je n'ai rien fait ! » → Il a ___ (nier) toute responsabilité.",
+     "answers": [
+      "nié"
+     ],
+     "explain": "Passé composé de nier."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "« Est-ce que c'est grave ? » pensais-je. → Je me ___ (demander, imparfait) si c'était grave.",
+     "answers": [
+      "demandais"
+     ],
+     "explain": "Se demander: preguntarse."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Après sa première phrase, elle a complété : « Et ce sera gratuit. » Elle...",
+     "options": [
+      "a ajouté que ce serait gratuit.",
+      "a nié que ce serait gratuit.",
+      "a demandé si c'était gratuit."
+     ],
+     "answer": 0,
+     "explain": "Ajouter: añadir."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "« Je reviendrai, c'est sûr. » → Il a ___ (promettre) qu'il reviendrait.",
+     "answers": [
+      "promis"
+     ],
+     "explain": "Participio de promettre: promis."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Salud y sociedad",
+   "instructions": "Completa con el vocabulario de la unidad.",
+   "topic": "v-sante",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "Un village où il n'y a presque plus de médecins est...",
+     "options": [
+      "un désert médical.",
+      "un dépistage.",
+      "une ordonnance."
+     ],
+     "answer": 0,
+     "explain": "Désert médical: zona sin médicos."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Le pharmacien ne peut pas me le donner sans ___ du médecin (receta).",
+     "answers": [
+      "ordonnance",
+      "une ordonnance"
+     ],
+     "explain": "Une ordonnance: receta."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "Le manque d'infirmières est...",
+     "options": [
+      "une pénurie.",
+      "une prévention.",
+      "une enquête."
+     ],
+     "answer": 0,
+     "explain": "Pénurie: escasez."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Les médecins, les infirmières et les aides sont des ___ (trabajadores de la salud).",
+     "answers": [
+      "soignants"
+     ],
+     "explain": "Un soignant."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "Un examen pour découvrir une maladie avant les symptômes, c'est...",
+     "options": [
+      "un dépistage.",
+      "la malbouffe.",
+      "un soin à domicile."
+     ],
+     "answer": 0,
+     "explain": "Dépistage: detección."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "L'___ de vie a beaucoup augmenté au vingtième siècle.",
+     "answers": [
+      "espérance"
+     ],
+     "explain": "Espérance de vie."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Forma frases correctas.",
+   "topic": "g-questions-ordres",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "demandé",
+      "Il",
+      "m'a",
+      "si",
+      "bien",
+      "je",
+      "dormais"
+     ],
+     "answers": [
+      "Il m'a demandé si je dormais bien."
+     ],
+     "explain": "Si + sujeto + verbo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "a",
+      "Elle",
+      "dit",
+      "de",
+      "pas",
+      "ne",
+      "s'inquiéter",
+      "lui"
+     ],
+     "answers": [
+      "Elle lui a dit de ne pas s'inquiéter."
+     ],
+     "explain": "De ne pas + infinitivo."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ont",
+      "Ils",
+      "que",
+      "annoncé",
+      "l'hôpital",
+      "fermerait"
+     ],
+     "answers": [
+      "Ils ont annoncé que l'hôpital fermerait."
+     ],
+     "explain": "Futuro → condicional."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ce",
+      "a",
+      "que",
+      "Il",
+      "demandé",
+      "nous",
+      "voulions"
+     ],
+     "answers": [
+      "Il a demandé ce que nous voulions."
+     ],
+     "explain": "Ce que + sujeto + verbo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "avait",
+      "a",
+      "Il",
+      "qu'il",
+      "reconnu",
+      "menti"
+     ],
+     "answers": [
+      "Il a reconnu qu'il avait menti."
+     ],
+     "explain": "Anterioridad: plus-que-parfait."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "viendrait",
+      "Elle",
+      "qu'elle",
+      "a",
+      "le",
+      "promis",
+      "lendemain"
+     ],
+     "answers": [
+      "Elle a promis qu'elle viendrait le lendemain."
+     ],
+     "explain": "Conditionnel y lendemain."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Escribe en francés.",
+   "topic": "g-concordance",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Él dijo que estaba enfermo.",
+     "answers": [
+      "Il a dit qu'il était malade."
+     ],
+     "explain": "Presente reportado → imparfait."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Ella explicó que había dormido mal.",
+     "answers": [
+      "Elle a expliqué qu'elle avait mal dormi."
+     ],
+     "explain": "Plus-que-parfait; mal va antes del participio."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "El médico me preguntó si fumaba.",
+     "answers": [
+      "Le médecin m'a demandé si je fumais.",
+      "Le docteur m'a demandé si je fumais."
+     ],
+     "explain": "Si + imparfait."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Me dijo que descansara.",
+     "answers": [
+      "Il m'a dit de me reposer.",
+      "Elle m'a dit de me reposer."
+     ],
+     "explain": "De + infinitivo."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Prometieron que el centro abriría la semana siguiente.",
+     "answers": [
+      "Ils ont promis que le centre ouvrirait la semaine suivante.",
+      "Elles ont promis que le centre ouvrirait la semaine suivante."
+     ],
+     "explain": "Conditionnel y la semaine suivante."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Según una encuesta, los jóvenes duermen menos.",
+     "answers": [
+      "Selon une enquête, les jeunes dorment moins.",
+      "D'après une enquête, les jeunes dorment moins.",
+      "Selon un sondage, les jeunes dorment moins.",
+      "D'après un sondage, les jeunes dorment moins."
+     ],
+     "explain": "Selon / d'après sin que."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Mezcla de la unidad y de unidades anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "« Avez-vous des allergies ? » → Elle m'a demandé ___ j'avais des allergies.",
+     "answers": [
+      "si"
+     ],
+     "explain": "Pregunta cerrada → si."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "« J'irai chez le dentiste. » → Il a dit qu'il ___ (aller) chez le dentiste.",
+     "answers": [
+      "irait"
+     ],
+     "explain": "Conditionnel de aller: irait."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "« Qu'est-ce qui se passe ? » → Il a demandé...",
+     "options": [
+      "ce qui se passait.",
+      "ce que se passait.",
+      "qu'est-ce qui se passait."
+     ],
+     "answer": 0,
+     "explain": "Ce qui es sujeto."
+    },
+    {
+     "id": "M4",
+     "type": "translate",
+     "prompt": "Ella admitió que se había equivocado.",
+     "answers": [
+      "Elle a reconnu qu'elle s'était trompée.",
+      "Elle a admis qu'elle s'était trompée.",
+      "Elle a avoué qu'elle s'était trompée."
+     ],
+     "explain": "Plus-que-parfait pronominal con concordancia."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "Il a affirmé qu'il a vu le médecin la veille.",
+     "answers": [
+      "Il a affirmé qu'il avait vu le médecin la veille."
+     ],
+     "explain": "La veille exige plus-que-parfait."
+    },
+    {
+     "id": "M6",
+     "type": "fix",
+     "prompt": "Le directeur a dit de que les patients attendent.",
+     "answers": [
+      "Le directeur a dit que les patients attendaient.",
+      "Le directeur a dit aux patients d'attendre."
+     ],
+     "explain": "Dire que (información) o dire de (orden), nunca de que."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Je ne pense pas que ce traitement ___ (être) efficace.",
+     "answers": [
+      "soit"
+     ],
+     "explain": "Repaso: opinión negativa + subjonctif."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "De nouveaux centres de santé seront construits ___ la région. (por)",
+     "answers": [
+      "par"
+     ],
+     "explain": "Repaso: agente de la voz pasiva con par."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Cuenta en estilo indirecto una consulta médica (real o inventada): qué te preguntó el médico, qué respondiste y qué te recomendó. Entre 180 y 250 palabras.",
+   "targets": [
+    "concordancia de tiempos",
+    "preguntas indirectas",
+    "órdenes con de + infinitivo"
+   ],
+   "checklist": [
+    "Al menos dos preguntas indirectas (si, ce que, depuis quand…)",
+    "Al menos un verbo en plus-que-parfait y uno en conditionnel",
+    "Dos consejos con de + infinitivo (uno negativo)",
+    "Al menos tres verbos introductores distintos",
+    "Marcadores adaptados (la veille, le lendemain…)",
+    "Entre 180 y 250 palabras"
+   ],
+   "model": "La semaine dernière, je suis allé voir ma médecin traitante parce que je me sentais épuisé depuis plusieurs semaines. Elle m'a d'abord demandé depuis quand j'avais ce problème. J'ai répondu que la fatigue avait commencé au début du mois, après un gros projet au travail. Ensuite, elle a voulu savoir ce que je mangeais et si je dormais suffisamment. J'ai avoué que je sautais souvent le petit-déjeuner et que, la veille, je m'étais couché à deux heures du matin. Elle m'a aussi demandé si je faisais du sport. J'ai reconnu que j'avais abandonné la natation pendant l'hiver.\n\nAprès l'examen, elle m'a assuré que ce n'était rien de grave, mais elle a précisé qu'une prise de sang serait utile. Elle m'a expliqué que le manque de sommeil affaiblissait le corps et la mémoire. Puis elle m'a conseillé de me coucher plus tôt et de ne pas regarder mon téléphone au lit. Elle a ajouté que trois séances de marche par semaine suffiraient pour commencer.\n\nEn partant, j'ai promis que je suivrais ses conseils. Elle a répliqué en souriant qu'elle vérifierait cela à notre prochain rendez-vous, un mois plus tard."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe una nota informativa sobre una reunión de vecinos acerca de la salud en el barrio: reporta lo que anunció el ayuntamiento, lo que respondieron los habitantes y lo que se decidió. Entre 180 y 250 palabras.",
+   "targets": [
+    "verbos introductores",
+    "concordancia",
+    "vocabulario de salud pública"
+   ],
+   "checklist": [
+    "Cinco verbos introductores diferentes",
+    "Futuros reportados con conditionnel",
+    "Al menos una pregunta indirecta",
+    "Vocabulario de salud (désert médical, soins, prévention…)",
+    "Entre 180 y 250 palabras"
+   ],
+   "model": "Jeudi soir, une cinquantaine d'habitants se sont réunis à la salle des fêtes pour parler de l'accès aux soins. La maire a d'abord reconnu que le quartier était devenu un véritable désert médical depuis le départ de deux médecins. Elle a annoncé qu'une maison de santé ouvrirait l'année suivante et elle a précisé que trois soignants avaient déjà accepté d'y travailler.\n\nPlusieurs habitants ont exprimé leurs doutes. Un retraité a affirmé qu'il attendait souvent deux mois pour obtenir un rendez-vous. Une mère de famille a demandé si les enfants seraient pris en charge et ce que la mairie prévoyait pour les urgences. La maire a répondu qu'un pédiatre viendrait deux jours par semaine, mais elle a avoué que la question des urgences n'était pas encore réglée.\n\nUne infirmière a ajouté que la prévention était aussi importante que les soins. Elle a proposé d'organiser des ateliers sur le sommeil et l'alimentation, ainsi qu'une journée de dépistage gratuit.\n\nÀ la fin de la réunion, la mairie a promis qu'elle publierait un calendrier précis avant l'été. Les habitants ont décidé de former un petit groupe pour suivre le projet."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Dormir, un luxe ?",
+   "intro": "Lee el artículo y responde.",
+   "paragraphs": [
+    "Samedi dernier, la bibliothèque de notre ville a organisé une rencontre sur un sujet qui nous concerne tous : le sommeil. La docteure Inès Morel, spécialiste de la santé publique, a ouvert la soirée par une question simple. Elle a demandé au public qui avait dormi au moins sept heures la veille. Moins de la moitié des personnes ont levé la main.",
+    "La docteure a expliqué que ce résultat ne la surprenait pas. Selon elle, les adultes dormaient en moyenne beaucoup moins que leurs grands-parents, et les adolescents étaient les plus touchés. Elle a précisé que le manque de sommeil n'était pas seulement une question de fatigue : il affaiblissait la mémoire, augmentait le stress et favorisait certaines maladies.",
+    "Un étudiant, Karim, a ensuite pris la parole. Il a reconnu qu'il se couchait rarement avant deux heures du matin. Il a raconté qu'il regardait des vidéos dans son lit et qu'il n'arrivait pas à s'arrêter. La semaine précédente, il s'était même endormi en plein cours. Plusieurs personnes ont ri, mais la docteure a répondu que ce n'était pas une anecdote amusante. Elle lui a conseillé de laisser son téléphone hors de la chambre et de se lever à la même heure tous les jours, même le week-end.",
+    "Une infirmière de nuit, Chloé, a ajouté que certains travailleurs n'avaient pas le choix. Elle a expliqué qu'elle rentrait chez elle au moment où ses voisins partaient au travail, et que le bruit l'empêchait de se reposer. La docteure a admis que les conseils individuels ne suffisaient pas dans ces cas-là. D'après elle, les entreprises et les hôpitaux devraient mieux organiser les horaires.",
+    "La discussion a aussi porté sur les enfants. Une institutrice a raconté que plusieurs élèves arrivaient en classe épuisés et qu'ils avaient du mal à se concentrer pendant la matinée. Elle s'est demandé si les parents connaissaient vraiment l'heure à laquelle leurs enfants s'endormaient. La docteure a répondu qu'une enquête récente avait montré que beaucoup d'entre eux se trompaient d'au moins une heure. Elle a déclaré que l'école et la famille devaient agir ensemble.",
+    "Enfin, un habitant a demandé si les médicaments pour dormir étaient une bonne solution. La réponse a été prudente : la docteure a affirmé qu'ils pouvaient aider pendant quelques jours, avec une ordonnance, mais qu'ils ne réglaient pas la cause du problème. Elle a promis qu'elle reviendrait au printemps pour parler d'alimentation. Avant de partir, elle a encore demandé à chacun d'éteindre ses écrans une heure plus tôt ce soir-là."
+   ],
+   "glossary": [
+    {
+     "en": "lever la main",
+     "es": "levantar la mano"
+    },
+    {
+     "en": "en moyenne",
+     "es": "en promedio"
+    },
+    {
+     "en": "affaiblir",
+     "es": "debilitar"
+    },
+    {
+     "en": "prendre la parole",
+     "es": "tomar la palabra"
+    },
+    {
+     "en": "empêcher de",
+     "es": "impedir"
+    },
+    {
+     "en": "régler",
+     "es": "resolver"
+    },
+    {
+     "en": "éteindre",
+     "es": "apagar"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "La plupart du public avait dormi au moins sept heures.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Menos de la mitad levantó la mano."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "D'après la docteure, qui est le plus touché par le manque de sommeil ?",
+     "options": [
+      "Les adolescents",
+      "Les grands-parents",
+      "Les médecins"
+     ],
+     "answer": 0,
+     "explain": "Les adolescents étaient les plus touchés."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Qu'est-ce que Karim a reconnu ?",
+     "options": [
+      "Qu'il se couchait très tard",
+      "Qu'il prenait des médicaments",
+      "Qu'il travaillait la nuit"
+     ],
+     "answer": 0,
+     "explain": "Rarement avant deux heures."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Qu'a conseillé la docteure à Karim ?",
+     "options": [
+      "De laisser son téléphone hors de la chambre",
+      "De dormir en cours",
+      "De se lever plus tard le week-end"
+     ],
+     "answer": 0,
+     "explain": "Consejo con de + infinitivo."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "Chloé a expliqué que le ___ l'empêchait de se reposer.",
+     "answers": [
+      "bruit"
+     ],
+     "explain": "Le bruit."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "La docteure pense que les conseils individuels suffisent toujours.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Admitió que no bastan."
+    },
+    {
+     "id": "R7",
+     "type": "gap",
+     "prompt": "Les médicaments peuvent aider quelques jours, avec une ___.",
+     "answers": [
+      "ordonnance"
+     ],
+     "explain": "Receta médica."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "Ella prometió que regresaría en primavera.",
+     "answers": [
+      "Elle a promis qu'elle reviendrait au printemps."
+     ],
+     "explain": "Conditionnel de revenir."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Qu'est-ce qu'il a dit, le médecin ?",
+   "intro": "Escucha la conversación entre Léa y Thomas. Puedes repetirla.",
+   "lines": [
+    {
+     "who": "Léa",
+     "voice": "glassy",
+     "text": "Alors, Thomas, tu es allé chez le médecin ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Oui, hier matin. J'ai attendu presque une heure."
+    },
+    {
+     "who": "Léa",
+     "voice": "glassy",
+     "text": "Et qu'est-ce qu'il t'a dit ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Il m'a d'abord demandé ce que je faisais comme travail."
+    },
+    {
+     "who": "Léa",
+     "voice": "glassy",
+     "text": "Pourquoi ? Tu avais mal au dos, non ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Justement. J'ai expliqué que je passais dix heures par jour assis."
+    },
+    {
+     "who": "Léa",
+     "voice": "glassy",
+     "text": "Je t'avais dit que ce n'était pas normal !"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Il a confirmé que c'était la cause principale. Il m'a conseillé de me lever toutes les heures."
+    },
+    {
+     "who": "Léa",
+     "voice": "glassy",
+     "text": "Il t'a donné des médicaments ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Non, il a dit que ce ne serait pas nécessaire. Mais j'irai voir un kinésithérapeute."
+    },
+    {
+     "who": "Léa",
+     "voice": "glassy",
+     "text": "Et le sport ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "Il m'a demandé si je nageais. J'ai avoué que je n'avais pas nagé depuis deux ans."
+    },
+    {
+     "who": "Léa",
+     "voice": "glassy",
+     "text": "La piscine ouvre à sept heures. On y va ensemble jeudi ?"
+    },
+    {
+     "who": "Thomas",
+     "voice": "rounded",
+     "text": "D'accord, mais ne me demande pas d'arriver à sept heures pile."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Combien de temps Thomas a-t-il attendu ?",
+     "options": [
+      "Presque une heure",
+      "Dix minutes",
+      "Deux heures"
+     ],
+     "answer": 0,
+     "explain": "J'ai attendu presque une heure."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Pourquoi Thomas est-il allé chez le médecin ?",
+     "options": [
+      "Il avait mal au dos.",
+      "Il dormait mal.",
+      "Il avait de la fièvre."
+     ],
+     "answer": 0,
+     "explain": "Tu avais mal au dos."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Qu'est-ce que le médecin lui a conseillé ?",
+     "options": [
+      "De se lever toutes les heures",
+      "De changer de travail",
+      "De prendre des médicaments"
+     ],
+     "answer": 0,
+     "explain": "De me lever toutes les heures."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Le médecin lui a prescrit des médicaments.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Dijo que no sería necesario."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Thomas n'avait pas nagé depuis ___ ans.",
+     "answers": [
+      "deux",
+      "2"
+     ],
+     "explain": "Depuis deux ans."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Quand Léa propose-t-elle d'aller à la piscine ?",
+     "options": [
+      "Jeudi",
+      "Samedi",
+      "Lundi"
+     ],
+     "answer": 0,
+     "explain": "Ensemble jeudi."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Il m'a demandé ce que je faisais comme travail.",
+     "answers": [
+      "Il m'a demandé ce que je faisais comme travail."
+     ],
+     "explain": "Escucha y cuida los acentos y las terminaciones mudas."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Il m'a conseillé de me lever toutes les heures.",
+     "answers": [
+      "Il m'a conseillé de me lever toutes les heures."
+     ],
+     "explain": "Escucha y cuida los acentos y las terminaciones mudas."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Il a dit que ce ne serait pas nécessaire.",
+     "answers": [
+      "Il a dit que ce ne serait pas nécessaire."
+     ],
+     "explain": "Escucha y cuida los acentos y las terminaciones mudas."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "J'ai avoué que je n'avais pas nagé depuis deux ans.",
+     "answers": [
+      "J'ai avoué que je n'avais pas nagé depuis deux ans."
+     ],
+     "explain": "Escucha y cuida los acentos y las terminaciones mudas."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta la última vez que fuiste al médico: qué te preguntó y qué te aconsejó.",
+     "questions": [
+      "Qu'est-ce que le médecin vous a demandé ?",
+      "Qu'est-ce qu'il vous a conseillé de faire ?"
+     ],
+     "model": "La dernière fois, le médecin m'a demandé ce que je ressentais et depuis quand j'avais mal à la tête. J'ai expliqué que ça avait commencé trois jours plus tôt. Il m'a conseillé de boire plus d'eau et de ne pas travailler trop tard.",
+     "checklist": [
+      "Usa ce que / si / depuis quand",
+      "Aconseja con de + infinitivo",
+      "Concordancia en pasado"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Transmite a un amigo lo que alguien te dijo esta semana (una noticia, una promesa, una confesión).",
+     "questions": [
+      "Qu'est-ce qu'on vous a dit récemment ?",
+      "Est-ce que vous l'avez cru ?"
+     ],
+     "model": "Mon voisin m'a annoncé qu'il allait déménager le mois suivant. Il a expliqué qu'il avait trouvé un travail à Lyon et il a promis qu'il nous inviterait. Je l'ai cru, mais il a avoué qu'il n'avait pas encore d'appartement.",
+     "checklist": [
+      "Dos verbos introductores distintos",
+      "Plus-que-parfait o conditionnel",
+      "Un marcador adaptado"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Opina: ¿qué deberían hacer las ciudades para mejorar la salud de sus habitantes? Cita lo que dicen otras personas.",
+     "questions": [
+      "Que disent les gens autour de vous ?",
+      "Et vous, qu'en pensez-vous ?"
+     ],
+     "model": "Beaucoup de gens disent que les soins sont trop chers et qu'il y a une pénurie de médecins. D'après moi, la mairie devrait investir dans la prévention. Un ami m'a dit qu'il ferait plus de sport s'il y avait des parcs près de chez lui.",
+     "checklist": [
+      "Usa selon o d'après",
+      "Vocabulario de salud",
+      "Da tu opinión con una razón"
+     ]
+    }
+   ],
+   "repeat": [
+    "Il m'a demandé si je dormais bien.",
+    "Elle a dit qu'elle reviendrait le lendemain.",
+    "Ils affirmaient qu'ils avaient tout vérifié.",
+    "Le médecin m'a conseillé de me reposer.",
+    "Je me demandais ce qui se passait.",
+    "D'après les experts, la prévention est essentielle."
+   ]
+  }
+ }
+}

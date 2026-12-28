@@ -1,0 +1,1494 @@
+{
+ "id": "fr-a1-04",
+ "level": "A1",
+ "n": 4,
+ "title": "En ville",
+ "goals": [
+  "Decir qué hay y qué no hay en una ciudad con il y a.",
+  "Hablar de a dónde vas con aller y au, à la, à l', aux.",
+  "Ubicar lugares con preposiciones (devant, à côté de, en face de).",
+  "Pedir y dar direcciones con el imperativo.",
+  "Contar de 70 a 100."
+ ],
+ "learn": [
+  {
+   "id": "g-il-y-a",
+   "kind": "grammar",
+   "title": "Il y a: hay",
+   "html": "<p><strong>Il y a</strong> significa <em>hay</em>. No cambia: sirve para singular y plural.</p><table><thead><tr><th>Forma</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Afirmación</td><td><em>Il y a une banque ici.</em> / <em>Il y a deux parcs.</em></td></tr><tr><td>Negación</td><td><em>Il n'y a pas de métro.</em></td></tr><tr><td>Pregunta</td><td><em>Est-ce qu'il y a une pharmacie?</em> / <em>Il y a un café?</em></td></tr></tbody></table><p>Después de la negación, <strong>un, une, des</strong> se vuelven <strong>de</strong> (<strong>d'</strong> ante vocal): <em>Il n'y a pas d'hôpital.</em></p>",
+   "watch": [
+    {
+     "wrong": "A une banque dans ma rue.",
+     "right": "Il y a une banque dans ma rue.",
+     "why": "'Hay' se dice il y a, completo: no basta con una sola palabra."
+    },
+    {
+     "wrong": "Il y ont deux cafés.",
+     "right": "Il y a deux cafés.",
+     "why": "Il y a es invariable, también en plural."
+    },
+    {
+     "wrong": "Il n'y a pas un cinéma.",
+     "right": "Il n'y a pas de cinéma.",
+     "why": "Tras la negación, un/une/des pasa a de."
+    }
+   ]
+  },
+  {
+   "id": "g-aller",
+   "kind": "grammar",
+   "title": "Aller y las contracciones au, à la, à l', aux",
+   "html": "<p><strong>Aller</strong> (ir) es irregular:</p><table><thead><tr><th>Sujeto</th><th>aller</th></tr></thead><tbody><tr><td>je</td><td>vais</td></tr><tr><td>tu</td><td>vas</td></tr><tr><td>il / elle / on</td><td>va</td></tr><tr><td>nous</td><td>allons</td></tr><tr><td>vous</td><td>allez</td></tr><tr><td>ils / elles</td><td>vont</td></tr></tbody></table><p>Con <strong>à</strong> (a, en) el artículo cambia:</p><table><thead><tr><th>à + artículo</th><th>Uso</th><th>Ejemplo</th></tr></thead><tbody><tr><td><strong>au</strong> (à + le)</td><td>masculino</td><td><em>Je vais au musée.</em></td></tr><tr><td><strong>à la</strong></td><td>femenino</td><td><em>Tu vas à la gare.</em></td></tr><tr><td><strong>à l'</strong></td><td>ante vocal o h muda</td><td><em>Elle va à l'école.</em></td></tr><tr><td><strong>aux</strong> (à + les)</td><td>plural</td><td><em>Nous allons aux toilettes.</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Je vais à le parc.",
+     "right": "Je vais au parc.",
+     "why": "à + le siempre se contrae en au."
+    },
+    {
+     "wrong": "Il va à la hôpital.",
+     "right": "Il va à l'hôpital.",
+     "why": "Hôpital empieza con h muda: se usa à l'."
+    },
+    {
+     "wrong": "Je vais à manger.",
+     "right": "Je vais manger.",
+     "why": "Ante un infinitivo, aller no lleva à (a diferencia de 'voy a comer')."
+    }
+   ]
+  },
+  {
+   "id": "g-prepositions",
+   "kind": "grammar",
+   "title": "Preposiciones de lugar",
+   "html": "<table><thead><tr><th>Francés</th><th>Español</th><th>Ejemplo</th></tr></thead><tbody><tr><td>devant</td><td>delante de</td><td><em>devant la gare</em></td></tr><tr><td>derrière</td><td>detrás de</td><td><em>derrière l'église</em></td></tr><tr><td>à côté de</td><td>al lado de</td><td><em>à côté de la poste</em></td></tr><tr><td>en face de</td><td>enfrente de</td><td><em>en face du parc</em></td></tr><tr><td>près de</td><td>cerca de</td><td><em>près de l'école</em></td></tr><tr><td>loin de</td><td>lejos de</td><td><em>loin du centre</em></td></tr><tr><td>entre</td><td>entre</td><td><em>entre la banque et le café</em></td></tr><tr><td>dans / sur</td><td>en, dentro / sobre</td><td><em>dans le parc, sur la place</em></td></tr></tbody></table><p>En las expresiones con <strong>de</strong>: <strong>de + le = du</strong> y <strong>de + les = des</strong>. No cambian <em>de la</em> ni <em>de l'</em>.</p>",
+   "watch": [
+    {
+     "wrong": "La banque est à côté de le cinéma.",
+     "right": "La banque est à côté du cinéma.",
+     "why": "de + le se contrae en du."
+    },
+    {
+     "wrong": "Le café est devant de la gare.",
+     "right": "Le café est devant la gare.",
+     "why": "Devant y derrière van sin de."
+    },
+    {
+     "wrong": "La poste est en face le musée.",
+     "right": "La poste est en face du musée.",
+     "why": "En face necesita de (aquí du)."
+    }
+   ]
+  },
+  {
+   "id": "g-imperatif",
+   "kind": "grammar",
+   "title": "Imperativo para dar indicaciones",
+   "html": "<p>El imperativo se usa sin sujeto. Con desconocidos usa <strong>vous</strong>; con amigos, <strong>tu</strong>.</p><table><thead><tr><th>Verbo</th><th>tu</th><th>vous</th></tr></thead><tbody><tr><td>tourner (girar)</td><td>tourne</td><td>tournez</td></tr><tr><td>continuer (seguir)</td><td>continue</td><td>continuez</td></tr><tr><td>traverser (cruzar)</td><td>traverse</td><td>traversez</td></tr><tr><td>prendre (tomar)</td><td>prends</td><td>prenez</td></tr><tr><td>aller (ir)</td><td>va</td><td>allez</td></tr></tbody></table><p>En los verbos en <em>-er</em> (y en <em>aller</em>), la forma de <em>tu</em> pierde la <em>-s</em>. Negación: <em>Ne tournez pas à droite.</em></p>",
+   "watch": [
+    {
+     "wrong": "Vous tournez à gauche! (como orden)",
+     "right": "Tournez à gauche!",
+     "why": "En el imperativo no se pone el sujeto."
+    },
+    {
+     "wrong": "Tournes à droite.",
+     "right": "Tourne à droite.",
+     "why": "El imperativo de tu en verbos -er no lleva -s."
+    },
+    {
+     "wrong": "Allez tout droite.",
+     "right": "Allez tout droit.",
+     "why": "Tout droit (todo derecho) no lleva e; à droite es 'a la derecha'."
+    }
+   ]
+  },
+  {
+   "id": "v-lieux",
+   "kind": "vocab",
+   "title": "La ciudad: lugares",
+   "words": [
+    {
+     "id": "w-gare",
+     "en": "la gare",
+     "es": "la estación de tren",
+     "example": "La gare est loin d'ici."
+    },
+    {
+     "id": "w-poste",
+     "en": "la poste",
+     "es": "la oficina de correos",
+     "example": "La poste est à côté de la banque."
+    },
+    {
+     "id": "w-banque",
+     "en": "la banque",
+     "es": "el banco",
+     "example": "Il y a une banque sur la place."
+    },
+    {
+     "id": "w-pharmacie",
+     "en": "la pharmacie",
+     "es": "la farmacia",
+     "example": "Je vais à la pharmacie."
+    },
+    {
+     "id": "w-boulangerie",
+     "en": "la boulangerie",
+     "es": "la panadería",
+     "example": "La boulangerie ouvre à sept heures."
+    },
+    {
+     "id": "w-supermarche",
+     "en": "le supermarché",
+     "es": "el supermercado",
+     "example": "Nous allons au supermarché."
+    },
+    {
+     "id": "w-musee",
+     "en": "le musée",
+     "es": "el museo",
+     "example": "Le musée est en face du parc."
+    },
+    {
+     "id": "w-parc",
+     "en": "le parc",
+     "es": "el parque",
+     "example": "Les enfants jouent dans le parc."
+    },
+    {
+     "id": "w-bibliotheque",
+     "en": "la bibliothèque",
+     "es": "la biblioteca",
+     "example": "Elle travaille à la bibliothèque."
+    },
+    {
+     "id": "w-mairie",
+     "en": "la mairie",
+     "es": "el ayuntamiento, la presidencia municipal",
+     "example": "La mairie est sur la place."
+    },
+    {
+     "id": "w-eglise",
+     "en": "l'église (f.)",
+     "es": "la iglesia",
+     "example": "L'église est derrière la mairie."
+    },
+    {
+     "id": "w-hopital",
+     "en": "l'hôpital (m.)",
+     "es": "el hospital",
+     "example": "Mon père travaille à l'hôpital."
+    },
+    {
+     "id": "w-ecole",
+     "en": "l'école (f.)",
+     "es": "la escuela",
+     "example": "L'école est près de chez moi."
+    },
+    {
+     "id": "w-librairie",
+     "en": "la librairie",
+     "es": "la librería (tienda)",
+     "example": "J'achète un livre à la librairie."
+    },
+    {
+     "id": "w-place",
+     "en": "la place",
+     "es": "la plaza",
+     "example": "Le café est sur la place."
+    },
+    {
+     "id": "w-arret",
+     "en": "l'arrêt de bus (m.)",
+     "es": "la parada de autobús",
+     "example": "L'arrêt de bus est devant l'école."
+    }
+   ]
+  },
+  {
+   "id": "v-nombres",
+   "kind": "vocab",
+   "title": "Números de 70 a 100 y direcciones",
+   "html": "<p>En Francia 70 es <em>sesenta-diez</em>, 80 es <em>cuatro veintes</em> y 90 <em>cuatro veintes-diez</em>. <strong>Quatre-vingts</strong> lleva <em>-s</em> solo cuando no le sigue otro número.</p>",
+   "words": [
+    {
+     "id": "w-70",
+     "en": "soixante-dix",
+     "es": "setenta",
+     "example": "J'habite au soixante-dix, rue Victor-Hugo."
+    },
+    {
+     "id": "w-71",
+     "en": "soixante et onze",
+     "es": "setenta y uno",
+     "example": "Le musée est au soixante et onze."
+    },
+    {
+     "id": "w-75",
+     "en": "soixante-quinze",
+     "es": "setenta y cinco",
+     "example": "Ma grand-mère a soixante-quinze ans."
+    },
+    {
+     "id": "w-80",
+     "en": "quatre-vingts",
+     "es": "ochenta",
+     "example": "Il y a quatre-vingts élèves."
+    },
+    {
+     "id": "w-81",
+     "en": "quatre-vingt-un",
+     "es": "ochenta y uno",
+     "example": "C'est le bus quatre-vingt-un."
+    },
+    {
+     "id": "w-90",
+     "en": "quatre-vingt-dix",
+     "es": "noventa",
+     "example": "La gare est à quatre-vingt-dix mètres."
+    },
+    {
+     "id": "w-92",
+     "en": "quatre-vingt-douze",
+     "es": "noventa y dos",
+     "example": "J'habite au quatre-vingt-douze."
+    },
+    {
+     "id": "w-99",
+     "en": "quatre-vingt-dix-neuf",
+     "es": "noventa y nueve",
+     "example": "Le livre a quatre-vingt-dix-neuf pages."
+    },
+    {
+     "id": "w-100",
+     "en": "cent",
+     "es": "cien",
+     "example": "La poste est à cent mètres."
+    },
+    {
+     "id": "w-gauche",
+     "en": "à gauche",
+     "es": "a la izquierda",
+     "example": "Tournez à gauche."
+    },
+    {
+     "id": "w-droite",
+     "en": "à droite",
+     "es": "a la derecha",
+     "example": "La banque est à droite."
+    },
+    {
+     "id": "w-toutdroit",
+     "en": "tout droit",
+     "es": "todo derecho",
+     "example": "Continuez tout droit."
+    },
+    {
+     "id": "w-rue",
+     "en": "la rue",
+     "es": "la calle",
+     "example": "La rue est très calme."
+    },
+    {
+     "id": "w-coin",
+     "en": "au coin de la rue",
+     "es": "en la esquina",
+     "example": "La boulangerie est au coin de la rue."
+    }
+   ]
+  },
+  {
+   "id": "e-directions",
+   "kind": "expressions",
+   "title": "Pedir y dar direcciones",
+   "html": "<p>Para preguntar empieza con <em>Pardon</em> o <em>Excusez-moi</em> y añade <em>s'il vous plaît</em>.</p>",
+   "words": [
+    {
+     "id": "w-pardon",
+     "en": "Pardon, madame.",
+     "es": "Disculpe, señora.",
+     "example": "Pardon, madame, je cherche la gare."
+    },
+    {
+     "id": "w-ouestlaposte",
+     "en": "Où est la poste?",
+     "es": "¿Dónde está el correo?",
+     "example": "Excusez-moi, où est la poste?"
+    },
+    {
+     "id": "w-cherche",
+     "en": "Je cherche la mairie.",
+     "es": "Busco el ayuntamiento.",
+     "example": "Bonjour, je cherche la mairie."
+    },
+    {
+     "id": "w-pouraller",
+     "en": "Pour aller au musée?",
+     "es": "¿Cómo llego al museo?",
+     "example": "Pardon, pour aller au musée, s'il vous plaît?"
+    },
+    {
+     "id": "w-parici",
+     "en": "Est-ce qu'il y a une banque par ici?",
+     "es": "¿Hay un banco por aquí?",
+     "example": "Excusez-moi, est-ce qu'il y a une banque par ici?"
+    },
+    {
+     "id": "w-premiere",
+     "en": "Prenez la première rue à droite.",
+     "es": "Tome la primera calle a la derecha.",
+     "example": "Prenez la première rue à droite, puis continuez."
+    },
+    {
+     "id": "w-traversez",
+     "en": "Traversez la place.",
+     "es": "Cruce la plaza.",
+     "example": "Traversez la place et allez tout droit."
+    },
+    {
+     "id": "w-aumetres",
+     "en": "C'est à cent mètres.",
+     "es": "Está a cien metros.",
+     "example": "La pharmacie? C'est à cent mètres."
+    },
+    {
+     "id": "w-pasloin",
+     "en": "Ce n'est pas loin.",
+     "es": "No está lejos.",
+     "example": "Ce n'est pas loin, cinq minutes à pied."
+    },
+    {
+     "id": "w-apied",
+     "en": "à pied",
+     "es": "a pie",
+     "example": "Je vais à l'école à pied."
+    },
+    {
+     "id": "w-merci",
+     "en": "Merci beaucoup!",
+     "es": "¡Muchas gracias!",
+     "example": "Merci beaucoup, bonne journée!"
+    },
+    {
+     "id": "w-derien",
+     "en": "Je vous en prie.",
+     "es": "De nada (formal).",
+     "example": "Merci! — Je vous en prie."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Il y a",
+   "instructions": "Completa o corrige.",
+   "topic": "g-il-y-a",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Dans ma rue, il ___ a une boulangerie.",
+     "answers": [
+      "y"
+     ],
+     "explain": "La expresión completa es il y a."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Il y ___ trois cafés sur la place.",
+     "answers": [
+      "a"
+     ],
+     "explain": "Il y a no cambia en plural."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Il n'y a pas ___ métro dans ma ville.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Tras la negación, un pasa a de."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Il n'y a pas ___ hôpital près d'ici.",
+     "answers": [
+      "d'"
+     ],
+     "explain": "De se elide ante h muda."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "___ une pharmacie par ici?",
+     "options": [
+      "Est-ce qu'il y a",
+      "Est-ce qu'il a",
+      "Est-ce qu'il y est"
+     ],
+     "answer": 0,
+     "explain": "Pregunta: est-ce qu'il y a."
+    },
+    {
+     "id": "A6",
+     "type": "fix",
+     "prompt": "Il y ont deux parcs.",
+     "answers": [
+      "Il y a deux parcs."
+     ],
+     "explain": "Il y a es invariable."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Il n'y a pas une banque ici.",
+     "answers": [
+      "Il n'y a pas de banque ici."
+     ],
+     "explain": "Negación: pas de."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Aller y contracciones",
+   "instructions": "Escribe la forma de aller o la contracción correcta.",
+   "topic": "g-aller",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Je ___ (aller) à la gare.",
+     "answers": [
+      "vais"
+     ],
+     "explain": "Je vais."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Nous ___ (aller) au supermarché le samedi.",
+     "answers": [
+      "allons"
+     ],
+     "explain": "Nous allons."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Les enfants ___ (aller) à l'école à pied.",
+     "answers": [
+      "vont"
+     ],
+     "explain": "Ils vont."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Tu vas ___ cinéma ce soir?",
+     "answers": [
+      "au"
+     ],
+     "explain": "Cinéma es masculino: à + le = au."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "Léa va ___ pharmacie.",
+     "answers": [
+      "à la"
+     ],
+     "explain": "Pharmacie es femenino: à la."
+    },
+    {
+     "id": "B6",
+     "type": "gap",
+     "prompt": "Mon frère va ___ hôpital.",
+     "answers": [
+      "à l'"
+     ],
+     "explain": "Ante h muda: à l'."
+    },
+    {
+     "id": "B7",
+     "type": "choice",
+     "prompt": "Je vais ___ toilettes.",
+     "options": [
+      "aux",
+      "au",
+      "à la"
+     ],
+     "answer": 0,
+     "explain": "Toilettes es plural: aux."
+    },
+    {
+     "id": "B8",
+     "type": "fix",
+     "prompt": "Vous allez à le musée?",
+     "answers": [
+      "Vous allez au musée?"
+     ],
+     "explain": "à + le = au."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "¿Dónde está?",
+   "instructions": "Completa con la preposición o la forma correcta.",
+   "topic": "g-prepositions",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "La banque est à côté ___ cinéma.",
+     "answers": [
+      "du"
+     ],
+     "explain": "de + le = du."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "La poste est en face ___ la mairie.",
+     "answers": [
+      "de"
+     ],
+     "explain": "De la no se contrae."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "L'arrêt de bus est près ___ école.",
+     "answers": [
+      "de l'"
+     ],
+     "explain": "Ante vocal: de l'."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Le parc est loin ___ magasins.",
+     "answers": [
+      "des"
+     ],
+     "explain": "de + les = des."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "Le café est ___ la banque et la poste.",
+     "options": [
+      "entre",
+      "sur",
+      "près"
+     ],
+     "answer": 0,
+     "explain": "Entre A et B."
+    },
+    {
+     "id": "C6",
+     "type": "choice",
+     "prompt": "La voiture est ___ la maison, on ne la voit pas de la rue.",
+     "options": [
+      "derrière",
+      "devant",
+      "entre"
+     ],
+     "answer": 0,
+     "explain": "Si no se ve, está detrás: derrière."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Le musée est devant de la gare.",
+     "answers": [
+      "Le musée est devant la gare."
+     ],
+     "explain": "Devant va sin de."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Da indicaciones",
+   "instructions": "Usa el imperativo.",
+   "topic": "g-imperatif",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Madame, ___ (tourner) à gauche, s'il vous plaît.",
+     "answers": [
+      "tournez"
+     ],
+     "explain": "Con vous: tournez."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Paul, ___ (tourner) à droite!",
+     "answers": [
+      "tourne"
+     ],
+     "explain": "Imperativo de tu sin -s."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Monsieur, ___ (continuer) tout droit.",
+     "answers": [
+      "continuez"
+     ],
+     "explain": "Con vous: continuez."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Madame, ___ (prendre) la deuxième rue à gauche.",
+     "answers": [
+      "prenez"
+     ],
+     "explain": "Prendre con vous: prenez."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Léa, ___ (aller) tout droit.",
+     "answers": [
+      "va"
+     ],
+     "explain": "Imperativo de aller con tu: va."
+    },
+    {
+     "id": "D6",
+     "type": "choice",
+     "prompt": "Para decir a un desconocido 'cruce la plaza':",
+     "options": [
+      "Traversez la place.",
+      "Vous traversez à la place.",
+      "Traverser la place."
+     ],
+     "answer": 0,
+     "explain": "Imperativo de vous sin sujeto."
+    },
+    {
+     "id": "D7",
+     "type": "fix",
+     "prompt": "Tournes à gauche, Thomas.",
+     "answers": [
+      "Tourne à gauche, Thomas."
+     ],
+     "explain": "Sin -s en el imperativo de tu."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Lugares de la ciudad",
+   "instructions": "Elige o escribe el lugar (con artículo si hace falta).",
+   "topic": "v-lieux",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "J'achète du pain à la ___.",
+     "options": [
+      "boulangerie",
+      "librairie",
+      "mairie"
+     ],
+     "answer": 0,
+     "explain": "El pan se compra en la boulangerie."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "J'achète un roman à la ___.",
+     "options": [
+      "librairie",
+      "bibliothèque",
+      "pharmacie"
+     ],
+     "answer": 0,
+     "explain": "Librairie es la tienda; bibliothèque presta libros."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Pour prendre le train, je vais à la ___.",
+     "options": [
+      "gare",
+      "poste",
+      "place"
+     ],
+     "answer": 0,
+     "explain": "El tren sale de la gare."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "J'achète des médicaments à la ___.",
+     "options": [
+      "pharmacie",
+      "boulangerie",
+      "gare"
+     ],
+     "answer": 0,
+     "explain": "Medicamentos: pharmacie."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Pour envoyer une lettre, je vais à la ___.",
+     "answers": [
+      "poste"
+     ],
+     "explain": "La poste es el correo."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Pour voir des tableaux, je vais au ___.",
+     "answers": [
+      "musée"
+     ],
+     "explain": "Los cuadros están en el musée."
+    },
+    {
+     "id": "E7",
+     "type": "gap",
+     "prompt": "Les malades vont à l'___.",
+     "answers": [
+      "hôpital"
+     ],
+     "explain": "L'hôpital."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Números de 70 a 100",
+   "instructions": "Escribe el número con letras o elige.",
+   "topic": "v-nombres",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "J'habite au ___ (70), rue de Lyon.",
+     "answers": [
+      "soixante-dix"
+     ],
+     "explain": "60 + 10."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Mon grand-père a ___ (75) ans.",
+     "answers": [
+      "soixante-quinze"
+     ],
+     "explain": "60 + 15."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Il y a ___ (80) élèves dans l'école.",
+     "answers": [
+      "quatre-vingts"
+     ],
+     "explain": "4 × 20; con -s porque no le sigue otro número."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "La gare est à ___ (90) mètres.",
+     "answers": [
+      "quatre-vingt-dix"
+     ],
+     "explain": "4 × 20 + 10."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "Quatre-vingt-douze, c'est ___.",
+     "options": [
+      "92",
+      "82",
+      "72"
+     ],
+     "answer": 0,
+     "explain": "80 + 12 = 92."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "Soixante et onze, c'est ___.",
+     "options": [
+      "71",
+      "61",
+      "81"
+     ],
+     "answer": 0,
+     "explain": "60 + 11 = 71."
+    },
+    {
+     "id": "F7",
+     "type": "gap",
+     "prompt": "Il y a ___ (99) pages.",
+     "answers": [
+      "quatre-vingt-dix-neuf"
+     ],
+     "explain": "80 + 19."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las oraciones",
+   "instructions": "Forma oraciones o preguntas.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "y",
+      "il",
+      "place",
+      "une",
+      "sur",
+      "banque",
+      "a",
+      "la"
+     ],
+     "answers": [
+      "Il y a une banque sur la place.",
+      "Sur la place, il y a une banque."
+     ],
+     "explain": "Il y a + lugar."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vais",
+      "cinéma",
+      "je",
+      "au"
+     ],
+     "answers": [
+      "Je vais au cinéma."
+     ],
+     "explain": "Sujeto + aller + au."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "est",
+      "à",
+      "gare",
+      "côté",
+      "la",
+      "poste",
+      "la",
+      "de"
+     ],
+     "answers": [
+      "La gare est à côté de la poste.",
+      "La poste est à côté de la gare."
+     ],
+     "explain": "À côté de + lugar."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "à",
+      "rue",
+      "la",
+      "tournez",
+      "gauche",
+      "dans",
+      "première"
+     ],
+     "answers": [
+      "Tournez à gauche dans la première rue.",
+      "Dans la première rue, tournez à gauche."
+     ],
+     "explain": "Imperativo + dirección."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "pas",
+      "il",
+      "de",
+      "n'y",
+      "métro",
+      "a"
+     ],
+     "answers": [
+      "Il n'y a pas de métro."
+     ],
+     "explain": "Il n'y a pas de."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "parc",
+      "est",
+      "où",
+      "le"
+     ],
+     "answers": [
+      "Où est le parc?"
+     ],
+     "explain": "Où est + lugar."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Escribe la oración en francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Hay una farmacia cerca de la estación.",
+     "answers": [
+      "Il y a une pharmacie près de la gare.",
+      "Près de la gare, il y a une pharmacie."
+     ],
+     "explain": "Il y a + près de."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "No hay cine en mi calle.",
+     "answers": [
+      "Il n'y a pas de cinéma dans ma rue.",
+      "Dans ma rue, il n'y a pas de cinéma."
+     ],
+     "explain": "Pas de."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Vamos al parque.",
+     "answers": [
+      "Nous allons au parc.",
+      "On va au parc.",
+      "Allons au parc."
+     ],
+     "explain": "À + le = au."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "El banco está enfrente del museo.",
+     "answers": [
+      "La banque est en face du musée."
+     ],
+     "explain": "En face du."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Gire a la derecha, señor.",
+     "answers": [
+      "Tournez à droite, monsieur.",
+      "Monsieur, tournez à droite."
+     ],
+     "explain": "Imperativo con vous."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Disculpe, ¿dónde está la escuela?",
+     "answers": [
+      "Pardon, où est l'école?",
+      "Excusez-moi, où est l'école?",
+      "Pardon, où se trouve l'école?",
+      "Excusez-moi, où se trouve l'école?"
+     ],
+     "explain": "Pardon / Excusez-moi + où est."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Mezcla de la unidad y de unidades anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "___ une boulangerie au coin de la rue.",
+     "options": [
+      "Il y a",
+      "Il a",
+      "C'est a"
+     ],
+     "answer": 0,
+     "explain": "Hay = il y a."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Nous allons ___ bibliothèque.",
+     "answers": [
+      "à la"
+     ],
+     "explain": "Bibliothèque es femenino."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "La mairie est en face ___ parc.",
+     "answers": [
+      "du"
+     ],
+     "explain": "de + le = du."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Excusez-moi, ___ (aller) tout droit et vous êtes à la gare.",
+     "answers": [
+      "allez"
+     ],
+     "explain": "Imperativo de vous."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "Je vais à le café avec mon frère.",
+     "answers": [
+      "Je vais au café avec mon frère."
+     ],
+     "explain": "à + le = au."
+    },
+    {
+     "id": "M6",
+     "type": "translate",
+     "prompt": "Mi abuela tiene ochenta años.",
+     "answers": [
+      "Ma grand-mère a quatre-vingts ans.",
+      "Ma grand-mère a 80 ans."
+     ],
+     "explain": "Edad con avoir; quatre-vingts."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Je ___ (s'appeler) Karim et je suis français.",
+     "answers": [
+      "m'appelle"
+     ],
+     "explain": "Verbo pronominal: je m'appelle."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "Le matin, je ___ (se lever) à sept heures.",
+     "answers": [
+      "me lève"
+     ],
+     "explain": "Se lever: je me lève."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Describe tu barrio en 30 a 60 palabras: qué lugares hay, qué no hay y dónde están.",
+   "targets": [
+    "il y a",
+    "preposiciones de lugar",
+    "lugares"
+   ],
+   "checklist": [
+    "Usaste il y a al menos dos veces",
+    "Usaste una negación con pas de",
+    "Usaste dos preposiciones de lugar",
+    "Escribiste entre 30 y 60 palabras"
+   ],
+   "model": "Dans mon quartier, il y a un parc et une boulangerie. La boulangerie est à côté de la pharmacie. En face du parc, il y a une école. Il n'y a pas de cinéma, mais il y a un café près de chez moi. J'aime mon quartier."
+  },
+  {
+   "id": "W2",
+   "prompt": "Un amigo llega a la estación y quiere ir a tu casa. Escríbele las indicaciones (30 a 60 palabras) usando tu.",
+   "targets": [
+    "imperativo",
+    "direcciones"
+   ],
+   "checklist": [
+    "Usaste al menos tres imperativos en forma de tu",
+    "Indicaste izquierda, derecha o todo derecho",
+    "Dijiste junto a qué o frente a qué está tu casa",
+    "Saludaste y te despediste"
+   ],
+   "model": "Salut Thomas! Pour aller chez moi, sors de la gare et va tout droit. Traverse la place, puis tourne à gauche. Prends la deuxième rue à droite. J'habite au soixante-dix, en face de la poste. Ce n'est pas loin. À bientôt!"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Mon quartier à Nantes",
+   "intro": "Lee la presentación de Inès y contesta.",
+   "paragraphs": [
+    "Bonjour! Je m'appelle Inès et j'habite à Nantes, au soixante-quinze, rue des Fleurs. Mon quartier est petit et très agréable.",
+    "Dans ma rue, il y a une boulangerie, une pharmacie et un café. La boulangerie est à côté de la pharmacie. Le café est en face. Le matin, je vais à la boulangerie à sept heures et demie.",
+    "Près de chez moi, il y a aussi un grand parc. Derrière le parc, il y a une bibliothèque. Le mercredi, je vais à la bibliothèque avec mon frère. Le samedi, nous allons au marché sur la place de la mairie.",
+    "Il n'y a pas de cinéma dans mon quartier et il n'y a pas de métro. Pour aller au cinéma, je prends le bus numéro quatre-vingt. L'arrêt de bus est devant l'école, à cent mètres de chez moi."
+   ],
+   "glossary": [
+    {
+     "en": "le quartier",
+     "es": "el barrio"
+    },
+    {
+     "en": "agréable",
+     "es": "agradable"
+    },
+    {
+     "en": "les fleurs",
+     "es": "las flores"
+    },
+    {
+     "en": "le marché",
+     "es": "el mercado"
+    },
+    {
+     "en": "chez moi",
+     "es": "mi casa, en mi casa"
+    },
+    {
+     "en": "aussi",
+     "es": "también"
+    },
+    {
+     "en": "je prends",
+     "es": "tomo"
+    },
+    {
+     "en": "le mètre",
+     "es": "el metro (medida)"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "À quel numéro habite Inès?",
+     "options": [
+      "65",
+      "75",
+      "85"
+     ],
+     "answer": 1,
+     "explain": "Soixante-quinze = 75."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "La boulangerie est à côté de la pharmacie.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "El texto lo dice así."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Il y a un cinéma dans le quartier d'Inès.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Il n'y a pas de cinéma."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Qu'est-ce qu'il y a derrière le parc?",
+     "options": [
+      "Une bibliothèque",
+      "Une gare",
+      "Une banque"
+     ],
+     "answer": 0,
+     "explain": "Derrière le parc, il y a une bibliothèque."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Quand est-ce qu'Inès va au marché?",
+     "options": [
+      "Le mercredi",
+      "Le samedi",
+      "Le dimanche"
+     ],
+     "answer": 1,
+     "explain": "Le samedi, au marché."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "L'arrêt de bus est ___ l'école.",
+     "answers": [
+      "devant"
+     ],
+     "explain": "Devant l'école."
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "No hay metro.",
+     "answers": [
+      "Il n'y a pas de métro."
+     ],
+     "explain": "Il n'y a pas de."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Pardon, où est la gare?",
+   "intro": "Escucha cómo una turista pide indicaciones. Puedes repetir.",
+   "lines": [
+    {
+     "who": "Chloé",
+     "voice": "glassy",
+     "text": "Pardon, monsieur. Je cherche la gare, s'il vous plaît."
+    },
+    {
+     "who": "Monsieur Petit",
+     "voice": "rounded",
+     "text": "La gare? Ce n'est pas très loin."
+    },
+    {
+     "who": "Chloé",
+     "voice": "glassy",
+     "text": "C'est à pied?"
+    },
+    {
+     "who": "Monsieur Petit",
+     "voice": "rounded",
+     "text": "Oui, dix minutes à pied. Allez tout droit jusqu'à la place."
+    },
+    {
+     "who": "Chloé",
+     "voice": "glassy",
+     "text": "D'accord. Et après?"
+    },
+    {
+     "who": "Monsieur Petit",
+     "voice": "rounded",
+     "text": "Traversez la place et tournez à gauche."
+    },
+    {
+     "who": "Chloé",
+     "voice": "glassy",
+     "text": "À gauche après la place."
+    },
+    {
+     "who": "Monsieur Petit",
+     "voice": "rounded",
+     "text": "Oui. La gare est en face du musée."
+    },
+    {
+     "who": "Chloé",
+     "voice": "glassy",
+     "text": "Est-ce qu'il y a une pharmacie près de la gare?"
+    },
+    {
+     "who": "Monsieur Petit",
+     "voice": "rounded",
+     "text": "Oui, il y a une pharmacie à côté de la gare."
+    },
+    {
+     "who": "Chloé",
+     "voice": "glassy",
+     "text": "Merci beaucoup, monsieur."
+    },
+    {
+     "who": "Monsieur Petit",
+     "voice": "rounded",
+     "text": "Je vous en prie. Bonne journée!"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Qu'est-ce que Chloé cherche?",
+     "options": [
+      "La gare",
+      "Le musée",
+      "La poste"
+     ],
+     "answer": 0,
+     "explain": "Je cherche la gare."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Combien de temps à pied?",
+     "options": [
+      "Deux minutes",
+      "Dix minutes",
+      "Vingt minutes"
+     ],
+     "answer": 1,
+     "explain": "Dix minutes à pied."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Après la place, il faut tourner ___.",
+     "options": [
+      "à gauche",
+      "à droite"
+     ],
+     "answer": 0,
+     "explain": "Tournez à gauche."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "La gare est en face ___.",
+     "options": [
+      "du musée",
+      "du parc",
+      "de la mairie"
+     ],
+     "answer": 0,
+     "explain": "En face du musée."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Il y a une pharmacie à ___ de la gare.",
+     "answers": [
+      "côté"
+     ],
+     "explain": "À côté de la gare."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Je cherche la gare.",
+     "answers": [
+      "Je cherche la gare."
+     ],
+     "explain": "Cherche suena 'sherch'."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Allez tout droit.",
+     "answers": [
+      "Allez tout droit."
+     ],
+     "explain": "En tout droit las t finales no se pronuncian."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "La gare est en face du musée.",
+     "answers": [
+      "La gare est en face du musée."
+     ],
+     "explain": "En face du = enfrente del."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Ce n'est pas très loin.",
+     "answers": [
+      "Ce n'est pas très loin."
+     ],
+     "explain": "Ce n'est pas: negación completa."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Di qué hay y qué no hay en tu barrio.",
+     "questions": [
+      "Qu'est-ce qu'il y a dans ton quartier?",
+      "Est-ce qu'il y a un parc?",
+      "Est-ce qu'il y a un métro?"
+     ],
+     "model": "Dans mon quartier, il y a un supermarché, une pharmacie et un parc. Il n'y a pas de métro, mais il y a des bus.",
+     "checklist": [
+      "Usa il y a",
+      "Usa pas de",
+      "Nombra tres lugares"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Una persona te pregunta cómo llegar a la estación. Dale indicaciones.",
+     "questions": [
+      "Pardon, je cherche la gare.",
+      "C'est loin?"
+     ],
+     "model": "Allez tout droit, puis tournez à droite. Traversez la place. La gare est en face de la poste. Ce n'est pas loin.",
+     "checklist": [
+      "Usa vous",
+      "Usa tres imperativos",
+      "Usa una preposición de lugar"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Cuenta a dónde vas durante la semana.",
+     "questions": [
+      "Où est-ce que tu vas le lundi?",
+      "Et le samedi?"
+     ],
+     "model": "Le lundi, je vais au travail. Le mercredi, je vais à la bibliothèque. Le samedi, je vais au supermarché avec ma famille.",
+     "checklist": [
+      "Usa je vais",
+      "Usa au y à la",
+      "Menciona días de la semana"
+     ]
+    }
+   ],
+   "repeat": [
+    "Il y a une banque sur la place.",
+    "Je vais au musée.",
+    "La poste est à côté de la gare.",
+    "Tournez à gauche, puis à droite.",
+    "Pardon, où est la rue Victor-Hugo?",
+    "C'est au quatre-vingt-dix."
+   ]
+  }
+ }
+}

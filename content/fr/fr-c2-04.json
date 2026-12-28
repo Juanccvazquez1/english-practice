@@ -1,0 +1,1400 @@
+{
+ "id": "fr-c2-04",
+ "level": "C2",
+ "n": 4,
+ "title": "Analyser la presse",
+ "goals": [
+  "Distinguir en un artículo los hechos, la información no confirmada y la opinión.",
+  "Usar e interpretar el condicional periodístico.",
+  "Reformular y nominalizar sin traicionar el sentido.",
+  "Atribuir ideas con verbos que marquen el matiz.",
+  "Redactar un resumen fiel y un editorial argumentado."
+ ],
+ "learn": [
+  {
+   "id": "g-conditionnel-presse",
+   "kind": "grammar",
+   "title": "El condicional periodístico",
+   "html": "<p>La prensa usa el <strong>conditionnel</strong> para dar una información que no está confirmada. Equivale a «al parecer», «según se dice».</p><table><thead><tr><th>Tiempo</th><th>Ejemplo</th><th>Sentido</th></tr></thead><tbody><tr><td>Conditionnel présent</td><td>Le ministre <strong>serait</strong> sur le point de démissionner.</td><td>Al parecer está a punto de dimitir.</td></tr><tr><td>Conditionnel passé (avoir)</td><td>Le maire <strong>aurait signé</strong> l'accord.</td><td>Según se dice, firmó.</td></tr><tr><td>Conditionnel passé (être)</td><td>Deux témoins <strong>seraient partis</strong> avant l'aube.</td><td>Al parecer se fueron.</td></tr><tr><td>Pasivo</td><td>Le texte <strong>aurait été modifié</strong>.</td><td>El texto habría sido modificado.</td></tr></tbody></table><p>Señales frecuentes: <em>selon nos informations, d'après une source proche du dossier</em>. Al resumir, conserva la reserva: no conviertas un rumor en un hecho.</p>",
+   "watch": [
+    {
+     "wrong": "Selon nos sources, le ministre aura démissionné hier.",
+     "right": "Selon nos sources, le ministre aurait démissionné hier.",
+     "why": "Para un hecho pasado no confirmado se usa el conditionnel passé, no el futur antérieur."
+    },
+    {
+     "wrong": "Le suspect aurait parti dans la nuit.",
+     "right": "Le suspect serait parti dans la nuit.",
+     "why": "Partir se conjuga con être."
+    },
+    {
+     "wrong": "Il paraîtrait que le maire soit absent.",
+     "right": "Il paraîtrait que le maire est absent.",
+     "why": "Il paraît que pide indicativo, no subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "g-reformulation",
+   "kind": "grammar",
+   "title": "Reformular: nominalizar y cambiar la construcción",
+   "html": "<p>Resumir no es copiar: se reformula. Tres recursos básicos.</p><table><thead><tr><th>Recurso</th><th>Texto original</th><th>Reformulación</th></tr></thead><tbody><tr><td>Nominalización</td><td>La ville a décidé de fermer le centre.</td><td>la <strong>décision</strong> de la <strong>fermeture</strong> du centre</td></tr><tr><td>Cambio de sujeto (pasiva)</td><td>Les riverains contestent le projet.</td><td>Le projet <strong>est contesté par</strong> les riverains.</td></tr><tr><td>Causa compacta</td><td>Comme les prix montent, les clients s'en vont.</td><td>La <strong>hausse</strong> des prix <strong>entraîne</strong> le départ des clients.</td></tr></tbody></table><p>Género de los nombres derivados: <em>-tion, -sion, -ure</em> suelen ser femeninos; <em>-ment, -age</em> suelen ser masculinos: <em>la suppression, le licenciement, la fermeture, le démarrage</em>. Una excepción útil: <em>la hausse, la baisse</em>.</p>",
+   "watch": [
+    {
+     "wrong": "la augmentation des prix",
+     "right": "l'augmentation des prix",
+     "why": "Ante vocal, la se elide."
+    },
+    {
+     "wrong": "la licenciement de cent salariés",
+     "right": "le licenciement de cent salariés",
+     "why": "Los nombres en -ment son masculinos."
+    },
+    {
+     "wrong": "Le projet est contesté pour les riverains.",
+     "right": "Le projet est contesté par les riverains.",
+     "why": "El agente de la pasiva se introduce con par."
+    }
+   ]
+  },
+  {
+   "id": "g-prise-de-position",
+   "kind": "grammar",
+   "title": "Atribuir ideas y detectar la toma de posición",
+   "html": "<p>En un editorial hay que distinguir lo que el autor <strong>afirma</strong>, lo que <strong>atribuye</strong> a otros y lo que <strong>pone en duda</strong>.</p><table><thead><tr><th>Verbo o giro</th><th>Matiz</th><th>Ejemplo</th></tr></thead><tbody><tr><td>affirmer, soutenir</td><td>sostiene sin reserva</td><td>L'auteur soutient que la réforme est nécessaire.</td></tr><tr><td>prétendre</td><td>afirma, pero quien cita lo duda</td><td>Il prétend avoir consulté tout le monde.</td></tr><tr><td>reconnaître, admettre</td><td>concede</td><td>Elle reconnaît que le coût est élevé.</td></tr><tr><td>certes…, mais…</td><td>concesión y refutación</td><td>Certes, le plan est ambitieux, mais il est flou.</td></tr><tr><td>prétendu, soi-disant</td><td>distancia irónica</td><td>cette prétendue concertation</td></tr><tr><td>sous couvert de</td><td>denuncia un pretexto</td><td>Sous couvert de modernité, on supprime des guichets.</td></tr></tbody></table><p>Las <strong>comillas</strong> alrededor de una sola palabra también marcan distancia: <em>une « réforme »</em>.</p>",
+   "watch": [
+    {
+     "wrong": "L'auteur prétend que l'eau bout à cent degrés, et il a raison.",
+     "right": "L'auteur rappelle que l'eau bout à cent degrés, et il a raison.",
+     "why": "Prétendre implica duda; no sirve para un hecho que se da por cierto."
+    },
+    {
+     "wrong": "Certes le plan est ambitieux, donc il est flou.",
+     "right": "Certes, le plan est ambitieux, mais il est flou.",
+     "why": "La concesión con certes se refuta con mais o cependant."
+    },
+    {
+     "wrong": "Il reconnaît de avoir tort.",
+     "right": "Il reconnaît avoir tort.",
+     "why": "Reconnaître + infinitivo va sin preposición."
+    }
+   ]
+  },
+  {
+   "id": "v-presse",
+   "kind": "vocab",
+   "title": "La prensa y sus géneros",
+   "words": [
+    {
+     "id": "w-editorial",
+     "en": "l'éditorial (m.)",
+     "es": "el editorial",
+     "example": "L'éditorial engage la position de tout le journal."
+    },
+    {
+     "id": "w-chronique",
+     "en": "la chronique",
+     "es": "la columna (de autor)",
+     "example": "Sa chronique du lundi fait toujours réagir."
+    },
+    {
+     "id": "w-tribune",
+     "en": "la tribune",
+     "es": "artículo de opinión de un invitado",
+     "example": "Trente chercheurs signent une tribune."
+    },
+    {
+     "id": "w-depeche",
+     "en": "la dépêche",
+     "es": "el cable de agencia",
+     "example": "La dépêche est tombée à midi."
+    },
+    {
+     "id": "w-manchette",
+     "en": "la manchette",
+     "es": "el gran titular de portada",
+     "example": "La manchette annonce la démission."
+    },
+    {
+     "id": "w-chapo",
+     "en": "le chapô",
+     "es": "la entradilla",
+     "example": "Le chapô résume l'essentiel en trois lignes."
+    },
+    {
+     "id": "w-redaction",
+     "en": "la rédaction",
+     "es": "la redacción (equipo)",
+     "example": "La rédaction a vérifié les chiffres."
+    },
+    {
+     "id": "w-pigiste",
+     "en": "le pigiste",
+     "es": "el colaborador independiente",
+     "example": "Ce pigiste travaille pour quatre journaux."
+    },
+    {
+     "id": "w-tirage",
+     "en": "le tirage",
+     "es": "la tirada",
+     "example": "Le tirage a baissé de moitié."
+    },
+    {
+     "id": "w-lectorat",
+     "en": "le lectorat",
+     "es": "los lectores, el público lector",
+     "example": "Le journal veut rajeunir son lectorat."
+    },
+    {
+     "id": "w-enquete",
+     "en": "l'enquête (f.)",
+     "es": "el reportaje de investigación",
+     "example": "L'enquête a duré six mois."
+    },
+    {
+     "id": "w-dementi",
+     "en": "le démenti",
+     "es": "el desmentido",
+     "example": "La mairie a publié un démenti."
+    },
+    {
+     "id": "w-scoop",
+     "en": "l'exclusivité (f.)",
+     "es": "la primicia",
+     "example": "Le site a obtenu l'exclusivité de l'entretien."
+    },
+    {
+     "id": "w-parti-pris",
+     "en": "le parti pris",
+     "es": "el sesgo, la toma de partido",
+     "example": "Son parti pris est évident dès la première ligne."
+    }
+   ]
+  },
+  {
+   "id": "v-commentaire",
+   "kind": "vocab",
+   "title": "Comentar un artículo",
+   "words": [
+    {
+     "id": "w-enjeu",
+     "en": "l'enjeu (m.)",
+     "es": "lo que está en juego",
+     "example": "L'enjeu dépasse la simple circulation."
+    },
+    {
+     "id": "w-these",
+     "en": "la thèse",
+     "es": "la tesis",
+     "example": "La thèse apparaît au deuxième paragraphe."
+    },
+    {
+     "id": "w-argument",
+     "en": "l'argument (m.) massue",
+     "es": "el argumento contundente",
+     "example": "Le coût reste son argument massue."
+    },
+    {
+     "id": "w-denoncer",
+     "en": "dénoncer",
+     "es": "denunciar",
+     "example": "L'éditorialiste dénonce une hypocrisie."
+    },
+    {
+     "id": "w-deplorer",
+     "en": "déplorer",
+     "es": "lamentar",
+     "example": "Elle déplore le manque de dialogue."
+    },
+    {
+     "id": "w-preconiser",
+     "en": "préconiser",
+     "es": "recomendar, abogar por",
+     "example": "Il préconise une période d'essai."
+    },
+    {
+     "id": "w-fustiger",
+     "en": "fustiger",
+     "es": "criticar con dureza",
+     "example": "La chronique fustige les élus."
+    },
+    {
+     "id": "w-nuancer",
+     "en": "nuancer",
+     "es": "matizar",
+     "example": "L'auteur nuance son propos à la fin."
+    },
+    {
+     "id": "w-etayer",
+     "en": "étayer",
+     "es": "sustentar",
+     "example": "Aucun chiffre ne vient étayer l'affirmation."
+    },
+    {
+     "id": "w-occulter",
+     "en": "occulter",
+     "es": "ocultar, omitir",
+     "example": "Le texte occulte la question du financement."
+    },
+    {
+     "id": "w-bien-fonde",
+     "en": "le bien-fondé",
+     "es": "la pertinencia, el fundamento",
+     "example": "Il conteste le bien-fondé de la mesure."
+    },
+    {
+     "id": "w-tollé",
+     "en": "le tollé",
+     "es": "la protesta generalizada",
+     "example": "L'annonce a provoqué un tollé."
+    },
+    {
+     "id": "w-volte-face",
+     "en": "la volte-face",
+     "es": "el cambio brusco de postura",
+     "example": "La volte-face du maire surprend."
+    }
+   ]
+  },
+  {
+   "id": "e-resumer",
+   "kind": "expressions",
+   "title": "Resumir y reformular con fidelidad",
+   "html": "<table><thead><tr><th>Función</th><th>Expresión</th></tr></thead><tbody><tr><td>Presentar el texto</td><td><em>Dans cet article, l'auteur s'interroge sur…</em></td></tr><tr><td>Enunciar la tesis</td><td><em>La thèse défendue est la suivante :…</em></td></tr><tr><td>Encadenar</td><td><em>Il ajoute que… / Il en veut pour preuve…</em></td></tr><tr><td>Reformular</td><td><em>Autrement dit,… / En d'autres termes,…</em></td></tr><tr><td>Marcar la objeción</td><td><em>Il n'en demeure pas moins que…</em></td></tr><tr><td>Cerrar</td><td><em>Il conclut en appelant à…</em></td></tr></tbody></table><p>En un resumen fiel no se añade tu opinión ni se escribe «yo»: se informa de la posición del autor.</p>"
+  },
+  {
+   "id": "s-homophones",
+   "kind": "strategy",
+   "title": "Ortografía: homófonos que delatan al redactor",
+   "html": "<table><thead><tr><th>Forma</th><th>Uso</th><th>Ejemplo</th></tr></thead><tbody><tr><td>quoique</td><td>aunque (+ subj.)</td><td>Quoique le plan soit clair…</td></tr><tr><td>quoi que</td><td>cualquier cosa que (+ subj.)</td><td>Quoi que dise le maire…</td></tr><tr><td>davantage</td><td>más</td><td>Il faut investir davantage.</td></tr><tr><td>d'avantage</td><td>de ventaja</td><td>Il n'y a pas d'avantage à attendre.</td></tr><tr><td>censé</td><td>se supone que</td><td>Il est censé répondre demain.</td></tr><tr><td>sensé</td><td>sensato</td><td>C'est une proposition sensée.</td></tr><tr><td>quant à</td><td>en cuanto a</td><td>Quant au budget, rien n'est dit.</td></tr><tr><td>quand</td><td>cuando</td><td>Quand le vote aura-t-il lieu ?</td></tr></tbody></table>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Información no confirmada",
+   "instructions": "Completa con el verbo entre paréntesis en el conditionnel adecuado.",
+   "topic": "g-conditionnel-presse",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Selon une source proche du dossier, le directeur ___ (quitter) ses fonctions la semaine dernière.",
+     "answers": [
+      "aurait quitté"
+     ],
+     "explain": "Hecho pasado no confirmado: conditionnel passé."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "D'après les premières estimations, la facture ___ (atteindre, maintenant) deux millions.",
+     "answers": [
+      "atteindrait"
+     ],
+     "explain": "Información presente sin confirmar: conditionnel présent."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Les deux dirigeants ___ (se rencontrer) en secret hier soir, affirme un site.",
+     "answers": [
+      "se seraient rencontrés"
+     ],
+     "explain": "Pronominal: être en conditionnel y concordancia."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Le rapport ___ (être modifié) avant sa publication, mais rien ne le prouve.",
+     "answers": [
+      "aurait été modifié"
+     ],
+     "explain": "Pasiva en conditionnel passé."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "« Le maire serait malade » signifie que…",
+     "options": [
+      "le maire sera bientôt malade.",
+      "l'information n'est pas confirmée.",
+      "le maire tombe malade chaque hiver."
+     ],
+     "answer": 1,
+     "explain": "El condicional periodístico expresa reserva."
+    },
+    {
+     "id": "A6",
+     "type": "fix",
+     "prompt": "La ministre aurait revenue sur sa décision.",
+     "answers": [
+      "La ministre serait revenue sur sa décision."
+     ],
+     "explain": "Revenir se conjuga con être."
+    },
+    {
+     "id": "A7",
+     "type": "choice",
+     "prompt": "Quel titre présente un fait comme certain ?",
+     "options": [
+      "L'usine fermerait ses portes",
+      "L'usine ferme ses portes",
+      "L'usine aurait fermé ses portes"
+     ],
+     "answer": 1,
+     "explain": "Solo el indicativo afirma el hecho."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Reformular",
+   "instructions": "Reformula según se pide.",
+   "topic": "g-reformulation",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "La mairie a supprimé deux lignes. → La ___ de deux lignes par la mairie.",
+     "answers": [
+      "suppression"
+     ],
+     "explain": "Supprimer → la suppression."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "L'entreprise a licencié vingt personnes. → Le ___ de vingt personnes.",
+     "answers": [
+      "licenciement"
+     ],
+     "explain": "Licencier → le licenciement."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Les loyers ont beaucoup augmenté. → La forte ___ des loyers.",
+     "answers": [
+      "hausse",
+      "augmentation"
+     ],
+     "explain": "Forte exige un nombre femenino: hausse o augmentation."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Les syndicats rejettent le texte. → Le texte est ___ par les syndicats.",
+     "answers": [
+      "rejeté"
+     ],
+     "explain": "Pasiva: participio en masculino singular."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Quelle reformulation est fidèle à « Les commerçants craignent de perdre leur clientèle » ?",
+     "options": [
+      "Les commerçants ont perdu tous leurs clients.",
+      "Les clients craignent les commerçants.",
+      "Les commerçants redoutent une baisse de la fréquentation."
+     ],
+     "answer": 2,
+     "explain": "Se conserva la idea de temor, sin darlo por hecho."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "Quel nom correspond au verbe « fermer » ?",
+     "options": [
+      "le fermage",
+      "la fermeture",
+      "la fermation"
+     ],
+     "answer": 1,
+     "explain": "Fermer → la fermeture."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "La abandon du projet a surpris tout le monde.",
+     "answers": [
+      "L'abandon du projet a surpris tout le monde."
+     ],
+     "explain": "Abandon empieza por vocal: l'."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Atribuir y tomar distancia",
+   "instructions": "Elige la opción correcta.",
+   "topic": "g-prise-de-position",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "L'auteur ___ que la mesure coûte cher, tout en la défendant.",
+     "options": [
+      "prétend",
+      "fustige",
+      "reconnaît"
+     ],
+     "answer": 2,
+     "explain": "Concede un punto en contra: reconnaître."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "Il ___ avoir tout vérifié, mais les erreurs sautent aux yeux.",
+     "options": [
+      "constate",
+      "démontre",
+      "prétend"
+     ],
+     "answer": 2,
+     "explain": "La duda de quien cita pide prétendre."
+    },
+    {
+     "id": "C3",
+     "type": "choice",
+     "prompt": "Quelle expression marque une distance ironique ?",
+     "options": [
+      "cette importante réforme",
+      "cette soi-disant réforme",
+      "cette nouvelle réforme"
+     ],
+     "answer": 1,
+     "explain": "Soi-disant pone en duda la etiqueta."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "___, le projet a des mérites, mais il arrive trop tard.",
+     "answers": [
+      "Certes"
+     ],
+     "explain": "Certes abre la concesión que mais refuta."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Sous ___ de simplification, on supprime les guichets.",
+     "answers": [
+      "couvert",
+      "prétexte"
+     ],
+     "explain": "Sous couvert de / sous prétexte de denuncia un pretexto."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Elle admet de s'être trompée.",
+     "answers": [
+      "Elle admet s'être trompée.",
+      "Elle admet qu'elle s'est trompée."
+     ],
+     "explain": "Admettre + infinitivo sin de."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Léxico de la prensa",
+   "instructions": "Completa o elige.",
+   "topic": "v-presse",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Le texte qui exprime la position officielle d'un journal est…",
+     "options": [
+      "l'éditorial",
+      "la dépêche",
+      "le chapô"
+     ],
+     "answer": 0,
+     "explain": "El editorial compromete a la redacción."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "Le petit paragraphe placé sous le titre, qui résume l'article, s'appelle…",
+     "options": [
+      "la manchette",
+      "le chapô",
+      "la tribune"
+     ],
+     "answer": 1,
+     "explain": "El chapô es la entradilla."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "La mairie a aussitôt publié un ___ : rien n'est décidé.",
+     "answers": [
+      "démenti"
+     ],
+     "explain": "Desmentido = démenti."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Des médecins signent une ___ dans le journal pour alerter l'opinion.",
+     "answers": [
+      "tribune"
+     ],
+     "explain": "Una tribune es un texto de opinión de firmantes externos."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Le journal perd ses abonnés et cherche à rajeunir son ___.",
+     "answers": [
+      "lectorat"
+     ],
+     "explain": "El conjunto de lectores es le lectorat."
+    },
+    {
+     "id": "D6",
+     "type": "choice",
+     "prompt": "Un journaliste payé à l'article est…",
+     "options": [
+      "un pigiste",
+      "un rédacteur en chef",
+      "un attaché de presse"
+     ],
+     "answer": 0,
+     "explain": "Pigiste: colaborador independiente."
+    },
+    {
+     "id": "D7",
+     "type": "translate",
+     "prompt": "El cable llegó al mediodía.",
+     "answers": [
+      "La dépêche est tombée à midi.",
+      "La dépêche est arrivée à midi."
+     ],
+     "explain": "Las dépêches «caen»: tomber."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Verbos del comentario",
+   "instructions": "Elige la opción correcta.",
+   "topic": "v-commentaire",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "L'auteur ne donne aucun chiffre pour ___ son affirmation.",
+     "options": [
+      "occulter",
+      "fustiger",
+      "étayer"
+     ],
+     "answer": 2,
+     "explain": "Étayer = sustentar."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "La chronique ne dit rien du financement : elle ___ la question.",
+     "options": [
+      "occulte",
+      "préconise",
+      "nuance"
+     ],
+     "answer": 0,
+     "explain": "Occulter = omitir u ocultar."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "L'éditorialiste ___ une phase d'essai avant toute décision.",
+     "options": [
+      "déplore",
+      "préconise",
+      "dénonce"
+     ],
+     "answer": 1,
+     "explain": "Préconiser = recomendar."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Cette annonce a provoqué un véritable ___ chez les riverains.",
+     "answers": [
+      "tollé",
+      "tollé général"
+     ],
+     "explain": "Un tollé es una protesta generalizada."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Il ne conteste pas l'objectif, mais le bien-___ de la méthode.",
+     "answers": [
+      "fondé"
+     ],
+     "explain": "Le bien-fondé = la pertinencia."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Après avoir juré le contraire, le maire fait ___ et annule tout.",
+     "answers": [
+      "volte-face"
+     ],
+     "explain": "Faire volte-face = dar un giro de 180 grados."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Homófonos",
+   "instructions": "Completa el hueco.",
+   "topic": "s-homophones",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "___ dise l'opposition, le vote aura lieu.",
+     "options": [
+      "Quoique",
+      "Quoi que",
+      "Quoiqu'il"
+     ],
+     "answer": 1,
+     "explain": "Cualquier cosa que: quoi que."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "___ le texte soit long, il reste vague.",
+     "options": [
+      "Quoi que",
+      "Quoi",
+      "Quoique"
+     ],
+     "answer": 2,
+     "explain": "Aunque: quoique."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "La mairie est ___ (se supone) répondre avant lundi.",
+     "answers": [
+      "censée"
+     ],
+     "explain": "Censée = se supone que; femenino por mairie."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "___ au financement, personne n'en parle.",
+     "answers": [
+      "Quant"
+     ],
+     "explain": "Quant à = en cuanto a."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "Il faudrait expliquer ___ les enjeux.",
+     "options": [
+      "davantage",
+      "d'avantage",
+      "d'avantages"
+     ],
+     "answer": 0,
+     "explain": "Más: davantage, en una sola palabra."
+    },
+    {
+     "id": "F6",
+     "type": "fix",
+     "prompt": "Voilà enfin une remarque censée.",
+     "answers": [
+      "Voilà enfin une remarque sensée."
+     ],
+     "explain": "Sensé = sensato."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena la frase",
+   "instructions": "Ordena las palabras.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Le",
+      "maire",
+      "aurait",
+      "renoncé",
+      "à",
+      "son",
+      "projet"
+     ],
+     "answers": [
+      "Le maire aurait renoncé à son projet."
+     ],
+     "explain": "Renoncer à en conditionnel passé."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Il",
+      "n'en",
+      "demeure",
+      "pas",
+      "moins",
+      "que",
+      "la",
+      "question",
+      "reste",
+      "ouverte"
+     ],
+     "answers": [
+      "Il n'en demeure pas moins que la question reste ouverte."
+     ],
+     "explain": "Giro fijo para mantener la objeción."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "La",
+      "thèse",
+      "de",
+      "l'auteur",
+      "est",
+      "loin",
+      "de",
+      "convaincre"
+     ],
+     "answers": [
+      "La thèse de l'auteur est loin de convaincre."
+     ],
+     "explain": "Être loin de + infinitivo."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Aucun",
+      "chiffre",
+      "ne",
+      "vient",
+      "étayer",
+      "cette",
+      "affirmation"
+     ],
+     "answers": [
+      "Aucun chiffre ne vient étayer cette affirmation."
+     ],
+     "explain": "Aucun + ne, sin pas."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Quoi",
+      "que",
+      "l'on",
+      "en",
+      "pense",
+      "le",
+      "débat",
+      "est",
+      "lancé"
+     ],
+     "answers": [
+      "Quoi que l'on en pense, le débat est lancé."
+     ],
+     "explain": "Quoi que + subjuntivo."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Deux",
+      "témoins",
+      "auraient",
+      "été",
+      "entendus",
+      "par",
+      "la",
+      "police"
+     ],
+     "answers": [
+      "Deux témoins auraient été entendus par la police."
+     ],
+     "explain": "Pasiva en conditionnel passé."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al francés",
+   "instructions": "Traduce cuidando el registro periodístico.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Al parecer, el alcalde firmó el acuerdo.",
+     "answers": [
+      "Le maire aurait signé l'accord."
+     ],
+     "explain": "Conditionnel passé para lo no confirmado."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "El autor matiza su postura al final.",
+     "answers": [
+      "L'auteur nuance sa position à la fin.",
+      "L'auteur nuance son propos à la fin."
+     ],
+     "explain": "Nuancer = matizar."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "En otras palabras, nada ha cambiado.",
+     "answers": [
+      "Autrement dit, rien n'a changé.",
+      "En d'autres termes, rien n'a changé."
+     ],
+     "explain": "Rien + n' + auxiliar."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Se supone que el texto será votado mañana.",
+     "answers": [
+      "Le texte est censé être voté demain."
+     ],
+     "explain": "Être censé + infinitivo."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Ciertamente, la idea es buena, pero el costo es enorme.",
+     "answers": [
+      "Certes, l'idée est bonne, mais le coût est énorme.",
+      "Certes, l'idée est bonne, mais son coût est énorme."
+     ],
+     "explain": "Certes… mais."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "En cuanto a los vecinos, lamentan la falta de diálogo.",
+     "answers": [
+      "Quant aux riverains, ils déplorent le manque de dialogue.",
+      "Quant aux voisins, ils déplorent le manque de dialogue."
+     ],
+     "explain": "Quant à + les = quant aux."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Mezcla",
+   "instructions": "Repaso de esta unidad y de las anteriores del nivel.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Selon nos informations, les négociations ___ (échouer) cette nuit.",
+     "answers": [
+      "auraient échoué"
+     ],
+     "explain": "Conditionnel passé."
+    },
+    {
+     "id": "M2",
+     "type": "fix",
+     "prompt": "La licenciement a été annoncé ce matin.",
+     "answers": [
+      "Le licenciement a été annoncé ce matin."
+     ],
+     "explain": "-ment: masculino."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "Quelle phrase est une reformulation fidèle de « Le projet divise les habitants » ?",
+     "options": [
+      "Les habitants rejettent le projet.",
+      "Les habitants sont partagés au sujet du projet.",
+      "Le projet va diviser la ville en deux quartiers."
+     ],
+     "answer": 1,
+     "explain": "Dividir la opinión no equivale a rechazar."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "Il n'y a pas ___ à attendre.",
+     "options": [
+      "davantage",
+      "d'avantage",
+      "d'avantages que"
+     ],
+     "answer": 1,
+     "explain": "Ventaja: d'avantage."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Peut-être ___ (venir, futur simple)-t-il demain, écrit l'éditorialiste dans un style soutenu.",
+     "answers": [
+      "viendra"
+     ],
+     "explain": "Tras peut-être inicial se invierte sujeto y verbo."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "« Bravo, encore une grève, exactement ce qu'il nous fallait ! » Cette phrase est…",
+     "options": [
+      "ironique",
+      "littérale",
+      "neutre"
+     ],
+     "answer": 0,
+     "explain": "El elogio aparente expresa lo contrario."
+    },
+    {
+     "id": "M7",
+     "type": "choice",
+     "prompt": "En Belgique et en Suisse, « septante » correspond à…",
+     "options": [
+      "soixante-sept",
+      "soixante-dix",
+      "soixante-dix-sept"
+     ],
+     "answer": 1,
+     "explain": "Septante = 70."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Cualquier cosa que diga, no le creo.",
+     "answers": [
+      "Quoi qu'il dise, je ne le crois pas.",
+      "Quoi qu'elle dise, je ne la crois pas."
+     ],
+     "explain": "Quoi que + subjuntivo."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "F1",
+   "prompt": "Resume fielmente esta columna imaginaria (300–340 palabras): un columnista critica que su ciudad cierre las taquillas de atención al público y las sustituya por una aplicación. Reconoce que el trámite en línea ahorra tiempo, pero sostiene que excluye a mayores y a quienes no tienen internet, y pide mantener una ventanilla por barrio. No des tu opinión.",
+   "targets": [
+    "reformulación",
+    "verbos introductores",
+    "concesión"
+   ],
+   "checklist": [
+    "Presentas el texto y su tesis al inicio",
+    "Atribuyes cada idea al autor con verbos variados",
+    "Recoges la concesión y la refutación",
+    "Usas al menos dos nominalizaciones",
+    "No escribes «je» ni añades tu opinión"
+   ],
+   "model": "Dans cette chronique, l'auteur s'interroge sur une décision municipale qui, sous des dehors purement techniques, soulève selon lui une véritable question de société : la fermeture des guichets d'accueil et leur remplacement par une application mobile. La thèse qu'il défend est claire. Une administration qui ne s'adresse plus au public que par l'intermédiaire d'un écran cesse, à ses yeux, de remplir pleinement sa mission.\n\nLe chroniqueur ne nie pourtant pas les avantages du dispositif. Il reconnaît volontiers que les démarches en ligne font gagner un temps précieux, qu'elles évitent de longues files d'attente et qu'elles permettent de régler un dossier à toute heure. Pour beaucoup d'usagers, admet-il, la nouveauté représente un progrès réel, et il serait absurde de vouloir revenir en arrière.\n\nIl n'en demeure pas moins que cette modernisation laisse, d'après lui, une partie de la population au bord du chemin. Il pense en particulier aux personnes âgées, peu familières de ces outils, ainsi qu'aux habitants qui ne disposent ni d'une connexion fiable ni d'un téléphone récent. Pour ceux-là, la disparition du guichet ne constitue pas une simple gêne : elle revient à les priver de l'exercice de leurs droits. L'auteur en veut pour preuve la situation des retraités contraints de solliciter un voisin pour obtenir un document ordinaire, et donc de lui confier des informations privées.\n\nIl déplore également l'absence de toute consultation préalable. La mairie aurait, selon lui, présenté comme évidente une réforme qui méritait d'être débattue.\n\nLe chroniqueur conclut en préconisant une solution de compromis : conserver l'application, mais maintenir au moins un guichet par quartier, tenu par un agent capable d'accompagner les usagers. Autrement dit, le numérique doit offrir un choix supplémentaire et non imposer un passage obligé."
+  },
+  {
+   "id": "F2",
+   "prompt": "Escribe un editorial (300–350 palabras) sobre la semana laboral de cuatro días: toma posición, concede un argumento contrario, refútalo y propone algo concreto.",
+   "targets": [
+    "toma de posición",
+    "certes… mais",
+    "conditionnel"
+   ],
+   "checklist": [
+    "Título o arranque que plantee la cuestión",
+    "Tesis explícita",
+    "Una concesión seguida de refutación",
+    "Al menos un condicional periodístico",
+    "Propuesta concreta al final"
+   ],
+   "model": "Quatre jours, et après ? L'idée de travailler quatre jours par semaine ne fait plus sourire personne. Plusieurs entreprises de la région auraient déjà franchi le pas, et les premiers témoignages parlent de salariés reposés, plus attentifs et moins tentés de partir. Disons-le d'emblée : cette évolution mérite d'être encouragée. Non pas parce qu'elle serait à la mode, mais parce qu'elle oblige enfin à poser une question que nous esquivons depuis des années : à quoi sert le temps que nous passons au bureau ?\n\nCertes, l'argument des sceptiques n'a rien de ridicule. Dans un hôpital, une boulangerie ou une école, on ne supprime pas une journée d'un trait de plume. Les malades ne choisissent pas leur jour et le pain ne se cuit pas à l'avance. Imposer le même calendrier à tous serait une faute. Mais de cette difficulté, bien réelle, on tire trop vite la conclusion qu'il ne faut rien changer. Or la semaine de quatre jours ne signifie pas que tout s'arrête le vendredi. Elle suppose des équipes qui se relaient, des réunions moins nombreuses et une organisation pensée avec ceux qui font le travail.\n\nReste un piège, et il est de taille. Sous couvert de liberté, certains employeurs comprimeraient cinq journées en quatre. Des horaires de dix heures, des pauses écourtées, des messages le jour censé être libre : voilà une réforme qui n'aurait de généreux que le nom. Le progrès ne se mesure pas au nombre de jours affichés, mais à la fatigue réellement épargnée.\n\nNous préconisons donc une expérimentation d'un an dans des secteurs variés, publics comme privés, avec une évaluation indépendante dont les résultats seraient publiés, qu'ils plaisent ou non. On saura alors où la formule fonctionne, à quel prix et pour qui. Débattre sans essayer revient à opposer des craintes à des espoirs. Essayons d'abord, et jugeons ensuite sur pièces."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Rues sans voitures : le vrai débat",
+   "intro": "Lee este editorial y distingue entre hechos, rumores y opiniones.",
+   "paragraphs": [
+    "Il aura suffi d'une phrase, prononcée presque en passant lors du dernier conseil municipal, pour mettre la ville en ébullition : à partir du printemps, les voitures n'entreraient plus dans le centre ancien. Depuis, chacun a choisi son camp avec une rapidité qui force l'admiration. Les uns annoncent la mort du petit commerce, les autres le retour des oiseaux et des enfants qui jouent sur les pavés. Entre ces deux tableaux, également pittoresques, il reste peu de place pour une question pourtant modeste : que sait-on réellement du projet ?",
+    "Fort peu de chose, à vrai dire. La mairie aurait commandé une étude de circulation, dont personne n'a vu la première page. Le périmètre concerné comprendrait une douzaine de rues, à moins qu'il n'en compte le double. Quant aux livraisons et à l'accès des personnes handicapées, on nous assure que tout est prévu, formule admirable qui dispense précisément de dire quoi que ce soit. Un adjoint aurait même confié à un confrère que les horaires n'étaient pas arrêtés. Le démenti, s'il existe, se fait attendre.",
+    "Disons clairement notre position : nous sommes favorables à un centre où l'on circule à pied. Les villes qui ont tenté l'expérience avec méthode ne semblent pas s'en repentir, et l'air que respirent les élèves de l'école voisine vaut bien quelques habitudes bousculées. Certes, les commerçants ont raison de s'inquiéter. Une boutique qui perd un tiers de sa clientèle en six mois ne sera pas consolée par la promesse de lendemains radieux. Mais leur inquiétude appelle des réponses, non un abandon : des parkings à l'entrée du centre, des navettes fréquentes, des plages de livraison et, au besoin, une aide temporaire.",
+    "On objectera que rien ne presse et que la ville a connu des sujets plus graves. C'est oublier que la forme d'un centre décide de bien des choses : qui peut y habiter, quels magasins y survivent, si une personne âgée ose traverser la rue ou si un enfant peut aller seul chez le boulanger. Il ne s'agit pas d'opposer les automobilistes, réputés égoïstes, aux piétons, réputés vertueux. La plupart d'entre nous sont tour à tour l'un et l'autre, parfois dans la même matinée. L'infirmière qui rentre à l'aube en voiture souhaite, le dimanche, se promener sans respirer de gaz. Toute politique qui feint de l'ignorer se condamne à caricaturer ceux qu'elle prétend servir.",
+    "Encore faudrait-il que le débat porte sur des faits. Or nous en sommes aux slogans. Tel commerçant assure avoir déjà perdu des clients, alors qu'aucune barrière n'a été posée. Telle association promet une baisse spectaculaire de la pollution, sans dire comment elle l'a calculée. À ce jeu, chacun finit par ne croire que les chiffres qui lui donnent raison, et la discussion tourne au concours de certitudes. Un journal n'a pas à trancher à la place des habitants, mais il a le devoir de leur rappeler la différence entre ce que l'on sait, ce que l'on suppose et ce que l'on souhaite.",
+    "Ce que nous ne pouvons accepter, en revanche, c'est la méthode. Décider d'abord et consulter ensuite, voilà qui transforme un projet raisonnable en querelle de tranchées. Sous couvert d'urgence écologique, on traite les objections comme des caprices, et l'on s'étonne ensuite qu'elles se durcissent. Un habitant à qui l'on explique son propre bien sans lui demander son avis finit toujours par soupçonner qu'on lui cache quelque chose, et il n'a pas toujours tort.",
+    "La solution n'a rien d'héroïque. Que la mairie publie son étude, qu'elle ouvre trois réunions dans les quartiers, qu'elle fixe une période d'essai de six mois avec des critères connus d'avance : fréquentation des commerces, bruit, qualité de l'air, temps de parcours des secours. Si les résultats sont mauvais, on corrigera. S'ils sont bons, les adversaires d'aujourd'hui seront peut-être les premiers à réclamer qu'on élargisse la zone. Reste à savoir si nos élus préfèrent avoir raison tout de suite ou convaincre pour longtemps."
+   ],
+   "glossary": [
+    {
+     "en": "l'ébullition (f.)",
+     "es": "ebullición, agitación"
+    },
+    {
+     "en": "le pavé",
+     "es": "adoquín"
+    },
+    {
+     "en": "le périmètre",
+     "es": "zona delimitada"
+    },
+    {
+     "en": "l'adjoint (m.)",
+     "es": "concejal adjunto"
+    },
+    {
+     "en": "se repentir",
+     "es": "arrepentirse"
+    },
+    {
+     "en": "la navette",
+     "es": "autobús lanzadera"
+    },
+    {
+     "en": "la querelle de tranchées",
+     "es": "disputa de posiciones enfrentadas"
+    },
+    {
+     "en": "les secours (m.)",
+     "es": "servicios de emergencia"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "L'auteur s'oppose à la piétonnisation du centre.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Está a favor; critica el método."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "L'existence d'une étude de circulation est présentée comme une information non confirmée.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "«La mairie aurait commandé» expresa reserva."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Que suggère l'expression « formule admirable » à propos de « tout est prévu » ?",
+     "options": [
+      "Une approbation sincère de la mairie.",
+      "Une citation d'un commerçant enthousiaste.",
+      "Une ironie : la formule ne dit rien de concret."
+     ],
+     "answer": 2,
+     "explain": "El autor elogia en apariencia para criticar."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Face à l'inquiétude des commerçants, l'auteur préconise…",
+     "options": [
+      "le retrait du projet.",
+      "des mesures d'accompagnement.",
+      "d'attendre la prochaine élection."
+     ],
+     "answer": 1,
+     "explain": "Aparcamientos, lanzaderas, horarios y ayudas."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Quel reproche principal l'auteur fait-il à la mairie ?",
+     "options": [
+      "d'avoir décidé avant de consulter",
+      "de dépenser trop d'argent",
+      "d'ignorer la qualité de l'air"
+     ],
+     "answer": 0,
+     "explain": "«Décider d'abord et consulter ensuite»."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "L'auteur propose une période d'___ de six mois.",
+     "answers": [
+      "essai"
+     ],
+     "explain": "Une période d'essai."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Quelle est la meilleure reformulation de la dernière phrase ?",
+     "options": [
+      "Les élus ont déjà perdu le débat.",
+      "Les élus doivent choisir entre imposer vite et persuader durablement.",
+      "Les élus changeront d'avis tout de suite."
+     ],
+     "answer": 1,
+     "explain": "Se opone tener razón ya a convencer a largo plazo."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Conférence de rédaction",
+   "intro": "Escucha a una jefa de redacción y a un periodista antes de publicar una noticia.",
+   "lines": [
+    {
+     "who": "Claire",
+     "voice": "glassy",
+     "text": "Alors, Karim, ton papier sur l'hôpital, on le passe en une demain ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "J'aimerais bien. Selon deux sources, le service des urgences fermerait la nuit à partir de juin."
+    },
+    {
+     "who": "Claire",
+     "voice": "glassy",
+     "text": "Deux sources ? Indépendantes l'une de l'autre, ou deux personnes qui ont entendu la même rumeur ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Une infirmière et un élu. L'élu dit avoir vu une note interne."
+    },
+    {
+     "who": "Claire",
+     "voice": "glassy",
+     "text": "Il dit l'avoir vue. Tu l'as vue, toi ?"
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Pas encore. On me l'a promise pour ce soir."
+    },
+    {
+     "who": "Claire",
+     "voice": "glassy",
+     "text": "Dans ce cas, pas question de titrer sur une fermeture. Au mieux, on écrit qu'elle serait envisagée."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "La direction n'a ni confirmé ni démenti. C'est tout de même significatif, non ?"
+    },
+    {
+     "who": "Claire",
+     "voice": "glassy",
+     "text": "Significatif, peut-être. Démontré, sûrement pas. Écris simplement qu'elle n'a pas souhaité répondre."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Et si le concurrent sort l'information avant nous ?"
+    },
+    {
+     "who": "Claire",
+     "voice": "glassy",
+     "text": "Il aura l'exclusivité, et nous, nous garderons notre crédibilité. Je préfère être deuxième et exacte."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Très bien. Je rappelle la direction, et je refais le chapô au conditionnel."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Pourquoi Claire hésite-t-elle à publier ?",
+     "options": [
+      "L'information n'est pas encore vérifiée.",
+      "Le sujet n'intéresse pas le lectorat.",
+      "La direction a interdit l'article."
+     ],
+     "answer": 0,
+     "explain": "Falta ver la nota interna."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Qui sont les deux sources de Karim ?",
+     "options": [
+      "un médecin et un directeur",
+      "deux infirmières",
+      "une infirmière et un élu"
+     ],
+     "answer": 2,
+     "explain": "Lo dice en su segunda intervención."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Karim a déjà lu la note interne.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Se la prometieron para esa noche."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "La direction de l'hôpital a démenti la fermeture.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "No confirmó ni desmintió."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Claire préfère être deuxième et ___.",
+     "answers": [
+      "exacte"
+     ],
+     "explain": "Antepone la exactitud a la primicia."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Que va faire Karim ?",
+     "options": [
+      "abandonner le sujet",
+      "publier immédiatement",
+      "rappeler la direction et réécrire le chapô"
+     ],
+     "answer": 2,
+     "explain": "Su última réplica."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "La direction n'a ni confirmé ni démenti.",
+     "answers": [
+      "La direction n'a ni confirmé ni démenti."
+     ],
+     "explain": "Presta atención a la ortografía y a los acordes gramaticales que no se oyen."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Selon deux sources, le service fermerait la nuit.",
+     "answers": [
+      "Selon deux sources, le service fermerait la nuit."
+     ],
+     "explain": "Presta atención a la ortografía y a los acordes gramaticales que no se oyen."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Je préfère être deuxième et exacte.",
+     "answers": [
+      "Je préfère être deuxième et exacte."
+     ],
+     "explain": "Presta atención a la ortografía y a los acordes gramaticales que no se oyen."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "On me l'a promise pour ce soir.",
+     "answers": [
+      "On me l'a promise pour ce soir."
+     ],
+     "explain": "Presta atención a la ortografía y a los acordes gramaticales que no se oyen."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Resume oralmente el editorial sobre el centro sin coches en un minuto y medio, sin dar tu opinión.",
+     "questions": [
+      "Quelle est la thèse de l'auteur ?",
+      "Que concède-t-il aux commerçants ?",
+      "Que propose-t-il ?"
+     ],
+     "model": "Dans cet éditorial, l'auteur se déclare favorable à un centre sans voitures, mais il critique la méthode de la mairie. Il reconnaît que les commerçants ont raison de s'inquiéter et estime que cette inquiétude appelle des réponses concrètes. Il préconise enfin la publication de l'étude, des réunions de quartier et une période d'essai.",
+     "checklist": [
+      "Tesis en la primera frase",
+      "Atribuyes las ideas al autor",
+      "Sin opinión personal"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Comenta un titular: «La cantine scolaire deviendrait entièrement végétarienne». Explica qué se sabe, qué no y qué preguntarías.",
+     "questions": [
+      "Cette information est-elle confirmée ?",
+      "Qui aurait intérêt à la diffuser ?"
+     ],
+     "model": "Le conditionnel indique que rien n'est confirmé. On ignore qui aurait pris la décision, à partir de quand elle s'appliquerait et si les familles ont été consultées. Avant de réagir, je chercherais un communiqué officiel ou un démenti.",
+     "checklist": [
+      "Explicas el valor del condicional",
+      "Formulas al menos dos preguntas de verificación"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Defiende o ataca en dos minutos que los periódicos publiquen rumores si avisan que lo son.",
+     "questions": [
+      "Le conditionnel suffit-il à protéger le lecteur ?"
+     ],
+     "model": "Certes, le conditionnel signale une réserve, et le lecteur attentif la perçoit. Il n'en demeure pas moins qu'une rumeur répétée finit par ressembler à un fait. À mon sens, un journal devrait n'en faire état que lorsqu'il peut expliquer d'où elle vient et ce qu'il a tenté pour la vérifier.",
+     "checklist": [
+      "Concedes un argumento contrario",
+      "Usas «il n'en demeure pas moins que» o equivalente",
+      "Cierras con una postura clara"
+     ]
+    }
+   ],
+   "repeat": [
+    "Le maire aurait renoncé à son projet.",
+    "Autrement dit, rien n'a changé.",
+    "Il n'en demeure pas moins que la question reste ouverte.",
+    "Quant au financement, personne n'en parle.",
+    "Aucun chiffre ne vient étayer cette affirmation.",
+    "La mairie a publié un démenti."
+   ]
+  }
+ }
+}

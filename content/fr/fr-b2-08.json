@@ -1,0 +1,1447 @@
+{
+ "id": "fr-b2-08",
+ "level": "B2",
+ "n": 8,
+ "title": "La ville de demain",
+ "goals": [
+  "Expresar finalidad con pour que, afin que y afin de.",
+  "Poner condiciones con à condition que/de y pourvu que.",
+  "Prever posibilidades con au cas où + conditionnel.",
+  "Hablar de urbanismo, vivienda y movilidad.",
+  "Proponer y debatir proyectos para la ciudad."
+ ],
+ "learn": [
+  {
+   "id": "g-but",
+   "kind": "grammar",
+   "title": "Expresar finalidad: pour que, afin que, afin de",
+   "html": "<p>La finalidad responde a <em>¿para qué?</em> La clave es mirar <strong>quién</strong> hace cada acción.</p><table><thead><tr><th>Sujetos</th><th>Estructura</th><th>Ejemplo</th></tr></thead><tbody><tr><td>el mismo</td><td><strong>pour</strong> / <strong>afin de</strong> + infinitivo</td><td>La ville plante des arbres <strong>afin de</strong> réduire la chaleur.</td></tr><tr><td>distintos</td><td><strong>pour que</strong> / <strong>afin que</strong> + subjonctif</td><td>La ville plante des arbres <strong>pour que</strong> les habitants <strong>aient</strong> de l'ombre.</td></tr><tr><td>negación con infinitivo</td><td><strong>pour ne pas</strong> / <strong>afin de ne pas</strong> + infinitivo</td><td>Je pars tôt <strong>pour ne pas</strong> être en retard.</td></tr><tr><td>negación con subjuntivo</td><td><strong>pour que</strong> … <strong>ne</strong> … <strong>pas</strong></td><td>On ferme la rue <strong>pour que</strong> les voitures <strong>ne</strong> passent <strong>pas</strong>.</td></tr></tbody></table><p>Subjuntivos frecuentes: <em>soit, ait, aille, puisse, fasse</em>. <em>Afin que / afin de</em> son más formales.</p>",
+   "watch": [
+    {
+     "wrong": "Pour que les gens peuvent circuler.",
+     "right": "Pour que les gens puissent circuler.",
+     "why": "Pour que siempre lleva subjonctif."
+    },
+    {
+     "wrong": "Je prends le vélo pour que je sois en forme.",
+     "right": "Je prends le vélo pour être en forme.",
+     "why": "Si el sujeto es el mismo, va infinitivo."
+    },
+    {
+     "wrong": "On agit pour ne polluer pas.",
+     "right": "On agit pour ne pas polluer.",
+     "why": "Ante infinitivo, ne pas va junto."
+    },
+    {
+     "wrong": "Afin réduire le bruit, on limite la vitesse.",
+     "right": "Afin de réduire le bruit, on limite la vitesse.",
+     "why": "Ante infinitivo: afin de."
+    }
+   ]
+  },
+  {
+   "id": "g-condition",
+   "kind": "grammar",
+   "title": "Poner condiciones: à condition que, pourvu que, à condition de",
+   "html": "<p>Además de <em>si</em>, el francés tiene conectores para exigir una condición.</p><table><thead><tr><th>Conector</th><th>Se construye con</th><th>Ejemplo</th></tr></thead><tbody><tr><td>à condition que</td><td>subjonctif</td><td>J'accepte le projet <strong>à condition qu'</strong>il <strong>soit</strong> accessible à tous.</td></tr><tr><td>pourvu que</td><td>subjonctif</td><td>Peu importe le trajet, <strong>pourvu que</strong> le bus <strong>arrive</strong> à l'heure.</td></tr><tr><td>à condition de</td><td>infinitivo (mismo sujeto)</td><td>Tu peux stationner ici <strong>à condition de</strong> payer.</td></tr><tr><td>si</td><td>indicativo</td><td><strong>Si</strong> la mairie <strong>investit</strong>, le quartier changera.</td></tr></tbody></table><ul><li><em>Pourvu que</em> al inicio de una frase expresa un deseo: <em>Pourvu qu'il ne pleuve pas!</em> (¡Ojalá no llueva!)</li><li>Después de <em>si</em> nunca va subjonctif ni futuro.</li></ul>",
+   "watch": [
+    {
+     "wrong": "J'irai à condition que tu viens.",
+     "right": "J'irai à condition que tu viennes.",
+     "why": "À condition que pide subjonctif."
+    },
+    {
+     "wrong": "Si le métro soit prolongé, je vendrai ma voiture.",
+     "right": "Si le métro est prolongé, je vendrai ma voiture.",
+     "why": "Con si va indicativo."
+    },
+    {
+     "wrong": "Tu peux entrer à condition que porter un casque.",
+     "right": "Tu peux entrer à condition de porter un casque.",
+     "why": "Ante infinitivo: à condition de."
+    }
+   ]
+  },
+  {
+   "id": "g-au-cas-ou",
+   "kind": "grammar",
+   "title": "Au cas où + conditionnel",
+   "html": "<p><strong>Au cas où</strong> presenta una posibilidad ante la que conviene prepararse: <em>en caso de que, por si</em>. A diferencia del español, se construye con <strong>conditionnel</strong>.</p><table><thead><tr><th>Tiempo</th><th>Ejemplo</th><th>En español</th></tr></thead><tbody><tr><td>conditionnel présent</td><td>Prends un parapluie <strong>au cas où</strong> il <strong>pleuvrait</strong>.</td><td>por si llueve</td></tr><tr><td>conditionnel passé</td><td><strong>Au cas où</strong> vous <strong>auriez perdu</strong> votre carte, appelez ce numéro.</td><td>en caso de que haya perdido</td></tr><tr><td>au cas où solo</td><td>Je garde mon ticket, <strong>au cas où</strong>.</td><td>por si acaso</td></tr><tr><td>en cas de + nombre</td><td><strong>En cas de</strong> panne, prévenez le conducteur.</td><td>en caso de avería</td></tr></tbody></table><p>Formas útiles: <em>il y aurait, il pleuvrait, il serait, vous auriez, on pourrait</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Au cas où il pleut, je prends le bus.",
+     "right": "Au cas où il pleuvrait, je prends le bus.",
+     "why": "Au cas où pide conditionnel, no presente."
+    },
+    {
+     "wrong": "Au cas où le train soit en retard, préviens-moi.",
+     "right": "Au cas où le train serait en retard, préviens-moi.",
+     "why": "No lleva subjonctif."
+    },
+    {
+     "wrong": "En cas où tu viendrais, appelle-moi.",
+     "right": "Au cas où tu viendrais, appelle-moi.",
+     "why": "Es au cas où; en cas de va ante sustantivo."
+    }
+   ]
+  },
+  {
+   "id": "v-urbanisme",
+   "kind": "vocab",
+   "title": "La ville et l'urbanisme",
+   "words": [
+    {
+     "id": "w-urbanisme",
+     "en": "l'urbanisme (m.)",
+     "es": "el urbanismo",
+     "example": "Elle étudie l'urbanisme à l'université."
+    },
+    {
+     "id": "w-amenagement",
+     "en": "l'aménagement (m.)",
+     "es": "el acondicionamiento, el ordenamiento",
+     "example": "L'aménagement de la place commencera en mai."
+    },
+    {
+     "id": "w-centreville",
+     "en": "le centre-ville",
+     "es": "el centro de la ciudad",
+     "example": "Le centre-ville sera réservé aux piétons."
+    },
+    {
+     "id": "w-banlieue",
+     "en": "la banlieue",
+     "es": "los suburbios, la periferia",
+     "example": "Il habite en banlieue et travaille au centre."
+    },
+    {
+     "id": "w-agglo",
+     "en": "l'agglomération (f.)",
+     "es": "la zona metropolitana",
+     "example": "L'agglomération compte un million d'habitants."
+    },
+    {
+     "id": "w-logement",
+     "en": "le logement",
+     "es": "la vivienda",
+     "example": "Le logement coûte de plus en plus cher."
+    },
+    {
+     "id": "w-immeuble",
+     "en": "l'immeuble (m.)",
+     "es": "el edificio de departamentos",
+     "example": "Notre immeuble a un toit végétalisé."
+    },
+    {
+     "id": "w-loyer",
+     "en": "le loyer",
+     "es": "la renta",
+     "example": "Le loyer a encore augmenté."
+    },
+    {
+     "id": "w-espacevert",
+     "en": "l'espace vert (m.)",
+     "es": "el área verde",
+     "example": "Le quartier manque d'espaces verts."
+    },
+    {
+     "id": "w-friche",
+     "en": "la friche",
+     "es": "el terreno abandonado",
+     "example": "La friche deviendra un jardin."
+    },
+    {
+     "id": "w-chantier",
+     "en": "le chantier",
+     "es": "la obra en construcción",
+     "example": "Le chantier fait beaucoup de bruit."
+    },
+    {
+     "id": "w-batir",
+     "en": "bâtir",
+     "es": "edificar",
+     "example": "On veut bâtir des logements accessibles."
+    },
+    {
+     "id": "w-renover",
+     "en": "rénover",
+     "es": "renovar, remodelar",
+     "example": "La mairie rénove les vieilles écoles."
+    },
+    {
+     "id": "w-riverain",
+     "en": "le riverain",
+     "es": "el vecino de una calle",
+     "example": "Les riverains sont invités à la réunion."
+    }
+   ]
+  },
+  {
+   "id": "v-mobilite",
+   "kind": "vocab",
+   "title": "La mobilité",
+   "words": [
+    {
+     "id": "w-mobilite",
+     "en": "la mobilité",
+     "es": "la movilidad",
+     "example": "La mobilité est un enjeu majeur."
+    },
+    {
+     "id": "w-transports",
+     "en": "les transports en commun",
+     "es": "el transporte público",
+     "example": "Je préfère les transports en commun."
+    },
+    {
+     "id": "w-piste",
+     "en": "la piste cyclable",
+     "es": "la ciclovía",
+     "example": "Une piste cyclable longe la rivière."
+    },
+    {
+     "id": "w-pieton",
+     "en": "le piéton",
+     "es": "el peatón",
+     "example": "Les piétons sont prioritaires."
+    },
+    {
+     "id": "w-rue",
+     "en": "la rue piétonne",
+     "es": "la calle peatonal",
+     "example": "La rue piétonne est très animée."
+    },
+    {
+     "id": "w-tramway",
+     "en": "le tramway",
+     "es": "el tranvía",
+     "example": "Le tramway passe toutes les six minutes."
+    },
+    {
+     "id": "w-embouteillage",
+     "en": "l'embouteillage (m.)",
+     "es": "el embotellamiento",
+     "example": "J'ai été coincé dans un embouteillage."
+    },
+    {
+     "id": "w-trajet",
+     "en": "le trajet",
+     "es": "el trayecto",
+     "example": "Mon trajet dure une demi-heure."
+    },
+    {
+     "id": "w-heurepointe",
+     "en": "l'heure de pointe (f.)",
+     "es": "la hora pico",
+     "example": "Évite le métro à l'heure de pointe."
+    },
+    {
+     "id": "w-covoiturage",
+     "en": "le covoiturage",
+     "es": "el auto compartido",
+     "example": "Le covoiturage réduit le trafic."
+    },
+    {
+     "id": "w-stationnement",
+     "en": "le stationnement",
+     "es": "el estacionamiento",
+     "example": "Le stationnement est payant ici."
+    },
+    {
+     "id": "w-desservir",
+     "en": "desservir",
+     "es": "dar servicio de transporte a",
+     "example": "Ce bus dessert la zone industrielle."
+    },
+    {
+     "id": "w-circulation",
+     "en": "la circulation",
+     "es": "el tráfico",
+     "example": "La circulation est dense ce matin."
+    }
+   ]
+  },
+  {
+   "id": "e-proposer",
+   "kind": "expressions",
+   "title": "Proponer en una consulta ciudadana",
+   "html": "<table><thead><tr><th>Función</th><th>Expresión</th><th>En español</th></tr></thead><tbody><tr><td>Proponer</td><td><em>Il serait intéressant de + inf.</em></td><td>Sería interesante…</td></tr><tr><td>Sugerir</td><td><em>Pourquoi ne pas + inf.?</em></td><td>¿Por qué no…?</td></tr><tr><td>Apoyar</td><td><em>J'y suis tout à fait favorable.</em></td><td>Estoy totalmente a favor.</td></tr><tr><td>Oponerse</td><td><em>Je m'oppose à ce projet.</em></td><td>Me opongo a este proyecto.</td></tr><tr><td>Poner un límite</td><td><em>D'accord, mais à une condition: …</em></td><td>De acuerdo, pero con una condición…</td></tr><tr><td>Prever</td><td><em>Il faut tout prévoir, au cas où.</em></td><td>Hay que prever todo, por si acaso.</td></tr><tr><td>Pedir opinión</td><td><em>Qu'en pensez-vous?</em></td><td>¿Qué opina al respecto?</td></tr><tr><td>Señalar un problema</td><td><em>Il reste un point à régler.</em></td><td>Queda un punto por resolver.</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Pourquoi pas de créer un parc?",
+     "right": "Pourquoi ne pas créer un parc?",
+     "why": "La sugerencia es pourquoi ne pas + infinitivo."
+    },
+    {
+     "wrong": "Je suis favorable pour ce projet.",
+     "right": "Je suis favorable à ce projet.",
+     "why": "Favorable à."
+    }
+   ]
+  },
+  {
+   "id": "s-homophones",
+   "kind": "strategy",
+   "title": "Ortografía y pronunciación: ou / où, quand / quant, plutôt / plus tôt",
+   "html": "<table><thead><tr><th>Forma</th><th>Sentido</th><th>Ejemplo</th></tr></thead><tbody><tr><td>ou</td><td>o</td><td>le bus <strong>ou</strong> le vélo</td></tr><tr><td>où</td><td>donde; en que</td><td>le quartier <strong>où</strong> je vis; au cas <strong>où</strong></td></tr><tr><td>quand</td><td>cuando</td><td><strong>quand</strong> le métro arrive</td></tr><tr><td>quant à</td><td>en cuanto a</td><td><strong>quant aux</strong> loyers</td></tr><tr><td>plutôt</td><td>más bien</td><td><strong>plutôt</strong> le tramway</td></tr><tr><td>plus tôt</td><td>más temprano</td><td>partir <strong>plus tôt</strong></td></tr></tbody></table><ul><li>En <em>au cas où</em> hay enlace suave [o-ka-zu]: la <em>s</em> de <em>cas</em> normalmente no se pronuncia.</li><li>El sonido <em>u</em> de <em>rue</em> [y] no es el <em>ou</em> de <em>roue</em> [u]: redondea los labios y di <em>i</em>.</li></ul>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Pour que, afin que, afin de",
+   "instructions": "Completa o corrige.",
+   "topic": "g-but",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "La mairie élargit les trottoirs pour que les piétons ___ (avoir) plus de place.",
+     "answers": [
+      "aient"
+     ],
+     "explain": "Pour que + subjonctif de avoir."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "On ajoute des bus afin que chacun ___ (pouvoir) rentrer le soir.",
+     "answers": [
+      "puisse"
+     ],
+     "explain": "Afin que + subjonctif."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Je pars plus tôt pour ne pas ___ (être) en retard.",
+     "answers": [
+      "être"
+     ],
+     "explain": "Mismo sujeto: infinitivo."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "On baisse les loyers pour que les étudiants ___ (aller) moins loin se loger.",
+     "answers": [
+      "aillent"
+     ],
+     "explain": "Subjonctif de aller: aillent."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "La ville plante des arbres ___ réduire la chaleur.",
+     "options": [
+      "afin de",
+      "afin que",
+      "pour que"
+     ],
+     "answer": 0,
+     "explain": "Ante infinitivo: afin de."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "On éclaire la piste ___ les cyclistes soient visibles.",
+     "options": [
+      "pour que",
+      "pour",
+      "afin de"
+     ],
+     "answer": 0,
+     "explain": "Sujeto distinto + subjonctif."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Ils construisent une passerelle pour que les enfants peuvent traverser.",
+     "answers": [
+      "Ils construisent une passerelle pour que les enfants puissent traverser."
+     ],
+     "explain": "Pour que + subjonctif."
+    },
+    {
+     "id": "A8",
+     "type": "fix",
+     "prompt": "Elle prend le tramway pour qu'elle évite les embouteillages.",
+     "answers": [
+      "Elle prend le tramway pour éviter les embouteillages.",
+      "Elle prend le tramway afin d'éviter les embouteillages."
+     ],
+     "explain": "Mismo sujeto: infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Les conditions",
+   "instructions": "Completa o corrige.",
+   "topic": "g-condition",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Je vote pour ce plan à condition qu'il ___ (être) transparent.",
+     "answers": [
+      "soit"
+     ],
+     "explain": "À condition que + subjonctif."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Vous pouvez circuler ici à condition ___ rouler au pas.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Ante infinitivo: à condition de."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Peu importe la couleur du bus, pourvu qu'il ___ (venir) à l'heure!",
+     "answers": [
+      "vienne"
+     ],
+     "explain": "Pourvu que + subjonctif."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Si la ville ___ (investir) dans le tramway, le trafic diminuera. (presente)",
+     "answers": [
+      "investit"
+     ],
+     "explain": "Si + presente de indicativo."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Nous acceptons le chantier ___ les travaux s'arrêtent à 18 heures.",
+     "options": [
+      "à condition que",
+      "à condition de",
+      "au cas où"
+     ],
+     "answer": 0,
+     "explain": "Ante oración con subjonctif."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "___ qu'il ne pleuve pas pour l'inauguration!",
+     "options": [
+      "Pourvu",
+      "Condition",
+      "Afin"
+     ],
+     "answer": 0,
+     "explain": "Deseo: pourvu que."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Si le métro soit prolongé, je laisserai ma voiture.",
+     "answers": [
+      "Si le métro est prolongé, je laisserai ma voiture."
+     ],
+     "explain": "Si + indicativo."
+    },
+    {
+     "id": "B8",
+     "type": "fix",
+     "prompt": "Le maire accepte à condition que les riverains sont d'accord.",
+     "answers": [
+      "Le maire accepte à condition que les riverains soient d'accord."
+     ],
+     "explain": "Subjonctif: soient."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Au cas où",
+   "instructions": "Completa o elige.",
+   "topic": "g-au-cas-ou",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Prends ton vélo au cas où il y ___ (avoir) une grève.",
+     "answers": [
+      "aurait"
+     ],
+     "explain": "Au cas où + conditionnel."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Gardez ce numéro au cas où vous ___ (avoir) besoin d'aide.",
+     "answers": [
+      "auriez"
+     ],
+     "explain": "Conditionnel: vous auriez."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Pars tôt au cas où la circulation ___ (être) dense.",
+     "answers": [
+      "serait"
+     ],
+     "explain": "Conditionnel de être."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Au cas où le bus ne ___ (venir) pas, appelle un taxi.",
+     "answers": [
+      "viendrait"
+     ],
+     "explain": "Conditionnel de venir."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "___ de panne, utilisez l'escalier.",
+     "options": [
+      "En cas",
+      "Au cas où",
+      "Pourvu"
+     ],
+     "answer": 0,
+     "explain": "Ante sustantivo: en cas de."
+    },
+    {
+     "id": "C6",
+     "type": "choice",
+     "prompt": "Au cas où tu ___ ta carte, voici la mienne.",
+     "options": [
+      "aurais oublié",
+      "aies oublié",
+      "as oublié"
+     ],
+     "answer": 0,
+     "explain": "Conditionnel passé."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Au cas où il pleut, la fête aura lieu à la mairie.",
+     "answers": [
+      "Au cas où il pleuvrait, la fête aura lieu à la mairie."
+     ],
+     "explain": "Au cas où + conditionnel."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "La ville et l'urbanisme",
+   "instructions": "Completa con: banlieue, loyer, chantier, espaces, friche, riverains, rénover.",
+   "topic": "v-urbanisme",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Le ___ de mon appartement est trop élevé: je paie 900 euros par mois.",
+     "answers": [
+      "loyer"
+     ],
+     "explain": "La renta."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "La ___ abandonnée près de la gare deviendra un parc.",
+     "answers": [
+      "friche"
+     ],
+     "explain": "Terreno abandonado."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Depuis le début du ___, on entend les machines toute la journée.",
+     "answers": [
+      "chantier"
+     ],
+     "explain": "La obra."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Ils vivent en ___, à quarante minutes du centre.",
+     "answers": [
+      "banlieue"
+     ],
+     "explain": "La periferia."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Il y a trop de béton: nous voulons plus d'___ verts.",
+     "answers": [
+      "espaces"
+     ],
+     "explain": "Espaces verts."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Les ___ de la rue se plaignent du bruit.",
+     "answers": [
+      "riverains"
+     ],
+     "explain": "Vecinos de la calle."
+    },
+    {
+     "id": "D7",
+     "type": "gap",
+     "prompt": "Au lieu de démolir l'école, on va la ___.",
+     "answers": [
+      "rénover"
+     ],
+     "explain": "Renovar."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "La mobilité",
+   "instructions": "Elige la opción o completa.",
+   "topic": "v-mobilite",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Partager sa voiture avec d'autres personnes, c'est le…",
+     "options": [
+      "covoiturage",
+      "stationnement",
+      "trajet"
+     ],
+     "answer": 0,
+     "explain": "Auto compartido."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "À huit heures du matin, c'est l'heure de…",
+     "options": [
+      "pointe",
+      "piste",
+      "trajet"
+     ],
+     "answer": 0,
+     "explain": "Hora pico."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Cette ligne ___ les villages voisins.",
+     "options": [
+      "dessert",
+      "bâtit",
+      "rénove"
+     ],
+     "answer": 0,
+     "explain": "Desservir = dar servicio."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Je roule à vélo sur la piste ___.",
+     "answers": [
+      "cyclable"
+     ],
+     "explain": "Ciclovía."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Les voitures sont interdites dans cette rue ___.",
+     "answers": [
+      "piétonne"
+     ],
+     "explain": "Calle peatonal."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Nous sommes restés une heure dans un ___ sur l'autoroute.",
+     "answers": [
+      "embouteillage"
+     ],
+     "explain": "Embotellamiento."
+    },
+    {
+     "id": "E7",
+     "type": "gap",
+     "prompt": "Je prends les transports en ___ pour aller au bureau.",
+     "answers": [
+      "commun"
+     ],
+     "explain": "Transporte público."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Proposer et réagir",
+   "instructions": "Elige o completa.",
+   "topic": "e-proposer",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "Quieres sugerir una ciclovía. Dices:",
+     "options": [
+      "Pourquoi ne pas créer une piste cyclable?",
+      "Pourquoi pas de créer une piste cyclable?",
+      "Pourquoi créer pas une piste cyclable?"
+     ],
+     "answer": 0,
+     "explain": "Pourquoi ne pas + infinitivo."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "Para mostrar apoyo total:",
+     "options": [
+      "J'y suis tout à fait favorable.",
+      "Je m'y oppose.",
+      "Il reste un point à régler."
+     ],
+     "answer": 0,
+     "explain": "Favorable = a favor."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Il serait intéressant ___ planter des arbres sur le parking.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Il est intéressant de + inf."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Je m'oppose ___ ce projet.",
+     "answers": [
+      "à"
+     ],
+     "explain": "S'opposer à."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Voilà notre proposition. Qu'___ pensez-vous?",
+     "answers": [
+      "en"
+     ],
+     "explain": "Qu'en pensez-vous?"
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "D'accord, mais à une ___: que le parc reste gratuit.",
+     "answers": [
+      "condition"
+     ],
+     "explain": "À une condition."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Remettre en ordre",
+   "instructions": "Ordena las palabras para formar una oración correcta.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Remettez les mots dans l'ordre.",
+     "words": [
+      "on",
+      "ferme",
+      "la",
+      "rue",
+      "pour",
+      "que",
+      "les",
+      "enfants",
+      "jouent"
+     ],
+     "answers": [
+      "On ferme la rue pour que les enfants jouent."
+     ],
+     "explain": "Pour que + subjonctif."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Remettez les mots dans l'ordre.",
+     "words": [
+      "j'accepte",
+      "à",
+      "condition",
+      "que",
+      "tu",
+      "viennes"
+     ],
+     "answers": [
+      "J'accepte à condition que tu viennes."
+     ],
+     "explain": "À condition que + subjonctif."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Remettez les mots dans l'ordre.",
+     "words": [
+      "prends",
+      "un",
+      "plan",
+      "au",
+      "cas",
+      "où",
+      "tu",
+      "serais",
+      "perdu"
+     ],
+     "answers": [
+      "Prends un plan au cas où tu serais perdu."
+     ],
+     "explain": "Au cas où + conditionnel."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Remettez les mots dans l'ordre.",
+     "words": [
+      "pourquoi",
+      "ne",
+      "pas",
+      "agrandir",
+      "le",
+      "parc"
+     ],
+     "answers": [
+      "Pourquoi ne pas agrandir le parc?"
+     ],
+     "explain": "Pourquoi ne pas + infinitivo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Remettez les mots dans l'ordre.",
+     "words": [
+      "elle",
+      "déménage",
+      "afin",
+      "de",
+      "réduire",
+      "son",
+      "trajet"
+     ],
+     "answers": [
+      "Elle déménage afin de réduire son trajet."
+     ],
+     "explain": "Afin de + infinitivo."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Remettez les mots dans l'ordre.",
+     "words": [
+      "pourvu",
+      "que",
+      "le",
+      "tramway",
+      "arrive",
+      "bientôt"
+     ],
+     "answers": [
+      "Pourvu que le tramway arrive bientôt!"
+     ],
+     "explain": "Deseo con pourvu que."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduction",
+   "instructions": "Traduce al francés.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Plantan árboles para que haya sombra.",
+     "answers": [
+      "Ils plantent des arbres pour qu'il y ait de l'ombre.",
+      "On plante des arbres pour qu'il y ait de l'ombre.",
+      "Ils plantent des arbres afin qu'il y ait de l'ombre.",
+      "On plante des arbres afin qu'il y ait de l'ombre."
+     ],
+     "explain": "Pour que + il y ait."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Tomo el metro para no contaminar.",
+     "answers": [
+      "Je prends le métro pour ne pas polluer.",
+      "Je prends le métro afin de ne pas polluer."
+     ],
+     "explain": "Pour ne pas + infinitivo."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Acepto a condición de que sea gratis.",
+     "answers": [
+      "J'accepte à condition que ce soit gratuit.",
+      "J'accepte à condition qu'il soit gratuit.",
+      "J'accepte à condition qu'elle soit gratuite."
+     ],
+     "explain": "À condition que + soit."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Lleva un paraguas por si llueve.",
+     "answers": [
+      "Prends un parapluie au cas où il pleuvrait.",
+      "Prenez un parapluie au cas où il pleuvrait.",
+      "Emporte un parapluie au cas où il pleuvrait.",
+      "Emportez un parapluie au cas où il pleuvrait."
+     ],
+     "explain": "Au cas où + conditionnel."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "¡Ojalá los alquileres no aumenten!",
+     "answers": [
+      "Pourvu que les loyers n'augmentent pas!"
+     ],
+     "explain": "Pourvu que... ne... pas."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "¿Por qué no construir más viviendas?",
+     "answers": [
+      "Pourquoi ne pas construire plus de logements?",
+      "Pourquoi ne pas construire davantage de logements?",
+      "Pourquoi ne pas bâtir plus de logements?",
+      "Pourquoi ne pas bâtir davantage de logements?"
+     ],
+     "explain": "Pourquoi ne pas + inf."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Révision mixte",
+   "instructions": "Ejercicios de toda la unidad, con repaso de unidades anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "La ville crée des pistes pour que les gens ___ à vélo.",
+     "options": [
+      "aillent au travail",
+      "vont au travail",
+      "iront au travail"
+     ],
+     "answer": 0,
+     "explain": "Pour que + subjonctif."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Je viendrai à la réunion à condition que tu ___ (venir) aussi.",
+     "answers": [
+      "viennes"
+     ],
+     "explain": "Subjonctif de venir."
+    },
+    {
+     "id": "M3",
+     "type": "fix",
+     "prompt": "Au cas où le métro soit fermé, prends le bus.",
+     "answers": [
+      "Au cas où le métro serait fermé, prends le bus."
+     ],
+     "explain": "Au cas où + conditionnel."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Le trajet sera court pourvu qu'il n'y ___ pas d'embouteillage. (avoir)",
+     "answers": [
+      "ait"
+     ],
+     "explain": "Pourvu que + subjonctif."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "L'endroit où l'on construit s'appelle…",
+     "options": [
+      "un chantier",
+      "un loyer",
+      "un piéton"
+     ],
+     "answer": 0,
+     "explain": "Chantier = obra."
+    },
+    {
+     "id": "M6",
+     "type": "gap",
+     "prompt": "Tu peux payer moins à condition ___ réserver à l'avance.",
+     "answers": [
+      "de"
+     ],
+     "explain": "À condition de + inf."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "(Repaso) Ce ___ cette ville a besoin, c'est de logements.",
+     "answers": [
+      "dont"
+     ],
+     "explain": "Avoir besoin de → ce dont."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "(Repaso) La nouvelle gare a été inaugurée ___ le maire. (voz pasiva: agente)",
+     "answers": [
+      "par"
+     ],
+     "explain": "Agente de la pasiva: par."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Describe cómo sería la ciudad que quieres dentro de veinte años y qué medidas habría que tomar. Escribe de 180 a 250 palabras.",
+   "targets": [
+    "pour que / afin de",
+    "à condition que / de",
+    "vocabulario de urbanismo y movilidad"
+   ],
+   "checklist": [
+    "Al menos dos finalidades: una con pour que + subjonctif y otra con pour o afin de",
+    "Una condición con à condition que o pourvu que",
+    "Una posibilidad con au cas où + conditionnel",
+    "Al menos cinco palabras de urbanismo o movilidad",
+    "Una conclusión",
+    "Entre 180 y 250 palabras"
+   ],
+   "model": "Dans vingt ans, j'aimerais vivre dans une ville où l'on pourrait tout faire à pied ou à vélo. Pour y arriver, il faudrait d'abord transformer le centre. Les grandes avenues deviendraient des rues piétonnes, avec des arbres et des bancs, pour que les habitants puissent se rencontrer sans respirer la fumée des voitures.\n\nEnsuite, il serait nécessaire de développer les transports en commun. Un tramway rapide devrait desservir la banlieue afin de réduire les embouteillages. Les automobilistes accepteraient ce changement, à condition que les billets soient bon marché et que les horaires soient fiables. Au cas où une personne ne pourrait pas marcher longtemps, de petits bus électriques circuleraient dans chaque quartier.\n\nLe logement est une autre priorité. Au lieu de construire toujours plus loin, on pourrait rénover les immeubles vides et transformer les friches en jardins partagés. Ainsi, les familles modestes ne seraient pas obligées de quitter le centre.\n\nCe projet coûterait cher, c'est vrai. Pourtant, pourvu que les citoyens participent aux décisions, je suis convaincu qu'il serait possible. Une ville agréable n'est pas un luxe: c'est un investissement pour la santé de tous."
+  },
+  {
+   "id": "W2",
+   "prompt": "El ayuntamiento quiere convertir tu calle en peatonal. Escribe una carta formal (180 a 250 palabras) con tu postura, tus condiciones y una propuesta.",
+   "targets": [
+    "condiciones",
+    "au cas où",
+    "registro formal"
+   ],
+   "checklist": [
+    "Saludo y despedida formales",
+    "Postura clara a favor o en contra",
+    "Dos condiciones (à condition que, à condition de o si)",
+    "Una previsión con au cas où",
+    "Una propuesta con Pourquoi ne pas o Il serait intéressant de",
+    "Entre 180 y 250 palabras"
+   ],
+   "model": "Madame la Maire,\n\nJ'habite rue des Tilleuls depuis huit ans et j'ai appris que la mairie souhaitait la rendre piétonne. Je tiens à vous dire que je suis favorable à ce projet, mais sous certaines conditions.\n\nTout d'abord, j'accepte la fermeture à la circulation à condition que les riverains puissent entrer en voiture pour décharger leurs courses. Plusieurs de mes voisins sont âgés et ne peuvent pas porter de sacs lourds. Il faudrait aussi prévoir un accès permanent au cas où une ambulance ou les pompiers auraient besoin de passer.\n\nEnsuite, les commerçants s'inquiètent pour leurs ventes. Si les clients ne trouvent plus de stationnement, certains magasins risquent de fermer. Pourquoi ne pas aménager un parking gratuit à proximité, avec une heure offerte? Il serait également intéressant d'installer des supports pour les vélos.\n\nEnfin, je propose d'organiser une réunion publique avant le début des travaux, afin que chacun puisse donner son avis. Un essai de trois mois permettrait de vérifier que la mesure fonctionne.\n\nDans l'attente de votre réponse, je vous prie d'agréer, Madame la Maire, l'expression de mes salutations distinguées.\n\nLéa Fontaine"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Le quartier qui a dit oui aux piétons",
+   "intro": "Lee el reportaje y contesta.",
+   "paragraphs": [
+    "Il y a cinq ans, le quartier des Trois Fontaines ressemblait à beaucoup d'autres. Les voitures occupaient presque toute la place, les trottoirs étaient étroits et, à l'heure de pointe, le bruit empêchait de discuter à la terrasse des cafés. Une ancienne usine, abandonnée depuis des années, complétait le paysage. Peu de familles souhaitaient s'installer là, malgré des loyers assez bas.",
+    "Tout a changé quand la municipalité a lancé une consultation. Pendant six mois, les riverains ont été invités à proposer des idées afin que le futur aménagement corresponde à leurs besoins. Les débats ont été vifs. Les commerçants craignaient de perdre leur clientèle, tandis que les parents réclamaient des rues plus sûres pour que leurs enfants puissent aller seuls à l'école.",
+    "Un compromis a finalement été trouvé. La rue principale est devenue piétonne, à condition que les livraisons restent possibles le matin. Une ligne de tramway dessert désormais le quartier, et des pistes cyclables le relient au centre-ville. Quant à l'usine, elle n'a pas été démolie: on l'a rénovée pour y installer des logements, une bibliothèque et un marché couvert. Sur le toit, des habitants cultivent des légumes.",
+    "Les résultats sont encourageants. La circulation a fortement diminué et l'air est plus respirable. En été, les nouveaux arbres apportent une ombre précieuse. La plupart des commerçants reconnaissent que leurs ventes ont augmenté. «Je m'étais opposé au projet. Aujourd'hui, je ne reviendrais pas en arrière», avoue Karim, qui tient une boulangerie.",
+    "Le marché couvert est devenu le cœur du quartier. Le samedi, des producteurs de la région y vendent des fruits, du fromage et du pain. La bibliothèque, installée au premier étage, reste ouverte jusqu'à vingt heures afin que les personnes qui travaillent puissent en profiter. Des élèves viennent y faire leurs devoirs, et des retraités y donnent des cours de couture ou de cuisine. Pour Sofia, arrivée il y a deux ans, c'est là que l'on fait connaissance: «Avant, je ne savais même pas comment s'appelaient mes voisins.»",
+    "Tout n'est pourtant pas parfait. Depuis que le quartier est à la mode, les loyers montent, et certains anciens habitants ont dû partir en banlieue. La mairie envisage donc de réserver une partie des appartements aux familles modestes. Pourvu que cette mesure arrive à temps! Une ville agréable, rappellent les urbanistes, doit rester une ville pour tous. Au cas où d'autres communes voudraient suivre cet exemple, elles auraient intérêt à prévoir ce problème dès le début."
+   ],
+   "glossary": [
+    {
+     "en": "le trottoir",
+     "es": "la banqueta"
+    },
+    {
+     "en": "une usine",
+     "es": "una fábrica"
+    },
+    {
+     "en": "craindre",
+     "es": "temer"
+    },
+    {
+     "en": "réclamer",
+     "es": "exigir, pedir"
+    },
+    {
+     "en": "une livraison",
+     "es": "una entrega"
+    },
+    {
+     "en": "relier",
+     "es": "conectar, unir"
+    },
+    {
+     "en": "démolir",
+     "es": "demoler"
+    },
+    {
+     "en": "la commune",
+     "es": "el municipio"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Il y a cinq ans, les loyers du quartier étaient très élevés.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Eran bastante bajos."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Que craignaient les commerçants?",
+     "options": [
+      "Perdre leurs clients",
+      "Payer plus d'impôts",
+      "Devoir fermer à midi"
+     ],
+     "answer": 0,
+     "explain": "Temían perder clientela."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "La rue principale est piétonne, mais les livraisons sont possibles le matin.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Fue la condición."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Qu'est-ce qu'on a fait de l'ancienne usine?",
+     "options": [
+      "On l'a rénovée",
+      "On l'a démolie",
+      "On l'a vendue à un supermarché"
+     ],
+     "answer": 0,
+     "explain": "Se renovó."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "Sur le ___ de l'usine, des habitants cultivent des légumes.",
+     "answers": [
+      "toit"
+     ],
+     "explain": "En el techo."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Karim était favorable au projet dès le début.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 1,
+     "explain": "Al principio se opuso."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Quel est le principal problème actuel?",
+     "options": [
+      "La hausse des loyers",
+      "Le bruit des voitures",
+      "Le manque d'arbres"
+     ],
+     "answer": 0,
+     "explain": "Suben las rentas."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "un compromiso, un acuerdo intermedio",
+     "answers": [
+      "un compromis"
+     ],
+     "explain": "Compromis = acuerdo mutuo."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Réunion de quartier",
+   "intro": "Escucha la reunión vecinal. Puedes repetirla.",
+   "lines": [
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Bonsoir. La mairie propose de supprimer le stationnement sur la place pour créer un jardin."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Un jardin, c'est joli, mais où vont se garer mes clients?"
+    },
+    {
+     "who": "Léa",
+     "voice": "glassy",
+     "text": "Il y aura un parking de cent places derrière la gare, à cinq minutes à pied."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "D'accord, à condition que la première heure soit gratuite."
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "C'est possible. Et vous, Léa, qu'en pensez-vous?"
+    },
+    {
+     "who": "Léa",
+     "voice": "glassy",
+     "text": "J'y suis favorable. Les enfants ont besoin d'un endroit pour jouer."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Et au cas où les travaux dureraient plus longtemps que prévu?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "La mairie aiderait les commerçants touchés par le chantier."
+    },
+    {
+     "who": "Léa",
+     "voice": "glassy",
+     "text": "Pourquoi ne pas planter de grands arbres, pour qu'il y ait de l'ombre en été?"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Excellente idée. Les travaux commenceraient au mois de mars."
+    },
+    {
+     "who": "Karim",
+     "voice": "rounded",
+     "text": "Pourvu qu'ils soient terminés avant les fêtes de fin d'année!"
+    },
+    {
+     "who": "Chloé",
+     "voice": "airy",
+     "text": "Nous voterons à la prochaine réunion, jeudi en quinze."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Que veut créer la mairie sur la place?",
+     "options": [
+      "Un jardin",
+      "Un parking",
+      "Un marché"
+     ],
+     "answer": 0,
+     "explain": "Un jardín."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Où sera le nouveau parking?",
+     "options": [
+      "Derrière la gare",
+      "Sous la place",
+      "Devant l'école"
+     ],
+     "answer": 0,
+     "explain": "Detrás de la estación."
+    },
+    {
+     "id": "L3",
+     "type": "gap",
+     "prompt": "Le parking aura ___ places.",
+     "answers": [
+      "cent",
+      "100"
+     ],
+     "explain": "Cien lugares."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Karim accepte à condition que la première heure soit gratuite.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": 0,
+     "explain": "Esa es su condición."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Pourquoi Léa veut-elle de grands arbres?",
+     "options": [
+      "Pour qu'il y ait de l'ombre",
+      "Pour cacher la gare",
+      "Pour réduire le loyer"
+     ],
+     "answer": 0,
+     "explain": "Para dar sombra."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Les travaux commenceraient en…",
+     "options": [
+      "mars",
+      "mai",
+      "décembre"
+     ],
+     "answer": 0,
+     "explain": "En marzo."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Où vont se garer mes clients?",
+     "answers": [
+      "Où vont se garer mes clients?"
+     ],
+     "explain": "Où con acento = dónde."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "D'accord, à condition que la première heure soit gratuite.",
+     "answers": [
+      "D'accord, à condition que la première heure soit gratuite."
+     ],
+     "explain": "À condition que + soit."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Les enfants ont besoin d'un endroit pour jouer.",
+     "answers": [
+      "Les enfants ont besoin d'un endroit pour jouer."
+     ],
+     "explain": "Pour + infinitivo."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Au cas où les travaux dureraient plus longtemps que prévu?",
+     "answers": [
+      "Au cas où les travaux dureraient plus longtemps que prévu?"
+     ],
+     "explain": "Au cas où + conditionnel."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Describe tu trayecto diario y cómo se podría mejorar.",
+     "questions": [
+      "Comment est-ce que vous vous déplacez?",
+      "Quels problèmes rencontrez-vous?",
+      "Que faudrait-il changer?"
+     ],
+     "model": "Je prends le bus tous les matins et mon trajet dure presque une heure à cause des embouteillages. Il faudrait créer une voie réservée pour que les bus aillent plus vite. Je laisserais aussi ma voiture plus souvent, à condition que les horaires soient fiables.",
+     "checklist": [
+      "Vocabulario de movilidad",
+      "Pour que + subjonctif",
+      "Una condición",
+      "Una propuesta"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Presenta un proyecto para un terreno abandonado de tu colonia.",
+     "questions": [
+      "Qu'est-ce que vous proposez?",
+      "Pour quoi faire?",
+      "Que se passerait-il en cas de problème?"
+     ],
+     "model": "Pourquoi ne pas transformer la friche en jardin partagé? Ce serait un lieu afin de réunir les voisins et pour que les enfants découvrent la nature. Au cas où le terrain serait pollué, on pourrait cultiver dans de grands bacs. Qu'en pensez-vous?",
+     "checklist": [
+      "Pourquoi ne pas",
+      "Finalidad con pour que o afin de",
+      "Au cas où + conditionnel",
+      "Pedir opinión"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Debate: ¿habría que prohibir los autos en el centro? Da tu opinión y tus condiciones.",
+     "questions": [
+      "Faut-il interdire les voitures au centre-ville?",
+      "À quelles conditions?",
+      "Qui serait contre?"
+     ],
+     "model": "J'y suis plutôt favorable, à condition de développer d'abord les transports en commun. Les commerçants seraient peut-être contre. Il faut les écouter pour qu'ils ne perdent pas leurs clients. Pourvu que la ville prenne le temps de les consulter!",
+     "checklist": [
+      "Una postura clara",
+      "À condition de o que",
+      "Pourvu que",
+      "Un argumento contrario"
+     ]
+    }
+   ],
+   "repeat": [
+    "Pourquoi ne pas créer une piste cyclable?",
+    "Au cas où il pleuvrait, prenons le tramway.",
+    "Pourvu que le bus arrive à l'heure!",
+    "La rue où j'habite est piétonne ou presque.",
+    "À condition que tout le monde participe.",
+    "Quant aux loyers, ils augmentent beaucoup."
+   ]
+  }
+ }
+}
