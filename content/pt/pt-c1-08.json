@@ -1,0 +1,1434 @@
+{
+ "id": "pt-c1-08",
+ "level": "C1",
+ "n": 8,
+ "title": "Questões contemporâneas",
+ "goals": [
+  "Formular una tesis clara sobre un tema de sociedad.",
+  "Desarrollar argumentos con datos y ejemplos.",
+  "Anticipar y refutar contraargumentos.",
+  "Cerrar un ensayo con una propuesta concreta (quién, qué, cómo y para qué).",
+  "Debatir con matices sobre temas actuales."
+ ],
+ "learn": [
+  {
+   "id": "g-tese",
+   "kind": "grammar",
+   "title": "Da introdução à tese",
+   "html": "<p>Un ensayo argumentativo tiene <strong>introdução</strong> (contexto + tesis), <strong>desenvolvimento</strong> (argumentos y contraargumento) y <strong>conclusão</strong> (síntesis + propuesta). La tesis es una afirmación que se puede discutir, no un simple tema.</p><table><thead><tr><th>Paso</th><th>Fórmula</th></tr></thead><tbody><tr><td>contextualizar</td><td>Nas últimas décadas,… / Muito se discute sobre…</td></tr><tr><td>presentar la tesis</td><td>Defende-se aqui que… / É preciso reconhecer que…</td></tr><tr><td>primer argumento</td><td>Em primeiro lugar,… / Antes de tudo,…</td></tr><tr><td>segundo argumento</td><td>Além disso,… / Soma-se a isso o fato de que…</td></tr><tr><td>ejemplo</td><td>É o que ocorre, por exemplo, com…</td></tr></tbody></table><p><em>O fato de que</em> suele pedir subjuntivo cuando se valora: <em>O fato de que muitos não tenham acesso preocupa.</em></p>",
+   "watch": [
+    {
+     "wrong": "A nível de sociedade, isso é grave.",
+     "right": "Para a sociedade, isso é grave.",
+     "why": "«A nível de» es un vicio; usa para, em ou no âmbito de."
+    },
+    {
+     "wrong": "Muito se discute sobre de a tecnologia.",
+     "right": "Muito se discute sobre a tecnologia.",
+     "why": "Sobre no lleva de."
+    },
+    {
+     "wrong": "Discute-se muitas questões.",
+     "right": "Discutem-se muitas questões.",
+     "why": "La pasiva con se concuerda."
+    }
+   ]
+  },
+  {
+   "id": "g-concessao",
+   "kind": "grammar",
+   "title": "Contra-argumento e concessão",
+   "html": "<p>Un buen texto reconoce la otra postura y la supera.</p><table><thead><tr><th>Conector</th><th>Modo / forma</th></tr></thead><tbody><tr><td>embora, ainda que, mesmo que</td><td>+ subjuntivo</td></tr><tr><td>por mais que</td><td>+ subjuntivo</td></tr><tr><td>apesar de, a despeito de</td><td>+ infinitivo o sustantivo</td></tr><tr><td>contudo, todavia, no entanto</td><td>entre oraciones</td></tr></tbody></table><p>Fórmulas: <em>Há quem sustente que… Ora,… / É verdade que…; contudo,… / Poder-se-ia objetar que…, mas…</em></p>",
+   "watch": [
+    {
+     "wrong": "Embora a lei existe, não é cumprida.",
+     "right": "Embora a lei exista, não é cumprida.",
+     "why": "Embora pide subjuntivo."
+    },
+    {
+     "wrong": "Apesar de que seja caro, vale a pena.",
+     "right": "Apesar de ser caro, vale a pena.",
+     "why": "La forma culta es apesar de + infinitivo."
+    },
+    {
+     "wrong": "Por mais que o governo investe, o problema persiste.",
+     "right": "Por mais que o governo invista, o problema persiste.",
+     "why": "Subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "g-proposta",
+   "kind": "grammar",
+   "title": "A conclusão com proposta",
+   "html": "<p>La conclusión propone una solución con <strong>agente</strong>, <strong>ação</strong>, <strong>meio</strong> y <strong>finalidade</strong>.</p><table><thead><tr><th>Elemento</th><th>Fórmula</th></tr></thead><tbody><tr><td>agente + acción</td><td>Cabe ao poder público…</td></tr><tr><td>necesidad</td><td>Urge que se criem… / É preciso que se invista em…</td></tr><tr><td>medio</td><td>por meio de… / mediante…</td></tr><tr><td>finalidad</td><td>a fim de que + subj. / para + inf.</td></tr><tr><td>cierre</td><td>Só assim se poderá…</td></tr></tbody></table><p><em>Cabe a</em> + agente + infinitivo: <em>Cabe às escolas promover o debate.</em> <em>Urge que</em> y <em>a fim de que</em> piden subjuntivo.</p>",
+   "watch": [
+    {
+     "wrong": "Cabe o governo investir.",
+     "right": "Cabe ao governo investir.",
+     "why": "Caber rige a."
+    },
+    {
+     "wrong": "Urge que se cria uma lei.",
+     "right": "Urge que se crie uma lei.",
+     "why": "Subjuntivo."
+    },
+    {
+     "wrong": "Por meio do qual se pode a fim que mudar.",
+     "right": "É possível mudar por esse meio.",
+     "why": "Frases enredadas restan claridad; simplifica."
+    }
+   ]
+  },
+  {
+   "id": "v-sociedade",
+   "kind": "vocab",
+   "title": "Temas de sociedade",
+   "words": [
+    {
+     "id": "w-o-envelhecimento-da-população",
+     "en": "o envelhecimento da população",
+     "es": "el envejecimiento de la población",
+     "example": "O envelhecimento da população exige novas políticas."
+    },
+    {
+     "id": "w-a-mobilidade-urbana",
+     "en": "a mobilidade urbana",
+     "es": "la movilidad urbana",
+     "example": "A mobilidade urbana afeta a todos."
+    },
+    {
+     "id": "w-a-insegurança-alimentar",
+     "en": "a insegurança alimentar",
+     "es": "la inseguridad alimentaria",
+     "example": "A insegurança alimentar ainda preocupa."
+    },
+    {
+     "id": "w-a-inclusão-digital",
+     "en": "a inclusão digital",
+     "es": "la inclusión digital",
+     "example": "A inclusão digital depende de acesso e formação."
+    },
+    {
+     "id": "w-a-saúde-mental",
+     "en": "a saúde mental",
+     "es": "la salud mental",
+     "example": "A saúde mental entrou no debate público."
+    },
+    {
+     "id": "w-a-política-pública",
+     "en": "a política pública",
+     "es": "la política pública",
+     "example": "Faltam políticas públicas eficazes."
+    },
+    {
+     "id": "w-a-polarização",
+     "en": "a polarização",
+     "es": "la polarización",
+     "example": "A polarização dificulta o diálogo."
+    },
+    {
+     "id": "w-a-precarização-do-trabalho",
+     "en": "a precarização do trabalho",
+     "es": "la precarización laboral",
+     "example": "A precarização do trabalho atinge os jovens."
+    },
+    {
+     "id": "w-o-saneamento-básico",
+     "en": "o saneamento básico",
+     "es": "el saneamiento básico",
+     "example": "Milhões não têm saneamento básico."
+    },
+    {
+     "id": "w-a-evasão",
+     "en": "a evasão",
+     "es": "la deserción, la fuga",
+     "example": "A evasão caiu depois do programa."
+    },
+    {
+     "id": "w-o-desmatamento",
+     "en": "o desmatamento",
+     "es": "la deforestación",
+     "example": "O desmatamento ameaça a floresta."
+    },
+    {
+     "id": "w-o-consumismo",
+     "en": "o consumismo",
+     "es": "el consumismo",
+     "example": "O consumismo gera muito lixo."
+    },
+    {
+     "id": "w-a-periferia",
+     "en": "a periferia",
+     "es": "la periferia, barrios marginados",
+     "example": "A linha de ônibus não chega à periferia."
+    },
+    {
+     "id": "w-o-poder-público",
+     "en": "o poder público",
+     "es": "el Estado, las autoridades",
+     "example": "O poder público precisa agir."
+    },
+    {
+     "id": "w-a-iniciativa-privada",
+     "en": "a iniciativa privada",
+     "es": "el sector privado",
+     "example": "A iniciativa privada pode colaborar."
+    }
+   ]
+  },
+  {
+   "id": "v-argumento",
+   "kind": "vocab",
+   "title": "Palavras para argumentar",
+   "words": [
+    {
+     "id": "w-a-tese",
+     "en": "a tese",
+     "es": "la tesis",
+     "example": "A tese aparece no primeiro parágrafo."
+    },
+    {
+     "id": "w-o-argumento",
+     "en": "o argumento",
+     "es": "el argumento",
+     "example": "Este argumento é fraco."
+    },
+    {
+     "id": "w-a-ressalva",
+     "en": "a ressalva",
+     "es": "la salvedad",
+     "example": "Concordo, com uma ressalva."
+    },
+    {
+     "id": "w-o-contraponto",
+     "en": "o contraponto",
+     "es": "el contrapunto",
+     "example": "O texto apresenta um contraponto."
+    },
+    {
+     "id": "w-a-premissa",
+     "en": "a premissa",
+     "es": "la premisa",
+     "example": "A premissa está errada."
+    },
+    {
+     "id": "w-o-indício",
+     "en": "o indício",
+     "es": "el indicio",
+     "example": "Há indícios de melhora."
+    },
+    {
+     "id": "w-sustentar",
+     "en": "sustentar",
+     "es": "sostener",
+     "example": "O autor sustenta essa ideia."
+    },
+    {
+     "id": "w-refutar",
+     "en": "refutar",
+     "es": "refutar",
+     "example": "É difícil refutar esses dados."
+    },
+    {
+     "id": "w-ponderar",
+     "en": "ponderar",
+     "es": "sopesar, matizar",
+     "example": "Convém ponderar os dois lados."
+    },
+    {
+     "id": "w-fomentar",
+     "en": "fomentar",
+     "es": "fomentar",
+     "example": "A medida fomenta a leitura."
+    },
+    {
+     "id": "w-mitigar",
+     "en": "mitigar",
+     "es": "mitigar",
+     "example": "O plano busca mitigar os danos."
+    },
+    {
+     "id": "w-agravar",
+     "en": "agravar",
+     "es": "agravar",
+     "example": "A crise agravou o problema."
+    },
+    {
+     "id": "w-a-lacuna",
+     "en": "a lacuna",
+     "es": "el vacío, la carencia",
+     "example": "Há uma lacuna na lei."
+    },
+    {
+     "id": "w-o-desdobramento",
+     "en": "o desdobramento",
+     "es": "la derivación, consecuencia",
+     "example": "Os desdobramentos são imprevisíveis."
+    },
+    {
+     "id": "w-o-retrocesso",
+     "en": "o retrocesso",
+     "es": "el retroceso",
+     "example": "Cortar verbas seria um retrocesso."
+    },
+    {
+     "id": "w-urgir",
+     "en": "urgir",
+     "es": "urgir",
+     "example": "Urge que se debata o tema."
+    }
+   ]
+  },
+  {
+   "id": "e-ensaio",
+   "kind": "expressions",
+   "title": "Expressões do ensaio e do debate",
+   "html": "<p>Para escribir y debatir con cortesía:</p><table><thead><tr><th>Función</th><th>Expressão</th></tr></thead><tbody><tr><td>opinar con cautela</td><td>A meu ver,… / Tudo indica que…</td></tr><tr><td>discrepar</td><td>Permita-me discordar. / Não é bem assim.</td></tr><tr><td>matizar</td><td>Até certo ponto, sim, mas…</td></tr><tr><td>resumir</td><td>Em suma,… / Diante do exposto,…</td></tr><tr><td>retomar</td><td>Voltando à questão,…</td></tr></tbody></table><p><em>Diante do exposto</em> abre conclusiones formales.</p>"
+  },
+  {
+   "id": "s-pontuacao",
+   "kind": "strategy",
+   "title": "Pontuação nos conectores",
+   "html": "<p>Los conectores intercalados van <strong>entre comas</strong>: <em>A medida, contudo, é insuficiente.</em> Al inicio llevan coma después: <em>Portanto, urge agir.</em> No se separa con coma el sujeto de su verbo, aunque sea largo. <em>Onde</em> se reserva para lugares físicos; para situaciones usa <em>em que</em>.</p>",
+   "watch": [
+    {
+     "wrong": "O aumento dos preços nas grandes cidades, preocupa.",
+     "right": "O aumento dos preços nas grandes cidades preocupa.",
+     "why": "No hay coma entre sujeto y verbo."
+    },
+    {
+     "wrong": "Vivemos uma situação onde tudo muda.",
+     "right": "Vivemos uma situação em que tudo muda.",
+     "why": "Onde es solo para lugar."
+    },
+    {
+     "wrong": "A lei porém não é cumprida.",
+     "right": "A lei, porém, não é cumprida.",
+     "why": "Conector intercalado entre comas."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Introdução e tese",
+   "instructions": "Elige la mejor opción.",
+   "topic": "g-tese",
+   "items": [
+    {
+     "id": "A1",
+     "type": "choice",
+     "prompt": "Qual frase é uma tese?",
+     "options": [
+      "A redução da jornada tende a melhorar a saúde sem prejudicar a produtividade.",
+      "A jornada de trabalho no Brasil.",
+      "Muitas pessoas trabalham."
+     ],
+     "answer": 0,
+     "explain": "Una tesis se puede discutir."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Muito se discute ___ os efeitos das telas na infância.",
+     "answers": [
+      "sobre",
+      "acerca de"
+     ],
+     "explain": "Muito se discute sobre."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "___-se aqui que o saneamento é uma questão de saúde. (defender, presente, impersonal)",
+     "answers": [
+      "Defende"
+     ],
+     "explain": "Defende-se."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Soma-se a ___ o fato de que faltam profissionais.",
+     "answers": [
+      "isso"
+     ],
+     "explain": "Soma-se a isso."
+    },
+    {
+     "id": "A5",
+     "type": "fix",
+     "prompt": "Discute-se muitas propostas.",
+     "answers": [
+      "Discutem-se muitas propostas."
+     ],
+     "explain": "Concordancia."
+    },
+    {
+     "id": "A6",
+     "type": "fix",
+     "prompt": "A nível de cidade, o problema é grave.",
+     "answers": [
+      "Para a cidade, o problema é grave.",
+      "Na cidade, o problema é grave.",
+      "No âmbito da cidade, o problema é grave.",
+      "Em nível de cidade, o problema é grave."
+     ],
+     "explain": "Evita «a nível de»."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "O fato de que tantas famílias não ___ (ter) água tratada é alarmante.",
+     "answers": [
+      "tenham"
+     ],
+     "explain": "Valoración: subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Concessão e refutação",
+   "instructions": "Escribe el verbo o elige.",
+   "topic": "g-concessao",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Embora a tecnologia ___ (facilitar) a vida, também cria dependência.",
+     "answers": [
+      "facilite"
+     ],
+     "explain": "Embora + subjuntivo."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Por mais que se ___ (falar) do tema, pouco se faz.",
+     "answers": [
+      "fale"
+     ],
+     "explain": "Por mais que + subjuntivo."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Ainda que os recursos ___ (ser) escassos, é possível começar.",
+     "answers": [
+      "sejam"
+     ],
+     "explain": "Ainda que + subjuntivo."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Apesar de ___ (haver) leis, a desigualdade persiste.",
+     "answers": [
+      "haver"
+     ],
+     "explain": "Apesar de + infinitivo."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Qual abre um contra-argumento?",
+     "options": [
+      "Há quem sustente que…",
+      "Em suma,…",
+      "Em primeiro lugar,…"
+     ],
+     "answer": 0,
+     "explain": "Introduce la postura contraria."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "«É verdade que o custo é alto; ___, o benefício compensa.»",
+     "options": [
+      "contudo",
+      "porque",
+      "de modo que se"
+     ],
+     "answer": 0,
+     "explain": "Oposición."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Mesmo que ele discorda, o projeto avança.",
+     "answers": [
+      "Mesmo que ele discorde, o projeto avança."
+     ],
+     "explain": "Subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Proposta",
+   "instructions": "Completa o corrige.",
+   "topic": "g-proposta",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Cabe ___ escolas orientar os alunos. (a + as)",
+     "answers": [
+      "às"
+     ],
+     "explain": "Crase."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Urge que se ___ (criar) centros de acolhimento.",
+     "answers": [
+      "criem"
+     ],
+     "explain": "Urge que + subjuntivo."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "É preciso ampliar o transporte a fim de que a periferia não ___ (ficar) isolada.",
+     "answers": [
+      "fique"
+     ],
+     "explain": "A fim de que + subjuntivo."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "O problema pode ser enfrentado por ___ de campanhas informativas.",
+     "answers": [
+      "meio"
+     ],
+     "explain": "Por meio de."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Só assim se ___ (futuro do presente de poder) reduzir as desigualdades.",
+     "answers": [
+      "poderá"
+     ],
+     "explain": "Se poderá."
+    },
+    {
+     "id": "C6",
+     "type": "choice",
+     "prompt": "Qual proposta está completa?",
+     "options": [
+      "Cabe ao município ampliar os postos, por meio de novas verbas, a fim de reduzir as filas.",
+      "Alguém precisa fazer alguma coisa.",
+      "O problema é muito sério."
+     ],
+     "answer": 0,
+     "explain": "Agente, acción, medio y finalidad."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Cabe a população cobrar resultados.",
+     "answers": [
+      "Cabe à população cobrar resultados."
+     ],
+     "explain": "A + a = à."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Vocabulário: sociedade",
+   "instructions": "Completa con: saneamento, desmatamento, periferia, polarização, evasão, mobilidade.",
+   "topic": "v-sociedade",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Sem coleta de esgoto não há ___ básico.",
+     "answers": [
+      "saneamento"
+     ],
+     "explain": "Saneamento básico."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "O ___ da floresta altera o regime de chuvas.",
+     "answers": [
+      "desmatamento"
+     ],
+     "explain": "Deforestación."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Quem mora na ___ passa horas no ônibus para chegar ao centro.",
+     "answers": [
+      "periferia"
+     ],
+     "explain": "Periferia."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "A ___ das opiniões torna qualquer conversa uma briga.",
+     "answers": [
+      "polarização"
+     ],
+     "explain": "Polarización."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Bolsas de estudo ajudam a reduzir a ___ escolar.",
+     "answers": [
+      "evasão"
+     ],
+     "explain": "Deserción."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Corredores de ônibus e ciclovias melhoram a ___ urbana.",
+     "answers": [
+      "mobilidade"
+     ],
+     "explain": "Movilidad."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Vocabulário: argumentar",
+   "instructions": "Elige el verbo o sustantivo.",
+   "topic": "v-argumento",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Plantar árvores ajuda a ___ o calor nas cidades.",
+     "options": [
+      "mitigar",
+      "agravar",
+      "refutar"
+     ],
+     "answer": 0,
+     "explain": "Reducir."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "A falta de chuva veio ___ a crise.",
+     "options": [
+      "agravar",
+      "fomentar o fim de",
+      "ponderar"
+     ],
+     "answer": 0,
+     "explain": "Empeorar."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Concordo com você, mas faço uma ___.",
+     "options": [
+      "ressalva",
+      "premissa",
+      "lacuna"
+     ],
+     "answer": 0,
+     "explain": "Salvedad."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Fechar bibliotecas seria um ___.",
+     "options": [
+      "retrocesso",
+      "desdobramento",
+      "indício"
+     ],
+     "answer": 0,
+     "explain": "Retroceso."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Se a ___ é falsa, a conclusão não se sustenta.",
+     "options": [
+      "premissa",
+      "ressalva",
+      "periferia"
+     ],
+     "answer": 0,
+     "explain": "Premisa."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "Antes de decidir, convém ___ os prós e os contras.",
+     "options": [
+      "ponderar",
+      "urgir",
+      "agravar"
+     ],
+     "answer": 0,
+     "explain": "Sopesar."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Debate",
+   "instructions": "Completa la expresión.",
+   "topic": "e-ensaio",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "A meu ___, a proposta é insuficiente.",
+     "answers": [
+      "ver"
+     ],
+     "explain": "A meu ver."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Diante do ___, conclui-se que a mudança é necessária.",
+     "answers": [
+      "exposto"
+     ],
+     "explain": "Diante do exposto."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Em ___, investir em prevenção sai mais barato.",
+     "answers": [
+      "suma",
+      "síntese",
+      "resumo"
+     ],
+     "explain": "Em suma."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Permita-me ___: os dados mostram o contrário.",
+     "answers": [
+      "discordar"
+     ],
+     "explain": "Discrepar con cortesía."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Até certo ___, você tem razão.",
+     "answers": [
+      "ponto"
+     ],
+     "explain": "Matizar."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "Para voltar ao tema principal:",
+     "options": [
+      "Voltando à questão,…",
+      "Boa sorte, hein!",
+      "Era uma vez…"
+     ],
+     "answer": 0,
+     "explain": "Retomar."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la oración.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ao",
+      "garantir",
+      "saneamento",
+      "o",
+      "Cabe",
+      "público",
+      "poder"
+     ],
+     "answers": [
+      "Cabe ao poder público garantir o saneamento."
+     ],
+     "explain": "Cabe a + agente + infinitivo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "tendência",
+      "sejam",
+      "Embora",
+      "é",
+      "clara",
+      "parciais",
+      "os",
+      "a",
+      "dados"
+     ],
+     "answers": [
+      "Embora os dados sejam parciais a tendência é clara.",
+      "A tendência é clara embora os dados sejam parciais."
+     ],
+     "explain": "Embora + subjuntivo."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "o",
+      "que",
+      "amplie",
+      "se",
+      "à",
+      "Urge",
+      "acesso",
+      "internet"
+     ],
+     "answers": [
+      "Urge que se amplie o acesso à internet."
+     ],
+     "explain": "Urge que + subjuntivo."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "A",
+      "não",
+      "o",
+      "contudo",
+      "resolve",
+      "medida",
+      "problema"
+     ],
+     "answers": [
+      "A medida contudo não resolve o problema.",
+      "Contudo a medida não resolve o problema."
+     ],
+     "explain": "Conector entre comas."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "individual",
+      "sustente",
+      "a",
+      "que",
+      "Há",
+      "solução",
+      "quem",
+      "é"
+     ],
+     "answers": [
+      "Há quem sustente que a solução é individual."
+     ],
+     "explain": "Introducir la postura contraria."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "a",
+      "poderá",
+      "reduzir",
+      "Só",
+      "desigualdade",
+      "se",
+      "assim"
+     ],
+     "answers": [
+      "Só assim se poderá reduzir a desigualdade."
+     ],
+     "explain": "Cierre con propuesta."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Traduce al portugués.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Aunque el problema es antiguo, sigue sin solución.",
+     "answers": [
+      "Embora o problema seja antigo, continua sem solução.",
+      "Embora o problema seja antigo, ele continua sem solução.",
+      "Ainda que o problema seja antigo, continua sem solução.",
+      "Embora o problema seja antigo, segue sem solução.",
+      "Apesar de o problema ser antigo, continua sem solução."
+     ],
+     "explain": "Embora + subjuntivo."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Corresponde al Estado invertir en transporte.",
+     "answers": [
+      "Cabe ao Estado investir em transporte.",
+      "Cabe ao Estado investir no transporte.",
+      "Cabe ao poder público investir em transporte."
+     ],
+     "explain": "Cabe a."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "A mi parecer, la propuesta tiene un vacío.",
+     "answers": [
+      "A meu ver, a proposta tem uma lacuna.",
+      "Na minha opinião, a proposta tem uma lacuna.",
+      "Para mim, a proposta tem uma lacuna."
+     ],
+     "explain": "A meu ver."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Es necesario que se discuta el tema.",
+     "answers": [
+      "É preciso que se discuta o tema.",
+      "É necessário que se discuta o tema.",
+      "É preciso que o tema seja discutido.",
+      "É necessário que o tema seja discutido."
+     ],
+     "explain": "Subjuntivo."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Se discuten muchas soluciones.",
+     "answers": [
+      "Discutem-se muitas soluções.",
+      "Muitas soluções são discutidas."
+     ],
+     "explain": "Concordancia."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Por más que se invierta, no es suficiente.",
+     "answers": [
+      "Por mais que se invista, não é suficiente.",
+      "Por mais que se invista, não é o suficiente."
+     ],
+     "explain": "Por mais que + subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Mezcla",
+   "instructions": "Repaso de la unidad y de unidades anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "«Dar um jeito» num ensaio formal pode ser trocado por:",
+     "options": [
+      "encontrar uma solução",
+      "matar aula",
+      "pagar o mico"
+     ],
+     "answer": 0,
+     "explain": "Registro formal."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Poder-se-___ objetar que o custo é alto. (futuro do pretérito)",
+     "answers": [
+      "ia"
+     ],
+     "explain": "Mesóclise: poder-se-ia."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "É provável que o índice ___ (perfeito do subjuntivo de cair).",
+     "answers": [
+      "tenha caído"
+     ],
+     "explain": "Tenha + participio."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "O fato de ___ (eles, ter) acesso à escola não garante a aprendizagem.",
+     "answers": [
+      "terem"
+     ],
+     "explain": "Infinitivo pessoal."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "«Será que podemos continuar fingindo que nada acontece?» é:",
+     "options": [
+      "uma pergunta retórica",
+      "uma ata",
+      "um pedido formal de prazo"
+     ],
+     "answer": 0,
+     "explain": "Recurso persuasivo."
+    },
+    {
+     "id": "M6",
+     "type": "fix",
+     "prompt": "Segue anexo os dados da pesquisa.",
+     "answers": [
+      "Seguem anexos os dados da pesquisa."
+     ],
+     "explain": "Concordancia."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Muitos moradores nunca ___ (mais-que-perfeito de ver) água tratada antes da obra.",
+     "answers": [
+      "tinham visto",
+      "haviam visto",
+      "viram"
+     ],
+     "explain": "Hecho anterior."
+    },
+    {
+     "id": "M8",
+     "type": "choice",
+     "prompt": "Em «Trata-se de um direito», o verbo:",
+     "options": [
+      "fica no singular e é impessoal",
+      "concorda com direito",
+      "exige sujeito explícito"
+     ],
+     "answer": 0,
+     "explain": "Construção impessoal."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "F1",
+   "prompt": "Escribe un ensayo (250 a 350 palabras) sobre el acceso al transporte público en las periferias, con tesis, dos argumentos, un contraargumento refutado y una propuesta.",
+   "targets": [
+    "tese",
+    "concessão",
+    "proposta com agente, meio e finalidade"
+   ],
+   "checklist": [
+    "Tesis clara en la introducción",
+    "Dos argumentos con ejemplo",
+    "Contraargumento y refutación",
+    "Propuesta con agente, medio y finalidad",
+    "250 a 350 palabras"
+   ],
+   "model": "Nas grandes cidades brasileiras, chegar ao trabalho pode consumir três ou quatro horas por dia. Defende-se aqui que o transporte público precário nas periferias não é um simples incômodo, mas uma forma de desigualdade que limita o acesso a direitos.\n\nEm primeiro lugar, o tempo perdido nos ônibus deixa de ser usado para estudar, descansar ou conviver com a família. Um jovem que sai de casa às cinco da manhã dificilmente terá disposição para frequentar um curso à noite. Além disso, a distância restringe as oportunidades: há quem recuse um emprego simplesmente porque não há linha que o leve até lá.\n\nSoma-se a isso o fato de que o problema afeta também a saúde e a educação, pois consultas e aulas se tornam mais difíceis de alcançar.\n\nÉ verdade que ampliar a rede custa caro e que os orçamentos municipais são limitados. Contudo, a omissão também tem um preço, pago em congestionamentos, poluição, doenças e perda de produtividade. Ademais, nem toda melhoria exige obras gigantescas. Faixas exclusivas, horários mais frequentes e integração entre as linhas costumam produzir resultados em pouco tempo, ainda que não resolvam tudo.\n\nDiante do exposto, cabe às prefeituras, em parceria com os governos estaduais, reorganizar as linhas a partir de consultas aos moradores, por meio de audiências e de dados de deslocamento, a fim de que os bairros mais distantes passem a ser prioridade. Também é preciso que a população acompanhe a aplicação das verbas. Afinal, uma cidade em que só se desloca bem quem tem carro é uma cidade pensada para poucos. Só assim o direito de ir e vir deixará de depender do endereço de cada um."
+  },
+  {
+   "id": "F2",
+   "prompt": "Escribe un ensayo (250 a 350 palabras) sobre el uso de las redes sociales y la salud mental de los jóvenes.",
+   "targets": [
+    "tese",
+    "contra-argumento",
+    "pontuação"
+   ],
+   "checklist": [
+    "Contexto y tesis",
+    "Conectores entre comas",
+    "Una concesión con subjuntivo",
+    "Propuesta concreta",
+    "250 a 350 palabras"
+   ],
+   "model": "Muito se discute sobre o papel das redes sociais na vida dos adolescentes. Embora seja exagerado culpá-las por todo sofrimento psíquico, é preciso reconhecer que a maneira como são desenhadas favorece a ansiedade e a comparação constante.\n\nAntes de tudo, essas plataformas vivem da atenção. A rolagem sem fim e as notificações são pensadas para que ninguém queira sair, e um cérebro em formação tem mais dificuldade de impor limites. Soma-se a isso o fato de que o jovem compara a própria rotina com recortes cuidadosamente editados da vida alheia, o que alimenta a sensação de insuficiência.\n\nHá quem sustente que a solução depende exclusivamente das famílias. A responsabilidade dos pais, de fato, não pode ser ignorada; todavia, muitos deles trabalham o dia inteiro e conhecem pouco os aplicativos que os filhos usam. Transferir a eles todo o peso seria, portanto, injusto e ineficaz. Também é inegável que as redes oferecem acolhimento a quem se sente isolado, razão pela qual a simples proibição não parece um caminho.\n\nNão se trata, portanto, de demonizar a tecnologia, mas de criar condições para que ela seja usada sem prejuízo do sono, dos estudos e das amizades presenciais.\n\nEm suma, o problema exige ações combinadas. Cabe ao poder público exigir das empresas configurações mais seguras para menores, mediante regras claras e fiscalização. Às escolas compete promover a educação digital, com rodas de conversa e orientação sobre o uso do tempo, para que os alunos aprendam a reconhecer os próprios limites. Por fim, urge que se amplie o atendimento psicológico gratuito, a fim de que ninguém precise enfrentar sozinho aquilo que começa numa tela."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Envelhecer nas cidades",
+   "intro": "Lee el ensayo. Identifica la tesis, el contraargumento y la propuesta.",
+   "paragraphs": [
+    "O Brasil, que durante décadas se descreveu como um país de jovens, está envelhecendo depressa. A queda da natalidade e o aumento da expectativa de vida alteraram o perfil das famílias em um intervalo curto, se comparado ao que ocorreu em boa parte da Europa. A questão já não é se teremos muitos idosos, mas se as cidades estarão prontas para eles. Defendo que não estão, e que adaptá-las beneficiaria pessoas de todas as idades.",
+    "Basta um passeio a pé para notar o problema. Calçadas esburacadas, degraus sem corrimão, semáforos que abrem e fecham em poucos segundos e bancos inexistentes transformam a ida à farmácia numa pequena expedição. Quem teme cair acaba saindo menos; quem sai menos perde força, amigos e autonomia. O isolamento, por sua vez, tem efeitos conhecidos sobre a saúde física e mental.",
+    "Soma-se a isso a transformação das próprias famílias. As casas são menores, os filhos muitas vezes moram longe e a tarefa de cuidar recai, quase sempre, sobre uma única pessoa, em geral uma mulher, que reduz a jornada ou abandona o emprego. Tratar o envelhecimento como assunto privado é, portanto, empurrar para dentro de casa um problema coletivo.",
+    "Há também um obstáculo menos visível: o preconceito. Quantas vezes se fala com um idoso como se ele fosse uma criança, ou se decide por ele sem consultá-lo? Quantos serviços passaram a funcionar apenas por aplicativo, supondo que todos tenham um celular recente, boa visão e alguém por perto para ajudar? A exclusão digital, nesse caso, soma-se à física. Manter um balcão de atendimento presencial e oferecer cursos pacientes não é nostalgia; é garantir que ninguém perca o direito de resolver a própria vida.",
+    "Há quem pondere que os recursos são escassos e que a prioridade deveria ser a infância e a juventude. O argumento é respeitável, mas parte de uma premissa enganosa: a de que se trata de escolher entre gerações. Uma calçada bem nivelada serve ao idoso, à criança, ao cadeirante e a quem empurra um carrinho de bebê. Um centro de convivência aberto à comunidade pode oferecer, no mesmo espaço, ginástica para os avós e reforço escolar para os netos.",
+    "Não é verdade, além disso, que o idoso seja apenas um destinatário de cuidados. Muitos sustentam a casa com a aposentadoria, cuidam de crianças enquanto os pais trabalham e participam ativamente de associações de bairro. Uma cidade que os afasta da rua desperdiça experiência e tempo disponível, dois bens que costumam faltar.",
+    "Cabe às prefeituras, com apoio dos demais níveis de governo, incorporar o envelhecimento ao planejamento urbano. Isso significa consultar os moradores mais velhos, mapear os trajetos que percorrem, ajustar o tempo dos semáforos, instalar bancos e criar redes de apoio aos cuidadores. Nada disso é espetacular, e talvez por isso renda poucas inaugurações. Contudo, são medidas modestas que decidem se os anos ganhos serão vividos dentro de um apartamento ou no meio da vida. É uma escolha que se faz agora, a cada obra e a cada orçamento aprovado. Todos nós, com um pouco de sorte, chegaremos lá."
+   ],
+   "glossary": [
+    {
+     "en": "a natalidade",
+     "es": "la natalidad"
+    },
+    {
+     "en": "esburacado",
+     "es": "lleno de baches"
+    },
+    {
+     "en": "o corrimão",
+     "es": "el barandal"
+    },
+    {
+     "en": "o semáforo",
+     "es": "el semáforo"
+    },
+    {
+     "en": "recair sobre",
+     "es": "recaer sobre"
+    },
+    {
+     "en": "o cadeirante",
+     "es": "persona en silla de ruedas"
+    },
+    {
+     "en": "a aposentadoria",
+     "es": "la jubilación, pensión"
+    },
+    {
+     "en": "render inaugurações",
+     "es": "dar pie a inauguraciones"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "A tese do autor é que as cidades:",
+     "options": [
+      "não estão prontas e adaptá-las beneficia a todos",
+      "já estão adaptadas",
+      "devem priorizar só os idosos"
+     ],
+     "answer": 0,
+     "explain": "Primer párrafo."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Segundo o texto, quem teme cair:",
+     "options": [
+      "sai menos e perde autonomia",
+      "sai mais",
+      "muda de país"
+     ],
+     "answer": 0,
+     "explain": "Segundo párrafo."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "O cuidado recai, em geral, sobre uma mulher. Verdadeiro ou falso?",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Tercer párrafo."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Qual é o contra-argumento apresentado?",
+     "options": [
+      "Os recursos são escassos e a prioridade deveria ser a juventude.",
+      "Os idosos não querem sair.",
+      "As calçadas já são boas."
+     ],
+     "answer": 0,
+     "explain": "Cuarto párrafo."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Os idosos, para o autor, são apenas destinatários de cuidados. Verdadeiro ou falso?",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "También sostienen la casa y cuidan niños."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Cabe às ___ incorporar o envelhecimento ao planejamento urbano.",
+     "answers": [
+      "prefeituras"
+     ],
+     "explain": "Último párrafo."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "«Renda poucas inaugurações» sugere que as medidas:",
+     "options": [
+      "dão pouca visibilidade política",
+      "são muito caras",
+      "são ilegais"
+     ],
+     "answer": 0,
+     "explain": "Ironía sobre la visibilidad."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Debate na rádio comunitária",
+   "intro": "Escucha un debate sobre la semana laboral de cuatro días.",
+   "lines": [
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "Hoje discutimos a semana de quatro dias. João, o senhor é a favor?"
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "Com ressalvas. Em alguns setores, há indícios de que a produtividade se mantém."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "E a senhora, Ana?"
+    },
+    {
+     "who": "Ana",
+     "voice": "buttery",
+     "text": "A meu ver, a ideia é boa, mas não serve para todo mundo. Um hospital não fecha na sexta."
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "Ninguém propõe fechar. Propõe-se revezar as equipes."
+    },
+    {
+     "who": "Ana",
+     "voice": "buttery",
+     "text": "Permita-me discordar: revezar exige contratar, e o pequeno comércio não tem fôlego."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "Então o custo é o principal obstáculo?"
+    },
+    {
+     "who": "Ana",
+     "voice": "buttery",
+     "text": "Um deles. O outro é o risco de comprimir o mesmo trabalho em menos dias."
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "Aí eu concordo. Seria um retrocesso trabalhar doze horas por dia."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "E qual é a proposta?"
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "Testar em empresas voluntárias, por um ano, e avaliar a saúde dos trabalhadores."
+    },
+    {
+     "who": "Ana",
+     "voice": "buttery",
+     "text": "Desde que os resultados sejam públicos, eu apoio."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Qual é o tema do debate?",
+     "options": [
+      "a semana de quatro dias",
+      "o salário mínimo",
+      "o ensino a distância"
+     ],
+     "answer": 0,
+     "explain": "Primera línea."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "João se declara:",
+     "options": [
+      "a favor, com ressalvas",
+      "totalmente contra",
+      "indiferente"
+     ],
+     "answer": 0,
+     "explain": "Com ressalvas."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Para Ana, revezar equipes:",
+     "options": [
+      "exige contratar",
+      "é gratuito",
+      "é ilegal"
+     ],
+     "answer": 0,
+     "explain": "Exige contratar."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Os dois concordam que trabalhar doze horas por dia seria um problema. Verdadeiro ou falso?",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Comprimir o trabalho é um risco."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "João propõe testar a medida por um ___.",
+     "answers": [
+      "ano"
+     ],
+     "explain": "Por um ano."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Ana apoia o teste desde que:",
+     "options": [
+      "os resultados sejam públicos",
+      "o governo pague tudo",
+      "dure um mês"
+     ],
+     "answer": 0,
+     "explain": "Última línea."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Há indícios de que a produtividade se mantém.",
+     "answers": [
+      "Há indícios de que a produtividade se mantém."
+     ],
+     "explain": "Há indícios de que."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "A meu ver, a proposta merece ressalvas.",
+     "answers": [
+      "A meu ver, a proposta merece ressalvas."
+     ],
+     "explain": "A meu ver."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Cabe ao poder público fomentar o debate.",
+     "answers": [
+      "Cabe ao poder público fomentar o debate."
+     ],
+     "explain": "Cabe a."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Desde que os resultados sejam públicos, eu apoio.",
+     "answers": [
+      "Desde que os resultados sejam públicos, eu apoio."
+     ],
+     "explain": "Desde que + subjuntivo."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Presenta tu postura sobre un tema de sociedad con tesis y un argumento.",
+     "questions": [
+      "Qual é a sua opinião sobre o tema?",
+      "Por quê?"
+     ],
+     "model": "A meu ver, o saneamento básico deveria ser prioridade absoluta. Em primeiro lugar, ele previne doenças; além disso, permite que as crianças faltem menos à escola. É um investimento que se paga.",
+     "checklist": [
+      "Tesis clara",
+      "Un argumento con ejemplo",
+      "Usa a meu ver o defendo que"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Refuta con cortesía una opinión contraria.",
+     "questions": [
+      "Há quem diga que proibir o celular resolve tudo. Você concorda?"
+     ],
+     "model": "Até certo ponto, sim, mas permita-me discordar. A proibição pode ajudar na aula; contudo, não ensina o aluno a usar o aparelho com equilíbrio fora dela.",
+     "checklist": [
+      "Concede antes de refutar",
+      "Usa contudo o no entanto",
+      "Mantén la cortesía"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Propón una solución a un problema de tu ciudad.",
+     "questions": [
+      "O que se pode fazer?",
+      "Quem deve agir?"
+     ],
+     "model": "Cabe à prefeitura ampliar a coleta seletiva, por meio de pontos de entrega em cada bairro, a fim de reduzir o lixo nos rios. Urge que os moradores também participem.",
+     "checklist": [
+      "Indica agente y acción",
+      "Indica medio y finalidad",
+      "Usa cabe a o urge que"
+     ]
+    }
+   ],
+   "repeat": [
+    "Cabe ao poder público agir.",
+    "Urge que se debata o tema.",
+    "A meu ver, há uma lacuna.",
+    "Embora seja caro, vale a pena.",
+    "Diante do exposto, concluímos.",
+    "A medida, contudo, é insuficiente."
+   ]
+  }
+ }
+}

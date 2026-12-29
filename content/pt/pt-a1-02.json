@@ -1,0 +1,1433 @@
+{
+ "id": "pt-a1-02",
+ "level": "A1",
+ "n": 2,
+ "title": "Minha família",
+ "goals": [
+  "Hablar de tu familia y de la de otras personas.",
+  "Preguntar y decir la edad con ter.",
+  "Usar artículos, género y plural de los sustantivos.",
+  "Indicar posesión con meu, seu, nosso, dele y dela.",
+  "Contar del 20 al 100."
+ ],
+ "learn": [
+  {
+   "id": "g-ter",
+   "kind": "grammar",
+   "title": "El verbo ter y la edad",
+   "html": "<p><strong>Ter</strong> es «tener». Se usa para la familia, las posesiones y la <strong>edad</strong>: <em>Tenho 30 anos.</em> Para preguntar: <em>Quantos anos você tem?</em></p><table><thead><tr><th>Pronombre</th><th>ter</th><th>Ejemplo</th></tr></thead><tbody><tr><td>eu</td><td>tenho</td><td><em>Eu tenho dois irmãos.</em></td></tr><tr><td>você / ele / ela / a gente</td><td>tem</td><td><em>Ela tem uma filha.</em></td></tr><tr><td>nós</td><td>temos</td><td><em>Nós temos um cachorro.</em></td></tr><tr><td>vocês / eles / elas</td><td>têm</td><td><em>Eles têm três netos.</em></td></tr></tbody></table><p>Ojo: <em>ele tem</em> (singular) y <em>eles têm</em> (plural, con acento circunflejo).</p>",
+   "watch": [
+    {
+     "wrong": "Eu tengo um irmão.",
+     "right": "Eu tenho um irmão.",
+     "why": "La forma portuguesa es tenho, con nh."
+    },
+    {
+     "wrong": "Eu sou 25 anos.",
+     "right": "Eu tenho 25 anos.",
+     "why": "La edad va con ter."
+    },
+    {
+     "wrong": "Meus pais tem uma casa.",
+     "right": "Meus pais têm uma casa.",
+     "why": "El plural lleva circunflejo: têm."
+    }
+   ]
+  },
+  {
+   "id": "g-artigos",
+   "kind": "grammar",
+   "title": "Artículos y género",
+   "html": "<table><thead><tr><th></th><th>Masculino</th><th>Femenino</th></tr></thead><tbody><tr><td>el / la</td><td><em>o filho</em></td><td><em>a filha</em></td></tr><tr><td>los / las</td><td><em>os filhos</em></td><td><em>as filhas</em></td></tr><tr><td>un / una</td><td><em>um tio</em></td><td><em>uma tia</em></td></tr><tr><td>unos / unas</td><td><em>uns primos</em></td><td><em>umas primas</em></td></tr></tbody></table><p>El plural masculino puede incluir a ambos: <em>os pais</em> = los papás; <em>os avós</em> = los abuelos.</p><p>Ante nombres de persona se usa mucho el artículo, sobre todo en algunas regiones: <em>a Maria, o João</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Un irmão e una irmã.",
+     "right": "Um irmão e uma irmã.",
+     "why": "Se escribe um y uma."
+    },
+    {
+     "wrong": "El meu pai.",
+     "right": "O meu pai.",
+     "why": "El artículo masculino es o."
+    },
+    {
+     "wrong": "Os meus padres.",
+     "right": "Os meus pais.",
+     "why": "«Padres» (papás) es pais; padre es un sacerdote."
+    }
+   ]
+  },
+  {
+   "id": "g-plural",
+   "kind": "grammar",
+   "title": "El plural de los sustantivos",
+   "html": "<table><thead><tr><th>Terminación</th><th>Plural</th><th>Ejemplo</th></tr></thead><tbody><tr><td>vocal</td><td>+ s</td><td><em>filho → filhos</em></td></tr><tr><td>-ão</td><td>-ões, -ães o -ãos</td><td><em>coração → corações, mãe → mães, alemão → alemães, irmão → irmãos</em></td></tr><tr><td>-l</td><td>-is</td><td><em>animal → animais, papel → papéis</em></td></tr><tr><td>-m</td><td>-ns</td><td><em>homem → homens, jovem → jovens</em></td></tr><tr><td>-r, -z</td><td>+ es</td><td><em>mulher → mulheres, rapaz → rapazes</em></td></tr></tbody></table><p>Muchas palabras en <em>-ão</em> hacen <em>-ões</em>; conviene aprender cada una con su plural.</p>",
+   "watch": [
+    {
+     "wrong": "dois irmões",
+     "right": "dois irmãos",
+     "why": "Irmão hace irmãos."
+    },
+    {
+     "wrong": "três homems",
+     "right": "três homens",
+     "why": "La -m cambia a -ns."
+    },
+    {
+     "wrong": "os animals",
+     "right": "os animais",
+     "why": "-al cambia a -ais."
+    }
+   ]
+  },
+  {
+   "id": "g-possessivos",
+   "kind": "grammar",
+   "title": "Los posesivos",
+   "html": "<table><thead><tr><th>Poseedor</th><th>Masculino</th><th>Femenino</th></tr></thead><tbody><tr><td>eu</td><td><em>meu(s)</em></td><td><em>minha(s)</em></td></tr><tr><td>você</td><td><em>seu(s)</em></td><td><em>sua(s)</em></td></tr><tr><td>nós</td><td><em>nosso(s)</em></td><td><em>nossa(s)</em></td></tr><tr><td>ele</td><td><em>… dele</em></td><td><em>… dele</em></td></tr><tr><td>ela</td><td><em>… dela</em></td><td><em>… dela</em></td></tr></tbody></table><p>El posesivo concuerda con la <strong>cosa poseída</strong>: <em>minha mãe, meus primos</em>. Para «su» de él o de ella, en el habla diaria se usa <em>dele / dela</em> después del sustantivo: <em>a casa dele, o filho dela</em>. El artículo antes del posesivo es opcional: <em>(o) meu pai</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Mi mãe é professora.",
+     "right": "Minha mãe é professora.",
+     "why": "«Mi» es meu o minha."
+    },
+    {
+     "wrong": "Meu irmã é alta.",
+     "right": "Minha irmã é alta.",
+     "why": "Femenino: minha."
+    },
+    {
+     "wrong": "O dele pai.",
+     "right": "O pai dele.",
+     "why": "Dele va después del sustantivo."
+    }
+   ]
+  },
+  {
+   "id": "v-familia",
+   "kind": "vocab",
+   "title": "La familia",
+   "words": [
+    {
+     "id": "w-familia",
+     "en": "a família",
+     "es": "la familia",
+     "example": "A minha família é grande."
+    },
+    {
+     "id": "w-pai",
+     "en": "o pai",
+     "es": "el papá",
+     "example": "O meu pai é médico."
+    },
+    {
+     "id": "w-mae",
+     "en": "a mãe",
+     "es": "la mamá",
+     "example": "A minha mãe é de Natal."
+    },
+    {
+     "id": "w-pais",
+     "en": "os pais",
+     "es": "los papás",
+     "example": "Os meus pais são de Belo Horizonte."
+    },
+    {
+     "id": "w-irmao",
+     "en": "o irmão",
+     "es": "el hermano",
+     "example": "Tenho um irmão."
+    },
+    {
+     "id": "w-irma",
+     "en": "a irmã",
+     "es": "la hermana",
+     "example": "A irmã dela é estudante."
+    },
+    {
+     "id": "w-filho",
+     "en": "o filho",
+     "es": "el hijo",
+     "example": "Ele tem um filho."
+    },
+    {
+     "id": "w-filha",
+     "en": "a filha",
+     "es": "la hija",
+     "example": "A filha deles se chama Lia."
+    },
+    {
+     "id": "w-avo-m",
+     "en": "o avô",
+     "es": "el abuelo",
+     "example": "O meu avô tem oitenta anos."
+    },
+    {
+     "id": "w-avo-f",
+     "en": "a avó",
+     "es": "la abuela",
+     "example": "A minha avó é muito simpática."
+    },
+    {
+     "id": "w-tio",
+     "en": "o tio / a tia",
+     "es": "el tío / la tía",
+     "example": "O meu tio é de Vitória."
+    },
+    {
+     "id": "w-primo",
+     "en": "o primo / a prima",
+     "es": "el primo / la prima",
+     "example": "Tenho muitos primos."
+    },
+    {
+     "id": "w-marido",
+     "en": "o marido",
+     "es": "el esposo",
+     "example": "O marido da Ana é professor."
+    },
+    {
+     "id": "w-esposa",
+     "en": "a esposa",
+     "es": "la esposa",
+     "example": "A esposa dele é engenheira."
+    },
+    {
+     "id": "w-sobrinho",
+     "en": "o sobrinho / a sobrinha",
+     "es": "el sobrino / la sobrina",
+     "example": "O meu sobrinho tem cinco anos."
+    },
+    {
+     "id": "w-neto",
+     "en": "o neto / a neta",
+     "es": "el nieto / la nieta",
+     "example": "Ela tem duas netas."
+    },
+    {
+     "id": "w-sobrenome",
+     "en": "o sobrenome",
+     "es": "el apellido",
+     "example": "Qual é o seu sobrenome?"
+    },
+    {
+     "id": "w-apelido",
+     "en": "o apelido",
+     "es": "el apodo",
+     "example": "O apelido dele é Zé."
+    }
+   ]
+  },
+  {
+   "id": "v-numeros",
+   "kind": "vocab",
+   "title": "Números del 20 al 100",
+   "words": [
+    {
+     "id": "w-vinte-um",
+     "en": "vinte e um",
+     "es": "veintiuno",
+     "example": "Ela tem vinte e um anos."
+    },
+    {
+     "id": "w-vinte-dois",
+     "en": "vinte e dois",
+     "es": "veintidós",
+     "example": "São vinte e dois alunos."
+    },
+    {
+     "id": "w-trinta",
+     "en": "trinta",
+     "es": "treinta",
+     "example": "Tenho trinta anos."
+    },
+    {
+     "id": "w-quarenta",
+     "en": "quarenta",
+     "es": "cuarenta",
+     "example": "O meu pai tem quarenta anos."
+    },
+    {
+     "id": "w-cinquenta",
+     "en": "cinquenta",
+     "es": "cincuenta",
+     "example": "A minha mãe tem cinquenta anos."
+    },
+    {
+     "id": "w-sessenta",
+     "en": "sessenta",
+     "es": "sesenta",
+     "example": "O meu tio tem sessenta anos."
+    },
+    {
+     "id": "w-setenta",
+     "en": "setenta",
+     "es": "setenta",
+     "example": "A minha avó tem setenta anos."
+    },
+    {
+     "id": "w-oitenta",
+     "en": "oitenta",
+     "es": "ochenta",
+     "example": "O meu avô tem oitenta anos."
+    },
+    {
+     "id": "w-noventa",
+     "en": "noventa",
+     "es": "noventa",
+     "example": "A bisavó dela tem noventa anos."
+    },
+    {
+     "id": "w-cem",
+     "en": "cem",
+     "es": "cien",
+     "example": "A casa tem cem anos."
+    },
+    {
+     "id": "w-anos",
+     "en": "o ano / os anos",
+     "es": "el año / los años",
+     "example": "Quantos anos você tem?"
+    },
+    {
+     "id": "w-idade",
+     "en": "a idade",
+     "es": "la edad",
+     "example": "Qual é a sua idade?"
+    }
+   ]
+  },
+  {
+   "id": "e-familia",
+   "kind": "expressions",
+   "title": "Preguntar y hablar sobre la familia",
+   "html": "<table><thead><tr><th>Para…</th><th>Di…</th></tr></thead><tbody><tr><td>preguntar la edad</td><td><em>Quantos anos você tem?</em></td></tr><tr><td>decir la edad</td><td><em>Tenho vinte e oito anos.</em></td></tr><tr><td>preguntar por hermanos</td><td><em>Você tem irmãos?</em></td></tr><tr><td>contestar</td><td><em>Tenho, sim. / Não, sou filho único.</em></td></tr><tr><td>preguntar quién es</td><td><em>Quem é essa mulher?</em></td></tr><tr><td>identificar</td><td><em>É a minha prima.</em></td></tr><tr><td>preguntar por estado civil</td><td><em>Você é casado ou solteiro?</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Quantos anos tienes?",
+     "right": "Quantos anos você tem?",
+     "why": "La pregunta usa você tem."
+    },
+    {
+     "wrong": "Sou hijo único.",
+     "right": "Sou filho único.",
+     "why": "«Hijo» es filho."
+    },
+    {
+     "wrong": "Quien é ele?",
+     "right": "Quem é ele?",
+     "why": "«Quién» es quem."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "El verbo ter",
+   "instructions": "Escribe la forma correcta de ter.",
+   "topic": "g-ter",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Eu ___ (ter) dois irmãos.",
+     "answers": [
+      "tenho"
+     ],
+     "explain": "eu tenho."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Você ___ (ter) filhos?",
+     "answers": [
+      "tem"
+     ],
+     "explain": "você tem."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Nós ___ (ter) um cachorro.",
+     "answers": [
+      "temos"
+     ],
+     "explain": "nós temos."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Os meus avós ___ (ter) uma casa na praia.",
+     "answers": [
+      "têm"
+     ],
+     "explain": "Plural con circunflejo."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "A Luíza ___ (ter) vinte anos.",
+     "answers": [
+      "tem"
+     ],
+     "explain": "ela tem."
+    },
+    {
+     "id": "A6",
+     "type": "fix",
+     "prompt": "Eu sou trinta anos.",
+     "answers": [
+      "Eu tenho trinta anos.",
+      "Tenho trinta anos."
+     ],
+     "explain": "La edad va con ter."
+    },
+    {
+     "id": "A7",
+     "type": "choice",
+     "prompt": "Eles ___ três filhas.",
+     "options": [
+      "têm",
+      "tem",
+      "temos"
+     ],
+     "answer": 0,
+     "explain": "eles têm."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Artículos y género",
+   "instructions": "Elige la opción correcta.",
+   "topic": "g-artigos",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "___ mãe do Pedro é professora.",
+     "options": [
+      "A",
+      "O",
+      "Os"
+     ],
+     "answer": 0,
+     "explain": "a mãe."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "Tenho ___ irmã.",
+     "options": [
+      "uma",
+      "um",
+      "uns"
+     ],
+     "answer": 0,
+     "explain": "uma irmã."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "___ avós dela são de Sergipe.",
+     "options": [
+      "Os",
+      "O",
+      "As"
+     ],
+     "answer": 0,
+     "explain": "os avós."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "Ele é ___ tio legal.",
+     "options": [
+      "um",
+      "uma",
+      "umas"
+     ],
+     "answer": 0,
+     "explain": "um tio."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "___ (las) minhas primas são estudantes.",
+     "answers": [
+      "As"
+     ],
+     "explain": "las = as."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Una tia do Rafael é médica.",
+     "answers": [
+      "Uma tia do Rafael é médica."
+     ],
+     "explain": "Se escribe uma."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Os meus padres são mexicanos.",
+     "answers": [
+      "Os meus pais são mexicanos.",
+      "Meus pais são mexicanos."
+     ],
+     "explain": "Papás = pais."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "El plural",
+   "instructions": "Escribe el plural.",
+   "topic": "g-plural",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "um irmão → dois ___",
+     "answers": [
+      "irmãos"
+     ],
+     "explain": "irmão → irmãos."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "uma mulher → duas ___",
+     "answers": [
+      "mulheres"
+     ],
+     "explain": "-r: + es."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "um homem → três ___",
+     "answers": [
+      "homens"
+     ],
+     "explain": "-m → -ns."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "um animal → dois ___",
+     "answers": [
+      "animais"
+     ],
+     "explain": "-al → -ais."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "uma mãe → duas ___",
+     "answers": [
+      "mães"
+     ],
+     "explain": "mãe + s."
+    },
+    {
+     "id": "C6",
+     "type": "choice",
+     "prompt": "o coração → os ___",
+     "options": [
+      "corações",
+      "coraçãos",
+      "coraçães"
+     ],
+     "answer": 0,
+     "explain": "-ão → -ões."
+    },
+    {
+     "id": "C7",
+     "type": "choice",
+     "prompt": "o rapaz → os ___",
+     "options": [
+      "rapazes",
+      "rapazs",
+      "rapais"
+     ],
+     "answer": 0,
+     "explain": "-z: + es."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Los posesivos",
+   "instructions": "Completa o corrige.",
+   "topic": "g-possessivos",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Eu tenho um filho. ___ filho se chama Davi.",
+     "answers": [
+      "Meu",
+      "O meu"
+     ],
+     "explain": "Masculino: meu."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Eu tenho uma irmã. ___ irmã é alta.",
+     "answers": [
+      "Minha",
+      "A minha"
+     ],
+     "explain": "Femenino: minha."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "Este é o Carlos e esta é a esposa ___.",
+     "options": [
+      "dele",
+      "dela",
+      "seu"
+     ],
+     "answer": 0,
+     "explain": "La esposa de él: dele."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "A Beatriz tem um cachorro. O cachorro ___ é grande.",
+     "options": [
+      "dela",
+      "dele",
+      "minha"
+     ],
+     "answer": 0,
+     "explain": "De ella: dela."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Nós temos uma avó. A ___ (nuestra) avó tem setenta anos.",
+     "answers": [
+      "nossa"
+     ],
+     "explain": "Femenino: nossa."
+    },
+    {
+     "id": "D6",
+     "type": "fix",
+     "prompt": "Mi pai é de Cuiabá.",
+     "answers": [
+      "Meu pai é de Cuiabá.",
+      "O meu pai é de Cuiabá."
+     ],
+     "explain": "«Mi» masculino: meu."
+    },
+    {
+     "id": "D7",
+     "type": "choice",
+     "prompt": "Você tem irmãos? Como se chamam ___ irmãos?",
+     "options": [
+      "seus",
+      "suas",
+      "seu"
+     ],
+     "answer": 0,
+     "explain": "Masculino plural: seus."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "La familia",
+   "instructions": "Escribe la palabra de la familia.",
+   "topic": "v-familia",
+   "items": [
+    {
+     "id": "E1",
+     "type": "gap",
+     "prompt": "O pai do meu pai é o meu ___.",
+     "answers": [
+      "avô"
+     ],
+     "explain": "Abuelo: avô."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "A mãe da minha mãe é a minha ___.",
+     "answers": [
+      "avó"
+     ],
+     "explain": "Abuela: avó."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "O filho do meu irmão é o meu ___.",
+     "answers": [
+      "sobrinho"
+     ],
+     "explain": "Sobrino."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "A irmã da minha mãe é a minha ___.",
+     "answers": [
+      "tia"
+     ],
+     "explain": "Tía."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "A filha do meu filho é a minha ___.",
+     "answers": [
+      "neta"
+     ],
+     "explain": "Nieta."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "«Silva» é um:",
+     "options": [
+      "sobrenome",
+      "apelido",
+      "nome de rua"
+     ],
+     "answer": 0,
+     "explain": "Sobrenome = apellido."
+    },
+    {
+     "id": "E7",
+     "type": "choice",
+     "prompt": "O filho do meu tio é o meu ___.",
+     "options": [
+      "primo",
+      "sobrinho",
+      "neto"
+     ],
+     "answer": 0,
+     "explain": "Primo."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Números del 20 al 100",
+   "instructions": "Escribe el número con letras o elige.",
+   "topic": "v-numeros",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "30 = ___",
+     "answers": [
+      "trinta"
+     ],
+     "explain": "trinta."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "50 = ___",
+     "answers": [
+      "cinquenta"
+     ],
+     "explain": "Sin diéresis: cinquenta."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "46 = quarenta e ___",
+     "answers": [
+      "seis"
+     ],
+     "explain": "Las decenas y unidades se unen con e."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "60 é:",
+     "options": [
+      "sessenta",
+      "setenta",
+      "sesenta"
+     ],
+     "answer": 0,
+     "explain": "Se escribe con ss."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "70 é:",
+     "options": [
+      "setenta",
+      "sessenta",
+      "oitenta"
+     ],
+     "answer": 0,
+     "explain": "setenta."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "80 = ___",
+     "answers": [
+      "oitenta"
+     ],
+     "explain": "oitenta."
+    },
+    {
+     "id": "F7",
+     "type": "choice",
+     "prompt": "100 é:",
+     "options": [
+      "cem",
+      "cento e um",
+      "mil"
+     ],
+     "answer": 0,
+     "explain": "100 exacto: cem."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Ordena las palabras para formar la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "anos",
+      "quantos",
+      "tem",
+      "você"
+     ],
+     "answers": [
+      "Quantos anos você tem?",
+      "Você tem quantos anos?"
+     ],
+     "explain": "Pregunta por la edad."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "irmãos",
+      "você",
+      "tem"
+     ],
+     "answers": [
+      "Você tem irmãos?"
+     ],
+     "explain": "Sin palabra auxiliar."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "mãe",
+      "minha",
+      "é",
+      "de",
+      "Natal"
+     ],
+     "answers": [
+      "Minha mãe é de Natal."
+     ],
+     "explain": "ser + de."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "casa",
+      "a",
+      "dele",
+      "é",
+      "grande"
+     ],
+     "answers": [
+      "A casa dele é grande."
+     ],
+     "explain": "Dele después del sustantivo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "tenho",
+      "eu",
+      "trinta",
+      "anos"
+     ],
+     "answers": [
+      "Eu tenho trinta anos."
+     ],
+     "explain": "Edad con ter."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "é",
+      "essa",
+      "quem",
+      "mulher"
+     ],
+     "answers": [
+      "Quem é essa mulher?",
+      "Essa mulher é quem?"
+     ],
+     "explain": "Quem = quién."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al portugués",
+   "instructions": "Escribe la frase en portugués.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Tengo veinticinco años.",
+     "answers": [
+      "Eu tenho vinte e cinco anos.",
+      "Tenho vinte e cinco anos.",
+      "Eu tenho 25 anos.",
+      "Tenho 25 anos."
+     ],
+     "explain": "Edad con ter."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "¿Tienes hijos?",
+     "answers": [
+      "Você tem filhos?",
+      "Tem filhos?"
+     ],
+     "explain": "você tem."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Mi hermana es estudiante.",
+     "answers": [
+      "Minha irmã é estudante.",
+      "A minha irmã é estudante."
+     ],
+     "explain": "minha."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Mis papás son de Puebla.",
+     "answers": [
+      "Meus pais são de Puebla.",
+      "Os meus pais são de Puebla."
+     ],
+     "explain": "pais."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Nosotros tenemos dos hijas.",
+     "answers": [
+      "Nós temos duas filhas.",
+      "Temos duas filhas.",
+      "A gente tem duas filhas."
+     ],
+     "explain": "Femenino: duas."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Su abuelo (de ella) tiene ochenta años.",
+     "answers": [
+      "O avô dela tem oitenta anos.",
+      "O avô dela tem 80 anos."
+     ],
+     "explain": "dela."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Repasa la unidad y la anterior.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "A minha prima ___ (ser) engenheira.",
+     "answers": [
+      "é"
+     ],
+     "explain": "ser, 3.ª persona."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Eu ___ (ter) uma família grande.",
+     "answers": [
+      "tenho"
+     ],
+     "explain": "eu tenho."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "O meu irmão é ___.",
+     "options": [
+      "mexicano",
+      "mexicana",
+      "mexicanos"
+     ],
+     "answer": 0,
+     "explain": "Masculino singular."
+    },
+    {
+     "id": "M4",
+     "type": "fix",
+     "prompt": "A avó dele tem setenta y dois anos.",
+     "answers": [
+      "A avó dele tem setenta e dois anos."
+     ],
+     "explain": "La «y» es e."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "Como você ___ chama?",
+     "options": [
+      "se",
+      "te",
+      "me"
+     ],
+     "answer": 0,
+     "explain": "Con você se usa se."
+    },
+    {
+     "id": "M6",
+     "type": "gap",
+     "prompt": "De ___ são os seus pais?",
+     "answers": [
+      "onde"
+     ],
+     "explain": "De onde = de dónde."
+    },
+    {
+     "id": "M7",
+     "type": "fix",
+     "prompt": "Eu tenho dois irmãs.",
+     "answers": [
+      "Eu tenho duas irmãs.",
+      "Tenho duas irmãs."
+     ],
+     "explain": "Femenino: duas."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "Este é o meu pai e esta é a minha ___ (mamá).",
+     "answers": [
+      "mãe"
+     ],
+     "explain": "mamá = mãe."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Describe a tu familia (30 a 60 palabras): quiénes son y cuántos años tienen.",
+   "targets": [
+    "ter",
+    "posesivos",
+    "números"
+   ],
+   "checklist": [
+    "Usa «tenho» y «tem»",
+    "Menciona al menos tres familiares",
+    "Di dos edades",
+    "Usa «meu» o «minha»",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "A minha família é pequena. Tenho um irmão e uma irmã. O meu irmão se chama André e tem vinte e dois anos. A minha irmã tem dezoito anos. Os meus pais são de Oaxaca. O meu pai tem cinquenta anos e a minha mãe tem quarenta e oito."
+  },
+  {
+   "id": "W2",
+   "prompt": "Presenta a una persona de tu familia (30 a 60 palabras) y habla de sus hijos o mascotas.",
+   "targets": [
+    "dele / dela",
+    "plural",
+    "ter"
+   ],
+   "checklist": [
+    "Di quién es la persona",
+    "Di su edad",
+    "Usa «dele» o «dela»",
+    "Usa un plural",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "Esta é a minha tia Rosa. Ela tem quarenta e cinco anos. O marido dela se chama Jorge. Eles têm duas filhas e um filho. As filhas dela são estudantes. A família tem três animais: um cachorro e dois gatos. O nome do cachorro é Pipoca."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "A família do Rafael",
+   "intro": "Lee lo que cuenta Rafael sobre su familia y responde.",
+   "paragraphs": [
+    "Olá! Meu nome é Rafael, tenho vinte e sete anos e sou de Porto Alegre. A minha família não é muito grande, mas é muito unida.",
+    "Os meus pais se chamam Sérgio e Helena. O meu pai tem cinquenta e seis anos e é motorista. A minha mãe tem cinquenta e três anos e é enfermeira. Eles são do interior.",
+    "Tenho uma irmã, a Juliana. Ela tem trinta e um anos e é casada. O marido dela se chama Marcos. Eles têm dois filhos: o Caio e a Bia. O Caio tem seis anos e a Bia tem três. Os meus sobrinhos são muito divertidos!",
+    "A minha avó mora com os meus pais. Ela se chama Dona Lurdes e tem oitenta e dois anos. Temos também um gato preto. O apelido dele é Café."
+   ],
+   "glossary": [
+    {
+     "en": "unida",
+     "es": "unida"
+    },
+    {
+     "en": "o motorista",
+     "es": "el chofer"
+    },
+    {
+     "en": "a enfermeira",
+     "es": "la enfermera"
+    },
+    {
+     "en": "casada",
+     "es": "casada"
+    },
+    {
+     "en": "divertido",
+     "es": "divertido"
+    },
+    {
+     "en": "o gato preto",
+     "es": "el gato negro"
+    },
+    {
+     "en": "mora com",
+     "es": "vive con"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Quantos anos tem o Rafael?",
+     "options": [
+      "Vinte e sete",
+      "Trinta e um",
+      "Vinte e um"
+     ],
+     "answer": 0,
+     "explain": "Tenho vinte e sete anos."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "A mãe do Rafael é:",
+     "options": [
+      "enfermeira",
+      "motorista",
+      "professora"
+     ],
+     "answer": 0,
+     "explain": "É enfermeira."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "A Juliana é solteira.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "É casada."
+    },
+    {
+     "id": "R4",
+     "type": "gap",
+     "prompt": "O marido da Juliana se chama ___.",
+     "answers": [
+      "Marcos"
+     ],
+     "explain": "Marcos."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "O Caio e a Bia são os ___ do Rafael.",
+     "options": [
+      "sobrinhos",
+      "primos",
+      "netos"
+     ],
+     "answer": 0,
+     "explain": "Hijos de su hermana."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "A avó tem oitenta e dois anos.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Correcto."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Café é o apelido de:",
+     "options": [
+      "um gato",
+      "um cachorro",
+      "um sobrinho"
+     ],
+     "answer": 0,
+     "explain": "O gato preto."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Fotos no celular",
+   "intro": "Camila le muestra unas fotos a Thiago. Escucha y responde.",
+   "lines": [
+    {
+     "who": "Thiago",
+     "voice": "buttery",
+     "text": "Camila, quem é essa mulher na foto?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "É a minha mãe."
+    },
+    {
+     "who": "Thiago",
+     "voice": "buttery",
+     "text": "A sua mãe? Quantos anos ela tem?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Ela tem quarenta e nove anos."
+    },
+    {
+     "who": "Thiago",
+     "voice": "buttery",
+     "text": "E esse rapaz? É o seu namorado?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Não! É o meu irmão, o Lucas."
+    },
+    {
+     "who": "Thiago",
+     "voice": "buttery",
+     "text": "Desculpa! Quantos anos ele tem?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Tem vinte e quatro. E você, tem irmãos?"
+    },
+    {
+     "who": "Thiago",
+     "voice": "buttery",
+     "text": "Não, sou filho único. Mas tenho muitos primos."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Quantos primos?"
+    },
+    {
+     "who": "Thiago",
+     "voice": "buttery",
+     "text": "Treze!"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Nossa! Que família grande!"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "A mulher na foto é:",
+     "options": [
+      "a mãe da Camila",
+      "a tia do Thiago",
+      "a avó da Camila"
+     ],
+     "answer": 0,
+     "explain": "É a minha mãe."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "A mãe tem:",
+     "options": [
+      "quarenta e nove anos",
+      "cinquenta e nove anos",
+      "trinta e nove anos"
+     ],
+     "answer": 0,
+     "explain": "Quarenta e nove."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "O rapaz é o namorado da Camila.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "É o irmão."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "O Thiago tem irmãos.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "É filho único."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "O Thiago tem ___ primos.",
+     "answers": [
+      "treze",
+      "13"
+     ],
+     "explain": "Treze."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Quem é essa mulher?",
+     "answers": [
+      "Quem é essa mulher?"
+     ],
+     "explain": "Pregunta por la identidad."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Ela tem quarenta e nove anos.",
+     "answers": [
+      "Ela tem quarenta e nove anos."
+     ],
+     "explain": "Edad con ter."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Você tem irmãos?",
+     "answers": [
+      "Você tem irmãos?"
+     ],
+     "explain": "Pregunta por hermanos."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Que família grande!",
+     "answers": [
+      "Que família grande!"
+     ],
+     "explain": "Exclamación."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Di tu edad y cuenta si tienes hermanos.",
+     "questions": [
+      "Quantos anos você tem?",
+      "Você tem irmãos?"
+     ],
+     "model": "Tenho trinta e dois anos. Tenho duas irmãs e um irmão.",
+     "checklist": [
+      "Edad con «tenho»",
+      "Usaste «um/uma» o «dois/duas»"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Describe a tus papás.",
+     "questions": [
+      "Como se chamam os seus pais?",
+      "Quantos anos eles têm?"
+     ],
+     "model": "O meu pai se chama Roberto e tem sessenta anos. A minha mãe se chama Elena e tem cinquenta e sete.",
+     "checklist": [
+      "Usaste «meu» y «minha»",
+      "Dijiste las edades"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Muestra una foto imaginaria y explica quién es la persona.",
+     "questions": [
+      "Quem é essa pessoa?",
+      "A pessoa tem filhos?"
+     ],
+     "model": "É o meu primo Daniel. Ele tem uma filha. A filha dele é muito pequena.",
+     "checklist": [
+      "Usaste «é o meu» o «é a minha»",
+      "Usaste «dele» o «dela»"
+     ]
+    }
+   ],
+   "repeat": [
+    "A minha mãe e o meu pai.",
+    "O meu avô e a minha avó.",
+    "Quantos anos você tem?",
+    "Tenho dois irmãos.",
+    "Eles têm três filhos.",
+    "Que família grande!"
+   ]
+  }
+ }
+}

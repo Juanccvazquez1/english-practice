@@ -1,0 +1,2440 @@
+{
+ "id": "accents",
+ "title": "Acentos del portugués",
+ "desc": "Portugal, regiones de Brasil y África lusófona: diálogos, léxico y dictados.",
+ "intro": "El portugués cambia de un lugar a otro en sonido, gramática y vocabulario. Escucha cada diálogo, aprende las palabras de cada variedad y comprueba lo que entendiste con preguntas y dictados.",
+ "sets": [
+  {
+   "id": "ac-a2-1",
+   "level": "A2",
+   "group": "Portugal",
+   "title": "Um café em Lisboa",
+   "intro": "Un turista mexicano pide el desayuno en un café de Lisboa. Fíjate en cómo se llaman las cosas allá.",
+   "accent": "Português de Portugal",
+   "lang": "pt-PT",
+   "notes": [
+    "Las vocales átonas casi desaparecen: «pequeno» suena como «p'quenu».",
+    "La «s» al final de sílaba suena como «sh»: «pastéis» = «pashtéish».",
+    "Para pedir algo con cortesía se usa «se faz favor» en vez de «por favor».",
+    "Léxico distinto: «pequeno-almoço» es el «café da manhã» y «sumo» es el «suco».",
+    "Para «estar haciendo» se usa «estar a» + infinitivo: «estou a ver»."
+   ],
+   "lines": [
+    {
+     "who": "Rui",
+     "text": "Bom dia! Diga, se faz favor."
+    },
+    {
+     "who": "Ana",
+     "text": "Bom dia. Queria tomar o pequeno-almoço."
+    },
+    {
+     "who": "Rui",
+     "text": "Com certeza. O que é que vai ser?"
+    },
+    {
+     "who": "Ana",
+     "text": "Uma meia de leite e uma torrada."
+    },
+    {
+     "who": "Rui",
+     "text": "E para beber, mais alguma coisa? Um sumo de laranja?"
+    },
+    {
+     "who": "Ana",
+     "text": "Sim, um sumo, se faz favor."
+    },
+    {
+     "who": "Rui",
+     "text": "Temos pastéis de nata acabados de fazer. Quer provar?"
+    },
+    {
+     "who": "Ana",
+     "text": "Quero, sim. Onde é a casa de banho?"
+    },
+    {
+     "who": "Rui",
+     "text": "É ao fundo, à direita."
+    },
+    {
+     "who": "Ana",
+     "text": "Obrigada. Depois vou apanhar o autocarro para Belém."
+    },
+    {
+     "who": "Rui",
+     "text": "A paragem é mesmo aqui em frente."
+    },
+    {
+     "who": "Ana",
+     "text": "Que bom! Quanto é tudo?"
+    },
+    {
+     "who": "Rui",
+     "text": "São seis euros e meio."
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-a2-1-w1",
+     "en": "o pequeno-almoço",
+     "es": "el desayuno",
+     "def": "En Brasil se dice «o café da manhã».",
+     "example": "Tomo o pequeno-almoço às oito."
+    },
+    {
+     "id": "ac-a2-1-w2",
+     "en": "a meia de leite",
+     "es": "el café con leche",
+     "def": "En Brasil es «o café com leite» o «a média».",
+     "example": "Queria uma meia de leite."
+    },
+    {
+     "id": "ac-a2-1-w3",
+     "en": "o sumo",
+     "es": "el jugo",
+     "def": "En Brasil se dice «o suco».",
+     "example": "Bebo um sumo de laranja."
+    },
+    {
+     "id": "ac-a2-1-w4",
+     "en": "a casa de banho",
+     "es": "el baño",
+     "def": "En Brasil se dice «o banheiro».",
+     "example": "A casa de banho é ao fundo."
+    },
+    {
+     "id": "ac-a2-1-w5",
+     "en": "o autocarro",
+     "es": "el camión, el autobús",
+     "def": "En Brasil se dice «o ônibus».",
+     "example": "O autocarro está atrasado."
+    },
+    {
+     "id": "ac-a2-1-w6",
+     "en": "a paragem",
+     "es": "la parada",
+     "def": "En Brasil se dice «o ponto de ônibus».",
+     "example": "Espero na paragem."
+    },
+    {
+     "id": "ac-a2-1-w7",
+     "en": "apanhar",
+     "es": "tomar (un transporte)",
+     "def": "En Brasil se usa «pegar».",
+     "example": "Vou apanhar o elétrico."
+    },
+    {
+     "id": "ac-a2-1-w8",
+     "en": "se faz favor",
+     "es": "por favor, disculpe",
+     "def": "En Brasil se dice «por favor».",
+     "example": "A conta, se faz favor."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-a2-1-1",
+     "type": "choice",
+     "prompt": "O que é que a Ana queria tomar?",
+     "options": [
+      "O pequeno-almoço",
+      "O almoço",
+      "O jantar"
+     ],
+     "answer": 0,
+     "explain": "Pide el «pequeno-almoço», o sea el desayuno."
+    },
+    {
+     "id": "ac-a2-1-2",
+     "type": "choice",
+     "prompt": "O que é que o Rui diz que acabou de fazer?",
+     "options": [
+      "Torradas",
+      "Pastéis de nata",
+      "Bolos de chocolate"
+     ],
+     "answer": 1,
+     "explain": "Ofrece pasteles de nata recién hechos."
+    },
+    {
+     "id": "ac-a2-1-3",
+     "type": "choice",
+     "prompt": "Onde fica a paragem do autocarro?",
+     "options": [
+      "Ao fundo, à direita",
+      "Em Belém",
+      "Mesmo em frente ao café"
+     ],
+     "answer": 2,
+     "explain": "Rui dice que está justo enfrente."
+    },
+    {
+     "id": "ac-a2-1-4",
+     "type": "gap",
+     "prompt": "A Ana vai apanhar o ___ para Belém.",
+     "answers": [
+      "autocarro"
+     ],
+     "explain": "En Portugal el camión urbano es «autocarro»."
+    },
+    {
+     "id": "ac-a2-1-5",
+     "type": "dictation",
+     "text": "Queria tomar o pequeno-almoço.",
+     "answers": [
+      "Queria tomar o pequeno-almoço."
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-a2-1-6",
+     "type": "dictation",
+     "text": "A paragem é mesmo aqui em frente.",
+     "answers": [
+      "A paragem é mesmo aqui em frente."
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-a2-1-7",
+     "type": "dictation",
+     "text": "É ao fundo, à direita.",
+     "answers": [
+      "É ao fundo, à direita."
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    }
+   ]
+  },
+  {
+   "id": "ac-b1-1",
+   "level": "B1",
+   "group": "Portugal",
+   "title": "À procura de casa no Porto",
+   "intro": "Una estudiante llama para preguntar por un cuarto en renta. Escucha cómo se trata de usted sin decir «você».",
+   "accent": "Português de Portugal",
+   "lang": "pt-PT",
+   "notes": [
+    "La cortesía evita «você»: se usa «a senhora», «o senhor» o el nombre.",
+    "El pronombre suele ir después del verbo: «chamo-me», «diga-me».",
+    "«Arrendar» y «a renda» sustituyen a «alugar» y «o aluguel».",
+    "La «e» final casi no se oye: «parte» suena como «part'».",
+    "«Estou a ligar» es el equivalente de «estou ligando»."
+   ],
+   "lines": [
+    {
+     "who": "Marta",
+     "text": "Estou sim?"
+    },
+    {
+     "who": "Inês",
+     "text": "Boa tarde. Estou a ligar por causa do quarto para arrendar."
+    },
+    {
+     "who": "Marta",
+     "text": "Ah, sim. Diga-me o seu nome, se não se importa."
+    },
+    {
+     "who": "Inês",
+     "text": "Chamo-me Inês e estou a estudar no Porto."
+    },
+    {
+     "who": "Marta",
+     "text": "O quarto fica num rés do chão, perto do metro."
+    },
+    {
+     "who": "Inês",
+     "text": "E quanto é a renda por mês?"
+    },
+    {
+     "who": "Marta",
+     "text": "São trezentos e cinquenta euros, com água e luz incluídas."
+    },
+    {
+     "who": "Inês",
+     "text": "Tem frigorífico na cozinha?"
+    },
+    {
+     "who": "Marta",
+     "text": "Tem frigorífico, máquina de lavar e um fogão novo."
+    },
+    {
+     "who": "Inês",
+     "text": "Posso ir vê-lo amanhã à tarde?"
+    },
+    {
+     "who": "Marta",
+     "text": "Pode, mas só depois das cinco, porque estou a trabalhar."
+    },
+    {
+     "who": "Inês",
+     "text": "Combinado. Mande-me a morada por mensagem."
+    },
+    {
+     "who": "Marta",
+     "text": "Mando já para o seu telemóvel."
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-b1-1-w1",
+     "en": "arrendar",
+     "es": "rentar (una vivienda)",
+     "def": "En Brasil se dice «alugar».",
+     "example": "Quero arrendar um quarto."
+    },
+    {
+     "id": "ac-b1-1-w2",
+     "en": "a renda",
+     "es": "la renta mensual",
+     "def": "En Brasil se dice «o aluguel».",
+     "example": "A renda é muito cara."
+    },
+    {
+     "id": "ac-b1-1-w3",
+     "en": "o rés do chão",
+     "es": "la planta baja",
+     "def": "En Brasil se dice «o térreo».",
+     "example": "Moro no rés do chão."
+    },
+    {
+     "id": "ac-b1-1-w4",
+     "en": "o frigorífico",
+     "es": "el refrigerador",
+     "def": "En Brasil se dice «a geladeira».",
+     "example": "O leite está no frigorífico."
+    },
+    {
+     "id": "ac-b1-1-w5",
+     "en": "a morada",
+     "es": "la dirección, el domicilio",
+     "def": "En Brasil se dice «o endereço».",
+     "example": "Qual é a sua morada?"
+    },
+    {
+     "id": "ac-b1-1-w6",
+     "en": "o telemóvel",
+     "es": "el celular",
+     "def": "En Brasil se dice «o celular».",
+     "example": "Perdi o telemóvel."
+    },
+    {
+     "id": "ac-b1-1-w7",
+     "en": "combinado",
+     "es": "quedamos, de acuerdo",
+     "def": "Se usa igual que en Brasil para cerrar un acuerdo.",
+     "example": "Às cinco? Combinado."
+    },
+    {
+     "id": "ac-b1-1-w8",
+     "en": "estou sim?",
+     "es": "¿bueno? (al teléfono)",
+     "def": "En Brasil se contesta «alô?».",
+     "example": "Estou sim? Quem fala?"
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-b1-1-1",
+     "type": "choice",
+     "prompt": "Porque é que a Inês telefona?",
+     "options": [
+      "Por causa de um quarto para arrendar",
+      "Para pedir trabalho",
+      "Para comprar um telemóvel"
+     ],
+     "answer": 0,
+     "explain": "Llama por el cuarto en renta."
+    },
+    {
+     "id": "ac-b1-1-2",
+     "type": "choice",
+     "prompt": "O que está incluído na renda?",
+     "options": [
+      "A internet e o gás",
+      "A água e a luz",
+      "As refeições"
+     ],
+     "answer": 1,
+     "explain": "Marta dice que agua y luz van incluidas."
+    },
+    {
+     "id": "ac-b1-1-3",
+     "type": "choice",
+     "prompt": "Quando é que a Inês pode ver o quarto?",
+     "options": [
+      "Amanhã de manhã",
+      "Hoje à noite",
+      "Amanhã, depois das cinco"
+     ],
+     "answer": 2,
+     "explain": "Marta trabaja y solo puede después de las cinco."
+    },
+    {
+     "id": "ac-b1-1-4",
+     "type": "gap",
+     "prompt": "A Marta vai mandar a ___ por mensagem.",
+     "answers": [
+      "morada"
+     ],
+     "explain": "«Morada» es la dirección."
+    },
+    {
+     "id": "ac-b1-1-5",
+     "type": "dictation",
+     "text": "E quanto é a renda por mês?",
+     "answers": [
+      "E quanto é a renda por mês?"
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-b1-1-6",
+     "type": "dictation",
+     "text": "Mande-me a morada por mensagem.",
+     "answers": [
+      "Mande-me a morada por mensagem."
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-b1-1-7",
+     "type": "dictation",
+     "text": "Posso ir vê-lo amanhã à tarde?",
+     "answers": [
+      "Posso ir vê-lo amanhã à tarde?"
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    }
+   ]
+  },
+  {
+   "id": "ac-b1-2",
+   "level": "B1",
+   "group": "Portugal",
+   "title": "Fim de semana entre amigos",
+   "intro": "Dos amigos jóvenes hacen planes. Verás el «tu» con sus propias formas verbales y mucha lengua coloquial.",
+   "accent": "Português de Portugal",
+   "lang": "pt-PT",
+   "notes": [
+    "Entre amigos se usa «tu» con verbo en segunda persona: «tu queres», «estás».",
+    "«Fixe» y «giro» son las palabras coloquiales para algo padre o bonito.",
+    "«Estar a» + infinitivo: «o que é que estás a fazer?».",
+    "La «s» final suena como «sh» y muchas vocales se comen: «estás» = «shtásh».",
+    "«Boleia» es el aventón y «comboio» es el tren."
+   ],
+   "lines": [
+    {
+     "who": "Tiago",
+     "text": "Então, pá, o que é que estás a fazer?"
+    },
+    {
+     "who": "Sofia",
+     "text": "Estou a ver uma série. Porquê?"
+    },
+    {
+     "who": "Tiago",
+     "text": "Queres ir a Sintra no sábado?"
+    },
+    {
+     "who": "Sofia",
+     "text": "Que fixe! Vamos de comboio ou de carro?"
+    },
+    {
+     "who": "Tiago",
+     "text": "O meu primo dá-nos boleia de manhã."
+    },
+    {
+     "who": "Sofia",
+     "text": "Boa! E voltamos a que horas?"
+    },
+    {
+     "who": "Tiago",
+     "text": "Ao fim da tarde, de comboio."
+    },
+    {
+     "who": "Sofia",
+     "text": "Levas tu as sandes?"
+    },
+    {
+     "who": "Tiago",
+     "text": "Levo. Tu trazes o sumo e a fruta."
+    },
+    {
+     "who": "Sofia",
+     "text": "Está bem. Olha, convidamos a Joana?"
+    },
+    {
+     "who": "Tiago",
+     "text": "Ela está chateada comigo, mas tenta tu."
+    },
+    {
+     "who": "Sofia",
+     "text": "Eu telefono-lhe logo à noite."
+    },
+    {
+     "who": "Tiago",
+     "text": "És mesmo fixe. Até sábado!"
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-b1-2-w1",
+     "en": "fixe",
+     "es": "padre, chido",
+     "def": "En Brasil se dice «legal».",
+     "example": "Que festa tão fixe!"
+    },
+    {
+     "id": "ac-b1-2-w2",
+     "en": "giro",
+     "es": "bonito, mono",
+     "def": "En Brasil se dice «bonito» o «bacana».",
+     "example": "Esse casaco é muito giro."
+    },
+    {
+     "id": "ac-b1-2-w3",
+     "en": "pá",
+     "es": "güey, oye",
+     "def": "Muletilla informal; en Brasil sería «cara».",
+     "example": "Então, pá, tudo bem?"
+    },
+    {
+     "id": "ac-b1-2-w4",
+     "en": "o comboio",
+     "es": "el tren",
+     "def": "En Brasil se dice «o trem».",
+     "example": "O comboio parte às nove."
+    },
+    {
+     "id": "ac-b1-2-w5",
+     "en": "a boleia",
+     "es": "el aventón",
+     "def": "En Brasil se dice «a carona».",
+     "example": "Dás-me boleia?"
+    },
+    {
+     "id": "ac-b1-2-w6",
+     "en": "a sandes",
+     "es": "la torta, el sándwich",
+     "def": "En Brasil se dice «o sanduíche».",
+     "example": "Comi uma sandes de queijo."
+    },
+    {
+     "id": "ac-b1-2-w7",
+     "en": "chateado",
+     "es": "enojado, molesto",
+     "def": "Se usa en ambos países; en Portugal es muy frecuente.",
+     "example": "Estás chateado comigo?"
+    },
+    {
+     "id": "ac-b1-2-w8",
+     "en": "logo à noite",
+     "es": "al rato, en la noche",
+     "def": "En Brasil se diría «hoje à noite» o «mais tarde».",
+     "example": "Falamos logo à noite."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-b1-2-1",
+     "type": "choice",
+     "prompt": "Aonde vão os amigos no sábado?",
+     "options": [
+      "A Sintra",
+      "Ao Porto",
+      "À praia de Cascais"
+     ],
+     "answer": 0,
+     "explain": "Tiago propone ir a Sintra."
+    },
+    {
+     "id": "ac-b1-2-2",
+     "type": "choice",
+     "prompt": "Como é que vão de manhã?",
+     "options": [
+      "De autocarro",
+      "De boleia com o primo do Tiago",
+      "A pé"
+     ],
+     "answer": 1,
+     "explain": "El primo de Tiago les da aventón."
+    },
+    {
+     "id": "ac-b1-2-3",
+     "type": "choice",
+     "prompt": "O que é que a Sofia vai levar?",
+     "options": [
+      "As sandes",
+      "Os bilhetes",
+      "O sumo e a fruta"
+     ],
+     "answer": 2,
+     "explain": "Tiago lleva las tortas; Sofia, el jugo y la fruta."
+    },
+    {
+     "id": "ac-b1-2-4",
+     "type": "gap",
+     "prompt": "A Joana está ___ com o Tiago.",
+     "answers": [
+      "chateada"
+     ],
+     "explain": "«Chateada» es enojada."
+    },
+    {
+     "id": "ac-b1-2-5",
+     "type": "dictation",
+     "text": "Então, pá, o que é que estás a fazer?",
+     "answers": [
+      "Então, pá, o que é que estás a fazer?"
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-b1-2-6",
+     "type": "dictation",
+     "text": "Vamos de comboio ou de carro?",
+     "answers": [
+      "Vamos de comboio ou de carro?"
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-b1-2-7",
+     "type": "dictation",
+     "text": "Eu telefono-lhe logo à noite.",
+     "answers": [
+      "Eu telefono-lhe logo à noite."
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    }
+   ]
+  },
+  {
+   "id": "ac-b2-1",
+   "level": "B2",
+   "group": "Portugal",
+   "title": "Uma avaria em casa",
+   "intro": "Un vecino de Lisboa pide un técnico por teléfono. Escucha la cortesía formal y el léxico doméstico.",
+   "accent": "Português de Portugal",
+   "lang": "pt-PT",
+   "notes": [
+    "El imperfecto suaviza las peticiones: «queria», «podia».",
+    "«Deixar de» + infinitivo indica que algo ya no pasa: «deixou de funcionar».",
+    "La ortografía refleja la pronunciación local: «facto», «receção», «contacto».",
+    "Las consonantes finales de sílaba se oyen fuertes porque las vocales átonas se reducen.",
+    "«Ficar de» + infinitivo expresa compromiso: «ele fica de ligar»."
+   ],
+   "lines": [
+    {
+     "who": "Carla",
+     "text": "Serviço de apoio, boa tarde. Em que posso ajudar?"
+    },
+    {
+     "who": "Paulo",
+     "text": "Boa tarde. O meu esquentador deixou de funcionar ontem."
+    },
+    {
+     "who": "Carla",
+     "text": "Lamento. Já verificou se há gás?"
+    },
+    {
+     "who": "Paulo",
+     "text": "Já. O fogão funciona, mas não sai água quente."
+    },
+    {
+     "who": "Carla",
+     "text": "Então podia dar-me o número de contrato?"
+    },
+    {
+     "who": "Paulo",
+     "text": "Com certeza. Está na fatura que recebi este mês."
+    },
+    {
+     "who": "Carla",
+     "text": "Obrigada. Posso marcar a visita de um técnico para quinta-feira."
+    },
+    {
+     "who": "Paulo",
+     "text": "Quinta não me dá jeito, porque estou de serviço."
+    },
+    {
+     "who": "Carla",
+     "text": "E sexta-feira, entre as nove e o meio-dia?"
+    },
+    {
+     "who": "Paulo",
+     "text": "Sexta serve. O técnico avisa antes de chegar?"
+    },
+    {
+     "who": "Carla",
+     "text": "Sim, fica de ligar meia hora antes."
+    },
+    {
+     "who": "Paulo",
+     "text": "Ótimo. E quanto é que vou pagar?"
+    },
+    {
+     "who": "Carla",
+     "text": "Se for uma avaria do aparelho, a deslocação é gratuita."
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-b2-1-w1",
+     "en": "o esquentador",
+     "es": "el calentador, el boiler",
+     "def": "En Brasil se dice «o aquecedor».",
+     "example": "O esquentador está avariado."
+    },
+    {
+     "id": "ac-b2-1-w2",
+     "en": "a avaria",
+     "es": "la descompostura, la falla",
+     "def": "En Brasil se dice «o defeito» o «a pane».",
+     "example": "Houve uma avaria no elevador."
+    },
+    {
+     "id": "ac-b2-1-w3",
+     "en": "a fatura",
+     "es": "el recibo, la factura",
+     "def": "En Brasil se dice «a conta» o «o boleto».",
+     "example": "Já paguei a fatura."
+    },
+    {
+     "id": "ac-b2-1-w4",
+     "en": "dar jeito",
+     "es": "convenir, acomodar",
+     "def": "En Brasil sería «ser conveniente»; «dar um jeito» es resolver.",
+     "example": "Essa hora não me dá jeito."
+    },
+    {
+     "id": "ac-b2-1-w5",
+     "en": "estar de serviço",
+     "es": "estar de turno",
+     "def": "En Brasil se diría «estar de plantão».",
+     "example": "Hoje estou de serviço."
+    },
+    {
+     "id": "ac-b2-1-w6",
+     "en": "o aparelho",
+     "es": "el aparato",
+     "def": "Se usa igual, muy frecuente para electrodomésticos.",
+     "example": "O aparelho é novo."
+    },
+    {
+     "id": "ac-b2-1-w7",
+     "en": "a deslocação",
+     "es": "el traslado, la visita a domicilio",
+     "def": "En Brasil se dice «o deslocamento».",
+     "example": "A deslocação custa vinte euros."
+    },
+    {
+     "id": "ac-b2-1-w8",
+     "en": "ficar de",
+     "es": "quedar en, comprometerse a",
+     "def": "También se usa en Brasil.",
+     "example": "Ela ficou de ligar."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-b2-1-1",
+     "type": "choice",
+     "prompt": "Qual é o problema do Paulo?",
+     "options": [
+      "Não há gás no fogão",
+      "Não sai água quente",
+      "O telefone está avariado"
+     ],
+     "answer": 1,
+     "explain": "El calentador no funciona, así que no hay agua caliente."
+    },
+    {
+     "id": "ac-b2-1-2",
+     "type": "choice",
+     "prompt": "Porque é que o Paulo não aceita quinta-feira?",
+     "options": [
+      "Porque está de serviço",
+      "Porque vai viajar",
+      "Porque o técnico não pode"
+     ],
+     "answer": 0,
+     "explain": "Dice que ese día está de turno."
+    },
+    {
+     "id": "ac-b2-1-3",
+     "type": "choice",
+     "prompt": "Quando é que a visita é gratuita?",
+     "options": [
+      "Se for à sexta-feira",
+      "Se o contrato for novo",
+      "Se for uma avaria do aparelho"
+     ],
+     "answer": 2,
+     "explain": "El traslado es gratis si la falla es del aparato."
+    },
+    {
+     "id": "ac-b2-1-4",
+     "type": "gap",
+     "prompt": "O técnico fica de ligar meia ___ antes.",
+     "answers": [
+      "hora"
+     ],
+     "explain": "Avisa media hora antes."
+    },
+    {
+     "id": "ac-b2-1-5",
+     "type": "dictation",
+     "text": "O meu esquentador deixou de funcionar ontem.",
+     "answers": [
+      "O meu esquentador deixou de funcionar ontem."
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-b2-1-6",
+     "type": "dictation",
+     "text": "Quinta não me dá jeito, porque estou de serviço.",
+     "answers": [
+      "Quinta não me dá jeito, porque estou de serviço."
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-b2-1-7",
+     "type": "dictation",
+     "text": "E quanto é que vou pagar?",
+     "answers": [
+      "E quanto é que vou pagar?"
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    }
+   ]
+  },
+  {
+   "id": "ac-b2-2",
+   "level": "B2",
+   "group": "Portugal",
+   "title": "Reunião de equipa",
+   "intro": "Dos compañeros de trabajo discuten un proyecto atrasado. Atención a la posición de los pronombres.",
+   "accent": "Português de Portugal",
+   "lang": "pt-PT",
+   "notes": [
+    "El pronombre va después del verbo en oraciones afirmativas: «enviei-lhe», «parece-me».",
+    "Con negación u otras palabras atrayentes pasa antes: «não me parece», «já te disse».",
+    "Se escribe y se dice «equipa», «ecrã», «ficheiro» (en Brasil: equipe, tela, arquivo).",
+    "El futuro puede llevar el pronombre en medio: «dir-lhe-ei», propio del registro formal.",
+    "«Se calhar» significa tal vez y es muy frecuente."
+   ],
+   "lines": [
+    {
+     "who": "Helena",
+     "text": "Nuno, tens um minuto? Precisamos de falar do projeto."
+    },
+    {
+     "who": "Nuno",
+     "text": "Claro. Passa-se alguma coisa?"
+    },
+    {
+     "who": "Helena",
+     "text": "O cliente ainda não recebeu o relatório."
+    },
+    {
+     "who": "Nuno",
+     "text": "Enviei-lhe o ficheiro na segunda-feira."
+    },
+    {
+     "who": "Helena",
+     "text": "Enviaste, mas ele diz que não o consegue abrir."
+    },
+    {
+     "who": "Nuno",
+     "text": "Se calhar o formato não é compatível."
+    },
+    {
+     "who": "Helena",
+     "text": "Também me parece. Podes convertê-lo e voltar a mandar?"
+    },
+    {
+     "who": "Nuno",
+     "text": "Trato disso já. E os gráficos, queres que os altere?"
+    },
+    {
+     "who": "Helena",
+     "text": "Quero. No ecrã da sala mal se liam."
+    },
+    {
+     "who": "Nuno",
+     "text": "Então vou aumentar o tamanho da letra."
+    },
+    {
+     "who": "Helena",
+     "text": "Ótimo. Apresentamos tudo à equipa na sexta."
+    },
+    {
+     "who": "Nuno",
+     "text": "Se não houver imprevistos, estará pronto na quinta."
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-b2-2-w1",
+     "en": "a equipa",
+     "es": "el equipo",
+     "def": "En Brasil se dice «a equipe».",
+     "example": "A equipa trabalha bem."
+    },
+    {
+     "id": "ac-b2-2-w2",
+     "en": "o ficheiro",
+     "es": "el archivo",
+     "def": "En Brasil se dice «o arquivo».",
+     "example": "Guarda o ficheiro."
+    },
+    {
+     "id": "ac-b2-2-w3",
+     "en": "o ecrã",
+     "es": "la pantalla",
+     "def": "En Brasil se dice «a tela».",
+     "example": "O ecrã está partido."
+    },
+    {
+     "id": "ac-b2-2-w4",
+     "en": "se calhar",
+     "es": "a lo mejor, tal vez",
+     "def": "En Brasil se diría «talvez» o «vai ver que».",
+     "example": "Se calhar chove."
+    },
+    {
+     "id": "ac-b2-2-w5",
+     "en": "tratar de",
+     "es": "encargarse de",
+     "def": "En Brasil se usa «cuidar de» o «resolver».",
+     "example": "Eu trato disso."
+    },
+    {
+     "id": "ac-b2-2-w6",
+     "en": "o relatório",
+     "es": "el informe, el reporte",
+     "def": "Se usa igual en Brasil.",
+     "example": "Entreguei o relatório."
+    },
+    {
+     "id": "ac-b2-2-w7",
+     "en": "mal",
+     "es": "apenas, casi no",
+     "def": "También se usa en Brasil.",
+     "example": "Mal te ouço."
+    },
+    {
+     "id": "ac-b2-2-w8",
+     "en": "o imprevisto",
+     "es": "el imprevisto",
+     "def": "Se usa igual en Brasil.",
+     "example": "Surgiu um imprevisto."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-b2-2-1",
+     "type": "choice",
+     "prompt": "Qual é o problema com o relatório?",
+     "options": [
+      "O cliente não o consegue abrir",
+      "O Nuno não o escreveu",
+      "A Helena apagou-o"
+     ],
+     "answer": 0,
+     "explain": "El cliente dice que no puede abrir el archivo."
+    },
+    {
+     "id": "ac-b2-2-2",
+     "type": "choice",
+     "prompt": "O que é que vai mudar nos gráficos?",
+     "options": [
+      "As cores",
+      "O tamanho da letra",
+      "O número de páginas"
+     ],
+     "answer": 1,
+     "explain": "Nuno va a agrandar la letra."
+    },
+    {
+     "id": "ac-b2-2-3",
+     "type": "choice",
+     "prompt": "Quando é que vão apresentar tudo à equipa?",
+     "options": [
+      "Na segunda",
+      "Na quinta",
+      "Na sexta"
+     ],
+     "answer": 2,
+     "explain": "La presentación es el viernes; el jueves estará listo."
+    },
+    {
+     "id": "ac-b2-2-4",
+     "type": "gap",
+     "prompt": "No ___ da sala, os gráficos mal se liam.",
+     "answers": [
+      "ecrã"
+     ],
+     "explain": "«Ecrã» es la pantalla en Portugal."
+    },
+    {
+     "id": "ac-b2-2-5",
+     "type": "dictation",
+     "text": "Passa-se alguma coisa?",
+     "answers": [
+      "Passa-se alguma coisa?"
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-b2-2-6",
+     "type": "dictation",
+     "text": "Enviei-lhe o ficheiro na segunda-feira.",
+     "answers": [
+      "Enviei-lhe o ficheiro na segunda-feira."
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-b2-2-7",
+     "type": "dictation",
+     "text": "Se calhar o formato não é compatível.",
+     "answers": [
+      "Se calhar o formato não é compatível."
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    }
+   ]
+  },
+  {
+   "id": "ac-c1-1",
+   "level": "C1",
+   "group": "Portugal",
+   "title": "O preço das casas",
+   "intro": "Dos periodistas comentan la crisis de vivienda. Registro culto europeo con estructuras formales.",
+   "accent": "Português de Portugal",
+   "lang": "pt-PT",
+   "notes": [
+    "El infinitivo personal aparece mucho: «para os jovens poderem».",
+    "La mesóclise sobrevive en el registro formal: «dir-se-ia».",
+    "«Estar a» + infinitivo domina incluso en el habla culta.",
+    "El ritmo es acentual: las sílabas átonas se comprimen y el habla parece más rápida.",
+    "Léxico: «ordenado» (sueldo), «senhorio» (casero), «propina» (colegiatura)."
+   ],
+   "lines": [
+    {
+     "who": "Luísa",
+     "text": "Dir-se-ia que ninguém consegue travar a subida das rendas."
+    },
+    {
+     "who": "Álvaro",
+     "text": "De facto, há bairros onde os preços duplicaram em poucos anos."
+    },
+    {
+     "who": "Luísa",
+     "text": "E os ordenados não acompanharam essa subida."
+    },
+    {
+     "who": "Álvaro",
+     "text": "Há quem atribua a culpa ao turismo e ao alojamento local."
+    },
+    {
+     "who": "Luísa",
+     "text": "É um dos fatores, embora esteja longe de ser o único."
+    },
+    {
+     "who": "Álvaro",
+     "text": "Construiu-se muito pouco na última década."
+    },
+    {
+     "who": "Luísa",
+     "text": "Além disso, muitos senhorios preferem arrendar a estrangeiros."
+    },
+    {
+     "who": "Álvaro",
+     "text": "Para os jovens poderem sair de casa dos pais, terá de haver mais oferta."
+    },
+    {
+     "who": "Luísa",
+     "text": "Alguns até abandonam o curso por não conseguirem pagar um quarto e as propinas."
+    },
+    {
+     "who": "Álvaro",
+     "text": "O governo anunciou apoios, mas estão a chegar a conta-gotas."
+    },
+    {
+     "who": "Luísa",
+     "text": "Enquanto não se reabilitarem os prédios devolutos, pouco mudará."
+    },
+    {
+     "who": "Álvaro",
+     "text": "Receio bem que tenha razão."
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-c1-1-w1",
+     "en": "o ordenado",
+     "es": "el sueldo",
+     "def": "En Brasil se dice «o salário».",
+     "example": "O ordenado é baixo."
+    },
+    {
+     "id": "ac-c1-1-w2",
+     "en": "o senhorio",
+     "es": "el casero",
+     "def": "En Brasil se dice «o proprietário» o «o locador».",
+     "example": "O senhorio subiu a renda."
+    },
+    {
+     "id": "ac-c1-1-w3",
+     "en": "as propinas",
+     "es": "las cuotas universitarias",
+     "def": "No es soborno: en Brasil se dice «a mensalidade» o «a anuidade».",
+     "example": "As propinas vencem em janeiro."
+    },
+    {
+     "id": "ac-c1-1-w4",
+     "en": "o alojamento local",
+     "es": "el alojamiento turístico de corta estancia",
+     "def": "En Brasil se diría «aluguel por temporada».",
+     "example": "O prédio é todo alojamento local."
+    },
+    {
+     "id": "ac-c1-1-w5",
+     "en": "devoluto",
+     "es": "desocupado, abandonado",
+     "def": "En Brasil se diría «desocupado».",
+     "example": "Há muitas casas devolutas."
+    },
+    {
+     "id": "ac-c1-1-w6",
+     "en": "a conta-gotas",
+     "es": "a cuentagotas",
+     "def": "Se usa también en Brasil.",
+     "example": "O dinheiro chega a conta-gotas."
+    },
+    {
+     "id": "ac-c1-1-w7",
+     "en": "o bairro",
+     "es": "la colonia, el barrio",
+     "def": "Se usa igual en Brasil.",
+     "example": "É um bairro caro."
+    },
+    {
+     "id": "ac-c1-1-w8",
+     "en": "receio bem que",
+     "es": "mucho me temo que",
+     "def": "Fórmula culta; en Brasil se diría «infelizmente, acho que».",
+     "example": "Receio bem que seja tarde."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-c1-1-1",
+     "type": "choice",
+     "prompt": "Segundo a Luísa, o alojamento local é…",
+     "options": [
+      "a única causa da crise",
+      "um fator entre vários",
+      "uma solução para os jovens"
+     ],
+     "answer": 1,
+     "explain": "Dice que es un factor, aunque no el único."
+    },
+    {
+     "id": "ac-c1-1-2",
+     "type": "choice",
+     "prompt": "O que aconteceu aos ordenados?",
+     "options": [
+      "Não acompanharam a subida das rendas",
+      "Duplicaram em poucos anos",
+      "Foram pagos pelo governo"
+     ],
+     "answer": 0,
+     "explain": "Los sueldos no siguieron el alza de las rentas."
+    },
+    {
+     "id": "ac-c1-1-3",
+     "type": "choice",
+     "prompt": "O que é preciso reabilitar, segundo a Luísa?",
+     "options": [
+      "As escolas",
+      "As estradas",
+      "Os prédios devolutos"
+     ],
+     "answer": 2,
+     "explain": "Habla de rehabilitar los edificios desocupados."
+    },
+    {
+     "id": "ac-c1-1-4",
+     "type": "gap",
+     "prompt": "Alguns jovens não conseguem pagar um quarto e as ___ da universidade.",
+     "answers": [
+      "propinas"
+     ],
+     "explain": "En Portugal «propinas» son las cuotas universitarias."
+    },
+    {
+     "id": "ac-c1-1-5",
+     "type": "dictation",
+     "text": "Construiu-se muito pouco na última década.",
+     "answers": [
+      "Construiu-se muito pouco na última década."
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-c1-1-6",
+     "type": "dictation",
+     "text": "E os ordenados não acompanharam essa subida.",
+     "answers": [
+      "E os ordenados não acompanharam essa subida."
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-c1-1-7",
+     "type": "dictation",
+     "text": "Receio bem que tenha razão.",
+     "answers": [
+      "Receio bem que tenha razão."
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    }
+   ]
+  },
+  {
+   "id": "ac-b1-3",
+   "level": "B1",
+   "group": "Brasil por regiones",
+   "title": "Praia no Rio",
+   "intro": "Dos amigos cariocas quedan para ir a la playa. Fíjate en la «s» y la «r».",
+   "accent": "Português do Rio de Janeiro",
+   "lang": "pt-BR",
+   "notes": [
+    "La «s» al final de sílaba suena como «sh»: «mas» = «maish», «posto» = «poshto».",
+    "La «r» al final de sílaba es aspirada, parecida a la «j» suave mexicana.",
+    "En el habla informal se usa «tu» con verbo de tercera persona: «tu vai?».",
+    "Muletillas típicas: «caraca» (¡órale!), «maneiro» (padre), «parada» (cosa).",
+    "«Biscoito» es la palabra para la galleta y «sinal» para el semáforo."
+   ],
+   "lines": [
+    {
+     "who": "Bia",
+     "text": "E aí, Léo, tu vai à praia hoje?"
+    },
+    {
+     "who": "Léo",
+     "text": "Vou, sim. Tá um calor sinistro."
+    },
+    {
+     "who": "Bia",
+     "text": "Então me encontra no posto nove, às dez."
+    },
+    {
+     "who": "Léo",
+     "text": "Beleza. Vou de metrô, porque o trânsito tá um caos."
+    },
+    {
+     "who": "Bia",
+     "text": "Caraca, ontem eu fiquei uma hora parada no sinal."
+    },
+    {
+     "who": "Léo",
+     "text": "Leva aquele mate gelado, por favor."
+    },
+    {
+     "who": "Bia",
+     "text": "Levo, e um saco de biscoito de polvilho também."
+    },
+    {
+     "who": "Léo",
+     "text": "Maneiro! Eu levo a canga e o guarda-sol."
+    },
+    {
+     "who": "Bia",
+     "text": "Não esquece o protetor, senão tu vai torrar."
+    },
+    {
+     "who": "Léo",
+     "text": "Pode deixar. Depois a gente come um joelho na padaria."
+    },
+    {
+     "who": "Bia",
+     "text": "Demorou! Mas hoje quem paga é você."
+    },
+    {
+     "who": "Léo",
+     "text": "Fechado. Até daqui a pouco."
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-b1-3-w1",
+     "en": "sinistro",
+     "es": "tremendo, muy fuerte",
+     "def": "En el habla carioca intensifica; en el estándar significa «siniestro».",
+     "example": "Tá um calor sinistro."
+    },
+    {
+     "id": "ac-b1-3-w2",
+     "en": "maneiro",
+     "es": "padre, chido",
+     "def": "Equivale a «legal».",
+     "example": "Que camisa maneira!"
+    },
+    {
+     "id": "ac-b1-3-w3",
+     "en": "caraca",
+     "es": "¡órale!, ¡híjole!",
+     "def": "Interjección de sorpresa; en el estándar, «nossa!».",
+     "example": "Caraca, que susto!"
+    },
+    {
+     "id": "ac-b1-3-w4",
+     "en": "o sinal",
+     "es": "el semáforo",
+     "def": "En el estándar escrito, «o semáforo».",
+     "example": "Vira à direita no sinal."
+    },
+    {
+     "id": "ac-b1-3-w5",
+     "en": "a canga",
+     "es": "el pareo de playa",
+     "def": "Se usa en todo Brasil, muy asociado a las playas de Río.",
+     "example": "Estendi a canga na areia."
+    },
+    {
+     "id": "ac-b1-3-w6",
+     "en": "o joelho",
+     "es": "bocadillo horneado de jamón y queso",
+     "def": "En otras regiones, «enroladinho de queijo e presunto».",
+     "example": "Comi um joelho na padaria."
+    },
+    {
+     "id": "ac-b1-3-w7",
+     "en": "demorou",
+     "es": "¡va!, ¡claro!",
+     "def": "Aquí no indica tardanza: es un «sí» entusiasta.",
+     "example": "Vamos ao cinema? Demorou!"
+    },
+    {
+     "id": "ac-b1-3-w8",
+     "en": "o posto",
+     "es": "puesto de salvavidas que sirve de referencia",
+     "def": "Los cariocas se citan por número de «posto».",
+     "example": "Estou no posto nove."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-b1-3-1",
+     "type": "choice",
+     "prompt": "Onde é que os amigos se vão encontrar?",
+     "options": [
+      "No posto nove",
+      "Na estação do metrô",
+      "Na casa do Léo"
+     ],
+     "answer": 0,
+     "explain": "Bia propone el puesto nueve de la playa."
+    },
+    {
+     "id": "ac-b1-3-2",
+     "type": "choice",
+     "prompt": "Como o Léo vai à praia?",
+     "options": [
+      "De carro",
+      "De metrô",
+      "De ônibus"
+     ],
+     "answer": 1,
+     "explain": "Va en metro por el tráfico."
+    },
+    {
+     "id": "ac-b1-3-3",
+     "type": "choice",
+     "prompt": "O que a Bia vai levar?",
+     "options": [
+      "A canga e o guarda-sol",
+      "O protetor e o joelho",
+      "O mate e o biscoito de polvilho"
+     ],
+     "answer": 2,
+     "explain": "Ella lleva el mate y las galletas."
+    },
+    {
+     "id": "ac-b1-3-4",
+     "type": "gap",
+     "prompt": "No Rio, o semáforo costuma ser chamado de ___.",
+     "answers": [
+      "sinal"
+     ],
+     "explain": "En Río se dice «sinal»."
+    },
+    {
+     "id": "ac-b1-3-5",
+     "type": "dictation",
+     "text": "Tá um calor sinistro.",
+     "answers": [
+      "Tá um calor sinistro."
+     ],
+     "lang": "pt-BR",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-b1-3-6",
+     "type": "dictation",
+     "text": "Então me encontra no posto nove, às dez.",
+     "answers": [
+      "Então me encontra no posto nove, às dez."
+     ],
+     "lang": "pt-BR",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-b1-3-7",
+     "type": "dictation",
+     "text": "Depois a gente come um joelho na padaria.",
+     "answers": [
+      "Depois a gente come um joelho na padaria."
+     ],
+     "lang": "pt-BR",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    }
+   ]
+  },
+  {
+   "id": "ac-b1-4",
+   "level": "B1",
+   "group": "Brasil por regiones",
+   "title": "Café na padaria",
+   "intro": "Dos compañeros paulistanos platican antes de entrar al trabajo. Escucha la «s» silbante y las muletillas.",
+   "accent": "Português de São Paulo",
+   "lang": "pt-BR",
+   "notes": [
+    "La «s» final suena como «s» normal, no como «sh».",
+    "La «r» al final de sílaba en la capital suele ser un golpe suave de lengua, como la «r» de «pero».",
+    "«Você» se reduce a «cê»: «cê vai?».",
+    "Muletillas típicas: «meu», «mano», «tipo», «da hora» (padre).",
+    "«Farol» es el semáforo y «bolacha» la galleta."
+   ],
+   "lines": [
+    {
+     "who": "Duda",
+     "text": "Bom dia, meu! Cê chegou cedo hoje."
+    },
+    {
+     "who": "Caio",
+     "text": "Saí antes por causa do rodízio do carro."
+    },
+    {
+     "who": "Duda",
+     "text": "Nem fala. Peguei uma fila enorme no metrô."
+    },
+    {
+     "who": "Caio",
+     "text": "Bora tomar um pingado antes de subir?"
+    },
+    {
+     "who": "Duda",
+     "text": "Bora. Eu quero também um pão na chapa."
+    },
+    {
+     "who": "Caio",
+     "text": "E aí, como foi o rolê de sábado?"
+    },
+    {
+     "who": "Duda",
+     "text": "Foi da hora! A gente foi numa feira na Liberdade."
+    },
+    {
+     "who": "Caio",
+     "text": "Mano, faz tempo que eu quero ir lá."
+    },
+    {
+     "who": "Duda",
+     "text": "Então vamos no próximo fim de semana."
+    },
+    {
+     "who": "Caio",
+     "text": "Fechou. Só não posso no domingo, que eu tenho um bico."
+    },
+    {
+     "who": "Duda",
+     "text": "Trampo até no domingo?"
+    },
+    {
+     "who": "Caio",
+     "text": "Pois é, o aluguel não se paga sozinho."
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-b1-4-w1",
+     "en": "meu",
+     "es": "oye, güey",
+     "def": "Vocativo típicamente paulistano.",
+     "example": "Meu, que trânsito!"
+    },
+    {
+     "id": "ac-b1-4-w2",
+     "en": "o rodízio",
+     "es": "programa que restringe la circulación por placa",
+     "def": "Parecido al «Hoy no circula».",
+     "example": "Hoje é meu rodízio."
+    },
+    {
+     "id": "ac-b1-4-w3",
+     "en": "o pingado",
+     "es": "café con un chorrito de leche",
+     "def": "En otros lugares, «café com leite».",
+     "example": "Um pingado, por favor."
+    },
+    {
+     "id": "ac-b1-4-w4",
+     "en": "o pão na chapa",
+     "es": "pan con mantequilla dorado a la plancha",
+     "def": "Clásico de las panaderías de São Paulo.",
+     "example": "Pedi um pão na chapa."
+    },
+    {
+     "id": "ac-b1-4-w5",
+     "en": "o rolê",
+     "es": "la salida, la vuelta",
+     "def": "Equivale a «passeio».",
+     "example": "Vamos dar um rolê?"
+    },
+    {
+     "id": "ac-b1-4-w6",
+     "en": "da hora",
+     "es": "padrísimo",
+     "def": "Equivale a «muito legal».",
+     "example": "O show foi da hora."
+    },
+    {
+     "id": "ac-b1-4-w7",
+     "en": "o trampo",
+     "es": "la chamba",
+     "def": "Equivale a «trabalho».",
+     "example": "Tenho muito trampo."
+    },
+    {
+     "id": "ac-b1-4-w8",
+     "en": "o bico",
+     "es": "trabajo eventual, chambita",
+     "def": "Se usa en todo Brasil.",
+     "example": "Fiz um bico de garçom."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-b1-4-1",
+     "type": "choice",
+     "prompt": "Por que o Caio saiu antes de casa?",
+     "options": [
+      "Por causa do rodízio do carro",
+      "Porque o metrô estava cheio",
+      "Porque tinha um bico"
+     ],
+     "answer": 0,
+     "explain": "Por la restricción de circulación de su coche."
+    },
+    {
+     "id": "ac-b1-4-2",
+     "type": "choice",
+     "prompt": "Onde a Duda passeou no sábado?",
+     "options": [
+      "Num parque",
+      "Numa feira na Liberdade",
+      "Numa balada"
+     ],
+     "answer": 1,
+     "explain": "Fue a una feria en el barrio de Liberdade."
+    },
+    {
+     "id": "ac-b1-4-3",
+     "type": "choice",
+     "prompt": "Por que o Caio não pode no domingo?",
+     "options": [
+      "Porque vai viajar",
+      "Porque está cansado",
+      "Porque tem um trabalho extra"
+     ],
+     "answer": 2,
+     "explain": "Tiene un «bico», un trabajo eventual."
+    },
+    {
+     "id": "ac-b1-4-4",
+     "type": "gap",
+     "prompt": "Antes de subir, os dois vão tomar um ___.",
+     "answers": [
+      "pingado"
+     ],
+     "explain": "El «pingado» es café con un poco de leche."
+    },
+    {
+     "id": "ac-b1-4-5",
+     "type": "dictation",
+     "text": "Cê chegou cedo hoje.",
+     "answers": [
+      "Cê chegou cedo hoje."
+     ],
+     "lang": "pt-BR",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-b1-4-6",
+     "type": "dictation",
+     "text": "Eu quero também um pão na chapa.",
+     "answers": [
+      "Eu quero também um pão na chapa."
+     ],
+     "lang": "pt-BR",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-b1-4-7",
+     "type": "dictation",
+     "text": "Mano, faz tempo que eu quero ir lá.",
+     "answers": [
+      "Mano, faz tempo que eu quero ir lá."
+     ],
+     "lang": "pt-BR",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    }
+   ]
+  },
+  {
+   "id": "ac-b2-3",
+   "level": "B2",
+   "group": "Brasil por regiones",
+   "title": "Feira em Recife",
+   "intro": "Una señora y su sobrino recién llegado hacen las compras para una fiesta. Habla nordestina de Pernambuco.",
+   "accent": "Português do Nordeste",
+   "lang": "pt-BR",
+   "notes": [
+    "Las vocales «e» y «o» antes del acento suelen ser abiertas: «coração» suena «córação».",
+    "La negación puede ir al final: «sei não», «quero não».",
+    "En muchas zonas «t» y «d» antes de «i» no suenan como «ch» y «y».",
+    "Interjecciones: «oxe», «oxente», «vixe»; «visse?» al final para confirmar.",
+    "«Macaxeira» es la yuca, «jerimum» la calabaza y «arretado» algo muy bueno."
+   ],
+   "lines": [
+    {
+     "who": "Zefa",
+     "text": "Oxente, menino, tu ainda tá de pijama?"
+    },
+    {
+     "who": "Davi",
+     "text": "Dormi demais, tia. A que horas fecha a feira?"
+    },
+    {
+     "who": "Zefa",
+     "text": "Fecha ao meio-dia, então se avexe."
+    },
+    {
+     "who": "Davi",
+     "text": "Já vou. O que é que a senhora vai comprar?"
+    },
+    {
+     "who": "Zefa",
+     "text": "Macaxeira, jerimum e milho pra festa de São João."
+    },
+    {
+     "who": "Davi",
+     "text": "E vai ter canjica?"
+    },
+    {
+     "who": "Zefa",
+     "text": "Vai ter canjica e pamonha, visse?"
+    },
+    {
+     "who": "Davi",
+     "text": "Que arretado! Posso convidar uns colegas?"
+    },
+    {
+     "who": "Zefa",
+     "text": "Pode, mas quero bagunça não."
+    },
+    {
+     "who": "Davi",
+     "text": "Vixe, esqueci a sacola."
+    },
+    {
+     "who": "Zefa",
+     "text": "Precisa não, que eu já trouxe duas."
+    },
+    {
+     "who": "Davi",
+     "text": "A senhora pensa em tudo mesmo."
+    },
+    {
+     "who": "Zefa",
+     "text": "Bora logo, que o sol tá de rachar."
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-b2-3-w1",
+     "en": "oxente",
+     "es": "¡ay!, ¡cómo crees!",
+     "def": "Interjección de extrañeza; en el estándar, «ué» o «nossa».",
+     "example": "Oxente, que foi isso?"
+    },
+    {
+     "id": "ac-b2-3-w2",
+     "en": "avexar-se",
+     "es": "apurarse",
+     "def": "Equivale a «apressar-se».",
+     "example": "Se avexe não, tem tempo."
+    },
+    {
+     "id": "ac-b2-3-w3",
+     "en": "a macaxeira",
+     "es": "la yuca",
+     "def": "En el Sudeste se dice «a mandioca» o «o aipim».",
+     "example": "Comi macaxeira com carne."
+    },
+    {
+     "id": "ac-b2-3-w4",
+     "en": "o jerimum",
+     "es": "la calabaza",
+     "def": "En el estándar, «a abóbora».",
+     "example": "Fiz sopa de jerimum."
+    },
+    {
+     "id": "ac-b2-3-w5",
+     "en": "arretado",
+     "es": "padrísimo, excelente",
+     "def": "Equivale a «muito legal».",
+     "example": "A festa foi arretada."
+    },
+    {
+     "id": "ac-b2-3-w6",
+     "en": "visse",
+     "es": "¿eh?, ¿va?",
+     "def": "Muletilla de Pernambuco para confirmar: «viu?».",
+     "example": "Volte cedo, visse?"
+    },
+    {
+     "id": "ac-b2-3-w7",
+     "en": "vixe",
+     "es": "¡híjole!",
+     "def": "Viene de «virgem»; equivale a «nossa».",
+     "example": "Vixe, perdi a chave."
+    },
+    {
+     "id": "ac-b2-3-w8",
+     "en": "a pamonha",
+     "es": "especie de tamal dulce de elote",
+     "def": "Típica de las fiestas de junio.",
+     "example": "A pamonha está quentinha."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-b2-3-1",
+     "type": "choice",
+     "prompt": "Para que a Zefa vai fazer compras?",
+     "options": [
+      "Para a festa de São João",
+      "Para um aniversário",
+      "Para o Natal"
+     ],
+     "answer": 0,
+     "explain": "Compra para la fiesta de San Juan."
+    },
+    {
+     "id": "ac-b2-3-2",
+     "type": "choice",
+     "prompt": "O que a Zefa não quer?",
+     "options": [
+      "Convidados",
+      "Bagunça",
+      "Pamonha"
+     ],
+     "answer": 1,
+     "explain": "Acepta invitados pero no quiere relajo."
+    },
+    {
+     "id": "ac-b2-3-3",
+     "type": "choice",
+     "prompt": "Por que o Davi não precisa levar a sacola?",
+     "options": [
+      "Porque não vai à feira",
+      "Porque a feira fechou",
+      "Porque a tia já trouxe duas"
+     ],
+     "answer": 2,
+     "explain": "Ella ya trajo dos bolsas."
+    },
+    {
+     "id": "ac-b2-3-4",
+     "type": "gap",
+     "prompt": "No Nordeste, a mandioca costuma ser chamada de ___.",
+     "answers": [
+      "macaxeira"
+     ],
+     "explain": "«Macaxeira» es la yuca."
+    },
+    {
+     "id": "ac-b2-3-5",
+     "type": "dictation",
+     "text": "Fecha ao meio-dia, então se avexe.",
+     "answers": [
+      "Fecha ao meio-dia, então se avexe."
+     ],
+     "lang": "pt-BR",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-b2-3-6",
+     "type": "dictation",
+     "text": "Vai ter canjica e pamonha, visse?",
+     "answers": [
+      "Vai ter canjica e pamonha, visse?"
+     ],
+     "lang": "pt-BR",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-b2-3-7",
+     "type": "dictation",
+     "text": "Vixe, esqueci a sacola.",
+     "answers": [
+      "Vixe, esqueci a sacola."
+     ],
+     "lang": "pt-BR",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    }
+   ]
+  },
+  {
+   "id": "ac-c1-2",
+   "level": "C1",
+   "group": "Brasil por regiones",
+   "title": "Chimarrão em Porto Alegre",
+   "intro": "Dos vecinos gauchos conversan sobre el invierno y un cambio de trabajo. Escucha el «tu» y las expresiones del sur.",
+   "accent": "Português do Sul",
+   "lang": "pt-BR",
+   "notes": [
+    "Se usa «tu», casi siempre con verbo de tercera persona en la charla: «tu viu?».",
+    "Las interjecciones «bah» y «tchê» aparecen todo el tiempo.",
+    "«Tri» antepuesto significa muy: «tri legal».",
+    "La «s» final suena como «s» y la entonación es muy marcada, con influencia rioplatense.",
+    "«Guri» y «guria» son niño y niña; «bergamota», mandarina; «sinaleira», semáforo."
+   ],
+   "lines": [
+    {
+     "who": "Vini",
+     "text": "Bah, que frio! Tu não quer entrar e tomar um mate?"
+    },
+    {
+     "who": "Cris",
+     "text": "Aceito, tchê. A cuia já está pronta?"
+    },
+    {
+     "who": "Vini",
+     "text": "Tá quentinha. Senta aí perto do fogão."
+    },
+    {
+     "who": "Cris",
+     "text": "Obrigada. Soube que tu vai mudar de emprego."
+    },
+    {
+     "who": "Vini",
+     "text": "Vou. Recebi uma proposta de uma empresa de Caxias."
+    },
+    {
+     "who": "Cris",
+     "text": "Capaz! E vai te mudar para a serra?"
+    },
+    {
+     "who": "Vini",
+     "text": "Ainda não decidi, porque a gurizada estuda aqui."
+    },
+    {
+     "who": "Cris",
+     "text": "Entendo. Ir e voltar todo dia seria puxado."
+    },
+    {
+     "who": "Vini",
+     "text": "Pois é. Talvez eu consiga trabalhar de casa três dias por semana."
+    },
+    {
+     "who": "Cris",
+     "text": "Isso seria tri bom para vocês."
+    },
+    {
+     "who": "Vini",
+     "text": "Se me derem essa condição, aceito sem pensar duas vezes."
+    },
+    {
+     "who": "Cris",
+     "text": "Tomara que dê certo. Me passa uma bergamota?"
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-c1-2-w1",
+     "en": "bah",
+     "es": "¡uf!, ¡órale!",
+     "def": "Interjección gaucha para casi cualquier emoción.",
+     "example": "Bah, que susto!"
+    },
+    {
+     "id": "ac-c1-2-w2",
+     "en": "tchê",
+     "es": "oye, che",
+     "def": "Vocativo gaucho.",
+     "example": "Tudo bem, tchê?"
+    },
+    {
+     "id": "ac-c1-2-w3",
+     "en": "o chimarrão",
+     "es": "el mate caliente",
+     "def": "En el diálogo se le llama también «mate».",
+     "example": "Tomo chimarrão de manhã."
+    },
+    {
+     "id": "ac-c1-2-w4",
+     "en": "a cuia",
+     "es": "el recipiente del mate",
+     "def": "Calabaza donde se toma el chimarrão.",
+     "example": "A cuia está cheia."
+    },
+    {
+     "id": "ac-c1-2-w5",
+     "en": "capaz",
+     "es": "¡no me digas!, ¿en serio?",
+     "def": "En el Sur expresa sorpresa o negación; en el estándar significa «capaz».",
+     "example": "Capaz! Não acredito."
+    },
+    {
+     "id": "ac-c1-2-w6",
+     "en": "a gurizada",
+     "es": "los chamacos",
+     "def": "En el estándar, «as crianças» o «a garotada».",
+     "example": "A gurizada está brincando."
+    },
+    {
+     "id": "ac-c1-2-w7",
+     "en": "tri",
+     "es": "muy, súper",
+     "def": "Se antepone al adjetivo.",
+     "example": "O filme é tri legal."
+    },
+    {
+     "id": "ac-c1-2-w8",
+     "en": "a bergamota",
+     "es": "la mandarina",
+     "def": "En el Sudeste, «a tangerina» o «a mexerica».",
+     "example": "Descasquei uma bergamota."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-c1-2-1",
+     "type": "choice",
+     "prompt": "De onde vem a proposta de emprego?",
+     "options": [
+      "De uma empresa de Caxias",
+      "De uma escola de Porto Alegre",
+      "De um vizinho"
+     ],
+     "answer": 0,
+     "explain": "La oferta es de una empresa de Caxias."
+    },
+    {
+     "id": "ac-c1-2-2",
+     "type": "choice",
+     "prompt": "Por que o Vini ainda não decidiu se mudar?",
+     "options": [
+      "Porque não gosta do frio",
+      "Porque os filhos estudam onde ele mora",
+      "Porque o salário é baixo"
+     ],
+     "answer": 1,
+     "explain": "La «gurizada» estudia ahí."
+    },
+    {
+     "id": "ac-c1-2-3",
+     "type": "choice",
+     "prompt": "Que condição faria o Vini aceitar o emprego?",
+     "options": [
+      "Ganhar um carro",
+      "Trabalhar só de manhã",
+      "Trabalhar de casa três dias por semana"
+     ],
+     "answer": 2,
+     "explain": "Aceptaría con tres días desde casa."
+    },
+    {
+     "id": "ac-c1-2-4",
+     "type": "gap",
+     "prompt": "No Sul, a tangerina costuma ser chamada de ___.",
+     "answers": [
+      "bergamota"
+     ],
+     "explain": "«Bergamota» es la mandarina en Rio Grande do Sul."
+    },
+    {
+     "id": "ac-c1-2-5",
+     "type": "dictation",
+     "text": "Soube que tu vai mudar de emprego.",
+     "answers": [
+      "Soube que tu vai mudar de emprego."
+     ],
+     "lang": "pt-BR",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-c1-2-6",
+     "type": "dictation",
+     "text": "Ainda não decidi, porque a gurizada estuda aqui.",
+     "answers": [
+      "Ainda não decidi, porque a gurizada estuda aqui."
+     ],
+     "lang": "pt-BR",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-c1-2-7",
+     "type": "dictation",
+     "text": "Tomara que dê certo.",
+     "answers": [
+      "Tomara que dê certo."
+     ],
+     "lang": "pt-BR",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    }
+   ]
+  },
+  {
+   "id": "ac-b2-4",
+   "level": "B2",
+   "group": "África lusófona",
+   "title": "Trânsito em Luanda",
+   "intro": "Dos colegas de Luanda hablan del tráfico y de un almuerzo en familia. El léxico incorpora muchas voces de lenguas africanas. El audio usa una voz europea, solo como aproximación.",
+   "accent": "Português de Angola",
+   "lang": "pt-PT",
+   "notes": [
+    "La base gramatical y ortográfica es cercana a la europea: «estou a chegar».",
+    "Las vocales átonas se reducen menos que en Portugal y las sílabas se oyen más claras.",
+    "Muchas palabras vienen del kimbundu: «kota», «maka», «kumbu».",
+    "En el habla coloquial los verbos de movimiento van con «em»: «vou no mercado».",
+    "«Bué» significa mucho y «bazar» significa irse."
+   ],
+   "lines": [
+    {
+     "who": "Nzinga",
+     "text": "Mano, onde é que estás? A reunião vai começar."
+    },
+    {
+     "who": "Kiala",
+     "text": "Estou a chegar. O trânsito está bué complicado."
+    },
+    {
+     "who": "Nzinga",
+     "text": "Vieste de candongueiro outra vez?"
+    },
+    {
+     "who": "Kiala",
+     "text": "Vim. O meu carro deu maka logo de manhã."
+    },
+    {
+     "who": "Nzinga",
+     "text": "E o arranjo vai custar muito kumbu?"
+    },
+    {
+     "who": "Kiala",
+     "text": "O mecânico ainda não disse, mas já estou com medo."
+    },
+    {
+     "who": "Nzinga",
+     "text": "Logo vais almoçar em casa do teu kota?"
+    },
+    {
+     "who": "Kiala",
+     "text": "Vou. A minha mãe prometeu funge com calulu."
+    },
+    {
+     "who": "Nzinga",
+     "text": "Que sorte! Eu só tenho um pão com ginguba."
+    },
+    {
+     "who": "Kiala",
+     "text": "Então vem connosco, há comida para todos."
+    },
+    {
+     "who": "Nzinga",
+     "text": "Aceito. Mas temos de bazar antes da uma."
+    },
+    {
+     "who": "Kiala",
+     "text": "Combinado. Depois da reunião saímos logo."
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-b2-4-w1",
+     "en": "bué",
+     "es": "un montón, muy",
+     "def": "En Brasil, «muito»; también se oye entre jóvenes en Portugal.",
+     "example": "Está bué calor."
+    },
+    {
+     "id": "ac-b2-4-w2",
+     "en": "o candongueiro",
+     "es": "el microbús colectivo",
+     "def": "En Brasil sería «a van» o «a lotação».",
+     "example": "Apanhei o candongueiro."
+    },
+    {
+     "id": "ac-b2-4-w3",
+     "en": "a maka",
+     "es": "el problema, el lío",
+     "def": "En Brasil, «o problema» o «o pepino».",
+     "example": "Deu maka no carro."
+    },
+    {
+     "id": "ac-b2-4-w4",
+     "en": "o kumbu",
+     "es": "la lana (dinero)",
+     "def": "En Brasil, «a grana».",
+     "example": "Não tenho kumbu."
+    },
+    {
+     "id": "ac-b2-4-w5",
+     "en": "o kota",
+     "es": "el señor mayor, el jefe (papá)",
+     "def": "En Brasil, «o coroa».",
+     "example": "O meu kota trabalha no porto."
+    },
+    {
+     "id": "ac-b2-4-w6",
+     "en": "o funge",
+     "es": "masa de harina de yuca o maíz, plato básico",
+     "def": "Parecido al «angu» o al «pirão» de Brasil.",
+     "example": "Comemos funge com peixe."
+    },
+    {
+     "id": "ac-b2-4-w7",
+     "en": "a ginguba",
+     "es": "el cacahuate",
+     "def": "En Brasil, «o amendoim».",
+     "example": "Um pacote de ginguba."
+    },
+    {
+     "id": "ac-b2-4-w8",
+     "en": "bazar",
+     "es": "irse, pelarse",
+     "def": "En Brasil, «vazar».",
+     "example": "Vamos bazar daqui."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-b2-4-1",
+     "type": "choice",
+     "prompt": "Porque é que o Kiala veio de candongueiro?",
+     "options": [
+      "Porque o carro dele teve um problema",
+      "Porque é mais rápido",
+      "Porque perdeu a carta de condução"
+     ],
+     "answer": 0,
+     "explain": "Su coche dio «maka», un problema."
+    },
+    {
+     "id": "ac-b2-4-2",
+     "type": "choice",
+     "prompt": "O que é que a mãe do Kiala prometeu fazer?",
+     "options": [
+      "Pão com ginguba",
+      "Funge com calulu",
+      "Um bolo"
+     ],
+     "answer": 1,
+     "explain": "Prometió funge con calulu."
+    },
+    {
+     "id": "ac-b2-4-3",
+     "type": "choice",
+     "prompt": "A que horas têm de sair do almoço?",
+     "options": [
+      "Depois das duas",
+      "Só à noite",
+      "Antes da uma"
+     ],
+     "answer": 2,
+     "explain": "Deben irse antes de la una."
+    },
+    {
+     "id": "ac-b2-4-4",
+     "type": "gap",
+     "prompt": "Em Angola, «um problema» pode chamar-se uma ___.",
+     "answers": [
+      "maka"
+     ],
+     "explain": "«Maka» es un problema o lío."
+    },
+    {
+     "id": "ac-b2-4-5",
+     "type": "dictation",
+     "text": "O trânsito está bué complicado.",
+     "answers": [
+      "O trânsito está bué complicado."
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-b2-4-6",
+     "type": "dictation",
+     "text": "O meu carro deu maka logo de manhã.",
+     "answers": [
+      "O meu carro deu maka logo de manhã."
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-b2-4-7",
+     "type": "dictation",
+     "text": "Então vem connosco, há comida para todos.",
+     "answers": [
+      "Então vem connosco, há comida para todos."
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    }
+   ]
+  },
+  {
+   "id": "ac-c1-3",
+   "level": "C1",
+   "group": "África lusófona",
+   "title": "No mercado de Maputo",
+   "intro": "Una vendedora y una clienta conversan sobre precios, el campo y el transporte. Verás léxico local y rasgos gramaticales propios. El audio usa una voz europea, solo como aproximación.",
+   "accent": "Português de Moçambique",
+   "lang": "pt-PT",
+   "notes": [
+    "La norma escrita sigue la europea, con fuerte influencia de las lenguas bantúes en el habla.",
+    "Las vocales átonas se pronuncian más que en Portugal y el ritmo es más pausado y silábico.",
+    "Coloquialmente aparece la pasiva con el destinatario como sujeto: «fui dito que…» (norma: «disseram-me que…»).",
+    "«Maningue» significa mucho; «chapa», transporte colectivo; «machamba», parcela de cultivo.",
+    "«Bichar» significa hacer fila, a partir de «bicha» (fila)."
+   ],
+   "lines": [
+    {
+     "who": "Celeste",
+     "text": "Bom dia, mamã. A como está o amendoim?"
+    },
+    {
+     "who": "Amélia",
+     "text": "Bom dia, filha. Está a cinquenta meticais a medida."
+    },
+    {
+     "who": "Celeste",
+     "text": "Está maningue caro esta semana."
+    },
+    {
+     "who": "Amélia",
+     "text": "É que a chuva estragou muita coisa na machamba."
+    },
+    {
+     "who": "Celeste",
+     "text": "Fui dito que o preço do tomate também subiu."
+    },
+    {
+     "who": "Amélia",
+     "text": "Subiu, sim. O transporte também ficou mais caro."
+    },
+    {
+     "who": "Celeste",
+     "text": "Nem me fale. Hoje bichei uma hora para apanhar o chapa."
+    },
+    {
+     "who": "Amélia",
+     "text": "Leve estas folhas, estão frescas. Dão para uma boa matapa."
+    },
+    {
+     "who": "Celeste",
+     "text": "Levo dois molhos. Vou fazer para o jantar de domingo."
+    },
+    {
+     "who": "Amélia",
+     "text": "E não precisa de uma capulana? A minha irmã está a vender."
+    },
+    {
+     "who": "Celeste",
+     "text": "Hoje não, porque o dinheiro mal chega para a comida."
+    },
+    {
+     "who": "Amélia",
+     "text": "Está bem. Volte no sábado, que vou ter mandioca."
+    }
+   ],
+   "learn": [
+    {
+     "id": "ac-c1-3-w1",
+     "en": "maningue",
+     "es": "mucho, muy",
+     "def": "En Brasil, «muito» o «demais».",
+     "example": "Gosto maningue disto."
+    },
+    {
+     "id": "ac-c1-3-w2",
+     "en": "a machamba",
+     "es": "la parcela, la milpa",
+     "def": "En Brasil, «a roça».",
+     "example": "Trabalha na machamba."
+    },
+    {
+     "id": "ac-c1-3-w3",
+     "en": "o chapa",
+     "es": "el microbús colectivo",
+     "def": "En Brasil, «a van» o «a lotação».",
+     "example": "Vou de chapa para a baixa."
+    },
+    {
+     "id": "ac-c1-3-w4",
+     "en": "bichar",
+     "es": "hacer fila",
+     "def": "En Brasil, «pegar fila».",
+     "example": "Bichei no banco toda a manhã."
+    },
+    {
+     "id": "ac-c1-3-w5",
+     "en": "a matapa",
+     "es": "guiso de hojas de yuca con cacahuate y coco",
+     "def": "Plato típico sin equivalente directo en Brasil.",
+     "example": "A matapa está deliciosa."
+    },
+    {
+     "id": "ac-c1-3-w6",
+     "en": "a capulana",
+     "es": "tela estampada que se usa como falda o rebozo",
+     "def": "Parecida a la «canga» brasileña.",
+     "example": "Ela veste uma capulana azul."
+    },
+    {
+     "id": "ac-c1-3-w7",
+     "en": "o metical",
+     "es": "la moneda de Mozambique",
+     "def": "En Brasil la moneda es «o real».",
+     "example": "Custa dez meticais."
+    },
+    {
+     "id": "ac-c1-3-w8",
+     "en": "o molho",
+     "es": "el manojo",
+     "def": "En Brasil también «o maço»; no confundir con la salsa (se pronuncia distinto).",
+     "example": "Um molho de couve."
+    }
+   ],
+   "items": [
+    {
+     "id": "ac-c1-3-1",
+     "type": "choice",
+     "prompt": "Porque é que os preços subiram?",
+     "options": [
+      "Porque a chuva estragou as culturas",
+      "Porque há menos clientes",
+      "Porque o mercado mudou de lugar"
+     ],
+     "answer": 0,
+     "explain": "La lluvia dañó la cosecha en la parcela."
+    },
+    {
+     "id": "ac-c1-3-2",
+     "type": "choice",
+     "prompt": "O que é que a Celeste fez para apanhar o chapa?",
+     "options": [
+      "Foi a pé até à praça",
+      "Esperou numa fila durante uma hora",
+      "Pagou o dobro"
+     ],
+     "answer": 1,
+     "explain": "«Bichou» una hora, o sea hizo fila."
+    },
+    {
+     "id": "ac-c1-3-3",
+     "type": "choice",
+     "prompt": "Porque é que a Celeste não compra a capulana?",
+     "options": [
+      "Porque já tem muitas",
+      "Porque não gosta da cor",
+      "Porque o dinheiro mal chega para a comida"
+     ],
+     "answer": 2,
+     "explain": "El dinero apenas le alcanza para comer."
+    },
+    {
+     "id": "ac-c1-3-4",
+     "type": "gap",
+     "prompt": "Em Moçambique, a parcela onde se cultiva chama-se ___.",
+     "answers": [
+      "machamba"
+     ],
+     "explain": "«Machamba» es la parcela."
+    },
+    {
+     "id": "ac-c1-3-5",
+     "type": "dictation",
+     "text": "Está maningue caro esta semana.",
+     "answers": [
+      "Está maningue caro esta semana."
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-c1-3-6",
+     "type": "dictation",
+     "text": "O transporte também ficou mais caro.",
+     "answers": [
+      "O transporte também ficou mais caro."
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    },
+    {
+     "id": "ac-c1-3-7",
+     "type": "dictation",
+     "text": "Levo dois molhos.",
+     "answers": [
+      "Levo dois molhos."
+     ],
+     "lang": "pt-PT",
+     "explain": "Frase del diálogo: escribe lo que oyes, con sus acentos."
+    }
+   ]
+  }
+ ]
+}

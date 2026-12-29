@@ -1,0 +1,1470 @@
+{
+ "id": "pt-c2-05",
+ "level": "C2",
+ "n": 5,
+ "title": "A palavra certa",
+ "goals": [
+  "Distinguir parónimos frecuentes en textos formales.",
+  "Elegir el sinónimo con el matiz exacto.",
+  "Usar bien los acentos diferenciales y el guion.",
+  "Puntuar según la sintaxis, sobre todo la coma.",
+  "Precisar, matizar y rectificar de forma oral y escrita."
+ ],
+ "learn": [
+  {
+   "id": "g-paronimos",
+   "kind": "grammar",
+   "title": "Parónimos: una letra cambia el sentido",
+   "html": "<p>Los <strong>parónimos</strong> se parecen en la forma, no en el significado. En textos formales confundirlos es un error visible.</p><table><thead><tr><th>Palabra</th><th>Significa</th><th>Ejemplo</th></tr></thead><tbody><tr><td><em>ratificar / retificar</em></td><td>confirmar / corregir</td><td><em>O senado ratificou o acordo; o jornal retificou a data.</em></td></tr><tr><td><em>emergir / imergir</em></td><td>salir a la superficie / sumergirse</td><td><em>O submarino emergiu.</em></td></tr><tr><td><em>eminente / iminente</em></td><td>ilustre / a punto de ocurrir</td><td><em>A chuva é iminente.</em></td></tr><tr><td><em>descrição / discrição</em></td><td>acción de describir / reserva</td><td><em>Agiu com discrição.</em></td></tr><tr><td><em>comprimento / cumprimento</em></td><td>largo / saludo o ejecución</td><td><em>o cumprimento da lei</em></td></tr><tr><td><em>tráfego / tráfico</em></td><td>tránsito / comercio ilegal</td><td><em>O tráfego está lento.</em></td></tr><tr><td><em>flagrante / fragrante</em></td><td>en el acto / perfumado</td><td><em>preso em flagrante</em></td></tr><tr><td><em>infringir / infligir</em></td><td>violar / imponer (un daño)</td><td><em>infringir a norma</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "O perigo é eminente.",
+     "right": "O perigo é iminente.",
+     "why": "Iminente = a punto de ocurrir; en español, inminente."
+    },
+    {
+     "wrong": "Precisamos retificar o tratado para que entre em vigor.",
+     "right": "Precisamos ratificar o tratado para que entre em vigor.",
+     "why": "Retificar es corregir."
+    },
+    {
+     "wrong": "O motorista infligiu a lei.",
+     "right": "O motorista infringiu a lei.",
+     "why": "Infringir = violar."
+    }
+   ]
+  },
+  {
+   "id": "g-acentos",
+   "kind": "grammar",
+   "title": "Acentos que distinguen y guion",
+   "html": "<p>Tras el Acuerdo de 1990 quedan pocos <strong>acentos diferenciales</strong>:</p><table><thead><tr><th>Con acento</th><th>Sin acento</th></tr></thead><tbody><tr><td><em>pôr</em> (verbo)</td><td><em>por</em> (preposición)</td></tr><tr><td><em>pôde</em> (pasado)</td><td><em>pode</em> (presente)</td></tr><tr><td><em>eles têm, vêm</em></td><td><em>ele tem, vem</em></td></tr><tr><td><em>ele mantém / eles mantêm</em></td><td>—</td></tr><tr><td>—</td><td><em>para, pelo, polo</em> (ya sin acento)</td></tr></tbody></table><p><strong>Guion</strong> con prefijos: se usa antes de <em>h</em> (<em>anti-higiênico</em>) y cuando el prefijo termina en la misma vocal que empieza la palabra (<em>micro-ondas</em>). Si las vocales son distintas, se une (<em>autoestrada</em>). Ante <em>r, s</em> tras vocal, se duplica (<em>antissocial, minissaia</em>). <em>Vice-, ex-, pré-, pós-</em> llevan guion (<em>pós-graduação</em>).</p>",
+   "watch": [
+    {
+     "wrong": "Eles tem razão.",
+     "right": "Eles têm razão.",
+     "why": "Plural de ter: têm."
+    },
+    {
+     "wrong": "Ontem ele não pode vir.",
+     "right": "Ontem ele não pôde vir.",
+     "why": "En pasado, pôde lleva acento."
+    },
+    {
+     "wrong": "Comprei um novo microondas.",
+     "right": "Comprei um novo micro-ondas.",
+     "why": "Misma vocal en el encuentro: guion."
+    }
+   ]
+  },
+  {
+   "id": "g-virgula",
+   "kind": "grammar",
+   "title": "La coma y el punto y coma",
+   "html": "<p>La coma sigue la sintaxis, no la respiración.</p><table><thead><tr><th>Regla</th><th>Ejemplo</th></tr></thead><tbody><tr><td>nunca entre sujeto y verbo</td><td><em>Os dados do ano passado mostram a alta.</em></td></tr><tr><td>aposto entre comas</td><td><em>Recife, capital de Pernambuco, tem muitas pontes.</em></td></tr><tr><td>vocativo</td><td><em>Pedro, venha cá.</em></td></tr><tr><td>adverbio o frase desplazada</td><td><em>No fim da reunião, todos saíram.</em></td></tr><tr><td>relativa explicativa</td><td><em>Os alunos, que estudaram, passaram.</em> (todos)</td></tr><tr><td>relativa restrictiva</td><td><em>Os alunos que estudaram passaram.</em> (solo algunos)</td></tr></tbody></table><p>El <strong>punto y coma</strong> separa partes de una enumeración que ya tienen comas, o dos ideas opuestas: <em>Uns querem rapidez; outros, segurança.</em> En la segunda parte, la coma marca el verbo omitido.</p>",
+   "watch": [
+    {
+     "wrong": "O relatório da equipe, mostra o problema.",
+     "right": "O relatório da equipe mostra o problema.",
+     "why": "No se separa sujeto y verbo."
+    },
+    {
+     "wrong": "Ana venha cá.",
+     "right": "Ana, venha cá.",
+     "why": "El vocativo va separado."
+    }
+   ]
+  },
+  {
+   "id": "v-pares",
+   "kind": "vocab",
+   "title": "Parónimos frecuentes",
+   "words": [
+    {
+     "id": "w-ratificar",
+     "en": "ratificar",
+     "es": "ratificar, confirmar",
+     "example": "O conselho vai ratificar a decisão."
+    },
+    {
+     "id": "w-retificar",
+     "en": "retificar",
+     "es": "rectificar",
+     "example": "Preciso retificar um número do texto."
+    },
+    {
+     "id": "w-iminente",
+     "en": "iminente",
+     "es": "inminente",
+     "example": "O desabamento parecia iminente."
+    },
+    {
+     "id": "w-eminente",
+     "en": "eminente",
+     "es": "eminente, ilustre",
+     "example": "Uma eminente jurista abriu o evento."
+    },
+    {
+     "id": "w-discricao",
+     "en": "a discrição",
+     "es": "la discreción",
+     "example": "Tratou o caso com discrição."
+    },
+    {
+     "id": "w-descricao",
+     "en": "a descrição",
+     "es": "la descripción",
+     "example": "A descrição da paisagem é precisa."
+    },
+    {
+     "id": "w-cumprimento",
+     "en": "o cumprimento",
+     "es": "el saludo; el cumplimiento",
+     "example": "O cumprimento do prazo é obrigatório."
+    },
+    {
+     "id": "w-comprimento",
+     "en": "o comprimento",
+     "es": "el largo, la longitud",
+     "example": "A mesa tem dois metros de comprimento."
+    },
+    {
+     "id": "w-trafego",
+     "en": "o tráfego",
+     "es": "el tránsito",
+     "example": "O tráfego na rodovia está intenso."
+    },
+    {
+     "id": "w-mandato",
+     "en": "o mandato",
+     "es": "el periodo de un cargo",
+     "example": "O mandato dura quatro anos."
+    },
+    {
+     "id": "w-mandado",
+     "en": "o mandado",
+     "es": "la orden judicial",
+     "example": "O juiz expediu um mandado."
+    },
+    {
+     "id": "w-despercebido",
+     "en": "despercebido",
+     "es": "desapercibido, inadvertido",
+     "example": "O erro passou despercebido."
+    },
+    {
+     "id": "w-emergir",
+     "en": "emergir",
+     "es": "emerger",
+     "example": "Novas dúvidas começaram a emergir."
+    }
+   ]
+  },
+  {
+   "id": "v-matizes",
+   "kind": "vocab",
+   "title": "Sinonimia fina",
+   "words": [
+    {
+     "id": "w-reivindicar",
+     "en": "reivindicar",
+     "es": "reivindicar, exigir un derecho",
+     "example": "Os servidores reivindicam reajuste."
+    },
+    {
+     "id": "w-solicitar",
+     "en": "solicitar",
+     "es": "solicitar (formal)",
+     "example": "Solicito o envio dos documentos."
+    },
+    {
+     "id": "w-suplicar",
+     "en": "suplicar",
+     "es": "suplicar",
+     "example": "Ele suplicou por mais uma chance."
+    },
+    {
+     "id": "w-parcimonioso",
+     "en": "parcimonioso",
+     "es": "parco, comedido",
+     "example": "Foi parcimonioso nos elogios."
+    },
+    {
+     "id": "w-avarento",
+     "en": "avarento",
+     "es": "avaro",
+     "example": "O personagem é rico e avarento."
+    },
+    {
+     "id": "w-obstinado",
+     "en": "obstinado",
+     "es": "obstinado, tenaz",
+     "example": "Uma pesquisadora obstinada."
+    },
+    {
+     "id": "w-teimoso",
+     "en": "teimoso",
+     "es": "terco",
+     "example": "Meu tio é teimoso como ele só."
+    },
+    {
+     "id": "w-sutil",
+     "en": "sutil",
+     "es": "sutil",
+     "example": "Há uma diferença sutil entre os termos."
+    },
+    {
+     "id": "w-cabal",
+     "en": "cabal",
+     "es": "cabal, definitivo",
+     "example": "Não há prova cabal."
+    },
+    {
+     "id": "w-corriqueiro",
+     "en": "corriqueiro",
+     "es": "corriente, trivial",
+     "example": "É um problema corriqueiro."
+    },
+    {
+     "id": "w-insolito",
+     "en": "insólito",
+     "es": "insólito",
+     "example": "Um episódio insólito parou a rua."
+    },
+    {
+     "id": "w-mitigar",
+     "en": "mitigar",
+     "es": "mitigar",
+     "example": "Medidas para mitigar os danos."
+    },
+    {
+     "id": "w-sanar",
+     "en": "sanar",
+     "es": "subsanar, resolver",
+     "example": "É preciso sanar a dúvida."
+    }
+   ]
+  },
+  {
+   "id": "e-precisar",
+   "kind": "expressions",
+   "title": "Precisar, matizar y corregirte",
+   "html": "<table><thead><tr><th>Para…</th><th>Di…</th></tr></thead><tbody><tr><td>ser exacto</td><td><em>Mais precisamente, … / Para ser exato, …</em></td></tr><tr><td>corregirte</td><td><em>Ou melhor, … / Melhor dizendo, …</em></td></tr><tr><td>limitar el alcance</td><td><em>Em certa medida, … / No que diz respeito a…</em></td></tr><tr><td>distinguir</td><td><em>Uma coisa é…, outra bem diferente é…</em></td></tr><tr><td>pedir precisión</td><td><em>Em que sentido? / O que você quer dizer com…?</em></td></tr><tr><td>rectificar por escrito</td><td><em>Diferentemente do publicado, … / Onde se lê…, leia-se…</em></td></tr></tbody></table><p><em>Precisar</em> también significa <em>decir con exactitud</em>: <em>Não sei precisar a data.</em></p>"
+  },
+  {
+   "id": "s-timbre",
+   "kind": "strategy",
+   "title": "Pronunciación: el timbre distingue palabras",
+   "html": "<ul><li>Muchos pares cambian solo la vocal: el sustantivo suele tener <strong>vocal cerrada</strong> y el verbo <strong>abierta</strong>: <em>o gosto [ô] / eu gosto [ó]</em>, <em>o jogo [ô] / eu jogo [ó]</em>, <em>o começo [ê] / eu começo [é]</em>.</li><li><em>a sede</em> [ê] = la sed; <em>a sede</em> [é] = la sede.</li><li><em>avô</em> [ô] = abuelo; <em>avó</em> [ó] = abuela.</li><li><em>sessão</em> (función), <em>seção</em> (sección) y <em>cessão</em> (cesión) suenan igual: <em>x, ss, ç, c</em> pueden representar /s/.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Pronunciar avô e avó igual",
+     "right": "avô [ô] / avó [ó]",
+     "why": "Cambia el significado: abuelo o abuela."
+    },
+    {
+     "wrong": "Comprei ingresso para a seção das oito.",
+     "right": "Comprei ingresso para a sessão das oito.",
+     "why": "Sessão = función."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Elige el parónimo",
+   "instructions": "Elige la palabra que corresponde al sentido.",
+   "topic": "g-paronimos",
+   "items": [
+    {
+     "id": "A1",
+     "type": "choice",
+     "prompt": "A tempestade é ___: o céu já escureceu.",
+     "options": [
+      "iminente",
+      "eminente",
+      "imanente"
+     ],
+     "answer": 0,
+     "explain": "A punto de ocurrir."
+    },
+    {
+     "id": "A2",
+     "type": "choice",
+     "prompt": "O jornal publicou uma nota para ___ o número errado.",
+     "options": [
+      "retificar",
+      "ratificar",
+      "rarefazer"
+     ],
+     "answer": 0,
+     "explain": "Retificar = corregir."
+    },
+    {
+     "id": "A3",
+     "type": "choice",
+     "prompt": "Os dois países vão ___ o acordo já assinado.",
+     "options": [
+      "ratificar",
+      "retificar",
+      "reificar"
+     ],
+     "answer": 0,
+     "explain": "Ratificar = confirmar."
+    },
+    {
+     "id": "A4",
+     "type": "choice",
+     "prompt": "O suspeito foi preso em ___.",
+     "options": [
+      "flagrante",
+      "fragrante",
+      "fragmento"
+     ],
+     "answer": 0,
+     "explain": "En el acto."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "A polícia investiga o ___ de animais silvestres.",
+     "options": [
+      "tráfico",
+      "tráfego",
+      "trânsito"
+     ],
+     "answer": 0,
+     "explain": "Comercio ilegal."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "Quem ___ a norma paga multa.",
+     "options": [
+      "infringe",
+      "inflige",
+      "aflige"
+     ],
+     "answer": 0,
+     "explain": "Infringir = violar."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "O erro passou desapercebido por todos.",
+     "answers": [
+      "O erro passou despercebido por todos."
+     ],
+     "explain": "Inadvertido = despercebido."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Acentos y guion",
+   "instructions": "Elige o completa la forma correcta.",
+   "topic": "g-acentos",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "Os vizinhos ___ reclamado com frequência.",
+     "options": [
+      "têm",
+      "tem",
+      "teem"
+     ],
+     "answer": 0,
+     "explain": "Plural: têm."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "Ontem a médica não ___ atender.",
+     "options": [
+      "pôde",
+      "pode",
+      "podê"
+     ],
+     "answer": 0,
+     "explain": "Pasado: pôde."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "Vou ___ os livros na estante.",
+     "options": [
+      "pôr",
+      "por",
+      "pór"
+     ],
+     "answer": 0,
+     "explain": "Verbo pôr."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "Qual grafia está correta?",
+     "options": [
+      "micro-ondas",
+      "microondas",
+      "micro ondas"
+     ],
+     "answer": 0,
+     "explain": "Misma vocal: guion."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Qual grafia está correta?",
+     "options": [
+      "autoestrada",
+      "auto-estrada",
+      "autostrada"
+     ],
+     "answer": 0,
+     "explain": "Vocales distintas: se une."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "Qual grafia está correta?",
+     "options": [
+      "antissocial",
+      "anti-social",
+      "antisocial"
+     ],
+     "answer": 0,
+     "explain": "Ante s tras vocal se duplica."
+    },
+    {
+     "id": "B7",
+     "type": "choice",
+     "prompt": "Eles ___ a calma mesmo sob pressão.",
+     "options": [
+      "mantêm",
+      "mantém",
+      "mantem"
+     ],
+     "answer": 0,
+     "explain": "Plural: mantêm."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "La coma",
+   "instructions": "Elige la frase bien puntuada.",
+   "topic": "g-virgula",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "Qual frase está bem pontuada?",
+     "options": [
+      "Os moradores do prédio pediram reforma.",
+      "Os moradores do prédio, pediram reforma.",
+      "Os moradores, do prédio pediram reforma."
+     ],
+     "answer": 0,
+     "explain": "No separar sujeto y verbo."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "Qual frase está bem pontuada?",
+     "options": [
+      "Manaus, capital do Amazonas, fica às margens do rio Negro.",
+      "Manaus capital do Amazonas, fica às margens do rio Negro.",
+      "Manaus, capital do Amazonas fica às margens do rio Negro."
+     ],
+     "answer": 0,
+     "explain": "El aposto va entre comas."
+    },
+    {
+     "id": "C3",
+     "type": "choice",
+     "prompt": "Qual frase chama a Rafael?",
+     "options": [
+      "Rafael, abra a janela.",
+      "Rafael abra a janela.",
+      "Rafael abra, a janela."
+     ],
+     "answer": 0,
+     "explain": "Vocativo con coma."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "Em qual frase só parte dos funcionários recebeu o prêmio?",
+     "options": [
+      "Os funcionários que cumpriram a meta receberam o prêmio.",
+      "Os funcionários, que cumpriram a meta, receberam o prêmio.",
+      "Os funcionários, todos eles, receberam o prêmio."
+     ],
+     "answer": 0,
+     "explain": "Relativa restrictiva sin comas."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "Uns preferem o campo___ outros, a cidade.",
+     "options": [
+      ";",
+      ":",
+      "?"
+     ],
+     "answer": 0,
+     "explain": "Punto y coma entre ideas opuestas."
+    },
+    {
+     "id": "C6",
+     "type": "choice",
+     "prompt": "Em «Eu quero café; ela, chá», a vírgula depois de «ela» indica…",
+     "options": [
+      "o verbo omitido",
+      "um vocativo",
+      "um aposto"
+     ],
+     "answer": 0,
+     "explain": "Elipsis de quer."
+    },
+    {
+     "id": "C7",
+     "type": "choice",
+     "prompt": "Qual frase está bem pontuada?",
+     "options": [
+      "Depois de muita discussão, o grupo votou.",
+      "Depois de muita, discussão o grupo votou.",
+      "Depois de muita discussão o grupo, votou."
+     ],
+     "answer": 0,
+     "explain": "Adjunto desplazado."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Usa el parónimo",
+   "instructions": "Completa con: discrição, descrição, cumprimento, comprimento, mandato, mandado, emergir.",
+   "topic": "v-pares",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Ela saiu com tanta ___ que ninguém notou.",
+     "answers": [
+      "discrição"
+     ],
+     "explain": "Reserva."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "A ___ do apartamento no anúncio não correspondia à realidade.",
+     "answers": [
+      "descrição"
+     ],
+     "explain": "Describir."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "A prefeita está no segundo ano do ___.",
+     "answers": [
+      "mandato"
+     ],
+     "explain": "Periodo del cargo."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "O oficial chegou com um ___ de busca.",
+     "answers": [
+      "mandado"
+     ],
+     "explain": "Orden judicial."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "A sala tem seis metros de ___.",
+     "answers": [
+      "comprimento"
+     ],
+     "explain": "Longitud."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Exigimos o ___ integral do contrato.",
+     "answers": [
+      "cumprimento"
+     ],
+     "explain": "Ejecución."
+    },
+    {
+     "id": "D7",
+     "type": "gap",
+     "prompt": "Aos poucos, começam a ___ outras versões da história.",
+     "answers": [
+      "emergir"
+     ],
+     "explain": "Salir a la luz."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "El matiz justo",
+   "instructions": "Elige la palabra más precisa.",
+   "topic": "v-matizes",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Os professores ___ melhores condições de trabalho.",
+     "options": [
+      "reivindicam",
+      "suplicam",
+      "mendigam"
+     ],
+     "answer": 0,
+     "explain": "Exigir un derecho."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Depois de vinte tentativas, a cientista ___ conseguiu o resultado.",
+     "options": [
+      "obstinada",
+      "teimosa",
+      "birrenta"
+     ],
+     "answer": 0,
+     "explain": "Obstinada tiene valor positivo."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Perder o ônibus é um fato ___ na minha rotina.",
+     "options": [
+      "corriqueiro",
+      "insólito",
+      "cabal"
+     ],
+     "answer": 0,
+     "explain": "Trivial."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Uma vaca no saguão do aeroporto é uma cena ___.",
+     "options": [
+      "insólita",
+      "corriqueira",
+      "parcimoniosa"
+     ],
+     "answer": 0,
+     "explain": "Fuera de lo común."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Não existe prova ___ de que ele tenha mentido.",
+     "options": [
+      "cabal",
+      "teimosa",
+      "corriqueira"
+     ],
+     "answer": 0,
+     "explain": "Definitiva."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "O plantio de árvores ajuda a ___ (mitigar) o calor.",
+     "answers": [
+      "mitigar"
+     ],
+     "explain": "Mitigar = atenuar."
+    },
+    {
+     "id": "E7",
+     "type": "gap",
+     "prompt": "A reunião serviu para ___ (sanar) as últimas dúvidas.",
+     "answers": [
+      "sanar"
+     ],
+     "explain": "Resolver."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Precisar y corregirte",
+   "instructions": "Completa la expresión.",
+   "topic": "e-precisar",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Cheguei na terça, ou ___, na quarta de madrugada.",
+     "answers": [
+      "melhor"
+     ],
+     "explain": "Ou melhor."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Ela mora no Sul, mais ___, em Pelotas.",
+     "answers": [
+      "precisamente"
+     ],
+     "explain": "Mais precisamente."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "No que diz ___ aos prazos, nada muda.",
+     "answers": [
+      "respeito"
+     ],
+     "explain": "No que diz respeito a."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Uma coisa é criticar; ___ bem diferente é ofender.",
+     "answers": [
+      "outra"
+     ],
+     "explain": "Uma coisa… outra."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Não sei ___ (precisar) o ano em que isso aconteceu.",
+     "answers": [
+      "precisar"
+     ],
+     "explain": "Decir con exactitud."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "Onde se ___ «ratificar», leia-se «retificar».",
+     "answers": [
+      "lê"
+     ],
+     "explain": "Fórmula de errata."
+    },
+    {
+     "id": "F7",
+     "type": "choice",
+     "prompt": "— O projeto é problemático. — Em que ___?",
+     "options": [
+      "sentido",
+      "razão",
+      "modo de ser"
+     ],
+     "answer": 0,
+     "explain": "Pedir precisión."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Ordena las palabras.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "perigo",
+      "desabamento",
+      "o",
+      "parecia",
+      "de",
+      "iminente"
+     ],
+     "answers": [
+      "O perigo de desabamento parecia iminente."
+     ],
+     "explain": "Iminente."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "precisar",
+      "a",
+      "causa",
+      "não",
+      "os",
+      "souberam",
+      "especialistas"
+     ],
+     "answers": [
+      "Os especialistas não souberam precisar a causa."
+     ],
+     "explain": "Precisar = especificar."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "discrição",
+      "tratou",
+      "muita",
+      "com",
+      "ela",
+      "assunto",
+      "o"
+     ],
+     "answers": [
+      "Ela tratou o assunto com muita discrição."
+     ],
+     "explain": "Discrição."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "é",
+      "uma",
+      "no",
+      "erro",
+      "outra",
+      "errar",
+      "coisa",
+      "é",
+      "insistir"
+     ],
+     "answers": [
+      "Uma coisa é errar, outra é insistir no erro."
+     ],
+     "explain": "Distinción."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "pôde",
+      "retificar",
+      "ninguém",
+      "o",
+      "tempo",
+      "documento",
+      "a"
+     ],
+     "answers": [
+      "Ninguém pôde retificar o documento a tempo."
+     ],
+     "explain": "Pôde en pasado."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "detalhe",
+      "o",
+      "passou",
+      "despercebido",
+      "pequeno"
+     ],
+     "answers": [
+      "O pequeno detalhe passou despercebido."
+     ],
+     "explain": "Despercebido."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al portugués",
+   "instructions": "Traduce las frases.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "El peligro es inminente.",
+     "answers": [
+      "O perigo é iminente."
+     ],
+     "explain": "Iminente."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Ellos tienen razón.",
+     "answers": [
+      "Eles têm razão.",
+      "Elas têm razão."
+     ],
+     "explain": "Têm."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Ayer ella no pudo venir.",
+     "answers": [
+      "Ontem ela não pôde vir.",
+      "Ela não pôde vir ontem."
+     ],
+     "explain": "Pôde."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "El error pasó desapercibido.",
+     "answers": [
+      "O erro passou despercebido."
+     ],
+     "explain": "Despercebido."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "O mejor dicho, nunca estuve de acuerdo.",
+     "answers": [
+      "Ou melhor, nunca concordei.",
+      "Ou melhor, eu nunca concordei.",
+      "Melhor dizendo, nunca concordei.",
+      "Melhor dizendo, eu nunca concordei.",
+      "Ou melhor, nunca estive de acordo.",
+      "Ou melhor, eu nunca estive de acordo."
+     ],
+     "explain": "Ou melhor."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "No sé precisar la fecha.",
+     "answers": [
+      "Não sei precisar a data.",
+      "Eu não sei precisar a data."
+     ],
+     "explain": "Precisar."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Mezcla de esta unidad y de temas anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Segundo a polícia, o motorista ___ (ter, futuro do pretérito) infringido o limite de velocidade.",
+     "answers": [
+      "teria"
+     ],
+     "explain": "Repaso: rumor no confirmado."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "O preço subiu, ou ___, ficou mais caro.",
+     "answers": [
+      "seja"
+     ],
+     "explain": "Reformulador."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "Em Portugal, «telemóvel» é o que no Brasil se chama…",
+     "options": [
+      "celular",
+      "telefone fixo",
+      "televisão"
+     ],
+     "answer": 0,
+     "explain": "Variedad europea."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "«Que pontualidade!», dito a quem chega uma hora atrasado, é…",
+     "options": [
+      "ironia",
+      "um elogio sincero",
+      "uma pergunta"
+     ],
+     "answer": 0,
+     "explain": "Sentido contrario."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Cabe ___ redação retificar o erro.",
+     "answers": [
+      "à"
+     ],
+     "explain": "Caber a + a = à."
+    },
+    {
+     "id": "M6",
+     "type": "fix",
+     "prompt": "A decisão foi ratificada por o tribunal.",
+     "answers": [
+      "A decisão foi ratificada pelo tribunal."
+     ],
+     "explain": "Por + o = pelo."
+    },
+    {
+     "id": "M7",
+     "type": "translate",
+     "prompt": "No sé por qué rectificaron la nota.",
+     "answers": [
+      "Não sei por que retificaram a nota.",
+      "Eu não sei por que retificaram a nota.",
+      "Não sei por que corrigiram a nota.",
+      "Eu não sei por que corrigiram a nota."
+     ],
+     "explain": "Por que + retificar."
+    },
+    {
+     "id": "M8",
+     "type": "choice",
+     "prompt": "«A Lúcia voltou a fumar» pressupõe que ela…",
+     "options": [
+      "já tinha parado de fumar",
+      "nunca fumou antes",
+      "vai parar amanhã"
+     ],
+     "answer": 0,
+     "explain": "Presuposición."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe un correo formal (300 a 400 palabras) a una revista para pedir que rectifique errores sobre una asociación de tu barrio.",
+   "targets": [
+    "parónimos",
+    "puntuación",
+    "fórmulas de precisión"
+   ],
+   "checklist": [
+    "Saludo y despedida formales",
+    "Dices qué se publicó y qué es correcto",
+    "Usas retificar y al menos otros dos parónimos",
+    "Mais precisamente u ou melhor",
+    "Comas de aposto y adverbios bien puestas",
+    "Entre 300 y 400 palabras"
+   ],
+   "model": "Prezada editora,\n\nEscrevo em nome da Associação de Moradores do Jardim das Acácias, em Londrina, para solicitar que sejam retificadas algumas informações publicadas por essa revista na última edição, na reportagem sobre hortas comunitárias. Antes de mais nada, registro que recebemos com satisfação o interesse pelo nosso trabalho. O texto, escrito com sensibilidade, contém, no entanto, imprecisões que podem prejudicar o projeto.\n\nA primeira diz respeito à origem da horta. Segundo a reportagem, a iniciativa teria partido da prefeitura. Na verdade, ela nasceu da mobilização de um grupo de vizinhas, que, em 2019, limpou um terreno abandonado. O poder público passou a apoiar a atividade somente dois anos depois, mais precisamente, com o fornecimento de água e ferramentas.\n\nA segunda refere-se às dimensões do espaço. Onde se lê que o terreno tem trinta metros de comprimento, leia-se oitenta. Parece um detalhe, mas a diferença é relevante, pois o tamanho da área é um dos critérios de um edital ao qual pretendemos concorrer, e o prazo de inscrição é iminente.\n\nA terceira é mais delicada. A matéria afirma que a associação vende parte das hortaliças. Não vendemos nada: toda a colheita é distribuída entre as famílias participantes e uma creche do bairro. Uma coisa é receber doações para a compra de sementes; outra, bem diferente, é comercializar alimentos, o que infringiria o termo de uso do terreno.\n\nPor fim, a coordenadora citada no texto, dona Marlene Prado, pede que seu depoimento seja apresentado na íntegra ou, ao menos, sem o corte que lhe alterou o sentido. Ela não disse que os jovens não se interessam pela horta, e sim que não se interessavam no começo.\n\nConfiamos que a revista, conhecida pelo cuidado com seus leitores, publicará a correção no próximo número. Colocamo-nos à disposição para enviar documentos e fotografias, bem como para receber a equipe em uma nova visita.\n\nAtenciosamente,\n\nRafael Monteiro\nPresidente da Associação de Moradores"
+  },
+  {
+   "id": "W2",
+   "prompt": "Explica en un texto (300 a 400 palabras) por qué importa la precisión en el lenguaje, con dos ejemplos.",
+   "targets": [
+    "sinonimia fina",
+    "distinciones",
+    "punto y coma"
+   ],
+   "checklist": [
+    "Tesis clara",
+    "Dos ejemplos concretos",
+    "Uma coisa é…, outra é…",
+    "Al menos un punto y coma bien usado",
+    "Cuatro palabras del vocabulario",
+    "Entre 300 y 400 palabras"
+   ],
+   "model": "A palavra exata\n\nHá quem considere a preocupação com as palavras um luxo de professor. Se todos entendem o que se quis dizer, para que tanto escrúpulo? A objeção é simpática, mas parte de uma ilusão: a de que entendemos sempre a mesma coisa.\n\nTomemos um exemplo corriqueiro. Um síndico escreve no elevador que a reforma do telhado é eminente. O vizinho distraído talvez nem note; o atento ficará em dúvida se a obra é ilustre ou se está prestes a começar. Ninguém sofrerá grandes danos, é verdade. Imaginemos, porém, a mesma confusão num laudo, num contrato ou numa bula. Aí a diferença entre ratificar e retificar, por exemplo, pode decidir se um erro será confirmado ou corrigido.\n\nA precisão não se limita, contudo, à grafia. Ela também está na escolha entre quase sinônimos. Uma coisa é dizer que uma pessoa é obstinada; outra, bem diferente, é chamá-la de teimosa. As duas não desistem com facilidade, mas a primeira recebe um elogio e a segunda, uma reclamação. Da mesma forma, quem reivindica um direito não está suplicando um favor. Trocar um verbo pelo outro muda a posição de quem fala e, muitas vezes, a de quem escuta.\n\nIsso não significa que devamos falar como um dicionário. Na conversa entre amigos, a imprecisão tem seu charme; o gesto, o tom e o contexto completam o que falta. O texto escrito, ao contrário, viaja sem o autor. Quem lê não pode perguntar em que sentido usamos aquela palavra, nem observar nossa expressão.\n\nSer preciso, portanto, é menos uma questão de exibir vocabulário do que de respeitar o leitor. Às vezes, a palavra mais adequada é a mais simples. O importante é que tenha sido escolhida, e não apenas a primeira que apareceu. Essa pequena pausa antes de escrever custa alguns segundos e poupa, não raro, longas explicações, pedidos de desculpa e erratas."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "A vírgula do condomínio",
+   "intro": "Lee esta historia sobre una puntuación que causó problemas.",
+   "paragraphs": [
+    "Tudo começou com uma circular. O condomínio Solar dos Ipês, em Goiânia, tem quarenta e oito apartamentos, um porteiro paciente e uma síndica, dona Cecília, que assumiu o mandato decidida a pôr ordem na casa. Sua primeira grande providência foi redigir uma norma sobre animais. O texto, aprovado às pressas no fim de uma assembleia cansativa, dizia: «Os moradores que têm cães, deverão usar o elevador de serviço».",
+    "A vírgula estava onde não devia, separando o sujeito do verbo, mas esse não foi o problema que ocupou o prédio. O problema apareceu na segunda versão. Um morador zeloso, o senhor Almeida, professor aposentado, subiu até o apartamento da síndica para sanar o erro. Muito gentil, explicou que não se usa vírgula ali. Dona Cecília agradeceu e, para não errar de novo, resolveu acrescentar outra. O novo aviso informava: «Os moradores, que têm cães, deverão usar o elevador de serviço».",
+    "Gramaticalmente, a frase ficou impecável. Juridicamente, virou um desastre. Com as duas vírgulas, a oração deixava de restringir e passava a explicar: todos os moradores tinham cães e todos deveriam usar o elevador de serviço. A moradora do 302, alérgica a qualquer bicho de pelo, protestou que não possuía sequer um peixe. O rapaz do 701, dono de três gatos, comemorou discretamente a própria liberdade. E o porteiro, sem saber precisar quem estava obrigado a quê, passou a sorrir para todos e a não impedir ninguém.",
+    "Durante uma semana, o elevador social virou tribunal. Subia-se discutindo gramática e descia-se discutindo direito. A vizinha do 302 colou ao lado do espelho um bilhete, sem vírgula alguma, pedindo respeito aos alérgicos. O dono dos gatos respondeu, logo abaixo, que os felinos eram discretos, limpos e, a rigor, não latiam. Uma terceira pessoa, que preferiu não assinar, apenas retificou a crase do primeiro bilhete. Dona Cecília recolheu os três papéis, suspirou e admitiu que talvez tivesse imaginado um mandato mais tranquilo.",
+    "Convocou-se nova assembleia. Houve quem defendesse a intenção da norma, evidente para qualquer pessoa de boa vontade. Houve quem respondesse que norma não se lê com boa vontade, e sim com o que está escrito. Uma advogada do quinto andar observou que, em caso de dúvida, a multa dificilmente se sustentaria. O senhor Almeida, um tanto constrangido, propôs apagar as duas vírgulas. Seu vizinho de porta sugeriu apagar o elevador de serviço, que, segundo ele, separava pessoas de um jeito antiquado e injusto, com ou sem cachorro.",
+    "Essa segunda proposta, inesperada, dominou o resto da noite. Descobriu-se que o problema de pontuação escondia um desacordo mais antigo, sobre quem devia circular por onde. Discutiu-se o conforto de quem tem medo, o direito de quem tem animais e o costume de mandar os funcionários por uma porta menor. Uma coisa é organizar o uso de um espaço; outra, bem diferente, é hierarquizar quem o usa.",
+    "Já passava das onze quando a advogada lembrou que uma boa regra precisa dizer três coisas: quem, o quê e quando. A circular original tropeçava logo na primeira. Falava de moradores, mas esquecia visitas, passeadores e o próprio porteiro, que às vezes levava para tomar sol o cachorro de uma senhora do térreo. Falava de cães, como se um papagaio no ombro ou um porco de estimação, hipóteses menos raras do que se imagina, fossem passageiros irrepreensíveis. A cada exceção levantada, o senhor Almeida riscava uma linha.",
+    "O texto final, redigido por uma comissão de três pessoas e revisto palavra por palavra, ficou assim: «Quem estiver acompanhado de animal deverá usar, de preferência, o elevador que estiver vazio». Não há nele nenhuma ambiguidade sobre os donos de peixes. O elevador de serviço continua existindo, mas perdeu a placa. Dona Cecília, que aprendeu a desconfiar das vírgulas, agora manda seus avisos ao senhor Almeida antes de imprimi-los. Ele os devolve no mesmo dia, com correções em vermelho e um bolo de fubá, para atenuar o golpe."
+   ],
+   "glossary": [
+    {
+     "en": "a circular",
+     "es": "la circular"
+    },
+    {
+     "en": "o porteiro",
+     "es": "el portero"
+    },
+    {
+     "en": "a síndica",
+     "es": "la administradora del edificio"
+    },
+    {
+     "en": "o ipê",
+     "es": "el lapacho, árbol brasileño"
+    },
+    {
+     "en": "zeloso",
+     "es": "celoso, diligente"
+    },
+    {
+     "en": "o bicho de pelo",
+     "es": "el animal peludo"
+    },
+    {
+     "en": "constrangido",
+     "es": "apenado, incómodo"
+    },
+    {
+     "en": "a placa",
+     "es": "el letrero"
+    },
+    {
+     "en": "o bolo de fubá",
+     "es": "el pastel de harina de maíz"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Qual era o erro da primeira versão?",
+     "options": [
+      "Uma vírgula entre o sujeito e o verbo",
+      "A falta de um acento",
+      "Uma palavra trocada"
+     ],
+     "answer": 0,
+     "explain": "Separaba sujeto y verbo."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Com as duas vírgulas, a frase passou a significar que…",
+     "options": [
+      "todos os moradores tinham cães",
+      "só alguns moradores tinham cães",
+      "ninguém podia ter cães"
+     ],
+     "answer": 0,
+     "explain": "Relativa explicativa."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "A moradora do 302 tinha um peixe.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "No tenía ni un pez."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Quem comemorou a ambiguidade?",
+     "options": [
+      "O dono de três gatos",
+      "A advogada",
+      "O porteiro"
+     ],
+     "answer": 0,
+     "explain": "Sus gatos no son cães."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "A discussão revelou um desacordo sobre a separação entre pessoas.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "El elevador de servicio jerarquizaba."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Na versão final, o elevador de serviço…",
+     "options": [
+      "continua existindo, mas sem placa",
+      "foi desmontado",
+      "é obrigatório para todos"
+     ],
+     "answer": 0,
+     "explain": "Perdió el letrero."
+    },
+    {
+     "id": "R7",
+     "type": "gap",
+     "prompt": "O porteiro não sabia ___ quem estava obrigado a quê.",
+     "answers": [
+      "precisar"
+     ],
+     "explain": "Precisar = determinar."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "En caso de duda, la multa difícilmente se sostendría.",
+     "answers": [
+      "Em caso de dúvida, a multa dificilmente se sustentaria.",
+      "Em caso de dúvida, dificilmente a multa se sustentaria."
+     ],
+     "explain": "Condicional."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Revisão antes de imprimir",
+   "intro": "Escucha a dos colegas revisar un folleto.",
+   "lines": [
+    {
+     "who": "Camila",
+     "voice": "glassy",
+     "text": "João, pode dar uma olhada no folder antes de ir para a gráfica?"
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "Claro. Logo na capa: «sessão de informações» está com cê-cedilha."
+    },
+    {
+     "who": "Camila",
+     "voice": "glassy",
+     "text": "Ai! Sessão de reunião é com dois esses e til. Seção é de departamento."
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "Na página dois, você escreveu que o evento é eminente."
+    },
+    {
+     "who": "Camila",
+     "voice": "glassy",
+     "text": "Quis dizer que está próximo. Então é iminente, com i."
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "E «os palestrantes tem experiência» precisa de acento."
+    },
+    {
+     "who": "Camila",
+     "voice": "glassy",
+     "text": "Circunflexo, porque é plural. Anotado."
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "Também tiraria a vírgula depois de «os participantes do encontro»."
+    },
+    {
+     "who": "Camila",
+     "voice": "glassy",
+     "text": "Ali ela separa o sujeito do verbo, tem razão."
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "E o comprimento do auditório não interessa a ninguém. O que importa é a capacidade."
+    },
+    {
+     "who": "Camila",
+     "voice": "glassy",
+     "text": "Ou melhor, quantas cadeiras há. São cento e vinte."
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "Então escreva isso. Ser exato ajuda mais que parecer sofisticado."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "O que Camila e João estão revisando?",
+     "options": [
+      "Um folder",
+      "Um contrato",
+      "Uma reportagem"
+     ],
+     "answer": 0,
+     "explain": "Un folleto."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Qual é a grafia certa para uma reunião com horário marcado?",
+     "options": [
+      "sessão",
+      "seção",
+      "cessão"
+     ],
+     "answer": 0,
+     "explain": "Sessão."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Por que «têm» precisa de acento na frase?",
+     "options": [
+      "Porque o sujeito é plural",
+      "Porque é passado",
+      "Porque é uma pergunta"
+     ],
+     "answer": 0,
+     "explain": "Tercera del plural."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "João quer acrescentar uma vírgula entre o sujeito e o verbo.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Quiere quitarla."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Quantas cadeiras há no auditório?",
+     "options": [
+      "Cento e vinte",
+      "Cento e doze",
+      "Duzentas"
+     ],
+     "answer": 0,
+     "explain": "120."
+    },
+    {
+     "id": "L6",
+     "type": "gap",
+     "prompt": "João diz que ser ___ ajuda mais que parecer sofisticado.",
+     "answers": [
+      "exato"
+     ],
+     "explain": "Exato."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Pode dar uma olhada no folder antes de ir para a gráfica?",
+     "answers": [
+      "Pode dar uma olhada no folder antes de ir para a gráfica?"
+     ],
+     "explain": "Pregunta de cortesía."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Sessão de reunião é com dois esses e til.",
+     "answers": [
+      "Sessão de reunião é com dois esses e til."
+     ],
+     "explain": "Sessão."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Os palestrantes têm experiência.",
+     "answers": [
+      "Os palestrantes têm experiência."
+     ],
+     "explain": "Têm en plural."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Ali ela separa o sujeito do verbo.",
+     "answers": [
+      "Ali ela separa o sujeito do verbo."
+     ],
+     "explain": "Regla de la coma."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Explica a alguien la diferencia entre dos parónimos con un ejemplo de cada uno.",
+     "questions": [
+      "Qual é a diferença entre ratificar e retificar?",
+      "Pode dar um exemplo?",
+      "E entre iminente e eminente?"
+     ],
+     "model": "Ratificar é confirmar; retificar é corrigir. Por exemplo, o congresso ratifica um acordo, mas o jornal retifica um erro. Já iminente é o que está para acontecer, e eminente é alguém ilustre.",
+     "checklist": [
+      "Definición clara",
+      "Un ejemplo por palabra",
+      "Uma coisa é…, outra é…"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Corrige en voz alta una información equivocada, con tacto.",
+     "questions": [
+      "A reunião é na quinta, certo?",
+      "Às nove, não é?",
+      "Na sala dois?"
+     ],
+     "model": "Na verdade, é na sexta, ou melhor, na sexta de manhã. Começa às nove e meia, para ser exato. E não será na sala dois, mas no auditório.",
+     "checklist": [
+      "Ou melhor o para ser exato",
+      "Datos corregidos",
+      "Tono amable"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Da tu opinión sobre si la precisión importa en los mensajes diarios.",
+     "questions": [
+      "Você revisa o que escreve?",
+      "Quando a precisão é essencial?",
+      "Já houve um mal-entendido com você?"
+     ],
+     "model": "Em certa medida, sim. Entre amigos, o contexto ajuda bastante. No trabalho, porém, uma palavra mal escolhida pode causar um mal-entendido sério.",
+     "checklist": [
+      "Matizas tu opinión",
+      "Un ejemplo",
+      "Una expresión de precisión"
+     ]
+    }
+   ],
+   "repeat": [
+    "O perigo é iminente.",
+    "Eles têm razão, mas ela não tem.",
+    "Meu avô e minha avó moram em Goiânia.",
+    "Eu gosto do gosto de café.",
+    "Houve uma sessão na seção de cinema.",
+    "Ou melhor, para ser exato, foi ontem."
+   ]
+  }
+ }
+}

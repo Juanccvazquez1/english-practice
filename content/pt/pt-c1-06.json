@@ -1,0 +1,1445 @@
+{
+ "id": "pt-c1-06",
+ "level": "C1",
+ "n": 6,
+ "title": "Textos profissionais",
+ "goals": [
+  "Redactar informes, actas y correos complejos con estructura clara.",
+  "Usar conectores formales de causa, concesión y consecuencia.",
+  "Colocar los pronombres según la norma culta (próclise, ênclise).",
+  "Escribir con precisión y sin redundancias ni gerundismo.",
+  "Distinguir porquê, por que, há, a, onde, aonde en registro formal."
+ ],
+ "learn": [
+  {
+   "id": "g-conectores",
+   "kind": "grammar",
+   "title": "Conectores lógicos formais",
+   "html": "<p>Los textos profesionales enlazan ideas con conectores precisos.</p><table><thead><tr><th>Función</th><th>Conector</th><th>En español</th></tr></thead><tbody><tr><td>causa</td><td>uma vez que, visto que, haja vista, em virtude de</td><td>puesto que, en virtud de</td></tr><tr><td>concessão</td><td>não obstante, conquanto + subj.</td><td>no obstante, si bien</td></tr><tr><td>consequência</td><td>de modo que, por conseguinte, sendo assim</td><td>por consiguiente</td></tr><tr><td>finalidade</td><td>a fim de + inf., com vistas a</td><td>a fin de</td></tr><tr><td>tema</td><td>no que diz respeito a, quanto a</td><td>en lo que respecta a</td></tr></tbody></table><p><em>Haja vista</em> es invariable: <em>haja vista os resultados</em>. <em>Conquanto</em> pide subjuntivo: <em>Conquanto haja atrasos, o projeto avança.</em></p>",
+   "watch": [
+    {
+     "wrong": "Conquanto o prazo é curto, vamos cumpri-lo.",
+     "right": "Conquanto o prazo seja curto, vamos cumpri-lo.",
+     "why": "Conquanto exige subjuntivo."
+    },
+    {
+     "wrong": "Devido à que houve falhas, adiamos.",
+     "right": "Devido ao fato de ter havido falhas, adiamos.",
+     "why": "«Devido a que» es calco del español; usa uma vez que o devido ao fato de."
+    },
+    {
+     "wrong": "No entanto de o custo, aprovamos.",
+     "right": "Não obstante o custo, aprovamos.",
+     "why": "No entanto no lleva de; con sustantivo usa não obstante o apesar de."
+    }
+   ]
+  },
+  {
+   "id": "g-colocacao",
+   "kind": "grammar",
+   "title": "Colocação pronominal culta",
+   "html": "<p>En la escritura formal de Brasil se respetan estas reglas:</p><table><thead><tr><th>Situación</th><th>Posición</th><th>Ejemplo</th></tr></thead><tbody><tr><td>inicio de frase</td><td>ênclise</td><td>Informamos-lhe que…</td></tr><tr><td>não, nunca, ninguém</td><td>próclise</td><td>Não se trata de um erro.</td></tr><tr><td>que, quando, porque, se, embora</td><td>próclise</td><td>…para que se cumpra o prazo.</td></tr><tr><td>já, só, também, sempre</td><td>próclise</td><td>Já o enviamos.</td></tr><tr><td>infinitivo tras preposição</td><td>ambas valen</td><td>para informar-lhe / para lhe informar</td></tr></tbody></table><p>Con <em>o, a</em> tras infinitivo: <em>encaminhá-lo, revê-la</em>. Tras terminación nasal: <em>enviaram-no, dão-na</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Se encaminha o relatório em anexo.",
+     "right": "Encaminha-se o relatório em anexo.",
+     "why": "No se empieza una frase formal con pronombre."
+    },
+    {
+     "wrong": "Solicito que envie-me o documento.",
+     "right": "Solicito que me envie o documento.",
+     "why": "Que atrae el pronombre."
+    },
+    {
+     "wrong": "Os diretores aprovaram-o.",
+     "right": "Os diretores aprovaram-no.",
+     "why": "Tras -m se usa -no."
+    }
+   ]
+  },
+  {
+   "id": "g-concisao",
+   "kind": "grammar",
+   "title": "Precisão e concisão",
+   "html": "<p>Escribir bien en el trabajo es decir mucho con poco.</p><table><thead><tr><th>Evita</th><th>Prefiere</th></tr></thead><tbody><tr><td>vamos estar enviando</td><td>enviaremos</td></tr><tr><td>há muitos anos atrás</td><td>há muitos anos</td></tr><tr><td>elo de ligação</td><td>elo</td></tr><tr><td>fazer uma análise do caso</td><td>analisar o caso</td></tr><tr><td>planejar antecipadamente</td><td>planejar</td></tr></tbody></table><p>La <strong>voz pasiva con <em>se</em></strong> concuerda con el sujeto: <em>Anexam-se os comprovantes</em>, <em>Aprovou-se a proposta</em>. <em>Anexo</em> concuerda: <em>Seguem anexas as planilhas.</em> (<em>em anexo</em> es invariable).</p>",
+   "watch": [
+    {
+     "wrong": "Vou estar encaminhando a ata.",
+     "right": "Vou encaminhar a ata.",
+     "why": "El gerundio así usado es gerundismo."
+    },
+    {
+     "wrong": "Segue anexo as planilhas.",
+     "right": "Seguem anexas as planilhas.",
+     "why": "Verbo y adjetivo concuerdan."
+    },
+    {
+     "wrong": "Envia-se os relatórios.",
+     "right": "Enviam-se os relatórios.",
+     "why": "El verbo concuerda con relatórios."
+    }
+   ]
+  },
+  {
+   "id": "v-documentos",
+   "kind": "vocab",
+   "title": "Documentos e reuniões",
+   "words": [
+    {
+     "id": "w-o-relatório",
+     "en": "o relatório",
+     "es": "el informe",
+     "example": "O relatório final tem doze páginas."
+    },
+    {
+     "id": "w-a-ata",
+     "en": "a ata",
+     "es": "el acta",
+     "example": "A secretária redigiu a ata."
+    },
+    {
+     "id": "w-a-pauta",
+     "en": "a pauta",
+     "es": "el orden del día",
+     "example": "A pauta da reunião já foi enviada."
+    },
+    {
+     "id": "w-o-prazo",
+     "en": "o prazo",
+     "es": "el plazo",
+     "example": "O prazo termina na sexta."
+    },
+    {
+     "id": "w-o-cronograma",
+     "en": "o cronograma",
+     "es": "el cronograma",
+     "example": "O cronograma foi revisto."
+    },
+    {
+     "id": "w-o-orçamento",
+     "en": "o orçamento",
+     "es": "el presupuesto",
+     "example": "O orçamento precisa de ajustes."
+    },
+    {
+     "id": "w-o-levantamento",
+     "en": "o levantamento",
+     "es": "el relevamiento, sondeo",
+     "example": "Fizemos um levantamento dos custos."
+    },
+    {
+     "id": "w-o-parecer",
+     "en": "o parecer",
+     "es": "el dictamen",
+     "example": "O parecer jurídico foi favorável."
+    },
+    {
+     "id": "w-o-encaminhamento",
+     "en": "o encaminhamento",
+     "es": "la medida o paso acordado",
+     "example": "A ata registra os encaminhamentos."
+    },
+    {
+     "id": "w-a-deliberação",
+     "en": "a deliberação",
+     "es": "la resolución, acuerdo",
+     "example": "A deliberação foi unânime."
+    },
+    {
+     "id": "w-o-destinatário",
+     "en": "o destinatário",
+     "es": "el destinatario",
+     "example": "Confira o nome do destinatário."
+    },
+    {
+     "id": "w-o-anexo",
+     "en": "o anexo",
+     "es": "el anexo, adjunto",
+     "example": "O anexo não abriu."
+    },
+    {
+     "id": "w-o-resumo-executivo",
+     "en": "o resumo executivo",
+     "es": "el resumen ejecutivo",
+     "example": "Leia primeiro o resumo executivo."
+    },
+    {
+     "id": "w-a-meta",
+     "en": "a meta",
+     "es": "la meta",
+     "example": "Superamos a meta do trimestre."
+    },
+    {
+     "id": "w-o-fornecedor",
+     "en": "o fornecedor",
+     "es": "el proveedor",
+     "example": "O fornecedor atrasou a entrega."
+    },
+    {
+     "id": "w-a-inadimplência",
+     "en": "a inadimplência",
+     "es": "la morosidad",
+     "example": "A inadimplência caiu este mês."
+    }
+   ]
+  },
+  {
+   "id": "v-verbos-formais",
+   "kind": "vocab",
+   "title": "Verbos do mundo profissional",
+   "words": [
+    {
+     "id": "w-encaminhar",
+     "en": "encaminhar",
+     "es": "remitir, derivar",
+     "example": "Encaminhei o pedido ao setor."
+    },
+    {
+     "id": "w-solicitar",
+     "en": "solicitar",
+     "es": "solicitar",
+     "example": "Solicitamos a confirmação."
+    },
+    {
+     "id": "w-providenciar",
+     "en": "providenciar",
+     "es": "gestionar, conseguir",
+     "example": "Vou providenciar os documentos."
+    },
+    {
+     "id": "w-deliberar",
+     "en": "deliberar",
+     "es": "deliberar, resolver",
+     "example": "O conselho deliberou sobre o tema."
+    },
+    {
+     "id": "w-constatar",
+     "en": "constatar",
+     "es": "constatar",
+     "example": "Constatamos um erro na planilha."
+    },
+    {
+     "id": "w-ressaltar",
+     "en": "ressaltar",
+     "es": "destacar",
+     "example": "Convém ressaltar os resultados."
+    },
+    {
+     "id": "w-esclarecer",
+     "en": "esclarecer",
+     "es": "aclarar",
+     "example": "Gostaria de esclarecer um ponto."
+    },
+    {
+     "id": "w-acatar",
+     "en": "acatar",
+     "es": "acatar",
+     "example": "A diretoria acatou a sugestão."
+    },
+    {
+     "id": "w-pleitear",
+     "en": "pleitear",
+     "es": "solicitar, reclamar formalmente",
+     "example": "A equipe pleiteia um reajuste."
+    },
+    {
+     "id": "w-viabilizar",
+     "en": "viabilizar",
+     "es": "hacer viable",
+     "example": "A parceria viabilizou a obra."
+    },
+    {
+     "id": "w-adiar",
+     "en": "adiar",
+     "es": "aplazar",
+     "example": "Tivemos de adiar a reunião."
+    },
+    {
+     "id": "w-homologar",
+     "en": "homologar",
+     "es": "homologar, ratificar",
+     "example": "O acordo ainda não foi homologado."
+    },
+    {
+     "id": "w-prever",
+     "en": "prever",
+     "es": "prever",
+     "example": "O contrato prevê multa."
+    },
+    {
+     "id": "w-apurar",
+     "en": "apurar",
+     "es": "investigar, verificar",
+     "example": "A empresa vai apurar o caso."
+    },
+    {
+     "id": "w-remanejar",
+     "en": "remanejar",
+     "es": "reasignar",
+     "example": "Precisamos remanejar a verba."
+    }
+   ]
+  },
+  {
+   "id": "e-correio",
+   "kind": "expressions",
+   "title": "E-mail e relatório formal",
+   "html": "<p>Fórmulas habituales:</p><table><thead><tr><th>Momento</th><th>Expressão</th></tr></thead><tbody><tr><td>saudação</td><td>Prezado Senhor… / Prezada Senhora…</td></tr><tr><td>motivo</td><td>Venho por meio deste solicitar… / Em resposta à sua mensagem,…</td></tr><tr><td>anexo</td><td>Segue anexo o relatório.</td></tr><tr><td>pedido</td><td>Ficaria grato(a) se pudesse… / Peço a gentileza de…</td></tr><tr><td>cierre</td><td>Fico à disposição para esclarecimentos. Atenciosamente,</td></tr></tbody></table><p><em>Cordialmente</em> es algo menos formal que <em>Atenciosamente</em>.</p>"
+  },
+  {
+   "id": "s-grafia",
+   "kind": "strategy",
+   "title": "Grafia que se confunde",
+   "html": "<table><thead><tr><th>Forma</th><th>Uso</th></tr></thead><tbody><tr><td>por que</td><td>pregunta, o «por el que»</td></tr><tr><td>porque</td><td>respuesta, causa</td></tr><tr><td>por quê</td><td>al final de frase</td></tr><tr><td>o porquê</td><td>sustantivo, el motivo</td></tr><tr><td>há</td><td>tiempo pasado o existencia</td></tr><tr><td>a</td><td>distancia o tiempo futuro</td></tr><tr><td>onde / aonde</td><td>lugar fijo / con verbos de movimiento (aonde vai)</td></tr></tbody></table><p>Pronuncia <em>há</em> y <em>a</em> igual: solo la grafía distingue.</p>",
+   "watch": [
+    {
+     "wrong": "A reunião foi a dois dias.",
+     "right": "A reunião foi há dois dias.",
+     "why": "Tiempo transcurrido: há."
+    },
+    {
+     "wrong": "Não entendo o porque da decisão.",
+     "right": "Não entendo o porquê da decisão.",
+     "why": "Con artículo es sustantivo: porquê."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Conectores formais",
+   "instructions": "Elige o escribe el conector.",
+   "topic": "g-conectores",
+   "items": [
+    {
+     "id": "A1",
+     "type": "choice",
+     "prompt": "___ o orçamento seja limitado, o projeto será mantido.",
+     "options": [
+      "Conquanto",
+      "Porquanto",
+      "De modo que"
+     ],
+     "answer": 0,
+     "explain": "Concesión con subjuntivo."
+    },
+    {
+     "id": "A2",
+     "type": "choice",
+     "prompt": "Adiamos a reunião, ___ o diretor estava em viagem.",
+     "options": [
+      "uma vez que",
+      "não obstante",
+      "a fim de"
+     ],
+     "answer": 0,
+     "explain": "Causa."
+    },
+    {
+     "id": "A3",
+     "type": "choice",
+     "prompt": "Revimos o cronograma ___ cumprir o prazo.",
+     "options": [
+      "a fim de",
+      "haja vista",
+      "conquanto"
+     ],
+     "answer": 0,
+     "explain": "Finalidad + infinitivo."
+    },
+    {
+     "id": "A4",
+     "type": "choice",
+     "prompt": "___ os resultados, decidiu-se ampliar a equipe.",
+     "options": [
+      "Haja vista",
+      "Com vistas que",
+      "Conquanto"
+     ],
+     "answer": 0,
+     "explain": "Haja vista = en vista de."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "No que diz ___ ao orçamento, não houve mudanças.",
+     "answers": [
+      "respeito"
+     ],
+     "explain": "No que diz respeito a."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Embora as vendas tenham caído, o lucro aumentou; sendo ___, mantemos a meta.",
+     "answers": [
+      "assim"
+     ],
+     "explain": "Sendo assim."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Conquanto há atrasos, o projeto avança.",
+     "answers": [
+      "Conquanto haja atrasos, o projeto avança."
+     ],
+     "explain": "Conquanto + subjuntivo."
+    },
+    {
+     "id": "A8",
+     "type": "gap",
+     "prompt": "Em virtude ___ chuvas, o evento foi adiado. (contracción)",
+     "answers": [
+      "das"
+     ],
+     "explain": "de + as = das."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Colocação pronominal",
+   "instructions": "Elige la forma culta o corrige.",
+   "topic": "g-colocacao",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "Início de um e-mail formal:",
+     "options": [
+      "Informamos-lhe que o pedido foi aprovado.",
+      "Lhe informamos que o pedido foi aprovado.",
+      "Informamos que o pedido foi-lhe aprovado."
+     ],
+     "answer": 0,
+     "explain": "Ênclise al inicio."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "Escolha a frase correta:",
+     "options": [
+      "Não se trata de uma exceção.",
+      "Não trata-se de uma exceção.",
+      "Trata-se não de uma exceção."
+     ],
+     "answer": 0,
+     "explain": "Não atrae el pronombre."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "Escolha a frase correta:",
+     "options": [
+      "Espero que me respondam logo.",
+      "Espero que respondam-me logo.",
+      "Espero que respondam logo-me."
+     ],
+     "answer": 0,
+     "explain": "Que atrae el pronombre."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "O contrato foi revisto; precisamos ___ (assinar + o) hoje.",
+     "answers": [
+      "assiná-lo"
+     ],
+     "explain": "-r + o → -lo."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "Os relatórios chegaram e os diretores ___ (aprovaram + os).",
+     "answers": [
+      "aprovaram-nos"
+     ],
+     "explain": "Tras -m: -nos."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Se anexam os comprovantes.",
+     "answers": [
+      "Anexam-se os comprovantes."
+     ],
+     "explain": "No empezar con pronombre."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Já enviamo-lo ontem.",
+     "answers": [
+      "Já o enviamos ontem."
+     ],
+     "explain": "Já pide próclise."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Concisão",
+   "instructions": "Corrige o elige la versión más precisa.",
+   "topic": "g-concisao",
+   "items": [
+    {
+     "id": "C1",
+     "type": "fix",
+     "prompt": "Vamos estar analisando a proposta amanhã.",
+     "answers": [
+      "Vamos analisar a proposta amanhã.",
+      "Analisaremos a proposta amanhã."
+     ],
+     "explain": "Sin gerundismo."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "Versão mais concisa de «fazer uma análise do contrato»:",
+     "options": [
+      "analisar o contrato",
+      "proceder a fazer uma análise",
+      "estar analisando o contrato"
+     ],
+     "answer": 0,
+     "explain": "Verbo en vez de sustantivo + fazer."
+    },
+    {
+     "id": "C3",
+     "type": "fix",
+     "prompt": "Segue anexo as notas fiscais.",
+     "answers": [
+      "Seguem anexas as notas fiscais."
+     ],
+     "explain": "Concordancia."
+    },
+    {
+     "id": "C4",
+     "type": "fix",
+     "prompt": "Aprovou-se as propostas.",
+     "answers": [
+      "Aprovaram-se as propostas."
+     ],
+     "explain": "El verbo concuerda con propostas."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "Qual expressão é redundante?",
+     "options": [
+      "há três anos atrás",
+      "há três anos",
+      "três anos atrás"
+     ],
+     "answer": 0,
+     "explain": "Há ya indica pasado."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "___-se vagas para analistas. (abrir, presente, plural)",
+     "answers": [
+      "Abrem"
+     ],
+     "explain": "Abrem-se vagas."
+    },
+    {
+     "id": "C7",
+     "type": "choice",
+     "prompt": "Escolha a concordância correta:",
+     "options": [
+      "As planilhas seguem em anexo.",
+      "As planilhas seguem em anexas.",
+      "As planilhas seguem anexo."
+     ],
+     "answer": 0,
+     "explain": "Em anexo es invariable."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Vocabulário: documentos",
+   "instructions": "Completa con: ata, pauta, prazo, orçamento, parecer, fornecedor.",
+   "topic": "v-documentos",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "A ___ da reunião inclui três temas.",
+     "answers": [
+      "pauta"
+     ],
+     "explain": "Orden del día."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "A ___ registra tudo o que foi decidido.",
+     "answers": [
+      "ata"
+     ],
+     "explain": "Acta."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "O ___ para entregar a proposta vence na segunda.",
+     "answers": [
+      "prazo"
+     ],
+     "explain": "Plazo."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "A reforma estourou o ___: gastamos mais do que o previsto.",
+     "answers": [
+      "orçamento"
+     ],
+     "explain": "Presupuesto."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "O ___ atrasou a entrega dos computadores.",
+     "answers": [
+      "fornecedor"
+     ],
+     "explain": "Proveedor."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Aguardamos o ___ do departamento jurídico.",
+     "answers": [
+      "parecer"
+     ],
+     "explain": "Dictamen."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Vocabulário: verbos formais",
+   "instructions": "Elige el verbo.",
+   "topic": "v-verbos-formais",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Vou ___ o seu pedido ao setor responsável.",
+     "options": [
+      "encaminhar",
+      "acatar",
+      "homologar"
+     ],
+     "answer": 0,
+     "explain": "Remitir."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "A reunião foi ___ para a próxima semana.",
+     "options": [
+      "adiada",
+      "constatada",
+      "pleiteada"
+     ],
+     "answer": 0,
+     "explain": "Aplazada."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Ao revisar as contas, ___ uma diferença de mil reais.",
+     "options": [
+      "constatamos",
+      "viabilizamos",
+      "deliberamos"
+     ],
+     "answer": 0,
+     "explain": "Constatar."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "A diretoria ___ a sugestão da equipe e mudou o calendário.",
+     "options": [
+      "acatou",
+      "apurou",
+      "remanejou"
+     ],
+     "answer": 0,
+     "explain": "Acatar."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Convém ___ que os dados ainda são preliminares.",
+     "options": [
+      "ressaltar",
+      "providenciar",
+      "pleitear"
+     ],
+     "answer": 0,
+     "explain": "Destacar."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "O patrocínio vai ___ o evento.",
+     "options": [
+      "viabilizar",
+      "esclarecer",
+      "prever"
+     ],
+     "answer": 0,
+     "explain": "Hacer viable."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "E-mail formal",
+   "instructions": "Completa las fórmulas.",
+   "topic": "e-correio",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "___ Senhora Mariana, segue o relatório solicitado.",
+     "answers": [
+      "Prezada"
+     ],
+     "explain": "Saludo formal femenino."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Venho por meio ___ solicitar o reembolso das despesas.",
+     "answers": [
+      "deste"
+     ],
+     "explain": "Por meio deste."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Fico à ___ para quaisquer esclarecimentos.",
+     "answers": [
+      "disposição"
+     ],
+     "explain": "Cierre habitual."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Peço a ___ de confirmar o recebimento.",
+     "answers": [
+      "gentileza"
+     ],
+     "explain": "Peço a gentileza de."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "Fecho mais formal:",
+     "options": [
+      "Atenciosamente,",
+      "Beijos,",
+      "Valeu!"
+     ],
+     "answer": 0,
+     "explain": "Atenciosamente."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "___ resposta à sua mensagem, informo que o prazo foi prorrogado.",
+     "answers": [
+      "Em"
+     ],
+     "explain": "Em resposta a."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la oración.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "trimestre",
+      "anexas",
+      "planilhas",
+      "do",
+      "Seguem",
+      "as"
+     ],
+     "answers": [
+      "Seguem anexas as planilhas do trimestre."
+     ],
+     "explain": "Verbo y adjetivo concuerdan."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "me",
+      "Solicito",
+      "cronograma",
+      "atualizado",
+      "envie",
+      "o",
+      "que"
+     ],
+     "answers": [
+      "Solicito que me envie o cronograma atualizado."
+     ],
+     "explain": "Próclise después de que."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "avança",
+      "Conquanto",
+      "projeto",
+      "haja",
+      "o",
+      "dificuldades"
+     ],
+     "answers": [
+      "Conquanto haja dificuldades o projeto avança.",
+      "O projeto avança conquanto haja dificuldades."
+     ],
+     "explain": "Conquanto + subjuntivo."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "a",
+      "por",
+      "unanimidade",
+      "A",
+      "acatou",
+      "diretoria",
+      "proposta"
+     ],
+     "answers": [
+      "A diretoria acatou a proposta por unanimidade."
+     ],
+     "explain": "Sujeto + verbo + objeto."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Fico",
+      "para",
+      "esclarecimentos",
+      "disposição",
+      "eventuais",
+      "à"
+     ],
+     "answers": [
+      "Fico à disposição para eventuais esclarecimentos."
+     ],
+     "explain": "Cierre formal."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "fornecedor",
+      "do",
+      "Há",
+      "meses",
+      "recebemos",
+      "resposta",
+      "dois",
+      "não"
+     ],
+     "answers": [
+      "Há dois meses não recebemos resposta do fornecedor.",
+      "Não recebemos resposta do fornecedor há dois meses."
+     ],
+     "explain": "Há = tiempo transcurrido."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Traduce al portugués en registro formal.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Adjunto el informe.",
+     "answers": [
+      "Segue anexo o relatório.",
+      "Segue o relatório em anexo.",
+      "Envio em anexo o relatório.",
+      "Anexo o relatório.",
+      "Segue em anexo o relatório."
+     ],
+     "explain": "Segue anexo."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Quedo a su disposición.",
+     "answers": [
+      "Fico à sua disposição.",
+      "Fico à disposição.",
+      "Estou à sua disposição.",
+      "Coloco-me à disposição.",
+      "Permaneço à disposição."
+     ],
+     "explain": "Con crase."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "No entiendo el porqué de la decisión.",
+     "answers": [
+      "Não entendo o porquê da decisão.",
+      "Eu não entendo o porquê da decisão.",
+      "Não compreendo o porquê da decisão."
+     ],
+     "explain": "Sustantivo: porquê."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "La reunión fue aplazada por falta de tiempo.",
+     "answers": [
+      "A reunião foi adiada por falta de tempo."
+     ],
+     "explain": "Adiar."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Se aprobaron las nuevas metas.",
+     "answers": [
+      "Aprovaram-se as novas metas.",
+      "As novas metas foram aprovadas."
+     ],
+     "explain": "Concordancia."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Enviaremos el acta mañana.",
+     "answers": [
+      "Enviaremos a ata amanhã.",
+      "Vamos enviar a ata amanhã.",
+      "Amanhã enviaremos a ata.",
+      "Encaminharemos a ata amanhã.",
+      "Vamos encaminhar a ata amanhã."
+     ],
+     "explain": "A ata."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Mezcla",
+   "instructions": "Repaso de la unidad y de unidades anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "«Dir-se-ia que o prazo é impossível» equivale a:",
+     "options": [
+      "Parece que o prazo é impossível.",
+      "Ninguém diz o prazo.",
+      "O prazo foi dito ontem."
+     ],
+     "answer": 0,
+     "explain": "Mesóclise: se diria."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Quando a auditoria chegou, a equipe já ___ (mais-que-perfeito de apurar) os fatos.",
+     "answers": [
+      "apurara",
+      "tinha apurado",
+      "havia apurado"
+     ],
+     "explain": "Hecho anterior."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "É possível que o cliente ___ (perfeito do subjuntivo de receber) a mensagem.",
+     "answers": [
+      "tenha recebido"
+     ],
+     "explain": "Tenha + participio."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Cabe a nós ___ (revisar) os dados antes do envio.",
+     "answers": [
+      "revisarmos",
+      "revisar"
+     ],
+     "explain": "Infinitivo pessoal o impersonal."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "«Tô ligado, chefe» pertence a um registro:",
+     "options": [
+      "informal",
+      "formal",
+      "jurídico"
+     ],
+     "answer": 0,
+     "explain": "Habla coloquial."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "«Quem não quer trabalhar menos e produzir mais?» é:",
+     "options": [
+      "uma pergunta retórica",
+      "uma ordem",
+      "uma ata"
+     ],
+     "answer": 0,
+     "explain": "No espera respuesta."
+    },
+    {
+     "id": "M7",
+     "type": "fix",
+     "prompt": "Trata-se de dois relatórios que se tratam das vendas.",
+     "answers": [
+      "Trata-se de dois relatórios que tratam das vendas."
+     ],
+     "explain": "Tratar de, sin se, con sujeto concreto."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "Lamentamos ___ (nós, ter) demorado a responder.",
+     "answers": [
+      "termos"
+     ],
+     "explain": "Infinitivo pessoal."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "F1",
+   "prompt": "Escribe un correo formal (250 a 350 palabras) a la gerencia para informar el retraso de un proyecto, explicar las causas y proponer un nuevo cronograma.",
+   "targets": [
+    "conectores formales",
+    "colocación pronominal",
+    "precisión"
+   ],
+   "checklist": [
+    "Saludo y cierre formales",
+    "Causas explicadas con al menos dos conectores",
+    "Propuesta concreta con fecha",
+    "Sin gerundismo ni redundancias",
+    "250 a 350 palabras"
+   ],
+   "model": "Prezada Senhora Camila Nogueira,\n\nEscrevo para informá-la sobre o andamento da implantação do novo sistema de estoque na unidade de Joinville. Conforme o cronograma aprovado em março, a primeira fase deveria ser concluída no dia 30 deste mês. Não será possível, contudo, cumprir essa data.\n\nO atraso deve-se a dois fatores. Em primeiro lugar, o fornecedor dos leitores de código de barras entregou os equipamentos com três semanas de atraso, em virtude de problemas de transporte. Em segundo lugar, durante os testes, constatamos que parte dos cadastros antigos continha informações duplicadas, o que exigiu uma revisão manual de cerca de quatro mil itens. Não obstante o esforço da equipe, essa tarefa ainda não foi finalizada.\n\nDiante disso, proponho o seguinte cronograma: a revisão dos cadastros será encerrada até o dia 12 do próximo mês; o treinamento dos colaboradores ocorrerá entre os dias 15 e 19; e o sistema entrará em funcionamento no dia 22. A fim de evitar novos imprevistos, realizaremos reuniões semanais de acompanhamento, cujas atas serão enviadas a todos os envolvidos.\n\nVale ressaltar que o orçamento previsto não sofrerá alterações, uma vez que o fornecedor se comprometeu a arcar com os custos adicionais de entrega.\n\nReconheço os transtornos que o adiamento pode causar, sobretudo no período de fim de ano. Por essa razão, a equipe manterá o sistema antigo em funcionamento até que o novo esteja plenamente testado.\n\nSeguem anexos o novo cronograma e o levantamento detalhado das pendências. Caso considere necessário, posso apresentar o plano à diretoria na próxima semana.\n\nPeço a gentileza de confirmar se as novas datas são aceitáveis. Fico à disposição para quaisquer esclarecimentos.\n\nAtenciosamente,\n\nLucas Ferreira\nCoordenador de Operações"
+  },
+  {
+   "id": "F2",
+   "prompt": "Redacta un informe breve (250 a 350 palabras) sobre una encuesta a empleados acerca del trabajo remoto: objetivo, resultados y recomendaciones.",
+   "targets": [
+    "conectores formales",
+    "voz pasiva",
+    "concisión"
+   ],
+   "checklist": [
+    "Título y objetivo claros",
+    "Resultados con datos",
+    "Al menos una pasiva con se",
+    "Recomendaciones concretas",
+    "250 a 350 palabras"
+   ],
+   "model": "Relatório sobre o regime de trabalho híbrido\n\n1. Objetivo\nEste relatório apresenta os resultados do levantamento realizado em outubro com os colaboradores das áreas administrativas, com vistas a avaliar o regime híbrido adotado há um ano.\n\n2. Metodologia\nEnviou-se um questionário anônimo a 180 pessoas, das quais 142 responderam. Além disso, foram realizadas entrevistas com oito gestores.\n\n3. Resultados\nA maioria dos participantes (78%) avalia o modelo de forma positiva, sobretudo em razão da economia de tempo no deslocamento. Constatou-se também que 64% conseguem se concentrar melhor em casa. Por outro lado, 41% relatam dificuldades de comunicação entre setores, e 33% afirmam que a jornada costuma ultrapassar o horário combinado. Os gestores ressaltam que a integração dos recém-contratados se tornou mais lenta, haja vista a menor convivência presencial.\n\n4. Conclusão\nNão obstante as dificuldades apontadas, o regime híbrido atende às expectativas da equipe e não comprometeu o cumprimento das metas. Sendo assim, recomenda-se a sua manutenção, acompanhada de ajustes.\n\n5. Recomendações\nPropõe-se definir um dia fixo de presença para cada equipe, a fim de favorecer a troca de informações; estabelecer horários em que não se enviem mensagens; e designar um colega para orientar cada novo funcionário durante os três primeiros meses. Sugere-se, ainda, repetir o levantamento dentro de seis meses, para que se possam avaliar os efeitos das medidas.\n\nCumpre esclarecer que as respostas foram analisadas em conjunto, sem identificação dos participantes, e que os dados completos estão disponíveis para consulta no departamento.\n\nSão Paulo, 8 de novembro.\nBeatriz Lima, Recursos Humanos"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Ata de uma reunião que quase não acabou",
+   "intro": "Lee el artículo sobre la redacción de actas y documentos en una organización.",
+   "paragraphs": [
+    "Toda organização produz documentos que quase ninguém lê até o dia em que se precisa deles. A ata é o exemplo mais típico. Durante meses, fica esquecida numa pasta do servidor; basta, porém, surgir um desentendimento sobre quem prometeu o quê para que todos a procurem com urgência. Foi o que aconteceu numa cooperativa de produtores de mel no interior do Piauí.",
+    "Em fevereiro, os associados reuniram-se para decidir o destino de um recurso extra obtido com a venda da safra. Segundo a ata, redigida pela secretária, Luíza Barros, a pauta continha três itens: a compra de uma centrífuga, o reajuste das cotas e o que fazer com as sobras. A discussão durou quatro horas. Não obstante o cansaço, chegou-se a um acordo sobre os dois primeiros pontos. O terceiro ficou, nas palavras do documento, «a ser deliberado oportunamente».",
+    "A fórmula parecia inofensiva. Em maio, contudo, metade do grupo sustentava que o dinheiro deveria ser repartido entre os membros, enquanto a outra metade afirmava que se combinara investi-lo num novo galpão. Cada lado citava a mesma reunião. Luíza releu as suas anotações e constatou que ninguém, de fato, havia votado nada a respeito.",
+    "A secretária, a princípio, sentiu-se injustiçada. Limitara-se a anotar o que ouvira, e não lhe cabia inventar um consenso que não existira. Tinha razão, em parte. O problema não era ter deixado a questão em aberto, mas não ter registrado que ela ficara em aberto, nem quem deveria retomá-la, nem quando. Uma frase a mais teria poupado três meses de discussões à mesa do bar, na feira e no grupo de mensagens da cooperativa.",
+    "O episódio levou a diretoria a rever a maneira de redigir os registros. A partir de então, decidiu-se que cada ata indicaria com clareza o que foi aprovado, o que foi apenas discutido e o que ficou pendente. Para cada pendência, seriam anotados um responsável e um prazo. Expressões vagas, como «oportunamente» ou «em momento adequado», foram banidas.",
+    "Especialistas em comunicação empresarial costumam recomendar o mesmo. Um bom documento, dizem eles, não é o que impressiona pela linguagem rebuscada, mas o que permite a um leitor ausente compreender o que se passou. Frases longas, repletas de «outrossim» e «destarte», podem dar um ar de solenidade, porém raramente tornam o texto mais preciso. O registro formal não exige que se escreva difícil; exige que se escreva sem ambiguidade.",
+    "Isso vale também para os correios. Antes de enviar uma mensagem, convém perguntar se o destinatário saberá o que se espera dele e até quando. Quando a resposta é negativa, o mais provável é que se sucedam pedidos de esclarecimento, reuniões desnecessárias e, não raro, ressentimentos. A concisão, portanto, não é apenas uma questão de estilo: economiza tempo e preserva as relações de trabalho.",
+    "Há ainda a questão da neutralidade. A ata não é o lugar de avaliar quem se exaltou ou quem tinha razão. Registra-se que houve divergência e, se for relevante, resumem-se os argumentos. O secretário que escreve «o senhor João, como sempre, atrapalhou a reunião» presta um desserviço a todos, inclusive a si próprio.",
+    "Na cooperativa, a mudança surtiu efeito. A assembleia seguinte durou pouco mais de uma hora, e o galpão, finalmente votado, começou a ser construído em setembro. Quanto às sobras do ano anterior, a secretária limitou-se a comentar que, desta vez, não haveria dúvida: constava na ata."
+   ],
+   "glossary": [
+    {
+     "en": "a safra",
+     "es": "la cosecha"
+    },
+    {
+     "en": "a centrífuga",
+     "es": "la centrífuga (para extraer miel)"
+    },
+    {
+     "en": "a cota",
+     "es": "la cuota"
+    },
+    {
+     "en": "as sobras",
+     "es": "los excedentes"
+    },
+    {
+     "en": "o galpão",
+     "es": "el galpón, bodega"
+    },
+    {
+     "en": "rebuscado",
+     "es": "rebuscado"
+    },
+    {
+     "en": "exaltar-se",
+     "es": "acalorarse"
+    },
+    {
+     "en": "o desserviço",
+     "es": "el perjuicio, mal servicio"
+    },
+    {
+     "en": "surtir efeito",
+     "es": "surtir efecto"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Segundo o texto, a ata costuma ser lida:",
+     "options": [
+      "quando surge um desentendimento",
+      "todos os dias",
+      "apenas pela diretoria"
+     ],
+     "answer": 0,
+     "explain": "Primer párrafo."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "O terceiro item da pauta foi aprovado em fevereiro. Verdadeiro ou falso?",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Quedó por deliberar."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "O que causou o conflito em maio?",
+     "options": [
+      "Uma redação vaga sobre uma decisão que não foi tomada",
+      "A quebra da centrífuga",
+      "Um erro no valor da safra"
+     ],
+     "answer": 0,
+     "explain": "Nadie votó."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Após o episódio, cada pendência passou a ter:",
+     "options": [
+      "responsável e prazo",
+      "um voto secreto",
+      "uma multa"
+     ],
+     "answer": 0,
+     "explain": "Cuarto párrafo."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Para os especialistas, um bom documento:",
+     "options": [
+      "permite a um ausente entender o que aconteceu",
+      "usa linguagem rebuscada",
+      "é o mais longo possível"
+     ],
+     "answer": 0,
+     "explain": "Quinto párrafo."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "A ata não é o lugar de ___ quem tinha razão.",
+     "answers": [
+      "avaliar",
+      "julgar"
+     ],
+     "explain": "Sexto párrafo."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "O galpão começou a ser construído:",
+     "options": [
+      "em setembro",
+      "em maio",
+      "em fevereiro"
+     ],
+     "answer": 0,
+     "explain": "Último párrafo."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Antes de enviar o relatório",
+   "intro": "Escucha a Thiago y Camila revisar un informe.",
+   "lines": [
+    {
+     "who": "Thiago",
+     "voice": "rounded",
+     "text": "Camila, você tem cinco minutos? Preciso mandar o relatório para a diretoria até as seis."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Claro. O resumo executivo está onde?"
+    },
+    {
+     "who": "Thiago",
+     "voice": "rounded",
+     "text": "Não fiz. Achei que o documento era curto."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "São nove páginas. Ninguém na diretoria vai ler tudo sem um resumo."
+    },
+    {
+     "who": "Thiago",
+     "voice": "rounded",
+     "text": "Está bem, escrevo três parágrafos. E o resto?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "No segundo item você diz «vamos estar avaliando». Troque por «avaliaremos»."
+    },
+    {
+     "who": "Thiago",
+     "voice": "rounded",
+     "text": "Gerundismo, eu sei. Escapou."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "E aqui: «há dois anos atrás». Tire o «atrás»."
+    },
+    {
+     "who": "Thiago",
+     "voice": "rounded",
+     "text": "E a conclusão? Ficou clara?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Mais ou menos. Você recomenda contratar ou remanejar pessoal?"
+    },
+    {
+     "who": "Thiago",
+     "voice": "rounded",
+     "text": "Remanejar, por enquanto. O orçamento não permite contratar."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Então escreva exatamente isso, com o prazo e o responsável."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Até que horas Thiago precisa enviar o relatório?",
+     "options": [
+      "até as seis",
+      "até meio-dia",
+      "até as nove"
+     ],
+     "answer": 0,
+     "explain": "Até as seis."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "O que falta no documento?",
+     "options": [
+      "o resumo executivo",
+      "a capa",
+      "o nome do autor"
+     ],
+     "answer": 0,
+     "explain": "No hizo el resumen."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Camila corrige «vamos estar avaliando» por:",
+     "options": [
+      "avaliaremos",
+      "avaliando",
+      "avaliaríamos"
+     ],
+     "answer": 0,
+     "explain": "Avaliaremos."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "A recomendação de Thiago é:",
+     "options": [
+      "remanejar pessoal",
+      "contratar já",
+      "cortar o orçamento"
+     ],
+     "answer": 0,
+     "explain": "Remanejar por enquanto."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "O ___ não permite contratar.",
+     "answers": [
+      "orçamento"
+     ],
+     "explain": "Penúltima réplica de Thiago."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Seguem anexas as planilhas para sua análise.",
+     "answers": [
+      "Seguem anexas as planilhas para sua análise."
+     ],
+     "explain": "Concordancia."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "A diretoria acatou o parecer do conselho.",
+     "answers": [
+      "A diretoria acatou o parecer do conselho."
+     ],
+     "explain": "Acatar."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Encaminharemos a ata até o fim da semana.",
+     "answers": [
+      "Encaminharemos a ata até o fim da semana."
+     ],
+     "explain": "Encaminhar."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Há duas semanas aguardamos a resposta do fornecedor.",
+     "answers": [
+      "Há duas semanas aguardamos a resposta do fornecedor."
+     ],
+     "explain": "Há de tiempo."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Presenta en una reunión el estado de un proyecto: avances, problemas y próximos pasos.",
+     "questions": [
+      "Em que pé está o projeto?",
+      "Quais são os próximos passos?"
+     ],
+     "model": "Concluímos a primeira etapa no prazo. Na segunda, enfrentamos atrasos, uma vez que o fornecedor não entregou o material. Sendo assim, propomos adiar o lançamento em duas semanas e revisar o cronograma na sexta.",
+     "checklist": [
+      "Estructura en avances, problema y propuesta",
+      "Usa un conector formal",
+      "Registro profesional"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Pide formalmente una extensión de plazo por teléfono.",
+     "questions": [
+      "Bom dia, em que posso ajudar?",
+      "Qual seria o novo prazo?"
+     ],
+     "model": "Bom dia. Gostaria de solicitar a prorrogação do prazo para a entrega do orçamento. Infelizmente, alguns dados ainda não chegaram. Seria possível entregar até o dia vinte? Fico muito grato pela compreensão.",
+     "checklist": [
+      "Usa gostaria o seria possível",
+      "Explica el motivo",
+      "Agradece"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Explica a un colega nuevo cómo se escribe un buen acta.",
+     "questions": [
+      "O que não pode faltar numa ata?"
+     ],
+     "model": "Uma boa ata registra a data, os presentes, a pauta e as decisões. Convém separar o que foi aprovado do que ficou pendente e anotar responsáveis e prazos. Evite opiniões pessoais.",
+     "checklist": [
+      "Menciona al menos tres elementos",
+      "Usa convém o é preciso",
+      "Da un consejo"
+     ]
+    }
+   ],
+   "repeat": [
+    "Seguem anexas as planilhas solicitadas.",
+    "Fico à disposição para esclarecimentos.",
+    "Não obstante, o projeto avança.",
+    "Solicito que me envie o parecer.",
+    "Há três meses não há reunião.",
+    "Atenciosamente, a coordenação."
+   ]
+  }
+ }
+}

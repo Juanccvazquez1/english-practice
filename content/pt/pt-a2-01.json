@@ -1,0 +1,1441 @@
+{
+ "id": "pt-a2-01",
+ "level": "A2",
+ "n": 1,
+ "title": "De viagem",
+ "goals": [
+  "Contar un viaje con pasados irregulares (vim, vi, dei, disse, trouxe).",
+  "Decir en qué transporte viajas.",
+  "Comprar un boleto y reservar una habitación.",
+  "Explicar un problema en el aeropuerto o en el hotel.",
+  "Distinguir viagem y viajem, vim y vi."
+ ],
+ "learn": [
+  {
+   "id": "g-vir-ver-dar",
+   "kind": "grammar",
+   "title": "Pretérito perfeito: vir, ver e dar",
+   "html": "<p>Ya conoces los pasados regulares y <em>fui, tive, estive, fiz</em>. Hoy siguen tres irregulares muy útiles para contar viajes. Ojo: <strong>vir</strong> (venir) y <strong>ver</strong> (ver) se parecen mucho en el pasado.</p><table><thead><tr><th>Persona</th><th>vir (venir)</th><th>ver (ver)</th><th>dar (dar)</th></tr></thead><tbody><tr><td>eu</td><td>vim</td><td>vi</td><td>dei</td></tr><tr><td>você / ele / ela / a gente</td><td>veio</td><td>viu</td><td>deu</td></tr><tr><td>nós</td><td>viemos</td><td>vimos</td><td>demos</td></tr><tr><td>vocês / eles / elas</td><td>vieram</td><td>viram</td><td>deram</td></tr></tbody></table><p><em>Eu vim de ônibus.</em> (Vine en camión.) <em>Eu vi o mar.</em> (Vi el mar.)</p>",
+   "watch": [
+    {
+     "wrong": "Eu vine de avião.",
+     "right": "Eu vim de avião.",
+     "why": "«Vine» es vim, con m final."
+    },
+    {
+     "wrong": "Ontem nós vimos de Recife.",
+     "right": "Ontem nós viemos de Recife.",
+     "why": "«Vinimos» es viemos; vimos significa «vimos» (de ver)."
+    },
+    {
+     "wrong": "Ele vio o mar.",
+     "right": "Ele viu o mar.",
+     "why": "Ver: ele viu, con u."
+    }
+   ]
+  },
+  {
+   "id": "g-radical-forte",
+   "kind": "grammar",
+   "title": "Pretérito perfeito: dizer, trazer, poder, querer, saber, pôr",
+   "html": "<p>Estos verbos cambian la raíz en el pasado. <em>Eu</em> y <em>ele</em> a veces son iguales y a veces no.</p><table><thead><tr><th>Infinitivo</th><th>eu</th><th>ele / você</th><th>nós</th><th>eles / vocês</th></tr></thead><tbody><tr><td>dizer (decir)</td><td>disse</td><td>disse</td><td>dissemos</td><td>disseram</td></tr><tr><td>trazer (traer)</td><td>trouxe</td><td>trouxe</td><td>trouxemos</td><td>trouxeram</td></tr><tr><td>poder</td><td>pude</td><td>pôde</td><td>pudemos</td><td>puderam</td></tr><tr><td>querer</td><td>quis</td><td>quis</td><td>quisemos</td><td>quiseram</td></tr><tr><td>saber</td><td>soube</td><td>soube</td><td>soubemos</td><td>souberam</td></tr><tr><td>pôr (poner)</td><td>pus</td><td>pôs</td><td>pusemos</td><td>puseram</td></tr></tbody></table><p><em>Você trouxe o passaporte?</em> <em>Não pude dormir no voo.</em></p>",
+   "watch": [
+    {
+     "wrong": "Eu traje meu passaporte.",
+     "right": "Eu trouxe meu passaporte.",
+     "why": "Trazer: trouxe (la x suena como s)."
+    },
+    {
+     "wrong": "Ela dijo que sim.",
+     "right": "Ela disse que sim.",
+     "why": "«Dijo» es disse."
+    },
+    {
+     "wrong": "Eu puse a mala no carro.",
+     "right": "Eu pus a mala no carro.",
+     "why": "Pôr en pasado: eu pus."
+    }
+   ]
+  },
+  {
+   "id": "g-transportes",
+   "kind": "grammar",
+   "title": "Cómo viajamos: de, a pé, no / na",
+   "html": "<p>Para decir el medio de transporte se usa <strong>de</strong> sin artículo. La excepción es <strong>a pé</strong>.</p><table><thead><tr><th>En español</th><th>En portugués</th></tr></thead><tbody><tr><td>en camión</td><td>de ônibus</td></tr><tr><td>en avión</td><td>de avião</td></tr><tr><td>en coche</td><td>de carro</td></tr><tr><td>en tren</td><td>de trem</td></tr><tr><td>a pie</td><td>a pé</td></tr><tr><td>en el camión de las ocho</td><td>no ônibus das oito</td></tr></tbody></table><p>Con un vehículo concreto (con artículo) se usa <em>no / na</em>: <em>Dormi no avião.</em> Subir es <em>pegar o ônibus</em> (tomar) o <em>entrar no ônibus</em>; bajar es <em>descer do ônibus</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Fui em avião.",
+     "right": "Fui de avião.",
+     "why": "El medio de transporte va con de."
+    },
+    {
+     "wrong": "Vim caminando a pie de ônibus.",
+     "right": "Vim a pé.",
+     "why": "A pie es a pé, sin de."
+    },
+    {
+     "wrong": "Perdi o viagem.",
+     "right": "Perdi a viagem.",
+     "why": "A viagem es femenino."
+    }
+   ]
+  },
+  {
+   "id": "v-aeroporto",
+   "kind": "vocab",
+   "title": "No aeroporto e na rodoviária",
+   "words": [
+    {
+     "id": "w-rodoviaria",
+     "en": "a rodoviária",
+     "es": "la central de autobuses",
+     "example": "O ônibus sai da rodoviária às nove."
+    },
+    {
+     "id": "w-aeroporto",
+     "en": "o aeroporto",
+     "es": "el aeropuerto",
+     "example": "Cheguei cedo ao aeroporto."
+    },
+    {
+     "id": "w-voo",
+     "en": "o voo",
+     "es": "el vuelo",
+     "example": "O voo para Manaus atrasou."
+    },
+    {
+     "id": "w-passagem",
+     "en": "a passagem",
+     "es": "el boleto, el pasaje",
+     "example": "Comprei a passagem pela internet."
+    },
+    {
+     "id": "w-mala",
+     "en": "a mala",
+     "es": "la maleta",
+     "example": "Minha mala está muito pesada."
+    },
+    {
+     "id": "w-bagagem",
+     "en": "a bagagem",
+     "es": "el equipaje",
+     "example": "A bagagem de mão é pequena."
+    },
+    {
+     "id": "w-portao",
+     "en": "o portão de embarque",
+     "es": "la puerta de abordaje",
+     "example": "O portão de embarque mudou."
+    },
+    {
+     "id": "w-embarcar",
+     "en": "embarcar",
+     "es": "abordar",
+     "example": "Vamos embarcar às três."
+    },
+    {
+     "id": "w-poltrona",
+     "en": "a poltrona",
+     "es": "el asiento",
+     "example": "Minha poltrona é na janela."
+    },
+    {
+     "id": "w-atraso",
+     "en": "o atraso",
+     "es": "el retraso",
+     "example": "O atraso foi de duas horas."
+    },
+    {
+     "id": "w-ida-volta",
+     "en": "ida e volta",
+     "es": "viaje redondo",
+     "example": "Quero uma passagem de ida e volta."
+    },
+    {
+     "id": "w-parada",
+     "en": "a parada",
+     "es": "la parada",
+     "example": "O ônibus fez uma parada de vinte minutos."
+    },
+    {
+     "id": "w-trem",
+     "en": "o trem",
+     "es": "el tren",
+     "example": "Fomos de trem até a praia."
+    },
+    {
+     "id": "w-documento",
+     "en": "o documento",
+     "es": "la identificación",
+     "example": "Mostrei o documento no balcão."
+    }
+   ]
+  },
+  {
+   "id": "v-hotel",
+   "kind": "vocab",
+   "title": "No hotel",
+   "words": [
+    {
+     "id": "w-reserva",
+     "en": "a reserva",
+     "es": "la reservación",
+     "example": "Tenho uma reserva no nome de Lucas."
+    },
+    {
+     "id": "w-pousada",
+     "en": "a pousada",
+     "es": "la posada, hotel pequeño",
+     "example": "Ficamos numa pousada perto da praia."
+    },
+    {
+     "id": "w-recepcao",
+     "en": "a recepção",
+     "es": "la recepción",
+     "example": "A chave está na recepção."
+    },
+    {
+     "id": "w-diaria",
+     "en": "a diária",
+     "es": "la tarifa por noche",
+     "example": "A diária custa duzentos reais."
+    },
+    {
+     "id": "w-quarto-casal",
+     "en": "o quarto de casal",
+     "es": "la habitación doble",
+     "example": "Reservei um quarto de casal."
+    },
+    {
+     "id": "w-quarto-solteiro",
+     "en": "o quarto de solteiro",
+     "es": "la habitación sencilla",
+     "example": "O quarto de solteiro é mais barato."
+    },
+    {
+     "id": "w-chave",
+     "en": "a chave",
+     "es": "la llave",
+     "example": "Onde está a chave do quarto?"
+    },
+    {
+     "id": "w-cafe-incluido",
+     "en": "o café da manhã incluído",
+     "es": "el desayuno incluido",
+     "example": "A diária tem café da manhã incluído."
+    },
+    {
+     "id": "w-andar",
+     "en": "o andar",
+     "es": "el piso",
+     "example": "O quarto fica no terceiro andar."
+    },
+    {
+     "id": "w-elevador",
+     "en": "o elevador",
+     "es": "el elevador",
+     "example": "O elevador não está funcionando."
+    },
+    {
+     "id": "w-ar",
+     "en": "o ar-condicionado",
+     "es": "el aire acondicionado",
+     "example": "O ar-condicionado não liga."
+    },
+    {
+     "id": "w-toalha",
+     "en": "a toalha",
+     "es": "la toalla",
+     "example": "Pode trazer mais uma toalha?"
+    },
+    {
+     "id": "w-hospede",
+     "en": "o hóspede",
+     "es": "el huésped",
+     "example": "O hóspede chegou à noite."
+    },
+    {
+     "id": "w-passeio",
+     "en": "o passeio",
+     "es": "el paseo, la excursión",
+     "example": "Fizemos um passeio de barco."
+    }
+   ]
+  },
+  {
+   "id": "e-reservas",
+   "kind": "expressions",
+   "title": "Reservar y resolver problemas",
+   "html": "<table><thead><tr><th>Para…</th><th>Di…</th></tr></thead><tbody><tr><td>reservar</td><td><em>Eu queria reservar um quarto para duas noites.</em></td></tr><tr><td>comprar boleto</td><td><em>Uma passagem para Salvador, por favor.</em></td></tr><tr><td>preguntar la hora de salida</td><td><em>A que horas sai o próximo ônibus?</em></td></tr><tr><td>llegar al hotel</td><td><em>Tenho uma reserva no nome de Ana Souza.</em></td></tr><tr><td>avisar un problema</td><td><em>O chuveiro não está funcionando.</em></td></tr><tr><td>preguntar qué pasó</td><td><em>O que aconteceu com o voo?</em></td></tr><tr><td>desear buen viaje</td><td><em>Boa viagem!</em></td></tr></tbody></table>"
+  },
+  {
+   "id": "s-viagem",
+   "kind": "strategy",
+   "title": "Ortografía y sonido: viagem, viajem; vim, vi",
+   "html": "<ul><li><em>a viagem</em> (el viaje) se escribe con <strong>g</strong>; <em>que vocês viajem</em> (verbo) con <strong>j</strong>. Los sustantivos en <em>-agem</em> son casi todos femeninos: <em>a passagem, a bagagem</em>.</li><li><em>vim</em> suena nasal, sin cerrar los labios; <em>vi</em> suena como en español.</li><li><em>pôde</em> (pasado, o cerrada) y <em>pode</em> (presente, o abierta) se distinguen por el acento.</li><li><em>trouxe</em> se dice «trôusse»: la x suena como s.</li></ul>",
+   "watch": [
+    {
+     "wrong": "A viajem foi ótima.",
+     "right": "A viagem foi ótima.",
+     "why": "El sustantivo se escribe con g."
+    },
+    {
+     "wrong": "Ontem ele não pode vir.",
+     "right": "Ontem ele não pôde vir.",
+     "why": "En pasado lleva acento: pôde."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Vim, vi ou dei?",
+   "instructions": "Escribe el verbo entre paréntesis en pretérito perfeito.",
+   "topic": "g-vir-ver-dar",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Eu ___ (vir) de ônibus ontem à noite.",
+     "answers": [
+      "vim"
+     ],
+     "explain": "Vir, eu: vim."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Nós ___ (ver) o mar pela primeira vez em Natal.",
+     "answers": [
+      "vimos"
+     ],
+     "explain": "Ver, nós: vimos."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "A recepcionista me ___ (dar) a chave do quarto.",
+     "answers": [
+      "deu"
+     ],
+     "explain": "Dar, ela: deu."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Meus pais ___ (vir) de avião no sábado passado.",
+     "answers": [
+      "vieram"
+     ],
+     "explain": "Vir, eles: vieram."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Você ___ (ver) o nosso voo no painel?",
+     "answers": [
+      "viu"
+     ],
+     "explain": "Ver, você: viu."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Nós ___ (vir) a pé da pousada ontem.",
+     "answers": [
+      "viemos"
+     ],
+     "explain": "Vir, nós: viemos."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Eu ___ (dar) meu documento no balcão.",
+     "answers": [
+      "dei"
+     ],
+     "explain": "Dar, eu: dei."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "O que aconteceu?",
+   "instructions": "Elige o escribe la forma correcta del pasado.",
+   "topic": "g-radical-forte",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Eu ___ (trazer) pouca bagagem.",
+     "answers": [
+      "trouxe"
+     ],
+     "explain": "Trazer: trouxe."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "O motorista ___ (dizer) que o ônibus ia atrasar.",
+     "answers": [
+      "disse"
+     ],
+     "explain": "Dizer, ele: disse."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "Ontem a Camila não ___ viajar porque estava doente.",
+     "options": [
+      "pode",
+      "pôde",
+      "pude"
+     ],
+     "answer": 1,
+     "explain": "Ella, en pasado: pôde."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Nós ___ (querer) um quarto com vista para o mar, mas não tinha.",
+     "answers": [
+      "quisemos"
+     ],
+     "explain": "Querer, nós: quisemos."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Eu só ___ do atraso no aeroporto.",
+     "options": [
+      "soubemos",
+      "sabe",
+      "soube"
+     ],
+     "answer": 2,
+     "explain": "Saber, eu: soube."
+    },
+    {
+     "id": "B6",
+     "type": "gap",
+     "prompt": "Ele ___ (pôr) a mala no carro e saiu.",
+     "answers": [
+      "pôs"
+     ],
+     "explain": "Pôr, ele: pôs."
+    },
+    {
+     "id": "B7",
+     "type": "gap",
+     "prompt": "Vocês ___ (trazer) as passagens?",
+     "answers": [
+      "trouxeram"
+     ],
+     "explain": "Trazer, vocês: trouxeram."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "De carro ou a pé?",
+   "instructions": "Elige la opción correcta.",
+   "topic": "g-transportes",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "Fomos a Belo Horizonte ___ ônibus.",
+     "options": [
+      "de",
+      "em",
+      "no"
+     ],
+     "answer": 0,
+     "explain": "Medio de transporte: de."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "A pousada é perto. Vamos ___ pé.",
+     "options": [
+      "em",
+      "a",
+      "de"
+     ],
+     "answer": 1,
+     "explain": "A pie: a pé."
+    },
+    {
+     "id": "C3",
+     "type": "choice",
+     "prompt": "Dormi muito bem ___ avião das onze.",
+     "options": [
+      "de",
+      "a",
+      "no"
+     ],
+     "answer": 2,
+     "explain": "Vehículo concreto: em + o = no."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "Chegamos tarde e descemos ___ ônibus muito cansados.",
+     "options": [
+      "do",
+      "de o",
+      "no"
+     ],
+     "answer": 0,
+     "explain": "Descer de + o = do."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Rafael viajou ___ avião para Belém.",
+     "answers": [
+      "de"
+     ],
+     "explain": "De avião."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Eles foram em trem até a praia.",
+     "answers": [
+      "Eles foram de trem até a praia."
+     ],
+     "explain": "De trem."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "A viagem foi muito largo.",
+     "answers": [
+      "A viagem foi muito longa."
+     ],
+     "explain": "Largo significa ancho; viagem es femenino: longa."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "No aeroporto",
+   "instructions": "Completa con la palabra correcta.",
+   "topic": "v-aeroporto",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "O ônibus sai da ___.",
+     "options": [
+      "poltrona",
+      "rodoviária",
+      "aeroporto"
+     ],
+     "answer": 1,
+     "explain": "La central de autobuses es a rodoviária."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "Antes de viajar, fiz a ___.",
+     "options": [
+      "parada",
+      "poltrona",
+      "mala"
+     ],
+     "answer": 2,
+     "explain": "Fazer a mala: hacer la maleta."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "O ___ para Fortaleza saiu com duas horas de atraso.",
+     "answers": [
+      "voo"
+     ],
+     "explain": "Vuelo: voo, sin acento."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "Quero uma passagem de ida e ___.",
+     "options": [
+      "volta",
+      "vinda",
+      "retorna"
+     ],
+     "answer": 0,
+     "explain": "Viaje redondo: ida e volta."
+    },
+    {
+     "id": "D5",
+     "type": "choice",
+     "prompt": "Gosto de viajar na ___ perto da janela.",
+     "options": [
+      "mala",
+      "poltrona",
+      "portão"
+     ],
+     "answer": 1,
+     "explain": "Poltrona: asiento."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Os passageiros vão ___ no portão cinco.",
+     "answers": [
+      "embarcar"
+     ],
+     "explain": "Abordar: embarcar."
+    },
+    {
+     "id": "D7",
+     "type": "fix",
+     "prompt": "Comprei o passagem ontem.",
+     "answers": [
+      "Comprei a passagem ontem."
+     ],
+     "explain": "A passagem es femenino."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "No hotel",
+   "instructions": "Completa o elige.",
+   "topic": "v-hotel",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "A ___ custa cento e cinquenta reais por noite.",
+     "options": [
+      "chave",
+      "toalha",
+      "diária"
+     ],
+     "answer": 2,
+     "explain": "Tarifa por noche: diária."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Somos um casal. Queremos um quarto de ___.",
+     "options": [
+      "casal",
+      "solteiro",
+      "andar"
+     ],
+     "answer": 0,
+     "explain": "Habitación doble: de casal."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "Meu quarto fica no segundo ___. O elevador está ali.",
+     "answers": [
+      "andar"
+     ],
+     "explain": "Piso: andar."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Perdi a ___ do quarto.",
+     "options": [
+      "diária",
+      "chave",
+      "llave"
+     ],
+     "answer": 1,
+     "explain": "Llave: chave."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Depois do banho, usei a ___.",
+     "options": [
+      "reserva",
+      "recepção",
+      "toalha"
+     ],
+     "answer": 2,
+     "explain": "Toalla: toalha."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Ficamos numa ___ pequena e simpática perto da praia. (hotel pequeño)",
+     "answers": [
+      "pousada"
+     ],
+     "explain": "Pousada."
+    },
+    {
+     "id": "E7",
+     "type": "fix",
+     "prompt": "Tenho uma reserva em o nome de Pedro.",
+     "answers": [
+      "Tenho uma reserva no nome de Pedro."
+     ],
+     "explain": "Em + o = no."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Reservas e problemas",
+   "instructions": "Elige la frase adecuada.",
+   "topic": "e-reservas",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "Quieres saber la hora de salida. Preguntas:",
+     "options": [
+      "A que horas sai o próximo ônibus?",
+      "Quanto custa a diária?",
+      "Onde você veio?"
+     ],
+     "answer": 0,
+     "explain": "Sai: sale."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "Llegas al hotel con reservación. Dices:",
+     "options": [
+      "Uma passagem para Ana.",
+      "Tenho uma reserva no nome de Ana.",
+      "Boa viagem, Ana!"
+     ],
+     "answer": 1,
+     "explain": "Reserva no nome de…"
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "Tu amigo sale de viaje. Le dices:",
+     "options": [
+      "Bom viagem!",
+      "Boa viajem!",
+      "Boa viagem!"
+     ],
+     "answer": 2,
+     "explain": "A viagem: boa, con g."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Eu ___ reservar um quarto para três noites, por favor. (querer, forma cortés)",
+     "answers": [
+      "queria",
+      "gostaria de"
+     ],
+     "explain": "Eu queria: quisiera."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "O chuveiro não está ___ (funcionar).",
+     "answers": [
+      "funcionando"
+     ],
+     "explain": "Estar + gerundio."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "«O que aconteceu com o voo?»",
+     "options": [
+      "Atrasou por causa da chuva.",
+      "Custa duzentos reais.",
+      "Fica no terceiro andar."
+     ],
+     "answer": 0,
+     "explain": "Se pregunta qué pasó."
+    },
+    {
+     "id": "F7",
+     "type": "gap",
+     "prompt": "Uma ___ para Curitiba, por favor. (boleto)",
+     "answers": [
+      "passagem"
+     ],
+     "explain": "Boleto: passagem."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la oración.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "de",
+      "vim",
+      "Eu",
+      "ônibus",
+      "ontem"
+     ],
+     "answers": [
+      "Eu vim de ônibus ontem.",
+      "Ontem eu vim de ônibus."
+     ],
+     "explain": "Vim + de + transporte."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "o",
+      "Você",
+      "passaporte",
+      "trouxe"
+     ],
+     "answers": [
+      "Você trouxe o passaporte?"
+     ],
+     "explain": "Pregunta: mismo orden que la afirmación."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "reservar",
+      "queria",
+      "quarto",
+      "um",
+      "Eu"
+     ],
+     "answers": [
+      "Eu queria reservar um quarto."
+     ],
+     "explain": "Queria + infinitivo."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "pude",
+      "no",
+      "Não",
+      "dormir",
+      "voo"
+     ],
+     "answers": [
+      "Não pude dormir no voo."
+     ],
+     "explain": "Não antes del verbo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "chave",
+      "a",
+      "me",
+      "deu",
+      "Ela"
+     ],
+     "answers": [
+      "Ela me deu a chave."
+     ],
+     "explain": "Pronombre antes del verbo."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "próximo",
+      "sai",
+      "A",
+      "horas",
+      "o",
+      "que",
+      "ônibus"
+     ],
+     "answers": [
+      "A que horas sai o próximo ônibus?"
+     ],
+     "explain": "A que horas + verbo."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Escribe en portugués.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Vine en avión.",
+     "answers": [
+      "Eu vim de avião.",
+      "Vim de avião."
+     ],
+     "explain": "Vim; de avião."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "¿Viste mi maleta?",
+     "answers": [
+      "Você viu a minha mala?",
+      "Você viu minha mala?",
+      "Viu a minha mala?",
+      "Viu minha mala?"
+     ],
+     "explain": "Você viu."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Ella dijo que no.",
+     "answers": [
+      "Ela disse que não."
+     ],
+     "explain": "Disse."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "No pudimos viajar.",
+     "answers": [
+      "Nós não pudemos viajar.",
+      "Não pudemos viajar.",
+      "A gente não pôde viajar."
+     ],
+     "explain": "Poder: pudemos."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Tengo una reservación.",
+     "answers": [
+      "Eu tenho uma reserva.",
+      "Tenho uma reserva."
+     ],
+     "explain": "Reservación: reserva."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "El viaje fue muy bueno.",
+     "answers": [
+      "A viagem foi muito boa.",
+      "A viagem foi muito legal."
+     ],
+     "explain": "A viagem, femenino."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Lee con atención: incluye temas anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Semana passada eu ___ (ir) a Salvador.",
+     "answers": [
+      "fui"
+     ],
+     "explain": "Ir, eu: fui."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Eles ___ (fazer) um passeio de barco no domingo.",
+     "answers": [
+      "fizeram"
+     ],
+     "explain": "Fazer, eles: fizeram."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "Eu ___ de viajar de trem.",
+     "options": [
+      "gosta",
+      "gosto",
+      "me gusta"
+     ],
+     "answer": 1,
+     "explain": "Gostar de: eu gosto de."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "A recepção fica ___ lado do elevador.",
+     "options": [
+      "a o",
+      "no",
+      "ao"
+     ],
+     "answer": 2,
+     "explain": "Ao lado de."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Ontem nós ___ (pôr) as malas no quarto.",
+     "answers": [
+      "pusemos"
+     ],
+     "explain": "Pôr, nós: pusemos."
+    },
+    {
+     "id": "M6",
+     "type": "fix",
+     "prompt": "Eu vou a viajar amanhã.",
+     "answers": [
+      "Eu vou viajar amanhã.",
+      "Vou viajar amanhã."
+     ],
+     "explain": "Ir + infinitivo, sin a."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Vocês ___ (dar) o documento na recepção?",
+     "answers": [
+      "deram"
+     ],
+     "explain": "Dar, vocês: deram."
+    },
+    {
+     "id": "M8",
+     "type": "fix",
+     "prompt": "Ele veu de carro.",
+     "answers": [
+      "Ele veio de carro."
+     ],
+     "explain": "Vir, ele: veio."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Cuenta tu último viaje (real o inventado), de 60 a 100 palabras: a dónde fuiste, cómo y qué viste.",
+   "targets": [
+    "pretérito perfeito irregular",
+    "medios de transporte"
+   ],
+   "checklist": [
+    "Al menos cuatro verbos irregulares (fui, vim, vi, fiz…)",
+    "Un medio de transporte con de",
+    "Algo que viste",
+    "Una opinión sobre el viaje",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "No mês passado, fui a Florianópolis com a minha irmã. Fomos de ônibus e a viagem foi longa, mas tranquila. Ficamos numa pousada pequena perto da praia. No primeiro dia, vimos o mar e fizemos um passeio de barco. Eu trouxe pouca roupa e não pude nadar na chuva. No domingo, voltei de avião. Gostei muito da cidade e quero voltar no verão."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un mensaje a un amigo contando un problema que tuviste en el aeropuerto o en el hotel (60 a 100 palabras).",
+   "targets": [
+    "vocabulario de viaje",
+    "pretérito perfeito"
+   ],
+   "checklist": [
+    "Un saludo",
+    "El problema en pasado",
+    "Lo que dijo alguien (disse)",
+    "Cómo terminó",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "Oi, Bia! Tudo bem? Ontem tive um problema no aeroporto. O meu voo atrasou quatro horas por causa da chuva. A atendente disse que não tinha outro avião. Não pude jantar com os meus primos e cheguei à pousada de madrugada. Lá, o recepcionista me deu um quarto no terceiro andar, mas o ar-condicionado não funcionou. Hoje eles trocaram o meu quarto. Agora está tudo bem! Um beijo."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Uma viagem a Ouro Preto",
+   "intro": "Lee el relato de Mariana y contesta.",
+   "paragraphs": [
+    "No feriado passado, eu e o meu primo Thiago viajamos para Ouro Preto, em Minas Gerais. Saímos de São Paulo à noite e fomos de ônibus. A viagem durou onze horas. O ônibus fez duas paradas, mas eu quase não pude dormir porque um bebê chorou muito. Thiago, ao contrário, dormiu a noite inteira com a cabeça na janela.",
+    "Chegamos à rodoviária às oito da manhã. Fomos a pé até a pousada, e foi difícil: a cidade tem muitas ladeiras e a minha mala estava pesada. Na recepção, a dona, Dona Lúcia, nos disse que o quarto ainda não estava pronto. Ela nos deu café e pão de queijo e nós esperamos no jardim. Às onze, finalmente, ela nos deu a chave. Era um quarto simples, no segundo andar, com uma vista linda das montanhas.",
+    "De tarde, fizemos um passeio pelo centro. Vimos igrejas antigas, casas coloridas e uma feira de artesanato. Thiago quis comprar um presente para a mãe dele, mas não trouxe o cartão. Eu paguei e ele me devolveu o dinheiro depois.",
+    "No domingo, um guia nos levou a uma antiga mina de ouro. Lá dentro fez frio e eu pus o casaco. Voltamos para casa na segunda-feira, cansados e felizes. A viagem de volta foi mais tranquila, e desta vez eu dormi muito bem. Já quero voltar!"
+   ],
+   "glossary": [
+    {
+     "en": "o feriado",
+     "es": "el día festivo"
+    },
+    {
+     "en": "a ladeira",
+     "es": "la cuesta"
+    },
+    {
+     "en": "pesada",
+     "es": "pesada"
+    },
+    {
+     "en": "pronto",
+     "es": "listo"
+    },
+    {
+     "en": "a feira",
+     "es": "la feria, el tianguis"
+    },
+    {
+     "en": "devolver",
+     "es": "devolver"
+    },
+    {
+     "en": "a mina",
+     "es": "la mina"
+    },
+    {
+     "en": "o casaco",
+     "es": "el abrigo"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Mariana foi a Ouro Preto de avião.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Fue en ônibus."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Por que ela quase não dormiu no ônibus?",
+     "options": [
+      "O primo falou a noite toda.",
+      "Um bebê chorou muito.",
+      "O ônibus fez muito frio."
+     ],
+     "answer": 1,
+     "explain": "Un bebé lloró."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Como eles foram até a pousada?",
+     "options": [
+      "De carro",
+      "De ônibus",
+      "A pé"
+     ],
+     "answer": 2,
+     "explain": "Fomos a pé."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "O quarto estava pronto quando eles chegaram.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Todavía no estaba listo."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "O que Thiago não trouxe?",
+     "options": [
+      "O casaco",
+      "O cartão",
+      "A mala"
+     ],
+     "answer": 1,
+     "explain": "No trajo la tarjeta."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Dentro da mina fez frio e Mariana ___ o casaco.",
+     "answers": [
+      "pôs"
+     ],
+     "explain": "Pôr, ela: pôs."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Eles voltaram para casa na segunda-feira.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Lo dice al final."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "Vimos casas de colores.",
+     "answers": [
+      "Vimos casas coloridas.",
+      "Nós vimos casas coloridas."
+     ],
+     "explain": "Coloridas."
+    }
+   ]
+  },
+  "listening": {
+   "title": "No balcão da pousada",
+   "intro": "Escucha a Rafael llegar a una pousada.",
+   "lines": [
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Boa noite! Seja bem-vindo à Pousada do Sol."
+    },
+    {
+     "who": "Rafael",
+     "voice": "buttery",
+     "text": "Boa noite! Tenho uma reserva no nome de Rafael Lima."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Deixe eu ver. Um quarto de solteiro para três noites, certo?"
+    },
+    {
+     "who": "Rafael",
+     "voice": "buttery",
+     "text": "Isso mesmo. Desculpe a hora, o meu voo atrasou."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Sem problema. Você veio de Porto Alegre?"
+    },
+    {
+     "who": "Rafael",
+     "voice": "buttery",
+     "text": "Vim, sim. E o ônibus do aeroporto demorou muito."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Você trouxe um documento com foto?"
+    },
+    {
+     "who": "Rafael",
+     "voice": "buttery",
+     "text": "Trouxe. Aqui está."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Obrigada. A sua chave é a do quarto doze, no primeiro andar."
+    },
+    {
+     "who": "Rafael",
+     "voice": "buttery",
+     "text": "O café da manhã está incluído?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Está. É das sete às dez, no jardim."
+    },
+    {
+     "who": "Rafael",
+     "voice": "buttery",
+     "text": "Ótimo. Não pude jantar. Tem algum restaurante aberto?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Tem uma lanchonete na esquina. Ela fecha à meia-noite."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Quantas noites Rafael vai ficar?",
+     "options": [
+      "Três",
+      "Duas",
+      "Doze"
+     ],
+     "answer": 0,
+     "explain": "Três noites."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Por que ele chegou tarde?",
+     "options": [
+      "Ele veio a pé.",
+      "O voo atrasou.",
+      "Ele perdeu a chave."
+     ],
+     "answer": 1,
+     "explain": "El vuelo se retrasó."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Qual é o número do quarto?",
+     "options": [
+      "Três",
+      "Sete",
+      "Doze"
+     ],
+     "answer": 2,
+     "explain": "Quarto doze."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "O café da manhã está incluído.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Camila dice que sí."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Rafael já jantou.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "No pudo cenar."
+    },
+    {
+     "id": "L6",
+     "type": "gap",
+     "prompt": "A lanchonete fica na ___.",
+     "answers": [
+      "esquina"
+     ],
+     "explain": "Esquina."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Tenho uma reserva no nome de Rafael Lima.",
+     "answers": [
+      "Tenho uma reserva no nome de Rafael Lima."
+     ],
+     "explain": "No nome de."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "O meu voo atrasou.",
+     "answers": [
+      "O meu voo atrasou."
+     ],
+     "explain": "Voo, sin acento."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Você trouxe um documento com foto?",
+     "answers": [
+      "Você trouxe um documento com foto?"
+     ],
+     "explain": "Trouxe."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Não pude jantar.",
+     "answers": [
+      "Não pude jantar."
+     ],
+     "explain": "Pude: pasado de poder."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta cómo fue tu último viaje.",
+     "questions": [
+      "Para onde você foi?",
+      "Como você foi?",
+      "O que você viu lá?"
+     ],
+     "model": "Fui para Recife. Fui de avião e a viagem foi rápida. Vi praias lindas e comi muito peixe.",
+     "checklist": [
+      "Usa fui",
+      "Transporte con de",
+      "Algo que viste"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Llega a un hotel y contesta al recepcionista.",
+     "questions": [
+      "Boa tarde! Você tem reserva?",
+      "Quantas noites você vai ficar?",
+      "Você trouxe um documento?"
+     ],
+     "model": "Boa tarde! Tenho, sim, no nome de Sofia Torres. Vou ficar duas noites. Trouxe o meu passaporte.",
+     "checklist": [
+      "Reserva no nome de",
+      "Número de noches",
+      "Respuesta con trouxe"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Explica un problema que tuviste en un viaje.",
+     "questions": [
+      "O que aconteceu?",
+      "O que você fez?",
+      "Como terminou?"
+     ],
+     "model": "O meu ônibus atrasou e eu não pude chegar na hora. Liguei para o hotel e eles disseram que estava tudo bem.",
+     "checklist": [
+      "Problema en pasado",
+      "Un verbo irregular",
+      "El final"
+     ]
+    }
+   ],
+   "repeat": [
+    "Eu vim de ônibus e vi o mar.",
+    "Boa viagem!",
+    "Você trouxe as passagens?",
+    "A que horas sai o próximo ônibus?",
+    "Não pude dormir no voo.",
+    "O avião atrasou duas horas."
+   ]
+  }
+ }
+}

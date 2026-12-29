@@ -1,0 +1,1428 @@
+{
+ "id": "pt-a1-05",
+ "level": "A1",
+ "n": 5,
+ "title": "No mercado",
+ "goals": [
+  "Pedir cosas con quero, queria y gostaria de.",
+  "Preguntar y entender precios en reales.",
+  "Expresar cantidades y usar muito correctamente.",
+  "Señalar con este, esse y aquele.",
+  "Nombrar comidas, bebidas y envases sin caer en falsos amigos."
+ ],
+ "learn": [
+  {
+   "id": "g-querer-poder",
+   "kind": "grammar",
+   "title": "Querer y poder (presente)",
+   "html": "<p>Dos verbos irregulares muy útiles para pedir cosas.</p><table><thead><tr><th>Pronombre</th><th>querer</th><th>poder</th></tr></thead><tbody><tr><td>eu</td><td>quero</td><td>posso</td></tr><tr><td>você / ele / ela</td><td>quer</td><td>pode</td></tr><tr><td>nós</td><td>queremos</td><td>podemos</td></tr><tr><td>vocês / eles / elas</td><td>querem</td><td>podem</td></tr></tbody></table><p>Para pedir con cortesía, en una tienda se usa <strong>eu queria…</strong> o <strong>eu gostaria de…</strong></p><ul><li><em>Eu queria um quilo de arroz.</em></li><li><em>Eu gostaria de um café.</em></li><li><em>Posso pagar com cartão?</em></li><li><em>Pode me dar uma sacola?</em></li></ul>",
+   "watch": [
+    {
+     "wrong": "Eu quiero um suco.",
+     "right": "Eu quero um suco.",
+     "why": "Quero, sin diptongo."
+    },
+    {
+     "wrong": "Eu puedo pagar com cartão?",
+     "right": "Eu posso pagar com cartão?",
+     "why": "La forma de eu es posso."
+    },
+    {
+     "wrong": "Eu gostaria um café.",
+     "right": "Eu gostaria de um café.",
+     "why": "Gostar siempre lleva de."
+    }
+   ]
+  },
+  {
+   "id": "g-muito-quantidade",
+   "kind": "grammar",
+   "title": "Muito y las cantidades",
+   "html": "<p><strong>Muito</strong> significa «muy» y «mucho».</p><table><thead><tr><th>Uso</th><th>¿Cambia?</th><th>Ejemplo</th></tr></thead><tbody><tr><td>muy (antes de adjetivo)</td><td>no</td><td><em>A banana está muito madura.</em></td></tr><tr><td>mucho (con verbo)</td><td>no</td><td><em>Ele come muito.</em></td></tr><tr><td>mucho/a (antes de sustantivo)</td><td>sí</td><td><em>muito arroz, muita água</em></td></tr><tr><td>muchos/as</td><td>sí</td><td><em>muitos ovos, muitas frutas</em></td></tr></tbody></table><table><thead><tr><th>Cantidad</th><th>Ejemplo</th></tr></thead><tbody><tr><td>um quilo de</td><td><em>um quilo de tomate</em></td></tr><tr><td>meio quilo de</td><td><em>meio quilo de queijo</em></td></tr><tr><td>um pouco de</td><td><em>um pouco de sal</em></td></tr><tr><td>uma dúzia de</td><td><em>uma dúzia de ovos</em></td></tr><tr><td>um litro de</td><td><em>um litro de leite</em></td></tr></tbody></table><p>Precios: <em>Quanto custa?</em> / <em>Quanto é?</em> — <em>São doze reais e cinquenta centavos.</em> Un <strong>real</strong>, dos <strong>reais</strong>.</p>",
+   "watch": [
+    {
+     "wrong": "O abacaxi é muy doce.",
+     "right": "O abacaxi é muito doce.",
+     "why": "«Muy» no existe: se dice muito."
+    },
+    {
+     "wrong": "Eu quero muito fruta.",
+     "right": "Eu quero muita fruta.",
+     "why": "Antes de sustantivo concuerda: muita."
+    },
+    {
+     "wrong": "São dez reales.",
+     "right": "São dez reais.",
+     "why": "El plural de real es reais."
+    }
+   ]
+  },
+  {
+   "id": "g-demonstrativos",
+   "kind": "grammar",
+   "title": "Este, esse, aquele",
+   "html": "<table><thead><tr><th>Distancia</th><th>Masculino</th><th>Femenino</th><th>Neutro</th></tr></thead><tbody><tr><td>cerca de mí</td><td>este / estes</td><td>esta / estas</td><td>isto</td></tr><tr><td>cerca de ti</td><td>esse / esses</td><td>essa / essas</td><td>isso</td></tr><tr><td>lejos de los dos</td><td>aquele / aqueles</td><td>aquela / aquelas</td><td>aquilo</td></tr></tbody></table><p>En el habla de Brasil se mezclan mucho <em>este</em> y <em>esse</em>. Con <em>em</em> y <em>de</em> se contraen:</p><table><thead><tr><th></th><th>este</th><th>esse</th><th>aquele</th></tr></thead><tbody><tr><td>em</td><td>neste</td><td>nesse</td><td>naquele</td></tr><tr><td>de</td><td>deste</td><td>desse</td><td>daquele</td></tr></tbody></table><p><em>Quanto custa esse queijo?</em> — <em>O que é isso?</em> — <em>Gosto daquela fruta.</em></p>",
+   "watch": [
+    {
+     "wrong": "Quero esto queijo.",
+     "right": "Quero este queijo.",
+     "why": "Con sustantivo se usa este o esse, nunca «esto»."
+    },
+    {
+     "wrong": "O que é eso?",
+     "right": "O que é isso?",
+     "why": "El neutro es isso, con dos s."
+    },
+    {
+     "wrong": "O preço de esse pão é bom.",
+     "right": "O preço desse pão é bom.",
+     "why": "de + esse = desse."
+    }
+   ]
+  },
+  {
+   "id": "v-comidas",
+   "kind": "vocab",
+   "title": "Comida",
+   "words": [
+    {
+     "id": "w-pao",
+     "en": "o pão",
+     "es": "el pan",
+     "example": "O pão está quentinho."
+    },
+    {
+     "id": "w-arroz",
+     "en": "o arroz",
+     "es": "el arroz",
+     "example": "Eu compro um quilo de arroz."
+    },
+    {
+     "id": "w-feijao",
+     "en": "o feijão",
+     "es": "el frijol",
+     "example": "No Brasil, a gente come muito feijão."
+    },
+    {
+     "id": "w-carne",
+     "en": "a carne",
+     "es": "la carne",
+     "example": "Ele não come carne."
+    },
+    {
+     "id": "w-frango",
+     "en": "o frango",
+     "es": "el pollo",
+     "example": "Quero um quilo de frango."
+    },
+    {
+     "id": "w-peixe",
+     "en": "o peixe",
+     "es": "el pescado, el pez",
+     "example": "O peixe está fresco."
+    },
+    {
+     "id": "w-queijo",
+     "en": "o queijo",
+     "es": "el queso",
+     "example": "Meio quilo de queijo, por favor."
+    },
+    {
+     "id": "w-presunto",
+     "en": "o presunto",
+     "es": "el jamón",
+     "example": "Eu queria cem gramas de presunto."
+    },
+    {
+     "id": "w-ovo",
+     "en": "o ovo",
+     "es": "el huevo",
+     "example": "Preciso de uma dúzia de ovos."
+    },
+    {
+     "id": "w-fruta",
+     "en": "a fruta",
+     "es": "la fruta",
+     "example": "As frutas estão baratas."
+    },
+    {
+     "id": "w-banana",
+     "en": "a banana",
+     "es": "el plátano",
+     "example": "A banana está madura."
+    },
+    {
+     "id": "w-abacaxi",
+     "en": "o abacaxi",
+     "es": "la piña",
+     "example": "O abacaxi é muito doce."
+    },
+    {
+     "id": "w-morango",
+     "en": "o morango",
+     "es": "la fresa",
+     "example": "Eu quero uma caixa de morangos."
+    },
+    {
+     "id": "w-alface",
+     "en": "a alface",
+     "es": "la lechuga",
+     "example": "A alface é verde."
+    },
+    {
+     "id": "w-cebola",
+     "en": "a cebola",
+     "es": "la cebolla",
+     "example": "Um quilo de cebola, por favor."
+    }
+   ]
+  },
+  {
+   "id": "v-bebidas",
+   "kind": "vocab",
+   "title": "Bebidas, envases y condimentos",
+   "words": [
+    {
+     "id": "w-agua",
+     "en": "a água",
+     "es": "el agua",
+     "example": "Uma garrafa de água, por favor."
+    },
+    {
+     "id": "w-leite",
+     "en": "o leite",
+     "es": "la leche",
+     "example": "O leite está na geladeira."
+    },
+    {
+     "id": "w-suco",
+     "en": "o suco",
+     "es": "el jugo",
+     "example": "Eu quero um suco de laranja."
+    },
+    {
+     "id": "w-cafe",
+     "en": "o café",
+     "es": "el café",
+     "example": "O café está muito forte."
+    },
+    {
+     "id": "w-sal",
+     "en": "o sal",
+     "es": "la sal",
+     "example": "Um pouco de sal."
+    },
+    {
+     "id": "w-mel",
+     "en": "o mel",
+     "es": "la miel",
+     "example": "O mel é muito bom."
+    },
+    {
+     "id": "w-acucar",
+     "en": "o açúcar",
+     "es": "el azúcar",
+     "example": "Café sem açúcar, por favor."
+    },
+    {
+     "id": "w-salsa",
+     "en": "a salsa",
+     "es": "el perejil",
+     "example": "A sopa leva salsa e cebola."
+    },
+    {
+     "id": "w-garrafa",
+     "en": "a garrafa",
+     "es": "la botella",
+     "example": "Uma garrafa de suco."
+    },
+    {
+     "id": "w-lata",
+     "en": "a lata",
+     "es": "la lata",
+     "example": "Duas latas de milho."
+    },
+    {
+     "id": "w-pacote",
+     "en": "o pacote",
+     "es": "el paquete",
+     "example": "Um pacote de café."
+    },
+    {
+     "id": "w-copo",
+     "en": "o copo",
+     "es": "el vaso",
+     "example": "Um copo de água."
+    },
+    {
+     "id": "w-xicara",
+     "en": "a xícara",
+     "es": "la taza",
+     "example": "Uma xícara de café."
+    },
+    {
+     "id": "w-taca",
+     "en": "a taça",
+     "es": "la copa",
+     "example": "Uma taça de vinho."
+    }
+   ]
+  },
+  {
+   "id": "e-comprar",
+   "kind": "expressions",
+   "title": "Comprar en el mercado",
+   "html": "<table><thead><tr><th>Para…</th><th>Di…</th></tr></thead><tbody><tr><td>que te atiendan</td><td><em>Bom dia! Pois não?</em> (lo dice quien vende)</td></tr><tr><td>pedir</td><td><em>Eu queria…</em> / <em>Me dá…, por favor.</em></td></tr><tr><td>preguntar si hay</td><td><em>Tem morango?</em></td></tr><tr><td>preguntar precio</td><td><em>Quanto custa?</em> / <em>Quanto é o quilo?</em></td></tr><tr><td>seguir la compra</td><td><em>Mais alguma coisa?</em></td></tr><tr><td>terminar</td><td><em>Só isso, obrigado.</em></td></tr><tr><td>pagar</td><td><em>Posso pagar no cartão?</em> / <em>em dinheiro</em></td></tr><tr><td>el cambio</td><td><em>Aqui está o troco.</em></td></tr></tbody></table><p><em>Me dá</em> es coloquial y muy común en Brasil.</p>",
+   "watch": [
+    {
+     "wrong": "Quanto custa el quilo?",
+     "right": "Quanto custa o quilo?",
+     "why": "El artículo es o."
+    },
+    {
+     "wrong": "Nada mais, gracias.",
+     "right": "Só isso, obrigado.",
+     "why": "Para cerrar la compra: só isso; gracias = obrigado / obrigada."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Querer y poder",
+   "instructions": "Escribe la forma correcta en presente o elige.",
+   "topic": "g-querer-poder",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Eu ___ (querer) um suco de laranja.",
+     "answers": [
+      "quero"
+     ],
+     "explain": "eu → quero."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "___ (poder, eu) pagar com cartão?",
+     "answers": [
+      "Posso"
+     ],
+     "explain": "eu → posso."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Vocês ___ (querer) café?",
+     "answers": [
+      "querem"
+     ],
+     "explain": "vocês → querem."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Nós não ___ (poder) comprar tudo.",
+     "answers": [
+      "podemos"
+     ],
+     "explain": "nós → podemos."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "A senhora ___ (poder) me dar uma sacola?",
+     "answers": [
+      "pode"
+     ],
+     "explain": "A senhora → 3.ª persona."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "Forma cortés de pedir en una loja:",
+     "options": [
+      "Eu gostaria de um bolo.",
+      "Eu gostaria um bolo.",
+      "Eu gusto um bolo."
+     ],
+     "answer": 0,
+     "explain": "gostaria de."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Eu puedo levar duas garrafas.",
+     "answers": [
+      "Eu posso levar duas garrafas.",
+      "Posso levar duas garrafas."
+     ],
+     "explain": "eu → posso."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Muito y cantidades",
+   "instructions": "Completa con muito, muita, muitos, muitas o la palabra que falta.",
+   "topic": "g-muito-quantidade",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "O café está ___ quente.",
+     "answers": [
+      "muito"
+     ],
+     "explain": "«Muy» no cambia."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Eu bebo ___ água.",
+     "answers": [
+      "muita"
+     ],
+     "explain": "Água es femenino."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Tem ___ ovos na geladeira.",
+     "answers": [
+      "muitos"
+     ],
+     "explain": "Ovos: masculino plural."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Nesta feira tem ___ frutas.",
+     "answers": [
+      "muitas"
+     ],
+     "explain": "Frutas: femenino plural."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "Quero um quilo ___ tomate.",
+     "answers": [
+      "de"
+     ],
+     "explain": "um quilo de."
+    },
+    {
+     "id": "B6",
+     "type": "gap",
+     "prompt": "O quilo custa oito ___. (plural de real)",
+     "answers": [
+      "reais"
+     ],
+     "explain": "real → reais."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "O mel é muy bom.",
+     "answers": [
+      "O mel é muito bom."
+     ],
+     "explain": "«Muy» = muito."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Demostrativos",
+   "instructions": "Elige o completa.",
+   "topic": "g-demonstrativos",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "___ banana aqui na minha mão está madura.",
+     "options": [
+      "Esta",
+      "Este",
+      "Isto"
+     ],
+     "answer": 0,
+     "explain": "Femenino, cerca de mí."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "___ que você tem aí? É um abacaxi?",
+     "options": [
+      "O que é isso",
+      "O que é esses",
+      "O que é eso"
+     ],
+     "answer": 0,
+     "explain": "Neutro: isso."
+    },
+    {
+     "id": "C3",
+     "type": "choice",
+     "prompt": "___ queijo lá no fundo é muito caro.",
+     "options": [
+      "Aquele",
+      "Aquela",
+      "Aquilo"
+     ],
+     "answer": 0,
+     "explain": "Lejos, masculino."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Eu compro pão ___ (em + aquela) padaria.",
+     "answers": [
+      "naquela"
+     ],
+     "explain": "em + aquela = naquela."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Não tem leite ___ (em + este) mercado.",
+     "answers": [
+      "neste"
+     ],
+     "explain": "em + este = neste."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "Eu gosto ___ (de + esse) suco.",
+     "answers": [
+      "desse"
+     ],
+     "explain": "de + esse = desse."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Quanto custa esto queijo?",
+     "answers": [
+      "Quanto custa este queijo?",
+      "Quanto custa esse queijo?"
+     ],
+     "explain": "Ante sustantivo: este o esse."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "La comida",
+   "instructions": "Elige la palabra correcta.",
+   "topic": "v-comidas",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "No sanduíche tem queijo e ___ (jamón).",
+     "options": [
+      "presunto",
+      "polvo",
+      "frango"
+     ],
+     "answer": 0,
+     "explain": "Presunto = jamón."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "O Brasil come arroz com ___.",
+     "options": [
+      "feijão",
+      "alface",
+      "morango"
+     ],
+     "answer": 0,
+     "explain": "Arroz e feijão."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "Qual é uma fruta?",
+     "options": [
+      "O abacaxi",
+      "O frango",
+      "A cebola"
+     ],
+     "answer": 0,
+     "explain": "Abacaxi = piña."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Para a salada, eu compro uma ___ (lechuga).",
+     "answers": [
+      "alface"
+     ],
+     "explain": "Lechuga = a alface."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Preciso de uma dúzia de ___ (huevos).",
+     "answers": [
+      "ovos"
+     ],
+     "explain": "o ovo → os ovos."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "A vitamina é de ___ (fresa) com leite.",
+     "answers": [
+      "morango"
+     ],
+     "explain": "Fresa = morango."
+    },
+    {
+     "id": "D7",
+     "type": "fix",
+     "prompt": "Eu quero um quilo de pollo.",
+     "answers": [
+      "Eu quero um quilo de frango.",
+      "Quero um quilo de frango."
+     ],
+     "explain": "Pollo (comida) = frango."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Bebidas y envases",
+   "instructions": "Completa o elige.",
+   "topic": "v-bebidas",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Uma ___ de café, por favor.",
+     "options": [
+      "xícara",
+      "lata de leite",
+      "garrafa de sal"
+     ],
+     "answer": 0,
+     "explain": "El café se sirve en xícara."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Para beber água, eu uso um ___.",
+     "options": [
+      "copo",
+      "pacote",
+      "quilo"
+     ],
+     "answer": 0,
+     "explain": "Copo = vaso."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Uma ___ de vinho.",
+     "options": [
+      "taça",
+      "salsa",
+      "dúzia"
+     ],
+     "answer": 0,
+     "explain": "Taça = copa."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Em português, «a salsa» é…",
+     "options": [
+      "perejil",
+      "salsa picante",
+      "salchicha"
+     ],
+     "answer": 0,
+     "explain": "Falso amigo."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "___ (la) leite está frio. (artículo)",
+     "answers": [
+      "O"
+     ],
+     "explain": "Leite es masculino."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Um pouco de ___ (miel) no pão.",
+     "answers": [
+      "mel"
+     ],
+     "explain": "Miel = o mel."
+    },
+    {
+     "id": "E7",
+     "type": "fix",
+     "prompt": "A sal está na mesa.",
+     "answers": [
+      "O sal está na mesa."
+     ],
+     "explain": "Sal es masculino en portugués."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "En el mercado",
+   "instructions": "Completa el diálogo.",
+   "topic": "e-comprar",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Quanto ___ o quilo de carne? (verbo custar)",
+     "answers": [
+      "custa"
+     ],
+     "explain": "o quilo → custa."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Eu ___ um pacote de café, por favor. (forma cortés de querer)",
+     "answers": [
+      "queria"
+     ],
+     "explain": "Eu queria = quisiera."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "O vendedor pergunta: «Mais alguma coisa?». Você responde:",
+     "options": [
+      "Não, só isso.",
+      "De nada.",
+      "Pois não?"
+     ],
+     "answer": 0,
+     "explain": "Só isso."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "Para saludar al cliente, el vendedor dice:",
+     "options": [
+      "Pois não?",
+      "Até logo!",
+      "Desculpe!"
+     ],
+     "answer": 0,
+     "explain": "Pois não = ¿qué se le ofrece?"
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Posso pagar em ___? (efectivo)",
+     "answers": [
+      "dinheiro"
+     ],
+     "explain": "Em dinheiro = en efectivo."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "Aqui está o ___. (el cambio que te devuelven)",
+     "answers": [
+      "troco"
+     ],
+     "explain": "O troco."
+    },
+    {
+     "id": "F7",
+     "type": "gap",
+     "prompt": "___ morango hoje? (¿hay?)",
+     "answers": [
+      "Tem"
+     ],
+     "explain": "Tem = hay."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Ordena las palabras para formar la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "um",
+      "queria",
+      "de",
+      "eu",
+      "leite",
+      "litro"
+     ],
+     "answers": [
+      "Eu queria um litro de leite."
+     ],
+     "explain": "Eu queria + cantidad + de."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "custa",
+      "quanto",
+      "abacaxi",
+      "o",
+      "?"
+     ],
+     "answers": [
+      "Quanto custa o abacaxi?"
+     ],
+     "explain": "Quanto custa + artículo."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "pagar",
+      "posso",
+      "cartão",
+      "com",
+      "?"
+     ],
+     "answers": [
+      "Posso pagar com cartão?"
+     ],
+     "explain": "Posso + infinitivo."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "caro",
+      "muito",
+      "queijo",
+      "está",
+      "esse"
+     ],
+     "answers": [
+      "Esse queijo está muito caro.",
+      "Está muito caro esse queijo."
+     ],
+     "explain": "muito + adjetivo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "muitas",
+      "têm",
+      "eles",
+      "frutas"
+     ],
+     "answers": [
+      "Eles têm muitas frutas."
+     ],
+     "explain": "muitas + sustantivo."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "não",
+      "carne",
+      "como",
+      "eu"
+     ],
+     "answers": [
+      "Eu não como carne."
+     ],
+     "explain": "não antes del verbo."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al portugués",
+   "instructions": "Traduce las frases.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Quisiera medio kilo de queso.",
+     "answers": [
+      "Eu queria meio quilo de queijo.",
+      "Queria meio quilo de queijo.",
+      "Eu gostaria de meio quilo de queijo.",
+      "Gostaria de meio quilo de queijo."
+     ],
+     "explain": "meio quilo de."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "¿Cuánto cuesta la leche?",
+     "answers": [
+      "Quanto custa o leite?",
+      "Quanto é o leite?"
+     ],
+     "explain": "O leite."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "La piña está muy dulce.",
+     "answers": [
+      "O abacaxi está muito doce."
+     ],
+     "explain": "Abacaxi es masculino."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "¿Puedo pagar en efectivo?",
+     "answers": [
+      "Posso pagar em dinheiro?",
+      "Eu posso pagar em dinheiro?"
+     ],
+     "explain": "em dinheiro."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "No queremos carne.",
+     "answers": [
+      "Não queremos carne.",
+      "Nós não queremos carne.",
+      "A gente não quer carne."
+     ],
+     "explain": "queremos / a gente quer."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "¿Qué es eso?",
+     "answers": [
+      "O que é isso?",
+      "O que é isto?",
+      "Que é isso?"
+     ],
+     "explain": "Neutro: isso."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Mezcla de la unidad y de las anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "Onde ___ o mercado?",
+     "options": [
+      "fica",
+      "quer",
+      "sou"
+     ],
+     "answer": 0,
+     "explain": "Ubicación → fica."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "A feira é ___ (em + a) praça.",
+     "answers": [
+      "na"
+     ],
+     "explain": "em + a = na."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "___ uma padaria perto da minha casa. (hay)",
+     "answers": [
+      "Tem",
+      "Há"
+     ],
+     "explain": "Tem / há = hay."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Minha mãe ___ (comprar) frutas no sábado.",
+     "answers": [
+      "compra"
+     ],
+     "explain": "ela → compra."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "Eu ___ café da manhã às sete horas.",
+     "options": [
+      "tomo",
+      "estou",
+      "fico"
+     ],
+     "answer": 0,
+     "explain": "tomar café da manhã."
+    },
+    {
+     "id": "M6",
+     "type": "gap",
+     "prompt": "Meu pai tem cinquenta ___. (años)",
+     "answers": [
+      "anos"
+     ],
+     "explain": "Edad con ter."
+    },
+    {
+     "id": "M7",
+     "type": "fix",
+     "prompt": "Nós queremos muito água.",
+     "answers": [
+      "Nós queremos muita água.",
+      "Queremos muita água."
+     ],
+     "explain": "muita água."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Mi hermana no come huevo.",
+     "answers": [
+      "Minha irmã não come ovo.",
+      "A minha irmã não come ovo.",
+      "Minha irmã não come ovos.",
+      "A minha irmã não come ovos."
+     ],
+     "explain": "o ovo."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe tu lista y lo que pides en el mercado (30 a 60 palabras), con cantidades.",
+   "targets": [
+    "querer",
+    "cantidades"
+   ],
+   "checklist": [
+    "Empieza con un saludo",
+    "Usa eu queria o eu quero",
+    "Al menos tres cantidades con de",
+    "Pregunta un precio",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "Bom dia! Eu queria um quilo de tomate, meio quilo de queijo e uma dúzia de ovos, por favor. Também quero um litro de leite. Quanto custa o abacaxi? Muito caro! Só isso, obrigada."
+  },
+  {
+   "id": "W2",
+   "prompt": "Cuenta qué comes y bebes normalmente (30 a 60 palabras).",
+   "targets": [
+    "muito / muita",
+    "comida y bebida"
+   ],
+   "checklist": [
+    "Di qué tomas en la mañana",
+    "Di qué comes en el almuerzo",
+    "Usa muito o muita",
+    "Di una cosa que no comes",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "De manhã, eu tomo café com leite e como pão com queijo. No almoço, como arroz, feijão, frango e muita salada. Bebo muita água e, às vezes, suco de laranja. Eu não como peixe. À noite, como pouco."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Sábado de feira",
+   "intro": "Lee sobre el mercado callejero de los sábados y responde.",
+   "paragraphs": [
+    "Todo sábado, o senhor João vai à feira do seu bairro, em Belo Horizonte. A feira fica numa rua grande, perto da igreja. Ali tem frutas, verduras, queijo, peixe e muita gente.",
+    "Primeiro, ele compra frutas na barraca da dona Rosa. Ele quer meio quilo de morango, um abacaxi e uma dúzia de bananas. O abacaxi custa cinco reais e está muito doce.",
+    "Depois, ele compra um queijo de Minas. É um queijo branco e muito gostoso. O quilo custa quarenta reais, mas o senhor João leva só meio quilo.",
+    "No final, ele toma um copo de caldo de cana e come um pastel de carne. Sua esposa, Lúcia, prefere o pastel de queijo, mas hoje ela está em casa. Ele leva dois pastéis para ela."
+   ],
+   "glossary": [
+    {
+     "en": "a feira",
+     "es": "el mercado callejero"
+    },
+    {
+     "en": "muita gente",
+     "es": "mucha gente"
+    },
+    {
+     "en": "a barraca",
+     "es": "el puesto"
+    },
+    {
+     "en": "gostoso",
+     "es": "sabroso"
+    },
+    {
+     "en": "levar",
+     "es": "llevar"
+    },
+    {
+     "en": "o caldo de cana",
+     "es": "el jugo de caña"
+    },
+    {
+     "en": "o pastel",
+     "es": "una empanada frita"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Quando o senhor João vai à feira?",
+     "options": [
+      "No sábado",
+      "No domingo",
+      "Na segunda-feira"
+     ],
+     "answer": 0,
+     "explain": "Todo sábado."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Onde fica a feira?",
+     "options": [
+      "Perto da igreja",
+      "Em frente ao banco",
+      "Longe do bairro"
+     ],
+     "answer": 0,
+     "explain": "Cerca de la iglesia."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Ele compra um quilo de morango.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Compra medio kilo."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Quanto custa o abacaxi?",
+     "options": [
+      "Cinco reais",
+      "Quinze reais",
+      "Quarenta reais"
+     ],
+     "answer": 0,
+     "explain": "Cinco reais."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "O queijo de Minas é branco.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Lo dice el texto."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "O quilo de queijo custa quarenta ___.",
+     "answers": [
+      "reais"
+     ],
+     "explain": "Plural de real."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Para quem são os dois pastéis?",
+     "options": [
+      "Para Lúcia",
+      "Para dona Rosa",
+      "Para o vendedor"
+     ],
+     "answer": 0,
+     "explain": "Para su esposa."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "La piña está muy dulce.",
+     "answers": [
+      "O abacaxi está muito doce."
+     ],
+     "explain": "muito doce."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Na padaria",
+   "intro": "Mariana compra en la panadería de su barrio.",
+   "lines": [
+    {
+     "who": "Seu Pedro",
+     "voice": "buttery",
+     "text": "Bom dia! Pois não?"
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Bom dia! Eu queria seis pães, por favor."
+    },
+    {
+     "who": "Seu Pedro",
+     "voice": "buttery",
+     "text": "Claro. Mais alguma coisa?"
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Tem leite?"
+    },
+    {
+     "who": "Seu Pedro",
+     "voice": "buttery",
+     "text": "Tem, sim. Quantos litros a senhora quer?"
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Um litro só. E quanto custa esse bolo?"
+    },
+    {
+     "who": "Seu Pedro",
+     "voice": "buttery",
+     "text": "Esse bolo de laranja custa vinte reais."
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Hum, está muito bonito. Vou levar."
+    },
+    {
+     "who": "Seu Pedro",
+     "voice": "buttery",
+     "text": "Mais alguma coisa?"
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Não, só isso. Posso pagar no cartão?"
+    },
+    {
+     "who": "Seu Pedro",
+     "voice": "buttery",
+     "text": "Pode, sim. São trinta e dois reais."
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Aqui está. Obrigada!"
+    },
+    {
+     "who": "Seu Pedro",
+     "voice": "buttery",
+     "text": "De nada. Bom dia para a senhora!"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Quantos pães Mariana quer?",
+     "options": [
+      "Dois",
+      "Seis",
+      "Dez"
+     ],
+     "answer": 1,
+     "explain": "Seis pães."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Quantos litros de leite ela compra?",
+     "options": [
+      "Um",
+      "Dois",
+      "Três"
+     ],
+     "answer": 0,
+     "explain": "Um litro só."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "O bolo é de…",
+     "options": [
+      "laranja",
+      "banana",
+      "morango"
+     ],
+     "answer": 0,
+     "explain": "Bolo de laranja."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Quanto custa o bolo?",
+     "options": [
+      "Doze reais",
+      "Vinte reais",
+      "Trinta reais"
+     ],
+     "answer": 1,
+     "explain": "Vinte reais."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Mariana paga em dinheiro.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Paga con tarjeta."
+    },
+    {
+     "id": "L6",
+     "type": "gap",
+     "prompt": "São trinta e dois ___.",
+     "answers": [
+      "reais"
+     ],
+     "explain": "Reais."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Eu queria seis pães, por favor.",
+     "answers": [
+      "Eu queria seis pães, por favor."
+     ],
+     "explain": "Pão → pães."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Mais alguma coisa?",
+     "answers": [
+      "Mais alguma coisa?"
+     ],
+     "explain": "Frase del vendedor."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Quanto custa esse bolo?",
+     "answers": [
+      "Quanto custa esse bolo?"
+     ],
+     "explain": "Preguntar precio."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Posso pagar no cartão?",
+     "answers": [
+      "Posso pagar no cartão?"
+     ],
+     "explain": "No cartão = con tarjeta."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Haz tu pedido en una panadería.",
+     "questions": [
+      "Bom dia! Pois não?",
+      "Mais alguma coisa?",
+      "Como você quer pagar?"
+     ],
+     "model": "Bom dia! Eu queria quatro pães e um litro de leite, por favor. Só isso. Posso pagar em dinheiro?",
+     "checklist": [
+      "Saluda",
+      "Usa eu queria",
+      "Di cómo pagas"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Pregunta precios en un puesto de frutas y decide.",
+     "questions": [
+      "Olá! O que o senhor quer?",
+      "O morango está muito bom hoje.",
+      "Quer levar?"
+     ],
+     "model": "Olá! Quanto custa o quilo de morango? E esse abacaxi? Está um pouco caro. Eu quero meio quilo de morango, por favor.",
+     "checklist": [
+      "Pregunta quanto custa",
+      "Usa este o esse",
+      "Pide una cantidad"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Cuenta qué comidas y bebidas te gustan o tomas cada día.",
+     "questions": [
+      "O que você come de manhã?",
+      "O que você bebe no almoço?",
+      "Você come muita fruta?"
+     ],
+     "model": "De manhã, como pão e ovo e tomo café. No almoço, bebo água. Sim, eu como muita fruta.",
+     "checklist": [
+      "Menciona tres comidas",
+      "Menciona una bebida",
+      "Usa muito o muita"
+     ]
+    }
+   ],
+   "repeat": [
+    "Eu queria um quilo de feijão.",
+    "Quanto custa o pão de queijo?",
+    "Mais alguma coisa?",
+    "Não, só isso, obrigado.",
+    "O leite e o mel estão na mesa.",
+    "São muitos reais por esse abacaxi!"
+   ]
+  }
+ }
+}

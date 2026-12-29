@@ -1,0 +1,7488 @@
+{
+ "id": "more-a2",
+ "title": "Más práctica · A2",
+ "desc": "Ejercicios extra de cada unidad de A2.",
+ "home": "a2",
+ "intro": "Un tema por cada parte de la unidad. Cada práctica trae TODOS los ejercicios del tema: primero los que fallaste, luego los nuevos.",
+ "sets": [
+  {
+   "id": "mp-pt-a2-01-1",
+   "level": "A2",
+   "group": "Unidad 1 · De viagem",
+   "title": "Pasado de vir, ver y dar",
+   "intro": "Tres irregulares para contar viajes: vir (venir), ver (ver) y dar (dar). No confundas vimos (vimos) con viemos (vinimos).",
+   "watch": [
+    {
+     "wrong": "Eu vine de táxi.",
+     "right": "Eu vim de táxi.",
+     "why": "«Vine» es vim."
+    },
+    {
+     "wrong": "Nós vimos aqui de trem ontem.",
+     "right": "Nós viemos aqui de trem ontem.",
+     "why": "«Vinimos» es viemos."
+    },
+    {
+     "wrong": "Ela dio uma gorjeta.",
+     "right": "Ela deu uma gorjeta.",
+     "why": "Dar: ela deu."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-01-1-1",
+     "type": "gap",
+     "prompt": "Ontem eu ___ o pôr do sol na praia. (ver)",
+     "answers": [
+      "vi"
+     ],
+     "explain": "Ver en pasado, eu: vi."
+    },
+    {
+     "id": "mp-pt-a2-01-1-2",
+     "type": "gap",
+     "prompt": "Nós ___ uma volta pelo centro antes do jantar. (dar)",
+     "answers": [
+      "demos"
+     ],
+     "explain": "Dar en pasado, nós: demos."
+    },
+    {
+     "id": "mp-pt-a2-01-1-3",
+     "type": "fix",
+     "prompt": "Os turistas vinieram de muito longe.",
+     "answers": [
+      "Os turistas vieram de muito longe."
+     ],
+     "explain": "La forma correcta es vieram."
+    },
+    {
+     "id": "mp-pt-a2-01-1-4",
+     "type": "gap",
+     "prompt": "Eu ___ o meu endereço ao taxista. (dar)",
+     "answers": [
+      "dei"
+     ],
+     "explain": "Dar en pasado, eu: dei."
+    },
+    {
+     "id": "mp-pt-a2-01-1-5",
+     "type": "choice",
+     "prompt": "Ele ___ a torre de longe e tirou uma foto.",
+     "explain": "Ver: ele viu; veio es de vir.",
+     "options": [
+      "veio",
+      "vio",
+      "viu"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-pt-a2-01-1-6",
+     "type": "choice",
+     "prompt": "Nós ___ de carro porque as passagens de avião estavam caras.",
+     "explain": "Viemos es «vinimos»; vimos es «vimos».",
+     "options": [
+      "viemos",
+      "vimos",
+      "vieram"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-pt-a2-01-1-7",
+     "type": "fix",
+     "prompt": "Eu vio as montanhas pela janela.",
+     "answers": [
+      "Eu vi as montanhas pela janela.",
+      "Vi as montanhas pela janela."
+     ],
+     "explain": "La forma de eu es vi, sin o."
+    },
+    {
+     "id": "mp-pt-a2-01-1-8",
+     "type": "gap",
+     "prompt": "Eu ___ de Curitiba no sábado passado. (vir)",
+     "answers": [
+      "vim"
+     ],
+     "explain": "Vir en pasado, eu: vim."
+    },
+    {
+     "id": "mp-pt-a2-01-1-9",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vimos",
+      "o",
+      "não",
+      "na",
+      "lista",
+      "nome",
+      "Nós",
+      "nosso"
+     ],
+     "answers": [
+      "Nós não vimos o nosso nome na lista."
+     ],
+     "explain": "Não va antes del verbo."
+    },
+    {
+     "id": "mp-pt-a2-01-1-10",
+     "type": "translate",
+     "prompt": "¿Viste el mar?",
+     "answers": [
+      "Você viu o mar?",
+      "Tu viste o mar?"
+     ],
+     "explain": "En Brasil: você viu."
+    },
+    {
+     "id": "mp-pt-a2-01-1-11",
+     "type": "gap",
+     "prompt": "A guia ___ um mapa para cada turista. (dar)",
+     "answers": [
+      "deu"
+     ],
+     "explain": "Dar en pasado, ela: deu."
+    },
+    {
+     "id": "mp-pt-a2-01-1-12",
+     "type": "gap",
+     "prompt": "A gente ___ muitos golfinhos durante o passeio de barco. (ver)",
+     "answers": [
+      "viu"
+     ],
+     "explain": "Con a gente se usa la forma de ele."
+    },
+    {
+     "id": "mp-pt-a2-01-1-13",
+     "type": "choice",
+     "prompt": "Você ___ sozinho para o Rio?",
+     "explain": "Con você: veio.",
+     "options": [
+      "vim",
+      "viemos",
+      "veio"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-pt-a2-01-1-14",
+     "type": "gap",
+     "prompt": "O motorista ___ atrás de nós correndo com a minha mochila. (vir)",
+     "answers": [
+      "veio"
+     ],
+     "explain": "Vir en pasado, ele: veio."
+    },
+    {
+     "id": "mp-pt-a2-01-1-15",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "buscar",
+      "irmão",
+      "rodoviária",
+      "veio",
+      "me",
+      "na",
+      "Meu"
+     ],
+     "answers": [
+      "Meu irmão veio me buscar na rodoviária."
+     ],
+     "explain": "Vir + infinitivo sin preposición."
+    },
+    {
+     "id": "mp-pt-a2-01-1-16",
+     "type": "gap",
+     "prompt": "Vocês ___ a placa na entrada da cidade? (ver)",
+     "answers": [
+      "viram"
+     ],
+     "explain": "Ver en pasado, vocês: viram."
+    },
+    {
+     "id": "mp-pt-a2-01-1-17",
+     "type": "choice",
+     "prompt": "As recepcionistas ___ as chaves aos hóspedes.",
+     "explain": "Dar, plural: deram.",
+     "options": [
+      "daram",
+      "deram",
+      "deu"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-pt-a2-01-1-18",
+     "type": "fix",
+     "prompt": "Eu vine de ônibus de São Paulo.",
+     "answers": [
+      "Eu vim de ônibus de São Paulo.",
+      "Vim de ônibus de São Paulo."
+     ],
+     "explain": "«Vine» se dice vim."
+    },
+    {
+     "id": "mp-pt-a2-01-1-19",
+     "type": "gap",
+     "prompt": "Meus primos ___ de Manaus para o casamento. (vir)",
+     "answers": [
+      "vieram"
+     ],
+     "explain": "Vir en pasado, eles: vieram."
+    },
+    {
+     "id": "mp-pt-a2-01-1-20",
+     "type": "translate",
+     "prompt": "Vine en avión.",
+     "answers": [
+      "Eu vim de avião.",
+      "Vim de avião."
+     ],
+     "explain": "Vine = vim; en avión = de avião."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-01-2",
+   "level": "A2",
+   "group": "Unidad 1 · De viagem",
+   "title": "Raíces fuertes: dizer, trazer, poder, querer, saber, pôr",
+   "intro": "Estos verbos cambian la raíz en el pretérito perfeito. En varios, eu y ele tienen la misma forma.",
+   "watch": [
+    {
+     "wrong": "Eu trazi o passaporte.",
+     "right": "Eu trouxe o passaporte.",
+     "why": "Trazer es irregular: trouxe."
+    },
+    {
+     "wrong": "Ele não pude vir.",
+     "right": "Ele não pôde vir.",
+     "why": "Ele: pôde; eu: pude."
+    },
+    {
+     "wrong": "Ela ponhou a mala ali.",
+     "right": "Ela pôs a mala ali.",
+     "why": "Pôr: ele pôs."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-01-2-1",
+     "type": "gap",
+     "prompt": "Onde você ___ os documentos? (pôr)",
+     "answers": [
+      "pôs"
+     ],
+     "explain": "Pôr en pasado, você: pôs."
+    },
+    {
+     "id": "mp-pt-a2-01-2-2",
+     "type": "choice",
+     "prompt": "A recepcionista não ___ responder à pergunta.",
+     "explain": "Saber, ela: soube.",
+     "options": [
+      "soube",
+      "sabeu",
+      "soubi"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-pt-a2-01-2-3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "celular",
+      "o",
+      "trouxe",
+      "carregador",
+      "Você",
+      "do"
+     ],
+     "answers": [
+      "Você trouxe o carregador do celular?"
+     ],
+     "explain": "Trazer en pasado: trouxe."
+    },
+    {
+     "id": "mp-pt-a2-01-2-4",
+     "type": "gap",
+     "prompt": "O piloto ___ que o voo ia atrasar. (dizer)",
+     "answers": [
+      "disse"
+     ],
+     "explain": "Dizer en pasado: disse."
+    },
+    {
+     "id": "mp-pt-a2-01-2-5",
+     "type": "translate",
+     "prompt": "¿Qué dijo el conductor?",
+     "answers": [
+      "O que o motorista disse?",
+      "O que foi que o motorista disse?",
+      "O que disse o motorista?"
+     ],
+     "explain": "Dijo = disse."
+    },
+    {
+     "id": "mp-pt-a2-01-2-6",
+     "type": "gap",
+     "prompt": "Eles não ___ ficar naquela pousada. (querer)",
+     "answers": [
+      "quiseram"
+     ],
+     "explain": "Querer, plural: quiseram, con s."
+    },
+    {
+     "id": "mp-pt-a2-01-2-7",
+     "type": "gap",
+     "prompt": "Eu não ___ fechar a mala: estava cheia demais. (poder)",
+     "answers": [
+      "pude"
+     ],
+     "explain": "Poder en pasado, eu: pude."
+    },
+    {
+     "id": "mp-pt-a2-01-2-8",
+     "type": "fix",
+     "prompt": "O porteiro diz ontem que não tinha vaga.",
+     "answers": [
+      "O porteiro disse ontem que não tinha vaga."
+     ],
+     "explain": "Ontem pide pasado: disse."
+    },
+    {
+     "id": "mp-pt-a2-01-2-9",
+     "type": "translate",
+     "prompt": "No pude dormir en el autobús.",
+     "answers": [
+      "Eu não pude dormir no ônibus.",
+      "Eu não consegui dormir no ônibus.",
+      "Não pude dormir no ônibus.",
+      "Não consegui dormir no ônibus."
+     ],
+     "explain": "No pude = não pude."
+    },
+    {
+     "id": "mp-pt-a2-01-2-10",
+     "type": "fix",
+     "prompt": "Nós podimos trocar as passagens.",
+     "answers": [
+      "Nós pudemos trocar as passagens.",
+      "Pudemos trocar as passagens."
+     ],
+     "explain": "Poder, nós: pudemos."
+    },
+    {
+     "id": "mp-pt-a2-01-2-11",
+     "type": "choice",
+     "prompt": "Ontem a Marina não ___ embarcar sem o documento.",
+     "explain": "Pôde (con acento) es pasado; pode es presente.",
+     "options": [
+      "pode",
+      "pude",
+      "pôde"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-pt-a2-01-2-12",
+     "type": "gap",
+     "prompt": "Nós ___ adeus aos amigos na estação. (dizer)",
+     "answers": [
+      "dissemos"
+     ],
+     "explain": "Dizer, nós: dissemos."
+    },
+    {
+     "id": "mp-pt-a2-01-2-13",
+     "type": "choice",
+     "prompt": "Os hóspedes ___ que o café estava ótimo.",
+     "explain": "Disseram se escribe con ss.",
+     "options": [
+      "diseram",
+      "disseram",
+      "dizeram"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-pt-a2-01-2-14",
+     "type": "gap",
+     "prompt": "Nós só ___ do atraso no aeroporto. (saber)",
+     "answers": [
+      "soubemos"
+     ],
+     "explain": "Saber en pasado, nós: soubemos."
+    },
+    {
+     "id": "mp-pt-a2-01-2-15",
+     "type": "gap",
+     "prompt": "Vocês ___ protetor solar para a viagem? (trazer)",
+     "answers": [
+      "trouxeram"
+     ],
+     "explain": "Trazer, plural: trouxeram."
+    },
+    {
+     "id": "mp-pt-a2-01-2-16",
+     "type": "gap",
+     "prompt": "Eu ___ a toalha na cadeira e fui tomar banho. (pôr)",
+     "answers": [
+      "pus"
+     ],
+     "explain": "Pôr, eu: pus."
+    },
+    {
+     "id": "mp-pt-a2-01-2-17",
+     "type": "choice",
+     "prompt": "Eu ___ reservar o quarto, mas o site não funcionou.",
+     "explain": "Querer, eu: quis, con s.",
+     "options": [
+      "quiz",
+      "quis",
+      "quisei"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-pt-a2-01-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "bilhete",
+      "dentro",
+      "o",
+      "Ela",
+      "pôs",
+      "bolso",
+      "do"
+     ],
+     "answers": [
+      "Ela pôs o bilhete dentro do bolso."
+     ],
+     "explain": "Pôs es el pasado de pôr."
+    },
+    {
+     "id": "mp-pt-a2-01-2-19",
+     "type": "fix",
+     "prompt": "Eu trazi muita bagagem.",
+     "answers": [
+      "Eu trouxe muita bagagem.",
+      "Trouxe muita bagagem."
+     ],
+     "explain": "Trazer: eu trouxe."
+    },
+    {
+     "id": "mp-pt-a2-01-2-20",
+     "type": "gap",
+     "prompt": "Eu ___ uma lembrança de Salvador para você. (trazer)",
+     "answers": [
+      "trouxe"
+     ],
+     "explain": "Trazer, eu: trouxe."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-01-3",
+   "level": "A2",
+   "group": "Unidad 1 · De viagem",
+   "title": "Transporte, aeropuerto y hotel",
+   "intro": "Para el medio de transporte usa de sin artículo (de ônibus), pero a pé. Con un vehículo concreto usa no / na.",
+   "watch": [
+    {
+     "wrong": "Vou em a pé.",
+     "right": "Vou a pé.",
+     "why": "A pie es a pé."
+    },
+    {
+     "wrong": "O viagem foi longo.",
+     "right": "A viagem foi longa.",
+     "why": "Viagem es femenino."
+    },
+    {
+     "wrong": "Quero um quarto por duas noites.",
+     "right": "Quero um quarto para duas noites.",
+     "why": "La duración de la reserva se pide con para."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-01-3-1",
+     "type": "gap",
+     "prompt": "Quero uma passagem de ida e ___ para Recife. (regreso)",
+     "answers": [
+      "volta"
+     ],
+     "explain": "Ida e volta = viaje redondo."
+    },
+    {
+     "id": "mp-pt-a2-01-3-2",
+     "type": "translate",
+     "prompt": "Perdí mi maleta en el aeropuerto.",
+     "answers": [
+      "Eu perdi a minha mala no aeroporto.",
+      "Eu perdi minha mala no aeroporto.",
+      "Perdi a minha mala no aeroporto.",
+      "Perdi minha mala no aeroporto."
+     ],
+     "explain": "La maleta es a mala."
+    },
+    {
+     "id": "mp-pt-a2-01-3-3",
+     "type": "choice",
+     "prompt": "Espero que vocês ___ bem!",
+     "explain": "El verbo se escribe con j: viajem.",
+     "options": [
+      "viagem",
+      "viajam",
+      "viajem"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-pt-a2-01-3-4",
+     "type": "gap",
+     "prompt": "A ___ do quarto custa duzentos reais. (precio por noche, sustantivo femenino)",
+     "answers": [
+      "diária"
+     ],
+     "explain": "La diária es la tarifa por día."
+    },
+    {
+     "id": "mp-pt-a2-01-3-5",
+     "type": "gap",
+     "prompt": "O voo está com ___ de duas horas. (retraso)",
+     "answers": [
+      "atraso"
+     ],
+     "explain": "Retraso = atraso."
+    },
+    {
+     "id": "mp-pt-a2-01-3-6",
+     "type": "choice",
+     "prompt": "Na recepção, o funcionário entrega a ___ do quarto.",
+     "explain": "La llave de la puerta es a chave.",
+     "options": [
+      "llave",
+      "chave",
+      "clave"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-pt-a2-01-3-7",
+     "type": "gap",
+     "prompt": "Fomos para Brasília ___ avião. (medio de transporte)",
+     "answers": [
+      "de"
+     ],
+     "explain": "Medio de transporte: de sin artículo."
+    },
+    {
+     "id": "mp-pt-a2-01-3-8",
+     "type": "fix",
+     "prompt": "Nós vamos ao trabalho em ônibus.",
+     "answers": [
+      "Nós vamos ao trabalho de ônibus.",
+      "Vamos ao trabalho de ônibus.",
+      "A gente vai ao trabalho de ônibus."
+     ],
+     "explain": "Medio de transporte: de ônibus."
+    },
+    {
+     "id": "mp-pt-a2-01-3-9",
+     "type": "translate",
+     "prompt": "Quisiera reservar una habitación.",
+     "answers": [
+      "Eu queria reservar um quarto.",
+      "Eu gostaria de reservar um quarto.",
+      "Queria reservar um quarto.",
+      "Gostaria de reservar um quarto."
+     ],
+     "explain": "Queria suena amable al pedir."
+    },
+    {
+     "id": "mp-pt-a2-01-3-10",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "que",
+      "A",
+      "próximo",
+      "o",
+      "sai",
+      "ônibus",
+      "horas"
+     ],
+     "answers": [
+      "A que horas sai o próximo ônibus?",
+      "A que horas o próximo ônibus sai?"
+     ],
+     "explain": "Se pregunta la hora con A que horas."
+    },
+    {
+     "id": "mp-pt-a2-01-3-11",
+     "type": "gap",
+     "prompt": "Somos um casal: queremos um quarto de ___. (matrimonial)",
+     "answers": [
+      "casal"
+     ],
+     "explain": "Quarto de casal = habitación matrimonial."
+    },
+    {
+     "id": "mp-pt-a2-01-3-12",
+     "type": "gap",
+     "prompt": "Deixei o casaco ___ ônibus das sete. (en el)",
+     "answers": [
+      "no",
+      "dentro do"
+     ],
+     "explain": "Vehículo concreto: no."
+    },
+    {
+     "id": "mp-pt-a2-01-3-13",
+     "type": "choice",
+     "prompt": "A ___ de ônibus durou dez horas.",
+     "explain": "El sustantivo se escribe con g.",
+     "options": [
+      "viajem",
+      "viagem",
+      "viaje"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-pt-a2-01-3-14",
+     "type": "gap",
+     "prompt": "Moro perto do hotel, então vou ___ pé.",
+     "answers": [
+      "a"
+     ],
+     "explain": "A pé, sin artículo y con a."
+    },
+    {
+     "id": "mp-pt-a2-01-3-15",
+     "type": "gap",
+     "prompt": "Esperamos o ônibus na ___ de Campinas. (terminal de autobuses)",
+     "answers": [
+      "rodoviária"
+     ],
+     "explain": "Rodoviária = central camionera."
+    },
+    {
+     "id": "mp-pt-a2-01-3-16",
+     "type": "choice",
+     "prompt": "Vamos ___ no avião às nove.",
+     "explain": "Embarcar = abordar.",
+     "options": [
+      "embarcar",
+      "embaraçar",
+      "emprestar"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-pt-a2-01-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "portão",
+      "de",
+      "embarque",
+      "O",
+      "novo",
+      "de",
+      "mudou"
+     ],
+     "answers": [
+      "O portão de embarque mudou de novo.",
+      "De novo o portão de embarque mudou."
+     ],
+     "explain": "Portão de embarque = sala o puerta de abordaje."
+    },
+    {
+     "id": "mp-pt-a2-01-3-18",
+     "type": "fix",
+     "prompt": "O ducha não está funcionando.",
+     "answers": [
+      "O chuveiro não está funcionando.",
+      "A ducha não está funcionando."
+     ],
+     "explain": "La regadera es o chuveiro; ducha es femenino."
+    },
+    {
+     "id": "mp-pt-a2-01-3-19",
+     "type": "gap",
+     "prompt": "Preciso de mais uma ___ para tomar banho. (toalla)",
+     "answers": [
+      "toalha"
+     ],
+     "explain": "Toalla = toalha."
+    },
+    {
+     "id": "mp-pt-a2-01-3-20",
+     "type": "fix",
+     "prompt": "Eu tenho uma reserva a nome de Luís Prado.",
+     "answers": [
+      "Eu tenho uma reserva no nome de Luís Prado.",
+      "Tenho uma reserva no nome de Luís Prado.",
+      "Eu tenho uma reserva em nome de Luís Prado.",
+      "Tenho uma reserva em nome de Luís Prado."
+     ],
+     "explain": "«A nombre de» es no nome de o em nome de."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-02-1",
+   "level": "A2",
+   "group": "Unidad 2 · Quando eu era criança",
+   "title": "Imperfeito de los verbos regulares",
+   "intro": "El imperfeito describe hábitos y escenas del pasado: -ar toma -ava; -er e -ir toman -ia.",
+   "watch": [
+    {
+     "wrong": "Eu falaba muito.",
+     "right": "Eu falava muito.",
+     "why": "La terminación es -ava, con v."
+    },
+    {
+     "wrong": "Nós comiamos cedo.",
+     "right": "Nós comíamos cedo.",
+     "why": "Comíamos lleva acento en la i."
+    },
+    {
+     "wrong": "Eles jugavam bola.",
+     "right": "Eles jogavam bola.",
+     "why": "El verbo es jogar, con o."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-02-1-1",
+     "type": "gap",
+     "prompt": "Nós ___ na rua até escurecer. (brincar)",
+     "answers": [
+      "brincávamos"
+     ],
+     "explain": "Brincar, nós: brincávamos."
+    },
+    {
+     "id": "mp-pt-a2-02-1-2",
+     "type": "gap",
+     "prompt": "Vocês ___ televisão antes do jantar? (assistir)",
+     "answers": [
+      "assistiam"
+     ],
+     "explain": "Assistir, vocês: assistiam."
+    },
+    {
+     "id": "mp-pt-a2-02-1-3",
+     "type": "gap",
+     "prompt": "Minha avó ___ bolo de fubá todo domingo. (fazer)",
+     "answers": [
+      "fazia"
+     ],
+     "explain": "Fazer, ela: fazia."
+    },
+    {
+     "id": "mp-pt-a2-02-1-4",
+     "type": "gap",
+     "prompt": "Quando eu era pequeno, ___ numa casa amarela. (morar)",
+     "answers": [
+      "morava"
+     ],
+     "explain": "Morar, eu: morava."
+    },
+    {
+     "id": "mp-pt-a2-02-1-5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "na",
+      "casa",
+      "vizinhos",
+      "conversavam",
+      "porta",
+      "de",
+      "Os"
+     ],
+     "answers": [
+      "Os vizinhos conversavam na porta de casa.",
+      "Na porta de casa os vizinhos conversavam."
+     ],
+     "explain": "Na porta = en la puerta."
+    },
+    {
+     "id": "mp-pt-a2-02-1-6",
+     "type": "translate",
+     "prompt": "Yo vivía con mis abuelos.",
+     "answers": [
+      "Eu morava com os meus avós.",
+      "Eu morava com meus avós.",
+      "Eu vivia com os meus avós.",
+      "Eu vivia com meus avós.",
+      "Morava com os meus avós.",
+      "Morava com meus avós.",
+      "Vivia com os meus avós.",
+      "Vivia com meus avós."
+     ],
+     "explain": "Vivir en una casa suele ser morar."
+    },
+    {
+     "id": "mp-pt-a2-02-1-7",
+     "type": "gap",
+     "prompt": "Os meninos ___ pipa nas férias. (soltar)",
+     "answers": [
+      "soltavam"
+     ],
+     "explain": "Soltar pipa = volar papalote."
+    },
+    {
+     "id": "mp-pt-a2-02-1-8",
+     "type": "gap",
+     "prompt": "Antigamente a gente ___ cartas para os parentes. (escrever)",
+     "answers": [
+      "escrevia"
+     ],
+     "explain": "A gente usa la forma de ele."
+    },
+    {
+     "id": "mp-pt-a2-02-1-9",
+     "type": "fix",
+     "prompt": "Ela dormiaba cedo.",
+     "answers": [
+      "Ela dormia cedo."
+     ],
+     "explain": "Dormir: dormia."
+    },
+    {
+     "id": "mp-pt-a2-02-1-10",
+     "type": "translate",
+     "prompt": "Comíamos en casa todos los días.",
+     "answers": [
+      "Nós comíamos em casa todos os dias.",
+      "Comíamos em casa todos os dias.",
+      "Nós comíamos em casa todo dia.",
+      "Comíamos em casa todo dia.",
+      "A gente comia em casa todos os dias.",
+      "A gente comia em casa todo dia."
+     ],
+     "explain": "Comíamos lleva acento."
+    },
+    {
+     "id": "mp-pt-a2-02-1-11",
+     "type": "choice",
+     "prompt": "Todo verão, meus tios ___ a gente no sítio.",
+     "explain": "Verbo en -er: -ia.",
+     "options": [
+      "recebiam",
+      "recebiem",
+      "recebavam"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-pt-a2-02-1-12",
+     "type": "choice",
+     "prompt": "Antigamente as crianças ___ na calçada.",
+     "explain": "Plural -avam, sin acento.",
+     "options": [
+      "jogaban",
+      "jogávam",
+      "jogavam"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-pt-a2-02-1-13",
+     "type": "gap",
+     "prompt": "Meu pai ___ cedo para trabalhar. (sair)",
+     "answers": [
+      "saía"
+     ],
+     "explain": "Sair: saía, con acento."
+    },
+    {
+     "id": "mp-pt-a2-02-1-14",
+     "type": "fix",
+     "prompt": "Antes nós caminabamos até a escola.",
+     "answers": [
+      "Antes nós caminhávamos até a escola.",
+      "Antes caminhávamos até a escola."
+     ],
+     "explain": "Caminhar lleva nh y -ávamos."
+    },
+    {
+     "id": "mp-pt-a2-02-1-15",
+     "type": "choice",
+     "prompt": "Na infância, eu ___ leite com chocolate toda manhã.",
+     "explain": "Tomar es -ar: tomava.",
+     "options": [
+      "tomia",
+      "tomava",
+      "tomaba"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-pt-a2-02-1-16",
+     "type": "gap",
+     "prompt": "Naquela época, nós ___ perto do rio. (viver)",
+     "answers": [
+      "vivíamos"
+     ],
+     "explain": "Viver, nós: vivíamos."
+    },
+    {
+     "id": "mp-pt-a2-02-1-17",
+     "type": "gap",
+     "prompt": "Eu sempre ___ no recreio com a Bia. (conversar)",
+     "answers": [
+      "conversava"
+     ],
+     "explain": "Hábito pasado: imperfeito."
+    },
+    {
+     "id": "mp-pt-a2-02-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "cantava",
+      "enquanto",
+      "cozinhava",
+      "Minha",
+      "mãe"
+     ],
+     "answers": [
+      "Minha mãe cantava enquanto cozinhava.",
+      "Enquanto cozinhava, minha mãe cantava.",
+      "Minha mãe cozinhava enquanto cantava.",
+      "Enquanto cantava, minha mãe cozinhava."
+     ],
+     "explain": "Enquanto une dos acciones simultáneas."
+    },
+    {
+     "id": "mp-pt-a2-02-1-19",
+     "type": "fix",
+     "prompt": "Eu jugava bola todo dia.",
+     "answers": [
+      "Eu jogava bola todo dia.",
+      "Jogava bola todo dia."
+     ],
+     "explain": "El verbo es jogar."
+    },
+    {
+     "id": "mp-pt-a2-02-1-20",
+     "type": "choice",
+     "prompt": "Qual forma está bem escrita?",
+     "explain": "Lleva acento y v: estudávamos.",
+     "options": [
+      "nós estudavamos",
+      "nós estudávamos",
+      "nós estudábamos"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-02-2",
+   "level": "A2",
+   "group": "Unidad 2 · Quando eu era criança",
+   "title": "Ser, ter, vir y pôr en imperfeito",
+   "intro": "Solo cuatro verbos son irregulares en el imperfeito: ser (era), ter (tinha), vir (vinha) y pôr (punha). Ir hace ia.",
+   "watch": [
+    {
+     "wrong": "Quando eu tenia cinco anos...",
+     "right": "Quando eu tinha cinco anos...",
+     "why": "Ter: tinha."
+    },
+    {
+     "wrong": "Nós éramos com muita sorte.",
+     "right": "Nós tínhamos muita sorte.",
+     "why": "La suerte se tiene: ter."
+    },
+    {
+     "wrong": "Ele venia sempre tarde.",
+     "right": "Ele vinha sempre tarde.",
+     "why": "Vir: vinha."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-02-2-1",
+     "type": "gap",
+     "prompt": "Meu tio ___ nos visitar todo mês. (vir)",
+     "answers": [
+      "vinha"
+     ],
+     "explain": "Vir, ele: vinha."
+    },
+    {
+     "id": "mp-pt-a2-02-2-2",
+     "type": "choice",
+     "prompt": "As professoras ___ os desenhos na parede.",
+     "explain": "Pôr, plural: punham.",
+     "options": [
+      "poniam",
+      "ponhavam",
+      "punham"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-pt-a2-02-2-3",
+     "type": "gap",
+     "prompt": "Minha mãe ___ a mesa às sete em ponto. (pôr)",
+     "answers": [
+      "punha"
+     ],
+     "explain": "Pôr, ela: punha."
+    },
+    {
+     "id": "mp-pt-a2-02-2-4",
+     "type": "gap",
+     "prompt": "Nós ___ os mais barulhentos da turma. (ser)",
+     "answers": [
+      "éramos"
+     ],
+     "explain": "Ser, nós: éramos."
+    },
+    {
+     "id": "mp-pt-a2-02-2-5",
+     "type": "translate",
+     "prompt": "Cuando yo era niño, tenía un gato.",
+     "answers": [
+      "Quando eu era criança, eu tinha um gato.",
+      "Quando eu era criança, tinha um gato.",
+      "Quando eu era menino, eu tinha um gato.",
+      "Quando eu era menino, tinha um gato.",
+      "Quando eu era pequeno, eu tinha um gato.",
+      "Quando eu era pequeno, tinha um gato.",
+      "Quando era criança, eu tinha um gato.",
+      "Quando era criança, tinha um gato.",
+      "Quando era menino, eu tinha um gato.",
+      "Quando era menino, tinha um gato.",
+      "Quando era pequeno, eu tinha um gato.",
+      "Quando era pequeno, tinha um gato."
+     ],
+     "explain": "Niño aquí es criança."
+    },
+    {
+     "id": "mp-pt-a2-02-2-6",
+     "type": "choice",
+     "prompt": "Nós ___ medo do escuro.",
+     "explain": "Tínhamos lleva acento.",
+     "options": [
+      "tinhamos",
+      "tínhamos",
+      "teníamos"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-pt-a2-02-2-7",
+     "type": "gap",
+     "prompt": "Quando criança, eu ___ muito tímida. (ser)",
+     "answers": [
+      "era"
+     ],
+     "explain": "Ser, eu: era."
+    },
+    {
+     "id": "mp-pt-a2-02-2-8",
+     "type": "choice",
+     "prompt": "Meus colegas ___ de bicicleta para a aula.",
+     "explain": "Vir, plural: vinham.",
+     "options": [
+      "venham",
+      "vinham",
+      "viniam"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-pt-a2-02-2-9",
+     "type": "gap",
+     "prompt": "Nós ___ da escola a pé e chegávamos com fome. (vir)",
+     "answers": [
+      "vínhamos"
+     ],
+     "explain": "Vir, nós: vínhamos."
+    },
+    {
+     "id": "mp-pt-a2-02-2-10",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "quintal",
+      "com",
+      "duas",
+      "mangueiras",
+      "um",
+      "tínhamos",
+      "Nós"
+     ],
+     "answers": [
+      "Nós tínhamos um quintal com duas mangueiras."
+     ],
+     "explain": "Mangueira = árbol de mango."
+    },
+    {
+     "id": "mp-pt-a2-02-2-11",
+     "type": "gap",
+     "prompt": "Nós ___ um papagaio que falava. (ter)",
+     "answers": [
+      "tínhamos"
+     ],
+     "explain": "Ter, nós: tínhamos."
+    },
+    {
+     "id": "mp-pt-a2-02-2-12",
+     "type": "gap",
+     "prompt": "Os meus avós ___ muito carinhosos. (ser)",
+     "answers": [
+      "eram"
+     ],
+     "explain": "Ser, plural: eram."
+    },
+    {
+     "id": "mp-pt-a2-02-2-13",
+     "type": "translate",
+     "prompt": "Mi hermana era muy traviesa.",
+     "answers": [
+      "A minha irmã era muito travessa.",
+      "A minha irmã era muito levada.",
+      "A minha irmã era muito arteira.",
+      "Minha irmã era muito travessa.",
+      "Minha irmã era muito levada.",
+      "Minha irmã era muito arteira."
+     ],
+     "explain": "Traviesa = travessa o levada."
+    },
+    {
+     "id": "mp-pt-a2-02-2-14",
+     "type": "fix",
+     "prompt": "Nós íbamos à praia em janeiro.",
+     "answers": [
+      "Nós íamos à praia em janeiro.",
+      "Íamos à praia em janeiro."
+     ],
+     "explain": "Ir, nós: íamos."
+    },
+    {
+     "id": "mp-pt-a2-02-2-15",
+     "type": "fix",
+     "prompt": "Eu tenía um cachorro chamado Pipoca.",
+     "answers": [
+      "Eu tinha um cachorro chamado Pipoca.",
+      "Tinha um cachorro chamado Pipoca."
+     ],
+     "explain": "Ter: tinha."
+    },
+    {
+     "id": "mp-pt-a2-02-2-16",
+     "type": "gap",
+     "prompt": "Aos dez anos, você ___ cabelo comprido? (ter)",
+     "answers": [
+      "tinha"
+     ],
+     "explain": "Ter, você: tinha."
+    },
+    {
+     "id": "mp-pt-a2-02-2-17",
+     "type": "fix",
+     "prompt": "Ela estava oito anos quando mudou de escola.",
+     "answers": [
+      "Ela tinha oito anos quando mudou de escola."
+     ],
+     "explain": "La edad se dice con ter."
+    },
+    {
+     "id": "mp-pt-a2-02-2-18",
+     "type": "gap",
+     "prompt": "Todo sábado a gente ___ ao parque. (ir)",
+     "answers": [
+      "ia"
+     ],
+     "explain": "Ir en imperfeito: ia."
+    },
+    {
+     "id": "mp-pt-a2-02-2-19",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "avô",
+      "era",
+      "um",
+      "homem",
+      "Meu",
+      "calmo",
+      "muito"
+     ],
+     "answers": [
+      "Meu avô era um homem muito calmo."
+     ],
+     "explain": "Descripción con ser en imperfeito."
+    },
+    {
+     "id": "mp-pt-a2-02-2-20",
+     "type": "choice",
+     "prompt": "Na minha infância, a cidade ___ bem menor.",
+     "explain": "Descripción con ser: era.",
+     "options": [
+      "era",
+      "estaba",
+      "sia"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-02-3",
+   "level": "A2",
+   "group": "Unidad 2 · Quando eu era criança",
+   "title": "Costumava, tinha y havia: recuerdos de infancia",
+   "intro": "Costumava + infinitivo significa «solía». Para «había» se dice tinha al hablar y havia al escribir, siempre en singular.",
+   "watch": [
+    {
+     "wrong": "Eu costumava de brincar.",
+     "right": "Eu costumava brincar.",
+     "why": "Costumar no lleva preposición."
+    },
+    {
+     "wrong": "Haviam muitos brinquedos.",
+     "right": "Havia muitos brinquedos.",
+     "why": "Havia existencial queda en singular."
+    },
+    {
+     "wrong": "Lembro a minha professora.",
+     "right": "Lembro da minha professora.",
+     "why": "Lembrar-se / lembrar de alguien."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-02-3-1",
+     "type": "choice",
+     "prompt": "Meus irmãos costumavam ___ futebol na chuva.",
+     "explain": "Sin preposición tras costumar.",
+     "options": [
+      "de jogar",
+      "jogar",
+      "jogando de"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-pt-a2-02-3-2",
+     "type": "fix",
+     "prompt": "Eu solia a subir nas árvores.",
+     "answers": [
+      "Eu costumava subir nas árvores.",
+      "Costumava subir nas árvores.",
+      "Eu costumava subir em árvores.",
+      "Costumava subir em árvores."
+     ],
+     "explain": "En el habla se usa costumava + infinitivo."
+    },
+    {
+     "id": "mp-pt-a2-02-3-3",
+     "type": "gap",
+     "prompt": "Depois da aula eu fazia a ___ de casa. (tarea)",
+     "answers": [
+      "lição"
+     ],
+     "explain": "Lição de casa = tarea."
+    },
+    {
+     "id": "mp-pt-a2-02-3-4",
+     "type": "gap",
+     "prompt": "Nós ___ passar o Natal na fazenda. (costumar, imperfeito)",
+     "answers": [
+      "costumávamos"
+     ],
+     "explain": "Costumar, nós: costumávamos."
+    },
+    {
+     "id": "mp-pt-a2-02-3-5",
+     "type": "translate",
+     "prompt": "Yo solía jugar en el patio.",
+     "answers": [
+      "Eu costumava brincar no quintal.",
+      "Eu costumava brincar no pátio.",
+      "Costumava brincar no quintal.",
+      "Costumava brincar no pátio."
+     ],
+     "explain": "Jugar (niños) = brincar."
+    },
+    {
+     "id": "mp-pt-a2-02-3-6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "caderno",
+      "no",
+      "meu",
+      "costumava",
+      "desenhar",
+      "Eu"
+     ],
+     "answers": [
+      "Eu costumava desenhar no meu caderno."
+     ],
+     "explain": "Costumava + infinitivo."
+    },
+    {
+     "id": "mp-pt-a2-02-3-7",
+     "type": "translate",
+     "prompt": "Había una escuela cerca de mi casa.",
+     "answers": [
+      "Havia uma escola perto da minha casa.",
+      "Tinha uma escola perto da minha casa.",
+      "Havia uma escola perto de casa.",
+      "Tinha uma escola perto de casa.",
+      "Havia uma escola perto de minha casa.",
+      "Tinha uma escola perto de minha casa."
+     ],
+     "explain": "Cerca de = perto de."
+    },
+    {
+     "id": "mp-pt-a2-02-3-8",
+     "type": "gap",
+     "prompt": "Eu me lembro ___ minha primeira mochila. (de + a)",
+     "answers": [
+      "da"
+     ],
+     "explain": "Lembrar-se de + a = da."
+    },
+    {
+     "id": "mp-pt-a2-02-3-9",
+     "type": "gap",
+     "prompt": "Antigamente ___ um campinho atrás da igreja. (había, escrito)",
+     "answers": [
+      "havia"
+     ],
+     "explain": "Havia = había."
+    },
+    {
+     "id": "mp-pt-a2-02-3-10",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "daquele",
+      "Não",
+      "dia",
+      "lembro",
+      "bem",
+      "me"
+     ],
+     "answers": [
+      "Não me lembro bem daquele dia."
+     ],
+     "explain": "Daquele = de + aquele."
+    },
+    {
+     "id": "mp-pt-a2-02-3-11",
+     "type": "fix",
+     "prompt": "Na minha rua habían muitas crianças.",
+     "answers": [
+      "Na minha rua havia muitas crianças.",
+      "Na minha rua tinha muitas crianças."
+     ],
+     "explain": "Havia o tinha, en singular."
+    },
+    {
+     "id": "mp-pt-a2-02-3-12",
+     "type": "gap",
+     "prompt": "Eu costumava ___ histórias antes de dormir. (ouvir)",
+     "answers": [
+      "ouvir"
+     ],
+     "explain": "Costumava + infinitivo."
+    },
+    {
+     "id": "mp-pt-a2-02-3-13",
+     "type": "gap",
+     "prompt": "A gente brincava de ___-esconde. (juego de las escondidas)",
+     "answers": [
+      "esconde"
+     ],
+     "explain": "Las escondidas: esconde-esconde."
+    },
+    {
+     "id": "mp-pt-a2-02-3-14",
+     "type": "choice",
+     "prompt": "Antes eu dormia cedo, mas ___ durmo tarde.",
+     "explain": "Se contrasta el pasado con hoje.",
+     "options": [
+      "antigamente",
+      "hoje",
+      "naquela época"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-pt-a2-02-3-15",
+     "type": "choice",
+     "prompt": "Antigamente ___ muitas árvores nesta rua.",
+     "explain": "Existencial: verbo en singular.",
+     "options": [
+      "tinha",
+      "tinham",
+      "haviam"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-pt-a2-02-3-16",
+     "type": "fix",
+     "prompt": "Eu aprendi ler com cinco anos.",
+     "answers": [
+      "Eu aprendi a ler com cinco anos.",
+      "Aprendi a ler com cinco anos."
+     ],
+     "explain": "Aprender a + infinitivo."
+    },
+    {
+     "id": "mp-pt-a2-02-3-17",
+     "type": "choice",
+     "prompt": "Em português, «la muñeca» de juguete é...",
+     "explain": "Boneca es el juguete; pulso es la articulación.",
+     "options": [
+      "o pulso",
+      "a muñeca",
+      "a boneca"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-pt-a2-02-3-18",
+     "type": "gap",
+     "prompt": "Que ___ daquele tempo! (añoranza)",
+     "answers": [
+      "saudade"
+     ],
+     "explain": "Saudade es la nostalgia por algo querido."
+    },
+    {
+     "id": "mp-pt-a2-02-3-19",
+     "type": "gap",
+     "prompt": "Na hora do ___, a gente comia a merenda no pátio. (recreo)",
+     "answers": [
+      "recreio"
+     ],
+     "explain": "Recreo = recreio."
+    },
+    {
+     "id": "mp-pt-a2-02-3-20",
+     "type": "gap",
+     "prompt": "Eu apagava os erros com a ___. (goma)",
+     "answers": [
+      "borracha"
+     ],
+     "explain": "Borracha es la goma de borrar."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-03-1",
+   "level": "A2",
+   "group": "Unidad 3 · Que história!",
+   "title": "Perfeito o imperfeito en un relato",
+   "intro": "El imperfeito pinta la escena (clima, estados, hábitos); el perfeito cuenta lo que pasó en un momento concreto.",
+   "watch": [
+    {
+     "wrong": "Ontem eu perdia a chave.",
+     "right": "Ontem eu perdi a chave.",
+     "why": "Hecho puntual: perfeito."
+    },
+    {
+     "wrong": "Era noite e choveu sem parar quando saí.",
+     "right": "Era noite e chovia quando saí.",
+     "why": "La escena va en imperfeito."
+    },
+    {
+     "wrong": "De repente a luz apagava.",
+     "right": "De repente a luz apagou.",
+     "why": "De repente introduce un hecho: perfeito."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-03-1-1",
+     "type": "choice",
+     "prompt": "Ontem à noite, um gato ___ pela janela.",
+     "explain": "Un hecho concluido: perfeito.",
+     "options": [
+      "entrava",
+      "entra",
+      "entrou"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-pt-a2-03-1-2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "o",
+      "era",
+      "Ninguém",
+      "quem",
+      "desconhecido",
+      "sabia"
+     ],
+     "answers": [
+      "Ninguém sabia quem era o desconhecido.",
+      "Ninguém sabia quem o desconhecido era."
+     ],
+     "explain": "Desconhecido = persona desconocida."
+    },
+    {
+     "id": "mp-pt-a2-03-1-3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "dormir",
+      "fui",
+      "cansado",
+      "estava",
+      "e",
+      "Eu"
+     ],
+     "answers": [
+      "Eu estava cansado e fui dormir."
+     ],
+     "explain": "Estado en imperfeito, hecho en perfeito."
+    },
+    {
+     "id": "mp-pt-a2-03-1-4",
+     "type": "gap",
+     "prompt": "Era uma noite fria e ___ muito. (ventar)",
+     "answers": [
+      "ventava"
+     ],
+     "explain": "Clima de fondo: imperfeito."
+    },
+    {
+     "id": "mp-pt-a2-03-1-5",
+     "type": "choice",
+     "prompt": "Quando cheguei à estação, o trem já não ___ lá.",
+     "explain": "Situación en el momento: imperfeito.",
+     "options": [
+      "estive",
+      "estava",
+      "esteja"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-pt-a2-03-1-6",
+     "type": "gap",
+     "prompt": "Naquela época, ninguém ___ a porta à chave. (fechar)",
+     "answers": [
+      "fechava"
+     ],
+     "explain": "Costumbre: imperfeito."
+    },
+    {
+     "id": "mp-pt-a2-03-1-7",
+     "type": "fix",
+     "prompt": "No sábado passado eu visitava meu tio e voltei à noite.",
+     "answers": [
+      "No sábado passado eu visitei meu tio e voltei à noite.",
+      "No sábado passado visitei meu tio e voltei à noite."
+     ],
+     "explain": "Dos hechos concluidos: perfeito."
+    },
+    {
+     "id": "mp-pt-a2-03-1-8",
+     "type": "choice",
+     "prompt": "Qual frase conta um hábito?",
+     "explain": "Toda sexta marca repetición.",
+     "options": [
+      "Eu cheguei tarde na sexta.",
+      "Eu chegava tarde toda sexta.",
+      "Eu cheguei tarde ontem."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-pt-a2-03-1-9",
+     "type": "gap",
+     "prompt": "A casa ___ velha e não tinha luz. (ser)",
+     "answers": [
+      "era"
+     ],
+     "explain": "Descripción: imperfeito."
+    },
+    {
+     "id": "mp-pt-a2-03-1-10",
+     "type": "choice",
+     "prompt": "Todos ___ quando começou o incêndio.",
+     "explain": "Situación previa: imperfeito.",
+     "options": [
+      "dormiam",
+      "durmam",
+      "dormem"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-pt-a2-03-1-11",
+     "type": "fix",
+     "prompt": "Fez sol e os passarinhos cantavam quando acordei.",
+     "answers": [
+      "Fazia sol e os passarinhos cantavam quando acordei."
+     ],
+     "explain": "El clima de la escena: fazia."
+    },
+    {
+     "id": "mp-pt-a2-03-1-12",
+     "type": "gap",
+     "prompt": "De repente, o telefone ___. (tocar)",
+     "answers": [
+      "tocou"
+     ],
+     "explain": "Hecho puntual: perfeito."
+    },
+    {
+     "id": "mp-pt-a2-03-1-13",
+     "type": "gap",
+     "prompt": "Um dia, o Pedro ___ um barulho estranho na cozinha. (ouvir)",
+     "answers": [
+      "ouviu"
+     ],
+     "explain": "Un día concreto: perfeito."
+    },
+    {
+     "id": "mp-pt-a2-03-1-14",
+     "type": "gap",
+     "prompt": "Ontem eu ___ cinquenta reais na calçada. (achar)",
+     "answers": [
+      "achei"
+     ],
+     "explain": "Achar, eu: achei."
+    },
+    {
+     "id": "mp-pt-a2-03-1-15",
+     "type": "gap",
+     "prompt": "Eu não saí porque ___ com medo. (estar)",
+     "answers": [
+      "estava"
+     ],
+     "explain": "Estado: imperfeito."
+    },
+    {
+     "id": "mp-pt-a2-03-1-16",
+     "type": "fix",
+     "prompt": "Quando eu tive sete anos, morava em Belém.",
+     "answers": [
+      "Quando eu tinha sete anos, morava em Belém.",
+      "Quando tinha sete anos, morava em Belém.",
+      "Quando eu tinha sete anos, eu morava em Belém."
+     ],
+     "explain": "La edad de fondo va en imperfeito."
+    },
+    {
+     "id": "mp-pt-a2-03-1-17",
+     "type": "gap",
+     "prompt": "O menino viu o cachorro e ___ para casa. (correr)",
+     "answers": [
+      "correu"
+     ],
+     "explain": "Reacción: perfeito."
+    },
+    {
+     "id": "mp-pt-a2-03-1-18",
+     "type": "translate",
+     "prompt": "Llovía y yo no tenía paraguas.",
+     "answers": [
+      "Chovia e eu não tinha guarda-chuva.",
+      "Estava chovendo e eu não tinha guarda-chuva."
+     ],
+     "explain": "Escena: imperfeito."
+    },
+    {
+     "id": "mp-pt-a2-03-1-19",
+     "type": "translate",
+     "prompt": "De repente, alguien gritó.",
+     "answers": [
+      "De repente, alguém gritou.",
+      "Alguém gritou de repente."
+     ],
+     "explain": "Gritó = gritou."
+    },
+    {
+     "id": "mp-pt-a2-03-1-20",
+     "type": "gap",
+     "prompt": "Todo dia eu ___ pelo mesmo caminho. (passar)",
+     "answers": [
+      "passava"
+     ],
+     "explain": "Hábito: imperfeito."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-03-2",
+   "level": "A2",
+   "group": "Unidad 3 · Que história!",
+   "title": "Estava + gerundio… quando",
+   "intro": "Para una acción en curso que otra interrumpe: estava + gerundio + quando + perfeito. El habla coloquial dice tava, pero se escribe estava.",
+   "watch": [
+    {
+     "wrong": "Eu estava dormiendo quando ele ligou.",
+     "right": "Eu estava dormindo quando ele ligou.",
+     "why": "Gerundio de dormir: dormindo."
+    },
+    {
+     "wrong": "Nós estava saindo quando choveu.",
+     "right": "Nós estávamos saindo quando choveu.",
+     "why": "El auxiliar concuerda: estávamos."
+    },
+    {
+     "wrong": "Ela estava lendo quando eu chegava.",
+     "right": "Ela estava lendo quando eu cheguei.",
+     "why": "La interrupción va en perfeito."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-03-2-1",
+     "type": "translate",
+     "prompt": "Yo estaba leyendo cuando sonó el teléfono.",
+     "answers": [
+      "Eu estava lendo quando o telefone tocou.",
+      "Estava lendo quando o telefone tocou."
+     ],
+     "explain": "Sonó el teléfono = o telefone tocou."
+    },
+    {
+     "id": "mp-pt-a2-03-2-2",
+     "type": "gap",
+     "prompt": "O que você ___ fazendo quando o alarme tocou? (estar)",
+     "answers": [
+      "estava"
+     ],
+     "explain": "Estar, você: estava."
+    },
+    {
+     "id": "mp-pt-a2-03-2-3",
+     "type": "translate",
+     "prompt": "¿Qué estabas haciendo cuando llegué?",
+     "answers": [
+      "O que você estava fazendo quando eu cheguei?",
+      "O que você estava fazendo quando cheguei?",
+      "O que tu estavas fazendo quando eu cheguei?",
+      "O que tu estavas fazendo quando cheguei?"
+     ],
+     "explain": "Estabas haciendo = você estava fazendo."
+    },
+    {
+     "id": "mp-pt-a2-03-2-4",
+     "type": "gap",
+     "prompt": "Os alunos estavam ___ da escola quando começou a chover. (sair)",
+     "answers": [
+      "saindo"
+     ],
+     "explain": "Verbos en -ir: -indo."
+    },
+    {
+     "id": "mp-pt-a2-03-2-5",
+     "type": "fix",
+     "prompt": "Eles estava jogando quando o pai chamou.",
+     "answers": [
+      "Eles estavam jogando quando o pai chamou."
+     ],
+     "explain": "Sujeto plural: estavam."
+    },
+    {
+     "id": "mp-pt-a2-03-2-6",
+     "type": "gap",
+     "prompt": "A gente estava ___ a mesa quando as visitas chegaram. (pôr)",
+     "answers": [
+      "pondo"
+     ],
+     "explain": "El gerundio de pôr es pondo."
+    },
+    {
+     "id": "mp-pt-a2-03-2-7",
+     "type": "gap",
+     "prompt": "Meu pai estava ___ o jornal quando o vidro quebrou. (ler)",
+     "answers": [
+      "lendo"
+     ],
+     "explain": "Ler: lendo."
+    },
+    {
+     "id": "mp-pt-a2-03-2-8",
+     "type": "fix",
+     "prompt": "O bebê estava riendo quando eu entrei.",
+     "answers": [
+      "O bebê estava rindo quando eu entrei.",
+      "O bebê estava rindo quando entrei."
+     ],
+     "explain": "El gerundio de rir es rindo."
+    },
+    {
+     "id": "mp-pt-a2-03-2-9",
+     "type": "gap",
+     "prompt": "Eu estava ___ quando você ligou. (cozinhar)",
+     "answers": [
+      "cozinhando"
+     ],
+     "explain": "Verbos en -ar: -ando."
+    },
+    {
+     "id": "mp-pt-a2-03-2-10",
+     "type": "fix",
+     "prompt": "Eu estava comiendo quando ele chegou.",
+     "answers": [
+      "Eu estava comendo quando ele chegou.",
+      "Estava comendo quando ele chegou."
+     ],
+     "explain": "Gerundio de comer: comendo."
+    },
+    {
+     "id": "mp-pt-a2-03-2-11",
+     "type": "gap",
+     "prompt": "Ela estava ___ o almoço quando a campainha tocou. (fazer)",
+     "answers": [
+      "fazendo"
+     ],
+     "explain": "Verbos en -er: -endo."
+    },
+    {
+     "id": "mp-pt-a2-03-2-12",
+     "type": "gap",
+     "prompt": "Eu estava descendo a escada quando ___. (cair, eu)",
+     "answers": [
+      "caí"
+     ],
+     "explain": "Cair, eu: caí, con acento."
+    },
+    {
+     "id": "mp-pt-a2-03-2-13",
+     "type": "choice",
+     "prompt": "Ela estava ___ quando o filho entrou.",
+     "explain": "Gerundio: dormindo.",
+     "options": [
+      "dormiendo",
+      "dormindo",
+      "durmindo"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-pt-a2-03-2-14",
+     "type": "gap",
+     "prompt": "Nós ___ assistindo ao jogo quando a luz apagou. (estar)",
+     "answers": [
+      "estávamos"
+     ],
+     "explain": "Estar, nós: estávamos."
+    },
+    {
+     "id": "mp-pt-a2-03-2-15",
+     "type": "choice",
+     "prompt": "Na fala informal, «eu tava dormindo» equivale a...",
+     "explain": "Tava es la forma hablada de estava.",
+     "options": [
+      "eu estou dormindo",
+      "eu estava dormindo",
+      "eu dormirei"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-pt-a2-03-2-16",
+     "type": "gap",
+     "prompt": "Eles ___ correndo no parque quando viram o acidente. (estar)",
+     "answers": [
+      "estavam"
+     ],
+     "explain": "Estar, eles: estavam."
+    },
+    {
+     "id": "mp-pt-a2-03-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "rua",
+      "atravessando",
+      "vi",
+      "estava",
+      "Eu",
+      "quando",
+      "ônibus",
+      "o",
+      "a"
+     ],
+     "answers": [
+      "Eu estava atravessando a rua quando vi o ônibus.",
+      "Quando vi o ônibus, eu estava atravessando a rua.",
+      "Quando eu vi o ônibus, estava atravessando a rua."
+     ],
+     "explain": "Acción en curso + interrupción."
+    },
+    {
+     "id": "mp-pt-a2-03-2-18",
+     "type": "choice",
+     "prompt": "Nós ___ jantando quando a vizinha bateu à porta.",
+     "explain": "Estávamos lleva acento.",
+     "options": [
+      "estávamos",
+      "estavamos",
+      "estivéssemos"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-pt-a2-03-2-19",
+     "type": "choice",
+     "prompt": "Eu estava tomando banho quando o carteiro ___.",
+     "explain": "La interrupción va en perfeito.",
+     "options": [
+      "chegava",
+      "chega",
+      "chegou"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-pt-a2-03-2-20",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "estavam",
+      "internet",
+      "Vocês",
+      "estudando",
+      "caiu",
+      "a",
+      "quando"
+     ],
+     "answers": [
+      "Vocês estavam estudando quando a internet caiu?",
+      "Quando a internet caiu, vocês estavam estudando?"
+     ],
+     "explain": "Caiu = se cayó (la conexión)."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-03-3",
+   "level": "A2",
+   "group": "Unidad 3 · Que história!",
+   "title": "Conectores, hechos repentinos y reacciones",
+   "intro": "Ordena tu anécdota con primeiro, depois, então, de repente, enquanto, mas, por isso y no final. Reacciona con Sério?, Que azar! o Ainda bem!",
+   "watch": [
+    {
+     "wrong": "Luego de repente entonces corri.",
+     "right": "Então, de repente, corri.",
+     "why": "Entonces es então."
+    },
+    {
+     "wrong": "Eu quedei com medo.",
+     "right": "Eu fiquei com medo.",
+     "why": "Quedarse (estado) es ficar."
+    },
+    {
+     "wrong": "Eu esqueci de a chave em casa.",
+     "right": "Eu esqueci a chave em casa.",
+     "why": "Olvidar algo: esquecer + objeto."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-03-3-1",
+     "type": "choice",
+     "prompt": "Um amigo diz que foi assaltado. O que você responde?",
+     "explain": "Que azar! reacciona a algo malo.",
+     "options": [
+      "Que sorte!",
+      "Que azar!",
+      "Ainda bem!"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-pt-a2-03-3-2",
+     "type": "translate",
+     "prompt": "Primero cené y después fui a la cama.",
+     "answers": [
+      "Primeiro, eu jantei e depois eu fui para a cama.",
+      "Primeiro, eu jantei e depois fui para a cama.",
+      "Primeiro, jantei e depois eu fui para a cama.",
+      "Primeiro, jantei e depois fui para a cama.",
+      "Primeiro eu jantei e depois eu fui para a cama.",
+      "Primeiro eu jantei e depois fui para a cama.",
+      "Primeiro jantei e depois eu fui para a cama.",
+      "Primeiro jantei e depois fui para a cama.",
+      "Primeiro eu jantei e depois eu fui pra cama.",
+      "Primeiro eu jantei e depois fui pra cama.",
+      "Primeiro jantei e depois eu fui pra cama.",
+      "Primeiro jantei e depois fui pra cama.",
+      "Primeiro eu jantei e depois fui me deitar.",
+      "Primeiro eu jantei e depois fui dormir.",
+      "Primeiro jantei e depois fui me deitar.",
+      "Primeiro jantei e depois fui dormir."
+     ],
+     "explain": "Cenar = jantar."
+    },
+    {
+     "id": "mp-pt-a2-03-3-3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "não",
+      "vai",
+      "aconteceu",
+      "acreditar",
+      "que",
+      "no",
+      "Você"
+     ],
+     "answers": [
+      "Você não vai acreditar no que aconteceu!"
+     ],
+     "explain": "Fórmula para empezar una anécdota."
+    },
+    {
+     "id": "mp-pt-a2-03-3-4",
+     "type": "translate",
+     "prompt": "¿Sabes lo que pasó?",
+     "answers": [
+      "Você sabe o que aconteceu?",
+      "Sabe o que aconteceu?",
+      "Você sabe o que houve?",
+      "Sabe o que houve?",
+      "Tu sabes o que aconteceu?",
+      "Sabes o que aconteceu?"
+     ],
+     "explain": "Pasar (suceder) = acontecer."
+    },
+    {
+     "id": "mp-pt-a2-03-3-5",
+     "type": "fix",
+     "prompt": "Eu me quedei sem dinheiro.",
+     "answers": [
+      "Eu fiquei sem dinheiro.",
+      "Fiquei sem dinheiro."
+     ],
+     "explain": "Quedarse = ficar."
+    },
+    {
+     "id": "mp-pt-a2-03-3-6",
+     "type": "gap",
+     "prompt": "Ainda ___ que ninguém se machucou. (qué bueno que)",
+     "answers": [
+      "bem"
+     ],
+     "explain": "Ainda bem = menos mal."
+    },
+    {
+     "id": "mp-pt-a2-03-3-7",
+     "type": "fix",
+     "prompt": "Entonces o cachorro fugiu.",
+     "answers": [
+      "Então o cachorro fugiu."
+     ],
+     "explain": "Entonces = então."
+    },
+    {
+     "id": "mp-pt-a2-03-3-8",
+     "type": "gap",
+     "prompt": "Procurei a carteira, ___ não achei. (pero)",
+     "answers": [
+      "mas"
+     ],
+     "explain": "Pero = mas."
+    },
+    {
+     "id": "mp-pt-a2-03-3-9",
+     "type": "gap",
+     "prompt": "Perdi o ônibus, por ___ cheguei atrasado. (por eso)",
+     "answers": [
+      "isso"
+     ],
+     "explain": "Por isso = por eso."
+    },
+    {
+     "id": "mp-pt-a2-03-3-10",
+     "type": "gap",
+     "prompt": "O copo caiu da mesa e ___. (quebrar)",
+     "answers": [
+      "quebrou"
+     ],
+     "explain": "Quebrar = romper(se)."
+    },
+    {
+     "id": "mp-pt-a2-03-3-11",
+     "type": "gap",
+     "prompt": "Ontem eu ___ o celular no táxi e não lembrei mais dele. (esquecer)",
+     "answers": [
+      "esqueci"
+     ],
+     "explain": "Esquecer = olvidar."
+    },
+    {
+     "id": "mp-pt-a2-03-3-12",
+     "type": "choice",
+     "prompt": "Para pedir que a pessoa continue a história, você diz:",
+     "explain": "E aí? pide que siga el relato.",
+     "options": [
+      "E aí?",
+      "Coitado!",
+      "Boa viagem!"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-pt-a2-03-3-13",
+     "type": "gap",
+     "prompt": "Que ___! Ganhei o sorteio. (buena suerte)",
+     "answers": [
+      "sorte"
+     ],
+     "explain": "Que sorte! = qué suerte."
+    },
+    {
+     "id": "mp-pt-a2-03-3-14",
+     "type": "choice",
+     "prompt": "Ouvi um barulho no escuro e levei um grande ___.",
+     "explain": "Levar um susto = llevarse un susto.",
+     "options": [
+      "grito",
+      "sorte",
+      "susto"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-pt-a2-03-3-15",
+     "type": "gap",
+     "prompt": "___ eu estudava, meu irmão ouvia música. (mientras)",
+     "answers": [
+      "Enquanto"
+     ],
+     "explain": "Mientras = enquanto."
+    },
+    {
+     "id": "mp-pt-a2-03-3-16",
+     "type": "gap",
+     "prompt": "No ___, deu tudo certo. (al final)",
+     "answers": [
+      "final",
+      "fim"
+     ],
+     "explain": "No final = al final."
+    },
+    {
+     "id": "mp-pt-a2-03-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "De",
+      "apagaram",
+      "luzes",
+      "todas",
+      "as",
+      "repente",
+      "se"
+     ],
+     "answers": [
+      "De repente, todas as luzes se apagaram.",
+      "Todas as luzes se apagaram de repente."
+     ],
+     "explain": "De repente marca un cambio brusco."
+    },
+    {
+     "id": "mp-pt-a2-03-3-18",
+     "type": "choice",
+     "prompt": "Primeiro acordei tarde; ___, saí sem tomar café.",
+     "explain": "Depois ordena los hechos.",
+     "options": [
+      "depois",
+      "enquanto",
+      "porque não"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-pt-a2-03-3-19",
+     "type": "gap",
+     "prompt": "Achei uma bolsa na praça e ___ à dona. (devolver, eu)",
+     "answers": [
+      "devolvi"
+     ],
+     "explain": "Devolver, eu: devolvi."
+    },
+    {
+     "id": "mp-pt-a2-03-3-20",
+     "type": "fix",
+     "prompt": "Ele ficou assustado y saiu correndo.",
+     "answers": [
+      "Ele ficou assustado e saiu correndo."
+     ],
+     "explain": "En portugués «y» es e."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-04-1",
+   "level": "A2",
+   "group": "Unidad 4 · Saúde",
+   "title": "Estar com y el verbo doer",
+   "intro": "Para sensaciones y síntomas se usa estar com (estou com sono). Doer concuerda con la parte del cuerpo: dói (singular), doem (plural).",
+   "watch": [
+    {
+     "wrong": "Me dói a cabeça muito.",
+     "right": "Minha cabeça dói muito.",
+     "why": "Lo natural es poner la parte del cuerpo primero."
+    },
+    {
+     "wrong": "Eu tenho fome agora.",
+     "right": "Eu estou com fome agora.",
+     "why": "Sensación pasajera: estar com."
+    },
+    {
+     "wrong": "Meus pés dói.",
+     "right": "Meus pés doem.",
+     "why": "Plural: doem."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-04-1-1",
+     "type": "gap",
+     "prompt": "Meu joelho ___ desde ontem. (doer)",
+     "answers": [
+      "dói"
+     ],
+     "explain": "Singular: dói."
+    },
+    {
+     "id": "mp-pt-a2-04-1-2",
+     "type": "choice",
+     "prompt": "Comi demais e agora estou com dor de ___.",
+     "explain": "Dor de barriga = dolor de estómago.",
+     "options": [
+      "garganta de",
+      "barriga",
+      "joelho de"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-pt-a2-04-1-3",
+     "type": "gap",
+     "prompt": "Feche a janela, por favor: estou com ___. (frío)",
+     "answers": [
+      "frio"
+     ],
+     "explain": "Estar com frio."
+    },
+    {
+     "id": "mp-pt-a2-04-1-4",
+     "type": "choice",
+     "prompt": "«Tengo prisa» em português é...",
+     "explain": "Prisa = pressa.",
+     "options": [
+      "Estou com prisa.",
+      "Estou com pressa.",
+      "Sou apressa."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-pt-a2-04-1-5",
+     "type": "gap",
+     "prompt": "Ela está ___ febre e tosse.",
+     "answers": [
+      "com"
+     ],
+     "explain": "Estar com + síntoma."
+    },
+    {
+     "id": "mp-pt-a2-04-1-6",
+     "type": "gap",
+     "prompt": "Não almocei e agora estou com muita ___. (hambre)",
+     "answers": [
+      "fome"
+     ],
+     "explain": "Estar com fome."
+    },
+    {
+     "id": "mp-pt-a2-04-1-7",
+     "type": "translate",
+     "prompt": "Me duele la cabeza.",
+     "answers": [
+      "Minha cabeça dói.",
+      "Minha cabeça está doendo.",
+      "A minha cabeça dói.",
+      "A minha cabeça está doendo.",
+      "Eu estou com dor de cabeça.",
+      "Estou com dor de cabeça.",
+      "Eu tenho dor de cabeça.",
+      "Tenho dor de cabeça."
+     ],
+     "explain": "Con doer o con dor de cabeça."
+    },
+    {
+     "id": "mp-pt-a2-04-1-8",
+     "type": "gap",
+     "prompt": "Quero dormir: estou com ___. (sueño)",
+     "answers": [
+      "sono"
+     ],
+     "explain": "Sono = sueño de dormir."
+    },
+    {
+     "id": "mp-pt-a2-04-1-9",
+     "type": "translate",
+     "prompt": "¿Tienes sueño?",
+     "answers": [
+      "Você está com sono?",
+      "Está com sono?",
+      "Tu estás com sono?",
+      "Estás com sono?"
+     ],
+     "explain": "Tener sueño = estar com sono."
+    },
+    {
+     "id": "mp-pt-a2-04-1-10",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "está",
+      "doendo",
+      "ouvido",
+      "Meu",
+      "desde",
+      "ontem"
+     ],
+     "answers": [
+      "Meu ouvido está doendo desde ontem.",
+      "Desde ontem meu ouvido está doendo."
+     ],
+     "explain": "Estar + gerundio para el dolor actual."
+    },
+    {
+     "id": "mp-pt-a2-04-1-11",
+     "type": "gap",
+     "prompt": "Depois da corrida, minhas pernas ___ muito. (doer, pasado)",
+     "answers": [
+      "doeram"
+     ],
+     "explain": "Plural en pasado: doeram."
+    },
+    {
+     "id": "mp-pt-a2-04-1-12",
+     "type": "fix",
+     "prompt": "Me duele o estômago.",
+     "answers": [
+      "Meu estômago dói.",
+      "O meu estômago dói.",
+      "Meu estômago está doendo.",
+      "Estou com dor de estômago.",
+      "Estou com dor no estômago."
+     ],
+     "explain": "Se dice meu estômago dói."
+    },
+    {
+     "id": "mp-pt-a2-04-1-13",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "respira",
+      "dói",
+      "quando",
+      "Onde",
+      "você"
+     ],
+     "answers": [
+      "Onde dói quando você respira?",
+      "Quando você respira, onde dói?"
+     ],
+     "explain": "Onde dói? = ¿dónde duele?"
+    },
+    {
+     "id": "mp-pt-a2-04-1-14",
+     "type": "choice",
+     "prompt": "Qual frase significa «Me duele la garganta»?",
+     "explain": "Estar com dor de + parte del cuerpo.",
+     "options": [
+      "Estou com dor de garganta.",
+      "Estou com garganta.",
+      "Sou de dor na garganta."
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-pt-a2-04-1-15",
+     "type": "choice",
+     "prompt": "Seus olhos ___?",
+     "explain": "Sujeto plural: doem.",
+     "options": [
+      "dói",
+      "doe",
+      "doem"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-pt-a2-04-1-16",
+     "type": "gap",
+     "prompt": "A injeção não ___ nada. (doer, pasado)",
+     "answers": [
+      "doeu"
+     ],
+     "explain": "Pretérito perfeito: doeu."
+    },
+    {
+     "id": "mp-pt-a2-04-1-17",
+     "type": "fix",
+     "prompt": "O criança está com medo de injeção.",
+     "answers": [
+      "A criança está com medo de injeção.",
+      "A criança está com medo da injeção."
+     ],
+     "explain": "Criança es femenino."
+    },
+    {
+     "id": "mp-pt-a2-04-1-18",
+     "type": "gap",
+     "prompt": "Minhas costas ___ quando me sento. (doer)",
+     "answers": [
+      "doem"
+     ],
+     "explain": "As costas es plural: doem."
+    },
+    {
+     "id": "mp-pt-a2-04-1-19",
+     "type": "fix",
+     "prompt": "Eu estou com calor e com sed.",
+     "answers": [
+      "Eu estou com calor e com sede.",
+      "Estou com calor e com sede.",
+      "Estou com calor e sede.",
+      "Eu estou com calor e sede."
+     ],
+     "explain": "Sed = sede."
+    },
+    {
+     "id": "mp-pt-a2-04-1-20",
+     "type": "gap",
+     "prompt": "Estou com dor ___ dente.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Dor de dente, sin artículo."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-04-2",
+   "level": "A2",
+   "group": "Unidad 4 · Saúde",
+   "title": "El imperativo para você y vocês",
+   "intro": "Parte de la forma eu del presente: -ar toma -e; -er e -ir toman -a. El plural agrega -m.",
+   "watch": [
+    {
+     "wrong": "Toma o remédio, senhor.",
+     "right": "Tome o remédio, senhor.",
+     "why": "Con você/o senhor: tome."
+    },
+    {
+     "wrong": "Não fuma aqui, senhores.",
+     "right": "Não fumem aqui, senhores.",
+     "why": "Con vocês, el plural termina en -m."
+    },
+    {
+     "wrong": "Faze repouso.",
+     "right": "Faça repouso.",
+     "why": "Fazer: faça."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-04-2-1",
+     "type": "fix",
+     "prompt": "Descansa o senhor e não trabalha hoje.",
+     "answers": [
+      "Descanse o senhor e não trabalhe hoje.",
+      "Descanse e não trabalhe hoje, senhor."
+     ],
+     "explain": "Para o senhor: descanse, trabalhe."
+    },
+    {
+     "id": "mp-pt-a2-04-2-2",
+     "type": "gap",
+     "prompt": "___ o comprimido depois do almoço, seu João. (tomar)",
+     "answers": [
+      "Tome"
+     ],
+     "explain": "Tomar: tome."
+    },
+    {
+     "id": "mp-pt-a2-04-2-3",
+     "type": "choice",
+     "prompt": "___ frutas e verduras todos os dias, pessoal.",
+     "explain": "Plural de coma: comam.",
+     "options": [
+      "Comem",
+      "Comam",
+      "Comen"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "mp-pt-a2-04-2-4",
+     "type": "fix",
+     "prompt": "Não fuma dentro do hospital, senhores.",
+     "answers": [
+      "Não fumem dentro do hospital, senhores."
+     ],
+     "explain": "Plural: não fumem."
+    },
+    {
+     "id": "mp-pt-a2-04-2-5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Evite",
+      "esta",
+      "semana",
+      "comida",
+      "gordurosa"
+     ],
+     "answers": [
+      "Evite comida gordurosa esta semana.",
+      "Esta semana evite comida gordurosa."
+     ],
+     "explain": "Gorduroso = grasoso."
+    },
+    {
+     "id": "mp-pt-a2-04-2-6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "no",
+      "machucado",
+      "Não",
+      "pomada",
+      "aberto",
+      "coloque"
+     ],
+     "answers": [
+      "Não coloque pomada no machucado aberto."
+     ],
+     "explain": "Machucado = herida."
+    },
+    {
+     "id": "mp-pt-a2-04-2-7",
+     "type": "translate",
+     "prompt": "Tome este jarabe (usted).",
+     "answers": [
+      "Tome este xarope.",
+      "Tome esse xarope."
+     ],
+     "explain": "Jarabe = xarope."
+    },
+    {
+     "id": "mp-pt-a2-04-2-8",
+     "type": "gap",
+     "prompt": "___ repouso por três dias. (fazer, você)",
+     "answers": [
+      "Faça"
+     ],
+     "explain": "Fazer: faça."
+    },
+    {
+     "id": "mp-pt-a2-04-2-9",
+     "type": "choice",
+     "prompt": "Se a febre continuar, ___ à clínica.",
+     "explain": "Voltar, você: volte.",
+     "options": [
+      "volte",
+      "volta-se",
+      "voltai"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-pt-a2-04-2-10",
+     "type": "gap",
+     "prompt": "___ a boca e diga «ah». (abrir, você)",
+     "answers": [
+      "Abra"
+     ],
+     "explain": "Abrir: abra."
+    },
+    {
+     "id": "mp-pt-a2-04-2-11",
+     "type": "gap",
+     "prompt": "___ ao médico o quanto antes. (ir, você)",
+     "answers": [
+      "Vá"
+     ],
+     "explain": "Ir: vá."
+    },
+    {
+     "id": "mp-pt-a2-04-2-12",
+     "type": "gap",
+     "prompt": "Meninos, ___ em casa hoje. (ficar, vocês)",
+     "answers": [
+      "fiquem"
+     ],
+     "explain": "Ficar: fiquem, con qu."
+    },
+    {
+     "id": "mp-pt-a2-04-2-13",
+     "type": "gap",
+     "prompt": "___ calmo, não é nada grave. (ficar, você)",
+     "answers": [
+      "Fique"
+     ],
+     "explain": "Fique calmo = tranquilo."
+    },
+    {
+     "id": "mp-pt-a2-04-2-14",
+     "type": "gap",
+     "prompt": "___ muita água, senhora. (beber)",
+     "answers": [
+      "Beba"
+     ],
+     "explain": "Beber: beba."
+    },
+    {
+     "id": "mp-pt-a2-04-2-15",
+     "type": "gap",
+     "prompt": "Crianças, ___ cedo hoje. (dormir, vocês)",
+     "answers": [
+      "durmam"
+     ],
+     "explain": "Dormir: durmam."
+    },
+    {
+     "id": "mp-pt-a2-04-2-16",
+     "type": "choice",
+     "prompt": "___ deitado um pouco, senhor.",
+     "explain": "Con el senhor se usa fique.",
+     "options": [
+      "Fica-se",
+      "Fiquei",
+      "Fique"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-pt-a2-04-2-17",
+     "type": "gap",
+     "prompt": "Não ___ sorvete com dor de garganta, Ana. (tomar)",
+     "answers": [
+      "tome"
+     ],
+     "explain": "Imperativo negativo: não tome."
+    },
+    {
+     "id": "mp-pt-a2-04-2-18",
+     "type": "fix",
+     "prompt": "Vocês, respire fundo.",
+     "answers": [
+      "Vocês, respirem fundo.",
+      "Respirem fundo."
+     ],
+     "explain": "Con vocês: respirem."
+    },
+    {
+     "id": "mp-pt-a2-04-2-19",
+     "type": "choice",
+     "prompt": "Qual é o imperativo de «ser» para você?",
+     "explain": "Ser: seja.",
+     "options": [
+      "seja",
+      "sê de",
+      "sejas"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-pt-a2-04-2-20",
+     "type": "translate",
+     "prompt": "No salgan de casa (ustedes).",
+     "answers": [
+      "Não saiam de casa."
+     ],
+     "explain": "Sair: saiam."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-04-3",
+   "level": "A2",
+   "group": "Unidad 4 · Saúde",
+   "title": "Consejos, médico y farmacia",
+   "intro": "Aconseja con é melhor, é bom, você deveria, você tem que o não precisa, seguidos de infinitivo.",
+   "watch": [
+    {
+     "wrong": "É melhor de ficar em casa.",
+     "right": "É melhor ficar em casa.",
+     "why": "É melhor va directo con infinitivo."
+    },
+    {
+     "wrong": "A receta está esquisita.",
+     "right": "A receita está esquisita.",
+     "why": "La receta médica es a receita."
+    },
+    {
+     "wrong": "Ela está embaraçada.",
+     "right": "Ela está grávida.",
+     "why": "Embaraçada significa avergonzada; embarazada es grávida."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-04-3-1",
+     "type": "choice",
+     "prompt": "Um sinônimo de «comprimido» é...",
+     "explain": "Comprimido y pílula son pastillas.",
+     "options": [
+      "pílula",
+      "xarope",
+      "receita"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-pt-a2-04-3-2",
+     "type": "gap",
+     "prompt": "Quantas vezes por ___ eu tomo? (día)",
+     "answers": [
+      "dia"
+     ],
+     "explain": "Dia, masculino y sin acento."
+    },
+    {
+     "id": "mp-pt-a2-04-3-3",
+     "type": "fix",
+     "prompt": "É bom que beber água.",
+     "answers": [
+      "É bom beber água."
+     ],
+     "explain": "É bom + infinitivo."
+    },
+    {
+     "id": "mp-pt-a2-04-3-4",
+     "type": "gap",
+     "prompt": "Não ___ tomar antibiótico para resfriado comum. (no hace falta)",
+     "answers": [
+      "precisa"
+     ],
+     "explain": "Não precisa = no hace falta."
+    },
+    {
+     "id": "mp-pt-a2-04-3-5",
+     "type": "gap",
+     "prompt": "Estou ___ a penicilina. (alérgico o alérgica)",
+     "answers": [
+      "alérgico",
+      "alérgica"
+     ],
+     "explain": "Alérgico a + sustancia."
+    },
+    {
+     "id": "mp-pt-a2-04-3-6",
+     "type": "translate",
+     "prompt": "¿Tiene algo para el dolor de cabeza?",
+     "answers": [
+      "Você tem alguma coisa para dor de cabeça?",
+      "Você tem alguma coisa para a dor de cabeça?",
+      "Você tem algo para dor de cabeça?",
+      "Você tem algo para a dor de cabeça?",
+      "Você tem algum remédio para dor de cabeça?",
+      "Você tem algum remédio para a dor de cabeça?",
+      "Tem alguma coisa para dor de cabeça?",
+      "Tem alguma coisa para a dor de cabeça?",
+      "Tem algo para dor de cabeça?",
+      "Tem algo para a dor de cabeça?",
+      "Tem algum remédio para dor de cabeça?",
+      "Tem algum remédio para a dor de cabeça?"
+     ],
+     "explain": "En la farmacia: Você tem...?"
+    },
+    {
+     "id": "mp-pt-a2-04-3-7",
+     "type": "choice",
+     "prompt": "Para perguntar o que a pessoa sente, o médico diz:",
+     "explain": "Sentir se usa para los síntomas.",
+     "options": [
+      "O que você está assistindo?",
+      "O que você está vestindo?",
+      "O que você está sentindo?"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "mp-pt-a2-04-3-8",
+     "type": "gap",
+     "prompt": "É melhor ___ um médico. (consultar)",
+     "answers": [
+      "consultar"
+     ],
+     "explain": "É melhor + infinitivo."
+    },
+    {
+     "id": "mp-pt-a2-04-3-9",
+     "type": "gap",
+     "prompt": "Marquei uma ___ com o dentista para sexta. (cita médica)",
+     "answers": [
+      "consulta"
+     ],
+     "explain": "Consulta = cita con el médico."
+    },
+    {
+     "id": "mp-pt-a2-04-3-10",
+     "type": "gap",
+     "prompt": "Você ___ dormir mais cedo. (deberías)",
+     "answers": [
+      "deveria",
+      "devia"
+     ],
+     "explain": "Você deveria = deberías."
+    },
+    {
+     "id": "mp-pt-a2-04-3-11",
+     "type": "gap",
+     "prompt": "Você tem ___ descansar mais. (tienes que)",
+     "answers": [
+      "que",
+      "de"
+     ],
+     "explain": "Tem que + infinitivo."
+    },
+    {
+     "id": "mp-pt-a2-04-3-12",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "deveria",
+      "de",
+      "um",
+      "exame",
+      "Você",
+      "sangue",
+      "fazer"
+     ],
+     "answers": [
+      "Você deveria fazer um exame de sangue."
+     ],
+     "explain": "Exame de sangue = análisis de sangre."
+    },
+    {
+     "id": "mp-pt-a2-04-3-13",
+     "type": "gap",
+     "prompt": "Espero que você fique bem. ___! (que te mejores, una palabra)",
+     "answers": [
+      "Melhoras"
+     ],
+     "explain": "Melhoras! desea pronta mejoría."
+    },
+    {
+     "id": "mp-pt-a2-04-3-14",
+     "type": "choice",
+     "prompt": "Onde se compra remédio?",
+     "explain": "Os remédios se venden na farmácia.",
+     "options": [
+      "na farmácia",
+      "na padaria",
+      "na papelaria"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "mp-pt-a2-04-3-15",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "à",
+      "ontem",
+      "a",
+      "noite",
+      "mal",
+      "Comecei",
+      "passar"
+     ],
+     "answers": [
+      "Comecei a passar mal ontem à noite.",
+      "Ontem à noite comecei a passar mal."
+     ],
+     "explain": "Passar mal = sentirse mal."
+    },
+    {
+     "id": "mp-pt-a2-04-3-16",
+     "type": "translate",
+     "prompt": "Es mejor que no vayas al trabajo hoy. Usa «é melhor» + infinitivo.",
+     "answers": [
+      "É melhor você não ir ao trabalho hoje.",
+      "É melhor você não ir para o trabalho hoje.",
+      "É melhor você não ir pro trabalho hoje.",
+      "É melhor não ir ao trabalho hoje.",
+      "É melhor não ir para o trabalho hoje.",
+      "É melhor não ir pro trabalho hoje.",
+      "É melhor você não ir trabalhar hoje.",
+      "É melhor não ir trabalhar hoje."
+     ],
+     "explain": "É melhor + infinitivo, sin que."
+    },
+    {
+     "id": "mp-pt-a2-04-3-17",
+     "type": "gap",
+     "prompt": "O médico me deu uma ___ para comprar o remédio. (receta)",
+     "answers": [
+      "receita"
+     ],
+     "explain": "Receta = receita."
+    },
+    {
+     "id": "mp-pt-a2-04-3-18",
+     "type": "fix",
+     "prompt": "Eu quero algo para o tos.",
+     "answers": [
+      "Eu quero algo para a tosse.",
+      "Quero algo para a tosse.",
+      "Eu quero algo para tosse.",
+      "Quero algo para tosse."
+     ],
+     "explain": "Tos = a tosse, femenino."
+    },
+    {
+     "id": "mp-pt-a2-04-3-19",
+     "type": "fix",
+     "prompt": "Você tem que que tomar este remédio.",
+     "answers": [
+      "Você tem que tomar este remédio.",
+      "Você tem de tomar este remédio."
+     ],
+     "explain": "Tem que, una sola vez."
+    },
+    {
+     "id": "mp-pt-a2-04-3-20",
+     "type": "choice",
+     "prompt": "Em português, «o nariz» é uma palavra...",
+     "explain": "Es o nariz.",
+     "options": [
+      "feminina",
+      "masculina",
+      "sempre plural"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-05-1",
+   "level": "A2",
+   "group": "Unidad 5 · No trabalho",
+   "title": "Pronombres de objeto directo: me, te, o, a, nos, os, as",
+   "intro": "Sustituyen a la persona o cosa que recibe la acción y en Brasil suelen ir antes del verbo. En registro cuidado, o, a, os, as concuerdan con el sustantivo.",
+   "watch": [
+    {
+     "wrong": "O crachá? Eu lo perdi.",
+     "right": "O crachá? Eu o perdi.",
+     "why": "No existe lo suelto: es o."
+    },
+    {
+     "wrong": "Espere, já chamo te.",
+     "right": "Espere, já te chamo.",
+     "why": "El pronombre va antes del verbo conjugado."
+    },
+    {
+     "wrong": "As notas fiscais? Já os guardei.",
+     "right": "As notas fiscais? Já as guardei.",
+     "why": "Femenino plural: as."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-05-1-1",
+     "type": "gap",
+     "prompt": "O orçamento? Eu ___ mandei ao cliente ontem.",
+     "answers": [
+      "o"
+     ],
+     "explain": "O orçamento es masculino singular: o."
+    },
+    {
+     "id": "mp-pt-a2-05-1-2",
+     "type": "choice",
+     "prompt": "— Onde está o grampeador? — Não sei, eu não ___ vi.",
+     "options": [
+      "a",
+      "lo",
+      "o"
+     ],
+     "answer": 2,
+     "explain": "O grampeador: o."
+    },
+    {
+     "id": "mp-pt-a2-05-1-3",
+     "type": "gap",
+     "prompt": "A apresentação está ótima. O diretor ___ elogiou.",
+     "answers": [
+      "a"
+     ],
+     "explain": "A apresentação es femenina: a."
+    },
+    {
+     "id": "mp-pt-a2-05-1-4",
+     "type": "fix",
+     "prompt": "O e-mail do fornecedor? Eu lo apaguei sem querer.",
+     "answers": [
+      "O e-mail do fornecedor? Eu o apaguei sem querer.",
+      "O e-mail do fornecedor? Apaguei-o sem querer."
+     ],
+     "explain": "El pronombre es o, no lo."
+    },
+    {
+     "id": "mp-pt-a2-05-1-5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ela",
+      "para",
+      "a",
+      "chamou",
+      "reunião",
+      "me"
+     ],
+     "answers": [
+      "Ela me chamou para a reunião."
+     ],
+     "explain": "El pronombre va antes del verbo."
+    },
+    {
+     "id": "mp-pt-a2-05-1-6",
+     "type": "translate",
+     "prompt": "El informe está listo. Ya lo envié.",
+     "answers": [
+      "O relatório está pronto. Já o enviei.",
+      "O relatório está pronto. Eu já o enviei.",
+      "O relatório está pronto. Eu o enviei.",
+      "O relatório está pronto. Já enviei ele.",
+      "O informe está pronto. Já o enviei."
+     ],
+     "explain": "O relatório: o."
+    },
+    {
+     "id": "mp-pt-a2-05-1-7",
+     "type": "gap",
+     "prompt": "Os currículos chegaram, e a gerente já ___ leu.",
+     "answers": [
+      "os"
+     ],
+     "explain": "Os currículos: os."
+    },
+    {
+     "id": "mp-pt-a2-05-1-8",
+     "type": "choice",
+     "prompt": "— Você imprimiu as etiquetas? — Sim, já ___ imprimi.",
+     "options": [
+      "as",
+      "os",
+      "las"
+     ],
+     "answer": 0,
+     "explain": "As etiquetas: as."
+    },
+    {
+     "id": "mp-pt-a2-05-1-9",
+     "type": "gap",
+     "prompt": "As faturas? O contador ___ pagou na sexta.",
+     "answers": [
+      "as"
+     ],
+     "explain": "As faturas: as."
+    },
+    {
+     "id": "mp-pt-a2-05-1-10",
+     "type": "gap",
+     "prompt": "Pode falar, eu ___ (a ti) escuto.",
+     "answers": [
+      "te"
+     ],
+     "explain": "A ti: te."
+    },
+    {
+     "id": "mp-pt-a2-05-1-11",
+     "type": "fix",
+     "prompt": "A reunião foi cancelada; me não avisaram.",
+     "answers": [
+      "A reunião foi cancelada; não me avisaram."
+     ],
+     "explain": "La negación va antes del pronombre."
+    },
+    {
+     "id": "mp-pt-a2-05-1-12",
+     "type": "gap",
+     "prompt": "Meu chefe ___ (a mí) ligou cedo para falar do projeto.",
+     "answers": [
+      "me"
+     ],
+     "explain": "A mí: me."
+    },
+    {
+     "id": "mp-pt-a2-05-1-13",
+     "type": "choice",
+     "prompt": "Doutora, a recepcionista vai ___ acompanhar até a sala. (formal, a uma mulher)",
+     "options": [
+      "a",
+      "o",
+      "la"
+     ],
+     "answer": 0,
+     "explain": "Trato formal a una mujer: a."
+    },
+    {
+     "id": "mp-pt-a2-05-1-14",
+     "type": "gap",
+     "prompt": "O gerente ___ (a nosotros) chamou para uma conversa.",
+     "answers": [
+      "nos"
+     ],
+     "explain": "A nosotros: nos."
+    },
+    {
+     "id": "mp-pt-a2-05-1-15",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "não",
+      "eu",
+      "no",
+      "arquivo",
+      "os",
+      "encontrei"
+     ],
+     "answers": [
+      "Eu não os encontrei no arquivo."
+     ],
+     "explain": "No + pronombre + verbo."
+    },
+    {
+     "id": "mp-pt-a2-05-1-16",
+     "type": "translate",
+     "prompt": "La jefa me invitó a almorzar.",
+     "answers": [
+      "A chefe me convidou para almoçar.",
+      "A minha chefe me convidou para almoçar.",
+      "A chefa me convidou para almoçar."
+     ],
+     "explain": "Me antes del verbo; convidar para."
+    },
+    {
+     "id": "mp-pt-a2-05-1-17",
+     "type": "gap",
+     "prompt": "Esse cliente é difícil. Ninguém ___ aguenta.",
+     "answers": [
+      "o"
+     ],
+     "explain": "Sustituye a esse cliente: o."
+    },
+    {
+     "id": "mp-pt-a2-05-1-18",
+     "type": "fix",
+     "prompt": "A proposta está na mesa. O chefe já o aprovou.",
+     "answers": [
+      "A proposta está na mesa. O chefe já a aprovou."
+     ],
+     "explain": "A proposta es femenina: a."
+    },
+    {
+     "id": "mp-pt-a2-05-1-19",
+     "type": "choice",
+     "prompt": "Os técnicos estão aqui. Você pode pedir que alguém ___ receba?",
+     "options": [
+      "as",
+      "lhes",
+      "os"
+     ],
+     "answer": 2,
+     "explain": "Receber pide objeto directo: os."
+    },
+    {
+     "id": "mp-pt-a2-05-1-20",
+     "type": "gap",
+     "prompt": "A nova estagiária? Ainda não ___ conheço.",
+     "answers": [
+      "a"
+     ],
+     "explain": "La pasante es femenina: a."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-05-2",
+   "level": "A2",
+   "group": "Unidad 5 · No trabalho",
+   "title": "-lo, -la, -los, -las después del infinitivo",
+   "intro": "Con un infinitivo, o, a, os, as se unen con guion: el verbo pierde la -r y queda -á, -ê o -i. El pronombre se convierte en -lo, -la, -los, -las.",
+   "watch": [
+    {
+     "wrong": "Preciso revisarlo.",
+     "right": "Preciso revisá-lo.",
+     "why": "Se quita la r, se acentúa la a y va guion."
+    },
+    {
+     "wrong": "Vou ler-lo.",
+     "right": "Vou lê-lo.",
+     "why": "La r del infinitivo desaparece."
+    },
+    {
+     "wrong": "A sala? Quero reservá-lo.",
+     "right": "A sala? Quero reservá-la.",
+     "why": "A sala es femenina: la."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-05-2-1",
+     "type": "gap",
+     "prompt": "O contrato está errado. Preciso ___ (corrigir + o).",
+     "answers": [
+      "corrigi-lo"
+     ],
+     "explain": "-ir + o: -i-lo, sin acento."
+    },
+    {
+     "id": "mp-pt-a2-05-2-2",
+     "type": "choice",
+     "prompt": "O projeto está atrasado. Temos que ___ até sexta.",
+     "options": [
+      "terminá-la",
+      "terminá-lo",
+      "terminar-lo"
+     ],
+     "answer": 1,
+     "explain": "O projeto: -lo, sin la r."
+    },
+    {
+     "id": "mp-pt-a2-05-2-3",
+     "type": "gap",
+     "prompt": "A impressora quebrou. Alguém pode ___ (consertar + a)?",
+     "answers": [
+      "consertá-la"
+     ],
+     "explain": "-ar + a: -á-la."
+    },
+    {
+     "id": "mp-pt-a2-05-2-4",
+     "type": "fix",
+     "prompt": "O cliente está esperando. Vou atenderlo agora.",
+     "answers": [
+      "O cliente está esperando. Vou atendê-lo agora.",
+      "O cliente está esperando. Vou atender ele agora."
+     ],
+     "explain": "Atender + o: atendê-lo."
+    },
+    {
+     "id": "mp-pt-a2-05-2-5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "preciso",
+      "antes",
+      "assiná-lo",
+      "das",
+      "cinco"
+     ],
+     "answers": [
+      "Preciso assiná-lo antes das cinco."
+     ],
+     "explain": "Assinar + o: assiná-lo."
+    },
+    {
+     "id": "mp-pt-a2-05-2-6",
+     "type": "translate",
+     "prompt": "Quiero conocerla. (a la nueva directora)",
+     "answers": [
+      "Quero conhecê-la.",
+      "Eu quero conhecê-la.",
+      "Quero conhecer ela.",
+      "Eu quero conhecer ela."
+     ],
+     "explain": "Conhecer + a: conhecê-la."
+    },
+    {
+     "id": "mp-pt-a2-05-2-7",
+     "type": "gap",
+     "prompt": "Os dados são importantes. Não podemos ___ (perder + os).",
+     "answers": [
+      "perdê-los"
+     ],
+     "explain": "-er + os: -ê-los."
+    },
+    {
+     "id": "mp-pt-a2-05-2-8",
+     "type": "choice",
+     "prompt": "A gaveta está trancada e não consigo ___.",
+     "options": [
+      "abri-lo",
+      "abrir-la",
+      "abri-la"
+     ],
+     "answer": 2,
+     "explain": "A gaveta: abri-la."
+    },
+    {
+     "id": "mp-pt-a2-05-2-9",
+     "type": "gap",
+     "prompt": "As caixas estão no corredor. Você pode ___ (trazer + as)?",
+     "answers": [
+      "trazê-las"
+     ],
+     "explain": "-er + as: -ê-las."
+    },
+    {
+     "id": "mp-pt-a2-05-2-10",
+     "type": "gap",
+     "prompt": "Esse formulário é simples; é só ___ (preencher + o).",
+     "answers": [
+      "preenchê-lo"
+     ],
+     "explain": "-er + o: -ê-lo."
+    },
+    {
+     "id": "mp-pt-a2-05-2-11",
+     "type": "fix",
+     "prompt": "A mensagem é urgente. Preciso responderla.",
+     "answers": [
+      "A mensagem é urgente. Preciso respondê-la."
+     ],
+     "explain": "Responder + a: respondê-la."
+    },
+    {
+     "id": "mp-pt-a2-05-2-12",
+     "type": "gap",
+     "prompt": "O candidato chegou. Vamos ___ (entrevistar + o) agora.",
+     "answers": [
+      "entrevistá-lo"
+     ],
+     "explain": "-ar + o: -á-lo."
+    },
+    {
+     "id": "mp-pt-a2-05-2-13",
+     "type": "choice",
+     "prompt": "Os boletos vencem hoje. Não se esqueça de ___.",
+     "options": [
+      "pagá-las",
+      "pagar-los",
+      "pagá-los"
+     ],
+     "answer": 2,
+     "explain": "Os boletos: pagá-los."
+    },
+    {
+     "id": "mp-pt-a2-05-2-14",
+     "type": "gap",
+     "prompt": "A proposta é boa, mas preciso ___ (discutir + a) com a equipe.",
+     "answers": [
+      "discuti-la"
+     ],
+     "explain": "-ir + a: -i-la."
+    },
+    {
+     "id": "mp-pt-a2-05-2-15",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "na",
+      "não",
+      "planilha",
+      "encontrá-la",
+      "consigo"
+     ],
+     "answers": [
+      "Não consigo encontrá-la na planilha."
+     ],
+     "explain": "Encontrar + a: encontrá-la."
+    },
+    {
+     "id": "mp-pt-a2-05-2-16",
+     "type": "translate",
+     "prompt": "No puedo hacerlo hoy.",
+     "answers": [
+      "Não posso fazê-lo hoje.",
+      "Eu não posso fazê-lo hoje.",
+      "Hoje não posso fazê-lo.",
+      "Não posso fazer isso hoje."
+     ],
+     "explain": "Fazer + o: fazê-lo."
+    },
+    {
+     "id": "mp-pt-a2-05-2-17",
+     "type": "gap",
+     "prompt": "Os convidados estão na portaria. Vou ___ (receber + os).",
+     "answers": [
+      "recebê-los"
+     ],
+     "explain": "-er + os: -ê-los."
+    },
+    {
+     "id": "mp-pt-a2-05-2-18",
+     "type": "fix",
+     "prompt": "Os arquivos são pesados. Não posso enviar-los por e-mail.",
+     "answers": [
+      "Os arquivos são pesados. Não posso enviá-los por e-mail."
+     ],
+     "explain": "Enviar + os: enviá-los."
+    },
+    {
+     "id": "mp-pt-a2-05-2-19",
+     "type": "choice",
+     "prompt": "As fotos do evento ficaram lindas. Quero ___ no site.",
+     "options": [
+      "colocar-las",
+      "colocá-los",
+      "colocá-las"
+     ],
+     "answer": 2,
+     "explain": "As fotos: -las."
+    },
+    {
+     "id": "mp-pt-a2-05-2-20",
+     "type": "gap",
+     "prompt": "As senhas são antigas. É melhor ___ (mudar + as).",
+     "answers": [
+      "mudá-las"
+     ],
+     "explain": "-ar + as: -á-las."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-05-3",
+   "level": "A2",
+   "group": "Unidad 5 · No trabalho",
+   "title": "Trabajo: profesiones, oficina y llamadas",
+   "intro": "Practica el vocabulario del trabajo y las frases para contestar, dejar recados y escribir correos. Cuidado con oficina (taller) y escritório (oficina).",
+   "watch": [
+    {
+     "wrong": "Trabalho numa oficina, com computador e planilhas.",
+     "right": "Trabalho num escritório, com computador e planilhas.",
+     "why": "Oficina en portugués es un taller."
+    },
+    {
+     "wrong": "Ela quer deixar um recado? Não, ela é em reunião.",
+     "right": "Ela quer deixar um recado? Não, ela está em reunião.",
+     "why": "Estado temporal: estar."
+    },
+    {
+     "wrong": "Segue o arquivo adjunto em anexo.",
+     "right": "Segue o arquivo em anexo.",
+     "why": "Em anexo ya significa adjunto."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-05-3-1",
+     "type": "gap",
+     "prompt": "Quem cuida dos pacientes junto com o médico é o ___. (enfermero)",
+     "answers": [
+      "enfermeiro"
+     ],
+     "explain": "Enfermeiro = enfermero."
+    },
+    {
+     "id": "mp-pt-a2-05-3-2",
+     "type": "choice",
+     "prompt": "Você atende o telefone numa empresa. O que diz?",
+     "options": [
+      "Construtora Lima, boa sorte.",
+      "Construtora Lima, boa tarde.",
+      "Quem sou eu, boa tarde?"
+     ],
+     "answer": 1,
+     "explain": "Se contesta con el nombre de la empresa y un saludo."
+    },
+    {
+     "id": "mp-pt-a2-05-3-3",
+     "type": "gap",
+     "prompt": "A ___ defende os clientes no tribunal. (abogada)",
+     "answers": [
+      "advogada"
+     ],
+     "explain": "Advogada, con d."
+    },
+    {
+     "id": "mp-pt-a2-05-3-4",
+     "type": "fix",
+     "prompt": "Um momento, por favor. Sólo um instante.",
+     "answers": [
+      "Um momento, por favor. Só um instante."
+     ],
+     "explain": "En portugués: só."
+    },
+    {
+     "id": "mp-pt-a2-05-3-5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "a",
+      "reunião",
+      "às",
+      "com",
+      "o",
+      "começa",
+      "cliente",
+      "nove"
+     ],
+     "answers": [
+      "A reunião com o cliente começa às nove."
+     ],
+     "explain": "Começar às + hora."
+    },
+    {
+     "id": "mp-pt-a2-05-3-6",
+     "type": "translate",
+     "prompt": "¿Quién habla? (por teléfono)",
+     "answers": [
+      "Quem está falando?",
+      "Quem fala?",
+      "Quem está a falar?"
+     ],
+     "explain": "Quem está falando?"
+    },
+    {
+     "id": "mp-pt-a2-05-3-7",
+     "type": "gap",
+     "prompt": "O mecânico conserta carros numa ___. (taller)",
+     "answers": [
+      "oficina"
+     ],
+     "explain": "Oficina = taller."
+    },
+    {
+     "id": "mp-pt-a2-05-3-8",
+     "type": "choice",
+     "prompt": "Quer saber quem está ligando. O que pergunta?",
+     "options": [
+      "Quanto gostaria de falar?",
+      "Quem gostaria de falar?",
+      "Onde é a falar?"
+     ],
+     "answer": 1,
+     "explain": "Quem gostaria? es la forma cortés."
+    },
+    {
+     "id": "mp-pt-a2-05-3-9",
+     "type": "gap",
+     "prompt": "Trabalho das oito às cinco num ___ de contabilidade. (oficina, despacho)",
+     "answers": [
+      "escritório"
+     ],
+     "explain": "Escritório = oficina."
+    },
+    {
+     "id": "mp-pt-a2-05-3-10",
+     "type": "gap",
+     "prompt": "Esqueci a ___ do computador e não consigo entrar. (contraseña)",
+     "answers": [
+      "senha"
+     ],
+     "explain": "Senha = contraseña."
+    },
+    {
+     "id": "mp-pt-a2-05-3-11",
+     "type": "fix",
+     "prompt": "Meu irmão trabalha em uma fábrica como ingeniero.",
+     "answers": [
+      "Meu irmão trabalha em uma fábrica como engenheiro.",
+      "Meu irmão trabalha numa fábrica como engenheiro."
+     ],
+     "explain": "Ingeniero: engenheiro."
+    },
+    {
+     "id": "mp-pt-a2-05-3-12",
+     "type": "gap",
+     "prompt": "Em julho vou tirar ___. (vacaciones)",
+     "answers": [
+      "férias"
+     ],
+     "explain": "Férias va en plural."
+    },
+    {
+     "id": "mp-pt-a2-05-3-13",
+     "type": "choice",
+     "prompt": "Qual é a despedida mais formal para um e-mail?",
+     "options": [
+      "Tchauzinho!",
+      "Valeu, falou!",
+      "Atenciosamente,"
+     ],
+     "answer": 2,
+     "explain": "Atenciosamente es formal."
+    },
+    {
+     "id": "mp-pt-a2-05-3-14",
+     "type": "gap",
+     "prompt": "A Marina não está no momento. Quer deixar um ___? (mensaje)",
+     "answers": [
+      "recado"
+     ],
+     "explain": "Recado = mensaje para alguien."
+    },
+    {
+     "id": "mp-pt-a2-05-3-15",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "para",
+      "posso",
+      "recado",
+      "gerente",
+      "deixar",
+      "o",
+      "um"
+     ],
+     "answers": [
+      "Posso deixar um recado para o gerente."
+     ],
+     "explain": "Deixar um recado para alguém."
+    },
+    {
+     "id": "mp-pt-a2-05-3-16",
+     "type": "translate",
+     "prompt": "Mi jefe está en una junta.",
+     "answers": [
+      "Meu chefe está em reunião.",
+      "O meu chefe está em reunião.",
+      "Meu chefe está numa reunião.",
+      "O meu chefe está numa reunião.",
+      "Meu chefe está em uma reunião.",
+      "O meu chefe está em uma reunião."
+     ],
+     "explain": "Junta = reunião."
+    },
+    {
+     "id": "mp-pt-a2-05-3-17",
+     "type": "gap",
+     "prompt": "Segue o orçamento em ___. (adjunto)",
+     "answers": [
+      "anexo"
+     ],
+     "explain": "Em anexo = adjunto."
+    },
+    {
+     "id": "mp-pt-a2-05-3-18",
+     "type": "fix",
+     "prompt": "Eu queria hablar com a Camila, por favor.",
+     "answers": [
+      "Eu queria falar com a Camila, por favor."
+     ],
+     "explain": "Hablar se dice falar."
+    },
+    {
+     "id": "mp-pt-a2-05-3-19",
+     "type": "choice",
+     "prompt": "A pessoa que dirige o ônibus é…",
+     "options": [
+      "o vendedor",
+      "o secretário",
+      "o motorista"
+     ],
+     "answer": 2,
+     "explain": "Motorista = chofer."
+    },
+    {
+     "id": "mp-pt-a2-05-3-20",
+     "type": "gap",
+     "prompt": "Quem serve as mesas no restaurante é o ___. (mesero)",
+     "answers": [
+      "garçom"
+     ],
+     "explain": "Garçom = mesero."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-06-1",
+   "level": "A2",
+   "group": "Unidad 6 · Entre amigos",
+   "title": "Objeto indirecto: me, te, lhe, para ele",
+   "intro": "Indica a quién das, dices o mandas algo. Al hablar se usa me, te o para + pronombre; lhe y lhes son más formales. No se duplica el objeto.",
+   "watch": [
+    {
+     "wrong": "Lhe escrevi uma carta à minha avó.",
+     "right": "Escrevi uma carta à minha avó.",
+     "why": "No se repite el objeto indirecto."
+    },
+    {
+     "wrong": "Vou mandar o endereço para tu.",
+     "right": "Vou mandar o endereço para você.",
+     "why": "Para no se combina con tu en la norma culta: para ti o para você."
+    },
+    {
+     "wrong": "Les contei a novidade.",
+     "right": "Contei a novidade para eles.",
+     "why": "Les no existe en portugués: lhes o para eles."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-06-1-1",
+     "type": "gap",
+     "prompt": "Vou mostrar as fotos para os meus pais. Vou mostrar as fotos para ___.",
+     "answers": [
+      "eles"
+     ],
+     "explain": "Os meus pais: para eles."
+    },
+    {
+     "id": "mp-pt-a2-06-1-2",
+     "type": "choice",
+     "prompt": "Ela escreveu uma mensagem para ___. (para o namorado)",
+     "options": [
+      "o",
+      "ele",
+      "lhe"
+     ],
+     "answer": 1,
+     "explain": "Después de para: ele."
+    },
+    {
+     "id": "mp-pt-a2-06-1-3",
+     "type": "gap",
+     "prompt": "Emprestei um livro para as minhas primas. Emprestei um livro para ___.",
+     "answers": [
+      "elas"
+     ],
+     "explain": "As minhas primas: para elas."
+    },
+    {
+     "id": "mp-pt-a2-06-1-4",
+     "type": "fix",
+     "prompt": "Ele me deu um presente para mim.",
+     "answers": [
+      "Ele me deu um presente.",
+      "Ele deu um presente para mim."
+     ],
+     "explain": "No se duplica el objeto."
+    },
+    {
+     "id": "mp-pt-a2-06-1-5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "eu",
+      "contar",
+      "segredo",
+      "te",
+      "vou",
+      "um"
+     ],
+     "answers": [
+      "Eu vou te contar um segredo."
+     ],
+     "explain": "Te va antes del verbo principal."
+    },
+    {
+     "id": "mp-pt-a2-06-1-6",
+     "type": "translate",
+     "prompt": "Le compré un regalo a mi hermana.",
+     "answers": [
+      "Comprei um presente para a minha irmã.",
+      "Comprei um presente para minha irmã.",
+      "Eu comprei um presente para a minha irmã.",
+      "Eu comprei um presente para minha irmã."
+     ],
+     "explain": "Sin le duplicado."
+    },
+    {
+     "id": "mp-pt-a2-06-1-7",
+     "type": "gap",
+     "prompt": "Senhor Alves, envio-___ o convite da festa. (formal, a usted)",
+     "answers": [
+      "lhe"
+     ],
+     "explain": "Formal y por escrito: lhe."
+    },
+    {
+     "id": "mp-pt-a2-06-1-8",
+     "type": "choice",
+     "prompt": "Doutor Ramos, gostaria de ___ fazer uma pergunta. (formal)",
+     "options": [
+      "o",
+      "lhe",
+      "le"
+     ],
+     "answer": 1,
+     "explain": "Fazer uma pergunta a alguém: lhe."
+    },
+    {
+     "id": "mp-pt-a2-06-1-9",
+     "type": "gap",
+     "prompt": "Se você quiser, eu ___ (a ti) empresto o meu violão.",
+     "answers": [
+      "te"
+     ],
+     "explain": "A ti: te."
+    },
+    {
+     "id": "mp-pt-a2-06-1-10",
+     "type": "gap",
+     "prompt": "Minha mãe sempre ___ (a mí) dá bons conselhos.",
+     "answers": [
+      "me"
+     ],
+     "explain": "A mí: me."
+    },
+    {
+     "id": "mp-pt-a2-06-1-11",
+     "type": "fix",
+     "prompt": "Les mandei o convite ontem.",
+     "answers": [
+      "Mandei o convite para eles ontem.",
+      "Mandei o convite para elas ontem.",
+      "Mandei-lhes o convite ontem.",
+      "Eu lhes mandei o convite ontem.",
+      "Eu mandei o convite para eles ontem.",
+      "Eu mandei o convite para elas ontem."
+     ],
+     "explain": "Les no existe."
+    },
+    {
+     "id": "mp-pt-a2-06-1-12",
+     "type": "gap",
+     "prompt": "Nossos amigos ___ (a nosotros) mandaram um cartão-postal.",
+     "answers": [
+      "nos"
+     ],
+     "explain": "A nosotros: nos."
+    },
+    {
+     "id": "mp-pt-a2-06-1-13",
+     "type": "choice",
+     "prompt": "O Rafael ___ contou uma história engraçada: ri muito.",
+     "options": [
+      "me",
+      "eu",
+      "mim"
+     ],
+     "answer": 0,
+     "explain": "Antes del verbo va me."
+    },
+    {
+     "id": "mp-pt-a2-06-1-14",
+     "type": "gap",
+     "prompt": "Prezados clientes, nós ___ agradecemos a visita. (formal, a ustedes)",
+     "answers": [
+      "lhes"
+     ],
+     "explain": "A los señores: lhes."
+    },
+    {
+     "id": "mp-pt-a2-06-1-15",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "dela",
+      "mãe",
+      "mandou",
+      "a",
+      "para",
+      "ela",
+      "flores"
+     ],
+     "answers": [
+      "Ela mandou flores para a mãe dela."
+     ],
+     "explain": "Mandar algo para alguém."
+    },
+    {
+     "id": "mp-pt-a2-06-1-16",
+     "type": "translate",
+     "prompt": "¿Me prestas tu bicicleta?",
+     "answers": [
+      "Você me empresta a sua bicicleta?",
+      "Você me empresta sua bicicleta?",
+      "Me empresta a sua bicicleta?",
+      "Me empresta sua bicicleta?",
+      "Tu me emprestas a tua bicicleta?",
+      "Pode me emprestar a sua bicicleta?",
+      "Você pode me emprestar a sua bicicleta?"
+     ],
+     "explain": "Emprestar = prestar."
+    },
+    {
+     "id": "mp-pt-a2-06-1-17",
+     "type": "gap",
+     "prompt": "Esse presente é para ___ (yo). Que alegria!",
+     "answers": [
+      "mim"
+     ],
+     "explain": "Después de para: mim."
+    },
+    {
+     "id": "mp-pt-a2-06-1-18",
+     "type": "fix",
+     "prompt": "A mim me contaram o segredo.",
+     "answers": [
+      "Me contaram o segredo.",
+      "Contaram o segredo para mim.",
+      "A mim contaram o segredo."
+     ],
+     "explain": "A mí me no se duplica."
+    },
+    {
+     "id": "mp-pt-a2-06-1-19",
+     "type": "choice",
+     "prompt": "Qual frase é natural no Brasil falado?",
+     "options": [
+      "Eu dei a chave para a ela.",
+      "Eu dei a chave para ela.",
+      "Eu lhe dei a chave para ela."
+     ],
+     "answer": 1,
+     "explain": "Sin duplicar: para ela."
+    },
+    {
+     "id": "mp-pt-a2-06-1-20",
+     "type": "gap",
+     "prompt": "Trouxe um bolo para ___ (tú). (forma con tu)",
+     "answers": [
+      "ti"
+     ],
+     "explain": "Después de para: ti."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-06-2",
+   "level": "A2",
+   "group": "Unidad 6 · Entre amigos",
+   "title": "Verbos con preposición: ligar para, falar com, convidar para",
+   "intro": "Muchos verbos piden una preposición distinta a la del español. Apréndelos como un bloque: ligar para, falar com, convidar para, confiar em.",
+   "watch": [
+    {
+     "wrong": "Vou ligar o meu pai.",
+     "right": "Vou ligar para o meu pai.",
+     "why": "Llamar a alguien por teléfono: ligar para."
+    },
+    {
+     "wrong": "Sonhei em as férias.",
+     "right": "Sonhei com as férias.",
+     "why": "Soñar con: sonhar com."
+    },
+    {
+     "wrong": "Gosto muito meus amigos.",
+     "right": "Gosto muito dos meus amigos.",
+     "why": "Gostar siempre pide de."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-06-2-1",
+     "type": "gap",
+     "prompt": "Ontem liguei ___ a minha avó.",
+     "answers": [
+      "para"
+     ],
+     "explain": "Ligar para alguém."
+    },
+    {
+     "id": "mp-pt-a2-06-2-2",
+     "type": "choice",
+     "prompt": "Quero ___ um favor para você.",
+     "options": [
+      "perguntar",
+      "pedir",
+      "preguntar"
+     ],
+     "answer": 1,
+     "explain": "Un favor se pide."
+    },
+    {
+     "id": "mp-pt-a2-06-2-3",
+     "type": "gap",
+     "prompt": "Preciso falar ___ você sobre o churrasco.",
+     "answers": [
+      "com"
+     ],
+     "explain": "Falar com alguém."
+    },
+    {
+     "id": "mp-pt-a2-06-2-4",
+     "type": "fix",
+     "prompt": "Ela me convidou a dançar.",
+     "answers": [
+      "Ela me convidou para dançar."
+     ],
+     "explain": "Convidar para + infinitivo."
+    },
+    {
+     "id": "mp-pt-a2-06-2-5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "amanhã",
+      "Pedro",
+      "o",
+      "ligar",
+      "para",
+      "vou",
+      "eu"
+     ],
+     "answers": [
+      "Eu vou ligar para o Pedro amanhã.",
+      "Amanhã eu vou ligar para o Pedro.",
+      "Eu amanhã vou ligar para o Pedro."
+     ],
+     "explain": "Ligar para alguém."
+    },
+    {
+     "id": "mp-pt-a2-06-2-6",
+     "type": "translate",
+     "prompt": "Llámame mañana.",
+     "answers": [
+      "Me liga amanhã.",
+      "Ligue para mim amanhã.",
+      "Liga para mim amanhã.",
+      "Me ligue amanhã.",
+      "Ligue-me amanhã.",
+      "Amanhã me liga."
+     ],
+     "explain": "Ligar = llamar por teléfono."
+    },
+    {
+     "id": "mp-pt-a2-06-2-7",
+     "type": "gap",
+     "prompt": "A Júlia me convidou ___ o casamento dela.",
+     "answers": [
+      "para"
+     ],
+     "explain": "Convidar para."
+    },
+    {
+     "id": "mp-pt-a2-06-2-8",
+     "type": "choice",
+     "prompt": "Vou ___ para o garçom se a cozinha ainda está aberta.",
+     "options": [
+      "pedir",
+      "convidar",
+      "perguntar"
+     ],
+     "answer": 2,
+     "explain": "Para saber algo: perguntar."
+    },
+    {
+     "id": "mp-pt-a2-06-2-9",
+     "type": "gap",
+     "prompt": "Eu confio muito ___ meu irmão. (em + o)",
+     "answers": [
+      "no"
+     ],
+     "explain": "Confiar em + o = no."
+    },
+    {
+     "id": "mp-pt-a2-06-2-10",
+     "type": "gap",
+     "prompt": "A gente gosta muito ___ música ao vivo.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Gostar de."
+    },
+    {
+     "id": "mp-pt-a2-06-2-11",
+     "type": "fix",
+     "prompt": "Ontem falei a o meu vizinho sobre a festa.",
+     "answers": [
+      "Ontem falei com o meu vizinho sobre a festa.",
+      "Ontem falei para o meu vizinho sobre a festa.",
+      "Ontem falei ao meu vizinho sobre a festa."
+     ],
+     "explain": "Falar com; a + o = ao."
+    },
+    {
+     "id": "mp-pt-a2-06-2-12",
+     "type": "gap",
+     "prompt": "O Lucas se dá bem ___ todo mundo.",
+     "answers": [
+      "com"
+     ],
+     "explain": "Dar-se bem com."
+    },
+    {
+     "id": "mp-pt-a2-06-2-13",
+     "type": "choice",
+     "prompt": "Eles sonham ___ morar na praia.",
+     "options": [
+      "de",
+      "a",
+      "em"
+     ],
+     "answer": 2,
+     "explain": "Sonhar em + infinitivo."
+    },
+    {
+     "id": "mp-pt-a2-06-2-14",
+     "type": "gap",
+     "prompt": "Você lembrou ___ aniversário da Ana? (de + o)",
+     "answers": [
+      "do"
+     ],
+     "explain": "Lembrar de + o = do."
+    },
+    {
+     "id": "mp-pt-a2-06-2-15",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "amiga",
+      "a",
+      "para",
+      "ela",
+      "pediu",
+      "desculpas"
+     ],
+     "answers": [
+      "Ela pediu desculpas para a amiga."
+     ],
+     "explain": "Pedir desculpas para alguém."
+    },
+    {
+     "id": "mp-pt-a2-06-2-16",
+     "type": "translate",
+     "prompt": "Te invito a mi fiesta.",
+     "answers": [
+      "Convido você para a minha festa.",
+      "Te convido para a minha festa.",
+      "Eu te convido para a minha festa.",
+      "Te convido para minha festa.",
+      "Eu te convido para minha festa.",
+      "Convido você para minha festa.",
+      "Eu convido você para a minha festa."
+     ],
+     "explain": "Convidar para."
+    },
+    {
+     "id": "mp-pt-a2-06-2-17",
+     "type": "gap",
+     "prompt": "Ele agradeceu ___ pais pela ajuda. (a + os)",
+     "answers": [
+      "aos"
+     ],
+     "explain": "Agradecer a + os = aos."
+    },
+    {
+     "id": "mp-pt-a2-06-2-18",
+     "type": "fix",
+     "prompt": "Não esqueça de o convite.",
+     "answers": [
+      "Não esqueça do convite.",
+      "Não esqueça o convite.",
+      "Não se esqueça do convite."
+     ],
+     "explain": "De + o = do."
+    },
+    {
+     "id": "mp-pt-a2-06-2-19",
+     "type": "choice",
+     "prompt": "O nosso passeio depende ___ tempo.",
+     "options": [
+      "ao",
+      "do",
+      "no"
+     ],
+     "answer": 1,
+     "explain": "Depender de + o = do."
+    },
+    {
+     "id": "mp-pt-a2-06-2-20",
+     "type": "gap",
+     "prompt": "Sábado à noite sonhei ___ a minha antiga turma.",
+     "answers": [
+      "com"
+     ],
+     "explain": "Sonhar com alguém."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-06-3",
+   "level": "A2",
+   "group": "Unidad 6 · Entre amigos",
+   "title": "A gente e las invitaciones",
+   "intro": "A gente significa nosotros y lleva el verbo en tercera persona del singular. Úsalo para invitar y hacer planes, y aprende a aceptar o rechazar con amabilidad.",
+   "watch": [
+    {
+     "wrong": "A gente queremos ir ao show.",
+     "right": "A gente quer ir ao show.",
+     "why": "Verbo en singular."
+    },
+    {
+     "wrong": "A gente nos vemos sábado.",
+     "right": "A gente se vê sábado.",
+     "why": "Reflexivo con a gente: se."
+    },
+    {
+     "wrong": "Que pena, no vai dar.",
+     "right": "Que pena, não vai dar.",
+     "why": "La negación es não."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-06-3-1",
+     "type": "gap",
+     "prompt": "A gente ___ (morar) no mesmo prédio há dois anos.",
+     "answers": [
+      "mora"
+     ],
+     "explain": "A gente + singular."
+    },
+    {
+     "id": "mp-pt-a2-06-3-2",
+     "type": "choice",
+     "prompt": "Convidam você para uma festa e você aceita. O que diz?",
+     "options": [
+      "Com certeza!",
+      "Não vai dar.",
+      "Fica para a próxima."
+     ],
+     "answer": 0,
+     "explain": "Com certeza = claro que sí."
+    },
+    {
+     "id": "mp-pt-a2-06-3-3",
+     "type": "gap",
+     "prompt": "No sábado a gente ___ (ir) fazer um churrasco.",
+     "answers": [
+      "vai"
+     ],
+     "explain": "A gente vai."
+    },
+    {
+     "id": "mp-pt-a2-06-3-4",
+     "type": "fix",
+     "prompt": "A gente somos da mesma turma.",
+     "answers": [
+      "A gente é da mesma turma.",
+      "Nós somos da mesma turma."
+     ],
+     "explain": "A gente pide verbo en singular."
+    },
+    {
+     "id": "mp-pt-a2-06-3-5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "no",
+      "ver",
+      "gente",
+      "a",
+      "se",
+      "domingo",
+      "podia"
+     ],
+     "answers": [
+      "A gente podia se ver no domingo.",
+      "No domingo a gente podia se ver."
+     ],
+     "explain": "A gente podia = podríamos."
+    },
+    {
+     "id": "mp-pt-a2-06-3-6",
+     "type": "translate",
+     "prompt": "Vamos a la playa el sábado. (usa a gente)",
+     "answers": [
+      "A gente vai à praia no sábado.",
+      "No sábado a gente vai à praia.",
+      "A gente vai para a praia no sábado.",
+      "No sábado a gente vai para a praia.",
+      "A gente vai à praia sábado."
+     ],
+     "explain": "A gente + verbo singular."
+    },
+    {
+     "id": "mp-pt-a2-06-3-7",
+     "type": "gap",
+     "prompt": "Ontem a gente ___ (ver, pretérito) um filme ótimo.",
+     "answers": [
+      "viu"
+     ],
+     "explain": "Pretérito de ver: viu."
+    },
+    {
+     "id": "mp-pt-a2-06-3-8",
+     "type": "choice",
+     "prompt": "Você não pode ir hoje. Qual resposta é amável?",
+     "options": [
+      "Que bom! Não quero.",
+      "Claro! Nunca mais.",
+      "Que pena! Fica para a próxima."
+     ],
+     "answer": 2,
+     "explain": "Fica para a próxima = otro día será."
+    },
+    {
+     "id": "mp-pt-a2-06-3-9",
+     "type": "gap",
+     "prompt": "A gente ___ (ter) um compromisso hoje à noite.",
+     "answers": [
+      "tem"
+     ],
+     "explain": "A gente tem."
+    },
+    {
+     "id": "mp-pt-a2-06-3-10",
+     "type": "gap",
+     "prompt": "A gente ___ conheceu numa festa. (reflexivo)",
+     "answers": [
+      "se"
+     ],
+     "explain": "Con a gente: se."
+    },
+    {
+     "id": "mp-pt-a2-06-3-11",
+     "type": "fix",
+     "prompt": "Agente pode marcar outro dia.",
+     "answers": [
+      "A gente pode marcar outro dia."
+     ],
+     "explain": "A gente se escribe separado."
+    },
+    {
+     "id": "mp-pt-a2-06-3-12",
+     "type": "gap",
+     "prompt": "Que ___ um café depois do trabalho? (¿qué tal?)",
+     "answers": [
+      "tal"
+     ],
+     "explain": "Que tal? sirve para proponer."
+    },
+    {
+     "id": "mp-pt-a2-06-3-13",
+     "type": "choice",
+     "prompt": "Sexta à noite a gente ___ sair para dançar.",
+     "options": [
+      "costumam",
+      "costuma",
+      "costumamos"
+     ],
+     "answer": 1,
+     "explain": "A gente + verbo en singular."
+    },
+    {
+     "id": "mp-pt-a2-06-3-14",
+     "type": "gap",
+     "prompt": "Puxa, hoje não vai ___. Tenho prova amanhã. (no se va a poder)",
+     "answers": [
+      "dar"
+     ],
+     "explain": "Não vai dar = no se va a poder."
+    },
+    {
+     "id": "mp-pt-a2-06-3-15",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "quer",
+      "cinema",
+      "ao",
+      "você",
+      "ir",
+      "comigo"
+     ],
+     "answers": [
+      "Você quer ir ao cinema comigo."
+     ],
+     "explain": "Comigo = conmigo."
+    },
+    {
+     "id": "mp-pt-a2-06-3-16",
+     "type": "translate",
+     "prompt": "Lo siento, ya tengo un compromiso.",
+     "answers": [
+      "Desculpa, já tenho um compromisso.",
+      "Desculpe, já tenho um compromisso.",
+      "Sinto muito, já tenho um compromisso.",
+      "Desculpa, eu já tenho um compromisso.",
+      "Desculpe, eu já tenho um compromisso.",
+      "Sinto muito, eu já tenho um compromisso.",
+      "Foi mal, já tenho um compromisso."
+     ],
+     "explain": "Compromisso = compromiso."
+    },
+    {
+     "id": "mp-pt-a2-06-3-17",
+     "type": "gap",
+     "prompt": "Obrigado pelo ___! Vou com certeza. (invitación)",
+     "answers": [
+      "convite"
+     ],
+     "explain": "Convite = invitación."
+    },
+    {
+     "id": "mp-pt-a2-06-3-18",
+     "type": "fix",
+     "prompt": "A gente vamos ao barzinho na sexta.",
+     "answers": [
+      "A gente vai ao barzinho na sexta.",
+      "Nós vamos ao barzinho na sexta."
+     ],
+     "explain": "Verbo en singular."
+    },
+    {
+     "id": "mp-pt-a2-06-3-19",
+     "type": "choice",
+     "prompt": "Você quer uma ___? Estou de carro. (aventón)",
+     "options": [
+      "carne",
+      "carona",
+      "corona"
+     ],
+     "answer": 1,
+     "explain": "Carona = aventón."
+    },
+    {
+     "id": "mp-pt-a2-06-3-20",
+     "type": "gap",
+     "prompt": "Então está ___: sábado às oito. (quedado, acordado)",
+     "answers": [
+      "combinado"
+     ],
+     "explain": "Está combinado = quedamos así."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-07-1",
+   "level": "A2",
+   "group": "Unidad 7 · Meu bairro",
+   "title": "Superlativo: o mais…, o melhor, -íssimo",
+   "intro": "Para destacar algo dentro de un grupo usa o/a + mais/menos + adjetivo + de. Bom, ruim, grande y pequeno tienen formas propias: melhor, pior, maior, menor.",
+   "watch": [
+    {
+     "wrong": "É o mais bom açougue do bairro.",
+     "right": "É o melhor açougue do bairro.",
+     "why": "Superlativo de bom: o melhor."
+    },
+    {
+     "wrong": "É a praça mais limpa en a cidade.",
+     "right": "É a praça mais limpa da cidade.",
+     "why": "El grupo se introduce con de."
+    },
+    {
+     "wrong": "A rua é muito barulhentíssima.",
+     "right": "A rua é barulhentíssima.",
+     "why": "-íssimo ya intensifica."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-07-1-1",
+     "type": "gap",
+     "prompt": "Aquela é a loja mais antiga ___ cidade. (de + a)",
+     "answers": [
+      "da"
+     ],
+     "explain": "de + a = da."
+    },
+    {
+     "id": "mp-pt-a2-07-1-2",
+     "type": "gap",
+     "prompt": "Este é o prédio mais alto ___ região. (de + a)",
+     "answers": [
+      "da"
+     ],
+     "explain": "de + a = da."
+    },
+    {
+     "id": "mp-pt-a2-07-1-3",
+     "type": "choice",
+     "prompt": "O Mercado Central é o ___ mercado da cidade.",
+     "options": [
+      "mais maior",
+      "maior",
+      "mais grande"
+     ],
+     "answer": 1,
+     "explain": "grande: maior."
+    },
+    {
+     "id": "mp-pt-a2-07-1-4",
+     "type": "fix",
+     "prompt": "É o bairro o mais bonito da cidade.",
+     "answers": [
+      "É o bairro mais bonito da cidade."
+     ],
+     "explain": "No se repite el artículo."
+    },
+    {
+     "id": "mp-pt-a2-07-1-5",
+     "type": "gap",
+     "prompt": "É o quarteirão mais tranquilo ___ todos. (de)",
+     "answers": [
+      "de"
+     ],
+     "explain": "O mais … de todos."
+    },
+    {
+     "id": "mp-pt-a2-07-1-6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "bonita",
+      "mais",
+      "é",
+      "Olinda",
+      "de",
+      "a",
+      "praça"
+     ],
+     "answers": [
+      "É a praça mais bonita de Olinda."
+     ],
+     "explain": "Artículo + sustantivo + mais + adjetivo + de."
+    },
+    {
+     "id": "mp-pt-a2-07-1-7",
+     "type": "translate",
+     "prompt": "Es la calle más ruidosa del barrio.",
+     "answers": [
+      "É a rua mais barulhenta do bairro."
+     ],
+     "explain": "Ruidosa = barulhenta."
+    },
+    {
+     "id": "mp-pt-a2-07-1-8",
+     "type": "gap",
+     "prompt": "Esta feira é a ___ (bom) da cidade.",
+     "answers": [
+      "melhor"
+     ],
+     "explain": "bom: a melhor."
+    },
+    {
+     "id": "mp-pt-a2-07-1-9",
+     "type": "gap",
+     "prompt": "O ___ (ruim) problema do bairro é o lixo.",
+     "answers": [
+      "pior"
+     ],
+     "explain": "ruim: o pior."
+    },
+    {
+     "id": "mp-pt-a2-07-1-10",
+     "type": "choice",
+     "prompt": "Esta é a rua ___ movimentada do bairro: quase não passa carro.",
+     "options": [
+      "menor",
+      "menos",
+      "a menos"
+     ],
+     "answer": 1,
+     "explain": "menos + adjetivo."
+    },
+    {
+     "id": "mp-pt-a2-07-1-11",
+     "type": "fix",
+     "prompt": "Esse é o mais mau restaurante da rua.",
+     "answers": [
+      "Esse é o pior restaurante da rua."
+     ],
+     "explain": "Superlativo de mau: o pior."
+    },
+    {
+     "id": "mp-pt-a2-07-1-12",
+     "type": "gap",
+     "prompt": "Copacabana é um dos bairros ___ famosos do Rio. (más)",
+     "answers": [
+      "mais"
+     ],
+     "explain": "Um dos … mais."
+    },
+    {
+     "id": "mp-pt-a2-07-1-13",
+     "type": "gap",
+     "prompt": "Nossa casa é a ___ (pequeno) da rua.",
+     "answers": [
+      "menor"
+     ],
+     "explain": "pequeno: a menor."
+    },
+    {
+     "id": "mp-pt-a2-07-1-14",
+     "type": "gap",
+     "prompt": "O aluguel no centro é ___ (caro, con -íssimo).",
+     "answers": [
+      "caríssimo"
+     ],
+     "explain": "caro: caríssimo."
+    },
+    {
+     "id": "mp-pt-a2-07-1-15",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "feira",
+      "é",
+      "melhor",
+      "do",
+      "a",
+      "o",
+      "bairro",
+      "meu"
+     ],
+     "answers": [
+      "O melhor do meu bairro é a feira.",
+      "A feira é o melhor do meu bairro."
+     ],
+     "explain": "O melhor de = lo mejor de."
+    },
+    {
+     "id": "mp-pt-a2-07-1-16",
+     "type": "translate",
+     "prompt": "Lo peor de la ciudad es el tráfico.",
+     "answers": [
+      "O pior da cidade é o trânsito.",
+      "O pior na cidade é o trânsito.",
+      "O trânsito é o pior da cidade."
+     ],
+     "explain": "Lo peor = o pior."
+    },
+    {
+     "id": "mp-pt-a2-07-1-17",
+     "type": "choice",
+     "prompt": "Essa padaria é ___ da região: ninguém faz pão igual.",
+     "options": [
+      "o melhor",
+      "a melhor",
+      "a mais boa"
+     ],
+     "answer": 1,
+     "explain": "Femenino: a melhor."
+    },
+    {
+     "id": "mp-pt-a2-07-1-18",
+     "type": "fix",
+     "prompt": "A avenida é a mais comprida de o bairro.",
+     "answers": [
+      "A avenida é a mais comprida do bairro."
+     ],
+     "explain": "de + o = do."
+    },
+    {
+     "id": "mp-pt-a2-07-1-19",
+     "type": "gap",
+     "prompt": "Essas ruas são ___ (limpo, con -íssimo).",
+     "answers": [
+      "limpíssimas"
+     ],
+     "explain": "Concuerda: femenino plural."
+    },
+    {
+     "id": "mp-pt-a2-07-1-20",
+     "type": "gap",
+     "prompt": "Chegar à estação é ___ (fácil, con superlativo sintético).",
+     "answers": [
+      "facílimo"
+     ],
+     "explain": "fácil: facílimo."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-07-2",
+   "level": "A2",
+   "group": "Unidad 7 · Meu bairro",
+   "title": "Tudo y todo, toda, todos, todas",
+   "intro": "Tudo es invariable y habla de las cosas en general. Todo, toda, todos, todas acompañan a un sustantivo y concuerdan con él; en plural llevan artículo.",
+   "watch": [
+    {
+     "wrong": "Todo é muito caro aqui.",
+     "right": "Tudo é muito caro aqui.",
+     "why": "Sin sustantivo, como cosa general: tudo."
+    },
+    {
+     "wrong": "Todas lojas fecham cedo.",
+     "right": "Todas as lojas fecham cedo.",
+     "why": "En plural lleva artículo."
+    },
+    {
+     "wrong": "Tudo a cidade está em festa.",
+     "right": "Toda a cidade está em festa.",
+     "why": "Antes de sustantivo: toda."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-07-2-1",
+     "type": "gap",
+     "prompt": "No mercadinho da esquina tem de ___. (de todo)",
+     "answers": [
+      "tudo"
+     ],
+     "explain": "Ter de tudo = haber de todo."
+    },
+    {
+     "id": "mp-pt-a2-07-2-2",
+     "type": "choice",
+     "prompt": "___ que eu preciso fica perto de casa.",
+     "options": [
+      "Todo o",
+      "Todos o",
+      "Tudo o"
+     ],
+     "answer": 2,
+     "explain": "Tudo o que = todo lo que."
+    },
+    {
+     "id": "mp-pt-a2-07-2-3",
+     "type": "gap",
+     "prompt": "___ isso fica a dois quarteirões daqui.",
+     "answers": [
+      "Tudo"
+     ],
+     "explain": "Tudo isso = todo eso."
+    },
+    {
+     "id": "mp-pt-a2-07-2-4",
+     "type": "fix",
+     "prompt": "Tudo os vizinhos reclamam do barulho.",
+     "answers": [
+      "Todos os vizinhos reclamam do barulho."
+     ],
+     "explain": "Ante sustantivo plural: todos os."
+    },
+    {
+     "id": "mp-pt-a2-07-2-5",
+     "type": "gap",
+     "prompt": "___ os domingos há feira na praça.",
+     "answers": [
+      "Todos"
+     ],
+     "explain": "Os domingos: todos."
+    },
+    {
+     "id": "mp-pt-a2-07-2-6",
+     "type": "translate",
+     "prompt": "Todo está cerca.",
+     "answers": [
+      "Tudo está perto.",
+      "Tudo fica perto.",
+      "Está tudo perto.",
+      "Fica tudo perto."
+     ],
+     "explain": "Todo (cosa) = tudo."
+    },
+    {
+     "id": "mp-pt-a2-07-2-7",
+     "type": "gap",
+     "prompt": "___ as manhãs compro pão na padaria.",
+     "answers": [
+      "Todas"
+     ],
+     "explain": "As manhãs: todas."
+    },
+    {
+     "id": "mp-pt-a2-07-2-8",
+     "type": "choice",
+     "prompt": "Todo mundo ___ à festa junina do bairro.",
+     "options": [
+      "vai",
+      "vamos",
+      "vão"
+     ],
+     "answer": 0,
+     "explain": "Todo mundo pide singular."
+    },
+    {
+     "id": "mp-pt-a2-07-2-9",
+     "type": "gap",
+     "prompt": "Passei o dia ___ em casa.",
+     "answers": [
+      "todo",
+      "inteiro"
+     ],
+     "explain": "O dia todo = todo el día."
+    },
+    {
+     "id": "mp-pt-a2-07-2-10",
+     "type": "fix",
+     "prompt": "No centro, todo é mais caro.",
+     "answers": [
+      "No centro, tudo é mais caro."
+     ],
+     "explain": "Cosa general: tudo."
+    },
+    {
+     "id": "mp-pt-a2-07-2-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "todas",
+      "abrem",
+      "sábados",
+      "as",
+      "aos",
+      "lojas"
+     ],
+     "answers": [
+      "Todas as lojas abrem aos sábados.",
+      "Aos sábados todas as lojas abrem.",
+      "Aos sábados abrem todas as lojas."
+     ],
+     "explain": "Todas as + plural."
+    },
+    {
+     "id": "mp-pt-a2-07-2-12",
+     "type": "gap",
+     "prompt": "A rua ___ ficou sem luz ontem. (entera)",
+     "answers": [
+      "toda",
+      "inteira"
+     ],
+     "explain": "A rua toda."
+    },
+    {
+     "id": "mp-pt-a2-07-2-13",
+     "type": "choice",
+     "prompt": "___ os prédios da avenida são novos.",
+     "options": [
+      "Todas",
+      "Tudo",
+      "Todos"
+     ],
+     "answer": 2,
+     "explain": "Prédios es masculino plural."
+    },
+    {
+     "id": "mp-pt-a2-07-2-14",
+     "type": "gap",
+     "prompt": "___ mundo conhece o seu Zé, o açougueiro.",
+     "answers": [
+      "Todo"
+     ],
+     "explain": "Todo mundo = todo el mundo."
+    },
+    {
+     "id": "mp-pt-a2-07-2-15",
+     "type": "gap",
+     "prompt": "Está ___ bem com os novos vizinhos.",
+     "answers": [
+      "tudo"
+     ],
+     "explain": "Tudo bem."
+    },
+    {
+     "id": "mp-pt-a2-07-2-16",
+     "type": "translate",
+     "prompt": "Todos los días camino por el barrio.",
+     "answers": [
+      "Todos os dias caminho pelo bairro.",
+      "Todos os dias eu caminho pelo bairro.",
+      "Todo dia caminho pelo bairro.",
+      "Todo dia eu caminho pelo bairro.",
+      "Todos os dias ando pelo bairro.",
+      "Todos os dias eu ando pelo bairro.",
+      "Todo dia ando pelo bairro.",
+      "Eu caminho pelo bairro todos os dias.",
+      "Caminho pelo bairro todos os dias.",
+      "Eu caminho pelo bairro todo dia.",
+      "Caminho pelo bairro todo dia."
+     ],
+     "explain": "Por + o = pelo."
+    },
+    {
+     "id": "mp-pt-a2-07-2-17",
+     "type": "fix",
+     "prompt": "Todo mundo gostam da padaria nova.",
+     "answers": [
+      "Todo mundo gosta da padaria nova."
+     ],
+     "explain": "Verbo en singular."
+    },
+    {
+     "id": "mp-pt-a2-07-2-18",
+     "type": "gap",
+     "prompt": "Os moradores ___ assinaram a carta.",
+     "answers": [
+      "todos"
+     ],
+     "explain": "Los vecinos: todos."
+    },
+    {
+     "id": "mp-pt-a2-07-2-19",
+     "type": "choice",
+     "prompt": "Ela limpa a calçada ___ dia.",
+     "options": [
+      "tudo",
+      "toda",
+      "todo"
+     ],
+     "answer": 2,
+     "explain": "Todo dia = todos los días."
+    },
+    {
+     "id": "mp-pt-a2-07-2-20",
+     "type": "gap",
+     "prompt": "As casas desta vila são ___ amarelas.",
+     "answers": [
+      "todas"
+     ],
+     "explain": "As casas: todas."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-07-3",
+   "level": "A2",
+   "group": "Unidad 7 · Meu bairro",
+   "title": "Indefinidos: algum, nenhum, alguém, ninguém, nada, cada, outro",
+   "intro": "Sirven para hablar de cantidades y personas no precisas. Si nada, ninguém o nenhum van después del verbo, también necesitas não.",
+   "watch": [
+    {
+     "wrong": "Vi nada de interessante.",
+     "right": "Não vi nada de interessante.",
+     "why": "Después del verbo hace falta não."
+    },
+    {
+     "wrong": "Ninguém não mora aí.",
+     "right": "Ninguém mora aí.",
+     "why": "Antes del verbo no lleva não."
+    },
+    {
+     "wrong": "Procuro um outro mercado... cada ruas tem um.",
+     "right": "Procuro outro mercado... cada rua tem um.",
+     "why": "Outro sin um y cada con singular."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-07-3-1",
+     "type": "gap",
+     "prompt": "Tem ___ (algún) posto de gasolina por aqui?",
+     "answers": [
+      "algum"
+     ],
+     "explain": "O posto: algum."
+    },
+    {
+     "id": "mp-pt-a2-07-3-2",
+     "type": "choice",
+     "prompt": "___ sabe onde fica a delegacia: todos são novos aqui.",
+     "options": [
+      "Nada",
+      "Ninguém",
+      "Alguém"
+     ],
+     "answer": 1,
+     "explain": "Nadie sabe: ninguém."
+    },
+    {
+     "id": "mp-pt-a2-07-3-3",
+     "type": "gap",
+     "prompt": "Você conhece ___ (alguna) creche boa?",
+     "answers": [
+      "alguma"
+     ],
+     "explain": "A creche: alguma."
+    },
+    {
+     "id": "mp-pt-a2-07-3-4",
+     "type": "fix",
+     "prompt": "Tem nenhum ônibus para lá.",
+     "answers": [
+      "Não tem nenhum ônibus para lá.",
+      "Não há nenhum ônibus para lá."
+     ],
+     "explain": "Nenhum pospuesto pide não."
+    },
+    {
+     "id": "mp-pt-a2-07-3-5",
+     "type": "gap",
+     "prompt": "Neste bairro não tem ___ (ninguna) livraria.",
+     "answers": [
+      "nenhuma"
+     ],
+     "explain": "A livraria: nenhuma."
+    },
+    {
+     "id": "mp-pt-a2-07-3-6",
+     "type": "translate",
+     "prompt": "No hay nada abierto a esta hora.",
+     "answers": [
+      "Não tem nada aberto a esta hora.",
+      "Não há nada aberto a esta hora.",
+      "Não tem nada aberto nesta hora.",
+      "Não tem nada aberto a essa hora.",
+      "Não há nada aberto a essa hora.",
+      "Não tem nada aberto essa hora.",
+      "A esta hora não tem nada aberto.",
+      "A essa hora não tem nada aberto."
+     ],
+     "explain": "Não … nada."
+    },
+    {
+     "id": "mp-pt-a2-07-3-7",
+     "type": "gap",
+     "prompt": "Não há ___ (ningún) parque perto do hotel.",
+     "answers": [
+      "nenhum"
+     ],
+     "explain": "O parque: nenhum."
+    },
+    {
+     "id": "mp-pt-a2-07-3-8",
+     "type": "choice",
+     "prompt": "Quer comer ___ antes de sair?",
+     "options": [
+      "alguma coisa",
+      "alguém",
+      "nenhuma"
+     ],
+     "answer": 0,
+     "explain": "Algo = alguma coisa."
+    },
+    {
+     "id": "mp-pt-a2-07-3-9",
+     "type": "gap",
+     "prompt": "___ (alguien) deixou uma bicicleta na calçada.",
+     "answers": [
+      "Alguém"
+     ],
+     "explain": "Alguém = alguien."
+    },
+    {
+     "id": "mp-pt-a2-07-3-10",
+     "type": "fix",
+     "prompt": "Preciso de um otro endereço.",
+     "answers": [
+      "Preciso de outro endereço.",
+      "Preciso de um outro endereço."
+     ],
+     "explain": "Otro se escribe outro."
+    },
+    {
+     "id": "mp-pt-a2-07-3-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ninguém",
+      "não",
+      "rua",
+      "na",
+      "conheço",
+      "minha"
+     ],
+     "answers": [
+      "Não conheço ninguém na minha rua.",
+      "Na minha rua não conheço ninguém."
+     ],
+     "explain": "Não + verbo + ninguém."
+    },
+    {
+     "id": "mp-pt-a2-07-3-12",
+     "type": "gap",
+     "prompt": "Bati na porta, mas ___ atendeu. (nadie)",
+     "answers": [
+      "ninguém"
+     ],
+     "explain": "Antes del verbo, sin não."
+    },
+    {
+     "id": "mp-pt-a2-07-3-13",
+     "type": "choice",
+     "prompt": "Não encontrei ___ na papelaria: estava vazia.",
+     "options": [
+      "ninguém",
+      "algum",
+      "alguém"
+     ],
+     "answer": 0,
+     "explain": "Negativa: ninguém."
+    },
+    {
+     "id": "mp-pt-a2-07-3-14",
+     "type": "gap",
+     "prompt": "A loja está fechada; não pude comprar ___.",
+     "answers": [
+      "nada"
+     ],
+     "explain": "Não … nada."
+    },
+    {
+     "id": "mp-pt-a2-07-3-15",
+     "type": "gap",
+     "prompt": "___ morador paga uma taxa por mês. (cada)",
+     "answers": [
+      "Cada"
+     ],
+     "explain": "Cada es invariable."
+    },
+    {
+     "id": "mp-pt-a2-07-3-16",
+     "type": "translate",
+     "prompt": "¿Hay algún banco cerca de aquí?",
+     "answers": [
+      "Tem algum banco perto daqui?",
+      "Há algum banco perto daqui?",
+      "Existe algum banco perto daqui?",
+      "Tem algum banco aqui perto?",
+      "Há algum banco aqui perto?"
+     ],
+     "explain": "Cerca de aquí = perto daqui."
+    },
+    {
+     "id": "mp-pt-a2-07-3-17",
+     "type": "fix",
+     "prompt": "Há algien na portaria?",
+     "answers": [
+      "Há alguém na portaria?",
+      "Tem alguém na portaria?"
+     ],
+     "explain": "Alguien: alguém."
+    },
+    {
+     "id": "mp-pt-a2-07-3-18",
+     "type": "gap",
+     "prompt": "Essa farmácia está fechada; vamos procurar ___. (otra)",
+     "answers": [
+      "outra"
+     ],
+     "explain": "A farmácia: outra."
+    },
+    {
+     "id": "mp-pt-a2-07-3-19",
+     "type": "choice",
+     "prompt": "___ pessoas preferem morar no centro.",
+     "options": [
+      "Alguns",
+      "Algumas",
+      "Alguma"
+     ],
+     "answer": 1,
+     "explain": "Pessoas: algumas."
+    },
+    {
+     "id": "mp-pt-a2-07-3-20",
+     "type": "gap",
+     "prompt": "Há ___ (algunos) restaurantes japoneses na avenida.",
+     "answers": [
+      "alguns"
+     ],
+     "explain": "Masculino plural: alguns."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-08-1",
+   "level": "A2",
+   "group": "Unidad 8 · Amanhã",
+   "title": "Ir + infinitivo y futuro do presente",
+   "intro": "En el habla se usa ir + infinitivo (sin «a»). El futuro do presente (falarei, falará) suena más formal y es común en noticias y promesas.",
+   "watch": [
+    {
+     "wrong": "Vamos a estudar hoje à noite.",
+     "right": "Vamos estudar hoje à noite.",
+     "why": "Entre ir y el infinitivo no va «a»."
+    },
+    {
+     "wrong": "Ela dizerá a verdade.",
+     "right": "Ela dirá a verdade.",
+     "why": "Dizer es irregular en futuro: direi, dirá."
+    },
+    {
+     "wrong": "Amanhã as lojas abriram mais tarde.",
+     "right": "Amanhã as lojas abrirão mais tarde.",
+     "why": "-iram es pasado; el futuro es -irão."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-08-1-1",
+     "type": "gap",
+     "prompt": "Hoje à noite eu ___ (ir + cozinhar) para os meus amigos.",
+     "answers": [
+      "vou cozinhar"
+     ],
+     "explain": "Ir + infinitivo: vou cozinhar."
+    },
+    {
+     "id": "mp-pt-a2-08-1-2",
+     "type": "gap",
+     "prompt": "No sábado nós ___ (ir + visitar) a minha tia.",
+     "answers": [
+      "vamos visitar"
+     ],
+     "explain": "Con nós se usa vamos + infinitivo."
+    },
+    {
+     "id": "mp-pt-a2-08-1-3",
+     "type": "gap",
+     "prompt": "Vocês ___ (ir + dormir) aqui em casa?",
+     "answers": [
+      "vão dormir"
+     ],
+     "explain": "Con vocês: vão + infinitivo."
+    },
+    {
+     "id": "mp-pt-a2-08-1-4",
+     "type": "gap",
+     "prompt": "A prefeitura ___ (inaugurar, futuro do presente) o parque em maio.",
+     "answers": [
+      "inaugurará"
+     ],
+     "explain": "Ele/ela: infinitivo + -á."
+    },
+    {
+     "id": "mp-pt-a2-08-1-5",
+     "type": "gap",
+     "prompt": "Prometo que eu ___ (voltar, futuro do presente) antes do Natal.",
+     "answers": [
+      "voltarei"
+     ],
+     "explain": "Eu: infinitivo + -ei."
+    },
+    {
+     "id": "mp-pt-a2-08-1-6",
+     "type": "gap",
+     "prompt": "Os alunos ___ (receber, futuro do presente) o resultado na sexta.",
+     "answers": [
+      "receberão"
+     ],
+     "explain": "El plural del futuro termina en -ão."
+    },
+    {
+     "id": "mp-pt-a2-08-1-7",
+     "type": "gap",
+     "prompt": "Nós ___ (partir, futuro do presente) de Salvador às seis.",
+     "answers": [
+      "partiremos"
+     ],
+     "explain": "Nós: infinitivo + -emos."
+    },
+    {
+     "id": "mp-pt-a2-08-1-8",
+     "type": "gap",
+     "prompt": "A diretora ___ (dizer, futuro do presente) algumas palavras na abertura.",
+     "answers": [
+      "dirá"
+     ],
+     "explain": "Dizer pierde la z: dirá."
+    },
+    {
+     "id": "mp-pt-a2-08-1-9",
+     "type": "gap",
+     "prompt": "Um dia eu ___ (fazer, futuro do presente) uma viagem pela Amazônia.",
+     "answers": [
+      "farei"
+     ],
+     "explain": "Fazer: farei."
+    },
+    {
+     "id": "mp-pt-a2-08-1-10",
+     "type": "choice",
+     "prompt": "Qual frase está no futuro?",
+     "options": [
+      "Eles cantarão no domingo.",
+      "Eles cantaram no domingo.",
+      "Eles cantavam no domingo.",
+      "Eles cantam aos domingos."
+     ],
+     "answer": 0,
+     "explain": "Cantarão (-ão) indica futuro."
+    },
+    {
+     "id": "mp-pt-a2-08-1-11",
+     "type": "choice",
+     "prompt": "Numa conversa informal, qual é a forma mais natural?",
+     "options": [
+      "Vou a ligar pra você mais tarde.",
+      "Vou ligar pra você mais tarde.",
+      "Vou ligando a você ontem.",
+      "Ligarei-vos mais tarde."
+     ],
+     "answer": 1,
+     "explain": "Al hablar se usa ir + infinitivo sin «a»."
+    },
+    {
+     "id": "mp-pt-a2-08-1-12",
+     "type": "choice",
+     "prompt": "Amanhã a empresa ___ os novos funcionários.",
+     "options": [
+      "apresentou",
+      "apresentava",
+      "apresentará",
+      "apresentasse"
+     ],
+     "answer": 2,
+     "explain": "Con amanhã corresponde el futuro."
+    },
+    {
+     "id": "mp-pt-a2-08-1-13",
+     "type": "choice",
+     "prompt": "O que vocês ___ no fim de semana?",
+     "options": [
+      "vão a fazer",
+      "vai fazer",
+      "vamos fazendo",
+      "vão fazer"
+     ],
+     "answer": 3,
+     "explain": "Vocês concuerda con vão + infinitivo."
+    },
+    {
+     "id": "mp-pt-a2-08-1-14",
+     "type": "fix",
+     "prompt": "Eu vou a começar um curso de fotografia.",
+     "answers": [
+      "Eu vou começar um curso de fotografia.",
+      "Vou começar um curso de fotografia."
+     ],
+     "explain": "No se pone «a» después de ir."
+    },
+    {
+     "id": "mp-pt-a2-08-1-15",
+     "type": "fix",
+     "prompt": "Eles trazerão a comida para a festa.",
+     "answers": [
+      "Eles trarão a comida para a festa.",
+      "Eles vão trazer a comida para a festa."
+     ],
+     "explain": "Trazer es irregular: trarão."
+    },
+    {
+     "id": "mp-pt-a2-08-1-16",
+     "type": "fix",
+     "prompt": "Amanhã nós vai jantar fora.",
+     "answers": [
+      "Amanhã nós vamos jantar fora.",
+      "Amanhã vamos jantar fora."
+     ],
+     "explain": "Nós pide vamos."
+    },
+    {
+     "id": "mp-pt-a2-08-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vou",
+      "ela",
+      "ajudar",
+      "a",
+      "mudança",
+      "com",
+      "eu"
+     ],
+     "answers": [
+      "Eu vou ajudar ela com a mudança."
+     ],
+     "explain": "Eu + vou + infinitivo + complemento."
+    },
+    {
+     "id": "mp-pt-a2-08-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "será",
+      "semana",
+      "a",
+      "que",
+      "reunião",
+      "na",
+      "vem"
+     ],
+     "answers": [
+      "A reunião será na semana que vem.",
+      "Na semana que vem será a reunião.",
+      "Será na semana que vem a reunião."
+     ],
+     "explain": "Será es el futuro de ser."
+    },
+    {
+     "id": "mp-pt-a2-08-1-19",
+     "type": "translate",
+     "prompt": "Voy a llamar a mi mamá esta noche.",
+     "answers": [
+      "Vou ligar para a minha mãe hoje à noite.",
+      "Eu vou ligar para a minha mãe hoje à noite.",
+      "Vou ligar para minha mãe hoje à noite.",
+      "Eu vou ligar para minha mãe hoje à noite.",
+      "Vou ligar pra minha mãe hoje à noite.",
+      "Eu vou ligar pra minha mãe hoje à noite.",
+      "Hoje à noite vou ligar para a minha mãe.",
+      "Hoje à noite eu vou ligar para a minha mãe.",
+      "Hoje à noite vou ligar para minha mãe.",
+      "Hoje à noite eu vou ligar para minha mãe.",
+      "Vou ligar para a minha mãe esta noite.",
+      "Vou ligar para minha mãe esta noite.",
+      "Eu vou ligar para a minha mãe esta noite.",
+      "Vou telefonar para a minha mãe hoje à noite.",
+      "Vou telefonar para minha mãe hoje à noite."
+     ],
+     "explain": "Llamar por teléfono es ligar para."
+    },
+    {
+     "id": "mp-pt-a2-08-1-20",
+     "type": "translate",
+     "prompt": "No vamos a viajar este año.",
+     "answers": [
+      "Não vamos viajar este ano.",
+      "Nós não vamos viajar este ano.",
+      "A gente não vai viajar este ano.",
+      "Não vamos viajar esse ano.",
+      "Nós não vamos viajar esse ano.",
+      "A gente não vai viajar esse ano.",
+      "Este ano não vamos viajar.",
+      "Esse ano a gente não vai viajar."
+     ],
+     "explain": "Negación: não + vamos + infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-08-2",
+   "level": "A2",
+   "group": "Unidad 8 · Amanhã",
+   "title": "Futuro do subjuntivo con quando y se",
+   "intro": "Para algo futuro después de quando o se, el portugués usa el futuro do subjuntivo: quando eu chegar, se você tiver.",
+   "watch": [
+    {
+     "wrong": "Quando você venha, traga o bolo.",
+     "right": "Quando você vier, traga o bolo.",
+     "why": "Vir en futuro do subjuntivo: vier."
+    },
+    {
+     "wrong": "Se eu terei dinheiro, compro a moto.",
+     "right": "Se eu tiver dinheiro, compro a moto.",
+     "why": "Después de se no va el futuro do presente."
+    },
+    {
+     "wrong": "Quando a gente chegamos, avisamos.",
+     "right": "Quando a gente chegar, avisamos.",
+     "why": "A gente va en singular: chegar."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-08-2-1",
+     "type": "gap",
+     "prompt": "Quando o filme ___ (acabar), vamos tomar um café.",
+     "answers": [
+      "acabar"
+     ],
+     "explain": "Regular: igual al infinitivo."
+    },
+    {
+     "id": "mp-pt-a2-08-2-2",
+     "type": "gap",
+     "prompt": "Se nós ___ (ter) sorte, vamos pegar o último ônibus.",
+     "answers": [
+      "tivermos"
+     ],
+     "explain": "Ter: tiver, tivermos."
+    },
+    {
+     "id": "mp-pt-a2-08-2-3",
+     "type": "gap",
+     "prompt": "Quando vocês ___ (estar) em Curitiba, visitem o jardim botânico.",
+     "answers": [
+      "estiverem"
+     ],
+     "explain": "Estar: estiverem."
+    },
+    {
+     "id": "mp-pt-a2-08-2-4",
+     "type": "gap",
+     "prompt": "Se amanhã ___ (fazer) sol, vamos à praia.",
+     "answers": [
+      "fizer"
+     ],
+     "explain": "Fazer: fizer."
+    },
+    {
+     "id": "mp-pt-a2-08-2-5",
+     "type": "gap",
+     "prompt": "Quando eu ___ (ser) mais velho, quero morar no interior.",
+     "answers": [
+      "for"
+     ],
+     "explain": "Ser: for."
+    },
+    {
+     "id": "mp-pt-a2-08-2-6",
+     "type": "gap",
+     "prompt": "Se você ___ (ver) a Júlia, dê um abraço nela.",
+     "answers": [
+      "vir"
+     ],
+     "explain": "Ver en futuro do subjuntivo: vir."
+    },
+    {
+     "id": "mp-pt-a2-08-2-7",
+     "type": "gap",
+     "prompt": "Se eles não ___ (poder) vir, a gente muda a data.",
+     "answers": [
+      "puderem"
+     ],
+     "explain": "Poder: puderem."
+    },
+    {
+     "id": "mp-pt-a2-08-2-8",
+     "type": "gap",
+     "prompt": "Quando você ___ (saber) o resultado, me conta.",
+     "answers": [
+      "souber"
+     ],
+     "explain": "Saber: souber."
+    },
+    {
+     "id": "mp-pt-a2-08-2-9",
+     "type": "gap",
+     "prompt": "Se o professor ___ (dizer) que sim, saímos mais cedo.",
+     "answers": [
+      "disser"
+     ],
+     "explain": "Dizer: disser."
+    },
+    {
+     "id": "mp-pt-a2-08-2-10",
+     "type": "choice",
+     "prompt": "Quando ___ a Lisboa, quero provar um pastel de nata.",
+     "options": [
+      "eu for",
+      "eu vou",
+      "eu vá",
+      "eu irei"
+     ],
+     "answer": 0,
+     "explain": "Después de quando con idea de futuro: for."
+    },
+    {
+     "id": "mp-pt-a2-08-2-11",
+     "type": "choice",
+     "prompt": "Se você ___ ajuda, é só me chamar.",
+     "options": [
+      "precise",
+      "precisar",
+      "precisará",
+      "precisasse"
+     ],
+     "answer": 1,
+     "explain": "Se + futuro do subjuntivo: precisar."
+    },
+    {
+     "id": "mp-pt-a2-08-2-12",
+     "type": "choice",
+     "prompt": "Assim que as crianças ___, vamos almoçar.",
+     "options": [
+      "cheguem",
+      "chegarão",
+      "chegarem",
+      "chegaram"
+     ],
+     "answer": 2,
+     "explain": "Assim que también pide futuro do subjuntivo."
+    },
+    {
+     "id": "mp-pt-a2-08-2-13",
+     "type": "choice",
+     "prompt": "Qual frase está correta?",
+     "options": [
+      "Se choverá, a festa é dentro de casa.",
+      "Se chova, a festa será dentro de casa.",
+      "Si chover, a festa será dentro de casa.",
+      "Se chover, a festa será dentro de casa."
+     ],
+     "answer": 3,
+     "explain": "Se + futuro do subjuntivo (chover)."
+    },
+    {
+     "id": "mp-pt-a2-08-2-14",
+     "type": "fix",
+     "prompt": "Quando eu termine o trabalho, vou para casa.",
+     "answers": [
+      "Quando eu terminar o trabalho, vou para casa.",
+      "Quando terminar o trabalho, vou para casa."
+     ],
+     "explain": "«Cuando termine» = quando eu terminar."
+    },
+    {
+     "id": "mp-pt-a2-08-2-15",
+     "type": "fix",
+     "prompt": "Se você vai querer, eu faço um suco.",
+     "answers": [
+      "Se você quiser, eu faço um suco.",
+      "Se você quiser, faço um suco."
+     ],
+     "explain": "Después de se va quiser, no el futuro."
+    },
+    {
+     "id": "mp-pt-a2-08-2-16",
+     "type": "fix",
+     "prompt": "Quando nós temos férias no mês que vem, vamos viajar.",
+     "answers": [
+      "Quando nós tivermos férias no mês que vem, vamos viajar.",
+      "Quando tivermos férias no mês que vem, vamos viajar."
+     ],
+     "explain": "Idea de futuro: tivermos."
+    },
+    {
+     "id": "mp-pt-a2-08-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "você",
+      "me",
+      "quando",
+      "sair",
+      "avise"
+     ],
+     "answers": [
+      "Quando você sair, me avise."
+     ],
+     "explain": "Quando + sujeto + futuro do subjuntivo."
+    },
+    {
+     "id": "mp-pt-a2-08-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ela",
+      "se",
+      "feliz",
+      "vier",
+      "ficarei"
+     ],
+     "answers": [
+      "Se ela vier, ficarei feliz.",
+      "Ficarei feliz se ela vier."
+     ],
+     "explain": "Vier es el futuro do subjuntivo de vir."
+    },
+    {
+     "id": "mp-pt-a2-08-2-19",
+     "type": "translate",
+     "prompt": "Cuando puedas, mándame la foto.",
+     "answers": [
+      "Quando você puder, me manda a foto.",
+      "Quando puder, me manda a foto.",
+      "Quando você puder, me mande a foto.",
+      "Quando puder, me mande a foto.",
+      "Quando você puder, mande a foto para mim.",
+      "Quando puder, mande a foto para mim.",
+      "Quando você puder, manda a foto para mim.",
+      "Quando puder, manda a foto pra mim.",
+      "Quando você puder, me envie a foto.",
+      "Quando puder, me envie a foto."
+     ],
+     "explain": "Cuando puedas = quando puder."
+    },
+    {
+     "id": "mp-pt-a2-08-2-20",
+     "type": "translate",
+     "prompt": "Si hace frío mañana, no voy a salir.",
+     "answers": [
+      "Se fizer frio amanhã, não vou sair.",
+      "Se fizer frio amanhã, eu não vou sair.",
+      "Se amanhã fizer frio, não vou sair.",
+      "Se amanhã fizer frio, eu não vou sair.",
+      "Se fizer frio amanhã, não sairei.",
+      "Se fizer frio amanhã, eu não sairei.",
+      "Se amanhã fizer frio, não sairei."
+     ],
+     "explain": "Se + fizer (futuro do subjuntivo)."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-08-3",
+   "level": "A2",
+   "group": "Unidad 8 · Amanhã",
+   "title": "Planes, metas y predicciones",
+   "intro": "Vocabulario para contar lo que quieres lograr y para hablar del mundo de mañana: plano, meta, sonho, previsão, talvez, provavelmente.",
+   "watch": [
+    {
+     "wrong": "Vou me graduar em julho.",
+     "right": "Vou me formar em julho.",
+     "why": "Graduarse se dice formar-se."
+    },
+    {
+     "wrong": "Estou pensando em cambiar de casa.",
+     "right": "Estou pensando em mudar de casa.",
+     "why": "Cambiar de casa = mudar de casa."
+    },
+    {
+     "wrong": "Talvez chove amanhã.",
+     "right": "Talvez chova amanhã.",
+     "why": "Talvez antes del verbo pide subjuntivo."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-08-3-1",
+     "type": "gap",
+     "prompt": "Guardo um pouco de dinheiro todo mês na ___. (cuenta de ahorro)",
+     "answers": [
+      "poupança"
+     ],
+     "explain": "A poupança es el ahorro."
+    },
+    {
+     "id": "mp-pt-a2-08-3-2",
+     "type": "gap",
+     "prompt": "Minha ___ para este ano é ler doze livros. (meta)",
+     "answers": [
+      "meta"
+     ],
+     "explain": "Meta es femenina: a meta."
+    },
+    {
+     "id": "mp-pt-a2-08-3-3",
+     "type": "gap",
+     "prompt": "Temos um ___ para as férias: cruzar o Sul de carro. (plan)",
+     "answers": [
+      "plano"
+     ],
+     "explain": "En portugués es o plano."
+    },
+    {
+     "id": "mp-pt-a2-08-3-4",
+     "type": "gap",
+     "prompt": "Os irmãos vão ___ (mudar-se, 3ª pessoa) para Florianópolis em março.",
+     "answers": [
+      "se mudar",
+      "mudar-se"
+     ],
+     "explain": "Mudar-se es mudarse de casa."
+    },
+    {
+     "id": "mp-pt-a2-08-3-5",
+     "type": "gap",
+     "prompt": "O curso de culinária vai ___ (empezar) na segunda.",
+     "answers": [
+      "começar"
+     ],
+     "explain": "Empezar = começar."
+    },
+    {
+     "id": "mp-pt-a2-08-3-6",
+     "type": "gap",
+     "prompt": "Estude com calma que você vai ___ passar. (lograr)",
+     "answers": [
+      "conseguir"
+     ],
+     "explain": "Conseguir + infinitivo = lograr."
+    },
+    {
+     "id": "mp-pt-a2-08-3-7",
+     "type": "gap",
+     "prompt": "Se chover pouco, a água nos rios vai ___. (disminuir)",
+     "answers": [
+      "diminuir"
+     ],
+     "explain": "Disminuir = diminuir."
+    },
+    {
+     "id": "mp-pt-a2-08-3-8",
+     "type": "gap",
+     "prompt": "___ eu vou chegar atrasado: o trânsito está parado. (probablemente)",
+     "answers": [
+      "Provavelmente"
+     ],
+     "explain": "Provavelmente: con v y con -mente."
+    },
+    {
+     "id": "mp-pt-a2-08-3-9",
+     "type": "gap",
+     "prompt": "Ninguém sabe como será o ___. (futuro)",
+     "answers": [
+      "futuro"
+     ],
+     "explain": "O futuro es masculino."
+    },
+    {
+     "id": "mp-pt-a2-08-3-10",
+     "type": "choice",
+     "prompt": "«Ela quer casar no ano que vem» significa que ela quer…",
+     "options": [
+      "contraer matrimonio",
+      "mudarse de casa",
+      "salir de cacería",
+      "comprar una casa"
+     ],
+     "answer": 0,
+     "explain": "Casar es casarse."
+    },
+    {
+     "id": "mp-pt-a2-08-3-11",
+     "type": "choice",
+     "prompt": "Se você não tem certeza, diz:",
+     "options": [
+      "Com certeza.",
+      "Talvez.",
+      "Claro que sim.",
+      "Sem dúvida."
+     ],
+     "answer": 1,
+     "explain": "Talvez significa tal vez."
+    },
+    {
+     "id": "mp-pt-a2-08-3-12",
+     "type": "choice",
+     "prompt": "Qual palavra significa «cambio»? — A internet trouxe uma grande ___.",
+     "options": [
+      "mudada",
+      "troco",
+      "mudança",
+      "câmbio de casa"
+     ],
+     "answer": 2,
+     "explain": "Cambio (transformación) = mudança."
+    },
+    {
+     "id": "mp-pt-a2-08-3-13",
+     "type": "choice",
+     "prompt": "Para desejar êxito a um amigo antes de uma prova:",
+     "options": [
+      "Bom proveito!",
+      "Saúde!",
+      "Meus pêsames!",
+      "Boa sorte!"
+     ],
+     "answer": 3,
+     "explain": "Boa sorte = buena suerte."
+    },
+    {
+     "id": "mp-pt-a2-08-3-14",
+     "type": "fix",
+     "prompt": "Meu sueño é morar perto do mar.",
+     "answers": [
+      "Meu sonho é morar perto do mar.",
+      "O meu sonho é morar perto do mar."
+     ],
+     "explain": "Sueño (anhelo) = sonho."
+    },
+    {
+     "id": "mp-pt-a2-08-3-15",
+     "type": "fix",
+     "prompt": "A robô vai limpar a casa.",
+     "answers": [
+      "O robô vai limpar a casa."
+     ],
+     "explain": "Robô es masculino."
+    },
+    {
+     "id": "mp-pt-a2-08-3-16",
+     "type": "fix",
+     "prompt": "Vou economizar dinheiro por comprar uma bicicleta.",
+     "answers": [
+      "Vou economizar dinheiro para comprar uma bicicleta."
+     ],
+     "explain": "La finalidad va con para."
+    },
+    {
+     "id": "mp-pt-a2-08-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vai",
+      "aumentar",
+      "energia",
+      "da",
+      "preço",
+      "o"
+     ],
+     "answers": [
+      "O preço da energia vai aumentar."
+     ],
+     "explain": "De + a siempre se contrae en da."
+    },
+    {
+     "id": "mp-pt-a2-08-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "certeza",
+      "com",
+      "conseguir",
+      "vai",
+      "você"
+     ],
+     "answers": [
+      "Com certeza você vai conseguir.",
+      "Você vai conseguir com certeza.",
+      "Você com certeza vai conseguir.",
+      "Você vai com certeza conseguir."
+     ],
+     "explain": "Com certeza = seguramente."
+    },
+    {
+     "id": "mp-pt-a2-08-3-19",
+     "type": "translate",
+     "prompt": "Tal vez abra un negocio el año que entra.",
+     "answers": [
+      "Talvez eu abra um negócio no ano que vem.",
+      "Talvez abra um negócio no ano que vem.",
+      "Talvez eu abra um negócio ano que vem.",
+      "Talvez abra um negócio ano que vem.",
+      "No ano que vem, talvez eu abra um negócio.",
+      "Ano que vem, talvez eu abra um negócio.",
+      "Talvez eu abra um negócio no próximo ano.",
+      "Talvez abra um negócio no próximo ano."
+     ],
+     "explain": "Talvez + subjuntivo: abra."
+    },
+    {
+     "id": "mp-pt-a2-08-3-20",
+     "type": "translate",
+     "prompt": "La contaminación va a disminuir en el futuro.",
+     "answers": [
+      "A poluição vai diminuir no futuro.",
+      "No futuro, a poluição vai diminuir.",
+      "A poluição diminuirá no futuro.",
+      "No futuro, a poluição diminuirá."
+     ],
+     "explain": "Contaminación = poluição."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-09-1",
+   "level": "A2",
+   "group": "Unidad 9 · Consumo consciente",
+   "title": "Relativos: que, quem, onde",
+   "intro": "Que sirve para personas y cosas; quem, para personas tras preposición; onde, para lugares. La preposición va antes del relativo.",
+   "watch": [
+    {
+     "wrong": "O vizinho quem conserta bicicletas é o Davi.",
+     "right": "O vizinho que conserta bicicletas é o Davi.",
+     "why": "Sin preposición se usa que."
+    },
+    {
+     "wrong": "A moça com que eu divido a horta é chilena.",
+     "right": "A moça com quem eu divido a horta é chilena.",
+     "why": "Persona tras preposición: quem."
+    },
+    {
+     "wrong": "O livro que eu te falei está aqui.",
+     "right": "O livro de que eu te falei está aqui.",
+     "why": "Falar de pide la preposición antes del relativo."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-09-1-1",
+     "type": "gap",
+     "prompt": "O brechó ___ abriu na esquina tem preços ótimos.",
+     "answers": [
+      "que"
+     ],
+     "explain": "Que se usa para cosas como sujeto."
+    },
+    {
+     "id": "mp-pt-a2-09-1-2",
+     "type": "gap",
+     "prompt": "A costureira ___ conserta as minhas calças trabalha em casa.",
+     "answers": [
+      "que"
+     ],
+     "explain": "Sin preposición: que, aun para personas."
+    },
+    {
+     "id": "mp-pt-a2-09-1-3",
+     "type": "gap",
+     "prompt": "O produtor de ___ compramos os ovos mora no sítio.",
+     "answers": [
+      "quem"
+     ],
+     "explain": "Persona tras preposición: quem."
+    },
+    {
+     "id": "mp-pt-a2-09-1-4",
+     "type": "gap",
+     "prompt": "A cidade ___ eu moro tem coleta seletiva. (lugar)",
+     "answers": [
+      "onde",
+      "em que",
+      "na qual"
+     ],
+     "explain": "Onde indica lugar."
+    },
+    {
+     "id": "mp-pt-a2-09-1-5",
+     "type": "gap",
+     "prompt": "A amiga para ___ eu doei o sofá ficou muito contente.",
+     "answers": [
+      "quem",
+      "a qual"
+     ],
+     "explain": "Para quem se refiere a una persona."
+    },
+    {
+     "id": "mp-pt-a2-09-1-6",
+     "type": "gap",
+     "prompt": "___ separa o lixo facilita o trabalho dos catadores. (el que)",
+     "answers": [
+      "Quem"
+     ],
+     "explain": "Quem sin antecedente = el que."
+    },
+    {
+     "id": "mp-pt-a2-09-1-7",
+     "type": "gap",
+     "prompt": "As sacolas ___ usamos na feira são de pano.",
+     "answers": [
+      "que"
+     ],
+     "explain": "Que es invariable en plural."
+    },
+    {
+     "id": "mp-pt-a2-09-1-8",
+     "type": "gap",
+     "prompt": "O galpão ___ guardam o papelão fica atrás da escola. (lugar)",
+     "answers": [
+      "onde",
+      "em que",
+      "no qual"
+     ],
+     "explain": "Onde = en el que."
+    },
+    {
+     "id": "mp-pt-a2-09-1-9",
+     "type": "gap",
+     "prompt": "O funcionário com ___ falei explicou como separar o vidro.",
+     "answers": [
+      "quem",
+      "o qual"
+     ],
+     "explain": "Com quem = con quien."
+    },
+    {
+     "id": "mp-pt-a2-09-1-10",
+     "type": "choice",
+     "prompt": "A horta ___ plantamos alface é da comunidade.",
+     "options": [
+      "onde",
+      "quem",
+      "de quem",
+      "por quem"
+     ],
+     "answer": 0,
+     "explain": "Para un lugar se usa onde."
+    },
+    {
+     "id": "mp-pt-a2-09-1-11",
+     "type": "choice",
+     "prompt": "Qual frase está correta?",
+     "options": [
+      "A senhora que eu gosto de vende mel na feira.",
+      "A senhora de quem eu gosto vende mel na feira.",
+      "A senhora onde eu gosto vende mel na feira.",
+      "A senhora de que quem eu gosto vende mel na feira."
+     ],
+     "answer": 1,
+     "explain": "Gostar de: la preposición va antes de quem."
+    },
+    {
+     "id": "mp-pt-a2-09-1-12",
+     "type": "choice",
+     "prompt": "Este é o produto ___ eu mais preciso.",
+     "options": [
+      "que de",
+      "onde",
+      "de que",
+      "quem"
+     ],
+     "answer": 2,
+     "explain": "Precisar de: de que."
+    },
+    {
+     "id": "mp-pt-a2-09-1-13",
+     "type": "choice",
+     "prompt": "O ventilador ___ quebrou era muito antigo.",
+     "options": [
+      "quem",
+      "onde",
+      "com quem",
+      "que"
+     ],
+     "answer": 3,
+     "explain": "Cosa como sujeto: que."
+    },
+    {
+     "id": "mp-pt-a2-09-1-14",
+     "type": "fix",
+     "prompt": "A feira que compramos verduras acontece aos sábados.",
+     "answers": [
+      "A feira onde compramos verduras acontece aos sábados.",
+      "A feira em que compramos verduras acontece aos sábados.",
+      "A feira na qual compramos verduras acontece aos sábados."
+     ],
+     "explain": "Falta indicar lugar: onde."
+    },
+    {
+     "id": "mp-pt-a2-09-1-15",
+     "type": "fix",
+     "prompt": "As pessoas quem reciclam ajudam o bairro.",
+     "answers": [
+      "As pessoas que reciclam ajudam o bairro."
+     ],
+     "explain": "Después de un sustantivo sin preposición: que."
+    },
+    {
+     "id": "mp-pt-a2-09-1-16",
+     "type": "fix",
+     "prompt": "O amigo que eu troco livros é jornalista.",
+     "answers": [
+      "O amigo com quem eu troco livros é jornalista.",
+      "O amigo com o qual eu troco livros é jornalista."
+     ],
+     "explain": "Trocar livros com alguém: com quem."
+    },
+    {
+     "id": "mp-pt-a2-09-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "o",
+      "que",
+      "é",
+      "copo",
+      "uso",
+      "reutilizável"
+     ],
+     "answers": [
+      "O copo que uso é reutilizável."
+     ],
+     "explain": "Que une las dos ideas."
+    },
+    {
+     "id": "mp-pt-a2-09-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "onde",
+      "é",
+      "loja",
+      "a",
+      "trabalho",
+      "pequena"
+     ],
+     "answers": [
+      "A loja onde trabalho é pequena."
+     ],
+     "explain": "Onde va después del lugar."
+    },
+    {
+     "id": "mp-pt-a2-09-1-19",
+     "type": "translate",
+     "prompt": "El señor que arregla los zapatos es muy amable.",
+     "answers": [
+      "O senhor que conserta os sapatos é muito gentil.",
+      "O senhor que conserta os sapatos é muito simpático.",
+      "O senhor que conserta os sapatos é muito amável.",
+      "O senhor que conserta sapatos é muito gentil.",
+      "O senhor que conserta sapatos é muito simpático.",
+      "O senhor que conserta sapatos é muito amável."
+     ],
+     "explain": "Arreglar = consertar."
+    },
+    {
+     "id": "mp-pt-a2-09-1-20",
+     "type": "translate",
+     "prompt": "La persona con quien vivo recicla todo.",
+     "answers": [
+      "A pessoa com quem moro recicla tudo.",
+      "A pessoa com quem eu moro recicla tudo.",
+      "A pessoa com quem vivo recicla tudo.",
+      "A pessoa com quem eu vivo recicla tudo."
+     ],
+     "explain": "Con quien = com quem."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-09-2",
+   "level": "A2",
+   "group": "Unidad 9 · Consumo consciente",
+   "title": "Por, para y las contracciones pelo, pela",
+   "intro": "Para mira hacia una meta (finalidad, destino, plazo); por explica causa, paso, precio o frecuencia. Por + artículo definido se contrae.",
+   "watch": [
+    {
+     "wrong": "Fui por a avenida principal.",
+     "right": "Fui pela avenida principal.",
+     "why": "por + a = pela."
+    },
+    {
+     "wrong": "Obrigado para o convite.",
+     "right": "Obrigado pelo convite.",
+     "why": "Se agradece con por: pelo."
+    },
+    {
+     "wrong": "Essa sacola é por você.",
+     "right": "Essa sacola é para você.",
+     "why": "El destinatario va con para."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-09-2-1",
+     "type": "gap",
+     "prompt": "Peguei uma caixa ___ guardar o material reciclável.",
+     "answers": [
+      "para",
+      "pra"
+     ],
+     "explain": "Finalidad: para."
+    },
+    {
+     "id": "mp-pt-a2-09-2-2",
+     "type": "gap",
+     "prompt": "O prazo do projeto é ___ segunda-feira. (plazo)",
+     "answers": [
+      "para",
+      "até",
+      "pra"
+     ],
+     "explain": "El plazo se marca con para."
+    },
+    {
+     "id": "mp-pt-a2-09-2-3",
+     "type": "gap",
+     "prompt": "Paguei só cinco reais ___ esta camisa.",
+     "answers": [
+      "por"
+     ],
+     "explain": "Precio o intercambio: por."
+    },
+    {
+     "id": "mp-pt-a2-09-2-4",
+     "type": "gap",
+     "prompt": "Tomo banho de cinco minutos ___ causa da seca.",
+     "answers": [
+      "por"
+     ],
+     "explain": "Por causa de = a causa de."
+    },
+    {
+     "id": "mp-pt-a2-09-2-5",
+     "type": "gap",
+     "prompt": "A ciclovia passa ___ (por + o) centro histórico.",
+     "answers": [
+      "pelo"
+     ],
+     "explain": "por + o = pelo."
+    },
+    {
+     "id": "mp-pt-a2-09-2-6",
+     "type": "gap",
+     "prompt": "Esperei ___ (por + a) coleta a manhã toda.",
+     "answers": [
+      "pela"
+     ],
+     "explain": "por + a = pela."
+    },
+    {
+     "id": "mp-pt-a2-09-2-7",
+     "type": "gap",
+     "prompt": "A mensagem circulou ___ (por + os) grupos do bairro.",
+     "answers": [
+      "pelos"
+     ],
+     "explain": "por + os = pelos."
+    },
+    {
+     "id": "mp-pt-a2-09-2-8",
+     "type": "gap",
+     "prompt": "A escola é conhecida ___ (por + as) suas hortas.",
+     "answers": [
+      "pelas"
+     ],
+     "explain": "por + as = pelas."
+    },
+    {
+     "id": "mp-pt-a2-09-2-9",
+     "type": "gap",
+     "prompt": "Lavo o carro só uma vez ___ mês.",
+     "answers": [
+      "por"
+     ],
+     "explain": "Frecuencia: por."
+    },
+    {
+     "id": "mp-pt-a2-09-2-10",
+     "type": "choice",
+     "prompt": "Amanhã cedo vou ___ a feira.",
+     "options": [
+      "para",
+      "por",
+      "pela",
+      "pelo"
+     ],
+     "answer": 0,
+     "explain": "Destino: ir para."
+    },
+    {
+     "id": "mp-pt-a2-09-2-11",
+     "type": "choice",
+     "prompt": "Troquei as lâmpadas antigas ___ lâmpadas de LED.",
+     "options": [
+      "para",
+      "por",
+      "pela",
+      "pelo"
+     ],
+     "answer": 1,
+     "explain": "Cambiar una cosa por otra: por."
+    },
+    {
+     "id": "mp-pt-a2-09-2-12",
+     "type": "choice",
+     "prompt": "Sempre passo ___ um jardim lindo quando vou ao trabalho.",
+     "options": [
+      "para",
+      "pelo",
+      "por",
+      "pela"
+     ],
+     "answer": 2,
+     "explain": "Con um no hay contracción."
+    },
+    {
+     "id": "mp-pt-a2-09-2-13",
+     "type": "choice",
+     "prompt": "___ mim, comprar usado é uma ótima ideia.",
+     "options": [
+      "Por",
+      "Pelo",
+      "Pela",
+      "Para"
+     ],
+     "answer": 3,
+     "explain": "Opinión: para mim."
+    },
+    {
+     "id": "mp-pt-a2-09-2-14",
+     "type": "fix",
+     "prompt": "Caminhamos por as ruas do bairro.",
+     "answers": [
+      "Caminhamos pelas ruas do bairro.",
+      "Nós caminhamos pelas ruas do bairro."
+     ],
+     "explain": "por + as = pelas."
+    },
+    {
+     "id": "mp-pt-a2-09-2-15",
+     "type": "fix",
+     "prompt": "Obrigada para separar o lixo.",
+     "answers": [
+      "Obrigada por separar o lixo."
+     ],
+     "explain": "Obrigada por + infinitivo."
+    },
+    {
+     "id": "mp-pt-a2-09-2-16",
+     "type": "fix",
+     "prompt": "Uso a água da chuva por regar as plantas.",
+     "answers": [
+      "Uso a água da chuva para regar as plantas.",
+      "Uso a água da chuva pra regar as plantas."
+     ],
+     "explain": "Finalidad: para + infinitivo."
+    },
+    {
+     "id": "mp-pt-a2-09-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "pela",
+      "voltamos",
+      "praia",
+      "a",
+      "pé"
+     ],
+     "answers": [
+      "Voltamos a pé pela praia.",
+      "Voltamos pela praia a pé.",
+      "A pé voltamos pela praia."
+     ],
+     "explain": "Pela = por la; a pé = a pie."
+    },
+    {
+     "id": "mp-pt-a2-09-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "presente",
+      "este",
+      "o",
+      "pai",
+      "para",
+      "é",
+      "meu"
+     ],
+     "answers": [
+      "Este presente é para o meu pai."
+     ],
+     "explain": "El destinatario va con para."
+    },
+    {
+     "id": "mp-pt-a2-09-2-19",
+     "type": "translate",
+     "prompt": "Gracias por el consejo.",
+     "answers": [
+      "Obrigado pelo conselho.",
+      "Obrigada pelo conselho."
+     ],
+     "explain": "Consejo = conselho; por + o = pelo."
+    },
+    {
+     "id": "mp-pt-a2-09-2-20",
+     "type": "translate",
+     "prompt": "Voy en bicicleta para ahorrar dinero.",
+     "answers": [
+      "Vou de bicicleta para economizar dinheiro.",
+      "Eu vou de bicicleta para economizar dinheiro.",
+      "Vou de bicicleta pra economizar dinheiro.",
+      "Eu vou de bicicleta pra economizar dinheiro.",
+      "Vou de bike para economizar dinheiro."
+     ],
+     "explain": "En bicicleta = de bicicleta."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-09-3",
+   "level": "A2",
+   "group": "Unidad 9 · Consumo consciente",
+   "title": "Ambiente y compras responsables",
+   "intro": "Palabras para hablar de basura, reciclaje, ahorro en casa y compras con menos desperdicio, además de fórmulas para proponer cambios.",
+   "watch": [
+    {
+     "wrong": "Jogue a basura na lixeira.",
+     "right": "Jogue o lixo na lixeira.",
+     "why": "Basura = o lixo."
+    },
+    {
+     "wrong": "Compro verduras no produtor local por evitar a embalagem.",
+     "right": "Compro verduras no produtor local para evitar a embalagem.",
+     "why": "Finalidad: para."
+    },
+    {
+     "wrong": "Temos que ahorrar água.",
+     "right": "Temos que economizar água.",
+     "why": "Ahorrar = economizar."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-09-3-1",
+     "type": "gap",
+     "prompt": "Na ___ de sábado há frutas frescas e baratas. (mercado callejero)",
+     "answers": [
+      "feira"
+     ],
+     "explain": "A feira es el mercado al aire libre."
+    },
+    {
+     "id": "mp-pt-a2-09-3-2",
+     "type": "gap",
+     "prompt": "Coloque o jornal velho na lixeira de ___. (papel)",
+     "answers": [
+      "papel"
+     ],
+     "explain": "Se dice lixeira de papel."
+    },
+    {
+     "id": "mp-pt-a2-09-3-3",
+     "type": "gap",
+     "prompt": "Pedimos menos ___ plástica nas entregas. (envoltura)",
+     "answers": [
+      "embalagem"
+     ],
+     "explain": "A embalagem: empaque, femenino."
+    },
+    {
+     "id": "mp-pt-a2-09-3-4",
+     "type": "gap",
+     "prompt": "Saia da sala e ___ a luz. (apagar, imperativo com você)",
+     "answers": [
+      "apague"
+     ],
+     "explain": "Imperativo de apagar: apague."
+    },
+    {
+     "id": "mp-pt-a2-09-3-5",
+     "type": "gap",
+     "prompt": "Não ___ (jogar, imperativo com você) comida fora.",
+     "answers": [
+      "jogue"
+     ],
+     "explain": "Jogar fora = tirar."
+    },
+    {
+     "id": "mp-pt-a2-09-3-6",
+     "type": "gap",
+     "prompt": "Cozinhar demais gera ___ de alimentos. (desperdicio)",
+     "answers": [
+      "desperdício"
+     ],
+     "explain": "O desperdício lleva acento."
+    },
+    {
+     "id": "mp-pt-a2-09-3-7",
+     "type": "gap",
+     "prompt": "Leve a sua ___ de água para o passeio. (botella)",
+     "answers": [
+      "garrafa"
+     ],
+     "explain": "Botella = garrafa."
+    },
+    {
+     "id": "mp-pt-a2-09-3-8",
+     "type": "gap",
+     "prompt": "A ___ de metal é reciclada muitas vezes. (lata)",
+     "answers": [
+      "lata"
+     ],
+     "explain": "A lata."
+    },
+    {
+     "id": "mp-pt-a2-09-3-9",
+     "type": "gap",
+     "prompt": "Os restos de verdura viram adubo na ___. (compostera)",
+     "answers": [
+      "composteira"
+     ],
+     "explain": "A composteira."
+    },
+    {
+     "id": "mp-pt-a2-09-3-10",
+     "type": "choice",
+     "prompt": "O que significa «comprar a granel»?",
+     "options": [
+      "comprar la cantidad que quieres, sin empaque",
+      "comprar solo granos de café",
+      "comprar al mayoreo con factura",
+      "comprar a meses sin intereses"
+     ],
+     "answer": 0,
+     "explain": "A granel = suelto, por peso."
+    },
+    {
+     "id": "mp-pt-a2-09-3-11",
+     "type": "choice",
+     "prompt": "Minha cadeira quebrou, mas não quero outra. Vou ___.",
+     "options": [
+      "concertar",
+      "consertar",
+      "estragar",
+      "jogar fora"
+     ],
+     "answer": 1,
+     "explain": "Consertar (con s) = arreglar."
+    },
+    {
+     "id": "mp-pt-a2-09-3-12",
+     "type": "choice",
+     "prompt": "Para propor uma mudança aos colegas:",
+     "options": [
+      "Que pena usarmos canecas.",
+      "Tudo bem, até logo.",
+      "Que tal usarmos canecas?",
+      "De nada, imagina."
+     ],
+     "answer": 2,
+     "explain": "Que tal + infinitivo sirve para sugerir."
+    },
+    {
+     "id": "mp-pt-a2-09-3-13",
+     "type": "choice",
+     "prompt": "Qual destes é um objeto descartável?",
+     "options": [
+      "a caneca de louça",
+      "a sacola de pano",
+      "a garrafa térmica",
+      "o canudo de plástico"
+     ],
+     "answer": 3,
+     "explain": "Descartável = desechable."
+    },
+    {
+     "id": "mp-pt-a2-09-3-14",
+     "type": "fix",
+     "prompt": "A reciclaje do vidro é fácil.",
+     "answers": [
+      "A reciclagem do vidro é fácil.",
+      "A reciclagem de vidro é fácil."
+     ],
+     "explain": "Reciclaje = a reciclagem."
+    },
+    {
+     "id": "mp-pt-a2-09-3-15",
+     "type": "fix",
+     "prompt": "Preciso de comprar menos.",
+     "answers": [
+      "Preciso comprar menos.",
+      "Eu preciso comprar menos."
+     ],
+     "explain": "Precisar + infinitivo va sin «de» en Brasil."
+    },
+    {
+     "id": "mp-pt-a2-09-3-16",
+     "type": "fix",
+     "prompt": "O árbol da praça dá sombra.",
+     "answers": [
+      "A árvore da praça dá sombra."
+     ],
+     "explain": "Árvore es femenino."
+    },
+    {
+     "id": "mp-pt-a2-09-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "a",
+      "vale",
+      "pena",
+      "roupas",
+      "consertar"
+     ],
+     "answers": [
+      "Vale a pena consertar roupas."
+     ],
+     "explain": "Vale a pena + infinitivo."
+    },
+    {
+     "id": "mp-pt-a2-09-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vez",
+      "em",
+      "de",
+      "use",
+      "sacola",
+      "plástico",
+      "pano",
+      "de"
+     ],
+     "answers": [
+      "Em vez de plástico use sacola de pano.",
+      "Use sacola de pano em vez de plástico."
+     ],
+     "explain": "Em vez de = en lugar de."
+    },
+    {
+     "id": "mp-pt-a2-09-3-19",
+     "type": "translate",
+     "prompt": "Tenemos que cuidar el medio ambiente.",
+     "answers": [
+      "Temos que cuidar do meio ambiente.",
+      "Temos de cuidar do meio ambiente.",
+      "Nós temos que cuidar do meio ambiente.",
+      "Nós temos de cuidar do meio ambiente.",
+      "A gente tem que cuidar do meio ambiente.",
+      "Precisamos cuidar do meio ambiente.",
+      "Nós precisamos cuidar do meio ambiente."
+     ],
+     "explain": "Cuidar de + o = do meio ambiente."
+    },
+    {
+     "id": "mp-pt-a2-09-3-20",
+     "type": "translate",
+     "prompt": "¿Qué tal si donamos la ropa usada?",
+     "answers": [
+      "Que tal doar a roupa usada?",
+      "Que tal doar as roupas usadas?",
+      "Que tal doarmos a roupa usada?",
+      "Que tal doarmos as roupas usadas?",
+      "Que tal se a gente doar a roupa usada?",
+      "Que tal se a gente doar as roupas usadas?",
+      "Que tal se doarmos a roupa usada?",
+      "Que tal se doarmos as roupas usadas?",
+      "Que tal a gente doar a roupa usada?",
+      "Que tal a gente doar as roupas usadas?"
+     ],
+     "explain": "Donar = doar."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-10-1",
+   "level": "A2",
+   "group": "Unidad 10 · Cultura e lazer",
+   "title": "Há, faz, desde y durante",
+   "intro": "Há y faz indican cuánto tiempo (son invariables); desde marca el inicio; durante, la duración antes de un sustantivo.",
+   "watch": [
+    {
+     "wrong": "Há três anos atrás morei em Belém.",
+     "right": "Há três anos morei em Belém.",
+     "why": "Há ya indica pasado: sobra atrás."
+    },
+    {
+     "wrong": "Fazem seis meses que pinto.",
+     "right": "Faz seis meses que pinto.",
+     "why": "Faz de tiempo no tiene plural."
+    },
+    {
+     "wrong": "Levo um ano estudando piano.",
+     "right": "Estudo piano há um ano.",
+     "why": "La forma natural es presente + há."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-10-1-1",
+     "type": "gap",
+     "prompt": "Trabalho no museu ___ quatro anos. (verbo haver)",
+     "answers": [
+      "há"
+     ],
+     "explain": "Cantidad de tiempo: há."
+    },
+    {
+     "id": "mp-pt-a2-10-1-2",
+     "type": "gap",
+     "prompt": "___ muito tempo que não vejo um bom filme. (verbo fazer)",
+     "answers": [
+      "Faz"
+     ],
+     "explain": "Faz es invariable."
+    },
+    {
+     "id": "mp-pt-a2-10-1-3",
+     "type": "gap",
+     "prompt": "A exposição está aberta ___ o dia 5 de março.",
+     "answers": [
+      "desde"
+     ],
+     "explain": "Punto de inicio: desde."
+    },
+    {
+     "id": "mp-pt-a2-10-1-4",
+     "type": "gap",
+     "prompt": "Ninguém pode usar o celular ___ a sessão.",
+     "answers": [
+      "durante"
+     ],
+     "explain": "Durante + sustantivo."
+    },
+    {
+     "id": "mp-pt-a2-10-1-5",
+     "type": "gap",
+     "prompt": "Ela escreve poemas ___ criança.",
+     "answers": [
+      "desde"
+     ],
+     "explain": "Desde criança = desde niña."
+    },
+    {
+     "id": "mp-pt-a2-10-1-6",
+     "type": "gap",
+     "prompt": "Comecei a fazer teatro ___ duas semanas. (verbo haver)",
+     "answers": [
+      "há"
+     ],
+     "explain": "Há también significa «hace» en pasado."
+    },
+    {
+     "id": "mp-pt-a2-10-1-7",
+     "type": "gap",
+     "prompt": "Gosto de ouvir música ___ o trajeto de ônibus.",
+     "answers": [
+      "durante"
+     ],
+     "explain": "Durante indica en el transcurso de."
+    },
+    {
+     "id": "mp-pt-a2-10-1-8",
+     "type": "gap",
+     "prompt": "___ que entrei no coral, canto melhor.",
+     "answers": [
+      "Desde"
+     ],
+     "explain": "Desde que + verbo."
+    },
+    {
+     "id": "mp-pt-a2-10-1-9",
+     "type": "gap",
+     "prompt": "Há ___ tempo vocês ensaiam juntos?",
+     "answers": [
+      "quanto"
+     ],
+     "explain": "Há quanto tempo = cuánto tiempo hace."
+    },
+    {
+     "id": "mp-pt-a2-10-1-10",
+     "type": "choice",
+     "prompt": "Danço forró ___ 2018.",
+     "options": [
+      "desde",
+      "há",
+      "faz",
+      "durante"
+     ],
+     "answer": 0,
+     "explain": "Con una fecha de inicio: desde."
+    },
+    {
+     "id": "mp-pt-a2-10-1-11",
+     "type": "choice",
+     "prompt": "Danço forró ___ sete anos.",
+     "options": [
+      "desde",
+      "há",
+      "durante",
+      "em"
+     ],
+     "answer": 1,
+     "explain": "Con cantidad de tiempo: há."
+    },
+    {
+     "id": "mp-pt-a2-10-1-12",
+     "type": "choice",
+     "prompt": "___ eu cozinhava, meu irmão tocava violão.",
+     "options": [
+      "Durante",
+      "Desde",
+      "Enquanto",
+      "Faz"
+     ],
+     "answer": 2,
+     "explain": "Con verbo, «mientras» es enquanto."
+    },
+    {
+     "id": "mp-pt-a2-10-1-13",
+     "type": "choice",
+     "prompt": "«Faz um ano que não vou ao teatro» significa que…",
+     "options": [
+      "fui al teatro durante un año",
+      "iré al teatro dentro de un año",
+      "voy al teatro una vez al año",
+      "la última vez fue hace un año"
+     ],
+     "answer": 3,
+     "explain": "Faz + tiempo + que não = hace que no."
+    },
+    {
+     "id": "mp-pt-a2-10-1-14",
+     "type": "fix",
+     "prompt": "Tenho cinco anos morando em Olinda.",
+     "answers": [
+      "Moro em Olinda há cinco anos.",
+      "Faz cinco anos que moro em Olinda.",
+      "Há cinco anos que moro em Olinda.",
+      "Eu moro em Olinda há cinco anos."
+     ],
+     "explain": "Se usa presente + há o faz."
+    },
+    {
+     "id": "mp-pt-a2-10-1-15",
+     "type": "fix",
+     "prompt": "Conversaram durante que o filme passava.",
+     "answers": [
+      "Conversaram enquanto o filme passava."
+     ],
+     "explain": "Antes de verbo: enquanto."
+    },
+    {
+     "id": "mp-pt-a2-10-1-16",
+     "type": "fix",
+     "prompt": "Não leio um romance desde dois meses.",
+     "answers": [
+      "Não leio um romance há dois meses.",
+      "Faz dois meses que não leio um romance.",
+      "Há dois meses que não leio um romance."
+     ],
+     "explain": "Una cantidad de tiempo pide há o faz."
+    },
+    {
+     "id": "mp-pt-a2-10-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "você",
+      "há",
+      "mora",
+      "tempo",
+      "aqui",
+      "quanto",
+      "?"
+     ],
+     "answers": [
+      "Há quanto tempo você mora aqui?",
+      "Você mora aqui há quanto tempo?"
+     ],
+     "explain": "Há quanto tempo pregunta la duración."
+    },
+    {
+     "id": "mp-pt-a2-10-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "desde",
+      "ontem",
+      "cinema",
+      "está",
+      "o",
+      "fechado"
+     ],
+     "answers": [
+      "O cinema está fechado desde ontem.",
+      "Desde ontem o cinema está fechado."
+     ],
+     "explain": "Desde + punto de inicio."
+    },
+    {
+     "id": "mp-pt-a2-10-1-19",
+     "type": "translate",
+     "prompt": "Hace una semana que no duermo bien.",
+     "answers": [
+      "Faz uma semana que não durmo bem.",
+      "Há uma semana que não durmo bem.",
+      "Faz uma semana que eu não durmo bem.",
+      "Há uma semana que eu não durmo bem.",
+      "Não durmo bem há uma semana.",
+      "Eu não durmo bem há uma semana.",
+      "Não durmo bem faz uma semana."
+     ],
+     "explain": "Faz o há + tiempo + que não."
+    },
+    {
+     "id": "mp-pt-a2-10-1-20",
+     "type": "translate",
+     "prompt": "La banda toca desde las nueve.",
+     "answers": [
+      "A banda toca desde as nove.",
+      "A banda está tocando desde as nove.",
+      "A banda toca desde as nove horas.",
+      "A banda está tocando desde as nove horas."
+     ],
+     "explain": "Desde + as + hora."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-10-2",
+   "level": "A2",
+   "group": "Unidad 10 · Cultura e lazer",
+   "title": "Tenho + participio",
+   "intro": "Ter en presente + participio habla de algo repetido o continuo hasta hoy (ultimamente). Para una experiencia puntual se usa el perfeito: já vi.",
+   "watch": [
+    {
+     "wrong": "Ultimamente temos ir muito ao teatro.",
+     "right": "Ultimamente temos ido muito ao teatro.",
+     "why": "Después de ter va el participio: ido."
+    },
+    {
+     "wrong": "Ela tem abrido a livraria mais cedo.",
+     "right": "Ela tem aberto a livraria mais cedo.",
+     "why": "Participio irregular: aberto."
+    },
+    {
+     "wrong": "Ontem tenho visto um show.",
+     "right": "Ontem vi um show.",
+     "why": "Un momento concreto pide perfeito simple."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-10-2-1",
+     "type": "gap",
+     "prompt": "Ultimamente eu tenho ___ (ouvir) muito samba.",
+     "answers": [
+      "ouvido"
+     ],
+     "explain": "-ir forma el participio en -ido."
+    },
+    {
+     "id": "mp-pt-a2-10-2-2",
+     "type": "gap",
+     "prompt": "Nós temos ___ (cantar) em festas de bairro.",
+     "answers": [
+      "cantado"
+     ],
+     "explain": "-ar forma el participio en -ado."
+    },
+    {
+     "id": "mp-pt-a2-10-2-3",
+     "type": "gap",
+     "prompt": "Meu irmão tem ___ (escrever) canções lindas.",
+     "answers": [
+      "escrito"
+     ],
+     "explain": "Escrever: escrito."
+    },
+    {
+     "id": "mp-pt-a2-10-2-4",
+     "type": "gap",
+     "prompt": "Vocês têm ___ (ver) a Marina nos ensaios?",
+     "answers": [
+      "visto"
+     ],
+     "explain": "Ver: visto."
+    },
+    {
+     "id": "mp-pt-a2-10-2-5",
+     "type": "gap",
+     "prompt": "O grupo tem ___ (fazer) muito sucesso este ano.",
+     "answers": [
+      "feito"
+     ],
+     "explain": "Fazer: feito."
+    },
+    {
+     "id": "mp-pt-a2-10-2-6",
+     "type": "gap",
+     "prompt": "Ela ___ (ter) lido dois livros por mês.",
+     "answers": [
+      "tem"
+     ],
+     "explain": "Ela: tem."
+    },
+    {
+     "id": "mp-pt-a2-10-2-7",
+     "type": "gap",
+     "prompt": "Os atores ___ (ter) chegado tarde nas últimas semanas.",
+     "answers": [
+      "têm"
+     ],
+     "explain": "Plural con acento: têm."
+    },
+    {
+     "id": "mp-pt-a2-10-2-8",
+     "type": "gap",
+     "prompt": "Você ___ (ter) ido ao cineclube ultimamente?",
+     "answers": [
+      "tem"
+     ],
+     "explain": "Você: tem."
+    },
+    {
+     "id": "mp-pt-a2-10-2-9",
+     "type": "gap",
+     "prompt": "A crítica tem ___ (dizer) coisas boas sobre a peça.",
+     "answers": [
+      "dito"
+     ],
+     "explain": "Dizer: dito."
+    },
+    {
+     "id": "mp-pt-a2-10-2-10",
+     "type": "choice",
+     "prompt": "«Tenho estudado violão» quer dizer que…",
+     "options": [
+      "estudo com frequência nos últimos tempos",
+      "estudei uma única vez",
+      "vou estudar em breve",
+      "nunca estudei"
+     ],
+     "answer": 0,
+     "explain": "Indica repetición hasta hoy."
+    },
+    {
+     "id": "mp-pt-a2-10-2-11",
+     "type": "choice",
+     "prompt": "Você já ___ ao Teatro Amazonas?",
+     "options": [
+      "tem ido",
+      "foi",
+      "tinha ir",
+      "vai ido"
+     ],
+     "answer": 1,
+     "explain": "Experiencia de vida: já foi."
+    },
+    {
+     "id": "mp-pt-a2-10-2-12",
+     "type": "choice",
+     "prompt": "De um tempo para cá, as sessões de domingo ___ lotadas.",
+     "options": [
+      "tem ficado",
+      "têm ficar",
+      "têm ficado",
+      "vão ficado"
+     ],
+     "answer": 2,
+     "explain": "Sujeto plural: têm ficado."
+    },
+    {
+     "id": "mp-pt-a2-10-2-13",
+     "type": "choice",
+     "prompt": "Semana passada eu ___ um livro inteiro.",
+     "options": [
+      "tenho lido",
+      "tenho ler",
+      "leio",
+      "li"
+     ],
+     "answer": 3,
+     "explain": "Semana passada pide el perfeito simple."
+    },
+    {
+     "id": "mp-pt-a2-10-2-14",
+     "type": "fix",
+     "prompt": "Ultimamente eu tenho vido muitos filmes nacionais.",
+     "answers": [
+      "Ultimamente eu tenho visto muitos filmes nacionais.",
+      "Ultimamente tenho visto muitos filmes nacionais."
+     ],
+     "explain": "El participio de ver es visto."
+    },
+    {
+     "id": "mp-pt-a2-10-2-15",
+     "type": "fix",
+     "prompt": "Nós havemos ensaiado muito ultimamente.",
+     "answers": [
+      "Nós temos ensaiado muito ultimamente.",
+      "Temos ensaiado muito ultimamente."
+     ],
+     "explain": "El auxiliar usual es ter."
+    },
+    {
+     "id": "mp-pt-a2-10-2-16",
+     "type": "fix",
+     "prompt": "Eu tenho ido a esse museu uma vez.",
+     "answers": [
+      "Eu já fui a esse museu uma vez.",
+      "Já fui a esse museu uma vez.",
+      "Eu fui a esse museu uma vez.",
+      "Fui a esse museu uma vez.",
+      "Já fui uma vez a esse museu.",
+      "Eu já fui uma vez a esse museu."
+     ],
+     "explain": "Una sola vez: perfeito simple."
+    },
+    {
+     "id": "mp-pt-a2-10-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "temos",
+      "muito",
+      "saído",
+      "ultimamente",
+      "não"
+     ],
+     "answers": [
+      "Ultimamente não temos saído muito.",
+      "Não temos saído muito ultimamente."
+     ],
+     "explain": "Não va antes de ter."
+    },
+    {
+     "id": "mp-pt-a2-10-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ela",
+      "dançado",
+      "tem",
+      "sextas",
+      "todas",
+      "as"
+     ],
+     "answers": [
+      "Ela tem dançado todas as sextas.",
+      "Todas as sextas ela tem dançado."
+     ],
+     "explain": "Tem + participio invariable."
+    },
+    {
+     "id": "mp-pt-a2-10-2-19",
+     "type": "translate",
+     "prompt": "Últimamente he dormido poco.",
+     "answers": [
+      "Ultimamente tenho dormido pouco.",
+      "Ultimamente eu tenho dormido pouco.",
+      "Tenho dormido pouco ultimamente.",
+      "Eu tenho dormido pouco ultimamente."
+     ],
+     "explain": "He dormido (repetido) = tenho dormido."
+    },
+    {
+     "id": "mp-pt-a2-10-2-20",
+     "type": "translate",
+     "prompt": "Nunca he visto esa obra de teatro.",
+     "answers": [
+      "Nunca vi essa peça.",
+      "Eu nunca vi essa peça.",
+      "Nunca vi essa peça de teatro.",
+      "Eu nunca vi essa peça de teatro.",
+      "Nunca vi esta peça.",
+      "Eu nunca vi esta peça.",
+      "Nunca vi esta peça de teatro."
+     ],
+     "explain": "Experiencia: nunca vi, sin ter."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-a2-10-3",
+   "level": "A2",
+   "group": "Unidad 10 · Cultura e lazer",
+   "title": "Cine, música, libros y opiniones",
+   "intro": "Vocabulario de salidas culturales y fórmulas para opinar y recomendar: acho que, na minha opinião, vale a pena.",
+   "watch": [
+    {
+     "wrong": "Comprei duas entradas para o show.",
+     "right": "Comprei dois ingressos para o show.",
+     "why": "El boleto es o ingresso."
+    },
+    {
+     "wrong": "Acho de que o livro é bom.",
+     "right": "Acho que o livro é bom.",
+     "why": "Achar que no lleva «de»."
+    },
+    {
+     "wrong": "A filme foi ótima.",
+     "right": "O filme foi ótimo.",
+     "why": "Filme es masculino."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-a2-10-3-1",
+     "type": "gap",
+     "prompt": "A ___ do filme novo é nesta quinta. (estreno)",
+     "answers": [
+      "estreia"
+     ],
+     "explain": "Estreno = a estreia."
+    },
+    {
+     "id": "mp-pt-a2-10-3-2",
+     "type": "gap",
+     "prompt": "Prefiro o filme com ___ em vez de dublado. (subtítulos)",
+     "answers": [
+      "legenda",
+      "legendas"
+     ],
+     "explain": "Subtítulo = legenda."
+    },
+    {
+     "id": "mp-pt-a2-10-3-3",
+     "type": "gap",
+     "prompt": "O ___ principal do romance é um pescador. (personaje)",
+     "answers": [
+      "personagem"
+     ],
+     "explain": "O personagem (o también a personagem)."
+    },
+    {
+     "id": "mp-pt-a2-10-3-4",
+     "type": "gap",
+     "prompt": "Parei no terceiro ___ do livro. (capítulo)",
+     "answers": [
+      "capítulo"
+     ],
+     "explain": "O capítulo."
+    },
+    {
+     "id": "mp-pt-a2-10-3-5",
+     "type": "gap",
+     "prompt": "Comprei a antologia numa ___ perto da praça. (tienda de libros)",
+     "answers": [
+      "livraria"
+     ],
+     "explain": "Livraria vende; biblioteca presta."
+    },
+    {
+     "id": "mp-pt-a2-10-3-6",
+     "type": "gap",
+     "prompt": "A orquestra subiu no ___ às oito em ponto. (escenario)",
+     "answers": [
+      "palco"
+     ],
+     "explain": "O palco."
+    },
+    {
+     "id": "mp-pt-a2-10-3-7",
+     "type": "gap",
+     "prompt": "Eu te ___ (recomendar, presente) este conto: é curtinho e lindo.",
+     "answers": [
+      "recomendo"
+     ],
+     "explain": "Eu recomendo."
+    },
+    {
+     "id": "mp-pt-a2-10-3-8",
+     "type": "gap",
+     "prompt": "A piada do ator foi muito ___. (graciosa)",
+     "answers": [
+      "engraçada"
+     ],
+     "explain": "Engraçado concuerda: engraçada."
+    },
+    {
+     "id": "mp-pt-a2-10-3-9",
+     "type": "gap",
+     "prompt": "O final da série foi ___: muita gente chorou. (emocionante)",
+     "answers": [
+      "emocionante"
+     ],
+     "explain": "Emocionante es igual en ambos géneros."
+    },
+    {
+     "id": "mp-pt-a2-10-3-10",
+     "type": "choice",
+     "prompt": "«Este romance é muito chato» quer dizer que o livro é…",
+     "options": [
+      "aburrido",
+      "plano",
+      "corto",
+      "romántico"
+     ],
+     "answer": 0,
+     "explain": "Chato = aburrido."
+    },
+    {
+     "id": "mp-pt-a2-10-3-11",
+     "type": "choice",
+     "prompt": "Como se diz «obra de teatro»?",
+     "options": [
+      "obra de teatrinho",
+      "peça",
+      "palco",
+      "enredo"
+     ],
+     "answer": 1,
+     "explain": "Uma peça (de teatro)."
+    },
+    {
+     "id": "mp-pt-a2-10-3-12",
+     "type": "choice",
+     "prompt": "Alguém diz: «Adorei o show!». Para concordar:",
+     "options": [
+      "Eu tampouco!",
+      "De jeito nenhum.",
+      "Eu também!",
+      "Que chato!"
+     ],
+     "answer": 2,
+     "explain": "Eu também = yo también."
+    },
+    {
+     "id": "mp-pt-a2-10-3-13",
+     "type": "choice",
+     "prompt": "Para pedir a opinião de um amigo:",
+     "options": [
+      "Que horas são no filme?",
+      "Onde você mora?",
+      "Quanto custa o filme?",
+      "O que você achou do filme?"
+     ],
+     "answer": 3,
+     "explain": "Achar = parecer, opinar."
+    },
+    {
+     "id": "mp-pt-a2-10-3-14",
+     "type": "fix",
+     "prompt": "Na minha opinión, a diretora é genial.",
+     "answers": [
+      "Na minha opinião, a diretora é genial."
+     ],
+     "explain": "Opinión = opinião."
+    },
+    {
+     "id": "mp-pt-a2-10-3-15",
+     "type": "fix",
+     "prompt": "Meu amigo me prestou um livro de poemas.",
+     "answers": [
+      "Meu amigo me emprestou um livro de poemas.",
+      "O meu amigo me emprestou um livro de poemas."
+     ],
+     "explain": "Prestar un objeto = emprestar."
+    },
+    {
+     "id": "mp-pt-a2-10-3-16",
+     "type": "fix",
+     "prompt": "A letra da canção é muito bonito.",
+     "answers": [
+      "A letra da canção é muito bonita."
+     ],
+     "explain": "Letra es femenino: bonita."
+    },
+    {
+     "id": "mp-pt-a2-10-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "acho",
+      "é",
+      "eu",
+      "o",
+      "que",
+      "legal",
+      "museu"
+     ],
+     "answers": [
+      "Eu acho que o museu é legal."
+     ],
+     "explain": "Acho que introduce la opinión."
+    },
+    {
+     "id": "mp-pt-a2-10-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vale",
+      "assistir",
+      "a",
+      "essa",
+      "pena",
+      "a",
+      "série"
+     ],
+     "answers": [
+      "Vale a pena assistir a essa série."
+     ],
+     "explain": "Vale a pena recomienda algo."
+    },
+    {
+     "id": "mp-pt-a2-10-3-19",
+     "type": "translate",
+     "prompt": "No estoy de acuerdo contigo.",
+     "answers": [
+      "Não concordo com você.",
+      "Eu não concordo com você.",
+      "Não estou de acordo com você.",
+      "Eu não estou de acordo com você.",
+      "Discordo de você.",
+      "Eu discordo de você."
+     ],
+     "explain": "Estar de acuerdo = concordar."
+    },
+    {
+     "id": "mp-pt-a2-10-3-20",
+     "type": "translate",
+     "prompt": "¿Qué te pareció el concierto?",
+     "answers": [
+      "O que você achou do show?",
+      "O que achou do show?",
+      "Que você achou do show?",
+      "O que você achou do concerto?",
+      "O que achou do concerto?"
+     ],
+     "explain": "¿Qué te pareció? = O que você achou?"
+    }
+   ]
+  }
+ ]
+}

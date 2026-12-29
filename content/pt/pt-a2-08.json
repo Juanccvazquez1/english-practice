@@ -1,0 +1,1448 @@
+{
+ "id": "pt-a2-08",
+ "level": "A2",
+ "n": 8,
+ "title": "Amanhã",
+ "goals": [
+  "Hablar de planes con ir + infinitivo y pretendo.",
+  "Reconocer y usar el futuro do presente, incluidos farei, direi y trarei.",
+  "Expresar condiciones con se.",
+  "Usar el futuro do subjuntivo con quando y se.",
+  "Hacer predicciones sobre el futuro."
+ ],
+ "learn": [
+  {
+   "id": "g-futuro-presente",
+   "kind": "grammar",
+   "title": "Futuro do presente y ir + infinitivo",
+   "html": "<p>Al hablar, los brasileños usan casi siempre <strong>ir + infinitivo</strong>, sin «a»: <em>Vou estudar.</em> El <strong>futuro do presente</strong> (una sola palabra) es más formal: noticias, promesas y predicciones.</p><table><thead><tr><th></th><th>falar</th><th>comer</th><th>abrir</th></tr></thead><tbody><tr><td>eu</td><td>falarei</td><td>comerei</td><td>abrirei</td></tr><tr><td>você / ele / ela</td><td>falará</td><td>comerá</td><td>abrirá</td></tr><tr><td>nós</td><td>falaremos</td><td>comeremos</td><td>abriremos</td></tr><tr><td>vocês / eles</td><td>falarão</td><td>comerão</td><td>abrirão</td></tr></tbody></table><p>Irregulares: <em>fazer → farei, fará</em>; <em>dizer → direi, dirá</em>; <em>trazer → trarei, trará</em>. En plural, el futuro termina en <strong>-ão</strong> (<em>farão</em>), no en -am.</p>",
+   "watch": [
+    {
+     "wrong": "Vou a viajar amanhã.",
+     "right": "Vou viajar amanhã.",
+     "why": "Ir + infinitivo no lleva «a»."
+    },
+    {
+     "wrong": "Eu fazerei o jantar.",
+     "right": "Eu farei o jantar.",
+     "why": "Fazer es irregular: farei."
+    },
+    {
+     "wrong": "Amanhã eles falaram com o chefe.",
+     "right": "Amanhã eles falarão com o chefe.",
+     "why": "-aram es pasado; el futuro es -arão."
+    }
+   ]
+  },
+  {
+   "id": "g-se-presente",
+   "kind": "grammar",
+   "title": "Se + presente → futuro",
+   "html": "<p>Para una condición real y general se usa <em>se</em> con presente o con <strong>futuro do subjuntivo</strong>, y el resultado va en presente, futuro o imperativo. Con verbos regulares, el futuro do subjuntivo suele verse igual que el infinitivo: <em>se você estudar</em>.</p><table><thead><tr><th>Condición</th><th>Resultado</th></tr></thead><tbody><tr><td><em>Se chover,</em></td><td><em>vou ficar em casa.</em></td></tr><tr><td><em>Se você estudar,</em></td><td><em>vai passar.</em></td></tr><tr><td><em>Se você quer ajuda,</em></td><td><em>me liga.</em> (situación de ahora)</td></tr><tr><td><em>Se economizarmos,</em></td><td><em>viajaremos em julho.</em></td></tr></tbody></table><p>Nunca digas <em>se vou chover</em> ni <em>se choverá</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Se vai chover, fico em casa.",
+     "right": "Se chover, fico em casa.",
+     "why": "Después de se no va el futuro."
+    },
+    {
+     "wrong": "Si você estudar, vai passar.",
+     "right": "Se você estudar, vai passar.",
+     "why": "La conjunción es se, no «si»."
+    },
+    {
+     "wrong": "Se você queira, vamos.",
+     "right": "Se você quiser, vamos.",
+     "why": "Después de se no va el presente de subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "g-futuro-subj",
+   "kind": "grammar",
+   "title": "Futuro do subjuntivo con quando y se",
+   "html": "<p>Para algo futuro después de <em>quando</em> o <em>se</em>, el español usa «cuando llegue»; el portugués usa el <strong>futuro do subjuntivo</strong>: <em>quando eu chegar</em>. Se forma con «eles» del pretérito perfeito sin <em>-am</em>.</p><table><thead><tr><th>Verbo</th><th>eu / você / ele</th><th>nós</th><th>vocês / eles</th></tr></thead><tbody><tr><td>chegar</td><td>chegar</td><td>chegarmos</td><td>chegarem</td></tr><tr><td>ser / ir</td><td>for</td><td>formos</td><td>forem</td></tr><tr><td>ter</td><td>tiver</td><td>tivermos</td><td>tiverem</td></tr><tr><td>estar</td><td>estiver</td><td>estivermos</td><td>estiverem</td></tr><tr><td>poder</td><td>puder</td><td>pudermos</td><td>puderem</td></tr><tr><td>querer</td><td>quiser</td><td>quisermos</td><td>quiserem</td></tr><tr><td>fazer</td><td>fizer</td><td>fizermos</td><td>fizerem</td></tr></tbody></table><p>Ojo: <em>ver</em> (ver) hace <em>quando eu vir</em>, y <em>vir</em> (venir) hace <em>quando eu vier</em>.</p><p>Ejemplos: <em>Quando você for ao Brasil, me avisa. Se eu tiver tempo, vou. Quando puder, liga para mim.</em></p>",
+   "watch": [
+    {
+     "wrong": "Quando eu chegue, te ligo.",
+     "right": "Quando eu chegar, te ligo.",
+     "why": "«Cuando llegue» = quando eu chegar."
+    },
+    {
+     "wrong": "Se você quer viajar amanhã, compre a passagem quando tem tempo.",
+     "right": "Se você quiser viajar amanhã, compre a passagem quando tiver tempo.",
+     "why": "Idea de futuro: quiser, tiver."
+    },
+    {
+     "wrong": "Quando eu seja grande, vou ser médico.",
+     "right": "Quando eu for grande, vou ser médico.",
+     "why": "Ser en futuro do subjuntivo: for."
+    }
+   ]
+  },
+  {
+   "id": "v-planos",
+   "kind": "vocab",
+   "title": "Planes y metas",
+   "html": "<p>Para hablar de lo que quieres lograr. Reciclas <em>viajar, estudar, trabalhar</em>.</p>",
+   "words": [
+    {
+     "id": "w-plano",
+     "en": "o plano",
+     "es": "el plan",
+     "example": "Tenho um plano para o ano que vem."
+    },
+    {
+     "id": "w-meta",
+     "en": "a meta",
+     "es": "la meta",
+     "example": "Minha meta é falar bem português."
+    },
+    {
+     "id": "w-sonho",
+     "en": "o sonho",
+     "es": "el sueño (anhelo)",
+     "example": "Meu sonho é morar no litoral."
+    },
+    {
+     "id": "w-economizar",
+     "en": "economizar",
+     "es": "ahorrar",
+     "example": "Vou economizar para a viagem."
+    },
+    {
+     "id": "w-poupanca",
+     "en": "a poupança",
+     "es": "el ahorro, la cuenta de ahorro",
+     "example": "Coloquei o dinheiro na poupança."
+    },
+    {
+     "id": "w-mudar",
+     "en": "mudar de",
+     "es": "cambiar de",
+     "example": "Quero mudar de emprego."
+    },
+    {
+     "id": "w-mudar-se",
+     "en": "mudar-se",
+     "es": "mudarse",
+     "example": "Eles vão se mudar em março."
+    },
+    {
+     "id": "w-casar",
+     "en": "casar",
+     "es": "casarse",
+     "example": "Eles vão casar no verão."
+    },
+    {
+     "id": "w-formar",
+     "en": "formar-se",
+     "es": "graduarse",
+     "example": "Vou me formar em dezembro."
+    },
+    {
+     "id": "w-abrir-negocio",
+     "en": "abrir um negócio",
+     "es": "abrir un negocio",
+     "example": "Ela quer abrir um negócio próprio."
+    },
+    {
+     "id": "w-conseguir",
+     "en": "conseguir",
+     "es": "lograr",
+     "example": "Tenho certeza de que você vai conseguir."
+    },
+    {
+     "id": "w-comecar",
+     "en": "começar",
+     "es": "empezar",
+     "example": "O curso vai começar em agosto."
+    },
+    {
+     "id": "w-proximo",
+     "en": "próximo",
+     "es": "próximo, siguiente",
+     "example": "No próximo mês vou tirar férias."
+    },
+    {
+     "id": "w-ano-que-vem",
+     "en": "ano que vem",
+     "es": "el año que entra",
+     "example": "Ano que vem vou estudar mais."
+    }
+   ]
+  },
+  {
+   "id": "v-previsoes",
+   "kind": "vocab",
+   "title": "Predicciones y el mundo de mañana",
+   "html": "<p>Palabras para opinar sobre el futuro.</p>",
+   "words": [
+    {
+     "id": "w-futuro",
+     "en": "o futuro",
+     "es": "el futuro",
+     "example": "Ninguém sabe o futuro."
+    },
+    {
+     "id": "w-previsao",
+     "en": "a previsão",
+     "es": "el pronóstico, la predicción",
+     "example": "A previsão é de chuva."
+    },
+    {
+     "id": "w-mudanca",
+     "en": "a mudança",
+     "es": "el cambio, la mudanza",
+     "example": "Haverá muitas mudanças."
+    },
+    {
+     "id": "w-tecnologia",
+     "en": "a tecnologia",
+     "es": "la tecnología",
+     "example": "A tecnologia vai avançar."
+    },
+    {
+     "id": "w-robo",
+     "en": "o robô",
+     "es": "el robot",
+     "example": "Os robôs farão muitas tarefas."
+    },
+    {
+     "id": "w-energia",
+     "en": "a energia",
+     "es": "la energía",
+     "example": "Usaremos mais energia solar."
+    },
+    {
+     "id": "w-poluicao",
+     "en": "a poluição",
+     "es": "la contaminación",
+     "example": "A poluição vai diminuir."
+    },
+    {
+     "id": "w-diminuir",
+     "en": "diminuir",
+     "es": "disminuir",
+     "example": "O trânsito vai diminuir."
+    },
+    {
+     "id": "w-aumentar",
+     "en": "aumentar",
+     "es": "aumentar",
+     "example": "Os preços vão aumentar."
+    },
+    {
+     "id": "w-provavel",
+     "en": "provavelmente",
+     "es": "probablemente",
+     "example": "Provavelmente vai chover."
+    },
+    {
+     "id": "w-talvez",
+     "en": "talvez",
+     "es": "tal vez",
+     "example": "Talvez eu viaje, ainda não sei."
+    },
+    {
+     "id": "w-certeza",
+     "en": "com certeza",
+     "es": "seguro, sin duda",
+     "example": "Com certeza vou ao casamento."
+    }
+   ]
+  },
+  {
+   "id": "e-planos",
+   "kind": "expressions",
+   "title": "Hablar de planes, promesas y predicciones",
+   "html": "<table><thead><tr><th>Para…</th><th>Frases</th></tr></thead><tbody><tr><td>preguntar por planes</td><td><em>O que você vai fazer amanhã? Quais são os seus planos?</em></td></tr><tr><td>contar una intención</td><td><em>Pretendo estudar fora. Estou pensando em mudar de emprego.</em></td></tr><tr><td>prometer</td><td><em>Prometo que vou te ligar. Pode deixar!</em></td></tr><tr><td>predecir</td><td><em>Acho que vai dar certo. Provavelmente vai chover.</em></td></tr><tr><td>desear suerte</td><td><em>Boa sorte! Vai dar tudo certo!</em></td></tr><tr><td>condicionar</td><td><em>Se der tempo, passo aí.</em> (dar → der)</td></tr></tbody></table><p><em>Pode deixar</em> = «yo me encargo, no te preocupes». <em>Pensar em</em> + infinitivo = pensar en hacer algo.</p>",
+   "watch": [
+    {
+     "wrong": "Estou pensando de mudar de emprego.",
+     "right": "Estou pensando em mudar de emprego.",
+     "why": "Pensar lleva «em»."
+    },
+    {
+     "wrong": "Pretendo de viajar em julho.",
+     "right": "Pretendo viajar em julho.",
+     "why": "Pretender va directo al infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "p-ao-am",
+   "kind": "strategy",
+   "title": "Pronunciación y ortografía: -ão y -am",
+   "html": "<p><strong>-rão</strong> (futuro) se acentúa al final y suena fuerte y nasal: <em>falarão</em>, «fa-la-RÃUN». <strong>-ram</strong> (pasado) lleva la fuerza en la penúltima sílaba: <em>falaram</em>, «fa-LA-raun». Escuchar dónde cae la fuerza te dice si es ayer o mañana.</p><p>En <em>falará, comerá</em> la fuerza va al final (con tilde). Compara: <em>fala</em> (habla) / <em>falará</em> (hablará).</p>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Mañana",
+   "instructions": "Escribe el verbo en el tiempo que se pide entre paréntesis.",
+   "topic": "g-futuro-presente",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Amanhã eu ___ (ir + estudar) na biblioteca.",
+     "answers": [
+      "vou estudar"
+     ],
+     "explain": "ir + infinitivo sin «a»."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "O presidente ___ (falar, futuro do presente) na televisão.",
+     "answers": [
+      "falará"
+     ],
+     "explain": "falar → falará."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Nós ___ (abrir, futuro do presente) uma loja nova.",
+     "answers": [
+      "abriremos"
+     ],
+     "explain": "abrir → abriremos."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Eu ___ (fazer, futuro do presente) o possível.",
+     "answers": [
+      "farei"
+     ],
+     "explain": "fazer → farei."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Eles ___ (trazer, futuro do presente) os documentos.",
+     "answers": [
+      "trarão"
+     ],
+     "explain": "trazer → trarão."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "O que ele ___? — Ninguém sabe.",
+     "options": [
+      "dizerá",
+      "dirá",
+      "diráo"
+     ],
+     "answer": 1,
+     "explain": "dizer → dirá."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Vamos a comprar as passagens.",
+     "answers": [
+      "Vamos comprar as passagens."
+     ],
+     "explain": "Sin «a» entre ir y el infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Si pasa esto…",
+   "instructions": "Completa o elige la forma correcta.",
+   "topic": "g-se-presente",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "Se ___, vou ficar em casa.",
+     "options": [
+      "vai chover",
+      "chover",
+      "choverá"
+     ],
+     "answer": 1,
+     "explain": "Se + futuro do subjuntivo."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Se você ___ (estudar), vai passar na prova.",
+     "answers": [
+      "estudar"
+     ],
+     "explain": "Regular: igual al infinitivo."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "Se você estudar, ___ aprender rápido.",
+     "options": [
+      "vai",
+      "foi",
+      "ia"
+     ],
+     "answer": 0,
+     "explain": "El resultado va en futuro."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Se nós ___ (economizar), viajaremos em julho.",
+     "answers": [
+      "economizarmos"
+     ],
+     "explain": "Con nós: -armos."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "Se eles ___ (chegar) cedo, vamos jantar juntos.",
+     "answers": [
+      "chegarem"
+     ],
+     "explain": "Con eles: -arem."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Si der tempo, passo na sua casa.",
+     "answers": [
+      "Se der tempo, passo na sua casa."
+     ],
+     "explain": "La conjunción es se."
+    },
+    {
+     "id": "B7",
+     "type": "choice",
+     "prompt": "Se você está com fome agora, ___ um sanduíche.",
+     "options": [
+      "come",
+      "comeu",
+      "comia"
+     ],
+     "answer": 0,
+     "explain": "Condición presente: imperativo coloquial."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Cuando llegue…",
+   "instructions": "Escribe el verbo en futuro do subjuntivo.",
+   "topic": "g-futuro-subj",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Quando eu ___ (chegar), te ligo.",
+     "answers": [
+      "chegar"
+     ],
+     "explain": "«Cuando llegue»."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Se você ___ (querer), podemos sair.",
+     "answers": [
+      "quiser"
+     ],
+     "explain": "querer → quiser."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Quando ela ___ (ter) tempo, vai ligar.",
+     "answers": [
+      "tiver"
+     ],
+     "explain": "ter → tiver."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Quando você ___ (ir) ao Rio, me avise.",
+     "answers": [
+      "for"
+     ],
+     "explain": "ir → for."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Se eu ___ (poder), vou ao seu casamento.",
+     "answers": [
+      "puder"
+     ],
+     "explain": "poder → puder."
+    },
+    {
+     "id": "C6",
+     "type": "choice",
+     "prompt": "Quando nós ___ prontos, saímos.",
+     "options": [
+      "estamos",
+      "estivermos",
+      "estejamos"
+     ],
+     "answer": 1,
+     "explain": "estar → estivermos."
+    },
+    {
+     "id": "C7",
+     "type": "choice",
+     "prompt": "Se vocês ___ isso, vão se arrepender.",
+     "options": [
+      "fizerem",
+      "fazem",
+      "façam"
+     ],
+     "answer": 0,
+     "explain": "fazer → fizerem."
+    },
+    {
+     "id": "C8",
+     "type": "fix",
+     "prompt": "Quando eu tenha dinheiro, vou viajar.",
+     "answers": [
+      "Quando eu tiver dinheiro, vou viajar."
+     ],
+     "explain": "Futuro do subjuntivo de ter."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Planes y metas",
+   "instructions": "Elige o escribe la palabra correcta.",
+   "topic": "v-planos",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Vou ___ (ahorrar) para comprar um carro.",
+     "answers": [
+      "economizar"
+     ],
+     "explain": "economizar = ahorrar."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Meu ___ é conhecer o Nordeste. (anhelo)",
+     "answers": [
+      "sonho"
+     ],
+     "explain": "sonho: anhelo."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "Vou ___ em Medicina em dezembro.",
+     "options": [
+      "me formar",
+      "me casar",
+      "me mudar"
+     ],
+     "answer": 0,
+     "explain": "formar-se: graduarse."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "Eles vão ___ no sábado: já compraram as alianças.",
+     "options": [
+      "casar",
+      "formar",
+      "economizar"
+     ],
+     "answer": 0,
+     "explain": "casar = casarse."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Quero ___ de emprego. (cambiar)",
+     "answers": [
+      "mudar"
+     ],
+     "explain": "mudar de = cambiar de."
+    },
+    {
+     "id": "D6",
+     "type": "choice",
+     "prompt": "Ela quer abrir um ___ próprio.",
+     "options": [
+      "negócio",
+      "plano",
+      "dinheiro"
+     ],
+     "answer": 0,
+     "explain": "abrir um negócio."
+    },
+    {
+     "id": "D7",
+     "type": "gap",
+     "prompt": "___ que vem vou estudar mais. (año)",
+     "answers": [
+      "Ano"
+     ],
+     "explain": "ano que vem."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "El mundo de mañana",
+   "instructions": "Completa las predicciones.",
+   "topic": "v-previsoes",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "A ___ do tempo diz que vai chover.",
+     "options": [
+      "previsão",
+      "mudança",
+      "energia"
+     ],
+     "answer": 0,
+     "explain": "Previsão: pronóstico."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "No futuro, os ___ farão muitas tarefas. (robots)",
+     "answers": [
+      "robôs"
+     ],
+     "explain": "o robô → os robôs."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Com mais carros elétricos, a ___ vai diminuir.",
+     "options": [
+      "poluição",
+      "energia",
+      "tecnologia"
+     ],
+     "answer": 0,
+     "explain": "Poluição: contaminación."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Os preços vão ___ no ano que vem. (subir)",
+     "answers": [
+      "aumentar",
+      "subir"
+     ],
+     "explain": "aumentar = subir."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "___ eu viaje, mas ainda não sei. (tal vez)",
+     "answers": [
+      "Talvez"
+     ],
+     "explain": "Talvez + subjuntivo."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "— Você vai à festa? — Com ___!",
+     "options": [
+      "certeza",
+      "certo",
+      "futuro"
+     ],
+     "answer": 0,
+     "explain": "Com certeza."
+    },
+    {
+     "id": "E7",
+     "type": "fix",
+     "prompt": "Terá muitos mudanças.",
+     "answers": [
+      "Haverá muitas mudanças.",
+      "Vai haver muitas mudanças.",
+      "Terá muitas mudanças."
+     ],
+     "explain": "Mudança es femenino: muitas."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Planes, promesas y deseos",
+   "instructions": "Completa las frases.",
+   "topic": "e-planos",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "Estou pensando ___ mudar de casa.",
+     "options": [
+      "de",
+      "em",
+      "a"
+     ],
+     "answer": 1,
+     "explain": "pensar em."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Pode ___! Eu compro o bolo.",
+     "answers": [
+      "deixar"
+     ],
+     "explain": "Pode deixar: yo me encargo."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "Vai dar tudo ___!",
+     "options": [
+      "certo",
+      "certeza",
+      "bem feito"
+     ],
+     "answer": 0,
+     "explain": "Dar certo: salir bien."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Boa ___ na entrevista!",
+     "answers": [
+      "sorte"
+     ],
+     "explain": "Boa sorte."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Se ___ (dar) tempo, passo aí.",
+     "answers": [
+      "der"
+     ],
+     "explain": "dar → der."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "___ estudar no exterior em dois anos. (Pienso, con pretender, yo)",
+     "answers": [
+      "Pretendo"
+     ],
+     "explain": "Pretender + infinitivo."
+    },
+    {
+     "id": "F7",
+     "type": "choice",
+     "prompt": "Quais são os seus ___ para o ano que vem?",
+     "options": [
+      "planos",
+      "planas",
+      "planes"
+     ],
+     "answer": 0,
+     "explain": "o plano → os planos."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la oración.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "eu",
+      "quando",
+      "te",
+      "chegar",
+      "ligo"
+     ],
+     "answers": [
+      "Quando eu chegar, te ligo.",
+      "Te ligo quando eu chegar."
+     ],
+     "explain": "quando + futuro do subjuntivo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "casa",
+      "chover",
+      "vou",
+      "em",
+      "se",
+      "ficar"
+     ],
+     "answers": [
+      "Se chover, vou ficar em casa.",
+      "Vou ficar em casa se chover."
+     ],
+     "explain": "se + chover."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "que",
+      "viajar",
+      "ano",
+      "vou",
+      "vem"
+     ],
+     "answers": [
+      "Ano que vem vou viajar.",
+      "Vou viajar ano que vem."
+     ],
+     "explain": "ano que vem."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "o",
+      "você",
+      "amanhã",
+      "vai",
+      "fazer",
+      "que"
+     ],
+     "answers": [
+      "O que você vai fazer amanhã?",
+      "Amanhã o que você vai fazer?"
+     ],
+     "explain": "o que + você + vai."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "tiver",
+      "tempo",
+      "me",
+      "ligue",
+      "quando"
+     ],
+     "answers": [
+      "Quando tiver tempo, me ligue.",
+      "Me ligue quando tiver tempo."
+     ],
+     "explain": "quando tiver tempo."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "pensando",
+      "estou",
+      "em",
+      "um",
+      "abrir",
+      "negócio"
+     ],
+     "answers": [
+      "Estou pensando em abrir um negócio."
+     ],
+     "explain": "pensar em + infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Escribe en portugués.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Cuando llegue a casa, voy a cenar.",
+     "answers": [
+      "Quando eu chegar em casa, vou jantar.",
+      "Quando chegar em casa, vou jantar.",
+      "Quando eu chegar a casa, vou jantar.",
+      "Quando chegar a casa, vou jantar."
+     ],
+     "explain": "quando eu chegar."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Si quieres, podemos estudiar juntos.",
+     "answers": [
+      "Se você quiser, podemos estudar juntos.",
+      "Se quiser, podemos estudar juntos.",
+      "Se você quiser, a gente pode estudar juntos.",
+      "Se quiser, a gente pode estudar juntos."
+     ],
+     "explain": "se quiser."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Mañana voy a trabajar desde temprano.",
+     "answers": [
+      "Amanhã vou trabalhar desde cedo.",
+      "Amanhã eu vou trabalhar desde cedo.",
+      "Vou trabalhar desde cedo amanhã."
+     ],
+     "explain": "vou trabalhar, sin «a»."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "El año que entra me voy a graduar.",
+     "answers": [
+      "Ano que vem vou me formar.",
+      "No ano que vem vou me formar.",
+      "Ano que vem eu vou me formar.",
+      "No ano que vem eu vou me formar.",
+      "Vou me formar ano que vem.",
+      "Vou me formar no ano que vem."
+     ],
+     "explain": "formar-se."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Si tengo tiempo, te llamo.",
+     "answers": [
+      "Se eu tiver tempo, te ligo.",
+      "Se tiver tempo, te ligo.",
+      "Se eu tiver tempo, eu te ligo.",
+      "Se tiver tempo, eu te ligo.",
+      "Se eu tiver tempo, ligo para você.",
+      "Se tiver tempo, ligo para você.",
+      "Se eu tiver tempo, vou te ligar.",
+      "Se tiver tempo, vou te ligar."
+     ],
+     "explain": "se eu tiver."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Probablemente va a llover.",
+     "answers": [
+      "Provavelmente vai chover.",
+      "Vai chover provavelmente."
+     ],
+     "explain": "provavelmente + vai."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Contesta según lo aprendido en esta unidad y en las anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Se você ___ (vir) a Recife, fique na minha casa.",
+     "answers": [
+      "vier"
+     ],
+     "explain": "vir → vier."
+    },
+    {
+     "id": "M2",
+     "type": "choice",
+     "prompt": "Quando eu ___ o Pedro, falo com ele.",
+     "options": [
+      "ver",
+      "vir",
+      "vejo"
+     ],
+     "answer": 1,
+     "explain": "ver → vir en futuro do subjuntivo."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Vou ligar para a pousada e fazer a ___.",
+     "answers": [
+      "reserva"
+     ],
+     "explain": "Reciclaje: reservar."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "Se a febre não baixar, ___ ao médico.",
+     "options": [
+      "vá",
+      "vai ir",
+      "fosse"
+     ],
+     "answer": 0,
+     "explain": "Consejo con imperativo: vá."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "É o melhor bairro ___ cidade.",
+     "options": [
+      "em a",
+      "da",
+      "de a"
+     ],
+     "answer": 1,
+     "explain": "de + a = da."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "Não conheço ___ que fale japonês.",
+     "options": [
+      "ninguém",
+      "alguém não",
+      "nada"
+     ],
+     "answer": 0,
+     "explain": "não… ninguém."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Ontem nós ___ (fazer) as malas.",
+     "answers": [
+      "fizemos"
+     ],
+     "explain": "Pretérito perfeito de fazer."
+    },
+    {
+     "id": "M8",
+     "type": "fix",
+     "prompt": "Se você tem sede, beba água quando pode.",
+     "answers": [
+      "Se você tiver sede, beba água quando puder.",
+      "Se você tem sede, beba água quando puder."
+     ],
+     "explain": "Futuro: quando puder."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe sobre tus planes para el año que entra (60 a 100 palabras).",
+   "targets": [
+    "ir + infinitivo",
+    "futuro do subjuntivo",
+    "planes"
+   ],
+   "checklist": [
+    "Al menos tres planes con ir + infinitivo",
+    "Una oración con quando o se + futuro do subjuntivo",
+    "Sin «a» entre ir y el infinitivo",
+    "Una frase con pretendo o estou pensando em",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "Ano que vem vai ser muito importante para mim. Em junho vou me formar e pretendo procurar um emprego na minha área. Se eu conseguir um bom trabalho, vou economizar dinheiro todos os meses. Também estou pensando em mudar de casa. Quando tiver férias, vou viajar para o Nordeste com os meus amigos. Se der tempo, quero começar um curso de fotografia. Acho que vai dar tudo certo!"
+  },
+  {
+   "id": "W2",
+   "prompt": "¿Cómo será tu ciudad en veinte años? Escribe tus predicciones (60 a 100 palabras).",
+   "targets": [
+    "futuro do presente",
+    "vocabulario de predicciones"
+   ],
+   "checklist": [
+    "Al menos tres verbos en futuro do presente",
+    "Usa provavelmente, talvez o com certeza",
+    "Un problema y una solución",
+    "Una condición con se",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "Daqui a vinte anos, a minha cidade será muito diferente. Provavelmente haverá menos carros e mais bicicletas. A energia solar ficará mais barata e a poluição diminuirá. Os robôs farão muitas tarefas nas fábricas. Por outro lado, os aluguéis com certeza aumentarão. Se a prefeitura plantar mais árvores, as ruas serão mais frescas e agradáveis. Eu espero que as pessoas continuem se encontrando nas praças."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Cartas para o futuro",
+   "intro": "Lee lo que escribieron tres estudiantes y contesta.",
+   "paragraphs": [
+    "Na escola do bairro de Camila, em Belém, os alunos fizeram uma atividade diferente: cada um escreveu uma carta para si mesmo e colocou numa caixa. A professora vai abrir a caixa daqui a dez anos. No começo, muitos acharam a ideia estranha, mas depois todos quiseram participar.",
+    "Lucas escreveu: “Quando você ler esta carta, já terá vinte e sete anos. Hoje você gosta de matemática, então acho que vai ser engenheiro e vai morar perto do rio. Se tiver dinheiro, vai construir uma casa para a mãe. Não esqueça: ela sempre trabalhou muito por você.”",
+    "Beatriz tem um sonho diferente. Ela aprendeu a cozinhar com a avó e adora preparar pratos da região. Ela pretende abrir um pequeno negócio de comida paraense. “Se tudo der certo, meu restaurante terá mesas na calçada e tocará música ao vivo aos sábados. Quando chegar o primeiro cliente, vou chorar de alegria.”",
+    "Já Thiago preferiu fazer previsões sobre a cidade. Para ele, os ônibus serão elétricos, o rio estará mais limpo e ninguém jogará lixo na rua. “Se as pessoas quiserem, tudo isso pode acontecer. Se não quiserem, a cidade continuará igual.” No final da carta, ele desenhou um ônibus verde.",
+    "A professora disse que não vai ler nenhuma carta antes da data. “Quando vocês voltarem, vamos abrir a caixa juntos”, prometeu."
+   ],
+   "glossary": [
+    {
+     "en": "a carta",
+     "es": "la carta"
+    },
+    {
+     "en": "si mesmo",
+     "es": "sí mismo"
+    },
+    {
+     "en": "daqui a dez anos",
+     "es": "dentro de diez años"
+    },
+    {
+     "en": "o rio",
+     "es": "el río"
+    },
+    {
+     "en": "paraense",
+     "es": "del estado de Pará"
+    },
+    {
+     "en": "ao vivo",
+     "es": "en vivo"
+    },
+    {
+     "en": "o lixo",
+     "es": "la basura"
+    },
+    {
+     "en": "chorar",
+     "es": "llorar"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Os alunos escreveram cartas para si mesmos.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Cada uno se escribió."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Quando a professora vai abrir a caixa?",
+     "options": [
+      "Daqui a um ano",
+      "Daqui a dez anos",
+      "No sábado"
+     ],
+     "answer": 1,
+     "explain": "Dentro de diez años."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "O que Lucas quer construir para a mãe?",
+     "options": [
+      "Uma escola",
+      "Uma casa",
+      "Um restaurante"
+     ],
+     "answer": 1,
+     "explain": "Una casa."
+    },
+    {
+     "id": "R4",
+     "type": "gap",
+     "prompt": "Beatriz pretende abrir um pequeno ___ de comida.",
+     "answers": [
+      "negócio"
+     ],
+     "explain": "Un negocio."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Quem faz previsões sobre a cidade?",
+     "options": [
+      "Lucas",
+      "Beatriz",
+      "Thiago"
+     ],
+     "answer": 2,
+     "explain": "Thiago."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Segundo Thiago, o rio estará mais sujo.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Estará más limpio."
+    },
+    {
+     "id": "R7",
+     "type": "gap",
+     "prompt": "“Se as pessoas ___, tudo isso pode acontecer.”",
+     "answers": [
+      "quiserem"
+     ],
+     "explain": "querer → quiserem."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "Cuando regresen, vamos a abrir la caja.",
+     "answers": [
+      "Quando vocês voltarem, vamos abrir a caixa.",
+      "Quando voltarem, vamos abrir a caixa."
+     ],
+     "explain": "quando voltarem."
+    }
+   ]
+  },
+  "listening": {
+   "title": "O que você vai fazer nas férias?",
+   "intro": "Mariana y João hablan de sus planes.",
+   "lines": [
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "João, o que você vai fazer nas férias?"
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "Ainda não sei. Se eu tiver dinheiro, vou para Florianópolis."
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Que legal! E se não tiver?"
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "Aí vou ficar em casa e estudar inglês."
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Eu vou visitar minha avó em Natal no dia dez de janeiro."
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "Quando você chegar lá, manda fotos da praia!"
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Pode deixar! E depois eu pretendo mudar de emprego."
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "Sério? Você já começou a procurar?"
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Ainda não. Quando voltar, vou mandar meu currículo."
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "Acho que você vai conseguir rápido."
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Tomara! Se eu conseguir, a gente faz um churrasco."
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "Combinado! Eu levo a bebida."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Para onde João quer ir?",
+     "options": [
+      "Natal",
+      "Florianópolis",
+      "Belém"
+     ],
+     "answer": 1,
+     "explain": "Florianópolis."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Se não tiver dinheiro, João vai…",
+     "options": [
+      "estudar inglês",
+      "trabalhar",
+      "visitar a avó"
+     ],
+     "answer": 0,
+     "explain": "Quedarse y estudiar inglés."
+    },
+    {
+     "id": "L3",
+     "type": "gap",
+     "prompt": "Mariana vai visitar a ___ em Natal.",
+     "answers": [
+      "avó"
+     ],
+     "explain": "A su abuela."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Mariana já começou a procurar emprego.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Todavía no."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Se Mariana conseguir o emprego, eles vão…",
+     "options": [
+      "viajar",
+      "fazer um churrasco",
+      "estudar juntos"
+     ],
+     "answer": 1,
+     "explain": "Un churrasco."
+    },
+    {
+     "id": "L6",
+     "type": "gap",
+     "prompt": "João vai levar a ___.",
+     "answers": [
+      "bebida"
+     ],
+     "explain": "Él lleva la bebida."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Se eu tiver dinheiro, vou viajar.",
+     "answers": [
+      "Se eu tiver dinheiro, vou viajar."
+     ],
+     "explain": "se eu tiver."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Quando você chegar, manda fotos.",
+     "answers": [
+      "Quando você chegar, manda fotos."
+     ],
+     "explain": "quando chegar."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Eu pretendo mudar de emprego.",
+     "answers": [
+      "Eu pretendo mudar de emprego."
+     ],
+     "explain": "pretender + infinitivo."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Acho que você vai conseguir rápido.",
+     "answers": [
+      "Acho que você vai conseguir rápido."
+     ],
+     "explain": "vai conseguir."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta qué vas a hacer este fin de semana.",
+     "questions": [
+      "O que você vai fazer no fim de semana?",
+      "E se chover?"
+     ],
+     "model": "No sábado vou visitar os meus pais e, à noite, vou sair com os amigos. Se chover, vou ficar em casa e assistir a um filme.",
+     "checklist": [
+      "Usa vou + infinitivo",
+      "Una condición con se",
+      "Sin «a» antes del infinitivo"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Habla de tus metas para los próximos cinco años.",
+     "questions": [
+      "Quais são os seus planos?",
+      "O que você vai fazer quando tiver mais tempo?"
+     ],
+     "model": "Pretendo mudar de emprego e estou pensando em abrir um negócio. Quando tiver mais tempo, vou estudar português todos os dias. Se eu conseguir economizar, vou conhecer o Brasil.",
+     "checklist": [
+      "Usa pretendo o estou pensando em",
+      "Usa quando + futuro do subjuntivo",
+      "Di al menos tres planes"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Haz predicciones sobre el futuro del trabajo o del planeta.",
+     "questions": [
+      "Como será o mundo daqui a vinte anos?",
+      "O que vai mudar na sua cidade?"
+     ],
+     "model": "Acho que os robôs farão muitas tarefas e muita gente trabalhará em casa. Provavelmente haverá menos poluição, porque usaremos mais energia solar.",
+     "checklist": [
+      "Usa futuro do presente",
+      "Usa acho que o provavelmente",
+      "Da una razón con porque"
+     ]
+    }
+   ],
+   "repeat": [
+    "Quando eu chegar, te ligo.",
+    "Se você quiser, podemos sair.",
+    "Amanhã vou trabalhar cedo.",
+    "Eles falarão com o diretor amanhã.",
+    "Eles falaram com o diretor ontem.",
+    "Vai dar tudo certo!"
+   ]
+  }
+ }
+}

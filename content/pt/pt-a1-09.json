@@ -1,0 +1,1476 @@
+{
+ "id": "pt-a1-09",
+ "level": "A1",
+ "n": 9,
+ "title": "Meus planos",
+ "goals": [
+  "Contar tus planes con ir + infinitivo.",
+  "Decir meses, estaciones y fechas.",
+  "Hablar del clima.",
+  "Invitar a alguien, aceptar y rechazar."
+ ],
+ "learn": [
+  {
+   "id": "g-futuro-ir",
+   "kind": "grammar",
+   "title": "Futuro con ir + infinitivo",
+   "html": "<p>Para hablar de planes usa <strong>ir</strong> en presente + el verbo en infinitivo. A diferencia del español, <strong>no lleva \"a\"</strong>.</p><table><thead><tr><th>Sujeto</th><th>ir</th><th>Ejemplo</th></tr></thead><tbody><tr><td>eu</td><td>vou</td><td><em>Eu vou viajar em julho.</em></td></tr><tr><td>você, ele, ela, a gente</td><td>vai</td><td><em>A gente vai estudar.</em></td></tr><tr><td>nós</td><td>vamos</td><td><em>Nós vamos visitar a Ana.</em></td></tr><tr><td>vocês, eles, elas</td><td>vão</td><td><em>Eles vão trabalhar amanhã.</em></td></tr></tbody></table><ul><li>Negación: <em>Não vou sair.</em></li><li>Con verbos reflexivos: <em>Vou me levantar cedo.</em></li><li>Con <em>ir</em> como verbo principal basta el presente: <em>Amanhã vou à praia.</em></li></ul>",
+   "watch": [
+    {
+     "wrong": "Vou a viajar.",
+     "right": "Vou viajar.",
+     "why": "Entre ir y el infinitivo no va \"a\"."
+    },
+    {
+     "wrong": "Nós vamos a comer.",
+     "right": "Nós vamos comer.",
+     "why": "El futuro se forma sin preposición."
+    },
+    {
+     "wrong": "Eu voy trabalhar.",
+     "right": "Eu vou trabalhar.",
+     "why": "La forma es vou, no voy."
+    },
+    {
+     "wrong": "Eles van sair.",
+     "right": "Eles vão sair.",
+     "why": "Tercera persona del plural: vão."
+    }
+   ]
+  },
+  {
+   "id": "g-datas",
+   "kind": "grammar",
+   "title": "Fechas y expresiones de tiempo futuro",
+   "html": "<p>Las fechas se dicen con <strong>dia + número + de + mes</strong>. Los meses van con minúscula. El día 1 se dice <strong>primeiro</strong>.</p><table><thead><tr><th>En español</th><th>En portugués</th></tr></thead><tbody><tr><td>el 5 de mayo</td><td><em>dia cinco de maio</em></td></tr><tr><td>el 1 de enero</td><td><em>primeiro de janeiro</em></td></tr><tr><td>en junio</td><td><em>em junho</em></td></tr><tr><td>mañana</td><td><em>amanhã</em></td></tr><tr><td>pasado mañana</td><td><em>depois de amanhã</em></td></tr><tr><td>la próxima semana</td><td><em>na próxima semana / semana que vem</em></td></tr><tr><td>el año que entra</td><td><em>ano que vem</em></td></tr></tbody></table><p>Preguntas: <em>Que dia é hoje? Quando é o seu aniversário?</em> Respuesta: <em>É no dia dez de março.</em></p>",
+   "watch": [
+    {
+     "wrong": "Meu aniversário é o cinco de maio.",
+     "right": "Meu aniversário é no dia cinco de maio.",
+     "why": "Para decir cuándo es: no dia + número."
+    },
+    {
+     "wrong": "Vou viajar en junho.",
+     "right": "Vou viajar em junho.",
+     "why": "\"En\" se escribe em."
+    },
+    {
+     "wrong": "o ano que viene",
+     "right": "o ano que vem",
+     "why": "La expresión es ano que vem."
+    },
+    {
+     "wrong": "Mañana vou estudar.",
+     "right": "Amanhã vou estudar.",
+     "why": "Mañana (día siguiente) es amanhã; \"por la mañana\" es de manhã."
+    }
+   ]
+  },
+  {
+   "id": "g-clima",
+   "kind": "grammar",
+   "title": "El clima: faz, está, tem",
+   "html": "<p>El clima se expresa sin sujeto, casi siempre con <strong>fazer</strong> o <strong>estar</strong>.</p><table><thead><tr><th>Estructura</th><th>Ejemplos</th></tr></thead><tbody><tr><td><strong>faz</strong> + calor, frio, sol</td><td><em>Faz calor. Faz muito sol.</em></td></tr><tr><td><strong>está</strong> + adjetivo o frio/calor</td><td><em>Está frio. Está nublado. Está quente.</em></td></tr><tr><td><strong>está</strong> + gerundio</td><td><em>Está chovendo. Está ventando.</em></td></tr><tr><td>presente habitual</td><td><em>Chove muito em Belém.</em></td></tr></tbody></table><p>Pregunta: <em>Como está o tempo?</em> Plan con clima: <em>Acho que vai chover.</em></p>",
+   "watch": [
+    {
+     "wrong": "Hace muito calor.",
+     "right": "Faz muito calor.",
+     "why": "El verbo es fazer: faz."
+    },
+    {
+     "wrong": "Está lloviendo.",
+     "right": "Está chovendo.",
+     "why": "Llover es chover."
+    },
+    {
+     "wrong": "Faz muita calor.",
+     "right": "Faz muito calor.",
+     "why": "Calor es masculino en portugués."
+    },
+    {
+     "wrong": "Hoje está muy frio.",
+     "right": "Hoje está muito frio.",
+     "why": "\"Muy\" es muito."
+    }
+   ]
+  },
+  {
+   "id": "v-meses",
+   "kind": "vocab",
+   "title": "Meses y estaciones",
+   "words": [
+    {
+     "id": "w-janeiro",
+     "en": "janeiro",
+     "es": "enero",
+     "example": "Janeiro é muito quente no Brasil."
+    },
+    {
+     "id": "w-fevereiro",
+     "en": "fevereiro",
+     "es": "febrero",
+     "example": "O Carnaval é em fevereiro este ano."
+    },
+    {
+     "id": "w-marco",
+     "en": "março",
+     "es": "marzo",
+     "example": "As aulas começam em março."
+    },
+    {
+     "id": "w-abril",
+     "en": "abril",
+     "es": "abril",
+     "example": "Vou viajar em abril."
+    },
+    {
+     "id": "w-maio",
+     "en": "maio",
+     "es": "mayo",
+     "example": "O Dia das Mães é em maio."
+    },
+    {
+     "id": "w-junho",
+     "en": "junho",
+     "es": "junio",
+     "example": "Em junho tem festa junina."
+    },
+    {
+     "id": "w-julho",
+     "en": "julho",
+     "es": "julio",
+     "example": "Julho é mês de férias."
+    },
+    {
+     "id": "w-agosto",
+     "en": "agosto",
+     "es": "agosto",
+     "example": "Meu aniversário é em agosto."
+    },
+    {
+     "id": "w-setembro",
+     "en": "setembro",
+     "es": "septiembre",
+     "example": "A primavera começa em setembro."
+    },
+    {
+     "id": "w-outubro",
+     "en": "outubro",
+     "es": "octubre",
+     "example": "Em outubro chove pouco aqui."
+    },
+    {
+     "id": "w-novembro",
+     "en": "novembro",
+     "es": "noviembre",
+     "example": "Novembro é um mês tranquilo."
+    },
+    {
+     "id": "w-dezembro",
+     "en": "dezembro",
+     "es": "diciembre",
+     "example": "O Natal é em dezembro."
+    },
+    {
+     "id": "w-verao",
+     "en": "o verão",
+     "es": "el verano",
+     "example": "No verão vamos à praia."
+    },
+    {
+     "id": "w-outono",
+     "en": "o outono",
+     "es": "el otoño",
+     "example": "O outono no Sul é bonito."
+    },
+    {
+     "id": "w-inverno",
+     "en": "o inverno",
+     "es": "el invierno",
+     "example": "No inverno faz frio em Gramado."
+    },
+    {
+     "id": "w-primavera",
+     "en": "a primavera",
+     "es": "la primavera",
+     "example": "A primavera tem muitas flores."
+    }
+   ]
+  },
+  {
+   "id": "v-planos",
+   "kind": "vocab",
+   "title": "Planes, clima y viajes",
+   "words": [
+    {
+     "id": "w-ferias",
+     "en": "as férias",
+     "es": "las vacaciones",
+     "example": "Minhas férias são em julho."
+    },
+    {
+     "id": "w-feriado",
+     "en": "o feriado",
+     "es": "el día festivo",
+     "example": "Sexta-feira é feriado."
+    },
+    {
+     "id": "w-passagem",
+     "en": "a passagem",
+     "es": "el boleto de viaje",
+     "example": "Vou comprar a passagem amanhã."
+    },
+    {
+     "id": "w-praia",
+     "en": "a praia",
+     "es": "la playa",
+     "example": "A gente vai à praia."
+    },
+    {
+     "id": "w-fazenda",
+     "en": "a fazenda",
+     "es": "el rancho, la hacienda",
+     "example": "Vamos passar o dia na fazenda."
+    },
+    {
+     "id": "w-show",
+     "en": "o show",
+     "es": "el concierto",
+     "example": "O show é sábado à noite."
+    },
+    {
+     "id": "w-churrasco",
+     "en": "o churrasco",
+     "es": "la carne asada",
+     "example": "Vai ter churrasco no domingo."
+    },
+    {
+     "id": "w-aniversario",
+     "en": "o aniversário",
+     "es": "el cumpleaños",
+     "example": "Quando é o seu aniversário?"
+    },
+    {
+     "id": "w-presente",
+     "en": "o presente",
+     "es": "el regalo",
+     "example": "Vou comprar um presente."
+    },
+    {
+     "id": "w-tempo",
+     "en": "o tempo",
+     "es": "el clima; el tiempo",
+     "example": "Como está o tempo hoje?"
+    },
+    {
+     "id": "w-chuva",
+     "en": "a chuva",
+     "es": "la lluvia",
+     "example": "A chuva está forte."
+    },
+    {
+     "id": "w-sol",
+     "en": "o sol",
+     "es": "el sol",
+     "example": "Hoje faz sol."
+    },
+    {
+     "id": "w-vento",
+     "en": "o vento",
+     "es": "el viento",
+     "example": "Tem muito vento na praia."
+    },
+    {
+     "id": "w-amanha",
+     "en": "amanhã",
+     "es": "mañana",
+     "example": "Amanhã vou descansar."
+    },
+    {
+     "id": "w-cedo",
+     "en": "cedo",
+     "es": "temprano",
+     "example": "Vamos sair cedo."
+    },
+    {
+     "id": "w-tarde",
+     "en": "tarde",
+     "es": "tarde",
+     "example": "Não posso chegar tarde."
+    }
+   ]
+  },
+  {
+   "id": "e-convites",
+   "kind": "expressions",
+   "title": "Invitar, aceptar y rechazar",
+   "html": "<table><thead><tr><th>Función</th><th>Expresión</th><th>En español</th></tr></thead><tbody><tr><td>invitar</td><td><em>Vamos ao cinema?</em></td><td>¿Vamos al cine?</td></tr><tr><td>proponer</td><td><em>Que tal um churrasco?</em></td><td>¿Qué tal una carne asada?</td></tr><tr><td>invitar</td><td><em>Você quer ir comigo?</em></td><td>¿Quieres ir conmigo?</td></tr><tr><td>aceptar</td><td><em>Topo! / Vamos, sim!</em></td><td>¡Va! / ¡Sí, vamos!</td></tr><tr><td>aceptar</td><td><em>Que legal! Combinado.</em></td><td>¡Qué padre! Quedamos así.</td></tr><tr><td>rechazar</td><td><em>Não vai dar. Tenho que estudar.</em></td><td>No voy a poder. Tengo que estudiar.</td></tr><tr><td>rechazar</td><td><em>Que pena! Fica para a próxima.</em></td><td>¡Qué lástima! Para la próxima.</td></tr></tbody></table><p><em>Topo</em> es informal (del verbo <em>topar</em>, aceptar un plan).</p>",
+   "watch": [
+    {
+     "wrong": "Que tal ir al cinema?",
+     "right": "Que tal ir ao cinema?",
+     "why": "Al se dice ao (a + o)."
+    },
+    {
+     "wrong": "Não vou poder ir, tengo que trabalhar.",
+     "right": "Não vou poder ir, tenho que trabalhar.",
+     "why": "Tengo es tenho."
+    },
+    {
+     "wrong": "Você quer ir conmigo?",
+     "right": "Você quer ir comigo?",
+     "why": "Conmigo se dice comigo."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Planes con ir",
+   "instructions": "Completa o elige la forma correcta.",
+   "topic": "g-futuro-ir",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Eu ___ (ir) viajar para Salvador em julho.",
+     "answers": [
+      "vou"
+     ],
+     "explain": "Eu → vou."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Nós ___ (ir) estudar juntos amanhã.",
+     "answers": [
+      "vamos"
+     ],
+     "explain": "Nós → vamos."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Eles ___ (ir) comprar as passagens hoje.",
+     "answers": [
+      "vão"
+     ],
+     "explain": "Eles → vão."
+    },
+    {
+     "id": "A4",
+     "type": "choice",
+     "prompt": "A gente ___ visitar os avós no domingo.",
+     "options": [
+      "vai",
+      "vamos",
+      "vão"
+     ],
+     "answer": 0,
+     "explain": "A gente lleva verbo en 3.ª del singular."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "Escolha a frase correta.",
+     "options": [
+      "Ela vai a cozinhar.",
+      "Ela vai cozinhar.",
+      "Ela va cozinhar."
+     ],
+     "answer": 1,
+     "explain": "Ir + infinitivo, sin a."
+    },
+    {
+     "id": "A6",
+     "type": "fix",
+     "prompt": "Vou a descansar no fim de semana.",
+     "answers": [
+      "Vou descansar no fim de semana.",
+      "Eu vou descansar no fim de semana."
+     ],
+     "explain": "Quita la a."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Você ___ (ir) trabalhar no sábado?",
+     "answers": [
+      "vai"
+     ],
+     "explain": "Você → vai."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Fechas",
+   "instructions": "Completa con la palabra que falta.",
+   "topic": "g-datas",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Meu aniversário é no ___ dez de março.",
+     "answers": [
+      "dia"
+     ],
+     "explain": "No dia + número + de + mês."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "1/1 é o ___ de janeiro.",
+     "options": [
+      "um",
+      "primeiro",
+      "uno"
+     ],
+     "answer": 1,
+     "explain": "El día 1 es primeiro."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "O Natal é dia vinte e cinco de ___ (diciembre).",
+     "answers": [
+      "dezembro"
+     ],
+     "explain": "Diciembre = dezembro."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Hoje é segunda. Depois de ___ é quarta.",
+     "answers": [
+      "amanhã"
+     ],
+     "explain": "Depois de amanhã = pasado mañana."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Vou fazer um curso no ano que ___.",
+     "options": [
+      "viene",
+      "vem",
+      "vai"
+     ],
+     "answer": 1,
+     "explain": "Ano que vem."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Vou viajar en setembro.",
+     "answers": [
+      "Vou viajar em setembro.",
+      "Eu vou viajar em setembro."
+     ],
+     "explain": "En = em."
+    },
+    {
+     "id": "B7",
+     "type": "gap",
+     "prompt": "A festa é ___ próxima semana. (en la)",
+     "answers": [
+      "na"
+     ],
+     "explain": "Em + a = na."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "¿Cómo está el tiempo?",
+   "instructions": "Completa o elige.",
+   "topic": "g-clima",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "No verão ___ muito calor em Teresina. (hace)",
+     "answers": [
+      "faz"
+     ],
+     "explain": "Faz calor."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "Leve o guarda-chuva: está ___.",
+     "options": [
+      "chovendo",
+      "lloviendo",
+      "chuva"
+     ],
+     "answer": 0,
+     "explain": "Estar + chovendo."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Hoje o céu está cinza. Está ___. (nublado)",
+     "answers": [
+      "nublado"
+     ],
+     "explain": "Está + adjetivo."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "___ está o tempo em Curitiba?",
+     "options": [
+      "Como",
+      "Quanto",
+      "Quem"
+     ],
+     "answer": 0,
+     "explain": "Como está o tempo?"
+    },
+    {
+     "id": "C5",
+     "type": "fix",
+     "prompt": "Hace muito frio hoje.",
+     "answers": [
+      "Faz muito frio hoje.",
+      "Está muito frio hoje."
+     ],
+     "explain": "Faz o está, no hace."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "Acho que amanhã vai ___. (llover)",
+     "answers": [
+      "chover"
+     ],
+     "explain": "Vai + infinitivo."
+    },
+    {
+     "id": "C7",
+     "type": "choice",
+     "prompt": "Faz ___ sol nesta praia.",
+     "options": [
+      "muita",
+      "muito",
+      "muy"
+     ],
+     "answer": 1,
+     "explain": "Sol es masculino."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Meses y estaciones",
+   "instructions": "Elige o completa.",
+   "topic": "v-meses",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "O mês depois de abril é ___.",
+     "options": [
+      "março",
+      "maio",
+      "junho"
+     ],
+     "answer": 1,
+     "explain": "Abril, maio."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "O mês antes de outubro é ___.",
+     "options": [
+      "setembro",
+      "novembro",
+      "agosto"
+     ],
+     "answer": 0,
+     "explain": "Setembro, outubro."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Depois de junho vem ___.",
+     "answers": [
+      "julho"
+     ],
+     "explain": "Junho, julho."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "No Brasil, janeiro é no ___ (verano).",
+     "answers": [
+      "verão"
+     ],
+     "explain": "O verão."
+    },
+    {
+     "id": "D5",
+     "type": "choice",
+     "prompt": "No Sul do Brasil faz frio no ___.",
+     "options": [
+      "verão",
+      "inverno",
+      "sol"
+     ],
+     "answer": 1,
+     "explain": "Inverno = invierno."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "O primeiro mês do ano é ___.",
+     "answers": [
+      "janeiro"
+     ],
+     "explain": "Janeiro."
+    },
+    {
+     "id": "D7",
+     "type": "fix",
+     "prompt": "As flores aparecem no primavera.",
+     "answers": [
+      "As flores aparecem na primavera."
+     ],
+     "explain": "Primavera es femenino: na."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Vocabulario de planes",
+   "instructions": "Elige o completa.",
+   "topic": "v-planos",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Não vou trabalhar na sexta: é ___.",
+     "options": [
+      "feriado",
+      "chuva",
+      "passagem"
+     ],
+     "answer": 0,
+     "explain": "Feriado = día festivo."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Minhas ___ (vacaciones) são em julho.",
+     "answers": [
+      "férias"
+     ],
+     "explain": "As férias, siempre en plural."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Para viajar de ônibus, preciso comprar a ___.",
+     "options": [
+      "passagem",
+      "boleta",
+      "entrada de viagem"
+     ],
+     "answer": 0,
+     "explain": "A passagem."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "No sábado vai ter ___ (carne asada) na casa do Pedro.",
+     "answers": [
+      "churrasco"
+     ],
+     "explain": "O churrasco."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Hoje faz sol. Vamos à ___!",
+     "options": [
+      "praia",
+      "chuva",
+      "vento"
+     ],
+     "answer": 0,
+     "explain": "A praia."
+    },
+    {
+     "id": "E6",
+     "type": "fix",
+     "prompt": "Meus férias começam amanhã.",
+     "answers": [
+      "Minhas férias começam amanhã."
+     ],
+     "explain": "Férias es femenino plural."
+    },
+    {
+     "id": "E7",
+     "type": "gap",
+     "prompt": "Vou comprar um ___ (regalo) para a Camila.",
+     "answers": [
+      "presente"
+     ],
+     "explain": "Presente = regalo."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Invitaciones",
+   "instructions": "Elige o completa la respuesta.",
+   "topic": "e-convites",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "— Vamos ao show? — ___! Adoro essa banda.",
+     "options": [
+      "Topo",
+      "Não vai dar",
+      "Que pena"
+     ],
+     "answer": 0,
+     "explain": "Topo = acepto."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "— Que tal um sorvete? — ___, tenho dentista agora.",
+     "options": [
+      "Combinado",
+      "Não vai dar",
+      "Vamos, sim"
+     ],
+     "answer": 1,
+     "explain": "Para rechazar: não vai dar."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Que ___ um cinema hoje à noite?",
+     "answers": [
+      "tal"
+     ],
+     "explain": "Que tal…?"
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Você quer ir ___ (conmigo) à praia?",
+     "answers": [
+      "comigo"
+     ],
+     "explain": "Comigo."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Não posso hoje. Fica para a ___.",
+     "answers": [
+      "próxima"
+     ],
+     "explain": "Fica para a próxima."
+    },
+    {
+     "id": "F6",
+     "type": "fix",
+     "prompt": "Não vou poder ir, tengo que estudar.",
+     "answers": [
+      "Não vou poder ir, tenho que estudar.",
+      "Não vou poder ir, tenho de estudar."
+     ],
+     "explain": "Tengo = tenho."
+    },
+    {
+     "id": "F7",
+     "type": "choice",
+     "prompt": "Para propor um plano, dizemos:",
+     "options": [
+      "Vamos à feira?",
+      "Vamos a la feira?",
+      "Vamos en la feira?"
+     ],
+     "answer": 0,
+     "explain": "A + a = à."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Ordena las palabras para formar la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "vou",
+      "viajar",
+      "eu",
+      "julho",
+      "em"
+     ],
+     "answers": [
+      "Eu vou viajar em julho.",
+      "Em julho eu vou viajar."
+     ],
+     "explain": "Ir + infinitivo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "vai",
+      "chover",
+      "acho",
+      "amanhã",
+      "que"
+     ],
+     "answers": [
+      "Acho que amanhã vai chover.",
+      "Acho que vai chover amanhã."
+     ],
+     "explain": "Acho que + futuro."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "aniversário",
+      "quando",
+      "seu",
+      "é",
+      "o"
+     ],
+     "answers": [
+      "Quando é o seu aniversário?"
+     ],
+     "explain": "Pregunta con quando."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "vamos",
+      "praia",
+      "à",
+      "domingo",
+      "no"
+     ],
+     "answers": [
+      "Vamos à praia no domingo.",
+      "No domingo vamos à praia."
+     ],
+     "explain": "À = a + a."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "calor",
+      "faz",
+      "muito",
+      "hoje"
+     ],
+     "answers": [
+      "Hoje faz muito calor.",
+      "Faz muito calor hoje."
+     ],
+     "explain": "Faz calor."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "não",
+      "dar",
+      "vai",
+      "trabalhar",
+      "tenho",
+      "que"
+     ],
+     "answers": [
+      "Não vai dar, tenho que trabalhar."
+     ],
+     "explain": "Rechazo + motivo."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al portugués",
+   "instructions": "Traduce las frases.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Voy a estudiar mañana.",
+     "answers": [
+      "Vou estudar amanhã.",
+      "Eu vou estudar amanhã.",
+      "Amanhã vou estudar.",
+      "Amanhã eu vou estudar."
+     ],
+     "explain": "Sin a."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Vamos a viajar en diciembre.",
+     "answers": [
+      "Vamos viajar em dezembro.",
+      "Nós vamos viajar em dezembro.",
+      "A gente vai viajar em dezembro.",
+      "Em dezembro vamos viajar."
+     ],
+     "explain": "Ir + infinitivo."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Hoy hace frío.",
+     "answers": [
+      "Hoje faz frio.",
+      "Hoje está frio.",
+      "Está frio hoje.",
+      "Faz frio hoje."
+     ],
+     "explain": "Faz frio / está frio."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Está lloviendo mucho.",
+     "answers": [
+      "Está chovendo muito."
+     ],
+     "explain": "Estar + gerundio."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Mi cumpleaños es el 5 de mayo.",
+     "answers": [
+      "Meu aniversário é dia cinco de maio.",
+      "Meu aniversário é no dia cinco de maio.",
+      "O meu aniversário é dia cinco de maio.",
+      "O meu aniversário é no dia cinco de maio.",
+      "Meu aniversário é no dia 5 de maio.",
+      "Meu aniversário é dia 5 de maio.",
+      "O meu aniversário é no dia 5 de maio.",
+      "O meu aniversário é dia 5 de maio.",
+      "Meu aniversário é em cinco de maio.",
+      "Meu aniversário é em 5 de maio."
+     ],
+     "explain": "Dia + número + de + mês."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "¿Qué tal una película? (película = filme)",
+     "answers": [
+      "Que tal um filme?"
+     ],
+     "explain": "Que tal…?"
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Mezcla de la unidad y de las anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "Semana que vem vou ___ minha família.",
+     "options": [
+      "visitar",
+      "a visitar",
+      "visito"
+     ],
+     "answer": 0,
+     "explain": "Vou + infinitivo."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Em agosto ___ (ir, nós) conhecer Manaus.",
+     "answers": [
+      "vamos"
+     ],
+     "explain": "Nós → vamos."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "No inverno, eu gosto ___ tomar chocolate quente.",
+     "options": [
+      "de",
+      "a",
+      "que"
+     ],
+     "answer": 0,
+     "explain": "Repaso: gostar de."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Olha! Está ___ (chover).",
+     "answers": [
+      "chovendo"
+     ],
+     "explain": "Estar + gerundio."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "Amanhã vou a o mercado.",
+     "answers": [
+      "Amanhã vou ao mercado.",
+      "Amanhã eu vou ao mercado."
+     ],
+     "explain": "Repaso: a + o = ao."
+    },
+    {
+     "id": "M6",
+     "type": "gap",
+     "prompt": "Este casaco é mais caro ___ aquele. (que el)",
+     "answers": [
+      "que",
+      "do que"
+     ],
+     "explain": "Repaso: mais… (do) que."
+    },
+    {
+     "id": "M7",
+     "type": "choice",
+     "prompt": "Preciso ___ um casaco: está frio.",
+     "options": [
+      "de",
+      "a",
+      "por"
+     ],
+     "answer": 0,
+     "explain": "Repaso: precisar de + sustantivo."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Tengo que limpiar la casa mañana.",
+     "answers": [
+      "Tenho que limpar a casa amanhã.",
+      "Eu tenho que limpar a casa amanhã.",
+      "Tenho de limpar a casa amanhã.",
+      "Eu tenho de limpar a casa amanhã.",
+      "Amanhã tenho que limpar a casa.",
+      "Amanhã eu tenho que limpar a casa."
+     ],
+     "explain": "Repaso: ter que + infinitivo."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe tus planes para las próximas vacaciones (30 a 60 palabras).",
+   "targets": [
+    "ir + infinitivo",
+    "meses"
+   ],
+   "checklist": [
+    "Di en qué mes son tus vacaciones",
+    "Al menos tres planes con ir + infinitivo, sin \"a\"",
+    "Di con quién vas",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "Minhas férias são em julho. Vou viajar para Fortaleza com a minha irmã. Nós vamos à praia e vamos comer peixe. Também vou visitar um museu. No dia vinte vamos voltar para casa. Vai ser muito legal!"
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un mensaje para invitar a un amigo a un plan del fin de semana (30 a 60 palabras). Habla del clima.",
+   "targets": [
+    "invitaciones",
+    "clima"
+   ],
+   "checklist": [
+    "Un saludo",
+    "Una invitación con Vamos…? o Que tal…?",
+    "Una frase sobre el clima",
+    "Día y hora",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "Oi, Lucas! Tudo bem? No sábado vai fazer sol. Que tal um churrasco lá em casa? A gente vai começar à uma hora. A Ana e o Pedro vão também. Você quer vir? Um abraço!"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "As férias da Beatriz",
+   "intro": "Lee lo que Beatriz cuenta sobre sus planes y contesta.",
+   "paragraphs": [
+    "Oi! Meu nome é Beatriz e moro em Goiânia. Em dezembro faz muito calor aqui e chove quase todo dia. Este ano as minhas férias começam no dia quinze de dezembro, e eu estou muito feliz.",
+    "Primeiro, vou visitar os meus avós. Eles moram numa fazenda perto da cidade. Lá eu vou descansar, ler e comer a comida da minha avó. No Natal, toda a família vai jantar junta.",
+    "Depois, em janeiro, vou viajar para Florianópolis com duas amigas, a Camila e a Luíza. Nós vamos de avião. Já temos as passagens! Queremos ir à praia todos os dias. A Camila quer aprender a surfar, mas eu prefiro caminhar e tirar fotos.",
+    "Se chover, vamos ao cinema ou vamos conhecer o mercado. E você? O que vai fazer nas férias?"
+   ],
+   "glossary": [
+    {
+     "en": "quase",
+     "es": "casi"
+    },
+    {
+     "en": "a fazenda",
+     "es": "el rancho"
+    },
+    {
+     "en": "descansar",
+     "es": "descansar"
+    },
+    {
+     "en": "junta",
+     "es": "junta, reunida"
+    },
+    {
+     "en": "tirar fotos",
+     "es": "tomar fotos"
+    },
+    {
+     "en": "se chover",
+     "es": "si llueve"
+    },
+    {
+     "en": "lá",
+     "es": "allá"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Em dezembro faz frio em Goiânia.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Faz muito calor."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Quando começam as férias da Beatriz?",
+     "options": [
+      "No dia quinze de dezembro",
+      "No Natal",
+      "Em janeiro"
+     ],
+     "answer": 0,
+     "explain": "Começam no dia quinze de dezembro."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Onde moram os avós?",
+     "options": [
+      "Em Florianópolis",
+      "Numa fazenda",
+      "No centro da cidade"
+     ],
+     "answer": 1,
+     "explain": "Numa fazenda perto da cidade."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "As três amigas vão de avião.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Nós vamos de avião."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "A Camila quer aprender a ___.",
+     "answers": [
+      "surfar"
+     ],
+     "explain": "Lo dice el tercer párrafo."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "O que a Beatriz prefere fazer na praia?",
+     "options": [
+      "Surfar",
+      "Caminhar e tirar fotos",
+      "Dormir"
+     ],
+     "answer": 1,
+     "explain": "Prefiere caminar y tomar fotos."
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "Mis vacaciones empiezan en diciembre.",
+     "answers": [
+      "Minhas férias começam em dezembro.",
+      "As minhas férias começam em dezembro."
+     ],
+     "explain": "Férias en femenino plural."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Um convite para sábado",
+   "intro": "Escucha a Rafael y Mariana hacer planes. Puedes repetirlo.",
+   "lines": [
+    {
+     "who": "Rafael",
+     "voice": "rounded",
+     "text": "Oi, Mariana! O que você vai fazer no sábado?"
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "De manhã vou estudar. Por quê?"
+    },
+    {
+     "who": "Rafael",
+     "voice": "rounded",
+     "text": "Vai ter um show no parque à tarde. Vamos?"
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Que legal! A que horas começa?"
+    },
+    {
+     "who": "Rafael",
+     "voice": "rounded",
+     "text": "Começa às cinco horas."
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "E como vai estar o tempo?"
+    },
+    {
+     "who": "Rafael",
+     "voice": "rounded",
+     "text": "Vai fazer sol, mas à noite vai fazer um pouco de frio."
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Então vou levar um casaco. Quem mais vai?"
+    },
+    {
+     "who": "Rafael",
+     "voice": "rounded",
+     "text": "O João vai. A Camila não pode, ela vai viajar."
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Que pena! Eu topo. A gente se vê lá?"
+    },
+    {
+     "who": "Rafael",
+     "voice": "rounded",
+     "text": "Não, eu vou passar na sua casa às quatro."
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Combinado! Até sábado."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "O que a Mariana vai fazer de manhã?",
+     "options": [
+      "Vai estudar",
+      "Vai viajar",
+      "Vai trabalhar"
+     ],
+     "answer": 0,
+     "explain": "De manhã vou estudar."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Onde é o show?",
+     "options": [
+      "Na praia",
+      "No parque",
+      "Na casa do João"
+     ],
+     "answer": 1,
+     "explain": "No parque."
+    },
+    {
+     "id": "L3",
+     "type": "gap",
+     "prompt": "O show começa às ___ horas.",
+     "answers": [
+      "cinco",
+      "5"
+     ],
+     "explain": "Às cinco."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "À noite vai fazer um pouco de frio.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Lo dice Rafael."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Quem não vai ao show?",
+     "options": [
+      "O João",
+      "A Camila",
+      "A Mariana"
+     ],
+     "answer": 1,
+     "explain": "A Camila vai viajar."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "A que horas o Rafael vai passar na casa dela?",
+     "options": [
+      "Às quatro",
+      "Às cinco",
+      "Às seis"
+     ],
+     "answer": 0,
+     "explain": "Às quatro."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "O que você vai fazer no sábado?",
+     "answers": [
+      "O que você vai fazer no sábado?"
+     ],
+     "explain": "Pregunta sobre planes."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Vai fazer sol.",
+     "answers": [
+      "Vai fazer sol."
+     ],
+     "explain": "Clima futuro."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Eu vou levar um casaco.",
+     "answers": [
+      "Eu vou levar um casaco."
+     ],
+     "explain": "Ir + infinitivo."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "A Camila vai viajar.",
+     "answers": [
+      "A Camila vai viajar."
+     ],
+     "explain": "Sin a antes del infinitivo."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta tres cosas que vas a hacer el próximo fin de semana.",
+     "questions": [
+      "O que você vai fazer no sábado?",
+      "E no domingo?",
+      "Com quem você vai?"
+     ],
+     "model": "No sábado vou limpar a casa e depois vou ao mercado. No domingo vou almoçar com a minha família. Vai ser muito bom.",
+     "checklist": [
+      "Tres planes con ir + infinitivo",
+      "Sin \"a\" antes del infinitivo",
+      "Di un día de la semana"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Di cuándo es tu cumpleaños y cómo está el clima en ese mes en tu ciudad.",
+     "questions": [
+      "Quando é o seu aniversário?",
+      "Como é o tempo nesse mês?",
+      "O que você vai fazer nesse dia?"
+     ],
+     "model": "Meu aniversário é no dia doze de agosto. Em agosto chove muito aqui e faz calor. Este ano vou jantar com os meus amigos.",
+     "checklist": [
+      "Fecha con dia … de …",
+      "Una frase de clima",
+      "Un plan"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Responde dos invitaciones: acepta una y rechaza la otra con una razón.",
+     "questions": [
+      "Vamos ao cinema hoje à noite?",
+      "Que tal um churrasco no domingo?"
+     ],
+     "model": "Hoje não vai dar, tenho que estudar. Que pena! No domingo eu topo. Que horas começa?",
+     "checklist": [
+      "Una aceptación",
+      "Un rechazo con motivo",
+      "Una pregunta sobre la hora"
+     ]
+    }
+   ],
+   "repeat": [
+    "Vou viajar ano que vem.",
+    "Amanhã vai chover.",
+    "Meu aniversário é em março.",
+    "Está muito frio hoje.",
+    "Que tal um cinema?",
+    "Não vai dar, que pena!"
+   ]
+  }
+ }
+}

@@ -1,0 +1,1453 @@
+{
+ "id": "pt-a1-06",
+ "level": "A1",
+ "n": 6,
+ "title": "Tempo livre",
+ "goals": [
+  "Hablar de gustos con gostar de.",
+  "Decir adónde vas con ir y ao, à, aos, às.",
+  "Usar fazer, jogar, tocar y brincar.",
+  "Hacer preguntas y distinguir por que y porque.",
+  "Nombrar pasatiempos, deportes y lugares de ocio."
+ ],
+ "learn": [
+  {
+   "id": "g-gostar",
+   "kind": "grammar",
+   "title": "Gostar de: hablar de gustos",
+   "html": "<p>En portugués, <strong>quien siente el gusto es el sujeto</strong>. No existe «me gusta»: se dice «yo gusto de».</p><table><thead><tr><th>Pronombre</th><th>gostar</th></tr></thead><tbody><tr><td>eu</td><td>gosto</td></tr><tr><td>você / ele / ela</td><td>gosta</td></tr><tr><td>nós</td><td>gostamos</td></tr><tr><td>vocês / eles / elas</td><td>gostam</td></tr></tbody></table><table><thead><tr><th>En español</th><th>En portugués</th></tr></thead><tbody><tr><td>Me gusta bailar.</td><td><em>Gosto de dançar.</em></td></tr><tr><td>Me gusta la música.</td><td><em>Gosto de música.</em></td></tr><tr><td>Me gusta el cine.</td><td><em>Gosto de cinema.</em></td></tr><tr><td>Le gustan los gatos.</td><td><em>Ele gosta de gatos.</em></td></tr><tr><td>Me gusta Brasil.</td><td><em>Gosto do Brasil.</em></td></tr><tr><td>Me gusta esta canción.</td><td><em>Gosto desta música.</em></td></tr></tbody></table><p>Con un gusto general, normalmente va solo <em>de</em>. Con algo concreto: <em>do, da, dos, das</em>. Intensidad: <em>adoro, gosto muito, gosto, não gosto muito, não gosto nada, odeio</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Me gusta dançar.",
+     "right": "Eu gosto de dançar.",
+     "why": "La persona es el sujeto y el verbo lleva de."
+    },
+    {
+     "wrong": "Eu gosto muito música.",
+     "right": "Eu gosto muito de música.",
+     "why": "No olvides de."
+    },
+    {
+     "wrong": "Gosto de o Brasil.",
+     "right": "Gosto do Brasil.",
+     "why": "de + o = do."
+    }
+   ]
+  },
+  {
+   "id": "g-ir",
+   "kind": "grammar",
+   "title": "El verbo ir y ao, à, aos, às",
+   "html": "<table><thead><tr><th>Pronombre</th><th>ir</th></tr></thead><tbody><tr><td>eu</td><td>vou</td></tr><tr><td>você / ele / ela</td><td>vai</td></tr><tr><td>nós</td><td>vamos</td></tr><tr><td>vocês / eles / elas</td><td>vão</td></tr></tbody></table><p>Para decir adónde vas: <strong>ir a</strong> + artículo.</p><table><thead><tr><th>a + artículo</th><th>Ejemplo</th></tr></thead><tbody><tr><td>a + o = ao</td><td><em>Vou ao cinema.</em></td></tr><tr><td>a + a = à</td><td><em>Vou à praia.</em></td></tr><tr><td>a + os = aos</td><td><em>Vamos aos jogos.</em></td></tr><tr><td>a + as = às</td><td><em>Ela vai às aulas de dança.</em></td></tr></tbody></table><p>En el habla también se oye <em>vou no cinema</em>, pero la norma culta pide <em>ao</em>. Con <em>casa</em>: <em>Vou para casa.</em></p>",
+   "watch": [
+    {
+     "wrong": "Eu voy ao parque.",
+     "right": "Eu vou ao parque.",
+     "why": "La forma de eu es vou."
+    },
+    {
+     "wrong": "Vou a o cinema.",
+     "right": "Vou ao cinema.",
+     "why": "a + o = ao."
+    },
+    {
+     "wrong": "Vamos a la praia.",
+     "right": "Vamos à praia.",
+     "why": "a + a = à, con acento grave."
+    }
+   ]
+  },
+  {
+   "id": "g-jogar-tocar",
+   "kind": "grammar",
+   "title": "Fazer, jogar, tocar y brincar",
+   "html": "<table><thead><tr><th>Verbo</th><th>Se usa para</th><th>Ejemplo</th></tr></thead><tbody><tr><td>jogar</td><td>deportes y juegos con reglas</td><td><em>jogar futebol, jogar xadrez</em></td></tr><tr><td>tocar</td><td>instrumentos</td><td><em>tocar violão</em></td></tr><tr><td>brincar</td><td>juego libre, sobre todo de niños; bromear</td><td><em>As crianças brincam no parque.</em></td></tr><tr><td>fazer</td><td>actividades</td><td><em>fazer academia, fazer um curso</em></td></tr></tbody></table><table><thead><tr><th>Pronombre</th><th>fazer</th></tr></thead><tbody><tr><td>eu</td><td>faço</td></tr><tr><td>você / ele / ela</td><td>faz</td></tr><tr><td>nós</td><td>fazemos</td></tr><tr><td>vocês / eles / elas</td><td>fazem</td></tr></tbody></table><p>Con <em>jogar</em> y <em>tocar</em> normalmente no se usa artículo: <em>jogo tênis, toco piano</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Eu jogo violão.",
+     "right": "Eu toco violão.",
+     "why": "Los instrumentos se tocan."
+    },
+    {
+     "wrong": "Ele joga al futebol.",
+     "right": "Ele joga futebol.",
+     "why": "Jogar no lleva «a»."
+    },
+    {
+     "wrong": "Eu fazo ioga.",
+     "right": "Eu faço ioga.",
+     "why": "La forma de eu es faço, con ç."
+    }
+   ]
+  },
+  {
+   "id": "g-perguntas",
+   "kind": "grammar",
+   "title": "Las preguntas y los porqués",
+   "html": "<table><thead><tr><th>Palabra</th><th>Significa</th><th>Ejemplo</th></tr></thead><tbody><tr><td>o que</td><td>qué</td><td><em>O que você faz?</em></td></tr><tr><td>quem</td><td>quién</td><td><em>Quem joga?</em></td></tr><tr><td>onde</td><td>dónde</td><td><em>Onde você corre?</em></td></tr><tr><td>quando</td><td>cuándo</td><td><em>Quando é o jogo?</em></td></tr><tr><td>como</td><td>cómo</td><td><em>Como você vai?</em></td></tr><tr><td>quanto</td><td>cuánto</td><td><em>Quantas vezes?</em></td></tr><tr><td>qual / quais</td><td>cuál / cuáles</td><td><em>Qual é o seu esporte favorito?</em></td></tr></tbody></table><table><thead><tr><th>Forma</th><th>Uso</th><th>Ejemplo</th></tr></thead><tbody><tr><td>por que</td><td>preguntar (al inicio)</td><td><em>Por que você corre?</em></td></tr><tr><td>por quê</td><td>preguntar (al final)</td><td><em>Você corre por quê?</em></td></tr><tr><td>porque</td><td>responder</td><td><em>Porque gosto.</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Que você faz no sábado?",
+     "right": "O que você faz no sábado?",
+     "why": "Al preguntar «qué» se usa sobre todo o que."
+    },
+    {
+     "wrong": "Corro por que é divertido.",
+     "right": "Corro porque é divertido.",
+     "why": "La respuesta va junta: porque."
+    },
+    {
+     "wrong": "Quien é ele?",
+     "right": "Quem é ele?",
+     "why": "«Quién» es quem."
+    }
+   ]
+  },
+  {
+   "id": "v-passatempos",
+   "kind": "vocab",
+   "title": "Pasatiempos",
+   "words": [
+    {
+     "id": "w-dancar",
+     "en": "dançar",
+     "es": "bailar",
+     "example": "Eu adoro dançar."
+    },
+    {
+     "id": "w-cantar",
+     "en": "cantar",
+     "es": "cantar",
+     "example": "Ela canta muito bem."
+    },
+    {
+     "id": "w-ler",
+     "en": "ler",
+     "es": "leer",
+     "example": "Gosto de ler à noite."
+    },
+    {
+     "id": "w-assistir",
+     "en": "assistir a séries",
+     "es": "ver series",
+     "example": "Gosto de assistir a séries."
+    },
+    {
+     "id": "w-ouvir",
+     "en": "ouvir música",
+     "es": "escuchar música",
+     "example": "Ele gosta de ouvir música."
+    },
+    {
+     "id": "w-cozinhar",
+     "en": "cozinhar",
+     "es": "cocinar",
+     "example": "No domingo, gosto de cozinhar."
+    },
+    {
+     "id": "w-desenhar",
+     "en": "desenhar",
+     "es": "dibujar",
+     "example": "Minha filha gosta de desenhar."
+    },
+    {
+     "id": "w-fotos",
+     "en": "tirar fotos",
+     "es": "tomar fotos",
+     "example": "Gosto de tirar fotos na praia."
+    },
+    {
+     "id": "w-passear",
+     "en": "passear",
+     "es": "pasear",
+     "example": "Vamos passear no parque."
+    },
+    {
+     "id": "w-viajar",
+     "en": "viajar",
+     "es": "viajar",
+     "example": "Eles adoram viajar."
+    },
+    {
+     "id": "w-violao",
+     "en": "o violão",
+     "es": "la guitarra",
+     "example": "Meu irmão toca violão."
+    },
+    {
+     "id": "w-jogo",
+     "en": "o jogo",
+     "es": "el juego, el partido",
+     "example": "O jogo começa às quatro."
+    },
+    {
+     "id": "w-filme",
+     "en": "o filme",
+     "es": "la película",
+     "example": "O filme é muito bom."
+    },
+    {
+     "id": "w-show",
+     "en": "o show",
+     "es": "el concierto",
+     "example": "Vou ao show no sábado."
+    }
+   ]
+  },
+  {
+   "id": "v-esportes",
+   "kind": "vocab",
+   "title": "Deportes y lugares de ocio",
+   "words": [
+    {
+     "id": "w-futebol",
+     "en": "o futebol",
+     "es": "el fútbol",
+     "example": "Jogo futebol no domingo."
+    },
+    {
+     "id": "w-volei",
+     "en": "o vôlei",
+     "es": "el voleibol",
+     "example": "Elas jogam vôlei na praia."
+    },
+    {
+     "id": "w-natacao",
+     "en": "a natação",
+     "es": "la natación",
+     "example": "A natação é um bom esporte."
+    },
+    {
+     "id": "w-nadar",
+     "en": "nadar",
+     "es": "nadar",
+     "example": "Eu nado duas vezes por semana."
+    },
+    {
+     "id": "w-correr",
+     "en": "correr",
+     "es": "correr",
+     "example": "Ele corre no parque."
+    },
+    {
+     "id": "w-bicicleta",
+     "en": "andar de bicicleta",
+     "es": "andar en bicicleta",
+     "example": "Gosto de andar de bicicleta."
+    },
+    {
+     "id": "w-academia",
+     "en": "a academia",
+     "es": "el gimnasio",
+     "example": "Vou à academia de manhã."
+    },
+    {
+     "id": "w-cinema",
+     "en": "o cinema",
+     "es": "el cine",
+     "example": "Vamos ao cinema?"
+    },
+    {
+     "id": "w-teatro",
+     "en": "o teatro",
+     "es": "el teatro",
+     "example": "O teatro fica no centro."
+    },
+    {
+     "id": "w-praia",
+     "en": "a praia",
+     "es": "la playa",
+     "example": "No verão, vamos à praia."
+    },
+    {
+     "id": "w-clube",
+     "en": "o clube",
+     "es": "el club",
+     "example": "As crianças nadam no clube."
+    },
+    {
+     "id": "w-estadio",
+     "en": "o estádio",
+     "es": "el estadio",
+     "example": "O estádio está cheio."
+    },
+    {
+     "id": "w-lazer",
+     "en": "o lazer",
+     "es": "el ocio",
+     "example": "O parque é uma área de lazer."
+    },
+    {
+     "id": "w-tempo",
+     "en": "o tempo livre",
+     "es": "el tiempo libre",
+     "example": "O que você faz no tempo livre?"
+    }
+   ]
+  },
+  {
+   "id": "e-gostos",
+   "kind": "expressions",
+   "title": "Hablar de tus gustos",
+   "html": "<table><thead><tr><th>Para…</th><th>Di…</th></tr></thead><tbody><tr><td>preguntar por pasatiempos</td><td><em>O que você gosta de fazer?</em></td></tr><tr><td>preguntar si le gusta algo</td><td><em>Você gosta de dançar?</em></td></tr><tr><td>decir que sí</td><td><em>Gosto, sim.</em> / <em>Adoro!</em></td></tr><tr><td>decir que no</td><td><em>Não, não gosto muito.</em></td></tr><tr><td>coincidir</td><td><em>Eu também.</em> (afirmativa) / <em>Eu também não.</em> (negativa)</td></tr><tr><td>no coincidir</td><td><em>Eu não.</em> / <em>Eu, sim.</em></td></tr><tr><td>preguntar lo favorito</td><td><em>Qual é o seu esporte favorito?</em></td></tr><tr><td>reaccionar</td><td><em>Que legal!</em> (coloquial)</td></tr></tbody></table><p>En Brasil se suele responder repitiendo el verbo: <em>Você gosta? — Gosto!</em></p>",
+   "watch": [
+    {
+     "wrong": "Eu tampouco.",
+     "right": "Eu também não.",
+     "why": "Lo más natural es também não."
+    },
+    {
+     "wrong": "A mim também.",
+     "right": "Eu também.",
+     "why": "Como el gusto es «yo gosto», se responde con eu."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Gostar de",
+   "instructions": "Completa, elige o corrige.",
+   "topic": "g-gostar",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Eu ___ (gostar) de ler.",
+     "answers": [
+      "gosto"
+     ],
+     "explain": "eu → gosto."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Meus pais ___ (gostar) de passear.",
+     "answers": [
+      "gostam"
+     ],
+     "explain": "Meus pais → gostam."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Ana gosta ___ cinema. (preposición, gusto general)",
+     "answers": [
+      "de"
+     ],
+     "explain": "gostar de."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Nós gostamos muito ___ (de + o) Brasil.",
+     "answers": [
+      "do"
+     ],
+     "explain": "de + o = do."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "Ele gosta ___ praia de Boa Viagem.",
+     "options": [
+      "da",
+      "do",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "de + a = da."
+    },
+    {
+     "id": "A6",
+     "type": "fix",
+     "prompt": "Me gusta cantar.",
+     "answers": [
+      "Eu gosto de cantar.",
+      "Gosto de cantar."
+     ],
+     "explain": "El sujeto es eu y lleva de."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Você gosta dançar?",
+     "answers": [
+      "Você gosta de dançar?"
+     ],
+     "explain": "Falta de."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Ir a…",
+   "instructions": "Completa con la forma de ir o con la contracción.",
+   "topic": "g-ir",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Eu ___ (ir) à academia de manhã.",
+     "answers": [
+      "vou"
+     ],
+     "explain": "eu → vou."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Nós ___ (ir) ao estádio no domingo.",
+     "answers": [
+      "vamos"
+     ],
+     "explain": "nós → vamos."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Eles ___ (ir) à praia no verão.",
+     "answers": [
+      "vão"
+     ],
+     "explain": "eles → vão."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Ela vai ___ (a + o) teatro.",
+     "answers": [
+      "ao"
+     ],
+     "explain": "a + o = ao."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Hoje eu vou ___ praia.",
+     "options": [
+      "à",
+      "ao",
+      "às"
+     ],
+     "answer": 0,
+     "explain": "A praia → à."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "Meu filho vai ___ aulas de natação.",
+     "options": [
+      "às",
+      "aos",
+      "à"
+     ],
+     "answer": 0,
+     "explain": "As aulas → às."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Você vai a o cinema?",
+     "answers": [
+      "Você vai ao cinema?"
+     ],
+     "explain": "a + o = ao."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Fazer, jogar, tocar, brincar",
+   "instructions": "Elige o escribe el verbo adecuado.",
+   "topic": "g-jogar-tocar",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "Meu irmão ___ violão.",
+     "options": [
+      "toca",
+      "joga",
+      "brinca"
+     ],
+     "answer": 0,
+     "explain": "Instrumento → tocar."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "A gente ___ futebol no sábado.",
+     "options": [
+      "joga",
+      "toca",
+      "faz"
+     ],
+     "answer": 0,
+     "explain": "Deporte → jogar."
+    },
+    {
+     "id": "C3",
+     "type": "choice",
+     "prompt": "As crianças ___ no quintal com o cachorro.",
+     "options": [
+      "brincam",
+      "tocam",
+      "fazem"
+     ],
+     "answer": 0,
+     "explain": "Juego libre → brincar."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Eu ___ (fazer) academia três vezes por semana.",
+     "answers": [
+      "faço"
+     ],
+     "explain": "eu → faço."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "O que vocês ___ (fazer) no tempo livre?",
+     "answers": [
+      "fazem"
+     ],
+     "explain": "vocês → fazem."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "Eu ___ (jogar) xadrez com o meu avô.",
+     "answers": [
+      "jogo"
+     ],
+     "explain": "eu → jogo."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Ela joga piano muito bem.",
+     "answers": [
+      "Ela toca piano muito bem."
+     ],
+     "explain": "Instrumento → tocar."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Preguntas",
+   "instructions": "Completa con la palabra interrogativa o porque.",
+   "topic": "g-perguntas",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "___ você mora? — Moro em Manaus.",
+     "answers": [
+      "Onde"
+     ],
+     "explain": "Lugar → onde."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "___ é o seu professor de dança? — É o Rafael.",
+     "answers": [
+      "Quem"
+     ],
+     "explain": "Persona → quem."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "___ é o seu esporte favorito? — O vôlei.",
+     "answers": [
+      "Qual"
+     ],
+     "explain": "Elegir → qual."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "___ é o jogo? — No domingo.",
+     "answers": [
+      "Quando"
+     ],
+     "explain": "Tiempo → quando."
+    },
+    {
+     "id": "D5",
+     "type": "choice",
+     "prompt": "___ você faz no sábado?",
+     "options": [
+      "O que",
+      "Quem",
+      "Qual"
+     ],
+     "answer": 0,
+     "explain": "Qué → o que."
+    },
+    {
+     "id": "D6",
+     "type": "choice",
+     "prompt": "___ você gosta de nadar?",
+     "options": [
+      "Por que",
+      "Porque",
+      "Por quê"
+     ],
+     "answer": 0,
+     "explain": "Pregunta al inicio: por que."
+    },
+    {
+     "id": "D7",
+     "type": "choice",
+     "prompt": "Gosto de nadar ___ é relaxante.",
+     "options": [
+      "porque",
+      "por que",
+      "por quê"
+     ],
+     "answer": 0,
+     "explain": "Respuesta: porque."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Pasatiempos y deportes",
+   "instructions": "Elige la palabra correcta.",
+   "topic": "v-passatempos",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Na ___ eu faço exercícios com aparelhos.",
+     "options": [
+      "academia",
+      "cinema",
+      "show"
+     ],
+     "answer": 0,
+     "explain": "Academia = gimnasio."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Para nadar, vou ao ___.",
+     "options": [
+      "clube",
+      "teatro",
+      "cinema"
+     ],
+     "answer": 0,
+     "explain": "En el club hay alberca."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Para ver um filme, vou ao ___.",
+     "options": [
+      "cinema",
+      "estádio",
+      "mercado"
+     ],
+     "answer": 0,
+     "explain": "Cine."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Eu gosto de ___ música no ônibus. (escuchar)",
+     "answers": [
+      "ouvir"
+     ],
+     "explain": "Escuchar = ouvir."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Ele adora andar de ___. (bicicleta)",
+     "answers": [
+      "bicicleta"
+     ],
+     "explain": "andar de bicicleta."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Gosto de ___ fotos quando viajo. (tomar)",
+     "answers": [
+      "tirar"
+     ],
+     "explain": "Tomar fotos = tirar fotos."
+    },
+    {
+     "id": "E7",
+     "type": "fix",
+     "prompt": "No tempo livre, gosto de bailar.",
+     "answers": [
+      "No tempo livre, gosto de dançar.",
+      "No tempo livre, eu gosto de dançar."
+     ],
+     "explain": "Bailar = dançar."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Reaccionar a gustos",
+   "instructions": "Completa la conversación.",
+   "topic": "e-gostos",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "O que você gosta ___ fazer?",
+     "answers": [
+      "de"
+     ],
+     "explain": "gostar de + infinitivo."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "«Adoro futebol!» Tú también:",
+     "options": [
+      "Eu também.",
+      "A mim também.",
+      "Eu também não."
+     ],
+     "answer": 0,
+     "explain": "Coincidir: eu também."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "«Não gosto de correr.» Tú tampoco:",
+     "options": [
+      "Eu também não.",
+      "Eu também.",
+      "Eu, sim."
+     ],
+     "answer": 0,
+     "explain": "Coincidir en negativo."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "«Você gosta de dançar?» Respuesta natural:",
+     "options": [
+      "Gosto, sim!",
+      "Me gusta.",
+      "Sim, gusto."
+     ],
+     "answer": 0,
+     "explain": "Se repite el verbo."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Qual é o seu filme ___? (favorito)",
+     "answers": [
+      "favorito"
+     ],
+     "explain": "Favorito."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "«Vou a um show hoje.» Reaccionas:",
+     "options": [
+      "Que legal!",
+      "De nada.",
+      "Com licença."
+     ],
+     "answer": 0,
+     "explain": "Que legal! = ¡qué padre!"
+    },
+    {
+     "id": "F7",
+     "type": "gap",
+     "prompt": "Eu não gosto muito de correr. E você? — Eu, ___! Corro todo dia. (yo sí)",
+     "answers": [
+      "sim"
+     ],
+     "explain": "Eu, sim = yo sí."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Ordena las palabras para formar la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "de",
+      "muito",
+      "eu",
+      "dançar",
+      "gosto"
+     ],
+     "answers": [
+      "Eu gosto muito de dançar."
+     ],
+     "explain": "gosto muito de."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "gosta",
+      "fazer",
+      "de",
+      "o",
+      "você",
+      "que",
+      "?"
+     ],
+     "answers": [
+      "O que você gosta de fazer?"
+     ],
+     "explain": "O que + sujeto + gosta de fazer."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "cinema",
+      "ao",
+      "sábado",
+      "no",
+      "vamos"
+     ],
+     "answers": [
+      "No sábado vamos ao cinema.",
+      "Vamos ao cinema no sábado."
+     ],
+     "explain": "ir ao."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "violão",
+      "toca",
+      "irmã",
+      "minha"
+     ],
+     "answers": [
+      "Minha irmã toca violão."
+     ],
+     "explain": "tocar + instrumento."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "joga",
+      "onde",
+      "bola",
+      "você",
+      "?"
+     ],
+     "answers": [
+      "Onde você joga bola?"
+     ],
+     "explain": "Onde al inicio."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "de",
+      "correr",
+      "não",
+      "eles",
+      "gostam"
+     ],
+     "answers": [
+      "Eles não gostam de correr."
+     ],
+     "explain": "não antes de gostam."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al portugués",
+   "instructions": "Traduce las frases.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Me gusta la música.",
+     "answers": [
+      "Gosto de música.",
+      "Eu gosto de música.",
+      "Gosto da música.",
+      "Eu gosto da música."
+     ],
+     "explain": "gostar de."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "¿Qué haces en tu tiempo libre?",
+     "answers": [
+      "O que você faz no seu tempo livre?",
+      "O que você faz no tempo livre?",
+      "O que você faz em seu tempo livre?",
+      "O que você faz no teu tempo livre?"
+     ],
+     "explain": "O que você faz."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Vamos a la playa el domingo.",
+     "answers": [
+      "Vamos à praia no domingo.",
+      "Nós vamos à praia no domingo.",
+      "A gente vai à praia no domingo.",
+      "No domingo vamos à praia."
+     ],
+     "explain": "à praia."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Mi hermano toca la guitarra.",
+     "answers": [
+      "Meu irmão toca violão.",
+      "O meu irmão toca violão.",
+      "Meu irmão toca o violão.",
+      "O meu irmão toca o violão."
+     ],
+     "explain": "Violão + tocar."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "A ellos no les gusta el fútbol.",
+     "answers": [
+      "Eles não gostam de futebol.",
+      "Eles não gostam do futebol."
+     ],
+     "explain": "Eles são o sujeito."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "¿Por qué vas al gimnasio?",
+     "answers": [
+      "Por que você vai à academia?",
+      "Por que você vai para a academia?"
+     ],
+     "explain": "Por que + à academia."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Mezcla de la unidad y de las anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "A academia ___ ao lado da padaria.",
+     "options": [
+      "fica",
+      "gosta",
+      "vai"
+     ],
+     "answer": 0,
+     "explain": "Ubicación → fica."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Eu ___ (querer) um suco depois do jogo.",
+     "answers": [
+      "quero"
+     ],
+     "explain": "eu → quero."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "Nós gostamos de comer ___ fruta.",
+     "options": [
+      "muita",
+      "muito",
+      "muitos"
+     ],
+     "answer": 0,
+     "explain": "muita fruta."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "O clube fica perto ___ (de + a) minha casa.",
+     "answers": [
+      "da"
+     ],
+     "explain": "de + a = da."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Ela ___ (ter) vinte anos e gosta de cantar.",
+     "answers": [
+      "tem"
+     ],
+     "explain": "Edad con ter."
+    },
+    {
+     "id": "M6",
+     "type": "fix",
+     "prompt": "O cinema fica en o centro.",
+     "answers": [
+      "O cinema fica no centro."
+     ],
+     "explain": "em + o = no."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Quanto ___ o ingresso do show? (verbo custar)",
+     "answers": [
+      "custa"
+     ],
+     "explain": "o ingresso → custa."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Me gusta este queso.",
+     "answers": [
+      "Gosto deste queijo.",
+      "Eu gosto deste queijo.",
+      "Gosto desse queijo.",
+      "Eu gosto desse queijo."
+     ],
+     "explain": "de + este = deste."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Cuenta qué te gusta y qué no te gusta hacer en tu tiempo libre (30 a 60 palabras).",
+   "targets": [
+    "gostar de",
+    "pasatiempos"
+   ],
+   "checklist": [
+    "Usa gosto de + infinitivo",
+    "Usa não gosto de",
+    "Menciona un deporte o instrumento",
+    "Explica algo con porque",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "No meu tempo livre, gosto de ler e de cozinhar. Também gosto muito de música: toco violão à noite. Não gosto de correr porque é cansativo. No sábado, vou ao cinema com os meus amigos."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un mensaje a un amigo nuevo: preséntate, di qué haces el fin de semana y hazle dos preguntas (30 a 60 palabras).",
+   "targets": [
+    "ir ao / à",
+    "preguntas"
+   ],
+   "checklist": [
+    "Saludo",
+    "Usa vou ao o vou à",
+    "Usa jogar, tocar o fazer",
+    "Dos preguntas",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "Oi, Lucas! Tudo bem? No sábado, eu vou à praia e jogo vôlei com a minha irmã. No domingo, vou ao parque e ando de bicicleta. E você? O que gosta de fazer? Você joga futebol? Até logo!"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "O tempo livre de três amigos",
+   "intro": "Lee qué hacen tres amigos cuando no trabajan.",
+   "paragraphs": [
+    "Thiago, Luíza e Rafael são amigos e moram em Recife. Eles trabalham muito durante a semana, mas no fim de semana fazem muitas coisas.",
+    "Thiago adora esportes. No sábado de manhã, ele vai à praia e joga futebol com os amigos. Depois, nada um pouco no mar. Ele não gosta de academia porque prefere o ar livre.",
+    "Luíza gosta muito de música. Ela toca violão e canta num pequeno grupo. Na sexta-feira à noite, o grupo toca num bar do centro. No domingo, ela fica em casa, lê e cozinha para a família.",
+    "Rafael não gosta de correr. Ele gosta de cinema e de fotografia. Às vezes, vai ao centro antigo e tira muitas fotos das igrejas e das pontes. À noite, assiste a um filme. E os três juntos? Eles adoram dançar forró!"
+   ],
+   "glossary": [
+    {
+     "en": "durante",
+     "es": "durante"
+    },
+    {
+     "en": "o mar",
+     "es": "el mar"
+    },
+    {
+     "en": "o ar livre",
+     "es": "el aire libre"
+    },
+    {
+     "en": "o grupo",
+     "es": "el grupo, la banda"
+    },
+    {
+     "en": "antigo",
+     "es": "antiguo"
+    },
+    {
+     "en": "juntos",
+     "es": "juntos"
+    },
+    {
+     "en": "o forró",
+     "es": "baile y música del noreste de Brasil"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Onde moram os três amigos?",
+     "options": [
+      "Em Recife",
+      "Em Curitiba",
+      "Em Manaus"
+     ],
+     "answer": 0,
+     "explain": "Moram em Recife."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "O que Thiago faz no sábado de manhã?",
+     "options": [
+      "Joga futebol na praia",
+      "Vai à academia",
+      "Toca violão"
+     ],
+     "answer": 0,
+     "explain": "Fútbol en la playa."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Thiago gosta muito de academia.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Prefiere el aire libre."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Quando o grupo de Luíza toca?",
+     "options": [
+      "Na sexta à noite",
+      "No domingo de manhã",
+      "Na segunda"
+     ],
+     "answer": 0,
+     "explain": "Sexta-feira à noite."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Rafael gosta de correr.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "No le gusta."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Luíza toca ___ e canta.",
+     "answers": [
+      "violão"
+     ],
+     "explain": "Tocar violão."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "O que os três adoram fazer juntos?",
+     "options": [
+      "Dançar",
+      "Cozinhar",
+      "Nadar"
+     ],
+     "answer": 0,
+     "explain": "Dançar forró."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "A él le gusta el cine.",
+     "answers": [
+      "Ele gosta de cinema.",
+      "Ele gosta do cinema."
+     ],
+     "explain": "gostar de."
+    }
+   ]
+  },
+  "listening": {
+   "title": "O que você faz no sábado?",
+   "intro": "Camila y João hablan de su tiempo libre.",
+   "lines": [
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "João, o que você gosta de fazer no tempo livre?"
+    },
+    {
+     "who": "João",
+     "voice": "buttery",
+     "text": "Eu adoro jogar vôlei. E você?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Eu não jogo vôlei. Gosto de nadar."
+    },
+    {
+     "who": "João",
+     "voice": "buttery",
+     "text": "Que legal! Onde você nada?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Nado no clube, na terça e na quinta."
+    },
+    {
+     "who": "João",
+     "voice": "buttery",
+     "text": "E no sábado, o que você faz?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "No sábado, vou ao cinema ou fico em casa."
+    },
+    {
+     "who": "João",
+     "voice": "buttery",
+     "text": "Você gosta de filmes brasileiros?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Gosto muito! E você toca algum instrumento?"
+    },
+    {
+     "who": "João",
+     "voice": "buttery",
+     "text": "Toco um pouco de violão, mas não toco bem."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Vamos à praia no domingo?"
+    },
+    {
+     "who": "João",
+     "voice": "buttery",
+     "text": "Vamos! Eu levo a bola e o violão."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "O que João adora fazer?",
+     "options": [
+      "Jogar vôlei",
+      "Nadar",
+      "Cantar"
+     ],
+     "answer": 0,
+     "explain": "Vôlei."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Onde Camila nada?",
+     "options": [
+      "No clube",
+      "Na praia",
+      "Na academia"
+     ],
+     "answer": 0,
+     "explain": "En el club."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Camila nada na segunda e na sexta.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Martes y jueves."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "No sábado, Camila…",
+     "options": [
+      "vai ao cinema ou fica em casa",
+      "joga vôlei",
+      "trabalha"
+     ],
+     "answer": 0,
+     "explain": "Cine o casa."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "João toca violão muito bem.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Toca un poco, no muy bien."
+    },
+    {
+     "id": "L6",
+     "type": "gap",
+     "prompt": "No domingo, eles vão à ___.",
+     "answers": [
+      "praia"
+     ],
+     "explain": "A praia."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "O que você gosta de fazer no tempo livre?",
+     "answers": [
+      "O que você gosta de fazer no tempo livre?"
+     ],
+     "explain": "Preguntar gustos."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Nado no clube, na terça e na quinta.",
+     "answers": [
+      "Nado no clube, na terça e na quinta."
+     ],
+     "explain": "Días de la semana."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "No sábado, vou ao cinema.",
+     "answers": [
+      "No sábado, vou ao cinema."
+     ],
+     "explain": "a + o = ao."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Vamos à praia no domingo?",
+     "answers": [
+      "Vamos à praia no domingo?"
+     ],
+     "explain": "Invitar con vamos."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Habla de tus gustos: dos cosas que te gustan y una que no.",
+     "questions": [
+      "O que você gosta de fazer?",
+      "Você gosta de esportes?",
+      "O que você não gosta de fazer?"
+     ],
+     "model": "Eu gosto de ouvir música e de cozinhar. Gosto de vôlei. Não gosto de correr.",
+     "checklist": [
+      "Usa gosto de",
+      "Usa não gosto de",
+      "No digas «me gusta»"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Cuenta adónde vas en la semana y el fin de semana.",
+     "questions": [
+      "Aonde você vai no sábado?",
+      "Você vai à academia?",
+      "O que você faz no domingo?"
+     ],
+     "model": "No sábado, vou ao cinema. Sim, vou à academia na segunda e na quarta. No domingo, passeio no parque.",
+     "checklist": [
+      "Usa vou ao o vou à",
+      "Menciona dos días",
+      "Menciona una actividad"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Haz preguntas a un amigo sobre sus pasatiempos.",
+     "questions": [
+      "Eu adoro dançar.",
+      "Eu toco um instrumento.",
+      "Vou à praia no domingo."
+     ],
+     "model": "Que legal! Onde você dança? Qual instrumento você toca? Posso ir à praia também?",
+     "checklist": [
+      "Una reacción",
+      "Dos preguntas",
+      "Usa onde, qual, quando o quem"
+     ]
+    }
+   ],
+   "repeat": [
+    "O que você gosta de fazer?",
+    "Eu gosto muito de dançar.",
+    "Meu irmão joga futebol e toca violão.",
+    "Vamos ao cinema no sábado?",
+    "Ela vai à praia com as irmãs.",
+    "Por que você não vai? Porque não posso."
+   ]
+  }
+ }
+}

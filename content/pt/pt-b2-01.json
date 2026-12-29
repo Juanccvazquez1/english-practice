@@ -1,0 +1,1450 @@
+{
+ "id": "pt-b2-01",
+ "level": "B2",
+ "n": 1,
+ "title": "Aprender sempre",
+ "goals": [
+  "Opinar usando indicativo en afirmaciones y subjuntivo en negaciones.",
+  "Expresar duda, posibilidad y certeza.",
+  "Describir lo que buscas con relativas en subjuntivo.",
+  "Hablar de estudios, escuela y estrategias de aprendizaje.",
+  "Acordar y disentir con cortesía."
+ ],
+ "learn": [
+  {
+   "id": "g-subj-opiniao",
+   "kind": "grammar",
+   "title": "Opinión: acho que / não acho que",
+   "html": "<p>Cuando <strong>afirmas</strong> una opinión usas <strong>indicativo</strong>. Cuando la <strong>niegas</strong> (presentas la idea como no real), usas <strong>subjuntivo</strong>.</p><table><thead><tr><th>Afirmativa (indicativo)</th><th>Negativa (subjuntivo)</th></tr></thead><tbody><tr><td>Acho que o curso <em>é</em> bom.</td><td>Não acho que o curso <em>seja</em> bom.</td></tr><tr><td>Penso que ele <em>aprende</em> rápido.</td><td>Não penso que ele <em>aprenda</em> rápido.</td></tr><tr><td>Acredito que a escola <em>tem</em> recursos.</td><td>Não acredito que a escola <em>tenha</em> recursos.</td></tr><tr><td>Acho que dá tempo.</td><td>Não acho que <em>dê</em> tempo.</td></tr></tbody></table><p>Irregulares que más vas a usar: <em>seja, esteja, tenha, vá, dê, saiba, queira, haja</em>. El resto sale de la forma <em>eu</em>: <em>faço → faça, posso → possa, digo → diga, venho → venha</em>.</p><p>En preguntas negativas para pedir acuerdo (<em>Você não acha que é melhor?</em>) se mantiene el indicativo.</p>",
+   "watch": [
+    {
+     "wrong": "Não acho que é difícil.",
+     "right": "Não acho que seja difícil.",
+     "why": "Opinión negada: subjuntivo."
+    },
+    {
+     "wrong": "Acho que ele seja professor.",
+     "right": "Acho que ele é professor.",
+     "why": "Opinión afirmada: indicativo."
+    },
+    {
+     "wrong": "Penso de que você tem razão.",
+     "right": "Penso que você tem razão.",
+     "why": "Después de pensar va solo que, sin de."
+    }
+   ]
+  },
+  {
+   "id": "g-subj-duvida",
+   "kind": "grammar",
+   "title": "Duda y certeza: talvez, duvido que, tenho certeza de que",
+   "html": "<p>La <strong>duda</strong> y la <strong>posibilidad</strong> piden subjuntivo; la <strong>certeza</strong> pide indicativo.</p><table><thead><tr><th>Duda (subjuntivo)</th><th>Certeza (indicativo)</th></tr></thead><tbody><tr><td>Talvez ele <em>venha</em>.</td><td>Com certeza ele <em>vem</em>.</td></tr><tr><td>Duvido que ela <em>saiba</em>.</td><td>Sei que ela <em>sabe</em>.</td></tr><tr><td>É possível que <em>haja</em> vagas.</td><td>É claro que <em>há</em> vagas.</td></tr><tr><td>Pode ser que eu <em>mude</em> de curso.</td><td>Tenho certeza de que <em>vou</em> passar.</td></tr><tr><td>Não tenho certeza de que <em>dê</em> certo.</td><td>É verdade que <em>dá</em> certo.</td></tr></tbody></table><p><em>Talvez</em> va <strong>antes</strong> del verbo y lo pone en subjuntivo: <em>Talvez eu estude à noite</em>. Ojo: <em>certeza</em> y <em>dúvida</em> llevan <em>de que</em>: <em>Tenho certeza de que…</em></p>",
+   "watch": [
+    {
+     "wrong": "Talvez ele vem amanhã.",
+     "right": "Talvez ele venha amanhã.",
+     "why": "Talvez antes del verbo: subjuntivo."
+    },
+    {
+     "wrong": "Tenho certeza que ele venha.",
+     "right": "Tenho certeza de que ele vem.",
+     "why": "Certeza: indicativo, y la norma pide de que."
+    },
+    {
+     "wrong": "Duvido que ele sabe.",
+     "right": "Duvido que ele saiba.",
+     "why": "Duvido que exige subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "g-subj-relativas",
+   "kind": "grammar",
+   "title": "Relativas: um curso que é / um curso que seja",
+   "html": "<p>Si lo que describes <strong>existe y lo conoces</strong>, usa indicativo. Si es algo que <strong>buscas, deseas o no existe</strong>, usa subjuntivo.</p><table><thead><tr><th>Real (indicativo)</th><th>Buscado o inexistente (subjuntivo)</th></tr></thead><tbody><tr><td>Tenho um professor que <em>explica</em> bem.</td><td>Procuro um professor que <em>explique</em> bem.</td></tr><tr><td>Conheço uma escola que <em>oferece</em> bolsas.</td><td>Preciso de uma escola que <em>ofereça</em> bolsas.</td></tr><tr><td>Há alguém que <em>sabe</em> a resposta.</td><td>Não há ninguém que <em>saiba</em> a resposta.</td></tr><tr><td>Faço um curso que <em>é</em> gratuito.</td><td>Quero um curso que <em>seja</em> gratuito.</td></tr></tbody></table><p>Cambios de ortografía para conservar el sonido: <em>explicar → explique</em>, <em>pagar → pague</em>, <em>começar → comece</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Procuro um curso que é barato.",
+     "right": "Procuro um curso que seja barato.",
+     "why": "Todavía no lo encuentras."
+    },
+    {
+     "wrong": "Não conheço ninguém que fala russo.",
+     "right": "Não conheço ninguém que fale russo.",
+     "why": "Antecedente negado: subjuntivo."
+    },
+    {
+     "wrong": "Quero uma professora que explica devagar.",
+     "right": "Quero uma professora que explique devagar.",
+     "why": "Es la profesora deseada."
+    }
+   ]
+  },
+  {
+   "id": "v-educacao",
+   "kind": "vocab",
+   "title": "La escuela y la universidad",
+   "words": [
+    {
+     "id": "w-faculdade",
+     "en": "a faculdade",
+     "es": "la universidad, la facultad",
+     "example": "Ela estuda à noite na faculdade."
+    },
+    {
+     "id": "w-vestibular",
+     "en": "o vestibular",
+     "es": "el examen de admisión",
+     "example": "O vestibular é muito concorrido."
+    },
+    {
+     "id": "w-matricula",
+     "en": "a matrícula",
+     "es": "la inscripción",
+     "example": "A matrícula abre em janeiro."
+    },
+    {
+     "id": "w-mensalidade",
+     "en": "a mensalidade",
+     "es": "la colegiatura mensual",
+     "example": "A mensalidade subiu este ano."
+    },
+    {
+     "id": "w-bolsa",
+     "en": "a bolsa de estudos",
+     "es": "la beca",
+     "example": "Ganhei uma bolsa de estudos."
+    },
+    {
+     "id": "w-graduacao",
+     "en": "a graduação",
+     "es": "la licenciatura",
+     "example": "Fiz a graduação em Fortaleza."
+    },
+    {
+     "id": "w-posgraduacao",
+     "en": "a pós-graduação",
+     "es": "el posgrado",
+     "example": "Quero fazer uma pós-graduação."
+    },
+    {
+     "id": "w-disciplina",
+     "en": "a disciplina",
+     "es": "la materia",
+     "example": "Essa disciplina é obrigatória."
+    },
+    {
+     "id": "w-prova",
+     "en": "a prova",
+     "es": "el examen",
+     "example": "Tenho prova na sexta."
+    },
+    {
+     "id": "w-nota",
+     "en": "a nota",
+     "es": "la calificación",
+     "example": "Tirei uma nota boa."
+    },
+    {
+     "id": "w-aluno",
+     "en": "o aluno",
+     "es": "el alumno",
+     "example": "Cada aluno aprende de um jeito."
+    },
+    {
+     "id": "w-evasao",
+     "en": "a evasão escolar",
+     "es": "la deserción escolar",
+     "example": "A evasão escolar preocupa o país."
+    },
+    {
+     "id": "w-ensino",
+     "en": "o ensino",
+     "es": "la enseñanza",
+     "example": "O ensino a distância cresceu."
+    },
+    {
+     "id": "w-formatura",
+     "en": "a formatura",
+     "es": "la graduación (ceremonia)",
+     "example": "A minha formatura é em dezembro."
+    }
+   ]
+  },
+  {
+   "id": "v-aprendizagem",
+   "kind": "vocab",
+   "title": "Aprender: hábitos y estrategias",
+   "words": [
+    {
+     "id": "w-aprendizagem",
+     "en": "a aprendizagem",
+     "es": "el aprendizaje",
+     "example": "A aprendizagem leva tempo."
+    },
+    {
+     "id": "w-habilidade",
+     "en": "a habilidade",
+     "es": "la habilidad",
+     "example": "Falar em público é uma habilidade."
+    },
+    {
+     "id": "w-conhecimento",
+     "en": "o conhecimento",
+     "es": "el conocimiento",
+     "example": "O conhecimento abre portas."
+    },
+    {
+     "id": "w-esforco",
+     "en": "o esforço",
+     "es": "el esfuerzo",
+     "example": "O seu esforço vale a pena."
+    },
+    {
+     "id": "w-rascunho",
+     "en": "o rascunho",
+     "es": "el borrador",
+     "example": "Faça um rascunho antes."
+    },
+    {
+     "id": "w-resumo",
+     "en": "o resumo",
+     "es": "el resumen",
+     "example": "Escrevo um resumo de cada aula."
+    },
+    {
+     "id": "w-revisar",
+     "en": "revisar",
+     "es": "repasar, revisar",
+     "example": "Reviso a matéria toda semana."
+    },
+    {
+     "id": "w-decorar",
+     "en": "decorar",
+     "es": "memorizar (sin entender)",
+     "example": "Não adianta só decorar."
+    },
+    {
+     "id": "w-treinar",
+     "en": "treinar",
+     "es": "practicar, entrenar",
+     "example": "Preciso treinar a pronúncia."
+    },
+    {
+     "id": "w-esquecer",
+     "en": "esquecer",
+     "es": "olvidar",
+     "example": "Vou anotar para não esquecer."
+    },
+    {
+     "id": "w-desistir",
+     "en": "desistir",
+     "es": "rendirse, desistir",
+     "example": "Não desista do curso."
+    },
+    {
+     "id": "w-aproveitar",
+     "en": "aproveitar",
+     "es": "aprovechar",
+     "example": "Aproveite cada aula."
+    },
+    {
+     "id": "w-desafio",
+     "en": "o desafio",
+     "es": "el reto",
+     "example": "Aprender um idioma é um desafio."
+    },
+    {
+     "id": "w-dedicacao",
+     "en": "a dedicação",
+     "es": "la dedicación",
+     "example": "A dedicação faz diferença."
+    }
+   ]
+  },
+  {
+   "id": "e-opiniao",
+   "kind": "expressions",
+   "title": "Dar, matizar y contestar opiniones",
+   "html": "<table><thead><tr><th>Para…</th><th>Expresiones</th></tr></thead><tbody><tr><td>opinar</td><td><em>Na minha opinião… / Para mim… / Do meu ponto de vista…</em></td></tr><tr><td>estar de acuerdo</td><td><em>Concordo plenamente. / É isso mesmo. / Você tem razão.</em></td></tr><tr><td>disentir con tacto</td><td><em>Não sei, não. / Discordo um pouco. / Entendo, mas…</em></td></tr><tr><td>dudar</td><td><em>Duvido muito. / Será? / Tenho minhas dúvidas.</em></td></tr><tr><td>matizar</td><td><em>Depende. / Pode até ser, mas… / Em parte, sim.</em></td></tr></tbody></table><p><em>Concordar</em> y <em>discordar</em> van con <strong>com</strong> (persona) o <strong>de/em</strong> (idea): <em>Concordo com você.</em> En español dices «estoy de acuerdo»; en portugués basta <em>concordo</em> o <em>estou de acordo</em>.</p><p><em>Será que…?</em> sirve para preguntarte algo en voz alta: <em>Será que vale a pena?</em></p>"
+  },
+  {
+   "id": "s-pronuncia",
+   "kind": "strategy",
+   "title": "Pronunciación: -e final, de/di y te/ti",
+   "html": "<p>Muchas formas del subjuntivo terminan en <em>-e</em>. En gran parte de Brasil, esa <em>-e</em> átona final suena como una <em>i</em> corta, y <em>d/t</em> delante de ese sonido cambian.</p><table><thead><tr><th>Escrito</th><th>Suena aproximadamente</th></tr></thead><tbody><tr><td>estude</td><td>is-TU-dyi</td></tr><tr><td>mude</td><td>MU-dyi</td></tr><tr><td>comente</td><td>co-MEN-chi</td></tr><tr><td>pode</td><td>PO-dyi (o abierta)</td></tr><tr><td>talvez</td><td>tau-VEIS / tal-VES (la l suena casi u)</td></tr><tr><td>seja</td><td>SE-ya (j como la ll rioplatense suave)</td></tr></tbody></table><p>No todas las regiones lo hacen igual: en partes del Nordeste y del Sur se oye <em>de</em> y <em>te</em> sin ese cambio.</p>",
+   "watch": [
+    {
+     "wrong": "talvés",
+     "right": "talvez",
+     "why": "Se escribe con z."
+    },
+    {
+     "wrong": "esteija",
+     "right": "esteja",
+     "why": "No lleva i, aunque en algunos acentos se oiga."
+    },
+    {
+     "wrong": "seje",
+     "right": "seja",
+     "why": "La forma culta es seja."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Acho que o não acho que",
+   "instructions": "Escribe el verbo en indicativo o subjuntivo, según la opinión se afirme o se niegue.",
+   "topic": "g-subj-opiniao",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Acho que o ensino ___ (estar) melhorando.",
+     "answers": [
+      "está"
+     ],
+     "explain": "Opinión afirmada: indicativo."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Não acho que a prova ___ (ser) a única forma de avaliar.",
+     "answers": [
+      "seja"
+     ],
+     "explain": "Opinión negada: subjuntivo."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Penso que os alunos ___ (aprender) mais em grupo. (presente)",
+     "answers": [
+      "aprendem"
+     ],
+     "explain": "Afirmación: indicativo."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Não penso que decorar ___ (resolver) o problema.",
+     "answers": [
+      "resolva"
+     ],
+     "explain": "Resolver → resolva."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Não acredito que ele ___ (ter) tempo para outra graduação.",
+     "answers": [
+      "tenha"
+     ],
+     "explain": "Ter → tenha."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "Não acho que o curso online ___ pior que o presencial.",
+     "options": [
+      "seja",
+      "é",
+      "será"
+     ],
+     "answer": 0,
+     "explain": "Não acho que + subjuntivo."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Não acho que essa disciplina é inútil.",
+     "answers": [
+      "Não acho que essa disciplina seja inútil.",
+      "Eu não acho que essa disciplina seja inútil."
+     ],
+     "explain": "Opinión negada pide seja."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Dudas y certezas",
+   "instructions": "Completa, elige o corrige según haya duda o certeza.",
+   "topic": "g-subj-duvida",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Talvez eu ___ (fazer) uma pós-graduação no ano que vem.",
+     "answers": [
+      "faça"
+     ],
+     "explain": "Talvez + subjuntivo."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Duvido que ela ___ (saber) o resultado.",
+     "answers": [
+      "saiba"
+     ],
+     "explain": "Saber → saiba."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Tenho certeza de que você ___ (ir) passar no vestibular. (presente)",
+     "answers": [
+      "vai"
+     ],
+     "explain": "Certeza: indicativo."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "É possível que ___ (haver) vagas em março.",
+     "answers": [
+      "haja"
+     ],
+     "explain": "Haver → haja."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Pode ser que a matrícula ___ na segunda.",
+     "options": [
+      "comece",
+      "começa",
+      "começará"
+     ],
+     "answer": 0,
+     "explain": "Pode ser que + subjuntivo; começar → comece."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "É claro que o esforço ___ diferença.",
+     "options": [
+      "faz",
+      "faça",
+      "fizesse"
+     ],
+     "answer": 0,
+     "explain": "É claro que expresa certeza."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Talvez a professora está ocupada.",
+     "answers": [
+      "Talvez a professora esteja ocupada."
+     ],
+     "explain": "Talvez antes del verbo: esteja."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Lo que existe y lo que se busca",
+   "instructions": "Elige o escribe el modo correcto en la oración relativa.",
+   "topic": "g-subj-relativas",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Procuro um curso que ___ (ter) aulas à noite.",
+     "answers": [
+      "tenha"
+     ],
+     "explain": "Curso buscado: subjuntivo."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Faço um curso que ___ (ter) aulas à noite.",
+     "answers": [
+      "tem"
+     ],
+     "explain": "Curso real: indicativo."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Não há ninguém na turma que ___ (falar) japonês.",
+     "answers": [
+      "fale"
+     ],
+     "explain": "Antecedente negado."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "Conheço uma professora que ___ muito bem.",
+     "options": [
+      "explica",
+      "explique",
+      "explicasse"
+     ],
+     "answer": 0,
+     "explain": "La conoces: indicativo."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "Precisamos de alguém que ___ dar aulas de reforço.",
+     "options": [
+      "possa",
+      "pode",
+      "poderá"
+     ],
+     "answer": 0,
+     "explain": "Alguien buscado: subjuntivo."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "Quero uma faculdade que ___ (oferecer) bolsas de estudos.",
+     "answers": [
+      "ofereça"
+     ],
+     "explain": "Oferecer → ofereça."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Estou procurando um colega que quer estudar comigo.",
+     "answers": [
+      "Estou procurando um colega que queira estudar comigo.",
+      "Procuro um colega que queira estudar comigo."
+     ],
+     "explain": "Aún no existe para ti: queira."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Vida académica",
+   "instructions": "Completa con: bolsa, mensalidade, vestibular, matrícula, disciplina, nota, formatura.",
+   "topic": "v-educacao",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Para entrar na universidade, muitos jovens fazem o ___.",
+     "answers": [
+      "vestibular"
+     ],
+     "explain": "Examen de admisión."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Como não posso pagar tudo, pedi uma ___ de estudos.",
+     "answers": [
+      "bolsa"
+     ],
+     "explain": "Beca."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "A ___ da faculdade particular custa mil reais por mês.",
+     "answers": [
+      "mensalidade"
+     ],
+     "explain": "Pago mensual."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Cálculo é a ___ mais difícil do semestre.",
+     "answers": [
+      "disciplina"
+     ],
+     "explain": "Materia."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Tirei uma ___ baixa e vou ter que estudar mais.",
+     "answers": [
+      "nota"
+     ],
+     "explain": "Calificación."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Para se inscrever no curso, é preciso fazer a ___ pela internet.",
+     "answers": [
+      "matrícula"
+     ],
+     "explain": "Inscripción."
+    },
+    {
+     "id": "D7",
+     "type": "gap",
+     "prompt": "Meus pais vieram à minha ___ para me ver receber o diploma.",
+     "answers": [
+      "formatura"
+     ],
+     "explain": "Ceremonia de graduación."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Estrategias de estudio",
+   "instructions": "Elige la palabra que mejor completa la oración.",
+   "topic": "v-aprendizagem",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Entender é melhor do que só ___.",
+     "options": [
+      "decorar",
+      "desistir",
+      "esquecer"
+     ],
+     "answer": 0,
+     "explain": "Decorar = memorizar sin entender."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Antes do texto final, escrevo um ___.",
+     "options": [
+      "rascunho",
+      "desafio",
+      "esforço"
+     ],
+     "answer": 0,
+     "explain": "Borrador."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Não ___! Falta muito pouco para terminar.",
+     "options": [
+      "desista",
+      "revise",
+      "aproveite"
+     ],
+     "answer": 0,
+     "explain": "Desistir = rendirse."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Para não ___ o que aprendi, reviso todo domingo.",
+     "options": [
+      "esquecer",
+      "treinar",
+      "decorar"
+     ],
+     "answer": 0,
+     "explain": "Esquecer = olvidar."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Cozinhar bem é uma ___ que se aprende com a prática.",
+     "options": [
+      "habilidade",
+      "mensalidade",
+      "matrícula"
+     ],
+     "answer": 0,
+     "explain": "Habilidad."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Depois de ler o capítulo, faço um ___ com as ideias principais. (resumen)",
+     "answers": [
+      "resumo"
+     ],
+     "explain": "O resumo."
+    },
+    {
+     "id": "E7",
+     "type": "fix",
+     "prompt": "Preciso practicar a pronúncia todos os dias.",
+     "answers": [
+      "Preciso treinar a pronúncia todos os dias.",
+      "Preciso praticar a pronúncia todos os dias."
+     ],
+     "explain": "En portugués es praticar o treinar, no practicar."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Opinar y responder",
+   "instructions": "Completa o elige la expresión adecuada.",
+   "topic": "e-opiniao",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Na minha ___, todo mundo deveria aprender um idioma.",
+     "answers": [
+      "opinião"
+     ],
+     "explain": "Na minha opinião."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Concordo ___ você: ler ajuda muito.",
+     "answers": [
+      "com"
+     ],
+     "explain": "Concordar com alguém."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Do meu ponto de ___, a evasão é o maior problema.",
+     "answers": [
+      "vista"
+     ],
+     "explain": "Ponto de vista."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "Alguien dice algo que te parece muy dudoso. Respondes:",
+     "options": [
+      "Será? Tenho minhas dúvidas.",
+      "É isso mesmo!",
+      "Concordo plenamente."
+     ],
+     "answer": 0,
+     "explain": "Será? expresa duda."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "Quieres matizar con cortesía:",
+     "options": [
+      "Pode até ser, mas depende do aluno.",
+      "Você está errado e pronto.",
+      "Tanto faz, tchau."
+     ],
+     "answer": 0,
+     "explain": "Pode até ser, mas… suaviza."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "Para ___, a melhor hora para estudar é de manhã. (= en mi caso)",
+     "answers": [
+      "mim"
+     ],
+     "explain": "Para mim, no para eu."
+    },
+    {
+     "id": "F7",
+     "type": "fix",
+     "prompt": "Estou de acordo contigo en parte.",
+     "answers": [
+      "Estou de acordo com você em parte.",
+      "Estou de acordo contigo em parte.",
+      "Concordo com você em parte.",
+      "Concordo em parte com você."
+     ],
+     "explain": "En portugués es em, no en."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Ordena las palabras para formar la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "não",
+      "acho",
+      "que",
+      "a",
+      "prova",
+      "seja",
+      "justa"
+     ],
+     "answers": [
+      "Não acho que a prova seja justa."
+     ],
+     "explain": "Negación + subjuntivo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "duvido",
+      "que",
+      "ele",
+      "queira",
+      "desistir",
+      "agora"
+     ],
+     "answers": [
+      "Duvido que ele queira desistir agora.",
+      "Duvido que agora ele queira desistir."
+     ],
+     "explain": "Duvido que + subjuntivo."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "talvez",
+      "eu",
+      "mude",
+      "de",
+      "faculdade"
+     ],
+     "answers": [
+      "Talvez eu mude de faculdade."
+     ],
+     "explain": "Talvez antes del verbo."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "procuro",
+      "um",
+      "professor",
+      "que",
+      "tenha",
+      "paciência"
+     ],
+     "answers": [
+      "Procuro um professor que tenha paciência."
+     ],
+     "explain": "Relativa con subjuntivo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "acho",
+      "que",
+      "aprender",
+      "é",
+      "um",
+      "desafio"
+     ],
+     "answers": [
+      "Acho que aprender é um desafio."
+     ],
+     "explain": "Acho que + indicativo."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "pode",
+      "ser",
+      "que",
+      "as",
+      "aulas",
+      "comecem",
+      "tarde"
+     ],
+     "answers": [
+      "Pode ser que as aulas comecem tarde."
+     ],
+     "explain": "Pode ser que + subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al portugués",
+   "instructions": "Traduce las frases.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "No creo que sea demasiado tarde para estudiar.",
+     "answers": [
+      "Não acho que seja tarde demais para estudar.",
+      "Não acredito que seja tarde demais para estudar.",
+      "Não acho que seja muito tarde para estudar.",
+      "Não acredito que seja muito tarde para estudar.",
+      "Eu não acho que seja tarde demais para estudar."
+     ],
+     "explain": "Negación + seja."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Tal vez ella consiga una beca.",
+     "answers": [
+      "Talvez ela consiga uma bolsa.",
+      "Talvez ela consiga uma bolsa de estudos.",
+      "Talvez ela ganhe uma bolsa.",
+      "Talvez ela ganhe uma bolsa de estudos."
+     ],
+     "explain": "Talvez + consiga."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Estoy seguro de que vas a aprender.",
+     "answers": [
+      "Tenho certeza de que você vai aprender.",
+      "Estou certo de que você vai aprender.",
+      "Estou seguro de que você vai aprender.",
+      "Tenho certeza de que vai aprender."
+     ],
+     "explain": "Certeza: indicativo."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Busco una escuela que no sea muy cara.",
+     "answers": [
+      "Procuro uma escola que não seja muito cara.",
+      "Estou procurando uma escola que não seja muito cara.",
+      "Busco uma escola que não seja muito cara.",
+      "Eu procuro uma escola que não seja muito cara."
+     ],
+     "explain": "Escuela buscada: seja."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Dudo que tengan tiempo hoy.",
+     "answers": [
+      "Duvido que eles tenham tempo hoje.",
+      "Duvido que tenham tempo hoje.",
+      "Duvido que elas tenham tempo hoje.",
+      "Duvido que vocês tenham tempo hoje."
+     ],
+     "explain": "Duvido que + tenham."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Creo que la enseñanza está cambiando.",
+     "answers": [
+      "Acho que o ensino está mudando.",
+      "Acredito que o ensino está mudando.",
+      "Penso que o ensino está mudando.",
+      "Eu acho que o ensino está mudando."
+     ],
+     "explain": "Opinión afirmada; o ensino es masculino."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Mezcla de la unidad y de lo aprendido antes.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "Embora ele ___ cansado, continua estudando.",
+     "options": [
+      "esteja",
+      "está",
+      "estará"
+     ],
+     "answer": 0,
+     "explain": "Embora + subjuntivo (repaso)."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Se eu ___ (ter) mais tempo, faria outro curso.",
+     "answers": [
+      "tivesse"
+     ],
+     "explain": "Hipótesis: imperfeito do subjuntivo (repaso)."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Espero que você ___ (conseguir) a vaga.",
+     "answers": [
+      "consiga"
+     ],
+     "explain": "Espero que + subjuntivo (repaso)."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "Não acho que a tecnologia ___ o professor.",
+     "options": [
+      "substitua",
+      "substitui",
+      "substituirá"
+     ],
+     "answer": 0,
+     "explain": "Opinión negada."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Talvez a gente ___ (ir) à formatura da Camila.",
+     "answers": [
+      "vá"
+     ],
+     "explain": "Ir → vá; a gente lleva el verbo en 3.ª persona."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "Tenho certeza ___ ela vai se formar.",
+     "options": [
+      "de que",
+      "a que",
+      "em que"
+     ],
+     "answer": 0,
+     "explain": "Certeza de que."
+    },
+    {
+     "id": "M7",
+     "type": "fix",
+     "prompt": "Para mí, estudar idiomas es muito útil.",
+     "answers": [
+      "Para mim, estudar idiomas é muito útil.",
+      "Para mim, estudar línguas é muito útil."
+     ],
+     "explain": "mim y é."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "Procuramos uma sala que ___ (ser) silenciosa.",
+     "answers": [
+      "seja"
+     ],
+     "explain": "Sala buscada."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe tu opinión (180 a 250 palabras) sobre esta pregunta: ¿las clases en línea pueden sustituir a las presenciales? Incluye dudas y certezas.",
+   "targets": [
+    "acho que / não acho que",
+    "talvez, duvido que",
+    "expresiones de opinión"
+   ],
+   "checklist": [
+    "Una opinión afirmada con indicativo",
+    "Al menos dos opiniones negadas con subjuntivo",
+    "Talvez o duvido que",
+    "Una certeza con tenho certeza de que",
+    "Un ejemplo personal y una conclusión",
+    "Entre 180 y 250 palabras"
+   ],
+   "model": "Na minha opinião, as aulas pela internet são uma ótima ferramenta, mas não acho que possam substituir totalmente as presenciais. Falo por experiência: no ano passado, fiz um curso de fotografia a distância enquanto trabalhava o dia inteiro. Eu assistia aos vídeos à noite, pausava quando queria e revisava as partes difíceis. Sem essa flexibilidade, provavelmente eu teria desistido.\n\nAo mesmo tempo, senti falta das pessoas. Na sala de aula, a gente faz perguntas na hora, ouve as dúvidas dos colegas e aprende com os erros dos outros. Não penso que um fórum consiga criar o mesmo ambiente. Além disso, duvido que todos os alunos tenham disciplina para estudar sozinhos, e nem todo mundo tem um lugar silencioso ou uma boa conexão em casa.\n\nTalvez a melhor solução seja combinar os dois formatos: a teoria em casa e a prática em grupo. Acho que assim cada um aproveita o que o outro tem de bom. Tenho certeza de que a tecnologia vai continuar mudando o ensino, mas não acredito que um dia deixemos de precisar de um professor que nos escute e nos incentive."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un mensaje a un foro (180 a 250 palabras) para pedir recomendaciones: describe el curso y el profesor que buscas y explica tus dudas.",
+   "targets": [
+    "relativas con subjuntivo e indicativo",
+    "vocabulario de estudio"
+   ],
+   "checklist": [
+    "Saludo y presentación",
+    "Al menos tres relativas con subjuntivo (um curso que seja…)",
+    "Una relativa con indicativo sobre algo que ya conoces",
+    "Talvez o pode ser que",
+    "Cierre y agradecimiento",
+    "Entre 180 y 250 palabras"
+   ],
+   "model": "Oi, pessoal! Meu nome é Daniel, sou mexicano e moro em Curitiba há seis meses. Trabalho numa empresa de logística e quero melhorar o meu português escrito, porque preciso redigir relatórios e responder a muitos e-mails.\n\nPor isso, estou procurando um curso que tenha aulas à noite ou aos sábados e que não seja muito caro. Também gostaria de encontrar um professor que explique a gramática com exemplos do dia a dia e que corrija os meus textos com calma. Já fiz um curso que era divertido, mas quase não tinha prática de escrita, e eu continuava cometendo os mesmos erros.\n\nNão sei se é melhor estudar em grupo ou com aulas particulares. Acho que o grupo motiva mais, porém duvido que numa turma grande haja tempo para revisar o texto de cada aluno. Talvez eu comece com aulas particulares e depois mude. Pode ser que algum de vocês conheça uma opção que combine as duas coisas.\n\nSe alguém souber de uma escola que ofereça uma aula experimental, por favor, me avise. Desde já, agradeço muito a ajuda e as dicas!"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Voltar a estudar aos quarenta",
+   "intro": "Lee la historia de Rosana y responde.",
+   "paragraphs": [
+    "Quando Rosana Lima anunciou que ia voltar a estudar, o filho mais velho achou que fosse brincadeira. Aos quarenta e dois anos, dona de uma pequena padaria em Caruaru, no interior de Pernambuco, ela mal tinha tempo para almoçar. Mesmo assim, em fevereiro fez a matrícula num curso de administração. “Muita gente duvida que uma pessoa da minha idade consiga acompanhar a turma”, conta. “Eu também duvidava.” Ela tinha parado de estudar aos dezoito, quando o primeiro filho nasceu, e durante muito tempo achou que aquela porta estivesse fechada. A ideia voltou quando a padaria começou a perder dinheiro e ela percebeu que não sabia explicar por quê.",
+    "Os primeiros meses foram difíceis. Rosana acordava às quatro da manhã para preparar os pães, atendia os clientes até o começo da tarde e ia para a faculdade à noite. Não entendia as plataformas, demorava para ler os textos e tinha vergonha de fazer perguntas. Numa prova de estatística, tirou a pior nota da sala. “Pensei: talvez isso não seja para mim.”",
+    "O que mudou a situação foi uma colega de vinte anos, Bianca, que a convidou para um grupo de estudos. As duas perceberam que podiam trocar conhecimentos: Bianca ajudava com os números e com a tecnologia; Rosana explicava como funciona um negócio de verdade. “Não acho que os mais jovens aprendam melhor”, diz Bianca. “Eles aprendem de outro jeito. A Rosana faz perguntas que ninguém mais faz.”",
+    "Os professores concordam. Para o professor Anderson Melo, os adultos que voltam à universidade costumam chegar com um objetivo claro e procuram aulas que tenham relação com a vida real. O problema, segundo ele, é que poucas instituições oferecem horários que sejam compatíveis com o trabalho e a família. “Não acredito que a evasão aconteça por falta de interesse. Na maioria das vezes, falta apoio.”",
+    "Hoje, no terceiro semestre, Rosana já aplica na padaria o que vê em sala: reorganizou o estoque, calcula melhor os preços e passou a vender por encomenda. Ainda falta muito para a formatura, e ela sabe que pode ser que precise trancar uma ou duas disciplinas no fim do ano, quando o movimento aumenta. Desistir, porém, está fora dos planos. O filho, que no começo ria, agora estuda na mesma mesa que ela e até pede ajuda com a matemática. Rosana espera que o exemplo dela anime outras pessoas do bairro. Duas vizinhas já perguntaram como funciona a matrícula. “Talvez eu demore mais que os outros”, afirma, sorrindo. “Mas tenho certeza de que vou chegar lá.”"
+   ],
+   "glossary": [
+    {
+     "en": "a padaria",
+     "es": "la panadería"
+    },
+    {
+     "en": "mal tinha tempo",
+     "es": "apenas tenía tiempo"
+    },
+    {
+     "en": "acompanhar a turma",
+     "es": "seguir el ritmo del grupo"
+    },
+    {
+     "en": "a vergonha",
+     "es": "la pena, la vergüenza"
+    },
+    {
+     "en": "o negócio",
+     "es": "el negocio"
+    },
+    {
+     "en": "o estoque",
+     "es": "el inventario"
+    },
+    {
+     "en": "a encomenda",
+     "es": "el pedido por encargo"
+    },
+    {
+     "en": "trancar uma disciplina",
+     "es": "dar de baja temporalmente una materia"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Como o filho de Rosana reagiu à notícia?",
+     "options": [
+      "Achou que era uma brincadeira.",
+      "Ofereceu ajuda com os pães.",
+      "Fez a matrícula com ela."
+     ],
+     "answer": 0,
+     "explain": "Creyó que era broma."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Rosana estudava de manhã e trabalhava à noite.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Trabajaba desde la madrugada y estudiaba de noche."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "O que ajudou Rosana a continuar?",
+     "options": [
+      "O grupo de estudos com Bianca",
+      "Uma bolsa de estudos",
+      "Fechar a padaria"
+     ],
+     "answer": 0,
+     "explain": "Se apoyaron mutuamente."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Bianca acha que os jovens aprendem melhor que os adultos.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Dice que aprenden de otra manera."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Para o professor Anderson, a evasão acontece principalmente por…",
+     "options": [
+      "falta de apoio",
+      "falta de interesse",
+      "excesso de provas"
+     ],
+     "answer": 0,
+     "explain": "Falta apoyo."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Rosana reorganizou o ___ da padaria.",
+     "answers": [
+      "estoque"
+     ],
+     "explain": "Inventario."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Ela pensa em desistir no fim do ano.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Quizá dé de baja materias, pero no abandonará."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "Tal vez esto no sea para mí.",
+     "answers": [
+      "Talvez isso não seja para mim.",
+      "Talvez isto não seja para mim."
+     ],
+     "explain": "Talvez + seja."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Vale a pena fazer outro curso?",
+   "intro": "Escucha a Thiago y a Luíza hablar de sus planes de estudio.",
+   "lines": [
+    {
+     "who": "Thiago",
+     "voice": "buttery",
+     "text": "Luíza, estou pensando em fazer uma pós-graduação. O que você acha?"
+    },
+    {
+     "who": "Luíza",
+     "voice": "airy",
+     "text": "Acho que é uma boa ideia, mas depende. Em que área?"
+    },
+    {
+     "who": "Thiago",
+     "voice": "buttery",
+     "text": "Em análise de dados. Parece que o mercado está precisando de gente."
+    },
+    {
+     "who": "Luíza",
+     "voice": "airy",
+     "text": "Pode ser, mas não acho que um diploma garanta um emprego."
+    },
+    {
+     "who": "Thiago",
+     "voice": "buttery",
+     "text": "Concordo. Só que eu quero um curso que tenha projetos práticos."
+    },
+    {
+     "who": "Luíza",
+     "voice": "airy",
+     "text": "Conheço um que é a distância e tem um projeto em cada disciplina."
+    },
+    {
+     "who": "Thiago",
+     "voice": "buttery",
+     "text": "Sério? Duvido que seja barato."
+    },
+    {
+     "who": "Luíza",
+     "voice": "airy",
+     "text": "A mensalidade é alta, mas talvez você consiga uma bolsa parcial."
+    },
+    {
+     "who": "Thiago",
+     "voice": "buttery",
+     "text": "E você acha que dá para estudar trabalhando o dia todo?"
+    },
+    {
+     "who": "Luíza",
+     "voice": "airy",
+     "text": "Dá, sim, desde que você se organize. Eu estudava uma hora por noite."
+    },
+    {
+     "who": "Thiago",
+     "voice": "buttery",
+     "text": "Então talvez eu faça a matrícula em março."
+    },
+    {
+     "who": "Luíza",
+     "voice": "airy",
+     "text": "Antes, fale com alguém que já tenha feito o curso."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Em que área Thiago quer estudar?",
+     "options": [
+      "Análise de dados",
+      "Administração",
+      "Fotografia"
+     ],
+     "answer": 0,
+     "explain": "Análisis de datos."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "O que Luíza pensa sobre o diploma?",
+     "options": [
+      "Que não garante um emprego",
+      "Que garante um bom salário",
+      "Que não serve para nada"
+     ],
+     "answer": 0,
+     "explain": "No garantiza."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Que tipo de curso Thiago quer?",
+     "options": [
+      "Um com projetos práticos",
+      "Um sem provas",
+      "Um presencial"
+     ],
+     "answer": 0,
+     "explain": "Con proyectos."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "O curso que Luíza conhece é a distância.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Es a distancia."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Luíza diz que talvez Thiago consiga uma ___ parcial.",
+     "answers": [
+      "bolsa"
+     ],
+     "explain": "Beca parcial."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Quando Thiago pensa em fazer a matrícula?",
+     "options": [
+      "Em março",
+      "Em janeiro",
+      "No próximo ano"
+     ],
+     "answer": 0,
+     "explain": "En marzo."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Não acho que um diploma garanta um emprego.",
+     "answers": [
+      "Não acho que um diploma garanta um emprego."
+     ],
+     "explain": "Não acho que + subjuntivo."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Eu quero um curso que tenha projetos práticos.",
+     "answers": [
+      "Eu quero um curso que tenha projetos práticos."
+     ],
+     "explain": "Curso buscado."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Duvido que seja barato.",
+     "answers": [
+      "Duvido que seja barato."
+     ],
+     "explain": "Duvido que + seja."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Talvez você consiga uma bolsa parcial.",
+     "answers": [
+      "Talvez você consiga uma bolsa parcial."
+     ],
+     "explain": "Talvez + consiga."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Da tu opinión sobre si los exámenes miden bien lo que sabe un alumno.",
+     "questions": [
+      "Você acha que as provas são justas?",
+      "Que outra forma de avaliar você sugere?"
+     ],
+     "model": "Acho que as provas ajudam a organizar o estudo, mas não acho que mostrem tudo o que um aluno sabe. Muita gente fica nervosa e esquece o que estudou. Talvez seja melhor combinar provas com projetos e apresentações.",
+     "checklist": [
+      "Una opinión con indicativo",
+      "Una negada con subjuntivo",
+      "Una propuesta con talvez"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Describe el curso ideal que te gustaría encontrar.",
+     "questions": [
+      "Que curso você gostaria de fazer?",
+      "Como seria o professor ideal?"
+     ],
+     "model": "Quero um curso de culinária que tenha aulas aos sábados e que não seja muito caro. Procuro um professor que explique com calma e que deixe a gente praticar bastante. Conheço uma escola que é boa, mas fica longe.",
+     "checklist": [
+      "Dos relativas con subjuntivo",
+      "Una relativa con indicativo",
+      "Vocabulario de estudio"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Cuenta qué habilidad quieres desarrollar, tus dudas y tus certezas.",
+     "questions": [
+      "O que você quer aprender este ano?",
+      "O que pode dificultar?"
+     ],
+     "model": "Este ano quero aprender a falar em público. Duvido que seja fácil, porque sou tímido, e pode ser que eu demore. Mas tenho certeza de que, com treino, vou melhorar.",
+     "checklist": [
+      "Duvido que o pode ser que",
+      "Tenho certeza de que",
+      "Al menos tres frases"
+     ]
+    }
+   ],
+   "repeat": [
+    "Talvez eu estude à noite.",
+    "Não acho que seja difícil.",
+    "Duvido que ele desista.",
+    "Pode ser que a aula comece tarde.",
+    "Quero um curso que tenha prática.",
+    "Tenho certeza de que vai dar certo."
+   ]
+  }
+ }
+}

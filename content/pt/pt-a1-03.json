@@ -1,0 +1,1480 @@
+{
+ "id": "pt-a1-03",
+ "level": "A1",
+ "n": 3,
+ "title": "Meu dia a dia",
+ "goals": [
+  "Describir tu rutina con verbos en -ar, -er e -ir.",
+  "Usar verbos reflexivos como levantar-se y deitar-se.",
+  "Preguntar y decir la hora.",
+  "Nombrar los días y los momentos del día.",
+  "Decir con qué frecuencia haces las cosas."
+ ],
+ "learn": [
+  {
+   "id": "g-presente",
+   "kind": "grammar",
+   "title": "Presente de los verbos regulares",
+   "html": "<p>Los verbos terminan en <strong>-ar, -er</strong> o <strong>-ir</strong>. Se quita la terminación y se agrega la de cada persona. En Brasil casi solo se usan cuatro formas.</p><table><thead><tr><th>Persona</th><th>falar</th><th>comer</th><th>abrir</th></tr></thead><tbody><tr><td>eu</td><td><em>falo</em></td><td><em>como</em></td><td><em>abro</em></td></tr><tr><td>você / ele / ela / a gente</td><td><em>fala</em></td><td><em>come</em></td><td><em>abre</em></td></tr><tr><td>nós</td><td><em>falamos</em></td><td><em>comemos</em></td><td><em>abrimos</em></td></tr><tr><td>vocês / eles / elas</td><td><em>falam</em></td><td><em>comem</em></td><td><em>abrem</em></td></tr></tbody></table><p>La negación va antes del verbo: <em>Eu não trabalho no sábado.</em> Las formas del plural de 3.ª persona terminan en <strong>-m</strong>, no en -n.</p>",
+   "watch": [
+    {
+     "wrong": "Eles falan espanhol.",
+     "right": "Eles falam espanhol.",
+     "why": "La 3.ª persona plural termina en -m."
+    },
+    {
+     "wrong": "Eu trabajo aqui.",
+     "right": "Eu trabalho aqui.",
+     "why": "Se escribe con lh: trabalho."
+    },
+    {
+     "wrong": "Nós comimos agora.",
+     "right": "Nós comemos agora.",
+     "why": "En presente, comer hace comemos."
+    }
+   ]
+  },
+  {
+   "id": "g-reflexivos",
+   "kind": "grammar",
+   "title": "Verbos reflexivos de la rutina",
+   "html": "<p>Algunos verbos llevan un pronombre que se refiere al mismo sujeto. En el habla de Brasil va <strong>antes</strong> del verbo.</p><table><thead><tr><th>Persona</th><th>levantar-se</th><th>deitar-se</th></tr></thead><tbody><tr><td>eu</td><td><em>me levanto</em></td><td><em>me deito</em></td></tr><tr><td>você / ele / ela</td><td><em>se levanta</em></td><td><em>se deita</em></td></tr><tr><td>nós</td><td><em>nos levantamos</em></td><td><em>nos deitamos</em></td></tr><tr><td>vocês / eles</td><td><em>se levantam</em></td><td><em>se deitam</em></td></tr></tbody></table><p>Ojo: <em>acordar</em> (despertarse), <em>tomar banho</em> (bañarse) y <em>almoçar</em> (comer al mediodía) <strong>no</strong> llevan pronombre.</p>",
+   "watch": [
+    {
+     "wrong": "Eu me acordo às sete.",
+     "right": "Eu acordo às sete.",
+     "why": "Acordar no lleva pronombre."
+    },
+    {
+     "wrong": "Me levanto-me cedo.",
+     "right": "Eu me levanto cedo.",
+     "why": "Se usa un solo pronombre."
+    },
+    {
+     "wrong": "Eu me baño à noite.",
+     "right": "Eu tomo banho à noite.",
+     "why": "Bañarse es tomar banho."
+    }
+   ]
+  },
+  {
+   "id": "g-horas",
+   "kind": "grammar",
+   "title": "Preguntar y decir la hora",
+   "html": "<p>Se pregunta <em>Que horas são?</em> y para el horario de algo: <em>A que horas…?</em></p><table><thead><tr><th>Hora</th><th>En portugués</th></tr></thead><tbody><tr><td>1:00</td><td><em>É uma hora.</em></td></tr><tr><td>2:00</td><td><em>São duas horas.</em></td></tr><tr><td>8:30</td><td><em>São oito e meia.</em></td></tr><tr><td>3:15</td><td><em>São três e quinze.</em></td></tr><tr><td>9:50</td><td><em>São dez para as dez.</em></td></tr><tr><td>12:00</td><td><em>É meio-dia.</em></td></tr><tr><td>0:00</td><td><em>É meia-noite.</em></td></tr></tbody></table><p>Para decir «a las»: <strong>à uma, às duas, às oito</strong>; <em>ao meio-dia, à meia-noite</em>. Las partes del día: <em>de manhã, à tarde, à noite</em>.</p>",
+   "watch": [
+    {
+     "wrong": "São uma hora.",
+     "right": "É uma hora.",
+     "why": "Con la una se usa é."
+    },
+    {
+     "wrong": "São dois horas.",
+     "right": "São duas horas.",
+     "why": "Hora es femenino: duas."
+    },
+    {
+     "wrong": "Trabalho a las nove.",
+     "right": "Trabalho às nove.",
+     "why": "«A las» se dice às."
+    }
+   ]
+  },
+  {
+   "id": "g-frequencia",
+   "kind": "grammar",
+   "title": "Adverbios de frecuencia",
+   "html": "<table><thead><tr><th>Portugués</th><th>Español</th></tr></thead><tbody><tr><td><em>sempre</em></td><td>siempre</td></tr><tr><td><em>geralmente</em></td><td>generalmente</td></tr><tr><td><em>muitas vezes</em></td><td>muchas veces</td></tr><tr><td><em>às vezes</em></td><td>a veces</td></tr><tr><td><em>raramente</em></td><td>rara vez</td></tr><tr><td><em>nunca</em></td><td>nunca</td></tr></tbody></table><p>Normalmente van antes del verbo: <em>Eu sempre tomo café.</em> <em>Às vezes</em> puede ir al inicio. Con <em>nunca</em> antes del verbo no se agrega <em>não</em>: <em>Nunca como carne.</em></p><p><em>Todo dia</em> o <em>todos os dias</em> = todos los días.</p>",
+   "watch": [
+    {
+     "wrong": "A veces estudo à noite.",
+     "right": "Às vezes estudo à noite.",
+     "why": "Se escribe às vezes."
+    },
+    {
+     "wrong": "Eu não como nunca carne.",
+     "right": "Eu nunca como carne.",
+     "why": "Lo más natural es nunca antes del verbo."
+    },
+    {
+     "wrong": "Sempre yo trabalho.",
+     "right": "Eu sempre trabalho.",
+     "why": "«Yo» es eu; sempre va antes del verbo."
+    }
+   ]
+  },
+  {
+   "id": "v-rotina",
+   "kind": "vocab",
+   "title": "La rutina diaria",
+   "words": [
+    {
+     "id": "w-acordar",
+     "en": "acordar",
+     "es": "despertarse",
+     "example": "Acordo às seis."
+    },
+    {
+     "id": "w-levantar",
+     "en": "levantar-se",
+     "es": "levantarse",
+     "example": "Eu me levanto cedo."
+    },
+    {
+     "id": "w-banho",
+     "en": "tomar banho",
+     "es": "bañarse",
+     "example": "Tomo banho de manhã."
+    },
+    {
+     "id": "w-cafe-manha",
+     "en": "o café da manhã",
+     "es": "el desayuno",
+     "example": "O café da manhã é às sete."
+    },
+    {
+     "id": "w-tomar-cafe",
+     "en": "tomar café",
+     "es": "desayunar / tomar café",
+     "example": "Tomo café com a minha família."
+    },
+    {
+     "id": "w-escovar",
+     "en": "escovar os dentes",
+     "es": "cepillarse los dientes",
+     "example": "Escovo os dentes depois do café."
+    },
+    {
+     "id": "w-sair",
+     "en": "sair de casa",
+     "es": "salir de casa",
+     "example": "Saímos de casa às oito."
+    },
+    {
+     "id": "w-trabalhar",
+     "en": "trabalhar",
+     "es": "trabajar",
+     "example": "Ela trabalha num hospital."
+    },
+    {
+     "id": "w-estudar",
+     "en": "estudar",
+     "es": "estudiar",
+     "example": "Estudo português à noite."
+    },
+    {
+     "id": "w-almocar",
+     "en": "almoçar",
+     "es": "comer (al mediodía)",
+     "example": "Almoçamos ao meio-dia."
+    },
+    {
+     "id": "w-voltar",
+     "en": "voltar para casa",
+     "es": "regresar a casa",
+     "example": "Volto para casa às seis."
+    },
+    {
+     "id": "w-jantar",
+     "en": "jantar",
+     "es": "cenar",
+     "example": "A gente janta às oito."
+    },
+    {
+     "id": "w-assistir",
+     "en": "assistir à TV",
+     "es": "ver la tele",
+     "example": "Eles assistem à TV."
+    },
+    {
+     "id": "w-deitar",
+     "en": "deitar-se",
+     "es": "acostarse",
+     "example": "Eu me deito às onze."
+    },
+    {
+     "id": "w-dormir",
+     "en": "dormir",
+     "es": "dormir",
+     "example": "Ele dorme pouco."
+    },
+    {
+     "id": "w-cedo",
+     "en": "cedo",
+     "es": "temprano",
+     "example": "Acordo muito cedo."
+    },
+    {
+     "id": "w-tarde",
+     "en": "tarde",
+     "es": "tarde",
+     "example": "No domingo, acordo tarde."
+    }
+   ]
+  },
+  {
+   "id": "v-dias",
+   "kind": "vocab",
+   "title": "Días y momentos",
+   "words": [
+    {
+     "id": "w-segunda",
+     "en": "a segunda-feira",
+     "es": "el lunes",
+     "example": "Na segunda-feira eu trabalho."
+    },
+    {
+     "id": "w-terca",
+     "en": "a terça-feira",
+     "es": "el martes",
+     "example": "Tenho aula na terça-feira."
+    },
+    {
+     "id": "w-quarta",
+     "en": "a quarta-feira",
+     "es": "el miércoles",
+     "example": "Hoje é quarta-feira."
+    },
+    {
+     "id": "w-quinta",
+     "en": "a quinta-feira",
+     "es": "el jueves",
+     "example": "Na quinta, janto com os meus pais."
+    },
+    {
+     "id": "w-sexta",
+     "en": "a sexta-feira",
+     "es": "el viernes",
+     "example": "Sexta-feira é um bom dia."
+    },
+    {
+     "id": "w-sabado",
+     "en": "o sábado",
+     "es": "el sábado",
+     "example": "No sábado, acordo tarde."
+    },
+    {
+     "id": "w-domingo",
+     "en": "o domingo",
+     "es": "el domingo",
+     "example": "No domingo, almoço com a família."
+    },
+    {
+     "id": "w-semana",
+     "en": "a semana",
+     "es": "la semana",
+     "example": "A semana tem sete dias."
+    },
+    {
+     "id": "w-fim-semana",
+     "en": "o fim de semana",
+     "es": "el fin de semana",
+     "example": "No fim de semana, não trabalho."
+    },
+    {
+     "id": "w-hoje",
+     "en": "hoje",
+     "es": "hoy",
+     "example": "Hoje é domingo."
+    },
+    {
+     "id": "w-amanha",
+     "en": "amanhã",
+     "es": "mañana",
+     "example": "Amanhã é segunda."
+    },
+    {
+     "id": "w-manha",
+     "en": "de manhã",
+     "es": "por la mañana",
+     "example": "Estudo de manhã."
+    },
+    {
+     "id": "w-a-tarde",
+     "en": "à tarde",
+     "es": "por la tarde",
+     "example": "Trabalho à tarde."
+    },
+    {
+     "id": "w-a-noite",
+     "en": "à noite",
+     "es": "por la noche",
+     "example": "À noite, leio um pouco."
+    },
+    {
+     "id": "w-meio-dia",
+     "en": "o meio-dia",
+     "es": "el mediodía",
+     "example": "Almoço ao meio-dia."
+    }
+   ]
+  },
+  {
+   "id": "e-rotina",
+   "kind": "expressions",
+   "title": "Hablar de horarios y hábitos",
+   "html": "<table><thead><tr><th>Para…</th><th>Di…</th></tr></thead><tbody><tr><td>preguntar la hora</td><td><em>Que horas são?</em></td></tr><tr><td>preguntar un horario</td><td><em>A que horas você acorda?</em></td></tr><tr><td>preguntar el día</td><td><em>Que dia é hoje?</em></td></tr><tr><td>preguntar por hábitos</td><td><em>O que você faz no fim de semana?</em></td></tr><tr><td>decir la frecuencia</td><td><em>Geralmente estudo à noite.</em></td></tr><tr><td>indicar un periodo</td><td><em>Trabalho das nove às cinco.</em></td></tr><tr><td>reaccionar</td><td><em>Que cedo! / Eu também. / Eu não.</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Que horas é?",
+     "right": "Que horas são?",
+     "why": "Se pregunta en plural."
+    },
+    {
+     "wrong": "Eu tambien.",
+     "right": "Eu também.",
+     "why": "«También» es também."
+    },
+    {
+     "wrong": "O que você hace?",
+     "right": "O que você faz?",
+     "why": "Fazer: você faz."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Presente regular",
+   "instructions": "Escribe el verbo en presente.",
+   "topic": "g-presente",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Eu ___ (morar) em Recife.",
+     "answers": [
+      "moro"
+     ],
+     "explain": "eu: -o."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "A Ana ___ (trabalhar) num banco.",
+     "answers": [
+      "trabalha"
+     ],
+     "explain": "ela: -a."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Nós ___ (comer) às oito.",
+     "answers": [
+      "comemos"
+     ],
+     "explain": "nós: -emos."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Eles ___ (falar) português.",
+     "answers": [
+      "falam"
+     ],
+     "explain": "eles: -am."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Você ___ (abrir) a loja de manhã?",
+     "answers": [
+      "abre"
+     ],
+     "explain": "você: -e."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Os meninos ___ (beber) leite.",
+     "answers": [
+      "bebem"
+     ],
+     "explain": "plural: -em."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Vocês estudan muito.",
+     "answers": [
+      "Vocês estudam muito."
+     ],
+     "explain": "3.ª persona plural: -am."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Verbos reflexivos",
+   "instructions": "Completa o corrige.",
+   "topic": "g-reflexivos",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Eu ___ levanto às seis.",
+     "answers": [
+      "me"
+     ],
+     "explain": "eu me levanto."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Ele ___ deita tarde.",
+     "answers": [
+      "se"
+     ],
+     "explain": "ele se deita."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Nós ___ levantamos cedo.",
+     "answers": [
+      "nos"
+     ],
+     "explain": "nós nos levantamos."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Vocês se ___ (deitar) à meia-noite?",
+     "answers": [
+      "deitam"
+     ],
+     "explain": "vocês: deitam."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Eu ___ às sete, mas fico na cama.",
+     "options": [
+      "acordo",
+      "me acordo",
+      "acorda"
+     ],
+     "answer": 0,
+     "explain": "Acordar sin pronombre."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Ela me levanta às cinco.",
+     "answers": [
+      "Ela se levanta às cinco."
+     ],
+     "explain": "ela → se."
+    },
+    {
+     "id": "B7",
+     "type": "choice",
+     "prompt": "«Me baño por la mañana» es:",
+     "options": [
+      "Tomo banho de manhã.",
+      "Me banho de manhã.",
+      "Tomo baño de manhã."
+     ],
+     "answer": 0,
+     "explain": "tomar banho."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "La hora",
+   "instructions": "Elige o escribe la palabra que falta.",
+   "topic": "g-horas",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "1:00 →",
+     "options": [
+      "É uma hora.",
+      "São uma hora.",
+      "É um hora."
+     ],
+     "answer": 0,
+     "explain": "La una: é uma."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "2:00 →",
+     "options": [
+      "São duas horas.",
+      "São dois horas.",
+      "É duas horas."
+     ],
+     "answer": 0,
+     "explain": "Femenino y plural."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "8:30 → São oito e ___.",
+     "answers": [
+      "meia"
+     ],
+     "explain": "e meia = y media."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "12:00 → É ___.",
+     "answers": [
+      "meio-dia"
+     ],
+     "explain": "Mediodía."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "A aula começa ___ nove.",
+     "options": [
+      "às",
+      "as",
+      "à"
+     ],
+     "answer": 0,
+     "explain": "A las: às."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "9:45 → São quinze ___ as dez.",
+     "answers": [
+      "para"
+     ],
+     "explain": "Faltan quince para las diez."
+    },
+    {
+     "id": "C7",
+     "type": "choice",
+     "prompt": "Almoço ___ meio-dia.",
+     "options": [
+      "ao",
+      "à",
+      "às"
+     ],
+     "answer": 0,
+     "explain": "Meio-dia es masculino: ao."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "La rutina",
+   "instructions": "Escribe o elige la palabra correcta.",
+   "topic": "v-rotina",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "«Acordar» significa:",
+     "options": [
+      "despertarse",
+      "vestirse",
+      "acostarse"
+     ],
+     "answer": 0,
+     "explain": "Acordar = despertar."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "La comida del mediodía es:",
+     "options": [
+      "o almoço",
+      "o jantar",
+      "o café da manhã"
+     ],
+     "answer": 0,
+     "explain": "Almoço."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "De noite, a gente ___ (jantar) às oito.",
+     "answers": [
+      "janta"
+     ],
+     "explain": "a gente: 3.ª singular."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Depois de comer, eu escovo os ___.",
+     "answers": [
+      "dentes"
+     ],
+     "explain": "Dientes."
+    },
+    {
+     "id": "D5",
+     "type": "choice",
+     "prompt": "«Desayuno» es:",
+     "options": [
+      "o café da manhã",
+      "o jantar",
+      "o lanche da noite"
+     ],
+     "answer": 0,
+     "explain": "Café da manhã."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Às onze eu me deito e ___ (dormir) até as sete.",
+     "answers": [
+      "durmo"
+     ],
+     "explain": "dormir es irregular: eu durmo."
+    },
+    {
+     "id": "D7",
+     "type": "choice",
+     "prompt": "O contrário de «cedo» é:",
+     "options": [
+      "tarde",
+      "nunca",
+      "sempre"
+     ],
+     "answer": 0,
+     "explain": "cedo / tarde."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Días de la semana",
+   "instructions": "Completa con el día o la expresión.",
+   "topic": "v-dias",
+   "items": [
+    {
+     "id": "E1",
+     "type": "gap",
+     "prompt": "Depois de domingo vem a ___.",
+     "answers": [
+      "segunda-feira",
+      "segunda"
+     ],
+     "explain": "Lunes."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Antes de sábado vem a ___.",
+     "answers": [
+      "sexta-feira",
+      "sexta"
+     ],
+     "explain": "Viernes."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "Entre terça e quinta está a ___.",
+     "answers": [
+      "quarta-feira",
+      "quarta"
+     ],
+     "explain": "Miércoles."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "«Jueves» é:",
+     "options": [
+      "quinta-feira",
+      "quarta-feira",
+      "sexta-feira"
+     ],
+     "answer": 0,
+     "explain": "Quinta."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "___ sábado, não trabalho.",
+     "options": [
+      "No",
+      "Na",
+      "Em o"
+     ],
+     "answer": 0,
+     "explain": "O sábado → no sábado."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "___ segunda-feira, tenho aula.",
+     "options": [
+      "Na",
+      "No",
+      "Em a"
+     ],
+     "answer": 0,
+     "explain": "Feminino: na."
+    },
+    {
+     "id": "E7",
+     "type": "gap",
+     "prompt": "Hoje é sábado. ___ é domingo.",
+     "answers": [
+      "Amanhã"
+     ],
+     "explain": "Mañana = amanhã."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Frecuencia y hábitos",
+   "instructions": "Completa o corrige.",
+   "topic": "g-frequencia",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "«Siempre» é:",
+     "options": [
+      "sempre",
+      "siempre",
+      "nunca"
+     ],
+     "answer": 0,
+     "explain": "sempre."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Às ___ eu estudo na biblioteca.",
+     "answers": [
+      "vezes"
+     ],
+     "explain": "às vezes = a veces."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "Ele é vegetariano: ___ come carne.",
+     "options": [
+      "nunca",
+      "sempre",
+      "geralmente"
+     ],
+     "answer": 0,
+     "explain": "Nunca."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Eu trabalho todos os ___, de segunda a sexta e também no fim de semana.",
+     "answers": [
+      "dias"
+     ],
+     "explain": "todos os dias."
+    },
+    {
+     "id": "F5",
+     "type": "fix",
+     "prompt": "A veces nós jantamos fora.",
+     "answers": [
+      "Às vezes nós jantamos fora.",
+      "Às vezes jantamos fora.",
+      "Nós às vezes jantamos fora."
+     ],
+     "explain": "às vezes."
+    },
+    {
+     "id": "F6",
+     "type": "fix",
+     "prompt": "Eu nunca não bebo café.",
+     "answers": [
+      "Eu nunca bebo café.",
+      "Nunca bebo café.",
+      "Eu não bebo café nunca.",
+      "Não bebo café nunca."
+     ],
+     "explain": "No se ponen dos negaciones antes del verbo."
+    },
+    {
+     "id": "F7",
+     "type": "choice",
+     "prompt": "«Raramente» significa:",
+     "options": [
+      "rara vez",
+      "de manera extraña",
+      "a menudo"
+     ],
+     "answer": 0,
+     "explain": "Poca frecuencia."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Ordena las palabras para formar la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "horas",
+      "que",
+      "são"
+     ],
+     "answers": [
+      "Que horas são?",
+      "São que horas?"
+     ],
+     "explain": "Pregunta por la hora."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "me",
+      "eu",
+      "cedo",
+      "levanto"
+     ],
+     "answers": [
+      "Eu me levanto cedo.",
+      "Cedo eu me levanto."
+     ],
+     "explain": "Pronombre antes del verbo."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "horas",
+      "que",
+      "a",
+      "você",
+      "acorda"
+     ],
+     "answers": [
+      "A que horas você acorda?",
+      "Você acorda a que horas?"
+     ],
+     "explain": "A que horas…?"
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "sempre",
+      "café",
+      "tomo",
+      "eu"
+     ],
+     "answers": [
+      "Eu sempre tomo café.",
+      "Eu tomo café sempre.",
+      "Sempre eu tomo café."
+     ],
+     "explain": "Frecuencia antes del verbo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "trabalha",
+      "ela",
+      "à",
+      "tarde"
+     ],
+     "answers": [
+      "Ela trabalha à tarde.",
+      "À tarde ela trabalha."
+     ],
+     "explain": "à tarde."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "dia",
+      "é",
+      "que",
+      "hoje"
+     ],
+     "answers": [
+      "Que dia é hoje?",
+      "Hoje é que dia?"
+     ],
+     "explain": "Pregunta por el día."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al portugués",
+   "instructions": "Escribe la frase en portugués.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Me levanto a las siete.",
+     "answers": [
+      "Eu me levanto às sete.",
+      "Me levanto às sete.",
+      "Levanto às sete.",
+      "Eu levanto às sete.",
+      "Eu me levanto às 7."
+     ],
+     "explain": "às sete."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "¿Qué hora es?",
+     "answers": [
+      "Que horas são?"
+     ],
+     "explain": "En plural."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Nosotros vivimos en Curitiba.",
+     "answers": [
+      "Nós moramos em Curitiba.",
+      "Moramos em Curitiba.",
+      "A gente mora em Curitiba.",
+      "Nós vivemos em Curitiba.",
+      "Vivemos em Curitiba.",
+      "A gente vive em Curitiba."
+     ],
+     "explain": "morar o viver."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Ella nunca desayuna.",
+     "answers": [
+      "Ela nunca toma café da manhã.",
+      "Ela nunca toma café."
+     ],
+     "explain": "tomar café da manhã."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "El sábado no trabajo.",
+     "answers": [
+      "No sábado eu não trabalho.",
+      "No sábado não trabalho.",
+      "Eu não trabalho no sábado.",
+      "Não trabalho no sábado."
+     ],
+     "explain": "no sábado."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Ellos cenan a las ocho.",
+     "answers": [
+      "Eles jantam às oito.",
+      "Eles jantam às 8."
+     ],
+     "explain": "jantar."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Repasa la unidad y las anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Eu ___ (ter) aula às terças.",
+     "answers": [
+      "tenho"
+     ],
+     "explain": "ter: eu tenho."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "A minha irmã ___ (ser) professora e trabalha de manhã.",
+     "answers": [
+      "é"
+     ],
+     "explain": "ser: ela é."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "O meu pai ___ às cinco.",
+     "options": [
+      "se levanta",
+      "me levanto",
+      "se levantam"
+     ],
+     "answer": 0,
+     "explain": "O meu pai → se levanta."
+    },
+    {
+     "id": "M4",
+     "type": "fix",
+     "prompt": "Os meus filhos comen às duas.",
+     "answers": [
+      "Os meus filhos comem às duas.",
+      "Os meus filhos almoçam às duas."
+     ],
+     "explain": "3.ª plural: -m."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Que horas são? — ___ duas e meia.",
+     "answers": [
+      "São"
+     ],
+     "explain": "Plural: são."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "Quantos anos ___ a sua mãe?",
+     "options": [
+      "tem",
+      "têm",
+      "é"
+     ],
+     "answer": 0,
+     "explain": "Edad con ter, en singular."
+    },
+    {
+     "id": "M7",
+     "type": "fix",
+     "prompt": "Nós estudamos português los sábados.",
+     "answers": [
+      "Nós estudamos português aos sábados.",
+      "Nós estudamos português nos sábados.",
+      "Estudamos português aos sábados."
+     ],
+     "explain": "aos / nos sábados."
+    },
+    {
+     "id": "M8",
+     "type": "choice",
+     "prompt": "Eles ___ dois filhos e moram em Belém.",
+     "options": [
+      "têm",
+      "tem",
+      "são"
+     ],
+     "answer": 0,
+     "explain": "eles têm."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Describe tu día entre semana (30 a 60 palabras), con horas.",
+   "targets": [
+    "presente",
+    "reflexivos",
+    "la hora"
+   ],
+   "checklist": [
+    "Al menos tres verbos en presente",
+    "Un verbo reflexivo",
+    "Dos horas",
+    "Un momento del día (de manhã, à tarde, à noite)",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "Eu acordo às seis e me levanto logo. Tomo banho e tomo café da manhã. Saio de casa às sete e meia. Trabalho das oito às cinco. À noite, janto com a minha família e me deito às onze."
+  },
+  {
+   "id": "W2",
+   "prompt": "Cuenta qué haces el fin de semana (30 a 60 palabras) y con qué frecuencia.",
+   "targets": [
+    "frecuencia",
+    "días",
+    "presente"
+   ],
+   "checklist": [
+    "Menciona sábado y domingo",
+    "Usa dos adverbios de frecuencia",
+    "Verbos en presente",
+    "Di con quién pasas el tiempo",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "No sábado, geralmente acordo tarde. De manhã, estudo um pouco e à tarde encontro os meus amigos. Às vezes comemos num restaurante. No domingo, sempre almoço com os meus pais. Nunca trabalho no domingo. À noite, assisto à TV."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "A rotina da Beatriz",
+   "intro": "Lee cómo es un día de Beatriz y responde.",
+   "paragraphs": [
+    "Beatriz tem vinte e seis anos e mora em Florianópolis. Ela é enfermeira e trabalha num hospital. De segunda a sexta, ela acorda às cinco e meia. Que cedo! O hospital fica longe e ela vai de ônibus.",
+    "Primeiro, ela toma banho. Depois, toma café da manhã: pão, fruta e café com leite. Às seis e meia, sai de casa. Ela começa a trabalhar às sete e almoça ao meio-dia com as colegas.",
+    "Às quatro da tarde, Beatriz volta para casa. Às vezes ela corre na praia. À noite, janta com o marido, assiste a uma série e se deita às dez.",
+    "No fim de semana, a rotina é diferente. Ela nunca acorda cedo. No sábado, limpa a casa e faz compras. No domingo, visita a família e almoça com os pais."
+   ],
+   "glossary": [
+    {
+     "en": "o hospital",
+     "es": "el hospital"
+    },
+    {
+     "en": "primeiro",
+     "es": "primero"
+    },
+    {
+     "en": "depois",
+     "es": "después"
+    },
+    {
+     "en": "o pão",
+     "es": "el pan"
+    },
+    {
+     "en": "correr",
+     "es": "correr"
+    },
+    {
+     "en": "a praia",
+     "es": "la playa"
+    },
+    {
+     "en": "a série",
+     "es": "la serie"
+    },
+    {
+     "en": "limpar",
+     "es": "limpiar"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "A que horas a Beatriz acorda na segunda?",
+     "options": [
+      "Às cinco e meia",
+      "Às seis e meia",
+      "Às sete"
+     ],
+     "answer": 0,
+     "explain": "Acorda às cinco e meia."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Ela trabalha numa escola.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Trabalha num hospital."
+    },
+    {
+     "id": "R3",
+     "type": "gap",
+     "prompt": "Ela almoça ao ___ com as colegas.",
+     "answers": [
+      "meio-dia"
+     ],
+     "explain": "Ao meio-dia."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "À tarde, às vezes ela:",
+     "options": [
+      "corre na praia",
+      "estuda inglês",
+      "limpa a casa"
+     ],
+     "answer": 0,
+     "explain": "Corre na praia."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Ela se deita às dez.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Correcto."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "No domingo, a Beatriz:",
+     "options": [
+      "visita a família",
+      "trabalha",
+      "limpa a casa"
+     ],
+     "answer": 0,
+     "explain": "Visita a família."
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "Ella nunca se despierta temprano.",
+     "answers": [
+      "Ela nunca acorda cedo."
+     ],
+     "explain": "acordar cedo."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Vamos estudar juntos?",
+   "intro": "Pedro y Mariana buscan una hora para estudiar. Escucha y responde.",
+   "lines": [
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Pedro, vamos estudar juntos esta semana?"
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Vamos! Que dia você pode?"
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Terça de manhã é bom para você?"
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Não, de manhã eu trabalho."
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "E à tarde?"
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Na terça à tarde tenho aula de inglês."
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Então quinta à noite."
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Quinta está ótimo. A que horas?"
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Às sete e meia."
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Hum, eu janto às sete. Pode ser às oito?"
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Pode. Às oito na minha casa."
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Combinado! Até quinta."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "O que o Pedro faz na terça de manhã?",
+     "options": [
+      "Trabalha",
+      "Estuda inglês",
+      "Dorme"
+     ],
+     "answer": 0,
+     "explain": "De manhã eu trabalho."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Na terça à tarde, o Pedro tem aula de:",
+     "options": [
+      "inglês",
+      "português",
+      "matemática"
+     ],
+     "answer": 0,
+     "explain": "Aula de inglês."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Eles vão estudar na:",
+     "options": [
+      "quinta à noite",
+      "terça à noite",
+      "sexta à tarde"
+     ],
+     "answer": 0,
+     "explain": "Quinta."
+    },
+    {
+     "id": "L4",
+     "type": "gap",
+     "prompt": "O Pedro janta às ___.",
+     "answers": [
+      "sete",
+      "7"
+     ],
+     "explain": "Janta às sete."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Eles vão estudar às:",
+     "options": [
+      "oito",
+      "sete e meia",
+      "nove"
+     ],
+     "answer": 0,
+     "explain": "Pode ser às oito."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Eles vão estudar na casa do Pedro.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Na casa da Mariana."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Que dia você pode?",
+     "answers": [
+      "Que dia você pode?"
+     ],
+     "explain": "Pregunta por el día."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "De manhã eu trabalho.",
+     "answers": [
+      "De manhã eu trabalho."
+     ],
+     "explain": "Momento del día."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "A que horas?",
+     "answers": [
+      "A que horas?"
+     ],
+     "explain": "Pregunta por la hora."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Eu janto às sete.",
+     "answers": [
+      "Eu janto às sete."
+     ],
+     "explain": "Hábito."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta a qué hora haces tres cosas en un día normal.",
+     "questions": [
+      "A que horas você acorda?",
+      "A que horas você almoça?",
+      "A que horas você se deita?"
+     ],
+     "model": "Acordo às sete, almoço às duas e me deito às onze e meia.",
+     "checklist": [
+      "Usaste «às» con las horas",
+      "Verbos en 1.ª persona"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Di qué haces el fin de semana.",
+     "questions": [
+      "O que você faz no sábado?",
+      "E no domingo?"
+     ],
+     "model": "No sábado eu estudo e encontro os meus amigos. No domingo, geralmente almoço com a família.",
+     "checklist": [
+      "Usaste «no sábado / no domingo»",
+      "Un adverbio de frecuencia"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Di la hora en distintos momentos.",
+     "questions": [
+      "Que horas são agora?",
+      "Que dia é hoje?"
+     ],
+     "model": "São três e meia. Hoje é quarta-feira.",
+     "checklist": [
+      "Usaste «são» o «é» correctamente",
+      "Dijiste el día de la semana"
+     ]
+    }
+   ],
+   "repeat": [
+    "Que horas são?",
+    "São oito e meia.",
+    "Eu me levanto cedo.",
+    "Às vezes janto tarde.",
+    "Segunda-feira e sexta-feira.",
+    "De manhã, à tarde e à noite."
+   ]
+  }
+ }
+}

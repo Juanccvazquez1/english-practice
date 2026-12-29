@@ -1,0 +1,1435 @@
+{
+ "id": "pt-b2-06",
+ "level": "B2",
+ "n": 6,
+ "title": "Carreiras",
+ "goals": [
+  "Redactar un correo formal de principio a fin.",
+  "Usar la preposición correcta con verbos como assistir, preferir, obedecer y lembrar-se.",
+  "Aplicar las reglas esenciales de la crase.",
+  "Hablar de trabajo remoto y de liderazgo.",
+  "Desenvolverte en una reunión en línea."
+ ],
+ "learn": [
+  {
+   "id": "g-regencia",
+   "kind": "grammar",
+   "title": "Regencia verbal: qué preposición pide cada verbo",
+   "html": "<p>En la norma culta cada verbo pide su preposición, y no siempre coincide con el español.</p><table><thead><tr><th>En español…</th><th>En portugués…</th></tr></thead><tbody><tr><td>ver (una junta, una película)</td><td><em>assistir <strong>a</strong>: assisti à reunião / ao filme</em></td></tr><tr><td>obedecer las reglas</td><td><em>obedecer <strong>a</strong>: obedecer ao regulamento</em></td></tr><tr><td>preferir esto que aquello</td><td><em>preferir X <strong>a</strong> Y: prefiro o e-mail ao telefone</em></td></tr><tr><td>acordarse de</td><td><em>lembrar-se <strong>de</strong></em> (o <em>lembrar</em> algo, sin preposición)</td></tr><tr><td>olvidarse de</td><td><em>esquecer-se <strong>de</strong></em> (o <em>esquecer</em> algo)</td></tr><tr><td>llegar a</td><td><em>chegar <strong>a</strong></em> (coloquial: <em>chegar em</em>)</td></tr><tr><td>vivir en</td><td><em>morar <strong>em</strong></em></td></tr><tr><td>contestar un correo</td><td><em>responder <strong>a</strong>: respondi ao e-mail</em></td></tr><tr><td>participar en</td><td><em>participar <strong>de</strong>: participo da equipe</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Assisti o treinamento ontem.",
+     "right": "Assisti ao treinamento ontem.",
+     "why": "assistir en el sentido de ver pide a (en el habla informal se omite, pero no en un texto formal)."
+    },
+    {
+     "wrong": "Prefiro trabalhar em casa do que no escritório.",
+     "right": "Prefiro trabalhar em casa a trabalhar no escritório.",
+     "why": "preferir X a Y; nada de do que."
+    },
+    {
+     "wrong": "Ela participa em um projeto novo.",
+     "right": "Ela participa de um projeto novo.",
+     "why": "En Brasil: participar de."
+    }
+   ]
+  },
+  {
+   "id": "g-crase",
+   "kind": "grammar",
+   "title": "La crase: à, às, àquele",
+   "html": "<p>La <strong>crase</strong> es la unión de la preposición <em>a</em> con el artículo <em>a/as</em> (o con <em>aquele, aquela</em>): se escribe con acento grave.</p><table><thead><tr><th>Lleva crase</th><th>No lleva crase</th></tr></thead><tbody><tr><td>ante femenino con artículo: <em>Fui à empresa.</em></td><td>ante masculino: <em>Fui ao banco.</em> / <em>a pé</em></td></tr><tr><td>horas: <em>às nove</em></td><td>ante verbo: <em>começou a chover</em></td></tr><tr><td>locuciones femeninas: <em>à tarde, à noite, às vezes, à disposição</em></td><td>ante <em>você, ele, ela, uma</em>: <em>Escrevi a você.</em></td></tr><tr><td><em>àquele, àquela</em>: <em>Refiro-me àquele projeto.</em></td><td>ante <em>a</em> singular + plural: <em>a reuniões</em></td></tr></tbody></table><p>Truco: cambia la palabra femenina por una masculina. Si aparece <em>ao</em>, hay crase: <em>fui ao escritório → fui à empresa</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Enviei o relatório à o diretor.",
+     "right": "Enviei o relatório ao diretor.",
+     "why": "Con masculino: a + o = ao."
+    },
+    {
+     "wrong": "Estou à disposição para responder à perguntas.",
+     "right": "Estou à disposição para responder a perguntas.",
+     "why": "a singular + sustantivo plural: no hay artículo, no hay crase."
+    },
+    {
+     "wrong": "A reunião começa as três.",
+     "right": "A reunião começa às três.",
+     "why": "Las horas llevan crase."
+    }
+   ]
+  },
+  {
+   "id": "g-formal",
+   "kind": "grammar",
+   "title": "Correo y carta formal",
+   "html": "<p>En un mensaje profesional usa <em>o senhor / a senhora</em> (con verbo en 3.ª persona), evita diminutivos y gíria, y respeta esta estructura.</p><table><thead><tr><th>Parte</th><th>Fórmulas</th></tr></thead><tbody><tr><td>Saludo</td><td><em>Prezado Senhor Lima, / Prezada Senhora Souza, / Prezados,</em></td></tr><tr><td>Motivo</td><td><em>Escrevo para… / Venho solicitar… / Em resposta ao seu e-mail, …</em></td></tr><tr><td>Adjuntos</td><td><em>Segue anexo o currículo. / Seguem anexas as planilhas.</em> (<em>anexo</em> concuerda)</td></tr><tr><td>Petición</td><td><em>Gostaria de saber se… / Solicito, por gentileza, …</em></td></tr><tr><td>Cierre</td><td><em>Fico à disposição. / Aguardo seu retorno.</em></td></tr><tr><td>Despedida</td><td><em>Atenciosamente, / Cordialmente,</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Estimado señor, le escribo para…",
+     "right": "Prezado Senhor, escrevo para…",
+     "why": "Ni señor ni le: senhor, escrevo."
+    },
+    {
+     "wrong": "Seguem anexo os documentos.",
+     "right": "Seguem anexos os documentos.",
+     "why": "anexo concuerda con lo que adjuntas."
+    }
+   ]
+  },
+  {
+   "id": "v-remoto",
+   "kind": "vocab",
+   "title": "Trabajo remoto y oficina",
+   "words": [
+    {
+     "id": "w-teletrabalho",
+     "en": "o teletrabalho",
+     "es": "el teletrabajo",
+     "example": "O teletrabalho cresceu muito."
+    },
+    {
+     "id": "w-escritorio",
+     "en": "o escritório",
+     "es": "la oficina",
+     "example": "Vou ao escritório duas vezes por semana."
+    },
+    {
+     "id": "w-reuniao",
+     "en": "a reunião",
+     "es": "la junta",
+     "example": "A reunião foi remarcada."
+    },
+    {
+     "id": "w-prazo",
+     "en": "o prazo",
+     "es": "la fecha límite, el plazo",
+     "example": "O prazo termina na sexta."
+    },
+    {
+     "id": "w-anexo",
+     "en": "o anexo",
+     "es": "el archivo adjunto",
+     "example": "Não consigo abrir o anexo."
+    },
+    {
+     "id": "w-chefe",
+     "en": "o chefe / a chefe",
+     "es": "el jefe",
+     "example": "Minha chefe aprovou o pedido."
+    },
+    {
+     "id": "w-colega",
+     "en": "o colega / a colega",
+     "es": "el compañero de trabajo",
+     "example": "Os colegas me ajudaram."
+    },
+    {
+     "id": "w-tarefa",
+     "en": "a tarefa",
+     "es": "la tarea",
+     "example": "Terminei a tarefa antes do prazo."
+    },
+    {
+     "id": "w-rotina",
+     "en": "a rotina",
+     "es": "la rutina",
+     "example": "Minha rotina mudou bastante."
+    },
+    {
+     "id": "w-conexao",
+     "en": "a conexão",
+     "es": "la conexión",
+     "example": "A conexão caiu no meio da chamada."
+    },
+    {
+     "id": "w-jornada",
+     "en": "a jornada",
+     "es": "la jornada laboral",
+     "example": "A jornada é de oito horas."
+    },
+    {
+     "id": "w-pausa",
+     "en": "a pausa",
+     "es": "la pausa, el descanso",
+     "example": "Faça uma pausa a cada duas horas."
+    },
+    {
+     "id": "w-agendar",
+     "en": "agendar",
+     "es": "programar (una cita)",
+     "example": "Podemos agendar uma chamada?"
+    },
+    {
+     "id": "w-remarcar",
+     "en": "remarcar",
+     "es": "reprogramar",
+     "example": "Precisei remarcar a reunião."
+    }
+   ]
+  },
+  {
+   "id": "v-lideranca",
+   "kind": "vocab",
+   "title": "Carrera y liderazgo",
+   "words": [
+    {
+     "id": "w-carreira",
+     "en": "a carreira",
+     "es": "la carrera profesional",
+     "example": "Ela quer mudar de carreira."
+    },
+    {
+     "id": "w-vaga",
+     "en": "a vaga",
+     "es": "la vacante",
+     "example": "Há uma vaga na área de vendas."
+    },
+    {
+     "id": "w-candidato",
+     "en": "o candidato / a candidata",
+     "es": "el candidato",
+     "example": "O candidato enviou o currículo."
+    },
+    {
+     "id": "w-lideranca",
+     "en": "a liderança",
+     "es": "el liderazgo",
+     "example": "A liderança exige escuta."
+    },
+    {
+     "id": "w-equipe",
+     "en": "a equipe",
+     "es": "el equipo",
+     "example": "A equipe tem seis pessoas."
+    },
+    {
+     "id": "w-meta",
+     "en": "a meta",
+     "es": "la meta, el objetivo",
+     "example": "Alcançamos a meta do mês."
+    },
+    {
+     "id": "w-promocao",
+     "en": "a promoção",
+     "es": "el ascenso",
+     "example": "Ele recebeu uma promoção."
+    },
+    {
+     "id": "w-salario",
+     "en": "o salário",
+     "es": "el sueldo",
+     "example": "O salário é compatível com o cargo."
+    },
+    {
+     "id": "w-cargo",
+     "en": "o cargo",
+     "es": "el puesto",
+     "example": "Ela assumiu o cargo de gerente."
+    },
+    {
+     "id": "w-retorno",
+     "en": "o retorno",
+     "es": "la respuesta, la retroalimentación",
+     "example": "Aguardo seu retorno."
+    },
+    {
+     "id": "w-confianca",
+     "en": "a confiança",
+     "es": "la confianza",
+     "example": "A confiança se constrói aos poucos."
+    },
+    {
+     "id": "w-delegar",
+     "en": "delegar",
+     "es": "delegar",
+     "example": "Um bom líder sabe delegar."
+    },
+    {
+     "id": "w-demitir",
+     "en": "demitir-se",
+     "es": "renunciar",
+     "example": "Ele decidiu se demitir."
+    }
+   ]
+  },
+  {
+   "id": "e-email",
+   "kind": "expressions",
+   "title": "Frases útiles en reuniones y correos",
+   "html": "<table><thead><tr><th>Situación</th><th>Frase</th></tr></thead><tbody><tr><td>Pedir la palabra</td><td><em>Posso fazer uma observação?</em></td></tr><tr><td>Problema técnico</td><td><em>Vocês estão me ouvindo?</em></td></tr><tr><td>Micrófono</td><td><em>Seu microfone está desligado.</em></td></tr><tr><td>Pedir que repitan</td><td><em>Poderia repetir, por gentileza?</em></td></tr><tr><td>Acordar</td><td><em>Então, fica combinado.</em></td></tr><tr><td>Recordar</td><td><em>Só para lembrar, o prazo é amanhã.</em></td></tr><tr><td>Agradecer</td><td><em>Agradeço desde já.</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Fica combinado, entonces.",
+     "right": "Então, fica combinado.",
+     "why": "entonces = então."
+    },
+    {
+     "wrong": "Desde já, gracias pela atenção.",
+     "right": "Desde já, agradeço a atenção.",
+     "why": "Gracias es obrigado; en un correo: agradeço."
+    }
+   ]
+  },
+  {
+   "id": "s-homofonos",
+   "kind": "strategy",
+   "title": "Ortografía: há, a, à y otros homófonos",
+   "html": "<p>Suenan igual, pero significan cosas distintas.</p><table><thead><tr><th>Forma</th><th>Uso</th></tr></thead><tbody><tr><td><em>há</em></td><td>hace (tiempo pasado) o hay: <em>Trabalho aqui há dois anos. Há vagas.</em></td></tr><tr><td><em>a</em></td><td>artículo, preposición o tiempo futuro: <em>daqui a dois anos</em></td></tr><tr><td><em>à</em></td><td>crase: <em>à tarde</em></td></tr><tr><td><em>sessão</em></td><td>sesión: <em>sessão de treinamento</em></td></tr><tr><td><em>seção</em></td><td>sección: <em>seção de vendas</em></td></tr><tr><td><em>cessão</em></td><td>cesión: <em>cessão de direitos</em></td></tr></tbody></table><p><em>há, a, à</em> suenan [a]; <em>sessão, seção, cessão</em> se pronuncian con [s] y <em>-ão</em> nasal (<em>sessão</em> y <em>seção</em> suenan igual: [se-SÃU]).</p>",
+   "watch": [
+    {
+     "wrong": "Trabalho nesta empresa a três anos.",
+     "right": "Trabalho nesta empresa há três anos.",
+     "why": "Tiempo transcurrido = há."
+    },
+    {
+     "wrong": "A reunião é daqui há uma hora.",
+     "right": "A reunião é daqui a uma hora.",
+     "why": "Tiempo futuro = a."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "La preposición correcta",
+   "instructions": "Completa con la preposición (contraída si hace falta).",
+   "topic": "g-regencia",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Ontem assisti ___ treinamento sobre segurança. (a + o)",
+     "answers": [
+      "ao"
+     ],
+     "explain": "assistir a."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Todos os funcionários devem obedecer ___ regulamento. (a + o)",
+     "answers": [
+      "ao"
+     ],
+     "explain": "obedecer a."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Prefiro o trabalho remoto ___ presencial. (a + o)",
+     "answers": [
+      "ao"
+     ],
+     "explain": "preferir X a Y."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Não me lembro ___ senha do sistema. (de + a)",
+     "answers": [
+      "da"
+     ],
+     "explain": "lembrar-se de."
+    },
+    {
+     "id": "A5",
+     "type": "fix",
+     "prompt": "Ela se esqueceu a reunião das dez.",
+     "answers": [
+      "Ela se esqueceu da reunião das dez.",
+      "Ela esqueceu a reunião das dez."
+     ],
+     "explain": "esquecer-se de, o esquecer sin pronombre ni preposición."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "Participo ___ um projeto de liderança.",
+     "options": [
+      "de",
+      "em que",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "participar de."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Prefiro escrever do que telefonar.",
+     "answers": [
+      "Prefiro escrever a telefonar."
+     ],
+     "explain": "preferir A a B."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "¿Con crase o sin crase?",
+   "instructions": "Elige la forma correcta.",
+   "topic": "g-crase",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "Enviei o currículo ___ empresa.",
+     "options": [
+      "a",
+      "à",
+      "há"
+     ],
+     "answer": 1,
+     "explain": "a + a empresa = à."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "A reunião será ___ quatorze horas.",
+     "options": [
+      "as",
+      "às",
+      "hás"
+     ],
+     "answer": 1,
+     "explain": "Horas → crase."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "Começamos ___ trabalhar em casa em março.",
+     "options": [
+      "à",
+      "a",
+      "há"
+     ],
+     "answer": 1,
+     "explain": "Ante verbo no hay crase."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "Refiro-me ___ relatório que você mandou.",
+     "options": [
+      "àquele",
+      "a aquele",
+      "há aquele"
+     ],
+     "answer": 0,
+     "explain": "a + aquele = àquele."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Escrevo ___ você para confirmar a data.",
+     "options": [
+      "à",
+      "ao",
+      "a"
+     ],
+     "answer": 2,
+     "explain": "Ante você no hay crase."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Fico a disposição para uma entrevista.",
+     "answers": [
+      "Fico à disposição para uma entrevista."
+     ],
+     "explain": "à disposição lleva crase."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Entreguei o documento à o gerente.",
+     "answers": [
+      "Entreguei o documento ao gerente."
+     ],
+     "explain": "Masculino: ao."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Escribe como profesional",
+   "instructions": "Completa las fórmulas formales.",
+   "topic": "g-formal",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "___ Senhora Almeida,",
+     "options": [
+      "Querida amiga",
+      "Estimada señora",
+      "Prezada"
+     ],
+     "answer": 2,
+     "explain": "Saludo formal habitual."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Segue ___ o meu currículo. (anexo)",
+     "answers": [
+      "anexo"
+     ],
+     "explain": "Concuerda con o currículo."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Seguem ___ as planilhas solicitadas. (anexo)",
+     "answers": [
+      "anexas"
+     ],
+     "explain": "Concuerda con as planilhas."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "Para cerrar un correo formal: \"___,\"",
+     "options": [
+      "Beijos",
+      "Valeu",
+      "Atenciosamente"
+     ],
+     "answer": 2,
+     "explain": "Despedida formal."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Em resposta ___ seu e-mail, informo que a vaga continua aberta. (a + o)",
+     "answers": [
+      "ao"
+     ],
+     "explain": "em resposta a."
+    },
+    {
+     "id": "C6",
+     "type": "choice",
+     "prompt": "Gostaria de saber se ___ senhor pode me atender na terça.",
+     "options": [
+      "el",
+      "o",
+      "à"
+     ],
+     "answer": 1,
+     "explain": "o senhor."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Aguardo su retorno.",
+     "answers": [
+      "Aguardo seu retorno.",
+      "Aguardo o seu retorno.",
+      "Aguardo o retorno do senhor.",
+      "Aguardo o retorno da senhora."
+     ],
+     "explain": "su = seu."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Vocabulario de la oficina",
+   "instructions": "Completa con la palabra adecuada.",
+   "topic": "v-remoto",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "O ___ para entregar o relatório termina amanhã.",
+     "options": [
+      "prazo",
+      "plazo",
+      "pausa"
+     ],
+     "answer": 0,
+     "explain": "fecha límite = prazo."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Trabalho em casa três dias e vou ao ___ dois. (oficina)",
+     "answers": [
+      "escritório"
+     ],
+     "explain": "o escritório; a oficina es un taller."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "A ___ caiu e perdi metade da chamada.",
+     "options": [
+      "jornada",
+      "tarefa",
+      "conexão"
+     ],
+     "answer": 2,
+     "explain": "a conexão."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Podemos ___ uma chamada para quinta? (programar)",
+     "answers": [
+      "agendar",
+      "marcar"
+     ],
+     "explain": "agendar / marcar."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Não consigo abrir o ___ do seu e-mail. (adjunto)",
+     "answers": [
+      "anexo"
+     ],
+     "explain": "o anexo."
+    },
+    {
+     "id": "D6",
+     "type": "fix",
+     "prompt": "A reunião foi muito largo.",
+     "answers": [
+      "A reunião foi muito longa.",
+      "A reunião foi muito comprida.",
+      "A reunião foi longa demais."
+     ],
+     "explain": "largo = ancho; largo en español = longo/comprido, y reunião es femenino."
+    },
+    {
+     "id": "D7",
+     "type": "choice",
+     "prompt": "Precisei ___ a reunião porque a chefe viajou.",
+     "options": [
+      "acordar",
+      "tirar",
+      "remarcar"
+     ],
+     "answer": 2,
+     "explain": "reprogramar = remarcar."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Carrera y liderazgo",
+   "instructions": "Vocabulario de crecimiento profesional.",
+   "topic": "v-lideranca",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "A empresa abriu uma ___ na área de marketing.",
+     "options": [
+      "vaga",
+      "vacante",
+      "fila"
+     ],
+     "answer": 0,
+     "explain": "vacante = vaga."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Um bom líder sabe ___ tarefas. (delegar)",
+     "answers": [
+      "delegar"
+     ],
+     "explain": "delegar."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Ela trabalhou muito e recebeu uma ___.",
+     "options": [
+      "ascenso",
+      "promoção",
+      "oferta"
+     ],
+     "answer": 1,
+     "explain": "ascenso = promoção."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "A ___ tem oito pessoas. (equipo)",
+     "answers": [
+      "equipe"
+     ],
+     "explain": "a equipe, femenino en Brasil."
+    },
+    {
+     "id": "E5",
+     "type": "fix",
+     "prompt": "O equipe alcançou a meta.",
+     "answers": [
+      "A equipe alcançou a meta."
+     ],
+     "explain": "equipe es femenino."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Ele decidiu se ___ e abrir o próprio negócio. (renunciar)",
+     "answers": [
+      "demitir"
+     ],
+     "explain": "demitir-se."
+    },
+    {
+     "id": "E7",
+     "type": "choice",
+     "prompt": "Qual é o ___ oferecido para o cargo?",
+     "options": [
+      "sueldo",
+      "salário",
+      "prazo"
+     ],
+     "answer": 1,
+     "explain": "sueldo = salário."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "En la reunión",
+   "instructions": "Usa las frases de reuniones y correos.",
+   "topic": "e-email",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "Vocês estão me ___?",
+     "options": [
+      "escuchando",
+      "ouvindo",
+      "sentindo"
+     ],
+     "answer": 1,
+     "explain": "oír = ouvir."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Seu microfone está ___. (apagado)",
+     "answers": [
+      "desligado"
+     ],
+     "explain": "desligado."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "Poderia repetir, por ___?",
+     "options": [
+      "bondad",
+      "gentileza",
+      "graça"
+     ],
+     "answer": 1,
+     "explain": "por gentileza, muy común en contextos formales."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Então, fica ___. Nós nos vemos na segunda. (acordado)",
+     "answers": [
+      "combinado"
+     ],
+     "explain": "fica combinado."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "___ desde já a sua atenção. (yo agradezco)",
+     "answers": [
+      "Agradeço"
+     ],
+     "explain": "agradecer."
+    },
+    {
+     "id": "F6",
+     "type": "fix",
+     "prompt": "Posso hacer uma observação?",
+     "answers": [
+      "Posso fazer uma observação?"
+     ],
+     "explain": "hacer = fazer."
+    },
+    {
+     "id": "F7",
+     "type": "choice",
+     "prompt": "Só para ___, o prazo é amanhã.",
+     "options": [
+      "recordar-se a",
+      "lembrar",
+      "esquecer"
+     ],
+     "answer": 1,
+     "explain": "só para lembrar."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena la oración",
+   "instructions": "Forma la oración.",
+   "topic": "g-regencia",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "assistimos",
+      "de",
+      "reunião",
+      "à",
+      "ontem"
+     ],
+     "answers": [
+      "Assistimos à reunião de ontem."
+     ],
+     "explain": "assistir a + a = à."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "prefiro",
+      "café",
+      "ao",
+      "chá",
+      "o"
+     ],
+     "answers": [
+      "Prefiro o café ao chá."
+     ],
+     "explain": "preferir X a Y."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "prazo",
+      "do",
+      "esqueci",
+      "não",
+      "me"
+     ],
+     "answers": [
+      "Não me esqueci do prazo."
+     ],
+     "explain": "esquecer-se de."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "do",
+      "cliente",
+      "respondi",
+      "e-mail",
+      "ao"
+     ],
+     "answers": [
+      "Respondi ao e-mail do cliente."
+     ],
+     "explain": "responder a."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "às",
+      "obedecer",
+      "todos",
+      "regras",
+      "devem"
+     ],
+     "answers": [
+      "Todos devem obedecer às regras."
+     ],
+     "explain": "obedecer a + as = às."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ao",
+      "escritório",
+      "oito",
+      "cheguei",
+      "às"
+     ],
+     "answers": [
+      "Cheguei ao escritório às oito."
+     ],
+     "explain": "chegar a; às + hora."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al portugués",
+   "instructions": "Registro formal y regencia.",
+   "topic": "g-formal",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Estimada señora Costa, le envío mi currículum adjunto.",
+     "answers": [
+      "Prezada Senhora Costa, envio-lhe meu currículo em anexo.",
+      "Prezada Senhora Costa, envio-lhe o meu currículo em anexo.",
+      "Prezada Senhora Costa, segue anexo o meu currículo.",
+      "Prezada Senhora Costa, segue anexo meu currículo.",
+      "Prezada Senhora Costa, envio o meu currículo em anexo.",
+      "Prezada Senhora Costa, envio meu currículo em anexo.",
+      "Prezada Senhora Costa, segue em anexo o meu currículo.",
+      "Prezada Senhora Costa, segue em anexo meu currículo."
+     ],
+     "explain": "Prezada + em anexo / segue anexo."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Quedo a su disposición.",
+     "answers": [
+      "Fico à disposição.",
+      "Fico à sua disposição.",
+      "Fico à disposição do senhor.",
+      "Fico à disposição da senhora."
+     ],
+     "explain": "ficar à disposição."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Ayer vimos la junta en línea.",
+     "answers": [
+      "Ontem assistimos à reunião on-line.",
+      "Ontem nós assistimos à reunião on-line.",
+      "Ontem assistimos à reunião online.",
+      "Ontem a gente assistiu à reunião on-line.",
+      "Ontem a gente assistiu à reunião online."
+     ],
+     "explain": "assistir à reunião."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Prefiero trabajar en casa que viajar dos horas.",
+     "answers": [
+      "Prefiro trabalhar em casa a viajar duas horas.",
+      "Eu prefiro trabalhar em casa a viajar duas horas."
+     ],
+     "explain": "preferir A a B; duas horas."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Trabajo en esta empresa desde hace cinco años.",
+     "answers": [
+      "Trabalho nesta empresa há cinco anos.",
+      "Eu trabalho nesta empresa há cinco anos.",
+      "Trabalho nessa empresa há cinco anos.",
+      "Trabalho nesta empresa faz cinco anos."
+     ],
+     "explain": "há + tiempo transcurrido."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "La junta empieza a las nueve de la mañana.",
+     "answers": [
+      "A reunião começa às nove da manhã.",
+      "A reunião começa às nove horas da manhã."
+     ],
+     "explain": "às + horas."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Mezcla y repaso",
+   "instructions": "Incluye repaso de unidades anteriores de B2.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Quando eu ___ (receber) o contrato, assino.",
+     "answers": [
+      "receber"
+     ],
+     "explain": "Repaso: futuro do subjuntivo."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Ela disse que ___ à entrevista no dia seguinte. (ir, condicional)",
+     "answers": [
+      "iria"
+     ],
+     "explain": "Repaso: discurso indirecto; ir à entrevista."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "Se vocês ___ dúvidas, escrevam para a equipe.",
+     "options": [
+      "tiverem",
+      "têm a",
+      "terem"
+     ],
+     "answer": 0,
+     "explain": "Repaso: se + futuro do subjuntivo."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "O candidato alegou que ___ perdido o ônibus.",
+     "options": [
+      "tenha sido",
+      "há",
+      "tinha"
+     ],
+     "answer": 2,
+     "explain": "Repaso: alegar que + indicativo."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "Se eu tivesse aceitado a vaga, agora moraria a Recife.",
+     "answers": [
+      "Se eu tivesse aceitado a vaga, agora moraria em Recife.",
+      "Se eu tivesse aceitado a vaga, agora estaria morando em Recife.",
+      "Se eu tivesse aceito a vaga, agora moraria em Recife."
+     ],
+     "explain": "morar em."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "Talvez a reunião ___ adiada.",
+     "options": [
+      "é",
+      "for",
+      "seja"
+     ],
+     "answer": 2,
+     "explain": "Repaso: talvez + subjuntivo."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "___ três vagas abertas na empresa. (hay)",
+     "answers": [
+      "Há"
+     ],
+     "explain": "há = hay."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "Até sexta, já ___ enviado todos os relatórios. (eu, ter, futuro)",
+     "answers": [
+      "terei"
+     ],
+     "explain": "Repaso: futuro do presente composto."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe un correo formal para postularte a una vacante: preséntate, explica tu experiencia, menciona el adjunto y pide una entrevista. 180 a 250 palabras.",
+   "targets": [
+    "registro formal",
+    "regencia verbal",
+    "crase"
+   ],
+   "checklist": [
+    "Saludo con Prezado(a) y despedida con Atenciosamente o Cordialmente",
+    "Menciona un adjunto con la concordancia correcta",
+    "Usa al menos dos palabras con crase",
+    "Tratamiento formal sin gíria",
+    "Entre 180 y 250 palabras"
+   ],
+   "model": "Assunto: Candidatura à vaga de coordenador de projetos\n\nPrezada Senhora Ribeiro,\n\nEscrevo para me candidatar à vaga de coordenador de projetos anunciada no site da empresa na semana passada. Sou formado em administração e trabalho há seis anos com equipes de diferentes países.\n\nNo meu cargo atual, sou responsável por planejar as tarefas, acompanhar os prazos e apresentar os resultados à direção. Nos últimos dois anos, coordenei um grupo de oito pessoas em regime remoto. Aprendi que a liderança a distância exige comunicação clara, confiança e respeito às pausas de cada colega. Também participei de vários treinamentos sobre gestão e, graças a eles, conseguimos reduzir o número de reuniões sem perder qualidade.\n\nTenho interesse em trabalhar na sua empresa porque admiro o compromisso com a formação dos funcionários. Falo espanhol e inglês e estudo português há dois anos.\n\nSegue anexo o meu currículo, com mais informações sobre a minha experiência. Gostaria de saber se seria possível agendar uma entrevista nas próximas semanas. Estou disponível às terças e quintas, à tarde.\n\nFico à disposição para quaisquer esclarecimentos e agradeço desde já a atenção.\n\nAtenciosamente,\nDiego Hernández"
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un texto argumentativo: ¿trabajo remoto, presencial o híbrido? Da ventajas, desventajas y tu preferencia. 180 a 250 palabras.",
+   "targets": [
+    "preferir… a",
+    "vocabulario de trabajo",
+    "argumentación"
+   ],
+   "checklist": [
+    "Usa prefiro… a…",
+    "Dos ventajas y dos desventajas",
+    "Al menos una crase correcta",
+    "Una conclusión",
+    "Entre 180 y 250 palabras"
+   ],
+   "model": "Remoto, presencial ou híbrido?\n\nDesde que o teletrabalho se popularizou, muitas pessoas passaram a se perguntar qual é a melhor forma de trabalhar. Na minha opinião, não existe uma resposta única, mas eu prefiro o modelo híbrido ao totalmente remoto.\n\nTrabalhar em casa tem vantagens evidentes. Em primeiro lugar, economizamos tempo, pois não precisamos chegar ao escritório às oito da manhã depois de enfrentar o trânsito. Além disso, é mais fácil organizar a rotina e fazer uma pausa quando o corpo pede. Por outro lado, há riscos. A jornada pode se estender até a noite, e muita gente sente dificuldade de se desligar. Outra desvantagem é o isolamento: quem acaba de entrar numa equipe aprende menos quando não observa os colegas.\n\nO modelo presencial facilita a convivência e a troca de ideias, mas nem sempre respeita as necessidades de cada um.\n\nPor isso, considero que ir à empresa duas ou três vezes por semana é uma boa solução. Nesses dias, a equipe pode fazer reuniões e resolver problemas juntos. Nos outros, cada pessoa se concentra nas suas tarefas. Para que isso funcione, porém, a liderança precisa confiar nos funcionários e avaliar os resultados, não as horas diante da tela."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Chefiar sem ver a equipe",
+   "intro": "Lee el artículo y contesta.",
+   "paragraphs": [
+    "Quando Márcia Oliveira assumiu o cargo de gerente numa empresa de tecnologia de Curitiba, imaginava passar os dias em reuniões no escritório. Três semanas depois, a equipe inteira estava trabalhando de casa, e ela teve de aprender a liderar pessoas que só via numa tela. \"No começo, eu queria saber o que cada um fazia a cada hora. Mandava mensagens o tempo todo\", admite.",
+    "O resultado foi o contrário do esperado. Os colegas se sentiam vigiados e respondiam às mensagens até tarde da noite, com medo de parecer desinteressados. Um deles, o programador Rafael Dias, chegou a pensar em se demitir. \"Eu não conseguia terminar uma tarefa sem ser interrompido\", lembra.",
+    "A mudança começou quando Márcia resolveu perguntar, em vez de controlar. Numa conversa com toda a equipe, pediu que cada pessoa dissesse o que atrapalhava o seu trabalho. As respostas foram parecidas: reuniões longas demais, prazos pouco claros e falta de retorno. A partir daí, o grupo combinou algumas regras. As reuniões passaram a durar no máximo trinta minutos. Cada projeto ganhou uma meta escrita e um responsável. Depois das dezoito horas, ninguém é obrigado a responder a mensagens.",
+    "Márcia também aprendeu a delegar. Hoje, em lugar de acompanhar cada detalhe, conversa individualmente com cada funcionário uma vez por semana. Segundo ela, essa meia hora vale mais do que dezenas de recados. \"É o momento de ouvir, dar retorno e falar sobre a carreira. Se a pessoa percebe que você se lembra do que ela disse na semana anterior, a confiança cresce\", explica.",
+    "Rafael, que continua na empresa, foi promovido no ano passado e agora coordena dois colegas. Ele diz que prefere o trabalho remoto ao presencial, mas reconhece que o modelo não serve para todos. Há quem sinta falta do café com os colegas e das conversas no corredor. Por isso, a equipe se encontra pessoalmente uma vez por mês. Para Márcia, a lição é simples: a distância não impede a liderança, mas obriga o líder a ser mais claro.",
+    "Ela também mudou a própria rotina. Antes, respondia aos e-mails enquanto almoçava e, às vezes, trabalhava até meia-noite. Percebeu que não podia pedir equilíbrio aos outros sem dar o exemplo. Agora desliga o computador às dezoito horas, faz uma pausa de verdade no almoço e avisa à equipe quando vai estar ausente. \"Se o chefe escreve de madrugada, todos entendem que precisam estar disponíveis, mesmo que ele diga o contrário\", afirma. Desde então, nenhum funcionário pediu demissão."
+   ],
+   "glossary": [
+    {
+     "en": "assumir o cargo",
+     "es": "ocupar el puesto"
+    },
+    {
+     "en": "o programador",
+     "es": "el programador"
+    },
+    {
+     "en": "vigiado",
+     "es": "vigilado"
+    },
+    {
+     "en": "atrapalhar",
+     "es": "estorbar"
+    },
+    {
+     "en": "o recado",
+     "es": "el mensaje, el recado"
+    },
+    {
+     "en": "o corredor",
+     "es": "el pasillo"
+    },
+    {
+     "en": "impedir",
+     "es": "impedir"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "No começo, como Márcia liderava?",
+     "options": [
+      "Quase não falava com ninguém.",
+      "Delegava todas as decisões.",
+      "Controlava a equipe o tempo todo."
+     ],
+     "answer": 2,
+     "explain": "Mandaba mensajes todo el tiempo."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Por que os funcionários respondiam até tarde?",
+     "options": [
+      "Recebiam hora extra.",
+      "Preferiam trabalhar à noite.",
+      "Tinham medo de parecer desinteressados."
+     ],
+     "answer": 2,
+     "explain": "Lo dice el segundo párrafo."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Rafael chegou a pensar em sair da empresa.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Pensó en renunciar."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Agora todos precisam responder a mensagens à noite.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Después de las 18, nadie está obligado."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "O que acontece uma vez por semana?",
+     "options": [
+      "A equipe se encontra pessoalmente.",
+      "Há uma reunião de três horas.",
+      "Márcia conversa individualmente com cada funcionário."
+     ],
+     "answer": 2,
+     "explain": "El encuentro presencial es mensual."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Rafael diz que prefere o trabalho remoto ___ presencial. (a + o)",
+     "answers": [
+      "ao"
+     ],
+     "explain": "preferir X a Y."
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "La distancia no impide el liderazgo.",
+     "answers": [
+      "A distância não impede a liderança."
+     ],
+     "explain": "a distância, a liderança: femeninos."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Reunião com problemas",
+   "intro": "Beatriz, Lucas y Pedro intentan hacer una junta en línea.",
+   "lines": [
+    {
+     "who": "Beatriz",
+     "voice": "glassy",
+     "text": "Bom dia! Vocês estão me ouvindo?"
+    },
+    {
+     "who": "Lucas",
+     "voice": "rounded",
+     "text": "Estou ouvindo, mas não estou vendo você."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "glassy",
+     "text": "Minha conexão está péssima hoje. Vou desligar a câmera."
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Posso começar? O cliente respondeu ao nosso e-mail ontem à noite."
+    },
+    {
+     "who": "Lucas",
+     "voice": "rounded",
+     "text": "Pedro, seu microfone está cortando. Poderia repetir?"
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "O cliente respondeu. Ele quer antecipar o prazo para quinta-feira."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "glassy",
+     "text": "Quinta? A gente tinha combinado sexta."
+    },
+    {
+     "who": "Lucas",
+     "voice": "rounded",
+     "text": "Se eu deixar o outro relatório para depois, consigo ajudar."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "glassy",
+     "text": "Ótimo. Então eu aviso à gerente que vamos entregar na quinta."
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Só para lembrar, falta a planilha de custos."
+    },
+    {
+     "who": "Lucas",
+     "voice": "rounded",
+     "text": "Eu mando hoje, até às cinco."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "glassy",
+     "text": "Fica combinado. Obrigada, pessoal!"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Qual é o problema de Beatriz?",
+     "options": [
+      "A conexão dela está ruim.",
+      "Ela está sem microfone.",
+      "Ela chegou atrasada."
+     ],
+     "answer": 0,
+     "explain": "Minha conexão está péssima."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "O que o cliente quer?",
+     "options": [
+      "Antecipar o prazo.",
+      "Cancelar o projeto.",
+      "Aumentar o orçamento."
+     ],
+     "answer": 0,
+     "explain": "Antecipar para quinta."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Qual era o dia combinado antes?",
+     "options": [
+      "Quinta-feira.",
+      "Sexta-feira.",
+      "Segunda-feira."
+     ],
+     "answer": 1,
+     "explain": "A gente tinha combinado sexta."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "O que falta?",
+     "options": [
+      "O relatório do cliente.",
+      "A planilha de custos.",
+      "A assinatura da gerente."
+     ],
+     "answer": 1,
+     "explain": "Falta a planilha."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Lucas vai mandar a planilha até às ___ horas.",
+     "answers": [
+      "cinco",
+      "5"
+     ],
+     "explain": "até às cinco."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Vocês estão me ouvindo?",
+     "answers": [
+      "Vocês estão me ouvindo?"
+     ],
+     "explain": "Frase de videollamada."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "O cliente respondeu ao nosso e-mail ontem à noite.",
+     "answers": [
+      "O cliente respondeu ao nosso e-mail ontem à noite."
+     ],
+     "explain": "responder a; à noite."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Então eu aviso à gerente que vamos entregar na quinta.",
+     "answers": [
+      "Então eu aviso à gerente que vamos entregar na quinta."
+     ],
+     "explain": "avisar à gerente."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Só para lembrar, falta a planilha de custos.",
+     "answers": [
+      "Só para lembrar, falta a planilha de custos."
+     ],
+     "explain": "Recordatorio."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Simula una entrevista de trabajo formal.",
+     "questions": [
+      "O senhor ou a senhora poderia falar sobre a sua experiência?",
+      "Por que se candidatou a esta vaga?",
+      "O que sabe sobre liderança?"
+     ],
+     "model": "Com prazer. Trabalho há quatro anos na área de atendimento ao cliente. Candidatei-me a esta vaga porque quero crescer na carreira. Para mim, liderar é ouvir a equipe e dar retorno.",
+     "checklist": [
+      "Registro formal",
+      "há + tiempo",
+      "candidatar-se a"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Habla de cómo prefieres trabajar o estudiar.",
+     "questions": [
+      "Você prefere trabalhar em casa ou no escritório?",
+      "O que mais atrapalha a sua concentração?",
+      "Como você organiza a sua rotina?"
+     ],
+     "model": "Prefiro trabalhar em casa a ir ao escritório todos os dias. O que mais atrapalha é o celular. De manhã, faço as tarefas difíceis e, à tarde, respondo às mensagens.",
+     "checklist": [
+      "prefiro… a",
+      "à tarde / às",
+      "Vocabulario de rutina"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Dirige el cierre de una junta en línea.",
+     "questions": [
+      "Alguém tem alguma dúvida?",
+      "Quando é o prazo?",
+      "Quem fica responsável pelo relatório?"
+     ],
+     "model": "Se ninguém tiver dúvidas, vamos encerrar. Só para lembrar, o prazo é sexta-feira. O Lucas fica responsável pelo relatório. Fica combinado. Agradeço a todos.",
+     "checklist": [
+      "Una frase para recordar el plazo",
+      "fica combinado",
+      "Agradecimiento"
+     ]
+    }
+   ],
+   "repeat": [
+    "Vocês estão me ouvindo?",
+    "Fico à disposição para uma entrevista.",
+    "A reunião começa às três da tarde.",
+    "Segue anexo o meu currículo.",
+    "Trabalho aqui há dois anos.",
+    "Aguardo seu retorno. Atenciosamente."
+   ]
+  }
+ }
+}

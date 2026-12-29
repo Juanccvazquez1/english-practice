@@ -1,0 +1,1441 @@
+{
+ "id": "pt-a2-03",
+ "level": "A2",
+ "n": 3,
+ "title": "Que história!",
+ "goals": [
+  "Elegir entre perfeito e imperfeito al contar un relato.",
+  "Contar una acción interrumpida con estava + gerundio… quando.",
+  "Ordenar una anécdota con conectores.",
+  "Reaccionar a la historia de otra persona.",
+  "Pronunciar gerundios y pasados en -ou."
+ ],
+ "learn": [
+  {
+   "id": "g-perf-imperf",
+   "kind": "grammar",
+   "title": "Perfeito ou imperfeito num relato",
+   "html": "<p>En una historia se combinan los dos. El <strong>imperfeito</strong> pinta la escena; el <strong>perfeito</strong> cuenta lo que pasó.</p><table><thead><tr><th>Imperfeito (escena)</th><th>Perfeito (hechos)</th></tr></thead><tbody><tr><td>tiempo y clima: <em>Era noite e chovia.</em></td><td>hecho puntual: <em>Ouvi um barulho.</em></td></tr><tr><td>estado o sentimiento: <em>Eu estava com medo.</em></td><td>reacción: <em>Gritei.</em></td></tr><tr><td>hábito: <em>Eu saía todo dia.</em></td><td>una vez: <em>Um dia, saí cedo.</em></td></tr><tr><td>situación: <em>Todos dormiam.</em></td><td>cambio: <em>O telefone tocou.</em></td></tr></tbody></table><p>Pistas: <em>um dia, ontem, de repente</em> piden perfeito; <em>sempre, todo dia, naquela época</em> piden imperfeito.</p>",
+   "watch": [
+    {
+     "wrong": "De repente, o cachorro latia uma vez.",
+     "right": "De repente, o cachorro latiu.",
+     "why": "Hecho puntual: perfeito."
+    },
+    {
+     "wrong": "Ontem eu ia ao cinema e gostei.",
+     "right": "Ontem eu fui ao cinema e gostei.",
+     "why": "Acción terminada: perfeito."
+    },
+    {
+     "wrong": "Fez frio e eu andava para casa todos os dias.",
+     "right": "Fazia frio e eu andava para casa.",
+     "why": "La escena va en imperfeito."
+    }
+   ]
+  },
+  {
+   "id": "g-estava-quando",
+   "kind": "grammar",
+   "title": "Estava + gerúndio… quando",
+   "html": "<p>Para una acción en curso que otra interrumpe: <strong>estava + gerundio</strong> + <strong>quando</strong> + perfeito.</p><table><thead><tr><th>Persona</th><th>estar (imperfeito)</th><th>Ejemplo</th></tr></thead><tbody><tr><td>eu / você / ele / a gente</td><td>estava</td><td><em>Eu estava dormindo quando o telefone tocou.</em></td></tr><tr><td>nós</td><td>estávamos</td><td><em>Estávamos comendo quando ele chegou.</em></td></tr><tr><td>vocês / eles</td><td>estavam</td><td><em>Elas estavam saindo quando começou a chover.</em></td></tr></tbody></table><p>Gerundios: <em>-ando, -endo, -indo</em> (falando, comendo, saindo). En pôr: <em>pondo</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Eu estava dormindo quando o telefone tocava.",
+     "right": "Eu estava dormindo quando o telefone tocou.",
+     "why": "La interrupción va en perfeito."
+    },
+    {
+     "wrong": "Estava a dormir quando ele chegou.",
+     "right": "Estava dormindo quando ele chegou.",
+     "why": "En Brasil: estar + gerundio."
+    },
+    {
+     "wrong": "Ela estaba lendo.",
+     "right": "Ela estava lendo.",
+     "why": "Estava se escribe con v."
+    }
+   ]
+  },
+  {
+   "id": "g-conectores",
+   "kind": "grammar",
+   "title": "Conectores del relato",
+   "html": "<table><thead><tr><th>En portugués</th><th>En español</th><th>Ejemplo</th></tr></thead><tbody><tr><td>primeiro</td><td>primero</td><td><em>Primeiro, acordei tarde.</em></td></tr><tr><td>depois</td><td>después</td><td><em>Depois, tomei café.</em></td></tr><tr><td>então</td><td>entonces</td><td><em>Então, saí correndo.</em></td></tr><tr><td>de repente</td><td>de repente</td><td><em>De repente, a luz apagou.</em></td></tr><tr><td>enquanto</td><td>mientras</td><td><em>Enquanto eu cozinhava, ele lia.</em></td></tr><tr><td>mas</td><td>pero</td><td><em>Procurei, mas não achei.</em></td></tr><tr><td>por isso</td><td>por eso</td><td><em>Perdi o ônibus, por isso cheguei tarde.</em></td></tr><tr><td>no final</td><td>al final</td><td><em>No final, deu tudo certo.</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Primero, saí de casa.",
+     "right": "Primeiro, saí de casa.",
+     "why": "Primeiro lleva i."
+    },
+    {
+     "wrong": "Pero não achei.",
+     "right": "Mas não achei.",
+     "why": "«Pero» es mas."
+    },
+    {
+     "wrong": "Mientras eu comia, ela falava.",
+     "right": "Enquanto eu comia, ela falava.",
+     "why": "«Mientras» es enquanto."
+    }
+   ]
+  },
+  {
+   "id": "v-historia",
+   "kind": "vocab",
+   "title": "Palavras de uma história",
+   "words": [
+    {
+     "id": "w-historia",
+     "en": "a história",
+     "es": "la historia, el cuento",
+     "example": "Tenho uma história engraçada."
+    },
+    {
+     "id": "w-barulho",
+     "en": "o barulho",
+     "es": "el ruido",
+     "example": "Ouvi um barulho estranho."
+    },
+    {
+     "id": "w-susto",
+     "en": "o susto",
+     "es": "el susto",
+     "example": "Que susto!"
+    },
+    {
+     "id": "w-medo",
+     "en": "o medo",
+     "es": "el miedo",
+     "example": "Eu estava com medo do escuro."
+    },
+    {
+     "id": "w-sorte",
+     "en": "a sorte",
+     "es": "la suerte",
+     "example": "Tive muita sorte."
+    },
+    {
+     "id": "w-azar",
+     "en": "o azar",
+     "es": "la mala suerte",
+     "example": "Que azar! Perdi a chave."
+    },
+    {
+     "id": "w-carteira",
+     "en": "a carteira",
+     "es": "la cartera",
+     "example": "Ela esqueceu a carteira no táxi."
+    },
+    {
+     "id": "w-escuro",
+     "en": "o escuro",
+     "es": "la oscuridad",
+     "example": "A gente ficou no escuro."
+    },
+    {
+     "id": "w-trovao",
+     "en": "o trovão",
+     "es": "el trueno",
+     "example": "Ouvimos um trovão forte."
+    },
+    {
+     "id": "w-engracado",
+     "en": "engraçado",
+     "es": "gracioso",
+     "example": "Foi muito engraçado."
+    },
+    {
+     "id": "w-estranho",
+     "en": "estranho",
+     "es": "raro, extraño",
+     "example": "Aconteceu uma coisa estranha."
+    },
+    {
+     "id": "w-assustado",
+     "en": "assustado",
+     "es": "asustado",
+     "example": "O gato estava assustado."
+    },
+    {
+     "id": "w-final",
+     "en": "o final",
+     "es": "el final",
+     "example": "O final foi feliz."
+    },
+    {
+     "id": "w-desconhecido",
+     "en": "o desconhecido",
+     "es": "el desconocido",
+     "example": "Um desconhecido me ajudou."
+    }
+   ]
+  },
+  {
+   "id": "v-acontecimentos",
+   "kind": "vocab",
+   "title": "O que aconteceu de repente",
+   "words": [
+    {
+     "id": "w-acontecer",
+     "en": "acontecer",
+     "es": "pasar, suceder",
+     "example": "O que aconteceu?"
+    },
+    {
+     "id": "w-cair",
+     "en": "cair",
+     "es": "caer(se)",
+     "example": "Ele caiu na escada."
+    },
+    {
+     "id": "w-perder",
+     "en": "perder",
+     "es": "perder",
+     "example": "Perdi o meu celular."
+    },
+    {
+     "id": "w-achar",
+     "en": "achar",
+     "es": "encontrar, hallar",
+     "example": "Achei uma moeda no chão."
+    },
+    {
+     "id": "w-esquecer",
+     "en": "esquecer",
+     "es": "olvidar",
+     "example": "Esqueci o guarda-chuva."
+    },
+    {
+     "id": "w-quebrar",
+     "en": "quebrar",
+     "es": "romper(se)",
+     "example": "O copo caiu e quebrou."
+    },
+    {
+     "id": "w-apagar",
+     "en": "apagar",
+     "es": "apagar(se)",
+     "example": "De repente, a luz apagou."
+    },
+    {
+     "id": "w-tocar",
+     "en": "tocar",
+     "es": "sonar (timbre, teléfono)",
+     "example": "O telefone tocou às três."
+    },
+    {
+     "id": "w-gritar",
+     "en": "gritar",
+     "es": "gritar",
+     "example": "A menina gritou de alegria."
+    },
+    {
+     "id": "w-correr",
+     "en": "correr",
+     "es": "correr",
+     "example": "Corri até o ponto de ônibus."
+    },
+    {
+     "id": "w-fugir",
+     "en": "fugir",
+     "es": "huir, escaparse",
+     "example": "O cachorro fugiu do quintal."
+    },
+    {
+     "id": "w-encontrar",
+     "en": "encontrar",
+     "es": "encontrarse con",
+     "example": "Encontrei um amigo antigo."
+    },
+    {
+     "id": "w-devolver",
+     "en": "devolver",
+     "es": "devolver",
+     "example": "Ele devolveu a carteira."
+    },
+    {
+     "id": "w-rir",
+     "en": "rir",
+     "es": "reír",
+     "example": "Todo mundo riu muito."
+    }
+   ]
+  },
+  {
+   "id": "e-contar",
+   "kind": "expressions",
+   "title": "Contar y reaccionar a una anécdota",
+   "html": "<table><thead><tr><th>Para…</th><th>Di…</th></tr></thead><tbody><tr><td>empezar</td><td><em>Você não vai acreditar! / Sabe o que aconteceu?</em></td></tr><tr><td>pedir que siga</td><td><em>Conta! / E aí? (coloquial) / E depois?</em></td></tr><tr><td>mostrar sorpresa</td><td><em>Sério? / Não acredito! / Nossa!</em></td></tr><tr><td>reaccionar a algo malo</td><td><em>Que azar! / Coitado! / Que susto!</em></td></tr><tr><td>reaccionar a algo bueno</td><td><em>Que sorte! / Ainda bem!</em></td></tr><tr><td>cerrar</td><td><em>No final, deu tudo certo.</em></td></tr></tbody></table>"
+  },
+  {
+   "id": "s-gerundio",
+   "kind": "strategy",
+   "title": "Pronunciación: gerundio y el pasado en -ou",
+   "html": "<ul><li><em>-ando, -endo, -indo</em>: la vocal es nasal y la <em>o</em> final suena casi /u/ (fa-LAN-du).</li><li><em>falou, chegou</em>: el final suena «ôu», muchas veces solo «ô».</li><li><em>caiu, saiu, riu</em> terminan en un sonido /iu/.</li><li>En el habla coloquial <em>estava</em> suena «tava» (<em>eu tava dormindo</em>). Al escribir usa <em>estava</em>.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Ele sayó de casa.",
+     "right": "Ele saiu de casa.",
+     "why": "Sair: saiu."
+    },
+    {
+     "wrong": "Ela falo comigo.",
+     "right": "Ela falou comigo.",
+     "why": "El pasado lleva -ou."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Cena ou fato?",
+   "instructions": "Escribe el verbo en perfeito o imperfeito según el sentido.",
+   "topic": "g-perf-imperf",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Era tarde e ___ (fazer) muito frio. Não havia ninguém na rua.",
+     "answers": [
+      "fazia"
+     ],
+     "explain": "Descripción de la escena."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "De repente, nós ___ (ouvir) um grito.",
+     "answers": [
+      "ouvimos"
+     ],
+     "explain": "De repente: hecho puntual."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Naquela época, eu ___ (pegar) o metrô todos os dias.",
+     "answers": [
+      "pegava"
+     ],
+     "explain": "Hábito."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Ontem à noite, a luz ___ (apagar) e ficamos no escuro.",
+     "answers": [
+      "apagou"
+     ],
+     "explain": "Hecho puntual."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "Ela ___ com medo porque a casa estava escura.",
+     "options": [
+      "estará",
+      "estava",
+      "está"
+     ],
+     "answer": 1,
+     "explain": "Estado en el pasado."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Um dia, o Pedro ___ (achar) uma carteira na calçada.",
+     "answers": [
+      "achou"
+     ],
+     "explain": "Um dia: hecho puntual."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Enquanto o sol ___ (brilhar), os pássaros cantavam na praça.",
+     "answers": [
+      "brilhava"
+     ],
+     "explain": "Escena con enquanto."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Estava fazendo… quando",
+   "instructions": "Completa con estar + gerundio o con el perfeito.",
+   "topic": "g-estava-quando",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Eu estava ___ (tomar) banho quando o telefone tocou.",
+     "answers": [
+      "tomando"
+     ],
+     "explain": "Gerundio de -ar: -ando."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Nós ___ (estar) jantando quando a luz apagou.",
+     "answers": [
+      "estávamos"
+     ],
+     "explain": "Nós: estávamos."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Elas estavam ___ (sair) de casa quando começou a chover.",
+     "answers": [
+      "saindo"
+     ],
+     "explain": "Gerundio de -ir: -indo."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Ele estava dormindo quando o cachorro ___ (latir).",
+     "answers": [
+      "latiu"
+     ],
+     "explain": "La interrupción: perfeito."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "Eu estava ___ (correr) para o ônibus quando caí.",
+     "answers": [
+      "correndo"
+     ],
+     "explain": "-er: -endo."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Eu estava a ler quando ela entrou.",
+     "answers": [
+      "Eu estava lendo quando ela entrou.",
+      "Estava lendo quando ela entrou."
+     ],
+     "explain": "Brasil: estar + gerundio."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Eles estava conversando quando o professor chegou.",
+     "answers": [
+      "Eles estavam conversando quando o professor chegou."
+     ],
+     "explain": "Eles: estavam."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Ligando as frases",
+   "instructions": "Elige o escribe el conector.",
+   "topic": "g-conectores",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "Primeiro tomei café e ___ saí de casa.",
+     "options": [
+      "enquanto",
+      "mas",
+      "depois"
+     ],
+     "answer": 2,
+     "explain": "Secuencia: depois."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "___ eu cozinhava, o meu irmão estudava.",
+     "options": [
+      "Enquanto",
+      "Então",
+      "Por isso"
+     ],
+     "answer": 0,
+     "explain": "Dos acciones a la vez."
+    },
+    {
+     "id": "C3",
+     "type": "choice",
+     "prompt": "Perdi o ônibus, ___ cheguei atrasado.",
+     "options": [
+      "enquanto",
+      "por isso",
+      "mas"
+     ],
+     "answer": 1,
+     "explain": "Consecuencia."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "Estava tudo calmo quando, ___ repente, alguém gritou.",
+     "options": [
+      "por",
+      "a",
+      "de"
+     ],
+     "answer": 2,
+     "explain": "De repente."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Procurei a chave em todo lugar, ___ não achei. (pero)",
+     "answers": [
+      "mas"
+     ],
+     "explain": "Pero: mas."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "Foi um dia difícil, mas no ___ deu tudo certo.",
+     "answers": [
+      "final"
+     ],
+     "explain": "No final."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Primero, acordei muito tarde.",
+     "answers": [
+      "Primeiro, acordei muito tarde.",
+      "Primeiro, eu acordei muito tarde."
+     ],
+     "explain": "Primeiro."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "A história",
+   "instructions": "Completa o elige.",
+   "topic": "v-historia",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "A luz apagou e a casa ficou no ___.",
+     "options": [
+      "escuro",
+      "barulho",
+      "azar"
+     ],
+     "answer": 0,
+     "explain": "Oscuridad: escuro."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "Perdi o voo e esqueci a mala. Que ___!",
+     "options": [
+      "final",
+      "azar",
+      "sorte"
+     ],
+     "answer": 1,
+     "explain": "Azar en portugués es mala suerte."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "Achei cem reais na rua. Que ___!",
+     "options": [
+      "azar",
+      "susto",
+      "sorte"
+     ],
+     "answer": 2,
+     "explain": "Sorte: buena suerte."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Ouvi um ___ estranho na cozinha. (ruido)",
+     "answers": [
+      "barulho"
+     ],
+     "explain": "Ruido: barulho."
+    },
+    {
+     "id": "D5",
+     "type": "choice",
+     "prompt": "Ele contou uma piada e todo mundo riu. Foi muito ___.",
+     "options": [
+      "engraçado",
+      "assustado",
+      "esquisito"
+     ],
+     "answer": 0,
+     "explain": "Gracioso: engraçado."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Coloquei o dinheiro na minha ___. (cartera)",
+     "answers": [
+      "carteira"
+     ],
+     "explain": "Carteira."
+    },
+    {
+     "id": "D7",
+     "type": "fix",
+     "prompt": "O menino tinha muita medo.",
+     "answers": [
+      "O menino tinha muito medo.",
+      "O menino estava com muito medo."
+     ],
+     "explain": "O medo es masculino."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Ações",
+   "instructions": "Escribe el pasado del verbo entre paréntesis.",
+   "topic": "v-acontecimentos",
+   "items": [
+    {
+     "id": "E1",
+     "type": "gap",
+     "prompt": "O vaso ___ (cair) da mesa e quebrou.",
+     "answers": [
+      "caiu"
+     ],
+     "explain": "Cair: caiu."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Eu ___ (esquecer) as chaves dentro do carro.",
+     "answers": [
+      "esqueci"
+     ],
+     "explain": "Esquecer, eu: esqueci."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "O gato ___ (fugir) pela janela.",
+     "answers": [
+      "fugiu"
+     ],
+     "explain": "Fugir: fugiu."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Todo mundo ___ (rir) da piada.",
+     "answers": [
+      "riu"
+     ],
+     "explain": "Rir: riu."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Vocês ___ (perder) o começo da história.",
+     "answers": [
+      "perderam"
+     ],
+     "explain": "Vocês: perderam."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "O que ___ com o seu braço?",
+     "options": [
+      "sucedeu de",
+      "aconteceu",
+      "passou de"
+     ],
+     "answer": 1,
+     "explain": "Pasar algo: acontecer."
+    },
+    {
+     "id": "E7",
+     "type": "choice",
+     "prompt": "Ontem eu ___ um antigo colega no shopping.",
+     "options": [
+      "achei com",
+      "toquei",
+      "encontrei"
+     ],
+     "answer": 2,
+     "explain": "Encontrar a alguien."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Sério?!",
+   "instructions": "Elige la reacción adecuada.",
+   "topic": "e-contar",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "«Perdi o meu celular ontem.»",
+     "options": [
+      "Que azar!",
+      "Que sorte!",
+      "Ainda bem!"
+     ],
+     "answer": 0,
+     "explain": "Mala noticia."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "«Um desconhecido devolveu a minha carteira.»",
+     "options": [
+      "Coitado!",
+      "Que sorte!",
+      "Que azar!"
+     ],
+     "answer": 1,
+     "explain": "Buena noticia."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "Quieres que tu amigo siga contando. Dices:",
+     "options": [
+      "Até depois!",
+      "De nada.",
+      "E depois?"
+     ],
+     "answer": 2,
+     "explain": "E depois?: ¿y luego?"
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "Vas a contar algo increíble. Empiezas:",
+     "options": [
+      "Você não vai acreditar!",
+      "Você não vai a acreditar!",
+      "Você não vai crer em!"
+     ],
+     "answer": 0,
+     "explain": "Ir + infinitivo, sin a."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "«O cachorro apareceu atrás de mim no escuro.»",
+     "options": [
+      "Boa viagem!",
+      "Que susto!",
+      "Que saudade!"
+     ],
+     "answer": 1,
+     "explain": "Susto."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "Sabe o que ___ (acontecer) comigo hoje?",
+     "answers": [
+      "aconteceu"
+     ],
+     "explain": "Aconteceu."
+    },
+    {
+     "id": "F7",
+     "type": "gap",
+     "prompt": "Ainda ___ que você não se machucou. (qué bueno que…)",
+     "answers": [
+      "bem"
+     ],
+     "explain": "Ainda bem que."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la oración.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "dormindo",
+      "estava",
+      "Eu",
+      "telefone",
+      "quando",
+      "tocou",
+      "o"
+     ],
+     "answers": [
+      "Eu estava dormindo quando o telefone tocou."
+     ],
+     "explain": "Estava + gerundio + quando."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "apagou",
+      "luz",
+      "a",
+      "repente",
+      "De"
+     ],
+     "answers": [
+      "De repente a luz apagou.",
+      "De repente apagou a luz."
+     ],
+     "explain": "De repente al inicio."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "o",
+      "que",
+      "Sabe",
+      "aconteceu"
+     ],
+     "answers": [
+      "Sabe o que aconteceu?"
+     ],
+     "explain": "O que aconteceu."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "chovia",
+      "e",
+      "noite",
+      "Era"
+     ],
+     "answers": [
+      "Era noite e chovia."
+     ],
+     "explain": "Escena en imperfeito."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "caiu",
+      "e",
+      "celular",
+      "quebrou",
+      "O"
+     ],
+     "answers": [
+      "O celular caiu e quebrou."
+     ],
+     "explain": "Dos hechos en perfeito."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "certo",
+      "deu",
+      "final",
+      "tudo",
+      "No"
+     ],
+     "answers": [
+      "No final deu tudo certo."
+     ],
+     "explain": "No final."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Escribe en portugués.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "¿Qué pasó?",
+     "answers": [
+      "O que aconteceu?",
+      "O que que aconteceu?"
+     ],
+     "explain": "Acontecer."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Estaba lloviendo cuando salí.",
+     "answers": [
+      "Estava chovendo quando eu saí.",
+      "Estava chovendo quando saí."
+     ],
+     "explain": "Estava chovendo."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "De repente, oí un ruido.",
+     "answers": [
+      "De repente, ouvi um barulho.",
+      "De repente, eu ouvi um barulho."
+     ],
+     "explain": "Ouvir, barulho."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Olvidé mi cartera.",
+     "answers": [
+      "Esqueci a minha carteira.",
+      "Esqueci minha carteira.",
+      "Eu esqueci a minha carteira.",
+      "Eu esqueci minha carteira."
+     ],
+     "explain": "Esquecer."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Mientras comíamos, sonó el teléfono.",
+     "answers": [
+      "Enquanto comíamos, o telefone tocou.",
+      "Enquanto a gente comia, o telefone tocou.",
+      "Enquanto nós comíamos, o telefone tocou."
+     ],
+     "explain": "Enquanto."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "¡Qué susto!",
+     "answers": [
+      "Que susto!"
+     ],
+     "explain": "Igual, sin acento."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Incluye las unidades anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Quando eu era criança, ___ (ter) medo de trovão.",
+     "answers": [
+      "tinha"
+     ],
+     "explain": "Imperfeito (unidad 2)."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "No ano passado, nós ___ (vir) de avião.",
+     "answers": [
+      "viemos"
+     ],
+     "explain": "Vir, nós (unidad 1)."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Eu estava na rodoviária quando ___ (ver) o meu primo.",
+     "answers": [
+      "vi"
+     ],
+     "explain": "Ver, eu."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "A gente ___ brincar na chuva quando era pequeno.",
+     "options": [
+      "costumávamos",
+      "costumou de",
+      "costumava"
+     ],
+     "answer": 2,
+     "explain": "A gente: 3.ª singular."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Ela ___ (dizer) que perdeu a passagem.",
+     "answers": [
+      "disse"
+     ],
+     "explain": "Dizer."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "Enquanto eu esperava o voo, ___ um livro.",
+     "options": [
+      "li",
+      "lia de",
+      "leio"
+     ],
+     "answer": 0,
+     "explain": "Leí: li."
+    },
+    {
+     "id": "M7",
+     "type": "fix",
+     "prompt": "O viagem foi muito engraçado.",
+     "answers": [
+      "A viagem foi muito engraçada."
+     ],
+     "explain": "A viagem es femenino."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "De repente, o ônibus ___ (parar) no meio da estrada.",
+     "answers": [
+      "parou"
+     ],
+     "explain": "Hecho puntual."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Cuenta una anécdota graciosa o de susto (60 a 100 palabras). Describe la escena y luego lo que pasó.",
+   "targets": [
+    "perfeito vs imperfeito",
+    "conectores"
+   ],
+   "checklist": [
+    "La escena en imperfeito",
+    "Los hechos en perfeito",
+    "Al menos tres conectores (primeiro, depois, de repente…)",
+    "Un final claro",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "Ontem à noite, eu estava sozinho em casa. Chovia muito e fazia frio. Eu estava lendo no sofá quando, de repente, a luz apagou. Primeiro, fiquei parado. Depois, ouvi um barulho na cozinha e fiquei com medo. Peguei o celular e fui até lá. Então vi dois olhos no escuro e gritei! Era o gato do vizinho, que entrou pela janela. No final, ri muito e dei leite para ele."
+  },
+  {
+   "id": "W2",
+   "prompt": "Cuenta un día en que todo salió mal (60 a 100 palabras), usando estava + gerundio… quando.",
+   "targets": [
+    "estava + gerundio",
+    "consecuencias"
+   ],
+   "checklist": [
+    "Una acción en curso",
+    "Una interrupción en perfeito",
+    "por isso o mas",
+    "Cómo te sentiste",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "Segunda-feira foi um dia terrível. Primeiro, acordei tarde, por isso saí sem tomar café. Eu estava correndo para o ponto quando caí e quebrei o celular. Que azar! Depois, o ônibus demorou muito e cheguei atrasado. Enquanto eu trabalhava, começou a chover, mas não tinha guarda-chuva. Eu estava triste e cansado. No final, uma colega me deu uma carona e me comprou um chocolate. Ainda bem!"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "A carteira no ônibus",
+   "intro": "Lee la anécdota de João y contesta.",
+   "paragraphs": [
+    "Na sexta-feira passada, aconteceu comigo uma coisa incrível. Era fim de tarde, chovia um pouco e o ônibus estava cheio. Eu estava voltando do trabalho em Curitiba e ouvia música com os meus fones. Eu estava muito cansado e quase dormi no banco.",
+    "Quando desci no meu ponto, corri para casa porque não tinha guarda-chuva. Só na porta percebi que a minha carteira não estava na mochila. Que susto! Dentro dela tinha o meu documento, o cartão do banco e uma foto antiga da minha mãe. Também tinha cento e cinquenta reais para pagar o aluguel do mês.",
+    "Primeiro, procurei em todos os bolsos. Depois, voltei até o ponto, mas não achei nada. Eu estava muito triste e já pensava em cancelar o cartão quando o telefone tocou. Era uma senhora chamada Dona Célia. Ela disse que estava sentada atrás de mim no ônibus e viu a carteira cair.",
+    "Nós nos encontramos numa padaria perto da praça. Ela me devolveu tudo: o dinheiro, o documento e a foto. Eu quis dar um presente, mas ela não aceitou. Então paguei um café e um pão de queijo, e conversamos durante uma hora. No final, descobri que ela conhecia a minha avó! O mundo é mesmo pequeno."
+   ],
+   "glossary": [
+    {
+     "en": "os fones",
+     "es": "los audífonos"
+    },
+    {
+     "en": "o ponto",
+     "es": "la parada"
+    },
+    {
+     "en": "perceber",
+     "es": "darse cuenta"
+    },
+    {
+     "en": "o bolso",
+     "es": "el bolsillo"
+    },
+    {
+     "en": "cancelar",
+     "es": "cancelar"
+    },
+    {
+     "en": "a senhora",
+     "es": "la señora"
+    },
+    {
+     "en": "aceitar",
+     "es": "aceptar"
+    },
+    {
+     "en": "descobrir",
+     "es": "descubrir"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Como estava o tempo?",
+     "options": [
+      "Nevava.",
+      "Chovia um pouco.",
+      "Fazia muito calor."
+     ],
+     "answer": 1,
+     "explain": "Chovia."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Quando João percebeu que não tinha a carteira?",
+     "options": [
+      "No ônibus",
+      "No trabalho",
+      "Na porta de casa"
+     ],
+     "answer": 2,
+     "explain": "Só na porta."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Ele achou a carteira no ponto de ônibus.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "No encontró nada."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Quem telefonou?",
+     "options": [
+      "Um motorista",
+      "Uma senhora chamada Célia",
+      "A mãe dele"
+     ],
+     "answer": 1,
+     "explain": "Dona Célia."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "O que Dona Célia viu?",
+     "options": [
+      "João correr",
+      "A foto na rua",
+      "A carteira cair"
+     ],
+     "answer": 2,
+     "explain": "Vio caer la cartera."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Dona Célia aceitou um presente.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "No aceptó."
+    },
+    {
+     "id": "R7",
+     "type": "gap",
+     "prompt": "Dona Célia conhecia a ___ de João.",
+     "answers": [
+      "avó"
+     ],
+     "explain": "Avó: abuela."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "Ella me devolvió todo.",
+     "answers": [
+      "Ela me devolveu tudo."
+     ],
+     "explain": "Devolver."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Você não vai acreditar!",
+   "intro": "Escucha a Luíza contarle algo a Pedro.",
+   "lines": [
+    {
+     "who": "Luíza",
+     "voice": "glassy",
+     "text": "Pedro, você não vai acreditar no que aconteceu comigo!"
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Conta! O que foi?"
+    },
+    {
+     "who": "Luíza",
+     "voice": "glassy",
+     "text": "Ontem à noite, eu estava voltando para casa a pé."
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Sozinha? E estava escuro?"
+    },
+    {
+     "who": "Luíza",
+     "voice": "glassy",
+     "text": "Muito escuro. De repente, ouvi um barulho atrás de mim."
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Nossa! E aí, o que você fez?"
+    },
+    {
+     "who": "Luíza",
+     "voice": "glassy",
+     "text": "Primeiro andei mais rápido. Depois comecei a correr."
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Que medo! Era um ladrão?"
+    },
+    {
+     "who": "Luíza",
+     "voice": "glassy",
+     "text": "Não! Quando olhei, era um cachorrinho muito pequeno."
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Sério? Um cachorrinho?"
+    },
+    {
+     "who": "Luíza",
+     "voice": "glassy",
+     "text": "Sim! Ele fugiu da casa do meu vizinho."
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "E você levou o cachorro para ele?"
+    },
+    {
+     "who": "Luíza",
+     "voice": "glassy",
+     "text": "Levei. No final, o vizinho me deu um bolo de chocolate."
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Que sorte!"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Quando aconteceu a história?",
+     "options": [
+      "Semana passada",
+      "Ontem à noite",
+      "Hoje de manhã"
+     ],
+     "answer": 1,
+     "explain": "Ontem à noite."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Como Luíza estava voltando para casa?",
+     "options": [
+      "De ônibus",
+      "De carro",
+      "A pé"
+     ],
+     "answer": 2,
+     "explain": "A pé."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "O barulho era de um ladrão.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Era un perrito."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "De quem era o cachorrinho?",
+     "options": [
+      "De uma desconhecida",
+      "Do vizinho",
+      "De Pedro"
+     ],
+     "answer": 1,
+     "explain": "Del vecino."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "O que o vizinho deu para Luíza?",
+     "options": [
+      "Um cachorro",
+      "Dinheiro",
+      "Um bolo de chocolate"
+     ],
+     "answer": 2,
+     "explain": "Un pastel."
+    },
+    {
+     "id": "L6",
+     "type": "gap",
+     "prompt": "Luíza ouviu um barulho ___ dela. (detrás)",
+     "answers": [
+      "atrás"
+     ],
+     "explain": "Atrás de."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Você não vai acreditar!",
+     "answers": [
+      "Você não vai acreditar!"
+     ],
+     "explain": "Ir + infinitivo."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "De repente, ouvi um barulho atrás de mim.",
+     "answers": [
+      "De repente, ouvi um barulho atrás de mim."
+     ],
+     "explain": "Perfeito."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Primeiro andei mais rápido.",
+     "answers": [
+      "Primeiro andei mais rápido."
+     ],
+     "explain": "Primeiro."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "O vizinho me deu um bolo de chocolate.",
+     "answers": [
+      "O vizinho me deu um bolo de chocolate."
+     ],
+     "explain": "Deu."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta algo raro que te haya pasado.",
+     "questions": [
+      "O que aconteceu?",
+      "Onde você estava?",
+      "O que você fez depois?"
+     ],
+     "model": "Um dia, eu estava no parque e um passarinho pegou o meu pão. Primeiro, gritei. Depois, ri muito.",
+     "checklist": [
+      "Escena con estava",
+      "Un hecho en perfeito",
+      "Un conector"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Cuenta qué estabas haciendo cuando algo te interrumpió.",
+     "questions": [
+      "O que você estava fazendo ontem à noite?",
+      "O que aconteceu de repente?",
+      "Como terminou?"
+     ],
+     "model": "Eu estava cozinhando quando a minha mãe ligou. Conversamos por uma hora e o jantar ficou frio.",
+     "checklist": [
+      "estava + gerundio",
+      "quando + perfeito",
+      "El final"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Reacciona a la historia de un amigo y haz preguntas.",
+     "questions": [
+      "Perdi as minhas chaves hoje.",
+      "Depois um menino achou tudo na praça!",
+      "Você acredita em mim?"
+     ],
+     "model": "Que azar! E depois, o que você fez? Sério? Que sorte! Acredito, sim. Ainda bem que deu tudo certo.",
+     "checklist": [
+      "Una reacción",
+      "Una pregunta",
+      "Una expresión de sorpresa"
+     ]
+    }
+   ],
+   "repeat": [
+    "Eu estava dormindo quando o telefone tocou.",
+    "De repente, a luz apagou.",
+    "O que aconteceu?",
+    "Você não vai acreditar!",
+    "Ele caiu e quebrou o celular.",
+    "No final, deu tudo certo."
+   ]
+  }
+ }
+}

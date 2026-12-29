@@ -1,0 +1,1450 @@
+{
+ "id": "pt-a1-04",
+ "level": "A1",
+ "n": 4,
+ "title": "Na cidade",
+ "goals": [
+  "Decir dónde están los lugares con ficar y estar.",
+  "Unir em y de con los artículos (no, na, do, da).",
+  "Decir qué hay en tu barrio con tem.",
+  "Nombrar los principales lugares de una ciudad.",
+  "Pedir y dar direcciones sencillas."
+ ],
+ "learn": [
+  {
+   "id": "g-estar-ficar",
+   "kind": "grammar",
+   "title": "Estar, ficar y ser: ¿dónde está?",
+   "html": "<p>Para hablar de ubicación usamos <strong>ficar</strong> (lugares fijos) y <strong>estar</strong> (dónde se encuentra alguien o algo en este momento). <strong>Ser</strong> dice qué es o cómo es algo.</p><table><thead><tr><th>Pronombre</th><th>estar</th><th>ficar</th></tr></thead><tbody><tr><td>eu</td><td>estou</td><td>fico</td></tr><tr><td>você / ele / ela</td><td>está</td><td>fica</td></tr><tr><td>nós</td><td>estamos</td><td>ficamos</td></tr><tr><td>vocês / eles / elas</td><td>estão</td><td>ficam</td></tr></tbody></table><table><thead><tr><th>Uso</th><th>Ejemplo</th></tr></thead><tbody><tr><td>lugar fijo (ficar)</td><td><em>O museu fica no centro.</em></td></tr><tr><td>ahora (estar)</td><td><em>Eu estou na praça.</em></td></tr><tr><td>qué es o cómo es (ser)</td><td><em>O museu é pequeno.</em></td></tr><tr><td>estado (estar)</td><td><em>O banco está fechado.</em></td></tr></tbody></table><p><em>A gente</em> usa la misma forma que <em>ele</em>: <em>A gente está aqui.</em></p>",
+   "watch": [
+    {
+     "wrong": "Onde fica você agora?",
+     "right": "Onde você está agora?",
+     "why": "La ubicación momentánea de una persona va con estar."
+    },
+    {
+     "wrong": "A farmácia queda na esquina.",
+     "right": "A farmácia fica na esquina.",
+     "why": "En español «queda»; en portugués se dice fica."
+    },
+    {
+     "wrong": "Eu estoy no centro.",
+     "right": "Eu estou no centro.",
+     "why": "Se escribe estou, con -ou."
+    }
+   ]
+  },
+  {
+   "id": "g-contracoes",
+   "kind": "grammar",
+   "title": "Contracciones: em y de + artículo",
+   "html": "<p><strong>Em</strong> (en) y <strong>de</strong> se unen siempre con el artículo. No es opcional.</p><table><thead><tr><th></th><th>o</th><th>a</th><th>os</th><th>as</th><th>um</th><th>uma</th></tr></thead><tbody><tr><td>em</td><td>no</td><td>na</td><td>nos</td><td>nas</td><td>num</td><td>numa</td></tr><tr><td>de</td><td>do</td><td>da</td><td>dos</td><td>das</td><td>dum (menos usado)</td><td>duma (menos usado)</td></tr></tbody></table><table><thead><tr><th>En español</th><th>En portugués</th></tr></thead><tbody><tr><td>en la calle</td><td><em>na rua</em></td></tr><tr><td>en el barrio</td><td><em>no bairro</em></td></tr><tr><td>cerca del parque</td><td><em>perto do parque</em></td></tr><tr><td>al lado de la escuela</td><td><em>ao lado da escola</em></td></tr><tr><td>en una plaza</td><td><em>numa praça</em></td></tr></tbody></table><p>El género manda: <em>a ponte → na ponte</em>.</p>",
+   "watch": [
+    {
+     "wrong": "O banco fica en la rua principal.",
+     "right": "O banco fica na rua principal.",
+     "why": "em + a = na."
+    },
+    {
+     "wrong": "O hotel fica perto de o centro.",
+     "right": "O hotel fica perto do centro.",
+     "why": "de + o = do."
+    },
+    {
+     "wrong": "Eu estou no ponte.",
+     "right": "Eu estou na ponte.",
+     "why": "Ponte es femenino en portugués: a ponte."
+    }
+   ]
+  },
+  {
+   "id": "g-lugar-tem",
+   "kind": "grammar",
+   "title": "Preposiciones de lugar y «tem» (hay)",
+   "html": "<table><thead><tr><th>Portugués</th><th>Español</th></tr></thead><tbody><tr><td>perto de</td><td>cerca de</td></tr><tr><td>longe de</td><td>lejos de</td></tr><tr><td>ao lado de</td><td>al lado de</td></tr><tr><td>em frente a / em frente de</td><td>enfrente de</td></tr><tr><td>atrás de</td><td>detrás de</td></tr><tr><td>entre</td><td>entre</td></tr><tr><td>na esquina de</td><td>en la esquina de</td></tr></tbody></table><p>Para decir <strong>hay</strong>, en Brasil se usa <strong>tem</strong> (hablado) o <strong>há</strong> (más formal). Los dos sirven para singular y plural.</p><ul><li><em>Tem uma padaria perto daqui.</em></li><li><em>Tem dois bancos nesta rua.</em></li><li><em>Há um museu no centro.</em></li><li><em>Não tem metrô na cidade.</em></li></ul><p>Para preguntar: <em>Tem uma farmácia por aqui?</em></p>",
+   "watch": [
+    {
+     "wrong": "Hay um parque no bairro.",
+     "right": "Tem um parque no bairro.",
+     "why": "«Hay» se dice tem o há."
+    },
+    {
+     "wrong": "Têm duas praças aqui.",
+     "right": "Tem duas praças aqui.",
+     "why": "Cuando significa «hay», tem no lleva acento ni cambia en plural."
+    },
+    {
+     "wrong": "A escola fica detrás do banco.",
+     "right": "A escola fica atrás do banco.",
+     "why": "«Detrás de» es atrás de."
+    }
+   ]
+  },
+  {
+   "id": "v-lugares",
+   "kind": "vocab",
+   "title": "Lugares de la ciudad",
+   "words": [
+    {
+     "id": "w-cidade",
+     "en": "a cidade",
+     "es": "la ciudad",
+     "example": "Minha cidade é bonita."
+    },
+    {
+     "id": "w-bairro",
+     "en": "o bairro",
+     "es": "el barrio, la colonia",
+     "example": "Eu moro num bairro tranquilo."
+    },
+    {
+     "id": "w-rua",
+     "en": "a rua",
+     "es": "la calle",
+     "example": "A escola fica nesta rua."
+    },
+    {
+     "id": "w-praca",
+     "en": "a praça",
+     "es": "la plaza",
+     "example": "A praça fica no centro."
+    },
+    {
+     "id": "w-padaria",
+     "en": "a padaria",
+     "es": "la panadería",
+     "example": "Tem uma padaria na esquina."
+    },
+    {
+     "id": "w-farmacia",
+     "en": "a farmácia",
+     "es": "la farmacia",
+     "example": "A farmácia fica ao lado do banco."
+    },
+    {
+     "id": "w-banco",
+     "en": "o banco",
+     "es": "el banco",
+     "example": "O banco está fechado."
+    },
+    {
+     "id": "w-mercado",
+     "en": "o supermercado",
+     "es": "el supermercado",
+     "example": "O supermercado é grande."
+    },
+    {
+     "id": "w-correios",
+     "en": "os correios",
+     "es": "la oficina de correos",
+     "example": "Os correios ficam perto da praça."
+    },
+    {
+     "id": "w-delegacia",
+     "en": "a delegacia",
+     "es": "la comisaría",
+     "example": "A delegacia fica em frente ao parque."
+    },
+    {
+     "id": "w-igreja",
+     "en": "a igreja",
+     "es": "la iglesia",
+     "example": "A igreja é muito antiga."
+    },
+    {
+     "id": "w-prefeitura",
+     "en": "a prefeitura",
+     "es": "la presidencia municipal",
+     "example": "A prefeitura fica no centro."
+    },
+    {
+     "id": "w-rodoviaria",
+     "en": "a rodoviária",
+     "es": "la central de autobuses",
+     "example": "A rodoviária fica longe daqui."
+    },
+    {
+     "id": "w-ponto",
+     "en": "o ponto de ônibus",
+     "es": "la parada de autobús",
+     "example": "O ponto de ônibus é ali."
+    },
+    {
+     "id": "w-livraria",
+     "en": "a livraria",
+     "es": "la librería",
+     "example": "Tem uma livraria no shopping."
+    },
+    {
+     "id": "w-estacao",
+     "en": "a estação de metrô",
+     "es": "la estación del metro",
+     "example": "A estação de metrô fica atrás da igreja."
+    }
+   ]
+  },
+  {
+   "id": "v-direcoes",
+   "kind": "vocab",
+   "title": "Para moverte por la ciudad",
+   "words": [
+    {
+     "id": "w-esquina",
+     "en": "a esquina",
+     "es": "la esquina",
+     "example": "A padaria fica na esquina."
+    },
+    {
+     "id": "w-quadra",
+     "en": "a quadra",
+     "es": "la cuadra",
+     "example": "Siga duas quadras."
+    },
+    {
+     "id": "w-semaforo",
+     "en": "o semáforo",
+     "es": "el semáforo",
+     "example": "Vire no semáforo."
+    },
+    {
+     "id": "w-ponte",
+     "en": "a ponte",
+     "es": "el puente",
+     "example": "Atravesse a ponte."
+    },
+    {
+     "id": "w-avenida",
+     "en": "a avenida",
+     "es": "la avenida",
+     "example": "A avenida é muito larga."
+    },
+    {
+     "id": "w-direita",
+     "en": "à direita",
+     "es": "a la derecha",
+     "example": "Vire à direita."
+    },
+    {
+     "id": "w-esquerda",
+     "en": "à esquerda",
+     "es": "a la izquierda",
+     "example": "O museu fica à esquerda."
+    },
+    {
+     "id": "w-frente",
+     "en": "em frente",
+     "es": "de frente, derecho",
+     "example": "Siga em frente."
+    },
+    {
+     "id": "w-aqui",
+     "en": "aqui",
+     "es": "aquí",
+     "example": "Eu estou aqui."
+    },
+    {
+     "id": "w-ali",
+     "en": "ali",
+     "es": "allí",
+     "example": "O banco é ali."
+    },
+    {
+     "id": "w-perto",
+     "en": "perto",
+     "es": "cerca",
+     "example": "O parque fica perto."
+    },
+    {
+     "id": "w-longe",
+     "en": "longe",
+     "es": "lejos",
+     "example": "O aeroporto fica longe."
+    },
+    {
+     "id": "w-virar",
+     "en": "virar",
+     "es": "doblar, dar vuelta",
+     "example": "Você precisa virar aqui."
+    },
+    {
+     "id": "w-atravessar",
+     "en": "atravessar",
+     "es": "cruzar",
+     "example": "É fácil atravessar a praça."
+    }
+   ]
+  },
+  {
+   "id": "e-direcoes",
+   "kind": "expressions",
+   "title": "Pedir y dar direcciones",
+   "html": "<table><thead><tr><th>Para…</th><th>Di…</th></tr></thead><tbody><tr><td>llamar la atención</td><td><em>Com licença!</em> / <em>Por favor!</em></td></tr><tr><td>preguntar dónde está</td><td><em>Onde fica o banco?</em></td></tr><tr><td>preguntar si hay</td><td><em>Tem uma farmácia por aqui?</em></td></tr><tr><td>preguntar cómo llegar</td><td><em>Como eu chego à praça?</em></td></tr><tr><td>seguir derecho</td><td><em>Siga em frente.</em></td></tr><tr><td>doblar</td><td><em>Vire à direita.</em> / <em>Vire à esquerda.</em></td></tr><tr><td>cruzar</td><td><em>Atravesse a rua.</em></td></tr><tr><td>decir que no sabes</td><td><em>Desculpe, não sei.</em></td></tr><tr><td>agradecer</td><td><em>Obrigado!</em> / <em>Obrigada!</em> — <em>De nada.</em></td></tr></tbody></table><p><em>Siga, vire, atravesse</em> son órdenes amables para <em>você</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Vire a la derecha.",
+     "right": "Vire à direita.",
+     "why": "La derecha es a direita, y «a la» se escribe à."
+    },
+    {
+     "wrong": "Perdão, donde fica o banco?",
+     "right": "Com licença, onde fica o banco?",
+     "why": "«Dónde» es onde; para abordar a alguien se usa com licença."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Estar, ficar o ser",
+   "instructions": "Escribe el verbo indicado en presente o elige la opción correcta.",
+   "topic": "g-estar-ficar",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "O museu ___ (ficar) no centro da cidade.",
+     "answers": [
+      "fica"
+     ],
+     "explain": "O museu = ele → fica."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Eu ___ (estar) na praça agora.",
+     "answers": [
+      "estou"
+     ],
+     "explain": "eu → estou."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Os correios ___ (ficar) perto da prefeitura.",
+     "answers": [
+      "ficam"
+     ],
+     "explain": "Os correios = eles → ficam."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Nós ___ (estar) no supermercado.",
+     "answers": [
+      "estamos"
+     ],
+     "explain": "nós → estamos."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "A igreja ___ muito antiga.",
+     "options": [
+      "é",
+      "está",
+      "estão"
+     ],
+     "answer": 0,
+     "explain": "Cómo es → ser."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "O banco ___ fechado hoje.",
+     "options": [
+      "está",
+      "é",
+      "fica em"
+     ],
+     "answer": 0,
+     "explain": "Estado temporal → estar."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Onde fica você agora?",
+     "answers": [
+      "Onde você está agora?",
+      "Onde está você agora?",
+      "Onde você está?"
+     ],
+     "explain": "Personas en este momento → estar."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "No, na, do, da…",
+   "instructions": "Completa con la contracción correcta.",
+   "topic": "g-contracoes",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Eu moro ___ (em + o) bairro Santa Clara.",
+     "answers": [
+      "no"
+     ],
+     "explain": "em + o = no."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "A livraria fica ___ (em + a) avenida principal.",
+     "answers": [
+      "na"
+     ],
+     "explain": "em + a = na."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "A padaria fica perto ___ (de + o) ponto de ônibus.",
+     "answers": [
+      "do"
+     ],
+     "explain": "de + o = do."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "O hotel fica longe ___ (de + as) praias.",
+     "answers": [
+      "das"
+     ],
+     "explain": "de + as = das."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "O semáforo fica ___ ponte.",
+     "options": [
+      "na",
+      "no",
+      "em o"
+     ],
+     "answer": 0,
+     "explain": "A ponte es femenino."
+    },
+    {
+     "id": "B6",
+     "type": "gap",
+     "prompt": "Ela trabalha ___ (em + uma) farmácia.",
+     "answers": [
+      "numa"
+     ],
+     "explain": "em + uma = numa."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "A escola fica ao lado de a igreja.",
+     "answers": [
+      "A escola fica ao lado da igreja."
+     ],
+     "explain": "de + a = da."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Dónde queda y qué hay",
+   "instructions": "Completa o corrige.",
+   "topic": "g-lugar-tem",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "A praça fica ___ do banco: não é longe.",
+     "options": [
+      "perto",
+      "longe",
+      "entre"
+     ],
+     "answer": 0,
+     "explain": "Perto de = cerca de."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "A padaria fica ___ a farmácia e o banco.",
+     "options": [
+      "entre",
+      "atrás",
+      "perto"
+     ],
+     "answer": 0,
+     "explain": "Entre dos lugares."
+    },
+    {
+     "id": "C3",
+     "type": "choice",
+     "prompt": "___ uma livraria nesta rua?",
+     "options": [
+      "Tem",
+      "Têm",
+      "Está"
+     ],
+     "answer": 0,
+     "explain": "«¿Hay…?» → Tem."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "A estação fica em frente ___ (a + o) parque.",
+     "answers": [
+      "ao"
+     ],
+     "explain": "a + o = ao."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "O estacionamento fica atrás ___ (de + o) supermercado.",
+     "answers": [
+      "do"
+     ],
+     "explain": "atrás de + o = atrás do."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Hay duas farmácias no bairro.",
+     "answers": [
+      "Tem duas farmácias no bairro.",
+      "Há duas farmácias no bairro."
+     ],
+     "explain": "«Hay» = tem o há."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Os correios ficam detrás da praça.",
+     "answers": [
+      "Os correios ficam atrás da praça."
+     ],
+     "explain": "«Detrás de» = atrás de."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Lugares de la ciudad",
+   "instructions": "Completa con: padaria, farmácia, rodoviária, praça, livraria, delegacia, prefeitura.",
+   "topic": "v-lugares",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Eu compro pão na ___.",
+     "answers": [
+      "padaria"
+     ],
+     "explain": "El pan se compra en la panadería."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Tem muitos livros nesta ___.",
+     "answers": [
+      "livraria"
+     ],
+     "explain": "Librería."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Os ônibus para outras cidades saem da ___.",
+     "answers": [
+      "rodoviária"
+     ],
+     "explain": "Central de autobuses."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Para comprar remédio, vou à ___.",
+     "answers": [
+      "farmácia"
+     ],
+     "explain": "Remedio = medicina."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "A polícia fica na ___.",
+     "answers": [
+      "delegacia"
+     ],
+     "explain": "Comisaría."
+    },
+    {
+     "id": "D6",
+     "type": "choice",
+     "prompt": "O prefeito trabalha na ___.",
+     "options": [
+      "prefeitura",
+      "padaria",
+      "rodoviária"
+     ],
+     "answer": 0,
+     "explain": "El alcalde trabaja en la prefeitura."
+    },
+    {
+     "id": "D7",
+     "type": "choice",
+     "prompt": "As crianças brincam na ___.",
+     "options": [
+      "praça",
+      "delegacia",
+      "farmácia"
+     ],
+     "answer": 0,
+     "explain": "Plaza."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Moverte por la ciudad",
+   "instructions": "Elige la palabra correcta.",
+   "topic": "v-direcoes",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "O carro para no ___ vermelho.",
+     "options": [
+      "semáforo",
+      "mercado",
+      "bairro"
+     ],
+     "answer": 0,
+     "explain": "Semáforo."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Para cruzar o rio, atravesse a ___.",
+     "options": [
+      "ponte",
+      "quadra",
+      "igreja"
+     ],
+     "answer": 0,
+     "explain": "A ponte = el puente."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "O contrário de «perto» é ___.",
+     "options": [
+      "longe",
+      "ali",
+      "aqui"
+     ],
+     "answer": 0,
+     "explain": "Cerca / lejos."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "O contrário de «direita» é ___.",
+     "options": [
+      "esquerda",
+      "frente",
+      "esquina"
+     ],
+     "answer": 0,
+     "explain": "Derecha / izquierda."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Não vire. Siga em ___.",
+     "answers": [
+      "frente"
+     ],
+     "explain": "Siga em frente = siga derecho."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "A sorveteria fica a duas ___ (cuadras) daqui.",
+     "answers": [
+      "quadras"
+     ],
+     "explain": "Cuadra = quadra."
+    },
+    {
+     "id": "E7",
+     "type": "fix",
+     "prompt": "Vire à izquierda.",
+     "answers": [
+      "Vire à esquerda."
+     ],
+     "explain": "Izquierda = esquerda."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Direcciones",
+   "instructions": "Completa la expresión.",
+   "topic": "e-direcoes",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Com ___, onde fica o banco?",
+     "answers": [
+      "licença"
+     ],
+     "explain": "Para abordar a alguien."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "___ fica a rodoviária?",
+     "answers": [
+      "Onde"
+     ],
+     "explain": "Onde = dónde."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "___ à direita no semáforo. (verbo virar)",
+     "answers": [
+      "Vire"
+     ],
+     "explain": "Orden amable de virar."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "___ a rua e siga em frente. (verbo atravessar)",
+     "answers": [
+      "Atravesse"
+     ],
+     "explain": "Orden amable de atravessar."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "Como eu chego ___ praça?",
+     "options": [
+      "à",
+      "ao",
+      "na"
+     ],
+     "answer": 0,
+     "explain": "a + a = à."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "Alguém diz «Obrigada!». Você responde:",
+     "options": [
+      "De nada.",
+      "Com licença.",
+      "Tudo bem?"
+     ],
+     "answer": 0,
+     "explain": "De nada."
+    },
+    {
+     "id": "F7",
+     "type": "gap",
+     "prompt": "Tem uma farmácia por ___? (aquí)",
+     "answers": [
+      "aqui"
+     ],
+     "explain": "Por aqui = por aquí."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Ordena las palabras para formar la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "fica",
+      "onde",
+      "o",
+      "museu",
+      "?"
+     ],
+     "answers": [
+      "Onde fica o museu?"
+     ],
+     "explain": "Onde + fica + lugar."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "perto",
+      "tem",
+      "padaria",
+      "uma",
+      "daqui"
+     ],
+     "answers": [
+      "Tem uma padaria perto daqui."
+     ],
+     "explain": "Tem + lo que hay."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "banco",
+      "o",
+      "ao",
+      "fica",
+      "farmácia",
+      "lado",
+      "da"
+     ],
+     "answers": [
+      "O banco fica ao lado da farmácia."
+     ],
+     "explain": "ao lado da."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "esquerda",
+      "vire",
+      "na",
+      "à",
+      "esquina"
+     ],
+     "answers": [
+      "Vire à esquerda na esquina.",
+      "Na esquina vire à esquerda."
+     ],
+     "explain": "Vire + dirección."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "eu",
+      "no",
+      "estou",
+      "supermercado"
+     ],
+     "answers": [
+      "Eu estou no supermercado.",
+      "Estou eu no supermercado."
+     ],
+     "explain": "estar + no."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "longe",
+      "aeroporto",
+      "o",
+      "fica",
+      "do",
+      "centro"
+     ],
+     "answers": [
+      "O aeroporto fica longe do centro."
+     ],
+     "explain": "longe do."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al portugués",
+   "instructions": "Traduce las frases.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "¿Dónde está la plaza?",
+     "answers": [
+      "Onde fica a praça?",
+      "Onde é a praça?",
+      "Onde está a praça?"
+     ],
+     "explain": "Para lugares fijos: onde fica."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Hay un banco en la esquina.",
+     "answers": [
+      "Tem um banco na esquina.",
+      "Há um banco na esquina."
+     ],
+     "explain": "Tem/há + na."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "La escuela está cerca del parque.",
+     "answers": [
+      "A escola fica perto do parque.",
+      "A escola está perto do parque."
+     ],
+     "explain": "perto do."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Doble a la derecha.",
+     "answers": [
+      "Vire à direita.",
+      "Dobre à direita."
+     ],
+     "explain": "Vire à direita."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Estamos en la parada de autobús.",
+     "answers": [
+      "Estamos no ponto de ônibus.",
+      "Nós estamos no ponto de ônibus.",
+      "A gente está no ponto de ônibus."
+     ],
+     "explain": "estar + no."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "El puente está lejos de aquí.",
+     "answers": [
+      "A ponte fica longe daqui.",
+      "A ponte é longe daqui.",
+      "A ponte está longe daqui."
+     ],
+     "explain": "A ponte es femenino; de + aqui = daqui."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Mezcla de la unidad y de las anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "Onde ___ o ponto de ônibus?",
+     "options": [
+      "fica",
+      "sou",
+      "tem em"
+     ],
+     "answer": 0,
+     "explain": "Ubicación → fica."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Eu ___ (ser) mexicano e moro em Guadalajara.",
+     "answers": [
+      "sou"
+     ],
+     "explain": "eu sou."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "Meus pais moram ___ centro.",
+     "options": [
+      "no",
+      "na",
+      "em o"
+     ],
+     "answer": 0,
+     "explain": "em + o = no."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Eu ___ (ter) um irmão que trabalha num banco.",
+     "answers": [
+      "tenho"
+     ],
+     "explain": "eu tenho."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "A padaria é na esquina de a minha rua.",
+     "answers": [
+      "A padaria fica na esquina da minha rua.",
+      "A padaria é na esquina da minha rua.",
+      "A padaria fica na esquina de minha rua.",
+      "A padaria é na esquina de minha rua."
+     ],
+     "explain": "de + a = da."
+    },
+    {
+     "id": "M6",
+     "type": "gap",
+     "prompt": "De manhã eu ___ (atravessar) a praça para chegar à escola.",
+     "answers": [
+      "atravesso"
+     ],
+     "explain": "Presente en -ar: atravesso."
+    },
+    {
+     "id": "M7",
+     "type": "choice",
+     "prompt": "Às oito horas, ela já ___ no trabalho.",
+     "options": [
+      "está",
+      "é",
+      "fica de"
+     ],
+     "answer": 0,
+     "explain": "Ubicación momentánea → está."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Mi casa está en un barrio tranquilo.",
+     "answers": [
+      "Minha casa fica num bairro tranquilo.",
+      "A minha casa fica num bairro tranquilo.",
+      "Minha casa fica em um bairro tranquilo.",
+      "A minha casa fica em um bairro tranquilo.",
+      "Minha casa é num bairro tranquilo.",
+      "A minha casa é num bairro tranquilo."
+     ],
+     "explain": "num = em + um."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Describe tu barrio (30 a 60 palabras): qué hay y dónde quedan dos o tres lugares.",
+   "targets": [
+    "tem / há",
+    "ficar",
+    "contracciones"
+   ],
+   "checklist": [
+    "Usa tem para decir qué hay",
+    "Usa fica o ficam",
+    "Al menos dos contracciones (no, na, do, da)",
+    "Al menos dos preposiciones de lugar",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "Eu moro num bairro pequeno e tranquilo. Na minha rua tem uma padaria e uma farmácia. O supermercado fica perto da minha casa. A praça fica em frente à igreja. O banco é longe: fica no centro da cidade."
+  },
+  {
+   "id": "W2",
+   "prompt": "Un amigo quiere ir de la estación del metro a tu casa. Escríbele las indicaciones (30 a 60 palabras).",
+   "targets": [
+    "direcciones",
+    "imperativo básico"
+   ],
+   "checklist": [
+    "Saludo",
+    "Usa siga, vire o atravesse",
+    "Indica derecha o izquierda",
+    "Di junto a qué queda tu casa",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "Oi, Pedro! Na estação de metrô, atravesse a avenida. Siga em frente por duas quadras. No semáforo, vire à esquerda. Minha casa fica ao lado da livraria, em frente ao parque. Até logo!"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "O bairro da Camila",
+   "intro": "Lee cómo Camila describe su barrio y responde.",
+   "paragraphs": [
+    "Oi! Meu nome é Camila e eu moro em Curitiba, num bairro chamado Jardim das Flores. É um bairro tranquilo e muito bonito. Na minha rua tem árvores, uma padaria e uma pequena livraria.",
+    "A minha casa fica ao lado da padaria. De manhã, eu compro pão e tomo café com a minha família. Em frente à padaria tem uma praça. As crianças brincam ali à tarde.",
+    "A farmácia fica na esquina, entre o banco e o supermercado. A escola onde eu trabalho é perto: fica a três quadras da minha casa. A rodoviária fica longe, do outro lado da ponte.",
+    "No domingo, a gente fica na praça com os vizinhos. Eu gosto muito do meu bairro! As pessoas são simpáticas e tudo fica perto."
+   ],
+   "glossary": [
+    {
+     "en": "chamado",
+     "es": "llamado"
+    },
+    {
+     "en": "a árvore",
+     "es": "el árbol"
+    },
+    {
+     "en": "o pão",
+     "es": "el pan"
+    },
+    {
+     "en": "as crianças",
+     "es": "los niños"
+    },
+    {
+     "en": "ali",
+     "es": "allí"
+    },
+    {
+     "en": "do outro lado",
+     "es": "del otro lado"
+    },
+    {
+     "en": "o vizinho",
+     "es": "el vecino"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Camila mora em Curitiba.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Lo dice al principio."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Como é o bairro da Camila?",
+     "options": [
+      "Tranquilo",
+      "Muito grande",
+      "Feio"
+     ],
+     "answer": 0,
+     "explain": "É um bairro tranquilo."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Onde fica a casa dela?",
+     "options": [
+      "Ao lado da padaria",
+      "Ao lado do banco",
+      "Em frente à rodoviária"
+     ],
+     "answer": 0,
+     "explain": "Junto a la panadería."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "O que tem em frente à padaria?",
+     "options": [
+      "Uma praça",
+      "Uma igreja",
+      "Uma ponte"
+     ],
+     "answer": 0,
+     "explain": "Una plaza."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "A farmácia fica entre o banco e o supermercado.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Está en la esquina, entre los dos."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "A rodoviária fica perto da casa da Camila.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Queda lejos, del otro lado del puente."
+    },
+    {
+     "id": "R7",
+     "type": "gap",
+     "prompt": "A escola fica a três ___ da casa dela.",
+     "answers": [
+      "quadras"
+     ],
+     "explain": "Tres cuadras."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "En mi calle hay una panadería.",
+     "answers": [
+      "Na minha rua tem uma padaria.",
+      "Na minha rua há uma padaria.",
+      "Tem uma padaria na minha rua.",
+      "Há uma padaria na minha rua."
+     ],
+     "explain": "Tem + na."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Onde fica o museu?",
+   "intro": "Lucas está perdido y le pregunta a una señora.",
+   "lines": [
+    {
+     "who": "Lucas",
+     "voice": "buttery",
+     "text": "Com licença, a senhora pode me ajudar?"
+    },
+    {
+     "who": "Dona Beatriz",
+     "voice": "airy",
+     "text": "Claro, meu filho. O que foi?"
+    },
+    {
+     "who": "Lucas",
+     "voice": "buttery",
+     "text": "Onde fica o Museu da Cidade?"
+    },
+    {
+     "who": "Dona Beatriz",
+     "voice": "airy",
+     "text": "O museu fica na Praça Central."
+    },
+    {
+     "who": "Lucas",
+     "voice": "buttery",
+     "text": "É longe daqui?"
+    },
+    {
+     "who": "Dona Beatriz",
+     "voice": "airy",
+     "text": "Não, é perto. São quatro quadras."
+    },
+    {
+     "who": "Lucas",
+     "voice": "buttery",
+     "text": "E como eu chego lá?"
+    },
+    {
+     "who": "Dona Beatriz",
+     "voice": "airy",
+     "text": "Siga em frente até o semáforo."
+    },
+    {
+     "who": "Dona Beatriz",
+     "voice": "airy",
+     "text": "No semáforo, vire à direita e atravesse a ponte."
+    },
+    {
+     "who": "Lucas",
+     "voice": "buttery",
+     "text": "Direita e depois a ponte. Certo."
+    },
+    {
+     "who": "Dona Beatriz",
+     "voice": "airy",
+     "text": "O museu fica em frente à igreja."
+    },
+    {
+     "who": "Lucas",
+     "voice": "buttery",
+     "text": "Muito obrigado!"
+    },
+    {
+     "who": "Dona Beatriz",
+     "voice": "airy",
+     "text": "De nada. Bom passeio!"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "O que Lucas procura?",
+     "options": [
+      "O museu",
+      "A rodoviária",
+      "A farmácia"
+     ],
+     "answer": 0,
+     "explain": "Busca el museo."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Onde fica o museu?",
+     "options": [
+      "Na Praça Central",
+      "Na rua da padaria",
+      "Ao lado do banco"
+     ],
+     "answer": 0,
+     "explain": "En la Praça Central."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Quantas quadras são?",
+     "options": [
+      "Duas",
+      "Quatro",
+      "Dez"
+     ],
+     "answer": 1,
+     "explain": "Cuatro cuadras."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "No semáforo, Lucas precisa virar…",
+     "options": [
+      "à direita",
+      "à esquerda",
+      "para trás"
+     ],
+     "answer": 0,
+     "explain": "A la derecha."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "O museu fica em frente à prefeitura.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Queda enfrente de la iglesia."
+    },
+    {
+     "id": "L6",
+     "type": "gap",
+     "prompt": "Lucas atravessa a ___.",
+     "answers": [
+      "ponte"
+     ],
+     "explain": "El puente."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Onde fica o Museu da Cidade?",
+     "answers": [
+      "Onde fica o Museu da Cidade?"
+     ],
+     "explain": "Onde fica."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Siga em frente até o semáforo.",
+     "answers": [
+      "Siga em frente até o semáforo."
+     ],
+     "explain": "Dar direcciones."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Vire à direita e atravesse a ponte.",
+     "answers": [
+      "Vire à direita e atravesse a ponte."
+     ],
+     "explain": "À direita lleva crase."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "O museu fica em frente à igreja.",
+     "answers": [
+      "O museu fica em frente à igreja."
+     ],
+     "explain": "Em frente à."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Di dónde vives y qué hay en tu barrio.",
+     "questions": [
+      "Onde você mora?",
+      "Como é o seu bairro?",
+      "O que tem na sua rua?"
+     ],
+     "model": "Eu moro num bairro tranquilo, em Puebla. Na minha rua tem uma padaria, uma farmácia e uma praça pequena.",
+     "checklist": [
+      "Usa moro em, no o na",
+      "Usa tem",
+      "Nombra al menos tres lugares"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Alguien te pregunta por un banco. Dale indicaciones.",
+     "questions": [
+      "Com licença, tem um banco por aqui?",
+      "É longe?",
+      "Como eu chego lá?"
+     ],
+     "model": "Tem, sim. Não é longe. Siga em frente por duas quadras e vire à esquerda. O banco fica na esquina.",
+     "checklist": [
+      "Usa siga o vire",
+      "Di si queda cerca o lejos",
+      "Indica derecha o izquierda"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Pregunta por dos lugares y agradece.",
+     "questions": [
+      "Pois não? Posso ajudar?",
+      "A farmácia fica ao lado do mercado.",
+      "A estação fica atrás da igreja."
+     ],
+     "model": "Com licença, onde fica a farmácia? E a estação de metrô? Muito obrigado!",
+     "checklist": [
+      "Empieza con com licença",
+      "Usa onde fica",
+      "Agradece"
+     ]
+    }
+   ],
+   "repeat": [
+    "Com licença, onde fica o banco?",
+    "Tem uma padaria na esquina.",
+    "Siga em frente e vire à direita.",
+    "A praça fica perto da estação.",
+    "Eu estou no ponto de ônibus.",
+    "O aeroporto é muito longe daqui."
+   ]
+  }
+ }
+}

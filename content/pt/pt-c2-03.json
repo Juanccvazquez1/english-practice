@@ -1,0 +1,1501 @@
+{
+ "id": "pt-c2-03",
+ "level": "C2",
+ "n": 3,
+ "title": "O português no mundo",
+ "goals": [
+  "Reconocer los principales rasgos del portugués europeo.",
+  "Comparar la colocación de pronombres en Brasil y Portugal.",
+  "Identificar diferencias de grafía y pronunciación.",
+  "Conocer voces y usos de Angola, Mozambique y Cabo Verde.",
+  "Resolver malentendidos entre variedades y opinar sobre la norma."
+ ],
+ "learn": [
+  {
+   "id": "g-europeu",
+   "kind": "grammar",
+   "title": "Portugal: tu, «estar a» y el artículo",
+   "html": "<p>El portugués europeo es la misma lengua con otros hábitos. Aquí lo aprendes sobre todo para <strong>reconocerlo</strong>; en tu producción sigue la norma brasileña y no mezcles.</p><table><thead><tr><th>Rasgo</th><th>Brasil</th><th>Portugal</th></tr></thead><tbody><tr><td>trato cercano</td><td><em>você fala</em> (en muchas regiones)</td><td><em>tu falas</em></td></tr><tr><td>acción en curso</td><td><em>estou fazendo</em></td><td><em>estou a fazer</em></td></tr><tr><td>posesivo</td><td><em>meu carro / o meu carro</em></td><td><em>o meu carro</em> (con artículo)</td></tr><tr><td>haber</td><td><em>tem gente</em> (hablado)</td><td><em>há gente</em></td></tr><tr><td>vosotros</td><td><em>vocês</em></td><td><em>vocês</em> (con posesivo <em>vosso</em> a veces)</td></tr><tr><td>tratamiento formal</td><td><em>o senhor / a senhora</em></td><td>también <em>o senhor, a Dona Ana</em>, o el verbo sin sujeto</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Estou a fazendo o jantar.",
+     "right": "Estou fazendo o jantar.",
+     "why": "No se mezclan: <em>estou fazendo</em> (BR) o <em>estou a fazer</em> (PT)."
+    },
+    {
+     "wrong": "Tu vai comigo?",
+     "right": "Tu vais comigo?",
+     "why": "En la norma escrita, <em>tu</em> pide 2.ª persona (<em>tu vais</em>); con <em>você</em>, 3.ª."
+    },
+    {
+     "wrong": "Em Portugal dizem: «o meu filho está a estudando».",
+     "right": "Em Portugal dizem: «o meu filho está a estudar».",
+     "why": "<em>Estar a</em> va con infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "g-colocacao",
+   "kind": "grammar",
+   "title": "Colocación de pronombres a un lado y otro del Atlántico",
+   "html": "<p>Es una de las diferencias más audibles. En Portugal la énclisis es la posición normal en afirmativas; en Brasil domina la próclisis al hablar.</p><table><thead><tr><th>Contexto</th><th>Brasil (habla)</th><th>Portugal</th></tr></thead><tbody><tr><td>inicio de frase</td><td><em>Me chamo Rui.</em></td><td><em>Chamo-me Rui.</em></td></tr><tr><td>afirmativa</td><td><em>Ele me disse.</em></td><td><em>Ele disse-me.</em></td></tr><tr><td>negación</td><td><em>Não me disse.</em></td><td><em>Não me disse.</em></td></tr><tr><td>pregunta con interrogativo</td><td><em>Quem te contou?</em></td><td><em>Quem te contou?</em></td></tr><tr><td>locución verbal</td><td><em>Vou te ligar.</em></td><td><em>Vou ligar-te. / Vou-te ligar.</em></td></tr><tr><td>objeto directo</td><td><em>Vi ele</em> (coloquial)</td><td><em>Vi-o.</em></td></tr></tbody></table><p>En los dos países, <em>não, nunca, que, quem, quando, já, também</em> atraen el pronombre antes del verbo.</p>",
+   "watch": [
+    {
+     "wrong": "Não disse-me nada.",
+     "right": "Não me disse nada.",
+     "why": "La negación atrae el pronombre también en Portugal."
+    },
+    {
+     "wrong": "Quando viu-me, sorriu.",
+     "right": "Quando me viu, sorriu.",
+     "why": "Las conjunciones subordinantes piden próclisis."
+    },
+    {
+     "wrong": "Vou a ligar-te amanhã.",
+     "right": "Vou ligar-te amanhã.",
+     "why": "El futuro con <em>ir</em> no lleva <em>a</em>, en ningún país."
+    }
+   ]
+  },
+  {
+   "id": "g-ortografia",
+   "kind": "grammar",
+   "title": "Ortografía y pronunciación: lo que cambia",
+   "html": "<p>El Acuerdo ortográfico acercó las grafías, pero quedan dobles formas, sobre todo donde la pronunciación difiere.</p><table><thead><tr><th>Brasil</th><th>Portugal</th><th>Por qué</th></tr></thead><tbody><tr><td><em>fato</em></td><td><em>facto</em></td><td>en Portugal se pronuncia la <em>c</em></td></tr><tr><td><em>contato</em></td><td><em>contacto</em></td><td>igual</td></tr><tr><td><em>recepção</em></td><td><em>receção</em></td><td>en Brasil se pronuncia la <em>p</em></td></tr><tr><td><em>econômico, fenômeno</em></td><td><em>económico, fenómeno</em></td><td>vocal cerrada / abierta</td></tr><tr><td><em>Antônio, bebê</em></td><td><em>António, bebé</em></td><td>igual</td></tr><tr><td><em>ótimo, ação</em></td><td><em>ótimo, ação</em></td><td>sin diferencia tras el Acuerdo</td></tr></tbody></table><p>Al oído: en Portugal las vocales átonas casi desaparecen (<em>telefone</em> ≈ «tlfón»), la <em>s</em> final suena como «sh» (como en Río) y <em>de, te</em> no suenan «dyi, chi».</p>",
+   "watch": [
+    {
+     "wrong": "O meu colega mineiro chama-se António.",
+     "right": "O meu colega mineiro se chama Antônio.",
+     "why": "Nombre brasileño en texto brasileño: <em>Antônio</em>, con circunflejo."
+    },
+    {
+     "wrong": "A recepcão do hotel fica no térreo.",
+     "right": "A recepção do hotel fica no térreo.",
+     "why": "En Brasil, <em>recepção</em>, con <em>p</em> y <em>ç</em>."
+    },
+    {
+     "wrong": "Isso é um facto, disse o jornal de Salvador.",
+     "right": "Isso é um fato, disse o jornal de Salvador.",
+     "why": "En texto brasileño, <em>fato</em>."
+    }
+   ]
+  },
+  {
+   "id": "g-africa",
+   "kind": "grammar",
+   "title": "El portugués en África",
+   "html": "<p>El portugués es lengua oficial en Angola, Moçambique, Cabo Verde, Guiné-Bissau, São Tomé e Príncipe y Guiné Equatorial; fuera de África, en Timor-Leste. Convive con muchas lenguas: kimbundu, umbundu, emakhuwa, changana, los criollos…</p><p>La norma escrita escolar sigue de cerca a la europea, mientras el habla tiene ritmo, léxico y sintaxis propios.</p><table><thead><tr><th>País</th><th>Se oye</th><th>Sentido</th></tr></thead><tbody><tr><td>Angola</td><td><em>bué</em></td><td>mucho, muy</td></tr><tr><td>Angola</td><td><em>o kota</em></td><td>persona mayor, hermano mayor</td></tr><tr><td>Angola</td><td><em>o candongueiro</em></td><td>transporte colectivo informal</td></tr><tr><td>Angola / Moçambique</td><td><em>o machimbombo</em></td><td>autobús</td></tr><tr><td>Moçambique</td><td><em>maningue</em></td><td>muy, mucho</td></tr><tr><td>Moçambique</td><td><em>o chapa</em></td><td>minibús colectivo</td></tr><tr><td>Cabo Verde</td><td><em>a morabeza</em></td><td>hospitalidad, amabilidad</td></tr><tr><td>Cabo Verde</td><td><em>a morna</em></td><td>género musical</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Em Cabo Verde só se fala português.",
+     "right": "Em Cabo Verde fala-se português e crioulo cabo-verdiano.",
+     "why": "El criollo es la lengua materna de la mayoría."
+    },
+    {
+     "wrong": "Os angolanos falam um português errado.",
+     "right": "Os angolanos falam uma variedade própria do português.",
+     "why": "Una variedad distinta no es un error."
+    },
+    {
+     "wrong": "A chapa está cheia.",
+     "right": "O chapa está cheio.",
+     "why": "El minibús mozambiqueño es masculino: <em>o chapa</em>; <em>a chapa</em> es una lámina o placa."
+    }
+   ]
+  },
+  {
+   "id": "v-portugal",
+   "kind": "vocab",
+   "title": "Léxico de Portugal (con su par brasileño)",
+   "words": [
+    {
+     "id": "w-portugal-01",
+     "en": "o autocarro",
+     "es": "el autobús (BR: o ônibus)",
+     "example": "Apanhei o autocarro na paragem."
+    },
+    {
+     "id": "w-portugal-02",
+     "en": "o comboio",
+     "es": "el tren (BR: o trem)",
+     "example": "O comboio para o Porto parte às nove."
+    },
+    {
+     "id": "w-portugal-03",
+     "en": "o pequeno-almoço",
+     "es": "el desayuno (BR: o café da manhã)",
+     "example": "O pequeno-almoço está incluído."
+    },
+    {
+     "id": "w-portugal-04",
+     "en": "o telemóvel",
+     "es": "el celular (BR: o celular)",
+     "example": "Deixei o telemóvel em casa."
+    },
+    {
+     "id": "w-portugal-05",
+     "en": "a casa de banho",
+     "es": "el baño (BR: o banheiro)",
+     "example": "Onde fica a casa de banho?"
+    },
+    {
+     "id": "w-portugal-06",
+     "en": "o frigorífico",
+     "es": "el refrigerador (BR: a geladeira)",
+     "example": "O leite está no frigorífico."
+    },
+    {
+     "id": "w-portugal-07",
+     "en": "a paragem",
+     "es": "la parada (BR: o ponto)",
+     "example": "Espero por ti na paragem."
+    },
+    {
+     "id": "w-portugal-08",
+     "en": "a rapariga",
+     "es": "la muchacha (BR: a moça)",
+     "example": "A rapariga estuda em Coimbra."
+    },
+    {
+     "id": "w-portugal-09",
+     "en": "o miúdo",
+     "es": "el niño (BR: o menino)",
+     "example": "Os miúdos foram para a escola."
+    },
+    {
+     "id": "w-portugal-10",
+     "en": "o ecrã",
+     "es": "la pantalla (BR: a tela)",
+     "example": "O ecrã do portátil partiu-se."
+    },
+    {
+     "id": "w-portugal-11",
+     "en": "a bicha",
+     "es": "la fila (BR: a fila)",
+     "example": "Havia uma bicha enorme no banco."
+    },
+    {
+     "id": "w-portugal-12",
+     "en": "o sumo",
+     "es": "el jugo (BR: o suco)",
+     "example": "Queria um sumo de laranja."
+    },
+    {
+     "id": "w-portugal-13",
+     "en": "o gelado",
+     "es": "el helado (BR: o sorvete)",
+     "example": "Comemos um gelado à beira-rio."
+    },
+    {
+     "id": "w-portugal-14",
+     "en": "fixe",
+     "es": "padre, chido (BR: legal)",
+     "example": "O concerto foi muito fixe."
+    }
+   ]
+  },
+  {
+   "id": "v-lusofonia",
+   "kind": "vocab",
+   "title": "Vocabulario: hablar de la lusofonía",
+   "words": [
+    {
+     "id": "w-lusofonia-01",
+     "en": "a lusofonia",
+     "es": "el mundo de habla portuguesa",
+     "example": "A lusofonia se espalha por vários continentes."
+    },
+    {
+     "id": "w-lusofonia-02",
+     "en": "a variedade",
+     "es": "la variedad",
+     "example": "Cada variedade tem as suas normas."
+    },
+    {
+     "id": "w-lusofonia-03",
+     "en": "o sotaque",
+     "es": "el acento (al hablar)",
+     "example": "Reconheci o sotaque de Luanda."
+    },
+    {
+     "id": "w-lusofonia-04",
+     "en": "a gíria",
+     "es": "la jerga, el caló",
+     "example": "A gíria muda de geração em geração."
+    },
+    {
+     "id": "w-lusofonia-05",
+     "en": "o empréstimo",
+     "es": "el préstamo lingüístico",
+     "example": "«Cafuné» é um empréstimo de origem africana."
+    },
+    {
+     "id": "w-lusofonia-06",
+     "en": "a língua materna",
+     "es": "la lengua materna",
+     "example": "O crioulo é a língua materna de muitos."
+    },
+    {
+     "id": "w-lusofonia-07",
+     "en": "o crioulo",
+     "es": "el criollo",
+     "example": "O crioulo nasceu do contato entre povos."
+    },
+    {
+     "id": "w-lusofonia-08",
+     "en": "o falante",
+     "es": "el hablante",
+     "example": "São milhões de falantes."
+    },
+    {
+     "id": "w-lusofonia-09",
+     "en": "a grafia",
+     "es": "la grafía",
+     "example": "A grafia mudou com o acordo."
+    },
+    {
+     "id": "w-lusofonia-10",
+     "en": "o acordo ortográfico",
+     "es": "el acuerdo ortográfico",
+     "example": "O acordo ortográfico aproximou as grafias."
+    },
+    {
+     "id": "w-lusofonia-11",
+     "en": "a herança",
+     "es": "la herencia",
+     "example": "A língua é uma herança comum e disputada."
+    },
+    {
+     "id": "w-lusofonia-12",
+     "en": "o intercâmbio",
+     "es": "el intercambio",
+     "example": "Há intenso intercâmbio musical."
+    },
+    {
+     "id": "w-lusofonia-13",
+     "en": "a diversidade",
+     "es": "la diversidad",
+     "example": "A diversidade enriquece o idioma."
+    },
+    {
+     "id": "w-lusofonia-14",
+     "en": "a norma",
+     "es": "la norma",
+     "example": "Não existe uma única norma culta."
+    }
+   ]
+  },
+  {
+   "id": "e-entender",
+   "kind": "expressions",
+   "title": "Entenderse entre variedades",
+   "html": "<p>Cuando una palabra no coincide, conviene preguntar y explicar con gracia.</p><table><thead><tr><th>Función</th><th>Expresión</th></tr></thead><tbody><tr><td>preguntar el sentido</td><td><em>O que é que isso quer dizer aí?</em></td></tr><tr><td>explicar tu variedad</td><td><em>No Brasil, a gente chama isso de…</em></td></tr><tr><td>confirmar</td><td><em>Ou seja, é o mesmo que…?</em></td></tr><tr><td>pedir que repita</td><td><em>Pode repetir mais devagar? O sotaque me pegou.</em></td></tr><tr><td>comparar</td><td><em>Ao contrário do que acontece no Brasil,…</em></td></tr><tr><td>evitar generalizar</td><td><em>Pelo menos na região onde…</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "No Brasil chamamos isso como ônibus.",
+     "right": "No Brasil chamamos isso de ônibus.",
+     "why": "<em>Chamar de</em>."
+    },
+    {
+     "wrong": "Ao contrário que no Brasil, lá se usa «tu».",
+     "right": "Ao contrário do que acontece no Brasil, lá se usa «tu».",
+     "why": "La locución es <em>ao contrário de / do que</em>."
+    },
+    {
+     "wrong": "Pode repetir mais despacio?",
+     "right": "Pode repetir mais devagar?",
+     "why": "<em>Despacio</em> = <em>devagar</em>."
+    }
+   ]
+  },
+  {
+   "id": "s-sotaques",
+   "kind": "strategy",
+   "title": "Oír acentos: tres claves",
+   "html": "<p>No imites: entrena el oído.</p><table><thead><tr><th>Rasgo</th><th>Brasil (general)</th><th>Portugal (general)</th></tr></thead><tbody><tr><td>vocales átonas</td><td>se oyen claras</td><td>se reducen o caen</td></tr><tr><td><em>de, te</em> finales</td><td><em>cidade</em> ≈ «sidadyi»</td><td><em>cidade</em> ≈ «sidád»</td></tr><tr><td><em>l</em> final</td><td><em>Brasil</em> ≈ «Brasiu»</td><td><em>Brasil</em> con <em>l</em> velar</td></tr><tr><td><em>s</em> final</td><td>«s» o «sh» según la región</td><td>«sh»</td></tr></tbody></table><p>El ritmo europeo comprime las sílabas; el brasileño las reparte. Con audio europeo, atiende primero a las consonantes y a la sílaba tónica.</p>",
+   "watch": [
+    {
+     "wrong": "Em São Paulo todos falam com a mesma pronúncia de Lisboa.",
+     "right": "A pronúncia de São Paulo é diferente da de Lisboa.",
+     "why": "Cada país y región tiene su sotaque."
+    },
+    {
+     "wrong": "O sotaque dele é muito fecho.",
+     "right": "O sotaque dele é muito fechado.",
+     "why": "«Cerrado» = <em>fechado</em>."
+    },
+    {
+     "wrong": "O sotaque dele é difícil de me entender.",
+     "right": "O sotaque dele é difícil de entender.",
+     "why": "<em>Difícil de entender</em>, sin pronombre."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Portugal y Brasil",
+   "instructions": "Reconoce el rasgo o conviértelo a la forma brasileña.",
+   "topic": "g-europeu",
+   "items": [
+    {
+     "id": "A1",
+     "type": "choice",
+     "prompt": "«Estou a ler o jornal.» En Brasil se dice:",
+     "options": [
+      "Estou lendo o jornal.",
+      "Estou ler o jornal.",
+      "Estou lido o jornal."
+     ],
+     "answer": 0,
+     "explain": "<em>estar a</em> + inf. (PT) = <em>estar</em> + gerundio (BR)."
+    },
+    {
+     "id": "A2",
+     "type": "choice",
+     "prompt": "«Tu queres um café?» es característico, en la norma escrita, de…",
+     "options": [
+      "Portugal (y de algunas regiones de Brasil con otra concordancia)",
+      "solo Angola antigua",
+      "ningún país"
+     ],
+     "answer": 0,
+     "explain": "<em>tu</em> con 2.ª persona es normal en Portugal."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Forma europea de «Eles estão trabalhando»: Eles estão ___ trabalhar.",
+     "answers": [
+      "a"
+     ],
+     "explain": "<em>estar a</em> + infinitivo."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Forma brasileña de «Estamos a jantar»: Estamos ___ (jantar).",
+     "answers": [
+      "jantando"
+     ],
+     "explain": "Gerundio."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Tu ___ (falar, presente) muito depressa! (forma europea)",
+     "answers": [
+      "falas"
+     ],
+     "explain": "<em>tu falas</em>."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Forma brasileña de «Há muita gente», en el habla: ___ muita gente.",
+     "answers": [
+      "Tem"
+     ],
+     "explain": "<em>tem</em> existencial, normal en el habla brasileña."
+    },
+    {
+     "id": "A7",
+     "type": "choice",
+     "prompt": "En Portugal, «o meu pai» frente a «meu pai»:",
+     "options": [
+      "lo habitual es usar el artículo",
+      "el artículo está prohibido",
+      "solo se usa por escrito"
+     ],
+     "answer": 0,
+     "explain": "El artículo ante posesivo es la norma europea."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Pronombres",
+   "instructions": "Coloca el pronombre según la variedad indicada.",
+   "topic": "g-colocacao",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "Frase europea correcta:",
+     "options": [
+      "Chamo-me Inês.",
+      "Me chamo-me Inês.",
+      "Chamo Inês-me."
+     ],
+     "answer": 0,
+     "explain": "Énclisis al inicio de frase."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "(Portugal) Ela deu-___ um livro ontem. (a mí)",
+     "answers": [
+      "me"
+     ],
+     "explain": "<em>deu-me</em>."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "(Portugal) Não ___ vi na reunião. (a ti)",
+     "answers": [
+      "te"
+     ],
+     "explain": "La negación atrae el pronombre."
+    },
+    {
+     "id": "B4",
+     "type": "fix",
+     "prompt": "Já contaram-te a novidade?",
+     "answers": [
+      "Já te contaram a novidade?"
+     ],
+     "explain": "<em>Já</em> atrae el pronombre en ambos países."
+    },
+    {
+     "id": "B5",
+     "type": "fix",
+     "prompt": "Quem disse-te isso?",
+     "answers": [
+      "Quem te disse isso?",
+      "Quem é que te disse isso?"
+     ],
+     "explain": "El interrogativo pide próclisis."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "«Vi-o ontem» equivale en el habla coloquial brasileña a:",
+     "options": [
+      "Vi ele ontem.",
+      "Vi-lhe ontem.",
+      "Me vi ontem."
+     ],
+     "answer": 0,
+     "explain": "El habla brasileña usa <em>ele</em> como objeto (no en texto formal)."
+    },
+    {
+     "id": "B7",
+     "type": "gap",
+     "prompt": "(Portugal) Vou telefonar-___ mais logo. (a usted, objeto indirecto)",
+     "answers": [
+      "lhe"
+     ],
+     "explain": "<em>telefonar a alguém</em> → <em>lhe</em>."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Grafías",
+   "instructions": "Escribe la grafía de la variedad indicada.",
+   "topic": "g-ortografia",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "(Brasil) O ___ é que ninguém sabia. (PT: facto)",
+     "answers": [
+      "fato"
+     ],
+     "explain": "Sin <em>c</em>."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "(Brasil) Houve um ___ raro no céu. (PT: fenómeno)",
+     "answers": [
+      "fenômeno"
+     ],
+     "explain": "Circunflejo en Brasil."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "(Portugal) O ___ nasceu em Braga. (BR: bebê)",
+     "answers": [
+      "bebé"
+     ],
+     "explain": "Agudo en Portugal."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "(Portugal) Deixe o seu nome na ___ do hotel. (BR: recepção)",
+     "answers": [
+      "receção"
+     ],
+     "explain": "La <em>p</em> muda cayó."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "¿Qué palabra se escribe igual en los dos países?",
+     "options": [
+      "ótimo",
+      "Antônio",
+      "contato"
+     ],
+     "answer": 0,
+     "explain": "<em>ótimo</em> no cambia tras el Acuerdo."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "(Brasil) Preciso entrar em ___ com o hotel. (PT: contacto)",
+     "answers": [
+      "contato"
+     ],
+     "explain": "Sin <em>c</em> en Brasil."
+    },
+    {
+     "id": "C7",
+     "type": "choice",
+     "prompt": "En Portugal, las vocales átonas suelen…",
+     "options": [
+      "alargarse",
+      "reducirse o casi desaparecer",
+      "convertirse en diptongos"
+     ],
+     "answer": 1,
+     "explain": "Reducción vocálica."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "África lusófona",
+   "instructions": "Elige o completa.",
+   "topic": "g-africa",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "En Angola, «bué de gente» significa…",
+     "options": [
+      "muita gente",
+      "gente boa",
+      "pouca gente"
+     ],
+     "answer": 0,
+     "explain": "<em>bué</em> = mucho."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "En Moçambique, «o chapa» es…",
+     "options": [
+      "uma placa de metal",
+      "um transporte coletivo",
+      "um chapéu"
+     ],
+     "answer": 1,
+     "explain": "Minibús."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Em Moçambique, «___ bonito» quer dizer «muito bonito». (palavra local para «muito»)",
+     "answers": [
+      "maningue"
+     ],
+     "explain": "<em>maningue</em>."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "«Morabeza» se asocia a Cabo Verde y significa…",
+     "options": [
+      "hospitalidade afetuosa",
+      "uma comida de festa",
+      "preguiça"
+     ],
+     "answer": 0,
+     "explain": "Amabilidad acogedora."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "A ___ é o gênero musical de Cabo Verde marcado pela saudade.",
+     "answers": [
+      "morna"
+     ],
+     "explain": "<em>a morna</em>."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Em Angola, o mais velho, tratado com respeito e carinho, é o ___.",
+     "answers": [
+      "kota"
+     ],
+     "explain": "<em>o kota</em>."
+    },
+    {
+     "id": "D7",
+     "type": "choice",
+     "prompt": "La lengua materna más extendida en Cabo Verde es…",
+     "options": [
+      "o crioulo cabo-verdiano",
+      "o francês",
+      "o kimbundu"
+     ],
+     "answer": 0,
+     "explain": "El criollo convive con el portugués."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Léxico de Portugal",
+   "instructions": "Da la palabra pedida.",
+   "topic": "v-portugal",
+   "items": [
+    {
+     "id": "E1",
+     "type": "gap",
+     "prompt": "Em Lisboa, apanhei o ___ na paragem. (BR: ônibus)",
+     "answers": [
+      "autocarro"
+     ],
+     "explain": "<em>o autocarro</em>."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Em Braga, o ___ parte da estação ao meio-dia. (BR: trem)",
+     "answers": [
+      "comboio"
+     ],
+     "explain": "<em>o comboio</em>."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "O hotel serve o ___-almoço até às dez.",
+     "answers": [
+      "pequeno"
+     ],
+     "explain": "<em>pequeno-almoço</em>."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Na geladeira brasileira ou no ___ português, o leite dura mais.",
+     "answers": [
+      "frigorífico"
+     ],
+     "explain": "<em>o frigorífico</em>."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Para un lisboeta, «uma bicha» en el banco es…",
+     "options": [
+      "uma fila",
+      "um inseto no balcão",
+      "um problema de caixa"
+     ],
+     "answer": 0,
+     "explain": "Fila; en Brasil la palabra es vulgar y ofensiva, evítala."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "«Que concerto fixe!» equivale a…",
+     "options": [
+      "Que show legal!",
+      "Que conserto caro!",
+      "Que show parado!"
+     ],
+     "answer": 0,
+     "explain": "<em>fixe</em> = <em>legal</em>."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Entenderse",
+   "instructions": "Completa o elige.",
+   "topic": "e-entender",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "No Brasil, a gente chama isso ___ geladeira.",
+     "answers": [
+      "de"
+     ],
+     "explain": "<em>chamar de</em>."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Pode repetir mais ___? O sotaque me pegou.",
+     "answers": [
+      "devagar"
+     ],
+     "explain": "<em>devagar</em> = despacio."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Ao ___ do que acontece no Brasil, lá quase não se usa gerúndio nesse caso.",
+     "answers": [
+      "contrário"
+     ],
+     "explain": "<em>ao contrário do que</em>."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "Para no generalizar:",
+     "options": [
+      "Pelo menos na região onde morei…",
+      "Todos os portugueses, sem exceção…",
+      "É assim no mundo inteiro…"
+     ],
+     "answer": 0,
+     "explain": "Acota la afirmación."
+    },
+    {
+     "id": "F5",
+     "type": "fix",
+     "prompt": "Ou seja, é o mesmo de «ônibus»?",
+     "answers": [
+      "Ou seja, é o mesmo que «ônibus»?",
+      "Ou seja, é o mesmo que ônibus?"
+     ],
+     "explain": "<em>o mesmo que</em>."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "«O que é que isso quer dizer aí?» sirve para…",
+     "options": [
+      "preguntar el significado local",
+      "pedir una dirección",
+      "despedirse"
+     ],
+     "answer": 0,
+     "explain": "<em>aí</em> = en tu tierra."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "isso",
+      "gente",
+      "Brasil",
+      "a",
+      "ônibus",
+      "de",
+      "no",
+      "chama"
+     ],
+     "answers": [
+      "No Brasil a gente chama isso de ônibus.",
+      "A gente chama isso de ônibus no Brasil."
+     ],
+     "explain": "<em>chamar de</em>."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "miúdos",
+      "o",
+      "para",
+      "jantar",
+      "os",
+      "fazer",
+      "estou",
+      "a"
+     ],
+     "answers": [
+      "Estou a fazer o jantar para os miúdos."
+     ],
+     "explain": "Perífrasis europea."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "um",
+      "tão",
+      "me",
+      "sotaque",
+      "nunca",
+      "disseram",
+      "fechado",
+      "que",
+      "tinhas"
+     ],
+     "answers": [
+      "Nunca me disseram que tinhas um sotaque tão fechado."
+     ],
+     "explain": "Próclisis tras <em>nunca</em>."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "acordo",
+      "grafias",
+      "as",
+      "o",
+      "aproximou",
+      "países",
+      "dois",
+      "dos"
+     ],
+     "answers": [
+      "O acordo aproximou as grafias dos dois países."
+     ],
+     "explain": "Vocabulario de la lusofonía."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "quer",
+      "pode",
+      "dizer",
+      "palavra",
+      "essa",
+      "que",
+      "explicar",
+      "o"
+     ],
+     "answers": [
+      "Pode explicar o que essa palavra quer dizer?"
+     ],
+     "explain": "Pedir aclaración."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "muito",
+      "querida",
+      "Verde",
+      "é",
+      "Cabo",
+      "em",
+      "a",
+      "morna"
+     ],
+     "answers": [
+      "A morna é muito querida em Cabo Verde.",
+      "Em Cabo Verde a morna é muito querida."
+     ],
+     "explain": "Cultura caboverdiana."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Escribe en portugués de Brasil, salvo que se indique otra cosa.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Estoy leyendo. (forma de Portugal)",
+     "answers": [
+      "Estou a ler.",
+      "Eu estou a ler."
+     ],
+     "explain": "<em>estar a</em> + infinitivo."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "¿Me puedes repetir más despacio?",
+     "answers": [
+      "Pode repetir mais devagar?",
+      "Você pode repetir mais devagar?",
+      "Pode me repetir mais devagar?",
+      "Você pode me repetir mais devagar?",
+      "Você poderia repetir mais devagar?",
+      "Poderia repetir mais devagar?"
+     ],
+     "explain": "<em>devagar</em>."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "En Brasil le decimos «celular».",
+     "answers": [
+      "No Brasil, a gente chama de «celular».",
+      "No Brasil, chamamos de «celular».",
+      "No Brasil, nós chamamos de «celular».",
+      "No Brasil, a gente diz «celular».",
+      "No Brasil, dizemos «celular»."
+     ],
+     "explain": "<em>chamar de</em> / <em>dizer</em>."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Hay muchos acentos en el mundo lusófono.",
+     "answers": [
+      "Há muitos sotaques no mundo lusófono.",
+      "Tem muitos sotaques no mundo lusófono.",
+      "Há muitos sotaques na lusofonia.",
+      "Tem muitos sotaques na lusofonia.",
+      "Existem muitos sotaques no mundo lusófono.",
+      "Existem muitos sotaques na lusofonia."
+     ],
+     "explain": "Acento al hablar = <em>sotaque</em>."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Nadie me entendió.",
+     "answers": [
+      "Ninguém me entendeu.",
+      "Ninguém me compreendeu."
+     ],
+     "explain": "Próclisis tras <em>ninguém</em>."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "El criollo es su lengua materna. (de ellos)",
+     "answers": [
+      "O crioulo é a língua materna deles.",
+      "O crioulo é a sua língua materna.",
+      "O crioulo é a língua materna delas.",
+      "O crioulo é sua língua materna."
+     ],
+     "explain": "<em>a língua materna</em>."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Mezcla",
+   "instructions": "Repasa esta unidad y las anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Não ___ (ser) o sotaque, eu teria entendido tudo.",
+     "answers": [
+      "fosse",
+      "fora"
+     ],
+     "explain": "Repaso: <em>não fosse</em>."
+    },
+    {
+     "id": "M2",
+     "type": "choice",
+     "prompt": "«Que sotaque facilzinho!», dito depois de não se entender nada, é…",
+     "options": [
+      "uma ironia",
+      "uma presuposição",
+      "um eufemismo"
+     ],
+     "answer": 0,
+     "explain": "Repaso: ironía con diminutivo."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "«Ele voltou a Lisboa» presupõe que…",
+     "options": [
+      "ele já tinha estado lá",
+      "ele nunca saiu de lá",
+      "ele não gostou"
+     ],
+     "answer": 0,
+     "explain": "Repaso: <em>voltar a</em>."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Se eu ___ (saber, mais-que-perfeito do subjuntivo) que «bicha» era fila, não teria rido.",
+     "answers": [
+      "tivesse sabido",
+      "houvesse sabido"
+     ],
+     "explain": "Condición irreal pasada."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "«A língua é um rio de muitas margens.» A figura é…",
+     "options": [
+      "metáfora",
+      "metonímia",
+      "hipérbole"
+     ],
+     "answer": 0,
+     "explain": "Repaso: figura sin nexo."
+    },
+    {
+     "id": "M6",
+     "type": "fix",
+     "prompt": "(Portugal) Me contaram que o comboio atrasou-se.",
+     "answers": [
+      "Contaram-me que o comboio se atrasou."
+     ],
+     "explain": "Norma europea: no se inicia con átono y <em>que</em> atrae el pronombre."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "É possível que eles ___ (vir, presente do subjuntivo) ao Brasil em julho.",
+     "answers": [
+      "venham"
+     ],
+     "explain": "<em>é possível que</em>."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Aunque el acento es difícil, me encanta.",
+     "answers": [
+      "Embora o sotaque seja difícil, eu adoro.",
+      "Embora o sotaque seja difícil, adoro.",
+      "Embora o sotaque seja difícil, eu adoro-o.",
+      "Embora o sotaque seja difícil, adoro-o.",
+      "Ainda que o sotaque seja difícil, eu adoro.",
+      "Ainda que o sotaque seja difícil, adoro."
+     ],
+     "explain": "<em>embora</em> + subjuntivo."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe (300–400 palabras) una carta a un amigo brasileño contando tus primeros días en Portugal o en un país africano de lengua portuguesa. Comenta léxico, pronunciación y algún malentendido. Escribe en norma brasileña y cita las palabras locales entre comillas.",
+   "targets": [
+    "léxico europeo o africano",
+    "comparación",
+    "malentendidos",
+    "registro personal"
+   ],
+   "checklist": [
+    "Al menos seis palabras locales con su equivalente",
+    "Una diferencia de gramática o colocación",
+    "Un malentendido narrado",
+    "Comparaciones con «ao contrário de» o «ao passo que»",
+    "Entre 300 y 400 palabras"
+   ],
+   "model": "Querido Lucas,\n\nfaz dez dias que cheguei a Lisboa e ainda me sinto como quem ouve um disco conhecido numa rotação diferente. Eu achava que falava português. Falo, é verdade, mas não exatamente este.\n\nA primeira surpresa foi o ouvido. Os lisboetas engolem as vogais com tal eficiência que uma frase inteira cabe num suspiro. No aeroporto, pedi três vezes que o rapaz repetisse, até perceber que ele só queria saber se eu tinha malas. Ao contrário de nós, que damos a cada sílaba o seu minuto de fama, aqui as sílabas trabalham em silêncio.\n\nDepois veio o vocabulário. O ônibus é «autocarro», o trem é «comboio», o celular é «telemóvel» e o café da manhã virou «pequeno-almoço», nome simpático para uma refeição que, na pensão onde estou, é mesmo pequena. O banheiro chama-se «casa de banho», e a geladeira, «frigorífico». Quando alguém gosta muito de uma coisa, diz que é «fixe».\n\nTambém os pronomes mudam de lugar. Dizem «chamo-me», «telefono-te», «estou a caminho», e eu, por imitação, já produzi monstros que nenhum dos dois países reconheceria. Resolvi ficar com o meu jeito e aprender o deles só de ouvido.\n\nO melhor mal-entendido foi no banco. Uma senhora avisou-me de que a «bicha» começava lá fora. Arregalei os olhos, já imaginando uma cobra na calçada, enquanto ela apontava, muito séria, para a fila. Expliquei-lhe o que a palavra quer dizer entre nós, e ela achou tanta graça que me pagou um café.\n\nNo fim das contas, é isso que mais me encanta: as diferenças quase sempre acabam em conversa. Quando não entendo, pergunto; quando não me entendem, dou um exemplo. Se você vier em julho, como prometeu, traga um casaco leve e muita paciência. Prometo servir de intérprete, desde que você não se importe com os meus erros.\n\nUm abraço apertado,\nRafael"
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un ensayo (300–400 palabras) sobre la pregunta: ¿debe existir una sola norma del portugués para todos los países? Defiende una tesis, incluye un contraargumento y concluye.",
+   "targets": [
+    "argumentación",
+    "vocabulario de la lusofonía",
+    "concesión",
+    "registro formal"
+   ],
+   "checklist": [
+    "Tesis clara en el primer párrafo",
+    "Un contraargumento refutado",
+    "Usa «embora», «por mais que» o «não obstante»",
+    "Distingue ortografía de habla",
+    "Entre 300 y 400 palabras"
+   ],
+   "model": "A pergunta reaparece sempre que se discute um acordo ortográfico: não seria mais prático que todos os países de língua portuguesa adotassem uma norma única? A proposta seduz pela simplicidade, mas parte de uma confusão entre ortografia e língua. Defendo que convém aproximar a primeira e respeitar a diversidade da segunda.\n\nÉ inegável que grafias comuns trazem vantagens. Facilitam a circulação de livros, simplificam documentos internacionais e poupam trabalho a quem aprende o idioma como estrangeiro. Para uma organização que reúne vários Estados, redigir o mesmo texto duas vezes é um desperdício difícil de justificar.\n\nHá quem vá mais longe e sustente que, sem uma norma única, o português acabará por se fragmentar em línguas diferentes. O receio não é absurdo, pois a história oferece exemplos de idiomas que se separaram. Acontece, porém, que a comunicação entre lusófonos nunca foi tão intensa. Novelas, canções, romances e vídeos atravessam o oceano diariamente, e um jovem de Maputo reconhece sem dificuldade o sotaque de um cantor baiano.\n\nAlém disso, a fala não obedece a decretos. Por mais que se unifiquem os acentos gráficos, um lisboeta continuará dizendo «estou a fazer», um carioca seguirá no gerúndio e um luandense achará muito natural que haja «bué» de gente na rua. Impor a um deles o modelo do outro significaria declarar que há falantes de primeira e de segunda categoria, velha hierarquia herdada do período colonial.\n\nConvém lembrar também que, em vários países, o português convive com línguas nacionais e crioulos. Uma norma pensada apenas em Lisboa ou em Brasília ignoraria essa realidade e afastaria da escola justamente quem mais precisa dela.\n\nEm suma, a unidade do idioma não depende da uniformidade. Uma ortografia razoavelmente comum é um instrumento útil; uma fala única, além de impossível, seria um empobrecimento. O português é suficientemente grande para ter vários centros, e cada um deles tem o direito de se ouvir na própria voz."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Uma língua, muitas casas",
+   "intro": "Lee este artículo sobre el portugués en el mundo y contesta.",
+   "paragraphs": [
+    "Quando um estudante estrangeiro decide aprender português, costuma imaginar que escolheu um único idioma. Escolheu, na verdade, um condomínio. A língua que nasceu no noroeste da Península Ibérica, muito próxima do galego, saiu de casa em caravelas e hoje é oficial em nove países, espalhados por quatro continentes. Em cada um deles, mobiliou os cômodos a seu gosto.",
+    "O Brasil é, de longe, o maior dos moradores: a imensa maioria dos falantes nativos vive ali. Essa vantagem numérica explica por que as novelas e a música brasileiras são familiares em Lisboa, enquanto o contrário é menos frequente. Muitos brasileiros, confrontados com um filme português, pedem legendas, não porque as palavras sejam outras, mas porque as vogais átonas, no falar europeu, quase se evaporam. O português, por sua vez, entende o brasileiro sem esforço, depois de décadas de televisão.",
+    "As diferenças não se limitam ao sotaque. Em Portugal, apanha-se o autocarro ou o comboio, toma-se o pequeno-almoço e procura-se a casa de banho. Certas palavras exigem prudência: «rapariga», perfeitamente neutra em Coimbra, pode ofender em várias partes do Brasil. Na gramática, o europeu diz «estou a trabalhar» e «diz-me», onde o brasileiro prefere «estou trabalhando» e «me diz».",
+    "Em África, a história é outra. Em Angola e em Moçambique, o português é a língua da escola, da imprensa e da administração, mas divide o dia com dezenas de línguas nacionais. Desse convívio saem empréstimos, ritmos e construções que nenhum gramático de Lisboa previu. Em Luanda, o português é para muitos jovens a primeira língua; em boa parte do interior moçambicano, continua a ser a segunda. Em Cabo Verde, o quotidiano fala-se em crioulo, e o português aparece sobretudo nos documentos, na sala de aula e nas situações formais.",
+    "Também a África mostra que a língua não é apenas um código, mas um lugar de disputa. Depois das independências, na década de 1970, vários governos escolheram o português como instrumento de unidade entre povos que falavam línguas diferentes. O idioma do colonizador passou, assim, a servir a um projeto nacional. A escolha continua a ser debatida: há quem a considere pragmática e há quem lamente o pouco espaço reservado às línguas locais na escola. Os dois lados têm argumentos sérios, e o estrangeiro fará bem em escutá-los antes de opinar.",
+    "Quem manda, afinal, nessa casa? Durante muito tempo, a resposta escolar foi: Portugal. O Brasil contestou-a com a literatura, sobretudo a partir do modernismo, que levou para o papel a fala das ruas. Hoje, os linguistas preferem dizer que o português é pluricêntrico, isto é, tem mais de um centro capaz de produzir uma norma legítima. Angola e Moçambique discutem as suas, e escritores desses países já não pedem licença para escrever como se fala em sua terra.",
+    "O acordo ortográfico de 1990 tentou aproximar as grafias. Conseguiu em parte: desapareceram o trema no Brasil e várias consoantes mudas em Portugal, mas continuam «fato» e «facto», «econômico» e «económico». A aplicação foi gradual, desigual entre os países e cercada de protestos, sinal de que a ortografia, embora pareça questão técnica, mexe com a identidade.",
+    "Para o aprendiz, a conclusão é tranquilizadora. Não é preciso dominar todas as variedades. Basta escolher uma para falar, com coerência, e abrir o ouvido às outras. Um mexicano que aprendeu o português do Brasil não precisa fingir ser lisboeta quando desembarca no Porto. Precisa apenas de curiosidade e da humildade de perguntar o que quer dizer aquela palavra. Quase sempre, a resposta virá acompanhada de uma história. E é nessas histórias, mais do que nas listas de vocabulário, que se aprende de fato como cada povo habita a casa comum."
+   ],
+   "glossary": [
+    {
+     "en": "a caravela",
+     "es": "carabela"
+    },
+    {
+     "en": "mobiliar",
+     "es": "amueblar"
+    },
+    {
+     "en": "o morador",
+     "es": "habitante, vecino"
+    },
+    {
+     "en": "as legendas",
+     "es": "subtítulos"
+    },
+    {
+     "en": "apanhar",
+     "es": "tomar (un transporte)"
+    },
+    {
+     "en": "o convívio",
+     "es": "convivencia"
+    },
+    {
+     "en": "o trema",
+     "es": "diéresis"
+    },
+    {
+     "en": "desembarcar",
+     "es": "desembarcar, bajar del avión"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Por que alguns brasileiros pedem legendas em filmes portugueses?",
+     "options": [
+      "porque o vocabulário é totalmente diferente",
+      "porque as vogais átonas quase desaparecem",
+      "porque os filmes são antigos"
+     ],
+     "answer": 1,
+     "explain": "Reducción vocálica."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Em Cabo Verde, o português é a língua mais usada nas conversas do dia a dia.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "El cotidiano se habla en criollo."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Dizer que o português é «pluricêntrico» significa que…",
+     "options": [
+      "há vários centros com normas legítimas",
+      "há um único centro em Lisboa",
+      "não há norma nenhuma"
+     ],
+     "answer": 0,
+     "explain": "Varias normas legítimas."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Segundo o texto, o acordo de 1990 eliminou todas as diferenças de grafia.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Siguen <em>fato/facto</em>."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "O conselho ao aprendiz é…",
+     "options": [
+      "estudar todas as variedades ao mesmo tempo",
+      "falar uma variedade com coerência e ouvir as outras",
+      "imitar o sotaque do país visitado"
+     ],
+     "answer": 1,
+     "explain": "Coherencia al hablar, oído abierto."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "A ortografia, embora pareça questão técnica, mexe com a ___.",
+     "answers": [
+      "identidade"
+     ],
+     "explain": "<em>identidade</em>."
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "No es necesario dominar todas las variedades.",
+     "answers": [
+      "Não é preciso dominar todas as variedades.",
+      "Não é necessário dominar todas as variedades.",
+      "Não precisa dominar todas as variedades."
+     ],
+     "explain": "<em>Não é preciso</em>."
+    }
+   ]
+  },
+  "listening": {
+   "title": "No intercâmbio",
+   "intro": "Mariana, brasileña, conversa con Tiago, de Portugal, y Nádia, de Angola, en la residencia estudiantil. Escucha y contesta. (Las voces serán brasileñas: fíjate en el léxico.)",
+   "lines": [
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Gente, alguém viu o meu celular? Deixei aqui na cozinha."
+    },
+    {
+     "who": "Tiago",
+     "voice": "rounded",
+     "text": "O teu telemóvel? Está em cima do frigorífico, ao pé do meu sumo."
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Obrigada! Demorei um segundo para entender onde era."
+    },
+    {
+     "who": "Nádia",
+     "voice": "buttery",
+     "text": "Vocês dois ainda vão precisar de um dicionário para dividir o apartamento."
+    },
+    {
+     "who": "Tiago",
+     "voice": "rounded",
+     "text": "Olha quem fala! Ontem disseste que havia bué de gente no autocarro."
+    },
+    {
+     "who": "Nádia",
+     "voice": "buttery",
+     "text": "E havia. Em Luanda, bué quer dizer muito, e agora até os teus primos usam."
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "No Brasil, a gente diria que o ônibus estava lotado."
+    },
+    {
+     "who": "Tiago",
+     "voice": "rounded",
+     "text": "Cá também se diz «a gente», mas tu usas isso a toda a hora. Ainda estou a aprender a vossa maneira."
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "É o nosso «nós» do dia a dia. A gente vai, a gente quer, a gente sabe."
+    },
+    {
+     "who": "Nádia",
+     "voice": "buttery",
+     "text": "Eu acho bonito. Só não entendo por que o Tiago come metade das vogais."
+    },
+    {
+     "who": "Tiago",
+     "voice": "rounded",
+     "text": "Não como nada! Vocês é que as esticam."
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Falando em comer, o que vai ser o jantar?"
+    },
+    {
+     "who": "Nádia",
+     "voice": "buttery",
+     "text": "Funje com molho de galinha, se alguém lavar a louça."
+    },
+    {
+     "who": "Tiago",
+     "voice": "rounded",
+     "text": "Combinado. Eu lavo, desde que a Mariana não chame isto de bagunça."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Onde está o celular de Mariana?",
+     "options": [
+      "em cima da geladeira",
+      "dentro do ônibus",
+      "no quarto de Tiago"
+     ],
+     "answer": 0,
+     "explain": "<em>frigorífico</em> = geladeira."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "O que significa «bué» na fala de Nádia?",
+     "options": [
+      "muito",
+      "rápido",
+      "bonito"
+     ],
+     "answer": 0,
+     "explain": "Angolanismo."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Tiago estranha a frequência com que Mariana usa «a gente».",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Aún la está aprendiendo."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Do que Nádia brinca sobre Tiago?",
+     "options": [
+      "que ele come metade das vogais",
+      "que ele não sabe cozinhar",
+      "que ele fala alto demais"
+     ],
+     "answer": 0,
+     "explain": "Reducción vocálica."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Tiago aceita lavar a ___.",
+     "answers": [
+      "louça"
+     ],
+     "explain": "<em>lavar a louça</em>."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "A condição de Tiago é que Mariana…",
+     "options": [
+      "não chame a cozinha de bagunça",
+      "faça o jantar",
+      "devolva o sumo"
+     ],
+     "answer": 0,
+     "explain": "<em>desde que</em>."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "No Brasil, a gente diria que o ônibus estava lotado.",
+     "answers": [
+      "No Brasil, a gente diria que o ônibus estava lotado."
+     ],
+     "explain": "<em>a gente</em> + 3.ª persona."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Ainda estou a aprender a vossa maneira.",
+     "answers": [
+      "Ainda estou a aprender a vossa maneira."
+     ],
+     "explain": "Perífrasis europea."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Em Luanda, bué quer dizer muito.",
+     "answers": [
+      "Em Luanda, bué quer dizer muito."
+     ],
+     "explain": "Angolanismo."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Eu lavo a louça, se alguém fizer o jantar.",
+     "answers": [
+      "Eu lavo a louça, se alguém fizer o jantar."
+     ],
+     "explain": "<em>fizer</em>: futuro de subjuntivo."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Explica a alguien de Portugal cinco cosas de tu día usando el léxico de Brasil y da su equivalente europeo.",
+     "questions": [
+      "Como é que se diz «ônibus» em Portugal?",
+      "Que palavra brasileira pode confundir um português?"
+     ],
+     "model": "Eu pego o ônibus, que aí se chama autocarro, depois o trem, que vocês chamam de comboio. No trabalho, deixo o celular, ou telemóvel, na bolsa. Tomo café da manhã, o vosso pequeno-almoço, e só então vou ao banheiro, que em Lisboa seria a casa de banho.",
+     "checklist": [
+      "Cinco pares de palabras",
+      "Frases completas",
+      "Sin mezclar gramática de las dos variedades"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Narra un malentendido por una palabra distinta entre países (puede ser entre México y España) y cómo se resolvió.",
+     "questions": [
+      "Já teve um mal-entendido por causa de uma palavra?",
+      "Como o resolveu?"
+     ],
+     "model": "Uma vez, usei uma palavra inocente no meu país e todo mundo se calou. Pelo visto, em outro lugar ela queria dizer uma coisa bem diferente. Pedi que me explicassem, rimos muito, e desde então pergunto antes de falar. Se eu tivesse sabido, teria escolhido um sinônimo.",
+     "checklist": [
+      "Contexto",
+      "El malentendido",
+      "La solución",
+      "Una condicional compuesta"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Presenta oralmente tu postura sobre la diversidad del portugués (o del español): ¿riqueza o problema?",
+     "questions": [
+      "Deve haver uma única norma?",
+      "Que variedade você escolheu e por quê?"
+     ],
+     "model": "Para mim, a diversidade é sobretudo riqueza. Embora às vezes atrapalhe, ela revela a história de cada povo. Escolhi o português do Brasil porque o ouço desde cedo nas canções, mas quero reconhecer os sotaques de Lisboa, de Luanda e de Maputo. Não obstante as diferenças, a gente se entende.",
+     "checklist": [
+      "Tesis",
+      "Concesión",
+      "Ejemplo de dos variedades"
+     ]
+    }
+   ],
+   "repeat": [
+    "No Brasil, a gente chama isso de ônibus.",
+    "Pode repetir mais devagar, por favor?",
+    "O sotaque de cada país tem a sua música.",
+    "Embora sejam diferentes, entendemo-nos bem.",
+    "A morna é a alma de Cabo Verde.",
+    "Os pronomes mudam de lugar de um país para o outro."
+   ]
+  }
+ }
+}

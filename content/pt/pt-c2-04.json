@@ -1,0 +1,1467 @@
+{
+ "id": "pt-c2-04",
+ "level": "C2",
+ "n": 4,
+ "title": "Ler a imprensa",
+ "goals": [
+  "Distinguir hecho, atribución y opinión en textos periodísticos.",
+  "Reformular ideas con nominalización, pasiva y reformuladores.",
+  "Reconocer la postura de un editorial y de una crônica, incluida la ironía.",
+  "Resumir un texto con fidelidad y sin añadir juicios.",
+  "Escribir un editorial formal con concesiones y propuestas."
+ ],
+ "learn": [
+  {
+   "id": "g-atribuicao",
+   "kind": "grammar",
+   "title": "Atribuir sin comprometerte: quién dice qué",
+   "html": "<p>La prensa distingue entre lo comprobado y lo que alguien afirma. Para resumir con fidelidad tienes que conservar esa distancia.</p><table><thead><tr><th>Recurso</th><th>Ejemplo</th><th>Efecto</th></tr></thead><tbody><tr><td><em>segundo / conforme / de acordo com</em></td><td><em>Segundo a prefeitura, a obra termina em maio.</em></td><td>la información es de la fuente</td></tr><tr><td><em>para</em> + persona</td><td><em>Para a pesquisadora, o dado é frágil.</em></td><td>opinión de esa persona</td></tr><tr><td>futuro do pretérito</td><td><em>O acordo teria sido fechado ontem.</em></td><td>rumor no confirmado</td></tr><tr><td>futuro do pretérito + <em>segundo</em></td><td><em>Segundo vizinhos, a fábrica estaria poluindo o rio.</em></td><td>doble reserva</td></tr><tr><td><em>suposto, alegado</em></td><td><em>O suposto desvio está sob investigação.</em></td><td>aún no probado</td></tr></tbody></table><p>En español usamos el mismo condicional de rumor (<em>habría firmado</em>); en portugués es muy frecuente como <em>teria</em> + participio.</p>",
+   "watch": [
+    {
+     "wrong": "Segundo o jornal, o ministro haveria renunciado.",
+     "right": "Segundo o jornal, o ministro teria renunciado.",
+     "why": "En los tiempos compuestos brasileños se usa ter, no haber."
+    },
+    {
+     "wrong": "De acordo a prefeitura, não há risco.",
+     "right": "De acordo com a prefeitura, não há risco.",
+     "why": "Es de acordo com; el español \"de acuerdo a\" no se calca."
+    },
+    {
+     "wrong": "Conforme com o relatório, houve falhas.",
+     "right": "Conforme o relatório, houve falhas.",
+     "why": "Conforme va sin preposición."
+    }
+   ]
+  },
+  {
+   "id": "g-reformulacao",
+   "kind": "grammar",
+   "title": "Reformular: nominalización, voz pasiva y reformuladores",
+   "html": "<p>Parafrasear es decir lo mismo con otra estructura, sin añadir juicios.</p><table><thead><tr><th>Original</th><th>Paráfrasis</th></tr></thead><tbody><tr><td><em>O governo cortou verbas.</em></td><td><em>O corte de verbas pelo governo…</em></td></tr><tr><td><em>Os preços subiram.</em></td><td><em>A alta dos preços…</em></td></tr><tr><td><em>Aprovaram a lei às pressas.</em></td><td><em>A lei foi aprovada às pressas.</em></td></tr><tr><td><em>Ninguém fiscaliza.</em></td><td><em>Falta fiscalização.</em></td></tr></tbody></table><p>Reformuladores: <em>ou seja, isto é, em outras palavras, dito de outro modo, em suma, vale dizer</em>. Ojo con el género: <em>a alta, a queda, o aumento, a redução, o corte, a análise</em>.</p>",
+   "watch": [
+    {
+     "wrong": "O análise dos dados foi publicado ontem.",
+     "right": "A análise dos dados foi publicada ontem.",
+     "why": "Análise es femenino en portugués."
+    },
+    {
+     "wrong": "O preço subiu, é dizer, ficou caro.",
+     "right": "O preço subiu, ou seja, ficou caro.",
+     "why": "El calco \"es decir\" no se usa; di ou seja o isto é."
+    },
+    {
+     "wrong": "A lei foi aprovada por o Senado.",
+     "right": "A lei foi aprovada pelo Senado.",
+     "why": "Por + o siempre se contrae: pelo."
+    }
+   ]
+  },
+  {
+   "id": "g-opiniao",
+   "kind": "grammar",
+   "title": "La voz del editorial y de la crônica",
+   "html": "<p>El <strong>editorial</strong> defiende la postura del periódico en registro formal e impersonal. La <strong>crônica</strong> es un género muy brasileño: parte de una escena cotidiana y opina con tono personal, a menudo con humor.</p><table><thead><tr><th>Marca</th><th>Ejemplo</th></tr></thead><tbody><tr><td>obligación impersonal</td><td><em>É preciso agir. / Urge rever o plano. / Cabe ao Estado fiscalizar.</em></td></tr><tr><td>causa evidente</td><td><em>Não à toa, a queixa cresceu.</em></td></tr><tr><td>prueba</td><td><em>Haja vista os números de janeiro…</em></td></tr><tr><td>concesión</td><td><em>Ainda que a medida ajude, não basta.</em></td></tr><tr><td>valoración implícita</td><td><em>a chamada \"modernização\"</em> (las comillas ponen distancia)</td></tr></tbody></table><p><em>Haja vista</em> es invariable en el uso más recomendado y significa <em>teniendo en cuenta</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Ainda que a medida ajuda, não basta.",
+     "right": "Ainda que a medida ajude, não basta.",
+     "why": "Ainda que exige subjuntivo."
+    },
+    {
+     "wrong": "Cabe o Estado fiscalizar.",
+     "right": "Cabe ao Estado fiscalizar.",
+     "why": "Caber a alguém: a + o = ao."
+    },
+    {
+     "wrong": "Haja visto os números, é preciso agir.",
+     "right": "Haja vista os números, é preciso agir.",
+     "why": "La expresión culta es haja vista."
+    }
+   ]
+  },
+  {
+   "id": "v-generos",
+   "kind": "vocab",
+   "title": "La prensa y sus géneros",
+   "words": [
+    {
+     "id": "w-manchete",
+     "en": "a manchete",
+     "es": "el titular principal",
+     "example": "A manchete ocupava metade da primeira página."
+    },
+    {
+     "id": "w-editorial",
+     "en": "o editorial",
+     "es": "el editorial",
+     "example": "O editorial de domingo criticou o orçamento."
+    },
+    {
+     "id": "w-cronica",
+     "en": "a crônica",
+     "es": "la crónica literaria de opinión",
+     "example": "A crônica partia de uma conversa no ônibus."
+    },
+    {
+     "id": "w-coluna",
+     "en": "a coluna",
+     "es": "la columna",
+     "example": "Ela assina uma coluna semanal sobre educação."
+    },
+    {
+     "id": "w-reportagem",
+     "en": "a reportagem",
+     "es": "el reportaje",
+     "example": "A reportagem ouviu moradores dos dois bairros."
+    },
+    {
+     "id": "w-pauta",
+     "en": "a pauta",
+     "es": "el tema de agenda, la orden del día",
+     "example": "O transporte voltou à pauta."
+    },
+    {
+     "id": "w-fonte",
+     "en": "a fonte",
+     "es": "la fuente",
+     "example": "A fonte pediu para não ser identificada."
+    },
+    {
+     "id": "w-veiculo",
+     "en": "o veículo (de comunicação)",
+     "es": "el medio de comunicación",
+     "example": "O veículo corrigiu a informação no dia seguinte."
+    },
+    {
+     "id": "w-leitor",
+     "en": "o leitor",
+     "es": "el lector",
+     "example": "O leitor atento percebe a ironia."
+    },
+    {
+     "id": "w-furo",
+     "en": "o furo",
+     "es": "la primicia, la exclusiva",
+     "example": "A jovem repórter conseguiu um furo."
+    },
+    {
+     "id": "w-nota",
+     "en": "a nota",
+     "es": "el comunicado, la nota breve",
+     "example": "A empresa enviou uma nota à redação."
+    },
+    {
+     "id": "w-redacao",
+     "en": "a redação",
+     "es": "la sala de redacción; la composición",
+     "example": "A redação fechou a edição à meia-noite."
+    },
+    {
+     "id": "w-articulista",
+     "en": "o articulista",
+     "es": "el articulista",
+     "example": "O articulista defende outra saída."
+    },
+    {
+     "id": "w-errata",
+     "en": "a errata",
+     "es": "la fe de erratas",
+     "example": "A errata saiu na página dois."
+    }
+   ]
+  },
+  {
+   "id": "v-verbos",
+   "kind": "vocab",
+   "title": "Verbos para decir lo que otros dicen",
+   "words": [
+    {
+     "id": "w-sustentar",
+     "en": "sustentar",
+     "es": "sostener (una tesis)",
+     "example": "O autor sustenta que a cidade cresceu mal."
+    },
+    {
+     "id": "w-ponderar",
+     "en": "ponderar",
+     "es": "matizar, considerar",
+     "example": "A médica pondera que os dados são recentes."
+    },
+    {
+     "id": "w-rebater",
+     "en": "rebater",
+     "es": "refutar, rebatir",
+     "example": "O secretário rebateu as críticas."
+    },
+    {
+     "id": "w-ressaltar",
+     "en": "ressaltar",
+     "es": "subrayar, destacar",
+     "example": "O texto ressalta a falta de verbas."
+    },
+    {
+     "id": "w-alegar",
+     "en": "alegar",
+     "es": "alegar",
+     "example": "A empresa alega que cumpriu a lei."
+    },
+    {
+     "id": "w-admitir",
+     "en": "admitir",
+     "es": "reconocer, admitir",
+     "example": "O diretor admitiu o atraso."
+    },
+    {
+     "id": "w-cobrar",
+     "en": "cobrar",
+     "es": "exigir (también: cobrar)",
+     "example": "Os moradores cobram uma resposta."
+    },
+    {
+     "id": "w-apontar",
+     "en": "apontar",
+     "es": "señalar, indicar",
+     "example": "O estudo aponta três causas."
+    },
+    {
+     "id": "w-minimizar",
+     "en": "minimizar",
+     "es": "restar importancia",
+     "example": "A nota minimiza o problema."
+    },
+    {
+     "id": "w-endossar",
+     "en": "endossar",
+     "es": "respaldar, avalar",
+     "example": "Poucos especialistas endossam a proposta."
+    },
+    {
+     "id": "w-questionar",
+     "en": "questionar",
+     "es": "cuestionar",
+     "example": "A colunista questiona o calendário."
+    },
+    {
+     "id": "w-escancarar",
+     "en": "escancarar",
+     "es": "dejar al descubierto",
+     "example": "A enchente escancarou o descaso."
+    },
+    {
+     "id": "w-atenuar",
+     "en": "atenuar",
+     "es": "atenuar",
+     "example": "O tom final atenua a crítica."
+    }
+   ]
+  },
+  {
+   "id": "e-resumir",
+   "kind": "expressions",
+   "title": "Resumir y parafrasear con fidelidad",
+   "html": "<table><thead><tr><th>Para…</th><th>Di…</th></tr></thead><tbody><tr><td>presentar el tema</td><td><em>O texto trata de… / A autora parte de…</em></td></tr><tr><td>exponer la tesis</td><td><em>Sua tese é a de que… / Defende, em suma, que…</em></td></tr><tr><td>añadir argumentos</td><td><em>Para sustentá-la, recorre a… / Acrescenta ainda que…</em></td></tr><tr><td>señalar una concesión</td><td><em>Reconhece, no entanto, que…</em></td></tr><tr><td>cerrar</td><td><em>Por fim, conclui que… / O texto termina propondo…</em></td></tr><tr><td>aclarar</td><td><em>Ou seja, … / Em outras palavras, …</em></td></tr></tbody></table><p>Un resumen fiel no incluye tu opinión ni ejemplos secundarios, y atribuye cada idea a su autor.</p>"
+  },
+  {
+   "id": "s-grafia",
+   "kind": "strategy",
+   "title": "Ortografía del periodista: por que, há, a fim",
+   "html": "<ul><li><strong>por que</strong>: pregunta o <em>motivo por el que</em>. <em>Não sei por que atrasou.</em></li><li><strong>porque</strong>: respuesta o causa. <em>Atrasou porque choveu.</em></li><li><strong>por quê</strong>: al final de la frase. <em>Atrasou por quê?</em></li><li><strong>o porquê</strong>: sustantivo. <em>Explicou o porquê.</em></li><li><strong>há</strong> = tiempo pasado (<em>há dois dias</em>); <strong>a</strong> = futuro o distancia (<em>daqui a dois dias</em>).</li><li><strong>a fim de</strong> = para; <strong>afim</strong> = semejante.</li><li><strong>em vez de</strong> = en lugar de; <strong>ao invés de</strong> = al contrario de (opuestos).</li></ul><p>Al oído <em>há</em> y <em>a</em> suenan igual: solo el sentido decide.</p>",
+   "watch": [
+    {
+     "wrong": "Ninguém explicou o porque.",
+     "right": "Ninguém explicou o porquê.",
+     "why": "Como sustantivo lleva acento."
+    },
+    {
+     "wrong": "A decisão sai daqui há uma semana.",
+     "right": "A decisão sai daqui a uma semana.",
+     "why": "Para el futuro se usa a."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "¿Comprobado o atribuido?",
+   "instructions": "Completa o elige conservando la distancia del periodista.",
+   "topic": "g-atribuicao",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Segundo testemunhas, o motorista ___ (ter, futuro do pretérito) fugido do local.",
+     "answers": [
+      "teria"
+     ],
+     "explain": "Rumor no confirmado: teria + participio."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "De acordo ___ a secretaria, as aulas voltam na segunda.",
+     "answers": [
+      "com"
+     ],
+     "explain": "De acordo com."
+    },
+    {
+     "id": "A3",
+     "type": "choice",
+     "prompt": "___ a relatora, o projeto precisa de ajustes.",
+     "options": [
+      "Para",
+      "Por",
+      "Em"
+     ],
+     "answer": 0,
+     "explain": "Para + persona = en opinión de."
+    },
+    {
+     "id": "A4",
+     "type": "choice",
+     "prompt": "Qual frase apresenta a informação como não confirmada?",
+     "options": [
+      "A empresa estaria negociando a venda.",
+      "A empresa está negociando a venda.",
+      "A empresa negociou a venda."
+     ],
+     "answer": 0,
+     "explain": "El futuro do pretérito marca reserva."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "O ___ (supor) esquema de fraude ainda está sob investigação.",
+     "answers": [
+      "suposto"
+     ],
+     "explain": "Suposto = aún no probado."
+    },
+    {
+     "id": "A6",
+     "type": "fix",
+     "prompt": "De acordo a polícia, ninguém se feriu.",
+     "answers": [
+      "De acordo com a polícia, ninguém se feriu."
+     ],
+     "explain": "Falta com."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Conforme com os moradores, o barulho começou em março.",
+     "answers": [
+      "Conforme os moradores, o barulho começou em março.",
+      "De acordo com os moradores, o barulho começou em março.",
+      "Segundo os moradores, o barulho começou em março."
+     ],
+     "explain": "Conforme no lleva com."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Di lo mismo de otra forma",
+   "instructions": "Completa o corrige la paráfrasis.",
+   "topic": "g-reformulacao",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Os aluguéis subiram. → A ___ dos aluguéis preocupa as famílias.",
+     "answers": [
+      "alta",
+      "subida"
+     ],
+     "explain": "A alta / a subida."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "O governo cortou verbas. → O ___ de verbas afetou os museus.",
+     "answers": [
+      "corte"
+     ],
+     "explain": "Cortar → o corte."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Aprovaram a lei às pressas. → A lei foi ___ (aprovar) às pressas.",
+     "answers": [
+      "aprovada"
+     ],
+     "explain": "Participio concordado con a lei."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "Ninguém fiscaliza as obras. → ___ fiscalização nas obras.",
+     "options": [
+      "Falta",
+      "Faz",
+      "Fica"
+     ],
+     "answer": 0,
+     "explain": "Falta + sustantivo."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "A tarifa dobrou; ___, passou de três para seis reais.",
+     "options": [
+      "ou seja",
+      "porém",
+      "à toa"
+     ],
+     "answer": 0,
+     "explain": "Reformulador: ou seja."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "O análise foi divulgado pela universidade.",
+     "answers": [
+      "A análise foi divulgada pela universidade."
+     ],
+     "explain": "Análise es femenino."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "As medidas foram anunciadas por o prefeito.",
+     "answers": [
+      "As medidas foram anunciadas pelo prefeito."
+     ],
+     "explain": "Por + o = pelo."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Opinar como un editorial",
+   "instructions": "Completa o elige la forma adecuada.",
+   "topic": "g-opiniao",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Cabe ___ (a + o) município limpar os bueiros.",
+     "answers": [
+      "ao"
+     ],
+     "explain": "Caber a + o = ao."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Ainda que o plano ___ (ser) bom, falta dinheiro.",
+     "answers": [
+      "seja"
+     ],
+     "explain": "Ainda que + subjuntivo."
+    },
+    {
+     "id": "C3",
+     "type": "choice",
+     "prompt": "___ rever o calendário antes que seja tarde.",
+     "options": [
+      "Urge",
+      "Há de",
+      "Trata"
+     ],
+     "answer": 0,
+     "explain": "Urge = es urgente."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "O trânsito piorou. Não ___, as queixas dobraram.",
+     "options": [
+      "à toa",
+      "à vista",
+      "ao invés"
+     ],
+     "answer": 0,
+     "explain": "Não à toa = no por nada."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "A medida é insuficiente, haja ___ os resultados do ano passado.",
+     "answers": [
+      "vista"
+     ],
+     "explain": "Haja vista."
+    },
+    {
+     "id": "C6",
+     "type": "choice",
+     "prompt": "Na frase «a chamada \"reforma\" do parque», as aspas indicam…",
+     "options": [
+      "distância ou desconfiança",
+      "uma citação de um especialista",
+      "que a obra terminou"
+     ],
+     "answer": 0,
+     "explain": "Las comillas ponen en duda el término."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Embora o texto é curto, convence.",
+     "answers": [
+      "Embora o texto seja curto, convence."
+     ],
+     "explain": "Embora + subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Géneros de prensa",
+   "instructions": "Completa con: manchete, crônica, fonte, furo, errata, pauta, editorial.",
+   "topic": "v-generos",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "A ___ de hoje, em letras enormes, falava da greve.",
+     "answers": [
+      "manchete"
+     ],
+     "explain": "El titular principal."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "O ___ expressa a posição do próprio jornal.",
+     "answers": [
+      "editorial"
+     ],
+     "explain": "Editorial: postura del medio."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Em tom leve, a ___ contava uma cena na fila da padaria.",
+     "answers": [
+      "crônica"
+     ],
+     "explain": "Género cotidiano y personal."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "A repórter não revelou o nome da sua ___.",
+     "answers": [
+      "fonte"
+     ],
+     "explain": "Fuente."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Publicar antes de todos foi um grande ___.",
+     "answers": [
+      "furo"
+     ],
+     "explain": "Primicia."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "No dia seguinte, o jornal publicou uma ___ para corrigir a data.",
+     "answers": [
+      "errata"
+     ],
+     "explain": "Fe de erratas."
+    },
+    {
+     "id": "D7",
+     "type": "gap",
+     "prompt": "A segurança nas escolas entrou na ___ da semana.",
+     "answers": [
+      "pauta"
+     ],
+     "explain": "Agenda."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "El verbo exacto",
+   "instructions": "Elige el verbo que mejor resume la actitud.",
+   "topic": "v-verbos",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "«Sim, erramos no prazo.» O diretor ___ o atraso.",
+     "options": [
+      "admitiu",
+      "minimizou",
+      "endossou"
+     ],
+     "answer": 0,
+     "explain": "Admitir = reconocer."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "«Não é nada grave.» A nota ___ o problema.",
+     "options": [
+      "minimiza",
+      "ressalta",
+      "escancara"
+     ],
+     "answer": 0,
+     "explain": "Restar importancia."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "«Essa acusação é falsa, e explico por quê.» Ela ___ a crítica.",
+     "options": [
+      "rebateu",
+      "endossou",
+      "cobrou"
+     ],
+     "answer": 0,
+     "explain": "Rebatir."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "«Apoiamos integralmente o plano.» A associação ___ a proposta.",
+     "options": [
+      "endossa",
+      "questiona",
+      "pondera"
+     ],
+     "answer": 0,
+     "explain": "Respaldar."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "«Queremos uma resposta já!» Os pais ___ providências.",
+     "options": [
+      "cobram",
+      "alegam",
+      "atenuam"
+     ],
+     "answer": 0,
+     "explain": "Cobrar = exigir."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "O autor ___ (sustentar, presente) que a desigualdade é o centro do problema.",
+     "answers": [
+      "sustenta"
+     ],
+     "explain": "Sostener una tesis."
+    },
+    {
+     "id": "E7",
+     "type": "gap",
+     "prompt": "A enchente ___ (escancarar, pretérito perfeito) anos de descaso.",
+     "answers": [
+      "escancarou"
+     ],
+     "explain": "Dejar al descubierto."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Para resumir",
+   "instructions": "Completa las fórmulas de un resumen.",
+   "topic": "e-resumir",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "O texto ___ (tratar) de mobilidade urbana.",
+     "answers": [
+      "trata"
+     ],
+     "explain": "Tratar de."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "A autora parte ___ uma cena comum para discutir o consumo.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Partir de."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Sua tese é a ___ que a cidade exclui quem caminha.",
+     "answers": [
+      "de"
+     ],
+     "explain": "A tese de que."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "Para ___, o articulista recorre a dados oficiais.",
+     "options": [
+      "sustentá-la",
+      "sustentar-la",
+      "a sustentar"
+     ],
+     "answer": 0,
+     "explain": "-r cae y el pronombre es -la con acento."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "Qual frase NÃO cabe num resumo fiel?",
+     "options": [
+      "Achei o texto muito chato.",
+      "O autor defende mais ciclovias.",
+      "Por fim, propõe um debate público."
+     ],
+     "answer": 0,
+     "explain": "El resumen no incluye tu opinión."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "Em ___, o texto pede mais transparência.",
+     "answers": [
+      "suma",
+      "resumo",
+      "síntese"
+     ],
+     "explain": "Em suma / em resumo."
+    },
+    {
+     "id": "F7",
+     "type": "fix",
+     "prompt": "Reconhece, no entanto, de que há avanços.",
+     "answers": [
+      "Reconhece, no entanto, que há avanços."
+     ],
+     "explain": "Reconhecer que, sin de."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Ordena las palabras.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "obra",
+      "nota",
+      "a",
+      "a",
+      "em",
+      "teria",
+      "junho",
+      "parado",
+      "segundo"
+     ],
+     "answers": [
+      "Segundo a nota, a obra teria parado em junho."
+     ],
+     "explain": "Atribución con reserva."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "cabe",
+      "aos",
+      "a",
+      "leitores",
+      "conferir",
+      "fonte"
+     ],
+     "answers": [
+      "Cabe aos leitores conferir a fonte."
+     ],
+     "explain": "Caber a + os = aos."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "alta",
+      "pauta",
+      "à",
+      "voltou",
+      "a",
+      "dos",
+      "preços"
+     ],
+     "answers": [
+      "A alta dos preços voltou à pauta."
+     ],
+     "explain": "Nominalización."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "texto",
+      "convence",
+      "que",
+      "ainda",
+      "o",
+      "curto",
+      "seja"
+     ],
+     "answers": [
+      "Ainda que o texto seja curto, convence."
+     ],
+     "explain": "Concesión con subjuntivo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "por",
+      "o",
+      "a",
+      "explica",
+      "não",
+      "que",
+      "autora",
+      "mudou",
+      "prazo"
+     ],
+     "answers": [
+      "A autora não explica por que o prazo mudou."
+     ],
+     "explain": "Por que interrogativo indirecto."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "o",
+      "autoridades",
+      "escancarou",
+      "descaso",
+      "enchente",
+      "a",
+      "das"
+     ],
+     "answers": [
+      "A enchente escancarou o descaso das autoridades."
+     ],
+     "explain": "Sujeto + verbo + objeto."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al portugués",
+   "instructions": "Traduce las frases.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Según el periódico, el alcalde habría renunciado.",
+     "answers": [
+      "Segundo o jornal, o prefeito teria renunciado.",
+      "De acordo com o jornal, o prefeito teria renunciado.",
+      "O prefeito teria renunciado, segundo o jornal."
+     ],
+     "explain": "Condicional de rumor."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Es decir, los alquileres subieron.",
+     "answers": [
+      "Ou seja, os aluguéis subiram.",
+      "Isto é, os aluguéis subiram.",
+      "Ou seja, os aluguéis aumentaram.",
+      "Isto é, os aluguéis aumentaram."
+     ],
+     "explain": "Ou seja / isto é."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "La ley fue aprobada por el Senado.",
+     "answers": [
+      "A lei foi aprovada pelo Senado."
+     ],
+     "explain": "Pasiva + pelo."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Nadie explicó el porqué.",
+     "answers": [
+      "Ninguém explicou o porquê."
+     ],
+     "explain": "O porquê."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Corresponde al gobierno investigar.",
+     "answers": [
+      "Cabe ao governo investigar.",
+      "Compete ao governo investigar."
+     ],
+     "explain": "Caber a."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "El autor reconoce que hubo avances.",
+     "answers": [
+      "O autor reconhece que houve avanços.",
+      "O autor admite que houve avanços."
+     ],
+     "explain": "Haver: houve, singular."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Mezcla de esta unidad y de temas anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "A frase «Que ótimo, mais um buraco na rua!» é…",
+     "options": [
+      "irônica",
+      "literal",
+      "uma dúvida"
+     ],
+     "answer": 0,
+     "explain": "Elogio aparente: ironía."
+    },
+    {
+     "id": "M2",
+     "type": "choice",
+     "prompt": "Em Portugal, «autocarro» corresponde, no Brasil, a…",
+     "options": [
+      "ônibus",
+      "trem",
+      "bonde"
+     ],
+     "answer": 0,
+     "explain": "Variedad europea."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Não ___ (ser) a chuva, o jogo teria acontecido.",
+     "answers": [
+      "fosse"
+     ],
+     "explain": "Inversión estilística: não fosse."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "«O João parou de fumar» pressupõe que…",
+     "options": [
+      "ele fumava antes",
+      "ele nunca fumou",
+      "ele vai começar a fumar"
+     ],
+     "answer": 0,
+     "explain": "Presuposición."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Segundo o sindicato, a greve ___ (poder, futuro do pretérito) durar semanas.",
+     "answers": [
+      "poderia"
+     ],
+     "explain": "Reserva."
+    },
+    {
+     "id": "M6",
+     "type": "fix",
+     "prompt": "Ninguém sabe porque o voo atrasou.",
+     "answers": [
+      "Ninguém sabe por que o voo atrasou."
+     ],
+     "explain": "Motivo por el que: por que."
+    },
+    {
+     "id": "M7",
+     "type": "translate",
+     "prompt": "Hace dos días se publicó la fe de erratas.",
+     "answers": [
+      "A errata foi publicada há dois dias.",
+      "Há dois dias, a errata foi publicada.",
+      "A errata foi publicada faz dois dias.",
+      "Há dois dias publicaram a errata."
+     ],
+     "explain": "Há para tiempo pasado."
+    },
+    {
+     "id": "M8",
+     "type": "choice",
+     "prompt": "A palavra «chamada» em «a chamada modernização» serve para…",
+     "options": [
+      "marcar distância",
+      "elogiar a obra",
+      "informar uma data"
+     ],
+     "answer": 0,
+     "explain": "Posicionamiento implícito."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe un resumen fiel (300 a 400 palabras) del texto de lectura «A praça e o estacionamento», sin opinar, y ciérralo con un párrafo de paráfrasis de la tesis.",
+   "targets": [
+    "atribución",
+    "nominalización",
+    "reformuladores"
+   ],
+   "checklist": [
+    "Presentas tema y tesis al principio",
+    "Atribuyes cada idea (a autora defende, segundo…)",
+    "Sin opiniones personales",
+    "Al menos dos nominalizaciones",
+    "Un reformulador (ou seja, em suma)",
+    "Entre 300 y 400 palabras"
+   ],
+   "model": "A crônica trata da proposta de transformar a praça de um bairro em estacionamento. A autora parte de uma cena cotidiana: numa manhã de sábado, enquanto observa crianças, idosos e um vendedor de água de coco, ouve dois homens dizerem que aquele espaço está sendo desperdiçado. É a partir desse comentário que ela desenvolve sua reflexão.\n\nSegundo o texto, a prefeitura apresentou o projeto como uma «revitalização» e alegou que o comércio local perde clientes por falta de vagas. A autora reconhece que a queixa dos comerciantes é legítima e que estacionar na região se tornou difícil. Sustenta, no entanto, que a substituição da praça por carros resolveria pouco e custaria muito.\n\nPara defender essa posição, recorre a três argumentos. O primeiro é a função social da praça, que funciona como sala de visitas de quem mora em apartamentos pequenos. O segundo é climático: a retirada das árvores aumentaria o calor, justamente numa cidade em que as temperaturas vêm subindo. O terceiro diz respeito ao próprio comércio, já que, de acordo com um levantamento citado por uma moradora, boa parte dos clientes chega a pé. A cronista pondera que o dado ainda precisa ser confirmado.\n\nO texto também questiona a forma como a decisão vem sendo conduzida. A audiência pública teria sido marcada para uma terça-feira às dez da manhã, horário em que a maioria dos interessados trabalha. Por isso, a autora cobra uma nova data e a divulgação dos estudos técnicos.\n\nPor fim, a cronista propõe alternativas, como o rodízio de vagas nas ruas laterais e a melhoria das calçadas. Termina lembrando que ninguém costuma sentir falta de um estacionamento, ao contrário do que acontece com uma praça.\n\nEm suma, a tese é a de que a cidade não deve sacrificar um espaço de convivência em nome de uma solução limitada para o trânsito. Ou seja, antes de decidir, o poder público precisa ouvir os moradores e comprovar que não há outro caminho."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un editorial (300 a 400 palabras) sobre un problema de tu ciudad, en registro formal.",
+   "targets": [
+    "marcas de opinión",
+    "concesión con subjuntivo",
+    "atribución"
+   ],
+   "checklist": [
+    "Tesis clara en el primer párrafo",
+    "Al menos una concesión con ainda que o embora",
+    "Dos marcas impersonales (é preciso, cabe a, urge)",
+    "Un dato atribuido a una fuente",
+    "Conclusión con propuesta",
+    "Entre 300 y 400 palabras"
+   ],
+   "model": "A água que falta e a água que se perde\n\nTodos os anos, quando a estiagem chega, a cidade repete o mesmo roteiro. Os reservatórios baixam, o rodízio é anunciado e os moradores são chamados a economizar. É justo pedir colaboração, mas é preciso dizer com clareza que o problema não se resume ao banho demorado de cada um.\n\nSegundo técnicos ligados à própria companhia de saneamento, uma parcela expressiva da água tratada se perde antes de chegar às torneiras, em vazamentos, ligações irregulares e tubulações envelhecidas. Ainda que os números exatos variem de um estudo para outro, nenhum deles é tranquilizador. Não à toa, os bairros mais afastados, onde a rede é mais precária, são os primeiros a ficar sem abastecimento e os últimos a recuperá-lo.\n\nÉ verdade que a troca de canos custa caro, exige obras incômodas e raramente rende fotografias de inauguração. Embora essas dificuldades sejam reais, elas não justificam o adiamento permanente. O gasto com caminhões-pipa e reparos de emergência também pesa no orçamento, sem deixar nenhum benefício duradouro.\n\nCabe à prefeitura publicar um plano de redução de perdas, com metas anuais, prazos e responsáveis. Cabe à Câmara fiscalizar o seu cumprimento, em vez de apenas protestar quando a crise já está instalada. À companhia, por sua vez, compete informar, em linguagem acessível, quanto se perde em cada região e o que está sendo feito.\n\nOs cidadãos têm, sim, a sua parte. Consertar uma torneira e evitar o desperdício são atitudes necessárias. Seria injusto, porém, transferir às famílias uma responsabilidade que é, antes de tudo, de quem administra o sistema.\n\nUrge, portanto, mudar a ordem das prioridades. A próxima estiagem virá, haja vista o que se observou nos últimos verões. A única dúvida é se a cidade a enfrentará com obras concluídas ou, mais uma vez, com pedidos de paciência."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "A praça e o estacionamento",
+   "intro": "Lee la crônica y distingue qué se afirma, qué se atribuye y qué se opina.",
+   "paragraphs": [
+    "Sábado de manhã é o meu horário de fiscal de praça. Não recebo salário nem uso crachá, mas levo a função a sério: sento no banco menos quebrado, abro o jornal e finjo que leio enquanto observo. A praça do meu bairro não é bonita. Tem um chafariz que não jorra desde uma eleição que já esqueci, três amendoeiras generosas, um escorregador descascado e o seu Valdemar, que vende água de coco e sabe da vida de todo mundo sem jamais admitir.",
+    "Foi ali, entre um coco e outro, que ouvi a sentença. Dois homens de camisa social olhavam ao redor como quem avalia um terreno. «Um espaço desses, no coração do bairro, completamente desperdiçado», disse o mais alto. O outro concordou. Desperdiçado. Olhei para a menina que aprendia a andar de bicicleta, para as quatro senhoras no jogo de buraco, para o rapaz que dormia à sombra depois do plantão, e tentei entender onde estava o desperdício.",
+    "Estava, descobri depois, na falta de vagas. A prefeitura estuda transformar a praça em estacionamento, ou, na linguagem do comunicado, promover a sua «revitalização». Admiro quem inventa essas palavras. Revitalizar, até onde sei, é devolver a vida. Não me ocorre como sessenta carros parados possam fazer isso melhor do que uma menina numa bicicleta.",
+    "Sejamos justos. Os comerciantes da rua principal não são vilões. Dona Célia, da papelaria, me contou que muitos fregueses desistem de parar e seguem para o shopping. Ela precisa pagar aluguel, e nenhuma crônica paga aluguel por ela. A queixa é séria e merece resposta. O que não me convence é a resposta escolhida, que troca um problema de circulação por um problema de convivência.",
+    "Para quem mora em apartamento de quarenta metros quadrados, a praça é a sala de visitas. É onde se comemora aniversário com bolo no banco e onde o avô ensina o neto a perder no dominó. Há também o calor, que a cada verão parece mais ofendido conosco. Sem as amendoeiras, teremos um belo forno ao ar livre. Quanto às vendas, uma vizinha garante que um levantamento da associação de moradores mostrou que a maioria dos clientes chega a pé. Não vi o documento; repito, portanto, com a cautela de quem já acreditou em muita vizinha.",
+    "A audiência pública, ao que consta, seria numa terça-feira, às dez da manhã. Escolha brilhante para quem deseja ouvir a população, desde que a população não trabalhe. Que se marque outra data, que se publiquem os estudos, que se discutam o rodízio nas ruas laterais e calçadas decentes. Se depois disso alguém provar que o único caminho passa por cima do chafariz seco, prometo ouvir com atenção e má vontade moderada.",
+    "Antes de ir embora, fiz uma enquete sem nenhum rigor científico. Perguntei à menina o que achava de ganhar um estacionamento no lugar da praça. Ela quis saber onde ficaria o escorregador. Perguntei às senhoras do buraco. A mais velha respondeu que joga ali desde antes de o homem de camisa social nascer e que não pretende disputar vaga com ninguém. O rapaz do plantão, acordado contra a vontade, murmurou que carro não faz sombra. Seu Valdemar, prudente, preferiu não opinar: carro também bebe, disse ele, mas não bebe água de coco.",
+    "Nenhum desses depoimentos, admito, vale como estudo de impacto. Valem, porém, para lembrar que um terreno visto de dentro de um carro e o mesmo terreno visto de um banco são lugares diferentes. Quem passa enxerga metros quadrados. Quem fica enxerga horários: o da ginástica das sete, o da saída da escola, o do namoro discreto depois das nove. Essa agenda não aparece em planta nenhuma e, justamente por isso, costuma ser a primeira a sumir.",
+    "Enquanto isso, continuo no meu posto. Seu Valdemar, que tudo sabe, me avisou que os homens de camisa social voltaram na quinta. Desta vez, tiveram de estacionar longe."
+   ],
+   "glossary": [
+    {
+     "en": "o crachá",
+     "es": "el gafete"
+    },
+    {
+     "en": "o chafariz",
+     "es": "la fuente (de agua)"
+    },
+    {
+     "en": "a amendoeira",
+     "es": "el almendro tropical"
+    },
+    {
+     "en": "o escorregador",
+     "es": "la resbaladilla"
+    },
+    {
+     "en": "o plantão",
+     "es": "la guardia, el turno"
+    },
+    {
+     "en": "o freguês",
+     "es": "el cliente habitual"
+    },
+    {
+     "en": "o buraco (jogo)",
+     "es": "juego de cartas tipo canasta"
+    },
+    {
+     "en": "o forno",
+     "es": "el horno"
+    },
+    {
+     "en": "ao que consta",
+     "es": "según se sabe"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Que tipo de texto é este?",
+     "options": [
+      "Uma crônica de opinião, em tom pessoal e irônico",
+      "Uma notícia neutra",
+      "Um comunicado oficial"
+     ],
+     "answer": 0,
+     "explain": "Primera persona, humor y opinión."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "A autora trabalha oficialmente como fiscal da prefeitura.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Es una broma: no tiene sueldo ni gafete."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Ao escrever «revitalização» entre aspas, a autora…",
+     "options": [
+      "questiona o termo usado pela prefeitura",
+      "elogia o comunicado",
+      "cita um dicionário"
+     ],
+     "answer": 0,
+     "explain": "Las comillas ponen distancia."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "A autora considera que a queixa dos comerciantes não tem fundamento.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Dice que es seria y merece respuesta."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Como a autora apresenta o levantamento citado pela vizinha?",
+     "options": [
+      "Com cautela, porque não viu o documento",
+      "Como um fato comprovado",
+      "Como uma mentira"
+     ],
+     "answer": 0,
+     "explain": "Atribuye y advierte."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "«Escolha brilhante para quem deseja ouvir a população» é uma frase…",
+     "options": [
+      "irônica",
+      "literal",
+      "de agradecimento"
+     ],
+     "answer": 0,
+     "explain": "El horario impide asistir."
+    },
+    {
+     "id": "R7",
+     "type": "gap",
+     "prompt": "Para quem mora em apartamento pequeno, a praça é a sala de ___.",
+     "answers": [
+      "visitas"
+     ],
+     "explain": "Metáfora de la sala."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "La queja es seria y merece respuesta.",
+     "answers": [
+      "A queixa é séria e merece resposta.",
+      "A reclamação é séria e merece resposta."
+     ],
+     "explain": "Queixa = queja."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Reunião de pauta",
+   "intro": "Escucha a una editora y a un reportero decidir cómo publicar una información.",
+   "lines": [
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "Thiago, me diga o que temos sobre a escola de Ribeirão das Flores."
+    },
+    {
+     "who": "Thiago",
+     "voice": "buttery",
+     "text": "Segundo duas mães, o telhado teria desabado na sexta à noite."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "Teria? Você não foi até lá?"
+    },
+    {
+     "who": "Thiago",
+     "voice": "buttery",
+     "text": "Fui hoje cedo. Vi o portão fechado e telhas no chão, mas não me deixaram entrar."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "E a secretaria de educação, o que diz?"
+    },
+    {
+     "who": "Thiago",
+     "voice": "buttery",
+     "text": "Mandou uma nota. Fala em «danos pontuais» e alega que a manutenção estava em dia."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "Danos pontuais é o jeito deles de minimizar. Coloque a expressão entre aspas."
+    },
+    {
+     "who": "Thiago",
+     "voice": "buttery",
+     "text": "O diretor admitiu, fora do microfone, que já tinha pedido reforma duas vezes."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "Fora do microfone não dá. Há algum documento?"
+    },
+    {
+     "who": "Thiago",
+     "voice": "buttery",
+     "text": "Uma moradora me prometeu a cópia de um ofício enviado em março."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "Então a manchete não pode afirmar descaso. Escreva: Telhado de escola desaba, e pais cobram explicações."
+    },
+    {
+     "who": "Thiago",
+     "voice": "buttery",
+     "text": "Posso dizer que ninguém se feriu?"
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "Pode, desde que alguém além da nota confirme. Ligue para o posto de saúde."
+    },
+    {
+     "who": "Thiago",
+     "voice": "buttery",
+     "text": "Combinado. Volto em uma hora, com ou sem furo."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "O que Thiago viu pessoalmente?",
+     "options": [
+      "Telhas no chão e o portão fechado",
+      "O telhado caindo",
+      "Alunos feridos"
+     ],
+     "answer": 0,
+     "explain": "Solo vio desde fuera."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Segundo a nota da secretaria, houve…",
+     "options": [
+      "danos pontuais",
+      "um desabamento grave",
+      "um incêndio"
+     ],
+     "answer": 0,
+     "explain": "Expresión de la nota."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "O diretor autorizou a publicação de sua declaração.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Lo dijo fuera de micrófono."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Que documento uma moradora prometeu?",
+     "options": [
+      "A cópia de um ofício de março",
+      "Uma foto do diretor",
+      "Um laudo médico"
+     ],
+     "answer": 0,
+     "explain": "Oficio enviado en marzo."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Por que a manchete não fala em descaso?",
+     "options": [
+      "Porque ainda não há prova",
+      "Porque Beatriz apoia a secretaria",
+      "Porque o texto é curto demais"
+     ],
+     "answer": 0,
+     "explain": "No se puede afirmar sin documento."
+    },
+    {
+     "id": "L6",
+     "type": "gap",
+     "prompt": "Os pais ___ explicações.",
+     "answers": [
+      "cobram"
+     ],
+     "explain": "Cobrar = exigir."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "O telhado teria desabado na sexta à noite.",
+     "answers": [
+      "O telhado teria desabado na sexta à noite."
+     ],
+     "explain": "Condicional de rumor."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "A secretaria alega que a manutenção estava em dia.",
+     "answers": [
+      "A secretaria alega que a manutenção estava em dia."
+     ],
+     "explain": "Alegar."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Há algum documento?",
+     "answers": [
+      "Há algum documento?"
+     ],
+     "explain": "Há = hay."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Volto em uma hora, com ou sem furo.",
+     "answers": [
+      "Volto em uma hora, com ou sem furo."
+     ],
+     "explain": "Furo = primicia."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Resume en un minuto una noticia reciente sin dar tu opinión.",
+     "questions": [
+      "Do que trata a notícia?",
+      "Quem disse o quê?",
+      "O que ainda não está confirmado?"
+     ],
+     "model": "A notícia trata de um novo plano de transporte. Segundo a prefeitura, as obras começariam no próximo semestre. Os moradores, por sua vez, cobram mais informações. Ainda não há um orçamento confirmado.",
+     "checklist": [
+      "Atribuyes las afirmaciones",
+      "Usas futuro do pretérito para lo no confirmado",
+      "Sin opinión"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Comenta la postura de la crônica sobre la plaza y da la tuya.",
+     "questions": [
+      "Qual é a tese da autora?",
+      "Que argumento é o mais forte?",
+      "Você concorda?"
+     ],
+     "model": "A autora sustenta que a praça não deve virar estacionamento. Para mim, o argumento mais forte é o da convivência. Ainda que os comerciantes tenham razão em reclamar, há outras soluções.",
+     "checklist": [
+      "Separas la tesis de tu opinión",
+      "Una concesión con subjuntivo",
+      "Un verbo de relato"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Actúa como editora: explica a un reportero cómo presentar un dato dudoso.",
+     "questions": [
+      "Podemos publicar isso?",
+      "O que falta confirmar?",
+      "Como fica a manchete?"
+     ],
+     "model": "Por enquanto, não podemos afirmar nada. Escreva que, segundo testemunhas, a ponte teria sido interditada. Ligue para a prefeitura e peça um documento. A manchete deve informar sem acusar.",
+     "checklist": [
+      "Imperativo claro",
+      "Atribución",
+      "Una propuesta de titular"
+     ]
+    }
+   ],
+   "repeat": [
+    "Segundo a prefeitura, a obra termina em maio.",
+    "O acordo teria sido fechado ontem.",
+    "Ou seja, ninguém sabe por quê.",
+    "Cabe ao Estado fiscalizar.",
+    "A enchente escancarou o descaso.",
+    "Há dois dias, a errata foi publicada."
+   ]
+  }
+ }
+}

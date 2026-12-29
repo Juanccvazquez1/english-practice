@@ -1,0 +1,2544 @@
+{
+ "id": "expressoes",
+ "title": "Expresiones idiomáticas",
+ "desc": "Frases hechas de Brasil y su equivalente mexicano.",
+ "intro": "Aprende cada expresión como un bloque: su sentido casi nunca es la suma de las palabras. Lee las tarjetas, mira el ejemplo y luego practica.",
+ "sets": [
+  {
+   "id": "ex-a2-1",
+   "level": "A2",
+   "title": "Estados de ánimo y del cuerpo",
+   "intro": "Frases muy comunes para decir cómo te sientes. Apréndelas completas: muchas llevan estar com o estar de.",
+   "learn": [
+    {
+     "id": "ex-a2-1-w1",
+     "en": "estar com saudade",
+     "es": "extrañar",
+     "def": "Se dice saudade de alguien o de algo.",
+     "example": "Estou com saudade da minha mãe."
+    },
+    {
+     "id": "ex-a2-1-w2",
+     "en": "estar de saco cheio",
+     "es": "estar harto",
+     "def": "Muy coloquial: ya no aguantar algo.",
+     "example": "Estou de saco cheio deste barulho."
+    },
+    {
+     "id": "ex-a2-1-w3",
+     "en": "estar morrendo de fome",
+     "es": "morirse de hambre",
+     "def": "Exageración para decir que tienes muchísima hambre.",
+     "example": "Estou morrendo de fome, vamos almoçar?"
+    },
+    {
+     "id": "ex-a2-1-w4",
+     "en": "estar com preguiça",
+     "es": "tener flojera",
+     "def": "A preguiça es la flojera.",
+     "example": "Hoje estou com preguiça de sair."
+    },
+    {
+     "id": "ex-a2-1-w5",
+     "en": "estar de bom humor",
+     "es": "estar de buenas",
+     "def": "Lo contrario es estar de mau humor.",
+     "example": "O chefe está de bom humor hoje."
+    },
+    {
+     "id": "ex-a2-1-w6",
+     "en": "estar quebrado",
+     "es": "andar bruja, sin un peso",
+     "def": "Sin dinero (también: estar duro).",
+     "example": "Não posso viajar, estou quebrado."
+    },
+    {
+     "id": "ex-a2-1-w7",
+     "en": "estar de ressaca",
+     "es": "andar crudo",
+     "def": "A ressaca es la cruda.",
+     "example": "Ele está de ressaca depois da festa."
+    },
+    {
+     "id": "ex-a2-1-w8",
+     "en": "estar com a cabeça nas nuvens",
+     "es": "andar en las nubes",
+     "def": "Estar distraído.",
+     "example": "Você está com a cabeça nas nuvens hoje."
+    },
+    {
+     "id": "ex-a2-1-w9",
+     "en": "estar pregado",
+     "es": "estar rendido",
+     "def": "Coloquial: muy cansado.",
+     "example": "Trabalhei o dia todo e estou pregado."
+    },
+    {
+     "id": "ex-a2-1-w10",
+     "en": "ficar sem graça",
+     "es": "quedarse apenado",
+     "def": "Sentir pena o incomodidad.",
+     "example": "Ele ficou sem graça com o elogio."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-a2-1-1",
+     "type": "gap",
+     "prompt": "Faz um mês que não vejo meus avós. Estou com muita ___ deles. (extrañar)",
+     "answers": [
+      "saudade"
+     ],
+     "explain": "Estar com saudade de = extrañar."
+    },
+    {
+     "id": "ex-a2-1-2",
+     "type": "choice",
+     "prompt": "Depois de beber muito na festa, o Pedro está…",
+     "options": [
+      "com saudade",
+      "de ressaca",
+      "de bom humor"
+     ],
+     "answer": 1,
+     "explain": "Estar de ressaca = andar crudo."
+    },
+    {
+     "id": "ex-a2-1-3",
+     "type": "gap",
+     "prompt": "Já são três da tarde e não comi nada: estou morrendo de ___.",
+     "answers": [
+      "fome"
+     ],
+     "explain": "Morrendo de fome = muriéndose de hambre."
+    },
+    {
+     "id": "ex-a2-1-4",
+     "type": "fix",
+     "prompt": "Estou de saudade da minha cidade.",
+     "answers": [
+      "Estou com saudade da minha cidade.",
+      "Estou com saudades da minha cidade."
+     ],
+     "explain": "Con saudade se usa estar com."
+    },
+    {
+     "id": "ex-a2-1-5",
+     "type": "gap",
+     "prompt": "Não posso ir ao show porque estou ___: não tenho um centavo. (sin dinero, adjetivo que significa «roto»)",
+     "answers": [
+      "quebrado",
+      "duro"
+     ],
+     "explain": "Estar quebrado = no tener dinero."
+    },
+    {
+     "id": "ex-a2-1-6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "irmão",
+      "estudar",
+      "está",
+      "preguiça",
+      "meu",
+      "de",
+      "com"
+     ],
+     "answers": [
+      "Meu irmão está com preguiça de estudar."
+     ],
+     "explain": "Estar com preguiça de + infinitivo."
+    },
+    {
+     "id": "ex-a2-1-7",
+     "type": "choice",
+     "prompt": "«Ela está com a cabeça nas nuvens» quer dizer que ela…",
+     "options": [
+      "está com dor de cabeça",
+      "está distraída",
+      "está muito alta"
+     ],
+     "answer": 1,
+     "explain": "Es la misma imagen de andar en las nubes."
+    },
+    {
+     "id": "ex-a2-1-8",
+     "type": "gap",
+     "prompt": "Domingo de manhã sempre estou com ___ de levantar. (flojera)",
+     "answers": [
+      "preguiça"
+     ],
+     "explain": "A preguiça es la flojera."
+    },
+    {
+     "id": "ex-a2-1-9",
+     "type": "fix",
+     "prompt": "O professor está de bueno humor.",
+     "answers": [
+      "O professor está de bom humor.",
+      "O professor está de bom-humor."
+     ],
+     "explain": "«Bueno» es español; en portugués es bom."
+    },
+    {
+     "id": "ex-a2-1-10",
+     "type": "gap",
+     "prompt": "Chega de reclamações! Estou de ___ cheio. (harto, muy coloquial)",
+     "answers": [
+      "saco"
+     ],
+     "explain": "Estar de saco cheio = estar harto."
+    },
+    {
+     "id": "ex-a2-1-11",
+     "type": "choice",
+     "prompt": "Trabalhei doze horas e agora quero só dormir. Estou…",
+     "options": [
+      "quebrado",
+      "pregado",
+      "de bom humor"
+     ],
+     "answer": 1,
+     "explain": "Pregado = rendido de cansancio; quebrado es sin dinero."
+    },
+    {
+     "id": "ex-a2-1-12",
+     "type": "translate",
+     "prompt": "Estoy muriéndome de hambre.",
+     "answers": [
+      "Estou morrendo de fome.",
+      "Eu estou morrendo de fome.",
+      "Tô morrendo de fome.",
+      "Eu tô morrendo de fome.",
+      "Estou morta de fome.",
+      "Estou morto de fome."
+     ],
+     "explain": "Morrer de fome, con gerundio morrendo."
+    }
+   ]
+  },
+  {
+   "id": "ex-a2-2",
+   "level": "A2",
+   "title": "Expresiones para el día a día",
+   "intro": "Frases que oirás en la calle, en una tienda o entre amigos para reaccionar, despedirte o quitar importancia a algo.",
+   "learn": [
+    {
+     "id": "ex-a2-2-w1",
+     "en": "dar um jeito",
+     "es": "arreglárselas, buscar la manera",
+     "def": "Resolver algo de alguna forma.",
+     "example": "Calma, eu vou dar um jeito."
+    },
+    {
+     "id": "ex-a2-2-w2",
+     "en": "tudo bem",
+     "es": "está bien, qué tal",
+     "def": "Sirve de saludo y de respuesta.",
+     "example": "Oi, tudo bem? Tudo bem, e você?"
+    },
+    {
+     "id": "ex-a2-2-w3",
+     "en": "deixa pra lá",
+     "es": "olvídalo, déjalo así",
+     "def": "Para restar importancia a algo.",
+     "example": "Não entendeu? Deixa pra lá."
+    },
+    {
+     "id": "ex-a2-2-w4",
+     "en": "até logo",
+     "es": "hasta luego",
+     "def": "Despedida cortés.",
+     "example": "Até logo, dona Ana!"
+    },
+    {
+     "id": "ex-a2-2-w5",
+     "en": "pois não",
+     "es": "dígame, a sus órdenes",
+     "def": "Lo dice quien atiende; no es una negación.",
+     "example": "Pois não, senhor? Posso ajudar?"
+    },
+    {
+     "id": "ex-a2-2-w6",
+     "en": "com certeza",
+     "es": "claro que sí",
+     "def": "Afirmación segura.",
+     "example": "Você vem? Com certeza!"
+    },
+    {
+     "id": "ex-a2-2-w7",
+     "en": "de jeito nenhum",
+     "es": "de ninguna manera",
+     "def": "Negación rotunda.",
+     "example": "Emprestar meu carro? De jeito nenhum!"
+    },
+    {
+     "id": "ex-a2-2-w8",
+     "en": "que pena",
+     "es": "qué lástima",
+     "def": "Para lamentar algo.",
+     "example": "Você não pode vir? Que pena!"
+    },
+    {
+     "id": "ex-a2-2-w9",
+     "en": "fica à vontade",
+     "es": "estás en tu casa",
+     "def": "Invitar a alguien a ponerse cómodo.",
+     "example": "Entra e fica à vontade."
+    },
+    {
+     "id": "ex-a2-2-w10",
+     "en": "valeu",
+     "es": "gracias, órale",
+     "def": "Agradecimiento informal.",
+     "example": "Valeu pela carona!"
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-a2-2-1",
+     "type": "gap",
+     "prompt": "Não se preocupe, eu vou dar um ___ e o documento chega hoje. (manera)",
+     "answers": [
+      "jeito"
+     ],
+     "explain": "Dar um jeito = buscar la manera."
+    },
+    {
+     "id": "ex-a2-2-2",
+     "type": "choice",
+     "prompt": "Numa loja, o vendedor diz «Pois não?». Ele quer dizer…",
+     "options": [
+      "«No tenemos»",
+      "«No estoy de acuerdo»",
+      "«¿En qué le ayudo?»"
+     ],
+     "answer": 2,
+     "explain": "Pois não es una forma cortés de ofrecer ayuda."
+    },
+    {
+     "id": "ex-a2-2-3",
+     "type": "gap",
+     "prompt": "— Você gosta de chocolate? — Com ___! (claro que sí)",
+     "answers": [
+      "certeza"
+     ],
+     "explain": "Com certeza = claro que sí."
+    },
+    {
+     "id": "ex-a2-2-4",
+     "type": "fix",
+     "prompt": "— Posso usar o banheiro? — Com certo!",
+     "answers": [
+      "Posso usar o banheiro? Com certeza!",
+      "Com certeza!",
+      "— Posso usar o banheiro? — Com certeza!"
+     ],
+     "explain": "La expresión fija es com certeza."
+    },
+    {
+     "id": "ex-a2-2-5",
+     "type": "gap",
+     "prompt": "Entre, sente-se e fique à ___. (cómodo)",
+     "answers": [
+      "vontade"
+     ],
+     "explain": "Ficar à vontade = estar a gusto, como en casa."
+    },
+    {
+     "id": "ex-a2-2-6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "gente",
+      "sempre",
+      "um",
+      "a",
+      "jeito",
+      "dá"
+     ],
+     "answers": [
+      "A gente sempre dá um jeito."
+     ],
+     "explain": "Dar um jeito = encontrar la forma."
+    },
+    {
+     "id": "ex-a2-2-7",
+     "type": "choice",
+     "prompt": "Seu amigo não entende a piada e você não quer explicar. Você diz:",
+     "options": [
+      "Deixa pra lá.",
+      "Pois não.",
+      "Fica à vontade."
+     ],
+     "answer": 0,
+     "explain": "Deixa pra lá = olvídalo."
+    },
+    {
+     "id": "ex-a2-2-8",
+     "type": "gap",
+     "prompt": "Você me ajudou muito. ___, cara! (gracias, informal de una palabra)",
+     "answers": [
+      "Valeu"
+     ],
+     "explain": "Valeu = gracias entre amigos."
+    },
+    {
+     "id": "ex-a2-2-9",
+     "type": "fix",
+     "prompt": "Entra e fica a voluntade.",
+     "answers": [
+      "Entra e fica à vontade.",
+      "Entre e fique à vontade."
+     ],
+     "explain": "Vontade, con à: ficar à vontade."
+    },
+    {
+     "id": "ex-a2-2-10",
+     "type": "gap",
+     "prompt": "Pular no rio nesse frio? De jeito ___! (ninguna)",
+     "answers": [
+      "nenhum"
+     ],
+     "explain": "De jeito nenhum = de ninguna manera."
+    },
+    {
+     "id": "ex-a2-2-11",
+     "type": "choice",
+     "prompt": "— Não vou poder ir à sua festa. —",
+     "options": [
+      "Valeu!",
+      "Pois não!",
+      "Que pena!"
+     ],
+     "answer": 2,
+     "explain": "Que pena = qué lástima."
+    },
+    {
+     "id": "ex-a2-2-12",
+     "type": "translate",
+     "prompt": "¡De ninguna manera! (expresión con «jeito»)",
+     "answers": [
+      "De jeito nenhum!",
+      "De jeito algum!"
+     ],
+     "explain": "De jeito nenhum es la negación rotunda."
+    }
+   ]
+  },
+  {
+   "id": "ex-b1-1",
+   "level": "B1",
+   "title": "Expresiones con animales",
+   "intro": "Los animales aparecen en muchas frases hechas de Brasil. Varias no usan el mismo animal que en México.",
+   "learn": [
+    {
+     "id": "ex-b1-1-w1",
+     "en": "pagar o pato",
+     "es": "pagar los platos rotos",
+     "def": "Cargar con la culpa o la consecuencia de otros.",
+     "example": "Eles erraram e eu paguei o pato."
+    },
+    {
+     "id": "ex-b1-1-w2",
+     "en": "engolir sapo",
+     "es": "tragarse el coraje",
+     "def": "Aguantar algo desagradable sin protestar.",
+     "example": "No trabalho, às vezes é preciso engolir sapo."
+    },
+    {
+     "id": "ex-b1-1-w3",
+     "en": "lavar a égua",
+     "es": "despacharse a gusto",
+     "def": "Aprovechar al máximo una buena ocasión o ganar mucho.",
+     "example": "O time lavou a égua e venceu de cinco a zero."
+    },
+    {
+     "id": "ex-b1-1-w4",
+     "en": "cair como um patinho",
+     "es": "caer redondito",
+     "def": "Dejarse engañar fácilmente.",
+     "example": "Ele caiu como um patinho no golpe."
+    },
+    {
+     "id": "ex-b1-1-w5",
+     "en": "matar dois coelhos com uma cajadada só",
+     "es": "matar dos pájaros de un tiro",
+     "def": "Lograr dos cosas con una sola acción.",
+     "example": "Indo a pé, mato dois coelhos com uma cajadada só."
+    },
+    {
+     "id": "ex-b1-1-w6",
+     "en": "ficar com a pulga atrás da orelha",
+     "es": "quedarse con la espinita",
+     "def": "Empezar a sospechar.",
+     "example": "Ela chegou tarde e fiquei com a pulga atrás da orelha."
+    },
+    {
+     "id": "ex-b1-1-w7",
+     "en": "um peixe fora d'água",
+     "es": "como pez fuera del agua",
+     "def": "Sentirse fuera de lugar.",
+     "example": "Na reunião eu era um peixe fora d'água."
+    },
+    {
+     "id": "ex-b1-1-w8",
+     "en": "o pulo do gato",
+     "es": "el truco, el secreto",
+     "def": "El detalle clave para hacer algo bien.",
+     "example": "O pulo do gato da receita é o alho."
+    },
+    {
+     "id": "ex-b1-1-w9",
+     "en": "dar zebra",
+     "es": "salir al revés",
+     "def": "Ocurrir un resultado inesperado y malo.",
+     "example": "Todos apostaram nele, mas deu zebra."
+    },
+    {
+     "id": "ex-b1-1-w10",
+     "en": "onde a vaca vai, o boi vai atrás",
+     "es": "a donde va uno, va el otro",
+     "def": "Personas que siempre se siguen.",
+     "example": "Aonde ela vai, ele vai: onde a vaca vai, o boi vai atrás."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-b1-1-1",
+     "type": "gap",
+     "prompt": "Meu irmão quebrou o vaso, mas fui eu que paguei o ___.",
+     "answers": [
+      "pato"
+     ],
+     "explain": "Pagar o pato = pagar los platos rotos."
+    },
+    {
+     "id": "ex-b1-1-2",
+     "type": "choice",
+     "prompt": "O time favorito perdeu para o último da tabela. Pode-se dizer que…",
+     "options": [
+      "lavou a égua",
+      "foi o pulo do gato",
+      "deu zebra"
+     ],
+     "answer": 2,
+     "explain": "Dar zebra = resultado inesperado."
+    },
+    {
+     "id": "ex-b1-1-3",
+     "type": "gap",
+     "prompt": "Para não perder o emprego, ela teve que engolir ___. (un anfibio)",
+     "answers": [
+      "sapo",
+      "sapos"
+     ],
+     "explain": "Engolir sapo = aguantarse."
+    },
+    {
+     "id": "ex-b1-1-4",
+     "type": "fix",
+     "prompt": "Ele errou e eu paguei os platos quebrados.",
+     "answers": [
+      "Ele errou e eu paguei o pato."
+     ],
+     "explain": "La frase brasileña es pagar o pato."
+    },
+    {
+     "id": "ex-b1-1-5",
+     "type": "gap",
+     "prompt": "Vou de bicicleta ao trabalho: faço exercício e economizo. Mato dois ___ com uma cajadada só.",
+     "answers": [
+      "coelhos"
+     ],
+     "explain": "En portugués son dos conejos, no dos pájaros."
+    },
+    {
+     "id": "ex-b1-1-6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "com",
+      "a",
+      "da",
+      "fiquei",
+      "pulga",
+      "orelha",
+      "atrás"
+     ],
+     "answers": [
+      "Fiquei com a pulga atrás da orelha.",
+      "Com a pulga atrás da orelha fiquei."
+     ],
+     "explain": "Expresa desconfianza."
+    },
+    {
+     "id": "ex-b1-1-7",
+     "type": "choice",
+     "prompt": "Disseram por telefone que ele tinha ganhado um carro. Era mentira, mas ele acreditou. Ele…",
+     "options": [
+      "engoliu sapo",
+      "caiu como um patinho",
+      "matou dois coelhos"
+     ],
+     "answer": 1,
+     "explain": "Cair como um patinho = caer redondito."
+    },
+    {
+     "id": "ex-b1-1-8",
+     "type": "gap",
+     "prompt": "A resposta dele foi estranha e fiquei com a ___ atrás da orelha. (un insecto)",
+     "answers": [
+      "pulga"
+     ],
+     "explain": "Ficar com a pulga atrás da orelha = sospechar."
+    },
+    {
+     "id": "ex-b1-1-9",
+     "type": "fix",
+     "prompt": "Na festa eu era um pez fora d'água.",
+     "answers": [
+      "Na festa eu era um peixe fora d'água.",
+      "Na festa eu era como um peixe fora d'água."
+     ],
+     "explain": "Pez es peixe en portugués."
+    },
+    {
+     "id": "ex-b1-1-10",
+     "type": "gap",
+     "prompt": "Numa festa de desconhecidos me sinto um ___ fora d'água.",
+     "answers": [
+      "peixe"
+     ],
+     "explain": "Um peixe fora d'água = como pez fuera del agua."
+    },
+    {
+     "id": "ex-b1-1-11",
+     "type": "choice",
+     "prompt": "«Qual é o pulo do gato?» pergunta por…",
+     "options": [
+      "o truque ou segredo",
+      "o preço do animal",
+      "a altura do salto"
+     ],
+     "answer": 0,
+     "explain": "O pulo do gato es el truco clave."
+    },
+    {
+     "id": "ex-b1-1-12",
+     "type": "translate",
+     "prompt": "Siempre soy yo el que paga los platos rotos. (expresión con «pato»)",
+     "answers": [
+      "Sempre sou eu que pago o pato.",
+      "Sempre sou eu quem paga o pato.",
+      "Sempre sou eu que paga o pato.",
+      "Sou sempre eu que pago o pato.",
+      "Sou sempre eu quem paga o pato.",
+      "Sempre sou eu quem pago o pato.",
+      "Sou eu que sempre pago o pato.",
+      "Sou eu quem sempre paga o pato.",
+      "Eu sempre pago o pato.",
+      "Sempre pago o pato."
+     ],
+     "explain": "Pagar o pato = cargar con la culpa."
+    }
+   ]
+  },
+  {
+   "id": "ex-b1-2",
+   "level": "B1",
+   "title": "Expresiones con partes del cuerpo",
+   "intro": "Manos, pies, ojos y narices dan lugar a muchas expresiones. Fíjate en los artículos y las contracciones.",
+   "learn": [
+    {
+     "id": "ex-b1-2-w1",
+     "en": "dar uma mão",
+     "es": "echar una mano",
+     "def": "Ayudar.",
+     "example": "Você pode me dar uma mão com as caixas?"
+    },
+    {
+     "id": "ex-b1-2-w2",
+     "en": "pisar na bola",
+     "es": "regarla",
+     "def": "Fallarle a alguien o cometer un error.",
+     "example": "Desculpa, pisei na bola com você."
+    },
+    {
+     "id": "ex-b1-2-w3",
+     "en": "quebrar a cara",
+     "es": "darse un frentazo",
+     "def": "Fracasar por confiado.",
+     "example": "Ele achou que era fácil e quebrou a cara."
+    },
+    {
+     "id": "ex-b1-2-w4",
+     "en": "meter o nariz",
+     "es": "meter las narices",
+     "def": "Entrometerse.",
+     "example": "Não meta o nariz na minha vida."
+    },
+    {
+     "id": "ex-b1-2-w5",
+     "en": "de olhos fechados",
+     "es": "con los ojos cerrados",
+     "def": "Con total confianza o facilidad.",
+     "example": "Faço esse caminho de olhos fechados."
+    },
+    {
+     "id": "ex-b1-2-w6",
+     "en": "custar os olhos da cara",
+     "es": "costar un ojo de la cara",
+     "def": "Ser carísimo.",
+     "example": "O carro custou os olhos da cara."
+    },
+    {
+     "id": "ex-b1-2-w7",
+     "en": "ficar de boca aberta",
+     "es": "quedarse con la boca abierta",
+     "def": "Asombrarse.",
+     "example": "Fiquei de boca aberta com a notícia."
+    },
+    {
+     "id": "ex-b1-2-w8",
+     "en": "acordar com o pé esquerdo",
+     "es": "levantarse con el pie izquierdo",
+     "def": "Empezar mal el día.",
+     "example": "Hoje acordei com o pé esquerdo."
+    },
+    {
+     "id": "ex-b1-2-w9",
+     "en": "pôr a mão na massa",
+     "es": "ponerse manos a la obra",
+     "def": "Empezar a trabajar.",
+     "example": "Chega de conversa, vamos pôr a mão na massa."
+    },
+    {
+     "id": "ex-b1-2-w10",
+     "en": "falar pelos cotovelos",
+     "es": "hablar hasta por los codos",
+     "def": "Hablar muchísimo.",
+     "example": "Minha tia fala pelos cotovelos."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-b1-2-1",
+     "type": "gap",
+     "prompt": "A mudança é pesada. Pode me dar uma ___?",
+     "answers": [
+      "mão",
+      "mãozinha"
+     ],
+     "explain": "Dar uma mão = echar una mano."
+    },
+    {
+     "id": "ex-b1-2-2",
+     "type": "choice",
+     "prompt": "Tudo deu errado desde cedo: derramei o café e perdi o ônibus. Eu…",
+     "options": [
+      "falei pelos cotovelos",
+      "dei uma mão",
+      "acordei com o pé esquerdo"
+     ],
+     "answer": 2,
+     "explain": "Empezar el día con el pie izquierdo."
+    },
+    {
+     "id": "ex-b1-2-3",
+     "type": "gap",
+     "prompt": "Esqueci o aniversário dela. Pisei na ___ feio.",
+     "answers": [
+      "bola"
+     ],
+     "explain": "Pisar na bola = regarla."
+    },
+    {
+     "id": "ex-b1-2-4",
+     "type": "fix",
+     "prompt": "Não meta as narizes onde não é chamado.",
+     "answers": [
+      "Não meta o nariz onde não é chamado.",
+      "Não meta o nariz onde não for chamado."
+     ],
+     "explain": "O nariz es masculino y va en singular."
+    },
+    {
+     "id": "ex-b1-2-5",
+     "type": "gap",
+     "prompt": "Aquele relógio custou os olhos da ___.",
+     "answers": [
+      "cara"
+     ],
+     "explain": "En portugués: os olhos da cara, en plural."
+    },
+    {
+     "id": "ex-b1-2-6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "dar",
+      "mão",
+      "você",
+      "pode",
+      "me",
+      "uma"
+     ],
+     "answers": [
+      "Você pode me dar uma mão?",
+      "Você me pode dar uma mão?",
+      "Pode você me dar uma mão?"
+     ],
+     "explain": "Pregunta para pedir ayuda."
+    },
+    {
+     "id": "ex-b1-2-7",
+     "type": "choice",
+     "prompt": "Para «ponerse manos a la obra» se diz:",
+     "options": [
+      "dar de mãos",
+      "pôr a mão na massa",
+      "meter o nariz"
+     ],
+     "answer": 1,
+     "explain": "Pôr a mão na massa = empezar a trabajar."
+    },
+    {
+     "id": "ex-b1-2-8",
+     "type": "gap",
+     "prompt": "Meu colega não para de falar; fala pelos ___.",
+     "answers": [
+      "cotovelos"
+     ],
+     "explain": "Falar pelos cotovelos = hablar por los codos."
+    },
+    {
+     "id": "ex-b1-2-9",
+     "type": "fix",
+     "prompt": "O celular custou um olho da cara.",
+     "answers": [
+      "O celular custou os olhos da cara."
+     ],
+     "explain": "La frase brasileña usa el plural: os olhos."
+    },
+    {
+     "id": "ex-b1-2-10",
+     "type": "gap",
+     "prompt": "Quando vi o preço, fiquei de ___ aberta.",
+     "answers": [
+      "boca"
+     ],
+     "explain": "Ficar de boca aberta = quedar asombrado."
+    },
+    {
+     "id": "ex-b1-2-11",
+     "type": "choice",
+     "prompt": "Ele confiou demais, não se preparou e reprovou. Ele…",
+     "options": [
+      "custou a cara",
+      "quebrou a cara",
+      "abriu a boca"
+     ],
+     "answer": 1,
+     "explain": "Quebrar a cara = darse un frentazo."
+    },
+    {
+     "id": "ex-b1-2-12",
+     "type": "translate",
+     "prompt": "Mi abuela habla hasta por los codos.",
+     "answers": [
+      "Minha avó fala pelos cotovelos.",
+      "A minha avó fala pelos cotovelos."
+     ],
+     "explain": "Falar pelos cotovelos, sin «hasta»."
+    }
+   ]
+  },
+  {
+   "id": "ex-b1-3",
+   "level": "B1",
+   "title": "Expresiones con comida",
+   "intro": "La comida sirve para hablar de problemas, facilidades y confusiones. Estas son muy brasileñas.",
+   "learn": [
+    {
+     "id": "ex-b1-3-w1",
+     "en": "descascar um abacaxi",
+     "es": "sacar adelante un broncón",
+     "def": "Resolver un problema complicado.",
+     "example": "Sobrou para mim descascar esse abacaxi."
+    },
+    {
+     "id": "ex-b1-3-w2",
+     "en": "ser mamão com açúcar",
+     "es": "ser pan comido",
+     "def": "Ser muy fácil.",
+     "example": "A prova foi mamão com açúcar."
+    },
+    {
+     "id": "ex-b1-3-w3",
+     "en": "acabar em pizza",
+     "es": "quedar en nada",
+     "def": "Un escándalo que termina sin castigo.",
+     "example": "A investigação acabou em pizza."
+    },
+    {
+     "id": "ex-b1-3-w4",
+     "en": "viajar na maionese",
+     "es": "alucinar, desvariar",
+     "def": "Imaginar cosas sin sentido.",
+     "example": "Você está viajando na maionese."
+    },
+    {
+     "id": "ex-b1-3-w5",
+     "en": "encher linguiça",
+     "es": "meter paja",
+     "def": "Alargar un texto o discurso sin contenido.",
+     "example": "Não sabia a resposta e enchi linguiça."
+    },
+    {
+     "id": "ex-b1-3-w6",
+     "en": "puxar a brasa para a sua sardinha",
+     "es": "llevar agua a su molino",
+     "def": "Favorecer el propio interés.",
+     "example": "Cada um puxa a brasa para a sua sardinha."
+    },
+    {
+     "id": "ex-b1-3-w7",
+     "en": "chorar as pitangas",
+     "es": "lamentarse mucho",
+     "def": "Quejarse de sus penas.",
+     "example": "Ele veio chorar as pitangas comigo."
+    },
+    {
+     "id": "ex-b1-3-w8",
+     "en": "batata quente",
+     "es": "papa caliente",
+     "def": "Asunto delicado que nadie quiere.",
+     "example": "O projeto virou uma batata quente."
+    },
+    {
+     "id": "ex-b1-3-w9",
+     "en": "comer pelas beiradas",
+     "es": "irse por las orillas",
+     "def": "Avanzar poco a poco y con cautela.",
+     "example": "Ela foi comendo pelas beiradas até virar gerente."
+    },
+    {
+     "id": "ex-b1-3-w10",
+     "en": "tirar leite de pedra",
+     "es": "sacar agua de las piedras",
+     "def": "Lograr algo casi imposible.",
+     "example": "Fazer isso sem dinheiro é tirar leite de pedra."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-b1-3-1",
+     "type": "gap",
+     "prompt": "O cliente está furioso e eu tenho que descascar esse ___. (una fruta)",
+     "answers": [
+      "abacaxi"
+     ],
+     "explain": "Descascar um abacaxi = resolver un broncón."
+    },
+    {
+     "id": "ex-b1-3-2",
+     "type": "choice",
+     "prompt": "«Você está viajando na maionese» significa que a pessoa…",
+     "options": [
+      "está fazendo uma viagem",
+      "está imaginando coisas sem sentido",
+      "está cozinhando"
+     ],
+     "answer": 1,
+     "explain": "Viajar na maionese = desvariar."
+    },
+    {
+     "id": "ex-b1-3-3",
+     "type": "gap",
+     "prompt": "Não se preocupe: o exercício é mamão com ___.",
+     "answers": [
+      "açúcar"
+     ],
+     "explain": "Mamão com açúcar = facilísimo."
+    },
+    {
+     "id": "ex-b1-3-4",
+     "type": "fix",
+     "prompt": "A prova foi pão comido com açúcar.",
+     "answers": [
+      "A prova foi mamão com açúcar."
+     ],
+     "explain": "La expresión es mamão com açúcar."
+    },
+    {
+     "id": "ex-b1-3-5",
+     "type": "gap",
+     "prompt": "Houve um grande escândalo, mas tudo acabou em ___.",
+     "answers": [
+      "pizza"
+     ],
+     "explain": "Acabar em pizza = quedar impune."
+    },
+    {
+     "id": "ex-b1-3-6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "a",
+      "acabou",
+      "em",
+      "investigação",
+      "pizza"
+     ],
+     "answers": [
+      "A investigação acabou em pizza.",
+      "Acabou em pizza a investigação."
+     ],
+     "explain": "Terminó sin consecuencias."
+    },
+    {
+     "id": "ex-b1-3-7",
+     "type": "choice",
+     "prompt": "Quem passa uma hora reclamando dos seus problemas está…",
+     "options": [
+      "chorando as pitangas",
+      "descascando um abacaxi",
+      "comendo pelas beiradas"
+     ],
+     "answer": 0,
+     "explain": "Chorar as pitangas = lamentarse."
+    },
+    {
+     "id": "ex-b1-3-8",
+     "type": "gap",
+     "prompt": "Seu texto tem poucas ideias; você só está enchendo ___. (un embutido)",
+     "answers": [
+      "linguiça"
+     ],
+     "explain": "Encher linguiça = meter paja."
+    },
+    {
+     "id": "ex-b1-3-9",
+     "type": "fix",
+     "prompt": "Cada um puxa a brasa para o seu sardinha.",
+     "answers": [
+      "Cada um puxa a brasa para a sua sardinha.",
+      "Cada um puxa a brasa para sua sardinha."
+     ],
+     "explain": "Sardinha es femenino."
+    },
+    {
+     "id": "ex-b1-3-10",
+     "type": "gap",
+     "prompt": "Ninguém quer decidir; passam a ___ quente de um para outro.",
+     "answers": [
+      "batata"
+     ],
+     "explain": "Batata quente = papa caliente."
+    },
+    {
+     "id": "ex-b1-3-11",
+     "type": "choice",
+     "prompt": "Conseguir bons resultados quase sem recursos é…",
+     "options": [
+      "tirar leite de pedra",
+      "acabar em pizza",
+      "ser mamão com açúcar"
+     ],
+     "answer": 0,
+     "explain": "Tirar leite de pedra = lograr lo casi imposible."
+    },
+    {
+     "id": "ex-b1-3-12",
+     "type": "translate",
+     "prompt": "El examen fue pan comido. (expresión con una fruta)",
+     "answers": [
+      "A prova foi mamão com açúcar.",
+      "O exame foi mamão com açúcar."
+     ],
+     "explain": "Mamão com açúcar = pan comido."
+    }
+   ]
+  },
+  {
+   "id": "ex-b2-1",
+   "level": "B2",
+   "title": "Trabajo y negocios",
+   "intro": "Expresiones que se oyen en la oficina y al hablar de dinero. Son informales, pero muy frecuentes.",
+   "learn": [
+    {
+     "id": "ex-b2-1-w1",
+     "en": "fazer uma vaquinha",
+     "es": "hacer una coperacha",
+     "def": "Juntar dinero entre varios.",
+     "example": "Fizemos uma vaquinha para o presente."
+    },
+    {
+     "id": "ex-b2-1-w2",
+     "en": "puxar o saco",
+     "es": "hacer la barba, lambisconear",
+     "def": "Adular a alguien por interés.",
+     "example": "Ele vive puxando o saco do chefe."
+    },
+    {
+     "id": "ex-b2-1-w3",
+     "en": "fazer bico",
+     "es": "hacer chambitas",
+     "def": "O bico es un trabajo informal y ocasional.",
+     "example": "Nos fins de semana faço bico de garçom."
+    },
+    {
+     "id": "ex-b2-1-w4",
+     "en": "empurrar com a barriga",
+     "es": "dar largas",
+     "def": "Posponer un problema.",
+     "example": "Não dá para empurrar isso com a barriga."
+    },
+    {
+     "id": "ex-b2-1-w5",
+     "en": "vestir a camisa",
+     "es": "ponerse la camiseta",
+     "def": "Comprometerse con un equipo o empresa.",
+     "example": "Aqui todos vestem a camisa."
+    },
+    {
+     "id": "ex-b2-1-w6",
+     "en": "tirar o corpo fora",
+     "es": "escurrir el bulto",
+     "def": "Evadir la responsabilidad.",
+     "example": "Na hora do problema, ele tirou o corpo fora."
+    },
+    {
+     "id": "ex-b2-1-w7",
+     "en": "dar com os burros n'água",
+     "es": "irse todo al traste",
+     "def": "Fracasar en un intento.",
+     "example": "Investimos tudo e demos com os burros n'água."
+    },
+    {
+     "id": "ex-b2-1-w8",
+     "en": "levar um bolo",
+     "es": "que te dejen plantado",
+     "def": "Que alguien no llegue a una cita; dar um bolo es dejar plantado.",
+     "example": "Esperei uma hora e levei um bolo."
+    },
+    {
+     "id": "ex-b2-1-w9",
+     "en": "botar a boca no trombone",
+     "es": "destapar la cloaca",
+     "def": "Denunciar en público.",
+     "example": "Ela botou a boca no trombone sobre o salário."
+    },
+    {
+     "id": "ex-b2-1-w10",
+     "en": "estar no vermelho",
+     "es": "estar en números rojos",
+     "def": "Tener deudas o saldo negativo.",
+     "example": "A empresa está no vermelho."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-b2-1-1",
+     "type": "gap",
+     "prompt": "Vamos fazer uma ___ para comprar o bolo da colega. (coperacha)",
+     "answers": [
+      "vaquinha"
+     ],
+     "explain": "Fazer uma vaquinha = hacer coperacha."
+    },
+    {
+     "id": "ex-b2-1-2",
+     "type": "choice",
+     "prompt": "Um funcionário que se compromete de verdade com a empresa…",
+     "options": [
+      "veste a camisa",
+      "puxa o saco",
+      "tira o corpo fora"
+     ],
+     "answer": 0,
+     "explain": "Vestir a camisa = ponerse la camiseta."
+    },
+    {
+     "id": "ex-b2-1-3",
+     "type": "gap",
+     "prompt": "Ele elogia tudo o que o diretor diz: vive puxando o ___.",
+     "answers": [
+      "saco"
+     ],
+     "explain": "Puxar o saco = adular."
+    },
+    {
+     "id": "ex-b2-1-4",
+     "type": "fix",
+     "prompt": "Na hora da responsabilidade, ele tirou o corpo afora.",
+     "answers": [
+      "Na hora da responsabilidade, ele tirou o corpo fora."
+     ],
+     "explain": "La frase fija es tirar o corpo fora."
+    },
+    {
+     "id": "ex-b2-1-5",
+     "type": "gap",
+     "prompt": "Decida já; não empurre o problema com a ___.",
+     "answers": [
+      "barriga"
+     ],
+     "explain": "Empurrar com a barriga = dar largas."
+    },
+    {
+     "id": "ex-b2-1-6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vaquinha",
+      "para",
+      "fizemos",
+      "o",
+      "presente",
+      "uma"
+     ],
+     "answers": [
+      "Fizemos uma vaquinha para o presente.",
+      "Para o presente fizemos uma vaquinha."
+     ],
+     "explain": "Juntar dinero entre todos."
+    },
+    {
+     "id": "ex-b2-1-7",
+     "type": "choice",
+     "prompt": "Quem faz trabalhos ocasionais para ganhar um dinheiro extra…",
+     "options": [
+      "faz bico",
+      "faz vaquinha",
+      "faz corpo"
+     ],
+     "answer": 0,
+     "explain": "Fazer bico = hacer chambitas."
+    },
+    {
+     "id": "ex-b2-1-8",
+     "type": "gap",
+     "prompt": "As vendas caíram e a loja está no ___. (un color)",
+     "answers": [
+      "vermelho"
+     ],
+     "explain": "Estar no vermelho = en números rojos."
+    },
+    {
+     "id": "ex-b2-1-9",
+     "type": "fix",
+     "prompt": "Todos nesta equipe se põem a camisa.",
+     "answers": [
+      "Todos nesta equipe vestem a camisa.",
+      "Todos nessa equipe vestem a camisa."
+     ],
+     "explain": "«Ponerse la camiseta» es vestir a camisa."
+    },
+    {
+     "id": "ex-b2-1-10",
+     "type": "gap",
+     "prompt": "Marcamos às oito, mas ela não apareceu: levei um ___. (un postre)",
+     "answers": [
+      "bolo"
+     ],
+     "explain": "Levar um bolo = quedar plantado."
+    },
+    {
+     "id": "ex-b2-1-11",
+     "type": "choice",
+     "prompt": "O plano fracassou completamente. Eles…",
+     "options": [
+      "deram com os burros n'água",
+      "vestiram a camisa",
+      "botaram a boca no trombone"
+     ],
+     "answer": 0,
+     "explain": "Dar com os burros n'água = fracasar."
+    },
+    {
+     "id": "ex-b2-1-12",
+     "type": "translate",
+     "prompt": "La empresa está en números rojos.",
+     "answers": [
+      "A empresa está no vermelho.",
+      "A firma está no vermelho."
+     ],
+     "explain": "No vermelho = con saldo negativo."
+    }
+   ]
+  },
+  {
+   "id": "ex-b2-2",
+   "level": "B2",
+   "title": "Problemas y apuros",
+   "intro": "Para hablar de aprietos, errores y situaciones que se complican.",
+   "learn": [
+    {
+     "id": "ex-b2-2-w1",
+     "en": "estar em maus lençóis",
+     "es": "estar en un lío",
+     "def": "Encontrarse en una situación muy difícil.",
+     "example": "Se descobrirem, estaremos em maus lençóis."
+    },
+    {
+     "id": "ex-b2-2-w2",
+     "en": "entrar pelo cano",
+     "es": "salir perdiendo",
+     "def": "Terminar mal en un asunto.",
+     "example": "Confiei nele e entrei pelo cano."
+    },
+    {
+     "id": "ex-b2-2-w3",
+     "en": "fazer tempestade em copo d'água",
+     "es": "ahogarse en un vaso de agua",
+     "def": "Exagerar un problema pequeño.",
+     "example": "Não faça tempestade em copo d'água."
+    },
+    {
+     "id": "ex-b2-2-w4",
+     "en": "segurar as pontas",
+     "es": "aguantar vara",
+     "def": "Resistir en un momento difícil.",
+     "example": "Segure as pontas até eu voltar."
+    },
+    {
+     "id": "ex-b2-2-w5",
+     "en": "chutar o balde",
+     "es": "mandar todo a volar",
+     "def": "Rendirse o actuar sin pensar en las consecuencias.",
+     "example": "Cansado, ele chutou o balde e pediu demissão."
+    },
+    {
+     "id": "ex-b2-2-w6",
+     "en": "procurar pelo em ovo",
+     "es": "buscarle tres pies al gato",
+     "def": "Buscar problemas donde no los hay.",
+     "example": "Você está procurando pelo em ovo."
+    },
+    {
+     "id": "ex-b2-2-w7",
+     "en": "o bicho vai pegar",
+     "es": "se va a armar",
+     "def": "Las cosas se van a poner feas.",
+     "example": "Se o chefe souber, o bicho vai pegar."
+    },
+    {
+     "id": "ex-b2-2-w8",
+     "en": "dar uma de joão-sem-braço",
+     "es": "hacerse el que la virgen le habla",
+     "def": "Fingir no saber para evitar una tarea.",
+     "example": "Não dê uma de joão-sem-braço: a louça é sua."
+    },
+    {
+     "id": "ex-b2-2-w9",
+     "en": "cair a ficha",
+     "es": "caer el veinte",
+     "def": "Entender por fin algo.",
+     "example": "Só depois me caiu a ficha."
+    },
+    {
+     "id": "ex-b2-2-w10",
+     "en": "descer do salto",
+     "es": "perder el estilo",
+     "def": "Perder la compostura.",
+     "example": "Ela desceu do salto e gritou com todos."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-b2-2-1",
+     "type": "gap",
+     "prompt": "Perdi os documentos da empresa. Agora estou em maus ___. (sábanas)",
+     "answers": [
+      "lençóis"
+     ],
+     "explain": "Estar em maus lençóis = estar en un lío."
+    },
+    {
+     "id": "ex-b2-2-2",
+     "type": "choice",
+     "prompt": "Alguém que inventa defeitos onde não há…",
+     "options": [
+      "segura as pontas",
+      "procura pelo em ovo",
+      "entra pelo cano"
+     ],
+     "answer": 1,
+     "explain": "Procurar pelo em ovo = buscarle tres pies al gato."
+    },
+    {
+     "id": "ex-b2-2-3",
+     "type": "gap",
+     "prompt": "É só um arranhão! Não faça tempestade em copo d'___.",
+     "answers": [
+      "água"
+     ],
+     "explain": "En portugués: tempestade em copo d'água."
+    },
+    {
+     "id": "ex-b2-2-4",
+     "type": "fix",
+     "prompt": "Não faça tormenta em copo d'água.",
+     "answers": [
+      "Não faça tempestade em copo d'água.",
+      "Não faça tempestade num copo d'água."
+     ],
+     "explain": "«Tormenta» aquí es tempestade."
+    },
+    {
+     "id": "ex-b2-2-5",
+     "type": "gap",
+     "prompt": "Demorei, mas finalmente me caiu a ___. (el veinte)",
+     "answers": [
+      "ficha"
+     ],
+     "explain": "Cair a ficha = entender al fin."
+    },
+    {
+     "id": "ex-b2-2-6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "me",
+      "agora",
+      "ficha",
+      "caiu",
+      "a",
+      "só"
+     ],
+     "answers": [
+      "Só agora me caiu a ficha.",
+      "Só agora caiu-me a ficha.",
+      "Só agora a ficha me caiu.",
+      "A ficha só agora me caiu."
+     ],
+     "explain": "Me cayó el veinte."
+    },
+    {
+     "id": "ex-b2-2-7",
+     "type": "choice",
+     "prompt": "«Se ele descobrir, o bicho vai pegar» significa que…",
+     "options": [
+      "tudo ficará calmo",
+      "um animal vai atacar",
+      "haverá uma grande confusão"
+     ],
+     "answer": 2,
+     "explain": "O bicho vai pegar = se va a armar."
+    },
+    {
+     "id": "ex-b2-2-8",
+     "type": "gap",
+     "prompt": "Estava tão cansado que chutou o ___ e largou o curso.",
+     "answers": [
+      "balde"
+     ],
+     "explain": "Chutar o balde = mandar todo a volar."
+    },
+    {
+     "id": "ex-b2-2-9",
+     "type": "fix",
+     "prompt": "Comprei um carro usado e entrei pelo cañón.",
+     "answers": [
+      "Comprei um carro usado e entrei pelo cano."
+     ],
+     "explain": "La expresión es entrar pelo cano."
+    },
+    {
+     "id": "ex-b2-2-10",
+     "type": "gap",
+     "prompt": "Aguente firme: segure as ___ mais uma semana.",
+     "answers": [
+      "pontas"
+     ],
+     "explain": "Segurar as pontas = resistir."
+    },
+    {
+     "id": "ex-b2-2-11",
+     "type": "choice",
+     "prompt": "Ela finge que não sabe lavar a louça para não fazê-lo. Ela…",
+     "options": [
+      "chuta o balde",
+      "dá uma de joão-sem-braço",
+      "desce do salto"
+     ],
+     "answer": 1,
+     "explain": "Hacerse el desentendido."
+    },
+    {
+     "id": "ex-b2-2-12",
+     "type": "translate",
+     "prompt": "No te ahogues en un vaso de agua. (expresión con «tempestade», trata de «você»)",
+     "answers": [
+      "Não faça tempestade em copo d'água.",
+      "Não faça tempestade num copo d'água.",
+      "Não faz tempestade em copo d'água.",
+      "Não faz tempestade num copo d'água.",
+      "Não faça uma tempestade em copo d'água."
+     ],
+     "explain": "Fazer tempestade em copo d'água = exagerar."
+    }
+   ]
+  },
+  {
+   "id": "ex-b2-3",
+   "level": "B2",
+   "title": "Comunicación y relaciones",
+   "intro": "Expresiones para hablar de cómo nos entendemos, discutimos o nos llevamos con los demás.",
+   "learn": [
+    {
+     "id": "ex-b2-3-w1",
+     "en": "jogar conversa fora",
+     "es": "echar el chal",
+     "def": "Platicar sin un tema importante.",
+     "example": "Ficamos no bar jogando conversa fora."
+    },
+    {
+     "id": "ex-b2-3-w2",
+     "en": "pôr os pingos nos is",
+     "es": "poner los puntos sobre las íes",
+     "def": "Aclarar las cosas.",
+     "example": "Precisamos pôr os pingos nos is."
+    },
+    {
+     "id": "ex-b2-3-w3",
+     "en": "falar abobrinha",
+     "es": "decir babosadas",
+     "def": "Decir tonterías.",
+     "example": "Ele só fala abobrinha."
+    },
+    {
+     "id": "ex-b2-3-w4",
+     "en": "dar com a língua nos dentes",
+     "es": "irse de la lengua",
+     "def": "Revelar un secreto.",
+     "example": "Alguém deu com a língua nos dentes."
+    },
+    {
+     "id": "ex-b2-3-w5",
+     "en": "dar bola",
+     "es": "hacer caso, coquetear",
+     "def": "Prestar atención o mostrar interés.",
+     "example": "Ela nem me deu bola."
+    },
+    {
+     "id": "ex-b2-3-w6",
+     "en": "segurar vela",
+     "es": "hacer mal tercio",
+     "def": "Acompañar a una pareja sobrando.",
+     "example": "Não quero ir só para segurar vela."
+    },
+    {
+     "id": "ex-b2-3-w7",
+     "en": "santo não bater",
+     "es": "no haber química",
+     "def": "Dos personas que no se caen bien.",
+     "example": "O meu santo não bate com o dele."
+    },
+    {
+     "id": "ex-b2-3-w8",
+     "en": "fazer as pazes",
+     "es": "hacer las paces",
+     "def": "Reconciliarse.",
+     "example": "Os irmãos fizeram as pazes."
+    },
+    {
+     "id": "ex-b2-3-w9",
+     "en": "dar um toque",
+     "es": "avisar, dar el pitazo",
+     "def": "Avisar o aconsejar discretamente.",
+     "example": "Me dá um toque quando chegar."
+    },
+    {
+     "id": "ex-b2-3-w10",
+     "en": "tirar satisfação",
+     "es": "ir a reclamar",
+     "def": "Pedir explicaciones a alguien.",
+     "example": "Ele foi tirar satisfação com o vizinho."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-b2-3-1",
+     "type": "gap",
+     "prompt": "A reunião foi só para pôr os pingos nos ___.",
+     "answers": [
+      "is"
+     ],
+     "explain": "Pôr os pingos nos is = aclarar."
+    },
+    {
+     "id": "ex-b2-3-2",
+     "type": "choice",
+     "prompt": "Se o «santo não bate» entre duas pessoas, elas…",
+     "options": [
+      "não têm religião",
+      "não se dão bem",
+      "não se conhecem"
+     ],
+     "answer": 1,
+     "explain": "Es falta de química."
+    },
+    {
+     "id": "ex-b2-3-3",
+     "type": "gap",
+     "prompt": "Passamos a tarde jogando conversa ___.",
+     "answers": [
+      "fora"
+     ],
+     "explain": "Jogar conversa fora = echar el chal."
+    },
+    {
+     "id": "ex-b2-3-4",
+     "type": "fix",
+     "prompt": "Eu a chamei para dançar, mas ela nem me fez caso.",
+     "answers": [
+      "Eu a chamei para dançar, mas ela nem me deu bola.",
+      "Eu a chamei para dançar, mas ela não me deu bola.",
+      "Chamei-a para dançar, mas ela nem me deu bola."
+     ],
+     "explain": "La frase es dar bola."
+    },
+    {
+     "id": "ex-b2-3-5",
+     "type": "gap",
+     "prompt": "Era surpresa, mas o João deu com a ___ nos dentes.",
+     "answers": [
+      "língua"
+     ],
+     "explain": "Dar com a língua nos dentes = irse de la lengua."
+    },
+    {
+     "id": "ex-b2-3-6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "o",
+      "meu",
+      "bate",
+      "não",
+      "o",
+      "dele",
+      "santo",
+      "com"
+     ],
+     "answers": [
+      "O meu santo não bate com o dele.",
+      "Com o dele o meu santo não bate."
+     ],
+     "explain": "No hay química entre ellos."
+    },
+    {
+     "id": "ex-b2-3-7",
+     "type": "choice",
+     "prompt": "Para pedir que um amigo avise você, diga:",
+     "options": [
+      "Me dá bola.",
+      "Me segura a vela.",
+      "Me dá um toque."
+     ],
+     "answer": 2,
+     "explain": "Dar um toque = avisar."
+    },
+    {
+     "id": "ex-b2-3-8",
+     "type": "gap",
+     "prompt": "Vou ao cinema com o casal? Não, obrigado, não quero segurar ___.",
+     "answers": [
+      "vela"
+     ],
+     "explain": "Segurar vela = hacer mal tercio."
+    },
+    {
+     "id": "ex-b2-3-9",
+     "type": "fix",
+     "prompt": "Precisamos pôr os pontos sobre os is.",
+     "answers": [
+      "Precisamos pôr os pingos nos is.",
+      "Precisamos colocar os pingos nos is."
+     ],
+     "explain": "En portugués son pingos nos is."
+    },
+    {
+     "id": "ex-b2-3-10",
+     "type": "gap",
+     "prompt": "Depois da briga, eles fizeram as ___.",
+     "answers": [
+      "pazes"
+     ],
+     "explain": "Fazer as pazes = reconciliarse."
+    },
+    {
+     "id": "ex-b2-3-11",
+     "type": "choice",
+     "prompt": "Quem «só fala abobrinha»…",
+     "options": [
+      "diz bobagens",
+      "guarda segredos",
+      "fala de legumes com seriedade"
+     ],
+     "answer": 0,
+     "explain": "Falar abobrinha = decir tonterías."
+    },
+    {
+     "id": "ex-b2-3-12",
+     "type": "translate",
+     "prompt": "Alguien se fue de la lengua. (expresión con «dentes»)",
+     "answers": [
+      "Alguém deu com a língua nos dentes."
+     ],
+     "explain": "Dar com a língua nos dentes = revelar un secreto."
+    }
+   ]
+  },
+  {
+   "id": "ex-c1-1",
+   "level": "C1",
+   "title": "Actitudes y carácter",
+   "intro": "Frases figuradas para describir cómo actúa la gente. Aportan color y matiz a la conversación.",
+   "learn": [
+    {
+     "id": "ex-c1-1-w1",
+     "en": "ficar em cima do muro",
+     "es": "no mojarse, quedarse en medio",
+     "def": "No tomar partido.",
+     "example": "O candidato prefere ficar em cima do muro."
+    },
+    {
+     "id": "ex-c1-1-w2",
+     "en": "fazer vista grossa",
+     "es": "hacerse de la vista gorda",
+     "def": "Fingir no ver una falta.",
+     "example": "O fiscal fez vista grossa."
+    },
+    {
+     "id": "ex-c1-1-w3",
+     "en": "ter jogo de cintura",
+     "es": "tener mano izquierda",
+     "def": "Saber adaptarse y negociar.",
+     "example": "Para atender o público é preciso ter jogo de cintura."
+    },
+    {
+     "id": "ex-c1-1-w4",
+     "en": "ser cara de pau",
+     "es": "ser un descarado",
+     "def": "Actuar sin vergüenza.",
+     "example": "Que cara de pau pedir dinheiro de novo!"
+    },
+    {
+     "id": "ex-c1-1-w5",
+     "en": "ter pavio curto",
+     "es": "tener la mecha corta",
+     "def": "Enojarse con facilidad.",
+     "example": "Cuidado, ele tem o pavio curto."
+    },
+    {
+     "id": "ex-c1-1-w6",
+     "en": "ser pé no chão",
+     "es": "tener los pies en la tierra",
+     "def": "Ser realista.",
+     "example": "Minha sócia é muito pé no chão."
+    },
+    {
+     "id": "ex-c1-1-w7",
+     "en": "ser mão de vaca",
+     "es": "ser codo",
+     "def": "Ser tacaño.",
+     "example": "Ele é tão mão de vaca que não paga um café."
+    },
+    {
+     "id": "ex-c1-1-w8",
+     "en": "dar o braço a torcer",
+     "es": "dar su brazo a torcer",
+     "def": "Reconocer que el otro tiene razón.",
+     "example": "Ela nunca dá o braço a torcer."
+    },
+    {
+     "id": "ex-c1-1-w9",
+     "en": "tirar de letra",
+     "es": "dominar algo sin esfuerzo",
+     "def": "Resolver algo con gran facilidad.",
+     "example": "Ele tira de letra qualquer entrevista."
+    },
+    {
+     "id": "ex-c1-1-w10",
+     "en": "enfiar o pé na jaca",
+     "es": "pasarse de la raya",
+     "def": "Excederse, sobre todo al beber o gastar.",
+     "example": "No Carnaval ele enfiou o pé na jaca."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-c1-1-1",
+     "type": "gap",
+     "prompt": "Perguntei o que ele achava, mas ficou em cima do ___.",
+     "answers": [
+      "muro"
+     ],
+     "explain": "Ficar em cima do muro = no tomar partido."
+    },
+    {
+     "id": "ex-c1-1-2",
+     "type": "choice",
+     "prompt": "Seu primo nunca paga nada e conta cada moeda. Ele é…",
+     "options": [
+      "cara de pau",
+      "mão de vaca",
+      "pé no chão"
+     ],
+     "answer": 1,
+     "explain": "Mão de vaca = tacaño."
+    },
+    {
+     "id": "ex-c1-1-3",
+     "type": "gap",
+     "prompt": "O guarda viu a infração e fez vista ___.",
+     "answers": [
+      "grossa"
+     ],
+     "explain": "Fazer vista grossa = hacerse de la vista gorda."
+    },
+    {
+     "id": "ex-c1-1-4",
+     "type": "fix",
+     "prompt": "O gerente fez vista gorda para os atrasos.",
+     "answers": [
+      "O gerente fez vista grossa para os atrasos.",
+      "O gerente fez vista grossa aos atrasos."
+     ],
+     "explain": "En portugués la vista es grossa, no «gorda»."
+    },
+    {
+     "id": "ex-c1-1-5",
+     "type": "gap",
+     "prompt": "Ela lida bem com clientes difíceis porque tem jogo de ___.",
+     "answers": [
+      "cintura"
+     ],
+     "explain": "Jogo de cintura = flexibilidad y tacto."
+    },
+    {
+     "id": "ex-c1-1-6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "torcer",
+      "braço",
+      "nunca",
+      "o",
+      "dá",
+      "a",
+      "ele"
+     ],
+     "answers": [
+      "Ele nunca dá o braço a torcer.",
+      "Nunca ele dá o braço a torcer."
+     ],
+     "explain": "Nunca cede en una discusión."
+    },
+    {
+     "id": "ex-c1-1-7",
+     "type": "choice",
+     "prompt": "Pedir um favor a quem você acabou de ofender é ser muito…",
+     "options": [
+      "cara de pau",
+      "pé no chão",
+      "mão de vaca"
+     ],
+     "answer": 0,
+     "explain": "Cara de pau = descarado."
+    },
+    {
+     "id": "ex-c1-1-8",
+     "type": "gap",
+     "prompt": "Ele se irrita por qualquer coisa: tem o ___ curto. (la mecha)",
+     "answers": [
+      "pavio"
+     ],
+     "explain": "Ter pavio curto = enojarse fácilmente."
+    },
+    {
+     "id": "ex-c1-1-9",
+     "type": "fix",
+     "prompt": "Ela é muito pés na terra e não sonha alto.",
+     "answers": [
+      "Ela é muito pé no chão e não sonha alto."
+     ],
+     "explain": "La expresión es ser pé no chão."
+    },
+    {
+     "id": "ex-c1-1-10",
+     "type": "gap",
+     "prompt": "Mesmo sabendo que errou, não dá o braço a ___.",
+     "answers": [
+      "torcer"
+     ],
+     "explain": "Dar o braço a torcer = ceder."
+    },
+    {
+     "id": "ex-c1-1-11",
+     "type": "choice",
+     "prompt": "Para ela, a prova de matemática é fácil demais; ela…",
+     "options": [
+      "fica em cima do muro",
+      "enfia o pé na jaca",
+      "tira de letra"
+     ],
+     "answer": 2,
+     "explain": "Tirar de letra = resolver con facilidad."
+    },
+    {
+     "id": "ex-c1-1-12",
+     "type": "translate",
+     "prompt": "No te quedes en medio: opina. (expresión con «muro», trata de «você»)",
+     "answers": [
+      "Não fique em cima do muro: opine.",
+      "Não fica em cima do muro: opina.",
+      "Não fique em cima do muro: dê sua opinião.",
+      "Não fique em cima do muro: dê a sua opinião.",
+      "Não fica em cima do muro: opine."
+     ],
+     "explain": "Ficar em cima do muro = no tomar postura."
+    }
+   ]
+  },
+  {
+   "id": "ex-c1-2",
+   "level": "C1",
+   "title": "Sociedad y actualidad",
+   "intro": "Expresiones habituales en la prensa y en debates sobre la vida pública.",
+   "learn": [
+    {
+     "id": "ex-c1-2-w1",
+     "en": "lavar roupa suja",
+     "es": "sacar los trapitos al sol",
+     "def": "Discutir asuntos íntimos, a veces en público.",
+     "example": "Não vamos lavar roupa suja em público."
+    },
+    {
+     "id": "ex-c1-2-w2",
+     "en": "jogar a toalha",
+     "es": "tirar la toalla",
+     "def": "Rendirse.",
+     "example": "Depois de meses, o ministro jogou a toalha."
+    },
+    {
+     "id": "ex-c1-2-w3",
+     "en": "varrer para debaixo do tapete",
+     "es": "meter bajo la alfombra",
+     "def": "Ocultar un problema.",
+     "example": "Não se pode varrer a corrupção para debaixo do tapete."
+    },
+    {
+     "id": "ex-c1-2-w4",
+     "en": "passar o pano",
+     "es": "tapar, solapar",
+     "def": "Disculpar o encubrir las faltas de alguien.",
+     "example": "Os fãs passam pano para tudo que ele faz."
+    },
+    {
+     "id": "ex-c1-2-w5",
+     "en": "dar pano pra manga",
+     "es": "dar mucho de qué hablar",
+     "def": "Generar mucha discusión.",
+     "example": "A nova lei ainda vai dar pano pra manga."
+    },
+    {
+     "id": "ex-c1-2-w6",
+     "en": "vir à tona",
+     "es": "salir a la luz",
+     "def": "Hacerse público algo oculto.",
+     "example": "A verdade acabou vindo à tona."
+    },
+    {
+     "id": "ex-c1-2-w7",
+     "en": "para inglês ver",
+     "es": "de dientes para afuera",
+     "def": "Algo que solo se hace por apariencia.",
+     "example": "A medida é só para inglês ver."
+    },
+    {
+     "id": "ex-c1-2-w8",
+     "en": "a toque de caixa",
+     "es": "a toda prisa",
+     "def": "Muy rápido y sin cuidado.",
+     "example": "A obra foi feita a toque de caixa."
+    },
+    {
+     "id": "ex-c1-2-w9",
+     "en": "botar lenha na fogueira",
+     "es": "echar leña al fuego",
+     "def": "Empeorar un conflicto.",
+     "example": "Aquele comentário botou lenha na fogueira."
+    },
+    {
+     "id": "ex-c1-2-w10",
+     "en": "colocar em xeque",
+     "es": "poner en duda",
+     "def": "Cuestionar seriamente.",
+     "example": "O escândalo colocou em xeque a diretoria."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-c1-2-1",
+     "type": "gap",
+     "prompt": "Depois de tantas derrotas, o técnico jogou a ___.",
+     "answers": [
+      "toalha"
+     ],
+     "explain": "Jogar a toalha = rendirse."
+    },
+    {
+     "id": "ex-c1-2-2",
+     "type": "choice",
+     "prompt": "Fazer um projeto «a toque de caixa» é fazê-lo…",
+     "options": [
+      "com todo o cuidado",
+      "às pressas",
+      "com muita música"
+     ],
+     "answer": 1,
+     "explain": "A toque de caixa = a toda prisa."
+    },
+    {
+     "id": "ex-c1-2-3",
+     "type": "gap",
+     "prompt": "O governo tentou varrer o problema para debaixo do ___.",
+     "answers": [
+      "tapete"
+     ],
+     "explain": "Ocultar el problema."
+    },
+    {
+     "id": "ex-c1-2-4",
+     "type": "fix",
+     "prompt": "Eles discutiram e lavaram os trapos sujos na frente de todos.",
+     "answers": [
+      "Eles discutiram e lavaram roupa suja na frente de todos.",
+      "Eles discutiram e lavaram a roupa suja na frente de todos."
+     ],
+     "explain": "En portugués se dice lavar roupa suja."
+    },
+    {
+     "id": "ex-c1-2-5",
+     "type": "gap",
+     "prompt": "Anos depois, o escândalo veio à ___.",
+     "answers": [
+      "tona"
+     ],
+     "explain": "Vir à tona = salir a la luz."
+    },
+    {
+     "id": "ex-c1-2-6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "sempre",
+      "verdade",
+      "tona",
+      "à",
+      "acaba",
+      "a",
+      "vindo"
+     ],
+     "answers": [
+      "A verdade sempre acaba vindo à tona.",
+      "Sempre a verdade acaba vindo à tona.",
+      "A verdade acaba sempre vindo à tona."
+     ],
+     "explain": "La verdad sale a la luz."
+    },
+    {
+     "id": "ex-c1-2-7",
+     "type": "choice",
+     "prompt": "Quem «passa pano» para um amigo…",
+     "options": [
+      "limpa a casa dele",
+      "denuncia o que ele fez",
+      "desculpa os erros dele"
+     ],
+     "answer": 2,
+     "explain": "Passar pano = solapar."
+    },
+    {
+     "id": "ex-c1-2-8",
+     "type": "gap",
+     "prompt": "A fiscalização foi só para ___ ver: nada mudou. (una nacionalidad)",
+     "answers": [
+      "inglês"
+     ],
+     "explain": "Para inglês ver = pura apariencia."
+    },
+    {
+     "id": "ex-c1-2-9",
+     "type": "fix",
+     "prompt": "A denúncia colocou em jaque a reputação da empresa.",
+     "answers": [
+      "A denúncia colocou em xeque a reputação da empresa.",
+      "A denúncia pôs em xeque a reputação da empresa."
+     ],
+     "explain": "Jaque se escribe xeque."
+    },
+    {
+     "id": "ex-c1-2-10",
+     "type": "gap",
+     "prompt": "Essa decisão polêmica ainda vai dar pano pra ___.",
+     "answers": [
+      "manga"
+     ],
+     "explain": "Dar pano pra manga = dar de qué hablar."
+    },
+    {
+     "id": "ex-c1-2-11",
+     "type": "choice",
+     "prompt": "Uma declaração que piora a briga…",
+     "options": [
+      "bota lenha na fogueira",
+      "vem à tona",
+      "joga a toalha"
+     ],
+     "answer": 0,
+     "explain": "Echar leña al fuego."
+    },
+    {
+     "id": "ex-c1-2-12",
+     "type": "translate",
+     "prompt": "No eches leña al fuego. (trata de «você»)",
+     "answers": [
+      "Não bote lenha na fogueira.",
+      "Não bota lenha na fogueira.",
+      "Não ponha lenha na fogueira.",
+      "Não coloque lenha na fogueira.",
+      "Não põe lenha na fogueira.",
+      "Não coloca lenha na fogueira."
+     ],
+     "explain": "La leña va na fogueira."
+    }
+   ]
+  },
+  {
+   "id": "ex-c2-1",
+   "level": "C2",
+   "title": "Frases hechas de registro culto y literario",
+   "intro": "Locuciones que aparecen en columnas de opinión, discursos y literatura. Reconocerlas refina tu comprensión.",
+   "learn": [
+    {
+     "id": "ex-c2-1-w1",
+     "en": "a ferro e fogo",
+     "es": "a sangre y fuego",
+     "def": "Con extremo rigor o violencia.",
+     "example": "Não leve tudo a ferro e fogo."
+    },
+    {
+     "id": "ex-c2-1-w2",
+     "en": "de mão beijada",
+     "es": "en bandeja de plata",
+     "def": "Sin ningún esfuerzo.",
+     "example": "Ele recebeu o cargo de mão beijada."
+    },
+    {
+     "id": "ex-c2-1-w3",
+     "en": "ao pé da letra",
+     "es": "al pie de la letra",
+     "def": "Literalmente o con exactitud.",
+     "example": "Não interprete a frase ao pé da letra."
+    },
+    {
+     "id": "ex-c2-1-w4",
+     "en": "a duras penas",
+     "es": "a duras penas",
+     "def": "Con mucha dificultad.",
+     "example": "A duras penas terminou a faculdade."
+    },
+    {
+     "id": "ex-c2-1-w5",
+     "en": "cair por terra",
+     "es": "venirse abajo",
+     "def": "Quedar sin validez.",
+     "example": "Com as provas, a tese caiu por terra."
+    },
+    {
+     "id": "ex-c2-1-w6",
+     "en": "pôr à prova",
+     "es": "poner a prueba",
+     "def": "Examinar la resistencia o el valor de algo.",
+     "example": "A crise pôs à prova a nossa união."
+    },
+    {
+     "id": "ex-c2-1-w7",
+     "en": "fazer das tripas coração",
+     "es": "hacer de tripas corazón",
+     "def": "Sobreponerse al miedo o al asco.",
+     "example": "Fiz das tripas coração e falei em público."
+    },
+    {
+     "id": "ex-c2-1-w8",
+     "en": "chover no molhado",
+     "es": "decir lo que ya se sabe",
+     "def": "Insistir en algo obvio o ya conocido.",
+     "example": "Dizer que ler é útil é chover no molhado."
+    },
+    {
+     "id": "ex-c2-1-w9",
+     "en": "trocar em miúdos",
+     "es": "explicar en pocas palabras",
+     "def": "Explicar de forma sencilla y detallada.",
+     "example": "Trocando em miúdos, não há verba."
+    },
+    {
+     "id": "ex-c2-1-w10",
+     "en": "ter a faca e o queijo na mão",
+     "es": "tener la sartén por el mango",
+     "def": "Tener todo para decidir o actuar.",
+     "example": "Ela tem a faca e o queijo na mão."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-c2-1-1",
+     "type": "gap",
+     "prompt": "Ele não entende ironias e leva tudo ao pé da ___.",
+     "answers": [
+      "letra"
+     ],
+     "explain": "Ao pé da letra = literalmente."
+    },
+    {
+     "id": "ex-c2-1-2",
+     "type": "choice",
+     "prompt": "«Repetir que a saúde é importante é chover no molhado» quer dizer que…",
+     "options": [
+      "é insistir numa mentira",
+      "é dizer o óbvio",
+      "é prever o tempo"
+     ],
+     "answer": 1,
+     "explain": "En Brasil significa decir lo ya sabido."
+    },
+    {
+     "id": "ex-c2-1-3",
+     "type": "gap",
+     "prompt": "Herdou a empresa sem esforço: recebeu tudo de mão ___.",
+     "answers": [
+      "beijada"
+     ],
+     "explain": "De mão beijada = en bandeja."
+    },
+    {
+     "id": "ex-c2-1-4",
+     "type": "fix",
+     "prompt": "Seguimos as instruções ao pie da letra.",
+     "answers": [
+      "Seguimos as instruções ao pé da letra."
+     ],
+     "explain": "Pie se dice pé."
+    },
+    {
+     "id": "ex-c2-1-5",
+     "type": "gap",
+     "prompt": "Com o novo documento, o argumento dele caiu por ___.",
+     "answers": [
+      "terra"
+     ],
+     "explain": "Cair por terra = venirse abajo."
+    },
+    {
+     "id": "ex-c2-1-6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "a",
+      "crise",
+      "a",
+      "união",
+      "prova",
+      "nossa",
+      "à",
+      "pôs"
+     ],
+     "answers": [
+      "A crise pôs à prova a nossa união.",
+      "A nossa união a crise pôs à prova."
+     ],
+     "explain": "Poner a prueba."
+    },
+    {
+     "id": "ex-c2-1-7",
+     "type": "choice",
+     "prompt": "A expressão «trocando em miúdos» introduz…",
+     "options": [
+      "uma explicação mais simples",
+      "uma troca de moedas",
+      "uma mudança de assunto"
+     ],
+     "answer": 0,
+     "explain": "Sirve para resumir en claro."
+    },
+    {
+     "id": "ex-c2-1-8",
+     "type": "gap",
+     "prompt": "Estava com medo, mas fez das ___ coração e entrou.",
+     "answers": [
+      "tripas"
+     ],
+     "explain": "Hacer de tripas corazón."
+    },
+    {
+     "id": "ex-c2-1-9",
+     "type": "fix",
+     "prompt": "Ganhou a vaga de mão besada.",
+     "answers": [
+      "Ganhou a vaga de mão beijada."
+     ],
+     "explain": "Besar es beijar."
+    },
+    {
+     "id": "ex-c2-1-10",
+     "type": "gap",
+     "prompt": "Agora você decide: tem a faca e o ___ na mão.",
+     "answers": [
+      "queijo"
+     ],
+     "explain": "Tener todo para decidir."
+    },
+    {
+     "id": "ex-c2-1-11",
+     "type": "choice",
+     "prompt": "Quem aplica regras «a ferro e fogo» é…",
+     "options": [
+      "extremamente rigoroso",
+      "muito flexível",
+      "distraído"
+     ],
+     "answer": 0,
+     "explain": "A ferro e fogo = sin ceder."
+    },
+    {
+     "id": "ex-c2-1-12",
+     "type": "translate",
+     "prompt": "A duras penas conseguimos terminar. (usa la locución «a duras penas»)",
+     "answers": [
+      "A duras penas conseguimos terminar.",
+      "Conseguimos terminar a duras penas.",
+      "A duras penas, conseguimos terminar.",
+      "Nós conseguimos terminar a duras penas.",
+      "A duras penas nós conseguimos terminar."
+     ],
+     "explain": "La locución es igual en portugués."
+    }
+   ]
+  },
+  {
+   "id": "ex-c2-2",
+   "level": "C2",
+   "title": "Ironía y sabor brasileño",
+   "intro": "Expresiones muy idiomáticas, con humor e historia, que distinguen a quien domina el portugués de Brasil.",
+   "learn": [
+    {
+     "id": "ex-c2-2-w1",
+     "en": "onde Judas perdeu as botas",
+     "es": "hasta donde el viento da la vuelta",
+     "def": "Un lugar lejísimos.",
+     "example": "Ele mora onde Judas perdeu as botas."
+    },
+    {
+     "id": "ex-c2-2-w2",
+     "en": "no dia de São Nunca",
+     "es": "cuando las ranas críen pelo",
+     "def": "Jamás.",
+     "example": "Ele vai pagar no dia de São Nunca."
+    },
+    {
+     "id": "ex-c2-2-w3",
+     "en": "pensar na morte da bezerra",
+     "es": "estar en la luna",
+     "def": "Estar ensimismado y distraído.",
+     "example": "Acorda! Está pensando na morte da bezerra?"
+    },
+    {
+     "id": "ex-c2-2-w4",
+     "en": "a vaca foi para o brejo",
+     "es": "ya valió",
+     "def": "La situación se arruinó.",
+     "example": "Sem o contrato, a vaca foi para o brejo."
+    },
+    {
+     "id": "ex-c2-2-w5",
+     "en": "ficar a ver navios",
+     "es": "quedarse vestido y alborotado",
+     "def": "Quedarse sin lo esperado.",
+     "example": "Prometeram a promoção e ele ficou a ver navios."
+    },
+    {
+     "id": "ex-c2-2-w6",
+     "en": "sem eira nem beira",
+     "es": "sin un quinto ni dónde caerse muerto",
+     "def": "En la miseria.",
+     "example": "Perdeu tudo e ficou sem eira nem beira."
+    },
+    {
+     "id": "ex-c2-2-w7",
+     "en": "do tempo do onça",
+     "es": "del año de la canica",
+     "def": "Muy antiguo.",
+     "example": "Esse rádio é do tempo do onça."
+    },
+    {
+     "id": "ex-c2-2-w8",
+     "en": "conversa para boi dormir",
+     "es": "puro cuento",
+     "def": "Una excusa o historia poco creíble.",
+     "example": "Isso é conversa para boi dormir."
+    },
+    {
+     "id": "ex-c2-2-w9",
+     "en": "fazer um negócio da China",
+     "es": "hacer el negocio del siglo",
+     "def": "Un trato muy ventajoso.",
+     "example": "Comprar aquele terreno foi um negócio da China."
+    },
+    {
+     "id": "ex-c2-2-w10",
+     "en": "lágrimas de crocodilo",
+     "es": "lágrimas de cocodrilo",
+     "def": "Llanto o pena fingidos.",
+     "example": "Não acredito nessas lágrimas de crocodilo."
+    }
+   ],
+   "items": [
+    {
+     "id": "ex-c2-2-1",
+     "type": "gap",
+     "prompt": "A casa dele é tão longe: fica onde Judas perdeu as ___.",
+     "answers": [
+      "botas"
+     ],
+     "explain": "Un lugar remotísimo."
+    },
+    {
+     "id": "ex-c2-2-2",
+     "type": "choice",
+     "prompt": "«A vaca foi para o brejo» se diz quando…",
+     "options": [
+      "tudo deu errado",
+      "alguém ficou rico",
+      "o campo está alagado"
+     ],
+     "answer": 0,
+     "explain": "La situación se arruinó."
+    },
+    {
+     "id": "ex-c2-2-3",
+     "type": "gap",
+     "prompt": "Ele só vai arrumar o quarto no dia de São ___.",
+     "answers": [
+      "Nunca"
+     ],
+     "explain": "No dia de São Nunca = jamás."
+    },
+    {
+     "id": "ex-c2-2-4",
+     "type": "fix",
+     "prompt": "Não me venha com lágrimas de cocodrilo.",
+     "answers": [
+      "Não me venha com lágrimas de crocodilo."
+     ],
+     "explain": "En portugués: crocodilo, con r en la primera sílaba."
+    },
+    {
+     "id": "ex-c2-2-5",
+     "type": "gap",
+     "prompt": "Está distraído, pensando na morte da ___. (una becerra)",
+     "answers": [
+      "bezerra"
+     ],
+     "explain": "Estar en la luna."
+    },
+    {
+     "id": "ex-c2-2-6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "boi",
+      "conversa",
+      "para",
+      "isso",
+      "dormir",
+      "é"
+     ],
+     "answers": [
+      "Isso é conversa para boi dormir."
+     ],
+     "explain": "Es puro cuento."
+    },
+    {
+     "id": "ex-c2-2-7",
+     "type": "choice",
+     "prompt": "Um celular «do tempo do onça» é…",
+     "options": [
+      "muito resistente",
+      "importado",
+      "muito antigo"
+     ],
+     "answer": 2,
+     "explain": "Del año de la canica."
+    },
+    {
+     "id": "ex-c2-2-8",
+     "type": "gap",
+     "prompt": "Todos ganharam bônus, e eu fiquei a ver ___.",
+     "answers": [
+      "navios"
+     ],
+     "explain": "Ficar a ver navios = quedarse sin nada."
+    },
+    {
+     "id": "ex-c2-2-9",
+     "type": "fix",
+     "prompt": "Comprar aquele apartamento foi um negócio de China.",
+     "answers": [
+      "Comprar aquele apartamento foi um negócio da China."
+     ],
+     "explain": "China lleva artículo: a China, da China."
+    },
+    {
+     "id": "ex-c2-2-10",
+     "type": "gap",
+     "prompt": "Sua desculpa é conversa para ___ dormir.",
+     "answers": [
+      "boi"
+     ],
+     "explain": "Conversa para boi dormir = puro cuento."
+    },
+    {
+     "id": "ex-c2-2-11",
+     "type": "choice",
+     "prompt": "Alguém que ficou «sem eira nem beira»…",
+     "options": [
+      "não tem pressa",
+      "não tem opinião",
+      "não tem recursos"
+     ],
+     "answer": 2,
+     "explain": "Quedar en la miseria."
+    },
+    {
+     "id": "ex-c2-2-12",
+     "type": "translate",
+     "prompt": "Él vive en el quinto infierno, lejísimos. (expresión con «Judas»)",
+     "answers": [
+      "Ele mora onde Judas perdeu as botas.",
+      "Ele vive onde Judas perdeu as botas.",
+      "Ele mora onde Judas perdeu as botas, muito longe."
+     ],
+     "explain": "Onde Judas perdeu as botas = lejísimos."
+    }
+   ]
+  }
+ ]
+}

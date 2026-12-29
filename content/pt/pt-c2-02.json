@@ -1,0 +1,1495 @@
+{
+ "id": "pt-c2-02",
+ "level": "C2",
+ "n": 2,
+ "title": "Nas entrelinhas",
+ "goals": [
+  "Reconocer la ironía y sus marcas en el habla brasileña.",
+  "Identificar lo que una frase presupone.",
+  "Sugerir, atenuar y desmentir sobrentendidos.",
+  "Entender juegos de palabras y dobles sentidos del humor.",
+  "Reaccionar con tacto y gracia a indirectas."
+ ],
+ "learn": [
+  {
+   "id": "g-ironia",
+   "kind": "grammar",
+   "title": "La ironía: decir lo contrario",
+   "html": "<p>La ironía pide leer contra la letra. En Brasil se señala con fórmulas, diminutivos y entonación.</p><table><thead><tr><th>Marca</th><th>Ejemplo</th><th>Quiere decir</th></tr></thead><tbody><tr><td>elogio fuera de lugar</td><td><em>Que beleza, acabou a luz!</em></td><td>qué desastre</td></tr><tr><td><em>Até parece!</em></td><td><em>Ele vai chegar cedo? Até parece!</em></td><td>ni creerlo</td></tr><tr><td><em>Sei…</em> alargado</td><td><em>Ficou trabalhando até tarde? Sei…</em></td><td>no te creo</td></tr><tr><td><em>Imagina</em></td><td><em>Imagina, não me atrapalhou nada.</em></td><td>cortesía («para nada») o sarcasmo</td></tr><tr><td><em>Claro,</em> + absurdo</td><td><em>Claro, porque dinheiro nasce em árvore.</em></td><td>es falso</td></tr><tr><td>diminutivo</td><td><em>Que reuniãozinha rápida, só quatro horas.</em></td><td>burla</td></tr><tr><td><em>Só que não</em></td><td><em>Adoro fila. Só que não.</em></td><td>coloquial: desmiente lo dicho</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "¡Qué bien!: Que bem, acabou a luz!",
+     "right": "Que ótimo, acabou a luz!",
+     "why": "La exclamación es <em>que ótimo / que bom / que beleza</em>, no «que bem»."
+    },
+    {
+     "wrong": "Até parece que ele vai chegar cedo, não o creio.",
+     "right": "Até parece que ele vai chegar cedo!",
+     "why": "<em>Até parece</em> ya niega; no hace falta añadir nada."
+    },
+    {
+     "wrong": "Imagina-te, não foi nada.",
+     "right": "Imagina, não foi nada.",
+     "why": "La fórmula de cortesía es <em>imagina</em>, sin pronombre."
+    }
+   ]
+  },
+  {
+   "id": "g-pressup",
+   "kind": "grammar",
+   "title": "Presuposiciones: lo que la frase da por hecho",
+   "html": "<p>Una presuposición sobrevive aunque se niegue la frase. <em>Ele parou de fumar</em> y <em>Ele não parou de fumar</em> suponen que fumaba.</p><table><thead><tr><th>Activador</th><th>Frase</th><th>Presupone</th></tr></thead><tbody><tr><td><em>parar de / deixar de</em></td><td><em>Ela parou de reclamar.</em></td><td>antes reclamaba</td></tr><tr><td><em>voltar a</em></td><td><em>O preço voltou a subir.</em></td><td>ya había subido antes</td></tr><tr><td><em>continuar</em></td><td><em>Continuo esperando.</em></td><td>ya esperaba</td></tr><tr><td><em>ainda / já</em></td><td><em>Você ainda mora lá?</em></td><td>morabas allí</td></tr><tr><td><em>até</em></td><td><em>Até o Pedro veio.</em></td><td>no se esperaba que viniera</td></tr><tr><td><em>finalmente</em></td><td><em>Finalmente você lavou o carro.</em></td><td>se esperaba desde hace tiempo</td></tr><tr><td><em>saber / lamentar</em></td><td><em>Lamento que ele tenha saído.</em></td><td>salió</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Ele deixou fumar.",
+     "right": "Ele deixou de fumar.",
+     "why": "<em>Deixar de</em> + infinitivo = dejar de; sin <em>de</em> significa «permitir»."
+    },
+    {
+     "wrong": "O preço voltou subir.",
+     "right": "O preço voltou a subir.",
+     "why": "<em>Voltar a</em> + infinitivo."
+    },
+    {
+     "wrong": "O preço tornou subir.",
+     "right": "O preço tornou a subir.",
+     "why": "<em>Tornar a</em> + infinitivo (= volver a) también presupone repetición."
+    }
+   ]
+  },
+  {
+   "id": "g-subentendido",
+   "kind": "grammar",
+   "title": "Sobrentendidos: sugerir sin decir",
+   "html": "<p>El sobrentendido, a diferencia de la presuposición, se puede desmentir: «yo no dije eso».</p><table><thead><tr><th>Recurso</th><th>Ejemplo</th><th>Sugiere</th></tr></thead><tbody><tr><td>pregunta como petición</td><td><em>Está frio aqui, não?</em></td><td>cierra la ventana</td></tr><tr><td>elogio parcial</td><td><em>A letra dele é muito bonita.</em> (sobre una tesis)</td><td>el contenido no vale</td></tr><tr><td><em>não é que… (mas)</em> + subj.</td><td><em>Não é que eu não goste, mas…</em></td><td>en el fondo no me gusta</td></tr><tr><td><em>digamos que</em></td><td><em>Digamos que ele não é pontual.</em></td><td>siempre llega tarde</td></tr><tr><td><em>quem sou eu para…</em></td><td><em>Quem sou eu para julgar…</em></td><td>y sin embargo juzgo</td></tr><tr><td>condicional de rumor</td><td><em>O prefeito estaria negociando.</em></td><td>se dice; no lo garantizo</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Não é que eu não gosto, mas é caro.",
+     "right": "Não é que eu não goste, mas é caro.",
+     "why": "<em>Não é que</em> pide subjuntivo."
+    },
+    {
+     "wrong": "Quem sou eu por julgar?",
+     "right": "Quem sou eu para julgar?",
+     "why": "Finalidad: <em>para</em>."
+    },
+    {
+     "wrong": "Digamos de que ele não é nada pontual.",
+     "right": "Digamos que ele não é nada pontual.",
+     "why": "Sin <em>de</em>: <em>digamos que</em>."
+    }
+   ]
+  },
+  {
+   "id": "g-trocadilho",
+   "kind": "grammar",
+   "title": "Juegos de palabras y doble sentido",
+   "html": "<p>El <strong>trocadilho</strong> aprovecha que una palabra o secuencia se entiende de dos maneras.</p><table><thead><tr><th>Palabra</th><th>Un sentido</th><th>Otro sentido</th></tr></thead><tbody><tr><td><em>manga</em></td><td>mango (fruta)</td><td>manga (de camisa)</td></tr><tr><td><em>banco</em></td><td>banco (dinero)</td><td>banca para sentarse</td></tr><tr><td><em>pena</em></td><td>lástima / condena</td><td>pluma de ave</td></tr><tr><td><em>vela</em></td><td>vela (de cera)</td><td>vela (de barco)</td></tr><tr><td><em>cabo</em></td><td>cable / mango</td><td>cabo (militar, geográfico)</td></tr><tr><td><em>nada</em></td><td>nada</td><td>él nada (de <em>nadar</em>)</td></tr><tr><td><em>são</em></td><td>son</td><td>sano / san</td></tr></tbody></table><p>También hay juego al tomar literalmente una expresión hecha: <em>O eletricista deu um choque de realidade no cliente.</em></p>",
+   "watch": [
+    {
+     "wrong": "A piada tem um dobro sentido.",
+     "right": "A piada tem duplo sentido.",
+     "why": "«Doble sentido» = <em>duplo sentido</em>."
+    },
+    {
+     "wrong": "Fez um jogo de palavra muito chistoso.",
+     "right": "Fez um trocadilho muito engraçado.",
+     "why": "El juego de palabras es <em>trocadilho</em>; <em>trava-língua</em> es trabalenguas."
+    },
+    {
+     "wrong": "Sentei na banca da praça para descansar.",
+     "right": "Sentei no banco da praça para descansar.",
+     "why": "El asiento es <em>o banco</em>; <em>a banca</em> es el puesto de periódicos."
+    }
+   ]
+  },
+  {
+   "id": "v-humor",
+   "kind": "vocab",
+   "title": "Vocabulario: el humor",
+   "words": [
+    {
+     "id": "w-humor-01",
+     "en": "a piada",
+     "es": "el chiste",
+     "example": "Contou uma piada sem graça."
+    },
+    {
+     "id": "w-humor-02",
+     "en": "o trocadilho",
+     "es": "el juego de palabras",
+     "example": "O trocadilho só funciona em português."
+    },
+    {
+     "id": "w-humor-03",
+     "en": "a charge",
+     "es": "la caricatura política, el cartón",
+     "example": "A charge do jornal dizia tudo."
+    },
+    {
+     "id": "w-humor-04",
+     "en": "a gozação",
+     "es": "la burla, la carrilla",
+     "example": "Virou alvo de gozação no escritório."
+    },
+    {
+     "id": "w-humor-05",
+     "en": "o deboche",
+     "es": "la mofa, el escarnio",
+     "example": "Respondeu com deboche."
+    },
+    {
+     "id": "w-humor-06",
+     "en": "a zoeira",
+     "es": "el relajo, el cotorreo (coloquial)",
+     "example": "Era só zoeira, não leve a sério."
+    },
+    {
+     "id": "w-humor-07",
+     "en": "o bordão",
+     "es": "la muletilla, frase de un personaje",
+     "example": "O bordão do humorista pegou."
+    },
+    {
+     "id": "w-humor-08",
+     "en": "a sacada",
+     "es": "la ocurrencia ingeniosa",
+     "example": "Que sacada genial!"
+    },
+    {
+     "id": "w-humor-09",
+     "en": "o humorista",
+     "es": "el comediante",
+     "example": "A humorista lotou o teatro."
+    },
+    {
+     "id": "w-humor-10",
+     "en": "a graça",
+     "es": "la gracia",
+     "example": "Não vejo graça nenhuma."
+    },
+    {
+     "id": "w-humor-11",
+     "en": "tirar sarro",
+     "es": "burlarse, vacilar a alguien",
+     "example": "Os primos tiraram sarro do meu sotaque."
+    },
+    {
+     "id": "w-humor-12",
+     "en": "cair na risada",
+     "es": "soltar la risa",
+     "example": "Todo mundo caiu na risada."
+    },
+    {
+     "id": "w-humor-13",
+     "en": "levar na esportiva",
+     "es": "tomarlo con buen humor",
+     "example": "Ele levou a brincadeira na esportiva."
+    },
+    {
+     "id": "w-humor-14",
+     "en": "a indireta",
+     "es": "la indirecta",
+     "example": "Aquela indireta foi para mim?"
+    }
+   ]
+  },
+  {
+   "id": "v-sentidos",
+   "kind": "vocab",
+   "title": "Vocabulario: segundas intenciones",
+   "words": [
+    {
+     "id": "w-sentidos-01",
+     "en": "a entrelinha",
+     "es": "la entrelínea",
+     "example": "É preciso ler nas entrelinhas."
+    },
+    {
+     "id": "w-sentidos-02",
+     "en": "insinuar",
+     "es": "insinuar",
+     "example": "Você está insinuando que menti?"
+    },
+    {
+     "id": "w-sentidos-03",
+     "en": "dar a entender",
+     "es": "dar a entender",
+     "example": "Ela deu a entender que vai sair."
+    },
+    {
+     "id": "w-sentidos-04",
+     "en": "desconversar",
+     "es": "cambiar de tema para evadir",
+     "example": "Quando pergunto do dinheiro, ele desconversa."
+    },
+    {
+     "id": "w-sentidos-05",
+     "en": "disfarçar",
+     "es": "disimular",
+     "example": "Ele disfarçou o incômodo."
+    },
+    {
+     "id": "w-sentidos-06",
+     "en": "alfinetar",
+     "es": "lanzar pullas",
+     "example": "O senador alfinetou o adversário."
+    },
+    {
+     "id": "w-sentidos-07",
+     "en": "a alfinetada",
+     "es": "la pulla",
+     "example": "Aquilo foi uma alfinetada."
+    },
+    {
+     "id": "w-sentidos-08",
+     "en": "a ressalva",
+     "es": "la salvedad",
+     "example": "Elogiou, mas fez uma ressalva."
+    },
+    {
+     "id": "w-sentidos-09",
+     "en": "o mal-entendido",
+     "es": "el malentendido",
+     "example": "Tudo não passou de um mal-entendido."
+    },
+    {
+     "id": "w-sentidos-10",
+     "en": "a segunda intenção",
+     "es": "la segunda intención",
+     "example": "Não houve segunda intenção no convite."
+    },
+    {
+     "id": "w-sentidos-11",
+     "en": "o duplo sentido",
+     "es": "el doble sentido",
+     "example": "A frase tem duplo sentido."
+    },
+    {
+     "id": "w-sentidos-12",
+     "en": "a cara de pau",
+     "es": "el descaro",
+     "example": "Que cara de pau pedir mais dinheiro!"
+    },
+    {
+     "id": "w-sentidos-13",
+     "en": "subentender",
+     "es": "sobrentender",
+     "example": "Do silêncio se subentende um «não»."
+    },
+    {
+     "id": "w-sentidos-14",
+     "en": "ao pé da letra",
+     "es": "al pie de la letra",
+     "example": "Não leve isso ao pé da letra."
+    }
+   ]
+  },
+  {
+   "id": "e-reagir",
+   "kind": "expressions",
+   "title": "Cómo reaccionar a indirectas e ironías",
+   "html": "<p>Fórmulas para pedir aclaración, devolver la broma o poner un límite.</p><table><thead><tr><th>Función</th><th>Expresión</th></tr></thead><tbody><tr><td>pedir aclaración</td><td><em>O que você quer dizer com isso?</em></td></tr><tr><td>detectar la indirecta</td><td><em>Isso foi uma indireta?</em></td></tr><tr><td>señalar la ironía</td><td><em>Você está sendo irônico, né?</em></td></tr><tr><td>aclarar la intención</td><td><em>Não me leve a mal. / Falei na brincadeira.</em></td></tr><tr><td>reconocer el golpe</td><td><em>Essa doeu!</em></td></tr><tr><td>desmentir un sobrentendido</td><td><em>Não foi isso que eu quis dizer.</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Não me tome a mal.",
+     "right": "Não me leve a mal.",
+     "why": "La fórmula es <em>levar a mal</em>."
+    },
+    {
+     "wrong": "Não foi isso o que quis dizer-te a ti.",
+     "right": "Não foi isso que eu quis dizer.",
+     "why": "En Brasil basta la fórmula, sin duplicar el pronombre."
+    },
+    {
+     "wrong": "Falei em broma.",
+     "right": "Falei de brincadeira.",
+     "why": "<em>Broma</em> es <em>brincadeira</em>."
+    }
+   ]
+  },
+  {
+   "id": "s-entonacao",
+   "kind": "strategy",
+   "title": "La entonación irónica",
+   "html": "<p>Sin entonación, la ironía escrita se pierde. Al hablar:</p><table><thead><tr><th>Recurso</th><th>Cómo suena</th><th>Ejemplo</th></tr></thead><tbody><tr><td>alargar la tónica</td><td>vocal larga y tono plano</td><td><em>Que ma-ra-vi-lha…</em></td></tr><tr><td><em>Sei</em> descendente</td><td>lento, con duda</td><td><em>Seeei…</em></td></tr><tr><td>subida y bajada</td><td>melodía exagerada</td><td><em>Ah, coitadinho!</em></td></tr><tr><td>pausa antes del golpe</td><td>silencio y remate</td><td><em>Ele é pontual… às vezes.</em></td></tr></tbody></table><p>Los juegos de palabras dependen del sonido: <em>cem</em> (cien) y <em>sem</em> (sin) suenan igual, /sẽj/; también <em>sessão / seção / cessão</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Saiu cem pagar.",
+     "right": "Saiu sem pagar.",
+     "why": "<em>sem</em> = sin; <em>cem</em> = cien: suenan igual."
+    },
+    {
+     "wrong": "A seção de cinema começa às oito.",
+     "right": "A sessão de cinema começa às oito.",
+     "why": "<em>sessão</em> = función; <em>seção</em> = sección."
+    },
+    {
+     "wrong": "Trabalhou na cessão de frios.",
+     "right": "Trabalhou na seção de frios.",
+     "why": "<em>cessão</em> es el acto de ceder."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Ironía",
+   "instructions": "Interpreta la intención.",
+   "topic": "g-ironia",
+   "items": [
+    {
+     "id": "A1",
+     "type": "choice",
+     "prompt": "Chove a cântaros e alguém diz: «Que dia lindo para estender roupa!»",
+     "options": [
+      "Quer estender a roupa.",
+      "Está sendo irônico.",
+      "Elogia a chuva."
+     ],
+     "answer": 1,
+     "explain": "El elogio contradice la situación."
+    },
+    {
+     "id": "A2",
+     "type": "choice",
+     "prompt": "«Ele vai pagar a conta? Até parece!»",
+     "options": [
+      "Duvido que ele pague.",
+      "Parece que ele já pagou.",
+      "Ele sempre paga."
+     ],
+     "answer": 0,
+     "explain": "<em>Até parece</em> expresa incredulidad."
+    },
+    {
+     "id": "A3",
+     "type": "choice",
+     "prompt": "«Adoro segunda-feira. Só que não.»",
+     "options": [
+      "A pessoa adora segunda-feira.",
+      "A pessoa não gosta de segunda-feira.",
+      "A pessoa só trabalha na segunda."
+     ],
+     "answer": 1,
+     "explain": "<em>Só que não</em> desmiente."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Que reuniã___ rápida: só durou a tarde inteira! (completa o diminutivo)",
+     "answers": [
+      "ozinha"
+     ],
+     "explain": "<em>reuniãozinha</em>: diminutivo irónico."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "— Desculpe o incômodo. — ___, não foi nada.",
+     "options": [
+      "Imagina",
+      "Até parece",
+      "Só que não"
+     ],
+     "answer": 0,
+     "explain": "<em>Imagina</em> es cortesía: «para nada»."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "«Você chegou cedíssimo», diz o chefe às onze. Ele quer dizer que…",
+     "options": [
+      "o funcionário chegou tarde",
+      "o relógio está atrasado",
+      "o funcionário merece um prêmio"
+     ],
+     "answer": 0,
+     "explain": "Lo contrario de lo dicho: ironía."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Claro, porque dinheiro ___ (nascer, presente) em árvore, né?",
+     "answers": [
+      "nasce"
+     ],
+     "explain": "La afirmación absurda señala la ironía."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Presuposiciones",
+   "instructions": "Descubre qué se da por hecho.",
+   "topic": "g-pressup",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "«O Rafael voltou a tocar violão.» Presupõe que…",
+     "options": [
+      "ele nunca tinha tocado",
+      "ele já tocava antes e tinha parado",
+      "ele vendeu o violão"
+     ],
+     "answer": 1,
+     "explain": "<em>voltar a</em> implica repetición."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "«Até a minha avó entendeu.» Sugere que…",
+     "options": [
+      "a avó costuma entender tudo primeiro",
+      "não se esperava que ela entendesse",
+      "só a avó entendeu"
+     ],
+     "answer": 1,
+     "explain": "<em>até</em> marca lo inesperado."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "«Você ainda está nesse emprego?» Presupõe que…",
+     "options": [
+      "a pessoa estava nesse emprego antes",
+      "a pessoa foi demitida",
+      "a pessoa procura sócio"
+     ],
+     "answer": 0,
+     "explain": "<em>ainda</em> da por hecho el estado anterior."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Depois do susto, ele parou ___ dirigir à noite.",
+     "answers": [
+      "de"
+     ],
+     "explain": "<em>parar de</em> + infinitivo."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "Os aluguéis voltaram ___ subir.",
+     "answers": [
+      "a"
+     ],
+     "explain": "<em>voltar a</em> + infinitivo."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Ela deixou reclamar do chefe.",
+     "answers": [
+      "Ela deixou de reclamar do chefe.",
+      "Ela parou de reclamar do chefe."
+     ],
+     "explain": "«Dejar de» = <em>deixar de</em>."
+    },
+    {
+     "id": "B7",
+     "type": "gap",
+     "prompt": "Lamento que você não ___ (poder, pretérito perfeito do subjuntivo) vir ontem.",
+     "answers": [
+      "tenha podido"
+     ],
+     "explain": "<em>lamentar que</em> presupone el hecho y pide subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Sobrentendidos",
+   "instructions": "Lee entre líneas.",
+   "topic": "g-subentendido",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "Sobre um romance: «A capa é belíssima.»",
+     "options": [
+      "O comentário sugere que o conteúdo não agradou.",
+      "O comentário prova que o livro é ótimo.",
+      "A pessoa é capista."
+     ],
+     "answer": 0,
+     "explain": "Elogiar solo lo accesorio es una crítica."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "Na mesa: «O sal está por aí?» é, na prática,…",
+     "options": [
+      "uma pergunta sobre a existência do sal",
+      "um pedido para passarem o sal",
+      "uma reclamação do preço"
+     ],
+     "answer": 1,
+     "explain": "Pregunta con valor de petición."
+    },
+    {
+     "id": "C3",
+     "type": "choice",
+     "prompt": "«O time estaria negociando um atacante.» O jornal…",
+     "options": [
+      "confirma a negociação",
+      "dá a informação sem garantir",
+      "nega a informação"
+     ],
+     "answer": 1,
+     "explain": "Condicional de rumor."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Não é que o bolo ___ (estar) ruim, mas eu já comi.",
+     "answers": [
+      "esteja"
+     ],
+     "explain": "<em>Não é que</em> + subjuntivo."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Quem sou eu ___ dar conselho? Mas, no seu lugar, eu não iria.",
+     "answers": [
+      "para"
+     ],
+     "explain": "<em>Quem sou eu para…</em>"
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Não é que eu não quero ir, é que não posso.",
+     "answers": [
+      "Não é que eu não queira ir, é que não posso.",
+      "Não é que não queira ir, é que não posso."
+     ],
+     "explain": "Subjuntivo tras <em>não é que</em>."
+    },
+    {
+     "id": "C7",
+     "type": "gap",
+     "prompt": "___ que o meu vizinho não é exatamente silencioso. (dizer, nós, presente do subjuntivo)",
+     "answers": [
+      "Digamos"
+     ],
+     "explain": "<em>Digamos que</em> atenúa la queja."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Juegos de palabras",
+   "instructions": "Explica el doble sentido.",
+   "topic": "g-trocadilho",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "«O nadador não faz nada? Faz sim: ele nada.» O jogo está em…",
+     "options": [
+      "«nada» como pronome e como verbo",
+      "«faz» como verbo e como nome",
+      "«sim» como afirmação e condição"
+     ],
+     "answer": 0,
+     "explain": "<em>nada</em> (pronombre) / <em>nada</em> (nada)."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "«Sentei no banco para esperar o banco abrir.» O primeiro «banco» é…",
+     "options": [
+      "a instituição financeira",
+      "o assento",
+      "um cardume"
+     ],
+     "answer": 1,
+     "explain": "Primero, la banca; después, la institución."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "«O alfaiate chupou a manga e sujou a manga.» As duas palavras significam…",
+     "options": [
+      "fruta e parte da camisa",
+      "parte da camisa e botão",
+      "duas frutas diferentes"
+     ],
+     "answer": 0,
+     "explain": "<em>manga</em>: mango y manga."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "O juiz assinou a sentença com uma ___ de ganso. (pluma de ave)",
+     "answers": [
+      "pena"
+     ],
+     "explain": "<em>pena</em>: pluma, y también lástima o condena."
+    },
+    {
+     "id": "D5",
+     "type": "choice",
+     "prompt": "Em «um médico são», «são» significa…",
+     "options": [
+      "sadio",
+      "santo",
+      "verbo «ser» no plural"
+     ],
+     "answer": 0,
+     "explain": "<em>São João</em> (san) / <em>médico são</em> (sano)."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "O marinheiro içou a ___ do barco e acendeu outra para o santo. (la misma palabra sirve para cera y barco)",
+     "answers": [
+      "vela"
+     ],
+     "explain": "<em>vela</em>: de barco y de cera."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Humor y segundas intenciones",
+   "instructions": "Completa con el vocabulario.",
+   "topic": "v-sentidos",
+   "items": [
+    {
+     "id": "E1",
+     "type": "gap",
+     "prompt": "Pergunto sobre o empréstimo e ele ___ (desconversar, presente).",
+     "answers": [
+      "desconversa"
+     ],
+     "explain": "<em>desconversar</em> = evadir el tema."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Não leve tudo ao pé da ___.",
+     "answers": [
+      "letra"
+     ],
+     "explain": "<em>ao pé da letra</em>."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "Perderam o jogo, mas levaram na ___.",
+     "answers": [
+      "esportiva"
+     ],
+     "explain": "<em>levar na esportiva</em>."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "«Dar uma alfinetada» é…",
+     "options": [
+      "costurar uma roupa",
+      "lançar uma crítica disfarçada",
+      "fazer um elogio sincero"
+     ],
+     "answer": 1,
+     "explain": "Pulla."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Pedir outro favor depois de tudo isso? Que cara de ___!",
+     "answers": [
+      "pau"
+     ],
+     "explain": "<em>cara de pau</em> = descaro."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Os colegas tiraram ___ do meu corte de cabelo.",
+     "answers": [
+      "sarro"
+     ],
+     "explain": "<em>tirar sarro de</em> = burlarse."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Reaccionar",
+   "instructions": "Elige o completa la respuesta.",
+   "topic": "e-reagir",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Não é nada pessoal, falei na ___. (broma)",
+     "answers": [
+      "brincadeira"
+     ],
+     "explain": "<em>na brincadeira</em> = en broma."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "Alguém diz: «Tem gente que nunca lava a louça…» Você responde:",
+     "options": [
+      "Isso foi uma indireta?",
+      "Parabéns pela louça!",
+      "Que horas são?"
+     ],
+     "answer": 0,
+     "explain": "Se señala la indirecta."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Não me ___ (levar, imperativo de você) a mal, falei de brincadeira.",
+     "answers": [
+      "leve"
+     ],
+     "explain": "<em>Não me leve a mal.</em>"
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "O que você quer ___ com isso?",
+     "answers": [
+      "dizer"
+     ],
+     "explain": "<em>querer dizer</em> = querer decir."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Não foi isso que eu ___ (querer, pretérito perfeito) dizer.",
+     "answers": [
+      "quis"
+     ],
+     "explain": "<em>quis</em>, con <em>s</em>."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "«Essa doeu!» serve para…",
+     "options": [
+      "pedir um remédio",
+      "reconhecer que a piada acertou em cheio",
+      "encerrar a amizade"
+     ],
+     "answer": 1,
+     "explain": "Se admite el golpe con humor."
+    },
+    {
+     "id": "F7",
+     "type": "fix",
+     "prompt": "Falei em broma, não te zangues.",
+     "answers": [
+      "Falei de brincadeira, não se zangue.",
+      "Falei na brincadeira, não se zangue.",
+      "Falei de brincadeira, não fique bravo.",
+      "Falei na brincadeira, não fique bravo.",
+      "Falei de brincadeira, não fique brava.",
+      "Falei na brincadeira, não fique brava."
+     ],
+     "explain": "<em>brincadeira</em>; con <em>você</em>, <em>não se zangue</em>."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "até",
+      "vai",
+      "ele",
+      "pedir",
+      "desculpas",
+      "parece",
+      "que"
+     ],
+     "answers": [
+      "Até parece que ele vai pedir desculpas."
+     ],
+     "explain": "Fórmula de incredulidad."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ajudar",
+      "eu",
+      "queira",
+      "não",
+      "que",
+      "é",
+      "não"
+     ],
+     "answers": [
+      "Não é que eu não queira ajudar."
+     ],
+     "explain": "<em>Não é que</em> + subjuntivo."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "subir",
+      "a",
+      "preço",
+      "passagem",
+      "o",
+      "voltou",
+      "da"
+     ],
+     "answers": [
+      "O preço da passagem voltou a subir."
+     ],
+     "explain": "<em>voltar a</em>."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "os",
+      "sou",
+      "eu",
+      "julgar",
+      "para",
+      "quem",
+      "outros"
+     ],
+     "answers": [
+      "Quem sou eu para julgar os outros?"
+     ],
+     "explain": "Falsa modestia."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "querendo",
+      "coisa",
+      "alguma",
+      "você",
+      "está",
+      "insinuar"
+     ],
+     "answers": [
+      "Você está querendo insinuar alguma coisa?"
+     ],
+     "explain": "Pedir aclaración."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "esportiva",
+      "ela",
+      "a",
+      "levou",
+      "brincadeira",
+      "na"
+     ],
+     "answers": [
+      "Ela levou a brincadeira na esportiva."
+     ],
+     "explain": "<em>levar na esportiva</em>."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Escribe en portugués.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "No me lo tomes a mal.",
+     "answers": [
+      "Não me leve a mal.",
+      "Não me leva a mal."
+     ],
+     "explain": "<em>levar a mal</em>."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Él dejó de fumar.",
+     "answers": [
+      "Ele parou de fumar.",
+      "Ele deixou de fumar.",
+      "Parou de fumar.",
+      "Deixou de fumar."
+     ],
+     "explain": "<em>parar/deixar de</em>."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Hasta mi papá se rio.",
+     "answers": [
+      "Até o meu pai riu.",
+      "Até meu pai riu.",
+      "Até o meu pai deu risada.",
+      "Até meu pai deu risada.",
+      "Até o meu pai caiu na risada.",
+      "Até meu pai caiu na risada.",
+      "Até o meu pai riu-se."
+     ],
+     "explain": "<em>até</em> = hasta, incluso."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "No es que no me guste, pero es carísimo.",
+     "answers": [
+      "Não é que eu não goste, mas é caríssimo.",
+      "Não é que não goste, mas é caríssimo.",
+      "Não é que eu não goste, mas é muito caro.",
+      "Não é que não goste, mas é muito caro."
+     ],
+     "explain": "<em>Não é que</em> + subjuntivo."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "¿Eso fue una indirecta?",
+     "answers": [
+      "Isso foi uma indireta?",
+      "Foi uma indireta?"
+     ],
+     "explain": "<em>a indireta</em>."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Hay que leer entre líneas.",
+     "answers": [
+      "É preciso ler nas entrelinhas.",
+      "Tem que ler nas entrelinhas.",
+      "É necessário ler nas entrelinhas.",
+      "É preciso ler as entrelinhas.",
+      "Temos que ler nas entrelinhas."
+     ],
+     "explain": "<em>ler nas entrelinhas</em>."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Mezcla",
+   "instructions": "Repasa esta unidad y la anterior.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "«Já te esperei uns mil anos.» A figura é…",
+     "options": [
+      "eufemismo",
+      "hipérbole",
+      "metonímia"
+     ],
+     "answer": 1,
+     "explain": "Repaso: exageración."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Não ___ (ser) a sua piada, o velório teria sido insuportável.",
+     "answers": [
+      "fosse",
+      "fora"
+     ],
+     "explain": "Repaso: <em>não fosse</em> = de no ser por."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "«O silêncio tomou a palavra.» A figura é…",
+     "options": [
+      "prosopopeia",
+      "anáfora",
+      "antítese"
+     ],
+     "answer": 0,
+     "explain": "El silencio actúa como persona."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Se ele ___ (perceber, mais-que-perfeito do subjuntivo) a ironia, teria ficado ofendido.",
+     "answers": [
+      "tivesse percebido",
+      "houvesse percebido"
+     ],
+     "explain": "Condición irreal en el pasado."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "Nunca contaram-me essa piada.",
+     "answers": [
+      "Nunca me contaram essa piada."
+     ],
+     "explain": "<em>Nunca</em> atrae el pronombre."
+    },
+    {
+     "id": "M6",
+     "type": "gap",
+     "prompt": "Parece que ela já ___ (entender, pretérito perfeito) a indireta.",
+     "answers": [
+      "entendeu"
+     ],
+     "explain": "Tras <em>parece que</em>, indicativo."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Por mais que eu ___ (explicar), ele leva tudo ao pé da letra.",
+     "answers": [
+      "explique"
+     ],
+     "explain": "<em>por mais que</em> + subjuntivo."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Fue un malentendido.",
+     "answers": [
+      "Foi um mal-entendido."
+     ],
+     "explain": "<em>mal-entendido</em>, con guion."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe una crónica humorística (300–400 palabras) sobre una situación cotidiana en la que todos dicen lo contrario de lo que piensan (una reunión, una comida familiar, un edificio). Usa ironía, al menos un sobrentendido y un juego de palabras.",
+   "targets": [
+    "ironía",
+    "sobrentendidos",
+    "trocadilho",
+    "presuposiciones"
+   ],
+   "checklist": [
+    "Al menos dos ironías reconocibles",
+    "Un sobrentendido con «não é que…», «digamos que» o un elogio parcial",
+    "Un juego de palabras",
+    "Un activador de presuposición (até, voltar a, finalmente)",
+    "Entre 300 y 400 palabras"
+   ],
+   "model": "Reunião de condomínio é o único esporte em que ninguém sua e todos saem exaustos. A de ontem, marcada para as sete, começou pontualmente às oito e quinze, o que, para os padrões do nosso prédio, é quase uma pressa.\n\nO síndico abriu os trabalhos dizendo que seria breve. Sei. Na última vez em que ele foi breve, deu tempo de o meu filho aprender a andar. Desta vez havia um único assunto: a infiltração da garagem, que voltou a aparecer, se é que algum dia foi embora.\n\nDona Matilde, do 302, pediu a palavra só para fazer uma observação. Não é que ela quisesse reclamar, imagina, mas há pessoas neste condomínio que lavam o carro com uma generosidade admirável. Todos olharam para o seu Geraldo, que não tem culpa de amar o próprio automóvel mais do que amou as três esposas. Ele levou na esportiva: respondeu que há também pessoas com ouvidos muito dedicados à vida alheia. Que clima agradável.\n\nO engenheiro contratado explicou que o problema vinha dos canos. Alguém perguntou se era grave. Digamos que, se a garagem continuar assim, logo poderemos vender vagas para barcos. O tesoureiro, pálido, informou que não havia dinheiro em caixa, e sim uma caixa sem dinheiro, diferença que ele considera importantíssima.\n\nAté o rapaz do 101, que nunca desce para nada, desceu. Queria saber da academia prometida há quatro anos. O síndico elogiou muito a pergunta, o que, no dialeto dele, significa que não vai responder.\n\nÀs onze, aprovamos por unanimidade a decisão mais corajosa da noite: marcar outra reunião. Saímos todos sorrindo, felicíssimos, desejando ótimos sonhos uns aos outros com a sinceridade de quem deseja um cano estourado. No elevador, dona Matilde me disse que eu tinha falado muito bem. Eu não tinha aberto a boca a noite inteira, a não ser para bocejar."
+  },
+  {
+   "id": "W2",
+   "prompt": "Analiza (300–400 palabras) un caso en el que un mensaje dio lugar a un malentendido por la ironía o por lo implícito. Explica qué se presuponía, qué se sobrentendía y cómo podría haberse evitado.",
+   "targets": [
+    "presuposiciones",
+    "sobrentendidos",
+    "vocabulario de intención",
+    "registro analítico"
+   ],
+   "checklist": [
+    "Presenta el mensaje literal",
+    "Distingue presuposición de sobrentendido",
+    "Usa al menos tres palabras de la lista de segundas intenciones",
+    "Propone una reformulación",
+    "Entre 300 y 400 palabras"
+   ],
+   "model": "Há poucas semanas, num grupo de trabalho, uma coordenadora escreveu: «Que bom que o relatório finalmente chegou». A frase tinha apenas oito palavras, não continha nenhum insulto e provocou três dias de mal-estar. Vale a pena examinar por quê.\n\nO problema começa em «finalmente». O advérbio presupõe que o documento era esperado havia tempo, talvez tempo demais. Essa informação não depende da boa vontade de quem lê: está inscrita na própria frase. Mesmo que se negasse o resto, a ideia de demora continuaria ali.\n\nJá o sobrentendido está em outro lugar. O destinatário, um analista chamado Vinícius, entendeu que a chefe o considerava irresponsável e que o elogio inicial, «que bom», era pura ironia. Ela poderia perfeitamente responder que nunca disse isso, e é justamente essa a vantagem do implícito para quem o usa e a sua crueldade para quem o recebe: a acusação existe, mas não tem dono.\n\nPor escrito, a situação se agrava. Numa conversa presencial, o tom de voz e o sorriso indicariam se se tratava de alívio sincero ou de uma alfinetada. Na tela, cada um lê com o humor que tem. Vinícius, que vinha de uma noite mal dormida, leu o pior.\n\nMais tarde, a coordenadora deu a entender que só queria comemorar o fim de um prazo apertado. Acredito nela, embora a ressalva tenha vindo tarde. Teria bastado escrever: «Recebi o relatório, obrigada pelo esforço com esse prazo». A nova versão não presupõe atraso e não deixa entrelinhas para preencher.\n\nNão se trata de banir a ironia, sem a qual o trabalho seria bem mais triste. Trata-se de reservá-la para quem partilha conosco intimidade suficiente e para situações em que possamos ver a reação do outro. Quando há hierarquia e não há rosto, convém dizer as coisas ao pé da letra. Pode parecer sem graça, mas um texto sem graça raramente exige um pedido de desculpas."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Sei",
+   "intro": "Lee esta crónica sobre lo que los brasileños dicen sin decir y contesta.",
+   "paragraphs": [
+    "Meu amigo argentino, recém-chegado a Belo Horizonte, ligou-me na terça-feira em estado de perplexidade. Tinha conhecido um vizinho simpaticíssimo no elevador, que, na despedida, lhe disse: «Passa lá em casa qualquer dia!». No sábado seguinte, Martín passou. Levou uma garrafa de vinho. O vizinho abriu a porta de bermuda, com um pano de prato no ombro e a expressão de quem vê um cobrador. «Qualquer dia», expliquei-lhe com paciência, é um dia que não consta em nenhum calendário.",
+    "Não se trata de falsidade, e aí está o que mais custa ao estrangeiro. O convite é sincero como é sincero um aperto de mão: exprime boa vontade, não agenda. Quem o ouve deve responder «Passo, sim!», com o mesmo entusiasmo, e não passar. Ambos saem satisfeitos, cada um certo de que o outro é uma excelente pessoa. O convite de verdade se reconhece porque vem com detalhes aborrecidos: que horas, qual interfone, se você come carne.",
+    "A nossa conversa é cheia dessas portas pintadas na parede. Quando alguém diz «vamos marcar», não vamos. Quando diz «depois a gente vê», já viu, e a resposta é não. O «com certeza» serve para quase tudo, inclusive para a mais absoluta dúvida. E há o monumental «sei», arrastado, com o qual uma mãe desmonta em uma sílaba a história que o filho levou a tarde inteira construindo.",
+    "Martín perguntou por que simplesmente não dizemos o que pensamos. A pergunta é boa, mas presupõe que o resto do mundo o faça, o que está longe de ser verdade. Na terra dele também se elogia a comida ruim e se promete ligar para quem jamais se vai ligar. A diferença está no repertório. Cada comunidade combina, sem assinar nada, quais frases devem ser levadas ao pé da letra e quais são apenas lubrificante, para que a convivência não faça barulho.",
+    "É verdade que o sistema tem seus abusos. A indireta é a arma preferida de quem quer ferir e sair ileso. «Tem gente que se acha», publica alguém, e quarenta conhecidos passam a noite sem dormir, cada qual convencido de ser a gente em questão. Se cobrado, o autor faz cara de inocente: não citou ninguém. Se a carapuça serviu, o problema é de quem a vestiu. Convenhamos que há nisso mais covardia do que sutileza.",
+    "Mas seria uma pena jogar fora a sutileza junto com a covardia. Um povo que sabe dizer «essa camisa é bem diferente» sem provocar um rompimento domina uma arte diplomática. O humor brasileiro vive justamente dessa fresta entre o que se diz e o que se quer dizer: o trocadilho infame que todos vaiam e repetem, a charge que derruba um discurso inteiro com um desenho, o apelido que, pronunciado com certa doçura, vale por uma declaração de amor.",
+    "Ele, por enquanto, resolveu adotar um método. A cada frase suspeita, faz uma pergunta prática. Se ouve «precisamos nos ver», responde: «Quinta às oito?». O efeito é infalível. Quem falava a sério abre a agenda; quem falava por falar lembra de repente uma consulta, uma sogra em visita, uma obra no banheiro. Ninguém se ofende, porque a desculpa também faz parte do combinado. Eu o adverti de que, aplicado sem moderação, o método pode lhe render uma fama terrível: a de pessoa que acredita no que ouve.",
+    "Quanto a Martín, está aprendendo depressa. Ontem o vizinho tornou a convidá-lo, no mesmo elevador. Ele sorriu, pôs a mão no ombro do homem e respondeu: «Com certeza! Vamos marcar». Os dois se despediram radiantes. Fiquei orgulhoso. Depois ele me perguntou quando é que nós dois íamos tomar aquele café, e eu, por força do hábito, disse que qualquer dia."
+   ],
+   "glossary": [
+    {
+     "en": "o pano de prato",
+     "es": "trapo de cocina"
+    },
+    {
+     "en": "o cobrador",
+     "es": "cobrador"
+    },
+    {
+     "en": "o interfone",
+     "es": "interfón"
+    },
+    {
+     "en": "arrastado",
+     "es": "alargado, lento"
+    },
+    {
+     "en": "ileso",
+     "es": "ileso"
+    },
+    {
+     "en": "a carapuça",
+     "es": "caperuza («se a carapuça serviu» = al que le quede el saco)"
+    },
+    {
+     "en": "a fresta",
+     "es": "rendija"
+    },
+    {
+     "en": "vaiar",
+     "es": "abuchear"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Por que a visita de Martín causou constrangimento?",
+     "options": [
+      "O convite era uma fórmula de cortesia, não um encontro marcado.",
+      "Ele chegou no dia errado da semana combinada.",
+      "O vizinho não bebe vinho."
+     ],
+     "answer": 0,
+     "explain": "<em>Qualquer dia</em> no fija nada."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Como se reconhece um convite de verdade, segundo o texto?",
+     "options": [
+      "pelo entusiasmo da voz",
+      "pelos detalhes práticos",
+      "pelo aperto de mão"
+     ],
+     "answer": 1,
+     "explain": "Hora, interfón, comida."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Para o narrador, o convite vago é uma forma de falsidade.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Lo considera buena voluntad sincera, no falsedad."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "A pergunta de Martín presupõe que…",
+     "options": [
+      "em outros lugares as pessoas dizem o que pensam",
+      "os brasileiros não sabem falar espanhol",
+      "ninguém usa ironia"
+     ],
+     "answer": 0,
+     "explain": "El narrador discute ese presupuesto."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "A indireta publicada na internet é criticada porque…",
+     "options": [
+      "permite ferir sem assumir a responsabilidade",
+      "é difícil de escrever",
+      "só os parentes entendem"
+     ],
+     "answer": 0,
+     "explain": "El autor alega que no citó a nadie."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "A frase final mostra que o narrador também usa a fórmula que explicou.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Responde <em>qualquer dia</em>."
+    },
+    {
+     "id": "R7",
+     "type": "gap",
+     "prompt": "O convite é sincero como é sincero um ___ de mão.",
+     "answers": [
+      "aperto"
+     ],
+     "explain": "<em>aperto de mão</em> = apretón de manos."
+    }
+   ]
+  },
+  "listening": {
+   "title": "A indireta do grupo",
+   "intro": "Beatriz y Thiago discuten un mensaje publicado en el grupo de la oficina. Escucha y contesta.",
+   "lines": [
+    {
+     "who": "Beatriz",
+     "voice": "buttery",
+     "text": "Thiago, você viu o que o Otávio escreveu no grupo?"
+    },
+    {
+     "who": "Thiago",
+     "voice": "glassy",
+     "text": "Vi: «Parabéns a quem deixou a cafeteira limpinha». Que gentileza."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "buttery",
+     "text": "Gentileza? A cafeteira está um horror desde segunda-feira."
+    },
+    {
+     "who": "Thiago",
+     "voice": "glassy",
+     "text": "Então foi ironia. Para quem será a alfinetada?"
+    },
+    {
+     "who": "Beatriz",
+     "voice": "buttery",
+     "text": "Digamos que só duas pessoas ficaram até tarde ontem. Eu fui uma."
+    },
+    {
+     "who": "Thiago",
+     "voice": "glassy",
+     "text": "E a outra fui eu. Está insinuando alguma coisa?"
+    },
+    {
+     "who": "Beatriz",
+     "voice": "buttery",
+     "text": "Imagina! Quem sou eu para insinuar? Só achei curioso o pó de café na sua mesa."
+    },
+    {
+     "who": "Thiago",
+     "voice": "glassy",
+     "text": "Sei… E os três copos na sua são decoração, com certeza."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "buttery",
+     "text": "Essa doeu. Está bem, o café era meu, mas quem usou por último foi você."
+    },
+    {
+     "who": "Thiago",
+     "voice": "glassy",
+     "text": "Não é que eu não quisesse lavar. É que o telefone tocou."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "buttery",
+     "text": "Tocou durante dois dias? Coitadinho."
+    },
+    {
+     "who": "Thiago",
+     "voice": "glassy",
+     "text": "Você venceu. Vou lá agora, e respondo no grupo que foi um mal-entendido."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "buttery",
+     "text": "Melhor não desconversar. Escreva que a cafeteira voltou a funcionar."
+    },
+    {
+     "who": "Thiago",
+     "voice": "glassy",
+     "text": "Boa sacada. Assim ninguém lembra que ela parou por nossa causa."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "A mensagem de Otávio é…",
+     "options": [
+      "um agradecimento sincero",
+      "uma ironia sobre a cafeteira suja",
+      "um aviso de compra"
+     ],
+     "answer": 1,
+     "explain": "La cafetera está fatal."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Por que Thiago é suspeito?",
+     "options": [
+      "ficou até tarde e há pó de café na mesa dele",
+      "comprou a cafeteira",
+      "não toma café"
+     ],
+     "answer": 0,
+     "explain": "Dos indicios."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Beatriz admite que o café era dela.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "<em>O café era meu.</em>"
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Que desculpa Thiago dá?",
+     "options": [
+      "o telefone tocou",
+      "a pia quebrou",
+      "o chefe o chamou"
+     ],
+     "answer": 0,
+     "explain": "El teléfono."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "Beatriz sugere escrever que a cafeteira ___ a funcionar.",
+     "answers": [
+      "voltou"
+     ],
+     "explain": "<em>voltou a funcionar</em> presupone que había parado."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Ao dizer «Coitadinho», Beatriz…",
+     "options": [
+      "sente pena de verdade",
+      "zomba da desculpa",
+      "pede desculpas"
+     ],
+     "answer": 1,
+     "explain": "Diminutivo irónico."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Quem sou eu para insinuar?",
+     "answers": [
+      "Quem sou eu para insinuar?"
+     ],
+     "explain": "Falsa modestia."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Não é que eu não quisesse lavar.",
+     "answers": [
+      "Não é que eu não quisesse lavar."
+     ],
+     "explain": "<em>quisesse</em>, con <em>s</em>."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Digamos que só duas pessoas ficaram até tarde ontem.",
+     "answers": [
+      "Digamos que só duas pessoas ficaram até tarde ontem."
+     ],
+     "explain": "Sobrentendido atenuado."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "A cafeteira voltou a funcionar.",
+     "answers": [
+      "A cafeteira voltou a funcionar."
+     ],
+     "explain": "<em>voltar a</em> + infinitivo."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Explica a un extranjero dos frases mexicanas o brasileñas que no deben tomarse al pie de la letra.",
+     "questions": [
+      "Que frase nunca deve ser levada ao pé da letra?",
+      "O que ela quer dizer de verdade?"
+     ],
+     "model": "No meu país, «agora mesmo» nem sempre quer dizer agora. Digamos que é um agora bastante elástico. Quando alguém o diz, convém sentar e esperar. Não é que a pessoa queira enganar; é uma forma de mostrar boa vontade sem se comprometer com o relógio.",
+     "checklist": [
+      "Dos frases",
+      "Significado literal y real",
+      "Usa «não é que…» o «digamos que»"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Representa una respuesta a alguien que te lanza una indirecta: pide aclaración, devuelve la broma y cierra con amabilidad.",
+     "questions": [
+      "Tem gente que só aparece quando há comida, não é?",
+      "Você ficou chateado com o que eu disse?"
+     ],
+     "model": "Isso foi uma indireta? Se foi, essa doeu. Mas, veja bem, eu só apareço quando há comida porque a sua é irresistível. Quanto a ficar chateado, imagina! Só não garanto que vá devolver o pote.",
+     "checklist": [
+      "Pide aclaración",
+      "Devuelve la broma sin agredir",
+      "Cierra con cortesía"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Debate: ¿la ironía acerca o separa a las personas? Da tu postura con un ejemplo y una concesión.",
+     "questions": [
+      "A ironia já lhe causou um mal-entendido?",
+      "Ela funciona por escrito?"
+     ],
+     "model": "Depende de quem fala e de quem ouve. Entre amigos, a ironia aproxima, porque mostra que há intimidade para brincar. No trabalho, porém, pode soar como desprezo, sobretudo por escrito, onde não se vê o sorriso. Embora eu adore um bom trocadilho, prefiro a clareza quando há uma hierarquia.",
+     "checklist": [
+      "Tesis",
+      "Ejemplo",
+      "Concesión con «embora» o «por mais que»"
+     ]
+    }
+   ],
+   "repeat": [
+    "Que ótimo, acabou a luz!",
+    "Ele vai chegar cedo? Até parece!",
+    "Não é que eu não goste, mas já comi.",
+    "Sei… o telefone tocou o dia inteiro.",
+    "Saiu sem pagar os cem reais da sessão.",
+    "Não me leve a mal, falei de brincadeira."
+   ]
+  }
+ }
+}

@@ -1,0 +1,1422 @@
+{
+ "id": "pt-c1-04",
+ "level": "C1",
+ "n": 4,
+ "title": "Ciência e ética",
+ "goals": [
+  "Usar construcciones impersonales: trata-se de, é preciso, convém, cabe a.",
+  "Dominar el infinitivo personal en textos formales.",
+  "Expresar anterioridad y causa con el infinitivo compuesto.",
+  "Condensar ideas mediante nominalización.",
+  "Discutir dilemas de bioética e inteligencia artificial."
+ ],
+ "learn": [
+  {
+   "id": "g-impessoal",
+   "kind": "grammar",
+   "title": "Construcciones impersonales: trata-se de, cabe a, convém",
+   "html": "<p>El texto científico y argumentativo evita el «yo». Estas fórmulas presentan ideas sin señalar quién las dice.</p><table><thead><tr><th>Expresión</th><th>Sentido</th><th>Ejemplo</th></tr></thead><tbody><tr><td>trata-se de</td><td>se trata de (siempre singular)</td><td><em>Trata-se de dados sensíveis.</em></td></tr><tr><td>é preciso</td><td>hace falta</td><td><em>É preciso regulamentar a área.</em></td></tr><tr><td>convém</td><td>conviene</td><td><em>Convém lembrar os limites.</em></td></tr><tr><td>cabe a</td><td>le toca a, corresponde a</td><td><em>Cabe ao comitê decidir.</em></td></tr><tr><td>urge</td><td>es urgente</td><td><em>Urge proteger os pacientes.</em></td></tr><tr><td>sabe-se que</td><td>se sabe que</td><td><em>Sabe-se que há riscos.</em></td></tr></tbody></table><p>Con <em>cabe a</em> hay contracción: <em>cabe <strong>ao</strong> Estado, cabe <strong>à</strong> universidade, cabe <strong>aos</strong> médicos</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Tratam-se de dados sigilosos.",
+     "right": "Trata-se de dados sigilosos.",
+     "why": "Trata-se de no concuerda."
+    },
+    {
+     "wrong": "Cabe o governo fiscalizar.",
+     "right": "Cabe ao governo fiscalizar.",
+     "why": "Caber a: a + o = ao."
+    },
+    {
+     "wrong": "É preciso de regras claras.",
+     "right": "É preciso ter regras claras.|São necessárias regras claras.",
+     "why": "É preciso no lleva de."
+    }
+   ]
+  },
+  {
+   "id": "g-infinitivo",
+   "kind": "grammar",
+   "title": "Infinitivo personal en el discurso académico",
+   "html": "<p>El portugués puede conjugar el infinitivo para decir quién hace la acción, sin usar <em>que</em> + subjuntivo.</p><table><thead><tr><th>Persona</th><th>Terminación</th><th>Ejemplo</th></tr></thead><tbody><tr><td>eu, você, ele</td><td>—</td><td><em>para o paciente <strong>entender</strong></em></td></tr><tr><td>nós</td><td>-mos</td><td><em>antes de <strong>decidirmos</strong></em></td></tr><tr><td>vocês, eles</td><td>-em</td><td><em>sem os voluntários <strong>saberem</strong></em></td></tr></tbody></table><p>Con irregulares el infinitivo personal se forma sobre el infinitivo (<em>fazerem, serem, terem, poderem</em>), no sobre el pretérito. Se usa tras preposiciones (<em>para, sem, antes de, ao, por</em>) y tras fórmulas como <em>é importante</em>.</p>",
+   "watch": [
+    {
+     "wrong": "É importante os pacientes entender os riscos.",
+     "right": "É importante os pacientes entenderem os riscos.",
+     "why": "Sujeto plural: entenderem."
+    },
+    {
+     "wrong": "Para nós fizermos a pesquisa…",
+     "right": "Para nós fazermos a pesquisa…",
+     "why": "Infinitivo personal: fazer + mos (fizermos es futuro de subjuntivo)."
+    },
+    {
+     "wrong": "Antes deles decidirem, ouça-os.",
+     "right": "Antes de eles decidirem, ouça-os.",
+     "why": "En la norma culta no se contrae la preposición con el sujeto."
+    }
+   ]
+  },
+  {
+   "id": "g-inf-comp",
+   "kind": "grammar",
+   "title": "Infinitivo compuesto: por terem chegado",
+   "html": "<p><strong>Ter</strong> (conjugado como infinitivo personal) + participio indica una acción anterior.</p><table><thead><tr><th>Forma</th><th>Ejemplo</th></tr></thead><tbody><tr><td>ter + participio</td><td><em>Lamento não <strong>ter avisado</strong>.</em></td></tr><tr><td>termos + participio</td><td><em>Por não <strong>termos lido</strong> o termo, erramos.</em></td></tr><tr><td>terem + participio</td><td><em>Apesar de <strong>terem sido</strong> informados, reclamaram.</em></td></tr><tr><td>depois de ter/terem</td><td><em>Depois de <strong>terem concluído</strong> os testes, publicaram.</em></td></tr></tbody></table><p><em>Por</em> + infinitivo compuesto expresa causa: <em>Foram premiados por terem descoberto a vacina.</em> = porque descobriram.</p>",
+   "watch": [
+    {
+     "wrong": "Por haberem chegado tarde, perderam o início.",
+     "right": "Por terem chegado tarde, perderam o início.",
+     "why": "Auxiliar ter."
+    },
+    {
+     "wrong": "Depois de terem fazido os testes, descansaram.",
+     "right": "Depois de terem feito os testes, descansaram.",
+     "why": "Participio: feito."
+    },
+    {
+     "wrong": "Apesar de nós ter avisado, ninguém veio.",
+     "right": "Apesar de nós termos avisado, ninguém veio.",
+     "why": "Nós → termos."
+    }
+   ]
+  },
+  {
+   "id": "g-nominal",
+   "kind": "grammar",
+   "title": "Nominalización: condensar ideas",
+   "html": "<p>Convertir verbos y adjetivos en sustantivos hace el texto más denso y formal.</p><table><thead><tr><th>Base</th><th>Sustantivo</th><th>Género</th></tr></thead><tbody><tr><td>descobrir</td><td>a descoberta</td><td>f.</td></tr><tr><td>consentir</td><td>o consentimento</td><td>m.</td></tr><tr><td>desenvolver</td><td>o desenvolvimento</td><td>m.</td></tr><tr><td>aplicar</td><td>a aplicação</td><td>f.</td></tr><tr><td>proteger</td><td>a proteção</td><td>f.</td></tr><tr><td>privado</td><td>a privacidade</td><td>f.</td></tr><tr><td>transparente</td><td>a transparência</td><td>f.</td></tr><tr><td>analisar</td><td>a análise</td><td>f.</td></tr><tr><td>avançar</td><td>o avanço</td><td>m.</td></tr></tbody></table><p><em>Os cientistas descobriram o gene e isso mudou tudo.</em> → <em>A descoberta do gene mudou tudo.</em> Terminaciones: <em>-ção, -são, -mento, -ência, -dade</em>; las en <em>-gem</em> son femeninas.</p>",
+   "watch": [
+    {
+     "wrong": "o análise dos dados",
+     "right": "a análise dos dados",
+     "why": "Análise es femenino."
+    },
+    {
+     "wrong": "a avanço da ciência",
+     "right": "o avanço da ciência",
+     "why": "Avanço es masculino."
+    },
+    {
+     "wrong": "a protección dos dados",
+     "right": "a proteção dos dados",
+     "why": "-ção, no -ción."
+    }
+   ]
+  },
+  {
+   "id": "v-pesquisa",
+   "kind": "vocab",
+   "title": "Ciencia e investigación",
+   "words": [
+    {
+     "id": "w-pesquisa",
+     "en": "a pesquisa",
+     "es": "la investigación",
+     "example": "A pesquisa durou cinco anos."
+    },
+    {
+     "id": "w-pesquisador",
+     "en": "o pesquisador",
+     "es": "el investigador",
+     "example": "O pesquisador publicou os dados."
+    },
+    {
+     "id": "w-ensaio",
+     "en": "o ensaio clínico",
+     "es": "el ensayo clínico",
+     "example": "O ensaio clínico entrou na fase três."
+    },
+    {
+     "id": "w-voluntario",
+     "en": "o voluntário",
+     "es": "el voluntario",
+     "example": "Os voluntários assinaram o termo."
+    },
+    {
+     "id": "w-vacina",
+     "en": "a vacina",
+     "es": "la vacuna",
+     "example": "A vacina foi aprovada."
+    },
+    {
+     "id": "w-remedio",
+     "en": "o remédio",
+     "es": "el medicamento",
+     "example": "O remédio ainda está em teste."
+    },
+    {
+     "id": "w-celula",
+     "en": "a célula",
+     "es": "la célula",
+     "example": "As células se multiplicam."
+    },
+    {
+     "id": "w-genoma",
+     "en": "o genoma",
+     "es": "el genoma",
+     "example": "O genoma foi sequenciado."
+    },
+    {
+     "id": "w-financiamento",
+     "en": "o financiamento",
+     "es": "el financiamiento",
+     "example": "Falta financiamento público."
+    },
+    {
+     "id": "w-descoberta",
+     "en": "a descoberta",
+     "es": "el descubrimiento",
+     "example": "A descoberta ganhou destaque."
+    },
+    {
+     "id": "w-rigor",
+     "en": "o rigor",
+     "es": "el rigor",
+     "example": "O estudo exige rigor."
+    },
+    {
+     "id": "w-laboratorio",
+     "en": "o laboratório",
+     "es": "el laboratorio",
+     "example": "O laboratório fica em Campinas."
+    },
+    {
+     "id": "w-amostra",
+     "en": "a amostra",
+     "es": "la muestra",
+     "example": "A amostra era pequena."
+    },
+    {
+     "id": "w-revisao",
+     "en": "a revisão por pares",
+     "es": "la revisión por pares",
+     "example": "O artigo passou pela revisão por pares."
+    }
+   ]
+  },
+  {
+   "id": "v-etica",
+   "kind": "vocab",
+   "title": "Ética y tecnología",
+   "words": [
+    {
+     "id": "w-etica",
+     "en": "a ética",
+     "es": "la ética",
+     "example": "A ética deve guiar a ciência."
+    },
+    {
+     "id": "w-consentimento",
+     "en": "o consentimento",
+     "es": "el consentimiento",
+     "example": "Sem consentimento, não há pesquisa."
+    },
+    {
+     "id": "w-privacidade",
+     "en": "a privacidade",
+     "es": "la privacidad",
+     "example": "A privacidade está em risco."
+    },
+    {
+     "id": "w-sigilo",
+     "en": "o sigilo",
+     "es": "la confidencialidad",
+     "example": "O médico deve manter o sigilo."
+    },
+    {
+     "id": "w-algoritmo",
+     "en": "o algoritmo",
+     "es": "el algoritmo",
+     "example": "O algoritmo reproduz preconceitos."
+    },
+    {
+     "id": "w-inteligencia",
+     "en": "a inteligência artificial",
+     "es": "la inteligencia artificial",
+     "example": "A inteligência artificial avança depressa."
+    },
+    {
+     "id": "w-treinar",
+     "en": "treinar",
+     "es": "entrenar",
+     "example": "Treinaram o sistema com milhões de imagens."
+    },
+    {
+     "id": "w-vazamento",
+     "en": "o vazamento",
+     "es": "la filtración",
+     "example": "O vazamento expôs os pacientes."
+    },
+    {
+     "id": "w-regulamentar",
+     "en": "regulamentar",
+     "es": "regular (por ley)",
+     "example": "É preciso regulamentar o setor."
+    },
+    {
+     "id": "w-fiscalizar",
+     "en": "fiscalizar",
+     "es": "supervisar, fiscalizar",
+     "example": "Quem vai fiscalizar as empresas?"
+    },
+    {
+     "id": "w-dilema",
+     "en": "o dilema",
+     "es": "el dilema",
+     "example": "Estamos diante de um dilema."
+    },
+    {
+     "id": "w-precaucao",
+     "en": "a precaução",
+     "es": "la precaución",
+     "example": "Vale o princípio da precaução."
+    },
+    {
+     "id": "w-responsabilizar",
+     "en": "responsabilizar",
+     "es": "hacer responsable",
+     "example": "Como responsabilizar uma máquina?"
+    }
+   ]
+  },
+  {
+   "id": "e-academico",
+   "kind": "expressions",
+   "title": "Fórmulas para presentar y discutir un tema",
+   "html": "<table><thead><tr><th>Función</th><th>Fórmulas</th></tr></thead><tbody><tr><td>presentar</td><td><em>Este texto trata de…</em>, <em>Está em jogo…</em></td></tr><tr><td>plantear el problema</td><td><em>A questão que se coloca é…</em></td></tr><tr><td>señalar límites</td><td><em>Há que se considerar…</em>, <em>Resta saber se…</em></td></tr><tr><td>atribuir responsabilidad</td><td><em>Cabe a… / Compete a…</em></td></tr><tr><td>cerrar</td><td><em>Em última análise,…</em>, <em>Em suma,…</em></td></tr></tbody></table>"
+  },
+  {
+   "id": "s-cao",
+   "kind": "strategy",
+   "title": "Ortografía: -ção, -são, -ssão y -ência",
+   "html": "<p>Muchas palabras cultas del español en <em>-ción / -sión</em> tienen ortografía propia.</p><table><thead><tr><th>Terminación</th><th>Ejemplos</th><th>Pista</th></tr></thead><tbody><tr><td>-ção</td><td>informa<strong>ção</strong>, prote<strong>ção</strong></td><td>suele corresponder a -ción</td></tr><tr><td>-são</td><td>deci<strong>são</strong>, revi<strong>são</strong></td><td>-sión; suena /z/</td></tr><tr><td>-ssão</td><td>discu<strong>ssão</strong>, permi<strong>ssão</strong></td><td>-sión; suena /s/</td></tr><tr><td>-ência / -ância</td><td>ci<strong>ência</strong>, relev<strong>ância</strong></td><td>llevan acento circunflejo</td></tr></tbody></table><p>Plural: <em>-ção → -ções</em> (<em>decisões, informações</em>).</p>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Impersonales",
+   "instructions": "Completa o corrige.",
+   "topic": "g-impessoal",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Cabe ___ (a + o) comitê de ética aprovar o projeto.",
+     "answers": [
+      "ao"
+     ],
+     "explain": "A + o = ao."
+    },
+    {
+     "id": "A2",
+     "type": "choice",
+     "prompt": "___ de questões delicadas.",
+     "options": [
+      "Trata-se",
+      "Tratam-se",
+      "Se tratam"
+     ],
+     "answer": 0,
+     "explain": "Trata-se de no concuerda."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "É ___ regulamentar essas tecnologias. (hace falta)",
+     "answers": [
+      "preciso",
+      "necessário"
+     ],
+     "explain": "É preciso."
+    },
+    {
+     "id": "A4",
+     "type": "choice",
+     "prompt": "___ lembrar que os dados são limitados.",
+     "options": [
+      "Convém",
+      "Convêm de",
+      "Cabe de"
+     ],
+     "answer": 0,
+     "explain": "Convém + infinitivo."
+    },
+    {
+     "id": "A5",
+     "type": "fix",
+     "prompt": "Tratam-se de informações sigilosas.",
+     "answers": [
+      "Trata-se de informações sigilosas."
+     ],
+     "explain": "Singular."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Cabe ___ (a + a) universidade divulgar os resultados.",
+     "answers": [
+      "à"
+     ],
+     "explain": "A + a = à."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "É preciso de mais transparência.",
+     "answers": [
+      "É preciso mais transparência.",
+      "É preciso haver mais transparência.",
+      "É preciso ter mais transparência."
+     ],
+     "explain": "É preciso sin de."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Infinitivo personal",
+   "instructions": "Conjuga el infinitivo.",
+   "topic": "g-infinitivo",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "É importante os voluntários ___ (entender) os riscos.",
+     "answers": [
+      "entenderem"
+     ],
+     "explain": "Eles → -em."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Antes de ___ (decidir, nós), convém ouvir os especialistas.",
+     "answers": [
+      "decidirmos"
+     ],
+     "explain": "Nós → -mos."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Usaram os dados sem os pacientes ___ (saber).",
+     "answers": [
+      "saberem"
+     ],
+     "explain": "Saberem."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "A lei foi criada para as empresas não ___ (fazer) o que quiserem.",
+     "answers": [
+      "fazerem"
+     ],
+     "explain": "Infinitivo: fazer + em."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "É hora de nós ___ responsabilidade.",
+     "options": [
+      "assumirmos",
+      "assumimos",
+      "assumíssemos"
+     ],
+     "answer": 0,
+     "explain": "Infinitivo personal."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Para os médicos poder agir, a lei precisa ser clara.",
+     "answers": [
+      "Para os médicos poderem agir, a lei precisa ser clara."
+     ],
+     "explain": "Poderem."
+    },
+    {
+     "id": "B7",
+     "type": "gap",
+     "prompt": "Ao ___ (ler, eles) o laudo, os pais ficaram aliviados.",
+     "answers": [
+      "lerem"
+     ],
+     "explain": "Ao + infinitivo = cuando."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Infinitivo compuesto",
+   "instructions": "Completa con ter + participio.",
+   "topic": "g-inf-comp",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Foram premiados por ___ (ter, descobrir) a causa da doença.",
+     "answers": [
+      "terem descoberto"
+     ],
+     "explain": "Terem + descoberto."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Peço desculpas por não ___ (ter, avisar, eu) antes.",
+     "answers": [
+      "ter avisado"
+     ],
+     "explain": "Eu → ter."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Por não ___ (ter, ler, nós) o contrato, caímos na armadilha.",
+     "answers": [
+      "termos lido"
+     ],
+     "explain": "Nós → termos."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "Apesar de ___ informados, os voluntários desistiram.",
+     "options": [
+      "terem sido",
+      "terem estados",
+      "haverem ser"
+     ],
+     "answer": 0,
+     "explain": "Terem sido."
+    },
+    {
+     "id": "C5",
+     "type": "fix",
+     "prompt": "Depois de haber concluído os testes, publicaram o artigo.",
+     "answers": [
+      "Depois de ter concluído os testes, publicaram o artigo.",
+      "Depois de terem concluído os testes, publicaram o artigo."
+     ],
+     "explain": "Ter, no haber."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "A empresa negou ___ (ter, vender) os dados.",
+     "answers": [
+      "ter vendido"
+     ],
+     "explain": "Negar + infinitivo compuesto."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Por terem fazido o teste em casa, o resultado não vale.",
+     "answers": [
+      "Por terem feito o teste em casa, o resultado não vale."
+     ],
+     "explain": "Feito."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Nominalizar",
+   "instructions": "Completa con el sustantivo correspondiente.",
+   "topic": "g-nominal",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Os cientistas descobriram o gene. → A ___ do gene.",
+     "answers": [
+      "descoberta"
+     ],
+     "explain": "Descobrir → a descoberta."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "É preciso que o paciente consinta. → É preciso o ___ do paciente.",
+     "answers": [
+      "consentimento"
+     ],
+     "explain": "Consentir → consentimento."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Devemos proteger os dados. → A ___ dos dados é um dever.",
+     "answers": [
+      "proteção"
+     ],
+     "explain": "Proteger → proteção."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "Elige el género correcto:",
+     "options": [
+      "a análise",
+      "o análise",
+      "os análise"
+     ],
+     "answer": 0,
+     "explain": "Femenino."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "A empresa não é transparente. → Falta ___ à empresa.",
+     "answers": [
+      "transparência"
+     ],
+     "explain": "Transparente → transparência."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "A ciência avançou muito. → O ___ da ciência foi enorme.",
+     "answers": [
+      "avanço"
+     ],
+     "explain": "Avançar → avanço."
+    },
+    {
+     "id": "D7",
+     "type": "fix",
+     "prompt": "o desenvolvimiento de novas vacinas",
+     "answers": [
+      "o desenvolvimento de novas vacinas"
+     ],
+     "explain": "Desenvolvimento."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Ciencia",
+   "instructions": "Elige o completa.",
+   "topic": "v-pesquisa",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Antes de chegar às farmácias, um remédio passa por um ensaio ___.",
+     "options": [
+      "clínico",
+      "sigiloso",
+      "ético"
+     ],
+     "answer": 0,
+     "explain": "Ensaio clínico."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Com apenas vinte pessoas, a ___ é pequena demais. (muestra)",
+     "answers": [
+      "amostra"
+     ],
+     "explain": "Amostra."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "O artigo só é publicado depois da revisão por ___.",
+     "options": [
+      "pares",
+      "partes",
+      "padres"
+     ],
+     "answer": 0,
+     "explain": "Revisão por pares."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Sem ___, o laboratório não pode comprar equipamentos. (dinero para investigar)",
+     "answers": [
+      "financiamento",
+      "verba"
+     ],
+     "explain": "Financiamento."
+    },
+    {
+     "id": "E5",
+     "type": "fix",
+     "prompt": "A investigación científica exige rigor.",
+     "answers": [
+      "A pesquisa científica exige rigor."
+     ],
+     "explain": "Pesquisa."
+    },
+    {
+     "id": "E6",
+     "type": "translate",
+     "prompt": "La vacuna todavía está en pruebas.",
+     "answers": [
+      "A vacina ainda está em teste.",
+      "A vacina ainda está em testes.",
+      "A vacina ainda está sendo testada."
+     ],
+     "explain": "Em teste."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Ética y tecnología",
+   "instructions": "Elige o completa.",
+   "topic": "v-etica",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "O ___ expôs o nome de milhares de pacientes.",
+     "options": [
+      "vazamento",
+      "sigilo",
+      "consentimento"
+     ],
+     "answer": 0,
+     "explain": "Filtración."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "O médico não pode contar: deve guardar ___.",
+     "answers": [
+      "sigilo",
+      "segredo"
+     ],
+     "explain": "Sigilo."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "Se o sistema aprende com dados injustos, o ___ repete a injustiça.",
+     "options": [
+      "algoritmo",
+      "genoma",
+      "ensaio"
+     ],
+     "answer": 0,
+     "explain": "Algoritmo."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "Alguém precisa ___ (fiscalizar) as empresas.",
+     "answers": [
+      "fiscalizar"
+     ],
+     "explain": "Precisar + infinitivo."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "Diante da dúvida, aplica-se o princípio da ___.",
+     "options": [
+      "precaução",
+      "privação",
+      "pesquisa"
+     ],
+     "answer": 0,
+     "explain": "Precaução."
+    },
+    {
+     "id": "F6",
+     "type": "translate",
+     "prompt": "Sin consentimiento no hay investigación.",
+     "answers": [
+      "Sem consentimento não há pesquisa.",
+      "Sem o consentimento não há pesquisa.",
+      "Sem consentimento não existe pesquisa."
+     ],
+     "explain": "Consentimento."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena la oración",
+   "instructions": "Ordena las palabras.",
+   "topic": "g-impessoal",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "cabe",
+      "decidir",
+      "sociedade",
+      "à"
+     ],
+     "answers": [
+      "Cabe à sociedade decidir.",
+      "Decidir cabe à sociedade."
+     ],
+     "explain": "Caber a."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "de",
+      "trata-se",
+      "dilema",
+      "um",
+      "ético"
+     ],
+     "answers": [
+      "Trata-se de um dilema ético."
+     ],
+     "explain": "Impersonal."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "lembrar",
+      "convém",
+      "limites",
+      "os"
+     ],
+     "answers": [
+      "Convém lembrar os limites."
+     ],
+     "explain": "Convém + infinitivo."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "entenderem",
+      "todos",
+      "para",
+      "regras",
+      "as"
+     ],
+     "answers": [
+      "Para todos entenderem as regras.",
+      "Para entenderem todos as regras."
+     ],
+     "explain": "Infinitivo personal."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "terem",
+      "foram",
+      "mentido",
+      "por",
+      "punidos"
+     ],
+     "answers": [
+      "Foram punidos por terem mentido.",
+      "Por terem mentido foram punidos."
+     ],
+     "explain": "Causa."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "se",
+      "saber",
+      "resta",
+      "seguro",
+      "é"
+     ],
+     "answers": [
+      "Resta saber se é seguro."
+     ],
+     "explain": "Fórmula académica."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Traduce al portugués.",
+   "topic": "g-infinitivo",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Es necesario que actuemos ahora. (usa é preciso + infinitivo)",
+     "answers": [
+      "É preciso agirmos agora.",
+      "É preciso nós agirmos agora.",
+      "É preciso agirmos já."
+     ],
+     "explain": "Infinitivo personal."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Se trata de datos personales.",
+     "answers": [
+      "Trata-se de dados pessoais."
+     ],
+     "explain": "Singular."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Corresponde al Estado proteger a los ciudadanos.",
+     "answers": [
+      "Cabe ao Estado proteger os cidadãos.",
+      "Compete ao Estado proteger os cidadãos."
+     ],
+     "explain": "Cabe ao."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Lo criticaron por haber ocultado los resultados. (a un investigador)",
+     "answers": [
+      "Criticaram o pesquisador por ter escondido os resultados.",
+      "Criticaram-no por ter escondido os resultados.",
+      "Ele foi criticado por ter escondido os resultados.",
+      "Ele foi criticado por ter ocultado os resultados.",
+      "Criticaram-no por ter ocultado os resultados.",
+      "Criticaram o pesquisador por ter ocultado os resultados."
+     ],
+     "explain": "Por ter + participio."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Firmaron sin haber leído el documento.",
+     "answers": [
+      "Assinaram sem ter lido o documento.",
+      "Assinaram sem terem lido o documento.",
+      "Eles assinaram sem ter lido o documento.",
+      "Eles assinaram sem terem lido o documento."
+     ],
+     "explain": "Sem ter(em) lido."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "La privacidad está en juego.",
+     "answers": [
+      "A privacidade está em jogo."
+     ],
+     "explain": "Em jogo."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Unidad y repaso de las unidades 1 a 3.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Embora a técnica ___ (ser) promissora, há riscos.",
+     "answers": [
+      "seja"
+     ],
+     "explain": "Embora + subjuntivo."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "É possível que o sistema já ___ (cometer) erros.",
+     "answers": [
+      "tenha cometido"
+     ],
+     "explain": "Perfeito do subjuntivo."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Se não ___ (regulamentar, nós) agora, será tarde.",
+     "answers": [
+      "regulamentarmos"
+     ],
+     "explain": "Futuro do subjuntivo."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "Alguém ___ vazado os arquivos. (posibilidad)",
+     "options": [
+      "pode ter",
+      "pode haber",
+      "podia de ter"
+     ],
+     "answer": 0,
+     "explain": "Pode ter + participio."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "En un informe formal se escribe:",
+     "options": [
+      "Solicitamos esclarecimentos.",
+      "Dá um toque aí.",
+      "Cê explica isso?"
+     ],
+     "answer": 0,
+     "explain": "Registro formal."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "O que está em jogo ___ a confiança do público.",
+     "options": [
+      "é",
+      "são de",
+      "estão"
+     ],
+     "answer": 0,
+     "explain": "Frase hendida."
+    },
+    {
+     "id": "M7",
+     "type": "fix",
+     "prompt": "Por más que os dados sejam bons, a amostra é pequena.",
+     "answers": [
+      "Por mais que os dados sejam bons, a amostra é pequena."
+     ],
+     "explain": "Por mais que."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "¿Será que las máquinas pueden decidir por nosotros?",
+     "answers": [
+      "Será que as máquinas podem decidir por nós?",
+      "Será que máquinas podem decidir por nós?"
+     ],
+     "explain": "Será que."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe un texto de opinión (250–350 palabras) sobre el uso de inteligencia artificial para apoyar diagnósticos médicos, con riesgos, beneficios y responsabilidades.",
+   "targets": [
+    "impersonales",
+    "infinitivo personal",
+    "nominalización"
+   ],
+   "checklist": [
+    "Tema presentado sin usar «eu» en la introducción",
+    "Al menos dos impersonales (trata-se de, cabe a, convém, é preciso)",
+    "Dos infinitivos personales",
+    "Al menos tres nominalizaciones",
+    "Entre 250 y 350 palabras"
+   ],
+   "model": "Nos últimos anos, hospitais de várias partes do mundo passaram a testar programas capazes de examinar imagens e apontar sinais de doença. Trata-se de uma transformação profunda, que merece mais do que entusiasmo ou medo. Antes de a celebrarmos ou rejeitarmos, convém examinar com calma o que está em jogo.\n\nOs benefícios são evidentes. A análise automática pode reduzir o tempo de espera e chamar a atenção para detalhes que um profissional cansado deixaria passar. Em regiões onde faltam especialistas, a existência de uma ferramenta desse tipo talvez signifique a diferença entre um tratamento precoce e um diagnóstico tardio.\n\nConvém, contudo, lembrar os limites. Um sistema aprende com os exemplos que recebe. Se as amostras representarem apenas uma parte da população, os erros recairão justamente sobre os grupos já esquecidos. Há também o problema da privacidade: para os algoritmos funcionarem, é necessário reunir uma enorme quantidade de informações sensíveis, cujo vazamento causaria danos difíceis de reparar.\n\nResta a questão da responsabilidade. Se a máquina falhar, quem responde? A meu ver, cabe ao médico a decisão final, mas seria injusto deixarmos sobre ele todo o peso. Compete às empresas demonstrarem a segurança do que vendem, e aos órgãos públicos fiscalizarem o seu uso. É preciso, além disso, os pacientes saberem quando um programa participou do seu atendimento.\n\nHá que se considerar ainda a formação dos futuros profissionais. A dependência excessiva poderia enfraquecer a capacidade de observar e de duvidar, que nenhuma atualização de programa devolve.\n\nEm última análise, não se trata de escolher entre o ser humano e a tecnologia. O desafio consiste em criar regras para que a segunda sirva ao primeiro, sem substituirmos a escuta e o cuidado por uma porcentagem numa tela."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un informe breve (250–350 palabras) al comité de ética sobre un problema en un estudio: unos participantes no fueron bien informados.",
+   "targets": [
+    "infinitivo compuesto",
+    "registro formal",
+    "impersonales"
+   ],
+   "checklist": [
+    "Vocativo y cierre formales",
+    "Descripción de los hechos en orden",
+    "Al menos dos infinitivos compuestos (ter, terem + participio)",
+    "Propuesta de medidas concretas",
+    "Entre 250 y 350 palabras"
+   ],
+   "model": "Prezados membros do Comitê de Ética,\n\nDirijo-me a este comitê para relatar uma falha identificada no estudo sobre qualidade do sono conduzido pelo nosso laboratório desde março.\n\nAo revisar a documentação, constatamos que onze dos sessenta voluntários assinaram uma versão antiga do termo de consentimento. Esse documento não mencionava que os dados coletados pelo relógio incluíam a localização dos participantes. Há indícios de que a troca dos arquivos tenha ocorrido por descuido, na semana em que a equipe mudou de sala. Não encontramos sinais de má-fé. Ainda assim, trata-se de um erro grave, por terem sido recolhidas informações sem autorização adequada.\n\nAssumimos a responsabilidade por não termos conferido os formulários antes do início da coleta. Depois de termos percebido o problema, suspendemos imediatamente o uso dos registros das pessoas afetadas e bloqueamos o acesso aos arquivos correspondentes. Nenhum dado de localização foi analisado, publicado ou compartilhado com terceiros.\n\nPropomos as seguintes medidas: primeiro, informar pessoalmente cada um dos onze voluntários, explicando o ocorrido; segundo, oferecer-lhes a possibilidade de assinarem o novo termo ou de se retirarem do estudo, sem qualquer prejuízo; terceiro, apagar os dados de localização de todos; por fim, adotar uma conferência dupla dos documentos.\n\nPara que situações semelhantes não se repitam, passaremos a numerar cada versão do termo e a treinar toda a equipe antes de qualquer mudança de procedimento. Enviaremos ao comitê, no prazo de trinta dias, um relatório sobre o cumprimento dessas ações.\n\nCabe ao comitê avaliar se essas providências são suficientes e se a pesquisa pode prosseguir. Permanecemos à disposição para prestar os esclarecimentos que se fizerem necessários.\n\nAtenciosamente,\nDra. Luíza Menezes\nCoordenadora do projeto"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Quem é dono do seu genoma?",
+   "intro": "Lee el artículo y contesta.",
+   "paragraphs": [
+    "Bastam um tubo com saliva, um envelope e algumas semanas de espera. É assim que milhões de pessoas em vários países têm recebido em casa um relatório sobre os seus antepassados e sobre a probabilidade de desenvolverem certas doenças. A promessa é sedutora: conhecer-se melhor por um preço cada vez mais baixo. O que raramente se lê com atenção é o que acontece com a amostra depois que o resultado chega.",
+    "Um genoma não é um dado qualquer. Uma senha vazada pode ser trocada; a sequência do nosso DNA, não. Além disso, ela não fala apenas de quem cuspiu no tubo. Pais, irmãos, filhos e primos partilham boa parte dessas informações sem terem sido consultados. Trata-se, portanto, de uma decisão individual com consequências coletivas, o que desafia a ideia habitual de consentimento.",
+    "Os defensores dos testes apontam benefícios reais. Grandes bancos genéticos permitem que pesquisadores identifiquem variantes ligadas a doenças raras e desenvolvam tratamentos mais precisos. Sem milhares de voluntários, muitas descobertas simplesmente não aconteceriam. No Brasil, onde a população resulta de uma longa mistura de origens, estudar esse patrimônio é particularmente importante, pois a maior parte das pesquisas internacionais se baseou em pessoas de ascendência europeia. Ficar de fora significa correr o risco de receber remédios pensados para outros.",
+    "O dilema, assim, não está em escolher entre pesquisar ou não pesquisar. Está em definir as condições. Quem pode ter acesso às amostras? Elas podem ser vendidas? Uma seguradora teria o direito de cobrar mais de alguém com maior risco de adoecer? E se a empresa falir, o que será feito do material guardado?",
+    "Especialistas em bioética costumam defender três cuidados. O primeiro é um consentimento escrito em linguagem clara, que separe o serviço contratado do uso para pesquisa. O segundo é a possibilidade de o cliente mudar de ideia e exigir que os seus dados sejam apagados. O terceiro é a fiscalização por um órgão independente, com poder de punir. Há ainda quem proponha que parte dos lucros obtidos com as descobertas volte para as comunidades que forneceram o material.",
+    "Há também um aspecto de que se fala pouco: a qualidade da informação devolvida ao cliente. Um relatório pode anunciar um risco aumentado sem explicar que se trata de uma estimativa, influenciada pela alimentação, pelo ambiente e pelo acaso. Há quem passe noites sem dormir por causa de uma porcentagem que um médico consideraria irrelevante. Outros, tranquilizados por um resultado favorável, deixam de fazer exames de rotina. Nos dois casos, o problema não está na ciência em si, mas na pressa de transformar probabilidades em certezas. Por isso, convém que resultados ligados à saúde sejam discutidos com um profissional capaz de colocá-los em contexto.",
+    "Também não se pode esquecer o papel da escola. Se os cidadãos não entenderem o que é um gene, dificilmente poderão decidir sobre ele. Debater esses temas em sala de aula talvez seja a forma mais duradoura de proteção.",
+    "Nenhuma dessas medidas elimina todos os riscos. Convém, porém, não confundir prudência com recusa. A ciência avança quando as pessoas confiam nela, e a confiança não se pede: conquista-se. Antes de enviar o envelope, vale a pena gastar alguns minutos com as letras miúdas. Depois de o termos colocado no correio, pode ser tarde."
+   ],
+   "glossary": [
+    {
+     "en": "o antepassado",
+     "es": "el antepasado"
+    },
+    {
+     "en": "a senha",
+     "es": "la contraseña"
+    },
+    {
+     "en": "cuspir",
+     "es": "escupir"
+    },
+    {
+     "en": "a ascendência",
+     "es": "la ascendencia"
+    },
+    {
+     "en": "a seguradora",
+     "es": "la aseguradora"
+    },
+    {
+     "en": "falir",
+     "es": "quebrar (una empresa)"
+    },
+    {
+     "en": "o lucro",
+     "es": "la ganancia"
+    },
+    {
+     "en": "as letras miúdas",
+     "es": "las letras chiquitas"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Por que o genoma não é um dado qualquer?",
+     "options": [
+      "Não pode ser trocado e envolve parentes.",
+      "É muito caro.",
+      "Só interessa a médicos."
+     ],
+     "answer": 0,
+     "explain": "Não se troca e fala dos parentes."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "A decisão de fazer o teste afeta apenas quem o faz.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Consequências coletivas."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Por que estudar o genoma brasileiro é importante?",
+     "options": [
+      "Porque muitas pesquisas se basearam em europeus.",
+      "Porque é mais barato.",
+      "Porque não há doenças raras no país."
+     ],
+     "answer": 0,
+     "explain": "Ascendência europeia."
+    },
+    {
+     "id": "R4",
+     "type": "gap",
+     "prompt": "Uma ___ poderia querer cobrar mais de quem tem maior risco.",
+     "answers": [
+      "seguradora"
+     ],
+     "explain": "Seguradora."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Qual é um dos três cuidados defendidos?",
+     "options": [
+      "Poder exigir que os dados sejam apagados.",
+      "Proibir todos os testes.",
+      "Vender as amostras livremente."
+     ],
+     "answer": 0,
+     "explain": "Mudar de ideia."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "O autor recomenda recusar qualquer pesquisa genética.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Não confundir prudência com recusa."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Segundo o texto, a confiança…",
+     "options": [
+      "conquista-se.",
+      "pede-se por escrito.",
+      "não importa para a ciência."
+     ],
+     "answer": 0,
+     "explain": "Não se pede: conquista-se."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "Antes de enviar el sobre, vale la pena leer.",
+     "answers": [
+      "Antes de enviar o envelope, vale a pena ler.",
+      "Antes de mandar o envelope, vale a pena ler."
+     ],
+     "explain": "Envelope."
+    }
+   ]
+  },
+  "listening": {
+   "title": "O robô na enfermaria",
+   "intro": "Escucha a dos médicos discutir un sistema que prioriza pacientes.",
+   "lines": [
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "Camila, você viu a proposta do novo sistema de triagem?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Vi. Segundo eles, o programa decide quem deve ser atendido primeiro."
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "Não é bem isso. Ele sugere uma ordem, mas cabe à equipe confirmar."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Na teoria. Numa noite de plantão lotado, quem vai ter tempo para discordar da máquina?"
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "É um ponto justo. Só que hoje a gente também erra, por cansaço."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Sem dúvida. A diferença é que, quando eu erro, sei explicar por quê."
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "A empresa garante que o sistema foi testado em cinco hospitais."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Hospitais parecidos com o nosso? Atendemos muita gente idosa e de comunidades rurais."
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "Pelo que li, não. Eram todos de grandes capitais."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Então convém testarmos aqui antes, sem que o resultado afete ninguém."
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "Rodar em paralelo, para compararmos com as nossas decisões?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Isso. E os pacientes precisam saber que os dados deles estão sendo usados."
+    },
+    {
+     "who": "João",
+     "voice": "rounded",
+     "text": "Concordo. Vou levar essa sugestão ao comitê de ética."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "O que o sistema faz, segundo João?",
+     "options": [
+      "Sugere uma ordem de atendimento.",
+      "Faz cirurgias.",
+      "Substitui a equipe."
+     ],
+     "answer": 0,
+     "explain": "Ele sugere uma ordem."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Qual é a primeira preocupação de Camila?",
+     "options": [
+      "Que ninguém tenha tempo de discordar da máquina.",
+      "Que o programa seja caro.",
+      "Que os médicos percam o emprego."
+     ],
+     "answer": 0,
+     "explain": "Plantão lotado."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "O sistema já foi testado em comunidades rurais.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Todos de grandes capitais."
+    },
+    {
+     "id": "L4",
+     "type": "gap",
+     "prompt": "Camila propõe ___ o sistema antes, sem afetar ninguém.",
+     "answers": [
+      "testar",
+      "testarem",
+      "testarmos"
+     ],
+     "explain": "Testar."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Para onde João vai levar a sugestão?",
+     "options": [
+      "Ao comitê de ética.",
+      "À empresa.",
+      "À imprensa."
+     ],
+     "answer": 0,
+     "explain": "Comitê de ética."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "O que Camila exige quanto aos pacientes?",
+     "options": [
+      "Que saibam do uso dos seus dados.",
+      "Que paguem pelo sistema.",
+      "Que escolham a ordem."
+     ],
+     "answer": 0,
+     "explain": "Precisam saber."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Cabe à equipe confirmar.",
+     "answers": [
+      "Cabe à equipe confirmar."
+     ],
+     "explain": "Cabe à = a + a."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Quando eu erro, sei explicar por quê.",
+     "answers": [
+      "Quando eu erro, sei explicar por quê."
+     ],
+     "explain": "Por quê al final."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Convém testarmos aqui antes.",
+     "answers": [
+      "Convém testarmos aqui antes."
+     ],
+     "explain": "Infinitivo personal."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Os pacientes precisam saber.",
+     "answers": [
+      "Os pacientes precisam saber."
+     ],
+     "explain": "Precisar + infinitivo."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Presenta un dilema ético de la tecnología con tono académico.",
+     "questions": [
+      "Que dilema a inteligência artificial traz para as escolas?"
+     ],
+     "model": "Trata-se de um dilema delicado. Por um lado, essas ferramentas facilitam o estudo; por outro, há o risco de os alunos deixarem de escrever por conta própria. Cabe à escola definir regras claras.",
+     "checklist": [
+      "Fórmula impersonal",
+      "Infinitivo personal",
+      "Dos lados del problema"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Explica quién debe responder si un sistema automático se equivoca.",
+     "questions": [
+      "Quem deve ser responsabilizado pelo erro de uma máquina?"
+     ],
+     "model": "A meu ver, a responsabilidade não pode ser da máquina. Compete às empresas responderem por terem vendido um sistema inseguro, e cabe aos profissionais revisarem as decisões.",
+     "checklist": [
+      "Cabe a / compete a",
+      "Un infinitivo compuesto",
+      "Justificación"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Di si donarías una muestra para una investigación y con qué condiciones.",
+     "questions": [
+      "Você doaria o seu DNA para a ciência? Em que condições?"
+     ],
+     "model": "Doaria, desde que o consentimento fosse claro e eu pudesse mudar de ideia. Também seria preciso os dados ficarem protegidos e não serem vendidos a seguradoras.",
+     "checklist": [
+      "Una decisión clara",
+      "Dos condiciones",
+      "Vocabulario de ética"
+     ]
+    }
+   ],
+   "repeat": [
+    "Trata-se de uma questão delicada.",
+    "Cabe à sociedade decidir.",
+    "A privacidade está em jogo.",
+    "Convém ouvirmos os especialistas.",
+    "Foram criticados por terem escondido os dados.",
+    "A decisão exige precaução e transparência."
+   ]
+  }
+ }
+}

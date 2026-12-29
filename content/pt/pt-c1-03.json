@@ -1,0 +1,1441 @@
+{
+ "id": "pt-c1-03",
+ "level": "C1",
+ "n": 3,
+ "title": "Convencer",
+ "goals": [
+  "Conceder un punto y refutarlo con embora, por mais que y apesar de.",
+  "Usar preguntas retóricas y frases de realce.",
+  "Mostrar consecuencias y llamar a la acción.",
+  "Apoyar ideas con ejemplos y contraejemplos.",
+  "Escribir y defender un discurso persuasivo."
+ ],
+ "learn": [
+  {
+   "id": "g-conc",
+   "kind": "grammar",
+   "title": "Conceder y refutar",
+   "html": "<p>Persuadir bien empieza por reconocer algo de la otra postura y después responder.</p><table><thead><tr><th>Conector</th><th>Construcción</th><th>Ejemplo</th></tr></thead><tbody><tr><td>embora, ainda que, mesmo que</td><td>+ subjuntivo</td><td><em>Embora seja caro, vale a pena.</em></td></tr><tr><td>por mais que</td><td>+ subjuntivo</td><td><em>Por mais que insistam, não mudarei.</em></td></tr><tr><td>apesar de, a despeito de</td><td>+ infinitivo / sustantivo</td><td><em>Apesar de custar caro…</em></td></tr><tr><td>é verdade que…, mas / porém</td><td>+ indicativo</td><td><em>É verdade que custa, mas dura.</em></td></tr><tr><td>mesmo assim, ainda assim</td><td>nueva oración</td><td><em>Há riscos. Ainda assim, apoio.</em></td></tr></tbody></table><p>El <em>aunque</em> del español se dice <strong>embora</strong>, <strong>ainda que</strong> o <strong>mesmo que</strong>: la palabra <em>aunque</em> no existe en portugués.</p>",
+   "watch": [
+    {
+     "wrong": "Aunque é caro, vale a pena.",
+     "right": "Embora seja caro, vale a pena.",
+     "why": "Embora + subjuntivo."
+    },
+    {
+     "wrong": "Apesar de que é difícil, tentamos.",
+     "right": "Apesar de ser difícil, tentamos.",
+     "why": "Más natural: apesar de + infinitivo."
+    },
+    {
+     "wrong": "Embora tem razão, discordo.",
+     "right": "Embora tenha razão, discordo.",
+     "why": "Subjuntivo después de embora."
+    }
+   ]
+  },
+  {
+   "id": "g-retor",
+   "kind": "grammar",
+   "title": "Preguntas retóricas y frases de realce",
+   "html": "<p>La pregunta retórica no espera respuesta: obliga al oyente a pensarla. Las frases hendidas destacan lo importante.</p><table><thead><tr><th>Recurso</th><th>Ejemplo</th></tr></thead><tbody><tr><td>pregunta directa</td><td><em>Quem nunca perdeu uma hora no trânsito?</em></td></tr><tr><td>pregunta + respuesta propia</td><td><em>E o que ganhamos com isso? Nada.</em></td></tr><tr><td>será que</td><td><em>Será que é justo?</em></td></tr><tr><td>o que… é</td><td><em>O que falta é vontade.</em></td></tr><tr><td>é … que</td><td><em>É agora que precisamos agir.</em></td></tr><tr><td>não é…, é…</td><td><em>Não é um luxo, é uma necessidade.</em></td></tr></tbody></table><p>Concordancia con <em>quem</em>: <em>Somos nós quem paga</em> o <em>Somos nós que pagamos</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Lo que falta é vontade.",
+     "right": "O que falta é vontade.",
+     "why": "Lo neutro no existe: o que."
+    },
+    {
+     "wrong": "Somos nós que paga a conta.",
+     "right": "Somos nós que pagamos a conta.",
+     "why": "Con que, el verbo concuerda con nós."
+    },
+    {
+     "wrong": "É por isso porque lutamos.",
+     "right": "É por isso que lutamos.",
+     "why": "En la frase hendida se usa que."
+    }
+   ]
+  },
+  {
+   "id": "g-cond",
+   "kind": "grammar",
+   "title": "Condiciones e invitaciones a actuar",
+   "html": "<p>Un discurso persuasivo muestra consecuencias y pide acción.</p><table><thead><tr><th>Estructura</th><th>Uso</th><th>Ejemplo</th></tr></thead><tbody><tr><td>se + futuro do subjuntivo → futuro</td><td>consecuencia real</td><td><em>Se agirmos agora, evitaremos o pior.</em></td></tr><tr><td>se + imperfeito do subj. → condicional</td><td>hipótesis</td><td><em>Se cada um doasse uma hora, mudaríamos o bairro.</em></td></tr><tr><td>caso + presente do subj.</td><td>condición formal</td><td><em>Caso nada seja feito, a escola fechará.</em></td></tr><tr><td>vamos + infinitivo</td><td>invitación</td><td><em>Vamos cuidar do que é nosso.</em></td></tr><tr><td>que + subjuntivo</td><td>exhortación</td><td><em>Que fique claro: ninguém quer proibir.</em></td></tr></tbody></table><p><em>Caso</em> no admite futuro do subjuntivo: <em>caso haja</em>, no <em>caso houver</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Se agimos agora, evitaremos o pior.",
+     "right": "Se agirmos agora, evitaremos o pior.",
+     "why": "Futuro do subjuntivo de agir."
+    },
+    {
+     "wrong": "Caso houver dúvidas, ligue.",
+     "right": "Caso haja dúvidas, ligue.",
+     "why": "Caso + presente do subjuntivo."
+    },
+    {
+     "wrong": "Se cada um doaria uma hora…",
+     "right": "Se cada um doasse uma hora…",
+     "why": "Después de se no va condicional."
+    }
+   ]
+  },
+  {
+   "id": "g-exemplo",
+   "kind": "grammar",
+   "title": "Ejemplos y contraejemplos",
+   "html": "<p>Un argumento sin ejemplo convence poco. Presenta casos, contrasta y concluye.</p><table><thead><tr><th>Función</th><th>Conectores</th></tr></thead><tbody><tr><td>ejemplificar</td><td><em>por exemplo, a exemplo de, basta ver, é o caso de, tomemos</em></td></tr><tr><td>contrastar</td><td><em>já, por sua vez, ao contrário de, enquanto</em></td></tr><tr><td>generalizar</td><td><em>de modo geral, em regra</em></td></tr><tr><td>concluir</td><td><em>logo, portanto, daí que, em suma</em></td></tr></tbody></table><p><strong>Já</strong> al inicio puede significar «en cambio»: <em>Aqui falta verba; já na cidade vizinha sobra.</em> <em>Basta ver</em> + sustantivo: <em>Basta ver os números.</em></p>",
+   "watch": [
+    {
+     "wrong": "Por ejemplo, a cidade vizinha.",
+     "right": "Por exemplo, a cidade vizinha.",
+     "why": "En portugués: exemplo."
+    },
+    {
+     "wrong": "Ao contrário do que muitos pensam de que é fácil.",
+     "right": "Ao contrário do que muitos pensam, não é fácil.",
+     "why": "Ao contrário do que + verbo, sin de que."
+    },
+    {
+     "wrong": "Basta de ver os números.",
+     "right": "Basta ver os números.",
+     "why": "Sin preposición; basta de significa «ya no más»."
+    }
+   ]
+  },
+  {
+   "id": "v-argumento",
+   "kind": "vocab",
+   "title": "Argumentar",
+   "words": [
+    {
+     "id": "w-tese",
+     "en": "a tese",
+     "es": "la tesis",
+     "example": "Minha tese é simples."
+    },
+    {
+     "id": "w-argumento",
+     "en": "o argumento",
+     "es": "el argumento",
+     "example": "Esse argumento não se sustenta."
+    },
+    {
+     "id": "w-premissa",
+     "en": "a premissa",
+     "es": "la premisa",
+     "example": "A premissa está errada."
+    },
+    {
+     "id": "w-ressaltar",
+     "en": "ressaltar",
+     "es": "destacar",
+     "example": "Quero ressaltar um ponto."
+    },
+    {
+     "id": "w-refutar",
+     "en": "refutar",
+     "es": "refutar",
+     "example": "Os dados refutam a crítica."
+    },
+    {
+     "id": "w-rebater",
+     "en": "rebater",
+     "es": "rebatir",
+     "example": "Ela rebateu cada objeção."
+    },
+    {
+     "id": "w-sustentar",
+     "en": "sustentar",
+     "es": "sostener",
+     "example": "Ele sustenta que há solução."
+    },
+    {
+     "id": "w-comprovar",
+     "en": "comprovar",
+     "es": "comprobar",
+     "example": "Nada comprova essa ideia."
+    },
+    {
+     "id": "w-objecao",
+     "en": "a objeção",
+     "es": "la objeción",
+     "example": "Há uma objeção razoável."
+    },
+    {
+     "id": "w-vies",
+     "en": "o viés",
+     "es": "el sesgo",
+     "example": "A pesquisa tem um viés."
+    },
+    {
+     "id": "w-falacia",
+     "en": "a falácia",
+     "es": "la falacia",
+     "example": "Isso é uma falácia."
+    },
+    {
+     "id": "w-ponderar",
+     "en": "ponderar",
+     "es": "sopesar",
+     "example": "Convém ponderar os dois lados."
+    },
+    {
+     "id": "w-convincente",
+     "en": "convincente",
+     "es": "convincente",
+     "example": "Foi um discurso convincente."
+    },
+    {
+     "id": "w-alegar",
+     "en": "alegar",
+     "es": "alegar",
+     "example": "Alegam falta de dinheiro."
+    }
+   ]
+  },
+  {
+   "id": "v-causa",
+   "kind": "vocab",
+   "title": "Campañas y causas",
+   "words": [
+    {
+     "id": "w-campanha",
+     "en": "a campanha",
+     "es": "la campaña",
+     "example": "A campanha começa em março."
+    },
+    {
+     "id": "w-verba",
+     "en": "a verba",
+     "es": "la partida presupuestal",
+     "example": "A verba foi cortada."
+    },
+    {
+     "id": "w-mutirao",
+     "en": "o mutirão",
+     "es": "la faena colectiva",
+     "example": "Organizamos um mutirão de limpeza."
+    },
+    {
+     "id": "w-abaixo",
+     "en": "o abaixo-assinado",
+     "es": "la petición firmada",
+     "example": "Assine o abaixo-assinado."
+    },
+    {
+     "id": "w-mobilizar",
+     "en": "mobilizar",
+     "es": "movilizar",
+     "example": "Queremos mobilizar o bairro."
+    },
+    {
+     "id": "w-aderir",
+     "en": "aderir a",
+     "es": "adherirse a",
+     "example": "Muitos aderiram à campanha."
+    },
+    {
+     "id": "w-arrecadar",
+     "en": "arrecadar",
+     "es": "recaudar",
+     "example": "Arrecadamos mil livros."
+    },
+    {
+     "id": "w-engajamento",
+     "en": "o engajamento",
+     "es": "el compromiso, la participación",
+     "example": "O engajamento foi enorme."
+    },
+    {
+     "id": "w-bem",
+     "en": "o bem comum",
+     "es": "el bien común",
+     "example": "Pensemos no bem comum."
+    },
+    {
+     "id": "w-adiar",
+     "en": "adiar",
+     "es": "posponer",
+     "example": "Não podemos adiar a decisão."
+    },
+    {
+     "id": "w-reivindicar",
+     "en": "reivindicar",
+     "es": "reivindicar, exigir",
+     "example": "Os pais reivindicam reforma."
+    },
+    {
+     "id": "w-prefeitura",
+     "en": "a prefeitura",
+     "es": "el ayuntamiento",
+     "example": "A prefeitura não respondeu."
+    },
+    {
+     "id": "w-apoiar",
+     "en": "apoiar",
+     "es": "apoyar",
+     "example": "Contamos com você para apoiar."
+    }
+   ]
+  },
+  {
+   "id": "e-persuadir",
+   "kind": "expressions",
+   "title": "Fórmulas para persuadir",
+   "html": "<table><thead><tr><th>Momento</th><th>Fórmulas</th></tr></thead><tbody><tr><td>abrir</td><td><em>Imagine que…</em>, <em>Pense comigo.</em></td></tr><tr><td>conceder</td><td><em>Entendo a preocupação.</em> <em>Não há como negar que…</em></td></tr><tr><td>girar</td><td><em>Acontece que…</em>, <em>Ora,…</em>, <em>Só que…</em></td></tr><tr><td>insistir</td><td><em>Vale lembrar que…</em>, <em>Repito:…</em></td></tr><tr><td>cerrar</td><td><em>Fica o convite.</em> <em>A escolha é nossa.</em></td></tr></tbody></table>"
+  },
+  {
+   "id": "s-sz",
+   "kind": "strategy",
+   "title": "La s entre vocales y la z suenan igual",
+   "html": "<p>Entre vocales, <strong>s</strong> y <strong>z</strong> suenan sonoras /z/ (como una abeja). La <strong>ss</strong> y la <strong>ç</strong> suenan /s/.</p><table><thead><tr><th>/z/</th><th>/s/</th></tr></thead><tbody><tr><td>ca<strong>s</strong>a, co<strong>is</strong>a, te<strong>s</strong>e</td><td>ca<strong>ss</strong>a, pa<strong>ss</strong>o</td></tr><tr><td>ra<strong>z</strong>ão, fa<strong>z</strong>er</td><td>preci<strong>s</strong>ão lleva /z/; pre<strong>ss</strong>ão lleva /s/</td></tr><tr><td>cau<strong>s</strong>a, anali<strong>s</strong>ar</td><td>dis<strong>c</strong>ur<strong>s</strong>o, for<strong>ç</strong>a</td></tr></tbody></table><p>Además, una s final ante vocal se enlaza como /z/: <em>os_alunos</em> suena «uz-alunus».</p>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Embora, apesar de, por mais que",
+   "instructions": "Completa o elige.",
+   "topic": "g-conc",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Embora o projeto ___ (ser) caro, vale a pena.",
+     "answers": [
+      "seja"
+     ],
+     "explain": "Embora + subjuntivo."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Por mais que eles ___ (insistir), não vou assinar.",
+     "answers": [
+      "insistam"
+     ],
+     "explain": "Por mais que + subjuntivo."
+    },
+    {
+     "id": "A3",
+     "type": "choice",
+     "prompt": "___ de ter pouca verba, a escola resiste.",
+     "options": [
+      "Apesar",
+      "Embora",
+      "Ainda"
+     ],
+     "answer": 0,
+     "explain": "Apesar de + infinitivo."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Ainda que nós não ___ (poder) resolver tudo, podemos começar.",
+     "answers": [
+      "possamos"
+     ],
+     "explain": "Ainda que + subjuntivo."
+    },
+    {
+     "id": "A5",
+     "type": "fix",
+     "prompt": "Aunque haja críticas, seguiremos.",
+     "answers": [
+      "Embora haja críticas, seguiremos.",
+      "Ainda que haja críticas, seguiremos.",
+      "Mesmo que haja críticas, seguiremos."
+     ],
+     "explain": "Aunque = embora."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "Há riscos. Ainda ___, apoio a proposta.",
+     "options": [
+      "assim",
+      "que",
+      "bem"
+     ],
+     "answer": 0,
+     "explain": "Ainda assim."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Apesar de ___ (estar, nós) cansados, continuamos.",
+     "answers": [
+      "estarmos"
+     ],
+     "explain": "Apesar de + infinitivo pessoal."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Preguntas y realce",
+   "instructions": "Completa o corrige.",
+   "topic": "g-retor",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "O que ___ (faltar, presente) é coragem.",
+     "answers": [
+      "falta"
+     ],
+     "explain": "O que falta é."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Somos nós que ___ (pagar, presente) a conta.",
+     "answers": [
+      "pagamos"
+     ],
+     "explain": "Concuerda con nós."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "Não é um gasto, ___ um investimento.",
+     "options": [
+      "é",
+      "que",
+      "e"
+     ],
+     "answer": 0,
+     "explain": "Não é…, é…"
+    },
+    {
+     "id": "B4",
+     "type": "fix",
+     "prompt": "É por isso porque estamos aqui.",
+     "answers": [
+      "É por isso que estamos aqui."
+     ],
+     "explain": "É… que."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Una pregunta retórica es:",
+     "options": [
+      "Quem nunca esperou horas numa fila?",
+      "A que horas fecha o posto?",
+      "Você tem troco?"
+     ],
+     "answer": 0,
+     "explain": "No espera respuesta."
+    },
+    {
+     "id": "B6",
+     "type": "gap",
+     "prompt": "___ que é justo deixar crianças sem biblioteca?",
+     "answers": [
+      "Será"
+     ],
+     "explain": "Será que."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Lo que importa é o resultado.",
+     "answers": [
+      "O que importa é o resultado."
+     ],
+     "explain": "O que."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Si actuamos…",
+   "instructions": "Completa con el tiempo correcto.",
+   "topic": "g-cond",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Se nós ___ (agir) agora, evitaremos o pior.",
+     "answers": [
+      "agirmos"
+     ],
+     "explain": "Futuro do subjuntivo."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Se cada morador ___ (doar) um livro, teríamos uma biblioteca.",
+     "answers": [
+      "doasse"
+     ],
+     "explain": "Imperfeito do subjuntivo."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Caso ___ (haver) dúvidas, fale conosco.",
+     "answers": [
+      "haja"
+     ],
+     "explain": "Caso + presente do subjuntivo."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Se a prefeitura não ___ (fazer) nada, faremos nós.",
+     "answers": [
+      "fizer"
+     ],
+     "explain": "Futuro do subjuntivo de fazer."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "Que ___ claro: ninguém quer proibir nada.",
+     "options": [
+      "fique",
+      "fica",
+      "ficará"
+     ],
+     "answer": 0,
+     "explain": "Que + subjuntivo."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Se você participaria, veria a diferença.",
+     "answers": [
+      "Se você participasse, veria a diferença."
+     ],
+     "explain": "Se + imperfeito do subjuntivo."
+    },
+    {
+     "id": "C7",
+     "type": "gap",
+     "prompt": "Se a gente não ___ (ir) à reunião, outros decidirão por nós.",
+     "answers": [
+      "for"
+     ],
+     "explain": "Futuro do subjuntivo de ir."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Ejemplos y contrastes",
+   "instructions": "Elige el conector.",
+   "topic": "g-exemplo",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Aqui falta verba; ___ na cidade vizinha sobra.",
+     "options": [
+      "já",
+      "logo",
+      "pois"
+     ],
+     "answer": 0,
+     "explain": "Já = en cambio."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "___ ver as filas no posto de saúde para entender o problema.",
+     "options": [
+      "Basta",
+      "Falta",
+      "Cabe de"
+     ],
+     "answer": 0,
+     "explain": "Basta ver."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "Muitas cidades, a ___ de Curitiba, investiram em parques.",
+     "options": [
+      "exemplo",
+      "causa",
+      "fim"
+     ],
+     "answer": 0,
+     "explain": "A exemplo de."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "Os dados são claros; ___, precisamos mudar.",
+     "options": [
+      "portanto",
+      "embora",
+      "já"
+     ],
+     "answer": 0,
+     "explain": "Conclusión."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Ao contrário ___ que muitos pensam, a medida é barata.",
+     "answers": [
+      "do"
+     ],
+     "explain": "Ao contrário do que."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Em ___, o projeto é bom, barato e urgente.",
+     "answers": [
+      "suma"
+     ],
+     "explain": "Em suma."
+    },
+    {
+     "id": "D7",
+     "type": "fix",
+     "prompt": "Por ejemplo, podemos plantar árvores.",
+     "answers": [
+      "Por exemplo, podemos plantar árvores.",
+      "Por exemplo, podemos plantar árvore."
+     ],
+     "explain": "Exemplo."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Vocabulario de la argumentación",
+   "instructions": "Elige o completa.",
+   "topic": "v-argumento",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Un razonamiento engañoso es una ___.",
+     "options": [
+      "falácia",
+      "premissa",
+      "tese"
+     ],
+     "answer": 0,
+     "explain": "Falacia."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "A pesquisa só ouviu um grupo: tem um ___.",
+     "answers": [
+      "viés"
+     ],
+     "explain": "Sesgo."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Antes de decidir, convém ___ os prós e os contras.",
+     "options": [
+      "ponderar",
+      "rebater",
+      "alegar"
+     ],
+     "answer": 0,
+     "explain": "Sopesar."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Ela ___ cada objeção com calma.",
+     "options": [
+      "rebateu",
+      "aderiu",
+      "arrecadou"
+     ],
+     "answer": 0,
+     "explain": "Rebatir."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Eles ___ (alegar, presente) falta de tempo.",
+     "answers": [
+      "alegam"
+     ],
+     "explain": "Alegar."
+    },
+    {
+     "id": "E6",
+     "type": "fix",
+     "prompt": "Há uma objeção razonável.",
+     "answers": [
+      "Há uma objeção razoável."
+     ],
+     "explain": "Razoável."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Campañas y causas",
+   "instructions": "Completa.",
+   "topic": "v-causa",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Assine o abaixo-___ contra o fechamento da praça.",
+     "answers": [
+      "assinado"
+     ],
+     "explain": "Abaixo-assinado."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "No sábado haverá um ___ para pintar a escola.",
+     "options": [
+      "mutirão",
+      "viés",
+      "abaixo"
+     ],
+     "answer": 0,
+     "explain": "Faena colectiva."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Mais de cem pessoas aderiram ___ campanha.",
+     "answers": [
+      "à"
+     ],
+     "explain": "Aderir a + a = à."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "A ___ para a saúde foi reduzida.",
+     "options": [
+      "verba",
+      "tese",
+      "falácia"
+     ],
+     "answer": 0,
+     "explain": "Partida presupuestal."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Queremos ___ (arrecadar) mil livros até junho.",
+     "answers": [
+      "arrecadar"
+     ],
+     "explain": "Querer + infinitivo."
+    },
+    {
+     "id": "F6",
+     "type": "translate",
+     "prompt": "El ayuntamiento no respondió a la petición.",
+     "answers": [
+      "A prefeitura não respondeu ao pedido.",
+      "A prefeitura não respondeu à petição.",
+      "A prefeitura não respondeu ao abaixo-assinado."
+     ],
+     "explain": "Responder a."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena la oración",
+   "instructions": "Ordena las palabras.",
+   "topic": "g-retor",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "falta",
+      "que",
+      "o",
+      "vontade",
+      "é"
+     ],
+     "answers": [
+      "O que falta é vontade.",
+      "Vontade é o que falta."
+     ],
+     "explain": "Realce."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "agora",
+      "é",
+      "que",
+      "agir",
+      "precisamos"
+     ],
+     "answers": [
+      "É agora que precisamos agir.",
+      "É que precisamos agir agora."
+     ],
+     "explain": "É… que."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "caro",
+      "seja",
+      "embora",
+      "compensa"
+     ],
+     "answers": [
+      "Embora seja caro compensa.",
+      "Compensa embora seja caro."
+     ],
+     "explain": "Embora + subjuntivo."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "nunca",
+      "quem",
+      "trânsito",
+      "no",
+      "esperou"
+     ],
+     "answers": [
+      "Quem nunca esperou no trânsito?"
+     ],
+     "explain": "Pregunta retórica."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "participarem",
+      "se",
+      "todos",
+      "venceremos"
+     ],
+     "answers": [
+      "Se todos participarem venceremos.",
+      "Venceremos se todos participarem."
+     ],
+     "explain": "Futuro do subjuntivo."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "luxo",
+      "é",
+      "um",
+      "não",
+      "necessidade",
+      "uma",
+      "é"
+     ],
+     "answers": [
+      "Não é um luxo é uma necessidade.",
+      "Não é uma necessidade é um luxo."
+     ],
+     "explain": "Não é…, é…"
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Traduce al portugués.",
+   "topic": "g-conc",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Aunque tengas razón, no estoy de acuerdo.",
+     "answers": [
+      "Embora você tenha razão, não concordo.",
+      "Embora você tenha razão, eu não concordo.",
+      "Ainda que você tenha razão, não concordo.",
+      "Ainda que você tenha razão, eu não concordo.",
+      "Mesmo que você tenha razão, não concordo.",
+      "Embora tenha razão, não concordo."
+     ],
+     "explain": "Embora + subjuntivo."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Por más que expliquen, nadie entiende.",
+     "answers": [
+      "Por mais que expliquem, ninguém entende.",
+      "Por mais que eles expliquem, ninguém entende."
+     ],
+     "explain": "Por mais que."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Lo que queremos es una escuela abierta.",
+     "answers": [
+      "O que queremos é uma escola aberta.",
+      "O que nós queremos é uma escola aberta.",
+      "O que a gente quer é uma escola aberta."
+     ],
+     "explain": "O que."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Si no hacemos nada, el parque cerrará.",
+     "answers": [
+      "Se não fizermos nada, o parque vai fechar.",
+      "Se não fizermos nada, o parque fechará.",
+      "Se a gente não fizer nada, o parque vai fechar.",
+      "Se nós não fizermos nada, o parque fechará.",
+      "Se nós não fizermos nada, o parque vai fechar."
+     ],
+     "explain": "Futuro do subjuntivo."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Basta ver los resultados.",
+     "answers": [
+      "Basta ver os resultados."
+     ],
+     "explain": "Basta + infinitivo."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "A pesar de las dificultades, seguimos.",
+     "answers": [
+      "Apesar das dificuldades, seguimos.",
+      "Apesar das dificuldades, continuamos.",
+      "Apesar das dificuldades, nós continuamos.",
+      "Apesar das dificuldades, nós seguimos."
+     ],
+     "explain": "Apesar de + as = das."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Unidad y repaso de las unidades 1 y 2.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "É possível que os vereadores ainda não ___ (ler) o projeto.",
+     "answers": [
+      "tenham lido"
+     ],
+     "explain": "Perfeito do subjuntivo."
+    },
+    {
+     "id": "M2",
+     "type": "choice",
+     "prompt": "Pelo visto, a campanha ___.",
+     "options": [
+      "deu certo",
+      "dê certo",
+      "desse certo"
+     ],
+     "answer": 0,
+     "explain": "Pelo visto + indicativo."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "En una carta formal al alcalde se escribe:",
+     "options": [
+      "Solicitamos a Vossa Excelência que receba os moradores.",
+      "E aí, prefeito, recebe a gente?",
+      "Cê recebe a gente, né?"
+     ],
+     "answer": 0,
+     "explain": "Registro formal."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Eles ___ (dever, esquecer) a promessa.",
+     "answers": [
+      "devem ter esquecido"
+     ],
+     "explain": "Conjetura sobre el pasado."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "Haviam muitas pessoas na praça.",
+     "answers": [
+      "Havia muitas pessoas na praça."
+     ],
+     "explain": "Haver invariable."
+    },
+    {
+     "id": "M6",
+     "type": "gap",
+     "prompt": "Talvez a verba ___ (chegar) no ano que vem.",
+     "answers": [
+      "chegue"
+     ],
+     "explain": "Talvez + subjuntivo."
+    },
+    {
+     "id": "M7",
+     "type": "choice",
+     "prompt": "Forma coloquial de «vamos almoçar»:",
+     "options": [
+      "bora almoçar",
+      "outrossim almocemos",
+      "almoce-se"
+     ],
+     "answer": 0,
+     "explain": "Bora."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Aunque llueva, la faena colectiva se mantiene.",
+     "answers": [
+      "Embora chova, o mutirão será mantido.",
+      "Mesmo que chova, o mutirão será mantido.",
+      "Embora chova, o mutirão está mantido.",
+      "Mesmo que chova, o mutirão está mantido.",
+      "Ainda que chova, o mutirão será mantido."
+     ],
+     "explain": "Embora + subjuntivo."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "La biblioteca de tu barrio va a cerrar. Escribe un discurso (250–350 palabras) para convencer a los vecinos de defenderla.",
+   "targets": [
+    "concesión y refutación",
+    "preguntas retóricas",
+    "llamado a la acción"
+   ],
+   "checklist": [
+    "Apertura que capte la atención",
+    "Una concesión y su respuesta (é verdade que…, mas)",
+    "Al menos dos preguntas retóricas",
+    "Un ejemplo concreto",
+    "Llamado a actuar con se + futuro do subjuntivo o vamos",
+    "Entre 250 y 350 palabras"
+   ],
+   "model": "Vizinhos e vizinhas,\n\nquantos de vocês aprenderam a gostar de ler sentados naquelas cadeiras tortas da nossa biblioteca? Quantos fizeram ali o primeiro trabalho da escola, quando ainda não havia computador em casa? Pois é esse lugar, que já faz parte da história de tanta gente, que querem fechar no fim do semestre.\n\nÉ verdade que o prédio precisa de reforma. Também é verdade que o número de empréstimos caiu nos últimos anos. Não há como negar. Acontece que uma biblioteca não se mede apenas pelos livros que saem pela porta. Basta ver o que se passa numa terça qualquer: há idosos aprendendo a usar o celular, estudantes que não têm silêncio em casa, mães que levam os filhos para ouvir histórias. Onde essas pessoas vão ficar? No shopping?\n\nDizem que falta verba. Ora, o que falta é prioridade. E o pior: ninguém nos perguntou nada. A decisão foi tomada numa sala fechada, como se o assunto não fosse nosso. A reforma do telhado custa menos do que a decoração de Natal da avenida principal. Não temos nada contra as luzes, mas elas se apagam em janeiro, ao passo que um leitor formado continua aceso a vida inteira.\n\nPor isso, não peço apenas a sua indignação. Peço o seu tempo. Na quinta, às sete, haverá uma audiência na câmara. Se formos dez, seremos ignorados com educação. Se formos duzentos, terão de nos ouvir. Assinem o abaixo-assinado, tragam um parente, contem sua história.\n\nEmbora ninguém possa garantir a vitória, uma coisa é certa: se não fizermos nada, a porta vai fechar. E porta de biblioteca, quando fecha, raramente volta a abrir.\n\nVamos até lá juntos?"
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un correo (250–350 palabras) a la dirección de tu empresa o escuela para convencerla de adoptar un cambio, respondiendo de antemano a dos objeciones.",
+   "targets": [
+    "argumentación formal",
+    "condiciones",
+    "ejemplos"
+   ],
+   "checklist": [
+    "Propuesta clara desde el principio",
+    "Dos objeciones reconocidas y respondidas",
+    "Una condición con caso o se",
+    "Un conector de ejemplo y uno de conclusión",
+    "Tono formal y cortés",
+    "Entre 250 y 350 palabras"
+   ],
+   "model": "Prezada Diretora,\n\nEscrevo para propor que a escola mantenha a quadra aberta aos moradores nas manhãs de sábado. A medida é simples, custa pouco e, a meu ver, traria benefícios tanto para os alunos quanto para o bairro.\n\nAntes de mais nada, reconheço que há preocupações legítimas. A primeira é a segurança. De fato, abrir os portões sem qualquer controle seria imprudente. Contudo, ninguém propõe isso. A entrada poderia ser feita mediante um cadastro na secretaria, e um grupo de pais já se ofereceu para se revezar no acompanhamento das atividades.\n\nA segunda preocupação diz respeito à conservação do espaço. Entendo que a senhora tema prejuízos. A experiência mostra, porém, que as pessoas tendem a cuidar daquilo que sentem como seu. Tomemos o caso da escola municipal do bairro vizinho: depois de abrir a quadra, a direção registrou menos pichações, e não mais, porque os próprios frequentadores passaram a vigiar o local.\n\nVale lembrar que muitas crianças não têm onde brincar com segurança nos fins de semana. Se oferecermos essa possibilidade, fortaleceremos o vínculo entre a escola e as famílias, o que costuma refletir-se no desempenho em sala de aula.\n\nSugiro, portanto, um período de experiência de três meses. Caso surjam problemas que não possamos resolver, a iniciativa será suspensa sem maiores custos. Caso funcione, teremos um motivo de orgulho.\n\nA senhora há de concordar que uma escola não ensina apenas entre quatro paredes. Ensina também pelo exemplo, e poucas lições valem tanto quanto a de compartilhar o que é de todos.\n\nFico à disposição para apresentar os detalhes numa reunião, no dia que lhe for mais conveniente.\n\nAtenciosamente,\nRafael Nogueira"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "A praça que quase virou estacionamento",
+   "intro": "Lee la columna y contesta.",
+   "paragraphs": [
+    "Quando a prefeitura de uma cidade do interior de Goiás anunciou que a praça das Mangueiras daria lugar a um estacionamento, pouca gente se espantou. O centro está mesmo congestionado, os comerciantes reclamam há anos e, convenhamos, a praça andava maltratada: bancos quebrados, lâmpadas queimadas, mato crescendo entre as pedras. Quem defenderia um lugar assim?",
+    "A resposta veio de onde menos se esperava. Luíza Barros, professora aposentada, não organizou uma passeata nem escreveu um manifesto. Durante um mês, sentou-se num banco da praça com um caderno e anotou quem passava por ali. Descobriu que, num dia comum, mais de trezentas pessoas atravessavam o local ou paravam nele: trabalhadores almoçando à sombra, estudantes esperando o ônibus, vendedores de picolé, um senhor que jogava damas sozinho até aparecer adversário.",
+    "Na audiência pública, ela não chamou ninguém de insensível. Começou concordando com os comerciantes. «É verdade que faltam vagas», disse. «Eu mesma já rodei meia hora para estacionar.» Em seguida, leu o caderno. Depois perguntou: «Quantas dessas trezentas pessoas vão continuar vindo ao centro quando, em vez de sombra, encontrarem asfalto a quarenta graus? E se elas não vierem, quem vai comprar nas lojas?»",
+    "O argumento tinha uma virtude rara: falava a língua do adversário. Em vez de opor o verde ao dinheiro, mostrava que um dependia do outro. Lembrou ainda o caso de uma cidade vizinha, onde o movimento do comércio caiu depois que a praça central desapareceu. Por fim, propôs uma alternativa concreta, usar um terreno abandonado a duas quadras dali como estacionamento, e recuperar a praça em mutirão.",
+    "Nem tudo foi resolvido naquela noite. Houve quem rebatesse que o terreno tinha dono, o que era verdade, e que mutirões começam animados e acabam esquecidos, o que às vezes também é. Ainda assim, o projeto original foi adiado e uma comissão passou a estudar a proposta. Meses depois, os bancos foram consertados.",
+    "Há quem desconfie desse tipo de história, e com alguma razão. Nem toda causa dispõe de alguém com tempo livre para passar um mês num banco de praça, e nem toda prefeitura se deixa convencer por um caderno. Seria ingênuo imaginar que bons argumentos bastam quando há interesses poderosos em jogo. No caso das Mangueiras, pesaram também a proximidade das eleições e a presença de um repórter na audiência. Mas isso não diminui o mérito do método. Os fatores externos abriram uma porta; foi preciso ter algo consistente para apresentar quando ela se abriu.",
+    "Vale notar, além disso, o tom. Luíza não transformou vizinhos em inimigos. Quando um lojista a interrompeu, irritado, ela esperou que terminasse, resumiu a queixa dele com as próprias palavras e perguntou se tinha entendido bem. Só então respondeu. Quem se sente ouvido costuma ouvir melhor. Hoje, o mesmo lojista vende água de coco na calçada em frente à praça e, pelo que dizem, não se queixa do movimento.",
+    "O que se pode aprender com a professora? Talvez que convencer não é gritar mais alto, e sim ouvir primeiro, levar provas e oferecer uma saída. Por mais justa que seja uma causa, ela raramente vence sozinha. Alguém precisa dar-se ao trabalho de contar quem passa pela praça."
+   ],
+   "glossary": [
+    {
+     "en": "convenhamos",
+     "es": "reconozcámoslo"
+    },
+    {
+     "en": "o mato",
+     "es": "la maleza"
+    },
+    {
+     "en": "a passeata",
+     "es": "la marcha"
+    },
+    {
+     "en": "o picolé",
+     "es": "la paleta de hielo"
+    },
+    {
+     "en": "as damas",
+     "es": "las damas (juego)"
+    },
+    {
+     "en": "a vaga",
+     "es": "el lugar para estacionar"
+    },
+    {
+     "en": "o terreno",
+     "es": "el terreno"
+    },
+    {
+     "en": "a saída",
+     "es": "la salida, la solución"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "O que a prefeitura queria fazer na praça?",
+     "options": [
+      "Um estacionamento.",
+      "Uma biblioteca.",
+      "Um mercado."
+     ],
+     "answer": 0,
+     "explain": "Daria lugar a um estacionamento."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "O que Luíza fez durante um mês?",
+     "options": [
+      "Anotou quem passava pela praça.",
+      "Organizou passeatas.",
+      "Consertou os bancos."
+     ],
+     "answer": 0,
+     "explain": "Sentou-se com um caderno."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Na audiência, ela começou atacando os comerciantes.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Começou concordando."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "O argumento dela unia a praça e o comércio.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Um dependia do outro."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "Ela propôs usar um terreno ___ a duas quadras dali.",
+     "answers": [
+      "abandonado"
+     ],
+     "explain": "Terreno abandonado."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Qual foi uma objeção verdadeira?",
+     "options": [
+      "O terreno tinha dono.",
+      "A praça não tinha árvores.",
+      "Não havia comerciantes."
+     ],
+     "answer": 0,
+     "explain": "Houve quem rebatesse."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "O que aconteceu com o projeto original?",
+     "options": [
+      "Foi adiado.",
+      "Foi aprovado na hora.",
+      "Foi executado pela metade."
+     ],
+     "answer": 0,
+     "explain": "Foi adiado."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "Ella propuso una alternativa concreta.",
+     "answers": [
+      "Ela propôs uma alternativa concreta."
+     ],
+     "explain": "Propor → propôs."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Debate na rádio do bairro",
+   "intro": "Escucha un debate sobre cerrar una calle a los coches los domingos.",
+   "lines": [
+    {
+     "who": "Mariana",
+     "voice": "glassy",
+     "text": "Estamos de volta. O assunto é fechar a rua principal para carros aos domingos. Lucas, você é contra. Por quê?"
+    },
+    {
+     "who": "Lucas",
+     "voice": "rounded",
+     "text": "Olha, eu tenho uma loja ali há quinze anos. Se o cliente não consegue chegar de carro, ele simplesmente não vem."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "Entendo a preocupação, Lucas, mas será que é isso mesmo que acontece?"
+    },
+    {
+     "who": "Lucas",
+     "voice": "rounded",
+     "text": "No domingo eu preciso vender. Não posso pagar para ver."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "Ninguém está pedindo isso. A proposta é testar por três meses e medir as vendas."
+    },
+    {
+     "who": "Mariana",
+     "voice": "glassy",
+     "text": "E se as vendas caírem?"
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "Se caírem, a gente volta atrás. Simples assim."
+    },
+    {
+     "who": "Lucas",
+     "voice": "rounded",
+     "text": "Por mais que o teste pareça inofensivo, quem perde o domingo não recupera."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "Basta ver o que aconteceu na rua do mercado: os restaurantes passaram a ter fila."
+    },
+    {
+     "who": "Lucas",
+     "voice": "rounded",
+     "text": "Lá é diferente, tem restaurante. Eu vendo ferragens. Quem passeia comprando parafuso?"
+    },
+    {
+     "who": "Mariana",
+     "voice": "glassy",
+     "text": "Essa é uma boa pergunta. Beatriz?"
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "É boa mesmo. Talvez o horário possa ser outro, só à tarde, quando a loja já fechou."
+    },
+    {
+     "who": "Lucas",
+     "voice": "rounded",
+     "text": "Aí já dá para conversar."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Qual é a preocupação principal de Lucas?",
+     "options": [
+      "Que os clientes não venham.",
+      "Que haja barulho.",
+      "Que a rua fique suja."
+     ],
+     "answer": 0,
+     "explain": "Sem carro, o cliente não vem."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "O que Beatriz propõe?",
+     "options": [
+      "Testar por três meses.",
+      "Fechar a rua para sempre.",
+      "Abrir um restaurante."
+     ],
+     "answer": 0,
+     "explain": "Testar e medir."
+    },
+    {
+     "id": "L3",
+     "type": "gap",
+     "prompt": "Beatriz cita a rua do ___, onde os restaurantes ganharam fila.",
+     "answers": [
+      "mercado"
+     ],
+     "explain": "Rua do mercado."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "O que Lucas vende?",
+     "options": [
+      "Ferragens.",
+      "Roupas.",
+      "Comida."
+     ],
+     "answer": 0,
+     "explain": "Vendo ferragens."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Que solução aparece no final?",
+     "options": [
+      "Fechar só à tarde.",
+      "Fechar só aos sábados.",
+      "Não fazer nada."
+     ],
+     "answer": 0,
+     "explain": "Só à tarde."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "No final, Lucas continua sem querer conversar.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Aí já dá para conversar."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Entendo a preocupação.",
+     "answers": [
+      "Entendo a preocupação."
+     ],
+     "explain": "Concessão."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Se caírem, a gente volta atrás.",
+     "answers": [
+      "Se caírem, a gente volta atrás."
+     ],
+     "explain": "Futuro do subjuntivo."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Essa é uma boa pergunta.",
+     "answers": [
+      "Essa é uma boa pergunta."
+     ],
+     "explain": "Essa."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Aí já dá para conversar.",
+     "answers": [
+      "Aí já dá para conversar."
+     ],
+     "explain": "Aí."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Convence a un amigo escéptico de que vale la pena aprender portugués.",
+     "questions": [
+      "Por que eu deveria estudar português? Todo mundo entende espanhol.",
+      "E não é parecido demais?"
+     ],
+     "model": "É verdade que muitos brasileiros entendem um pouco de espanhol, mas será que você quer só ser entendido pela metade? Se falar português, vai fazer amizades de outro jeito. E justamente por ser parecido, você avança rápido.",
+     "checklist": [
+      "Una concesión",
+      "Una pregunta retórica",
+      "Una consecuencia con se"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Defiende ante tu ayuntamiento la creación de un parque.",
+     "questions": [
+      "Temos pouca verba. Por que um parque?"
+     ],
+     "model": "Sei que a verba é curta. Ainda assim, um parque é investimento em saúde. Basta ver as cidades que plantaram árvores: as pessoas caminham mais. O que não podemos é continuar adiando.",
+     "checklist": [
+      "Concesión y refutación",
+      "Un ejemplo",
+      "Frase de realce (o que…)"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Invita a tus vecinos a una faena colectiva.",
+     "questions": [
+      "Você vai participar do mutirão?",
+      "O que a gente ganha com isso?"
+     ],
+     "model": "Vamos cuidar do que é nosso. Se cada um der duas horas no sábado, a praça fica nova. O que a gente ganha? Um lugar bonito e vizinhos que se conhecem.",
+     "checklist": [
+      "Vamos + infinitivo",
+      "Se + futuro do subjuntivo",
+      "Un beneficio concreto"
+     ]
+    }
+   ],
+   "repeat": [
+    "Embora seja caro, vale a pena.",
+    "O que falta é vontade.",
+    "Se agirmos agora, evitaremos o pior.",
+    "Será que isso é justo?",
+    "Entendo a preocupação, mas discordo.",
+    "Precisamos analisar a causa."
+   ]
+  }
+ }
+}

@@ -1,0 +1,1502 @@
+{
+ "id": "pt-c2-01",
+ "level": "C2",
+ "n": 1,
+ "title": "Estilo e retórica",
+ "goals": [
+  "Reconocer y nombrar las principales figuras retóricas y explicar su efecto.",
+  "Alterar el orden de la frase para destacar o dar ritmo.",
+  "Comprender y usar con tino el mais-que-perfeito simple y otros tiempos cultos.",
+  "Manejar perífrasis propias del registro literario.",
+  "Comentar el estilo de un texto y escribir un relato con intención estética."
+ ],
+ "learn": [
+  {
+   "id": "g-figuras",
+   "kind": "grammar",
+   "title": "Figuras retóricas: decir más de lo que se dice",
+   "html": "<p>Las figuras retóricas no son adorno: orientan la emoción y el argumento. Casi todas existen en español, pero cambia el nombre en portugués y, a veces, el artículo.</p><table><thead><tr><th>Figura</th><th>Qué hace</th><th>Ejemplo</th></tr></thead><tbody><tr><td>a metáfora</td><td>identifica dos cosas sin «como»</td><td><em>A memória é uma casa de janelas abertas.</em></td></tr><tr><td>a comparação</td><td>relaciona con nexo (<em>como, feito, tal qual</em>)</td><td><em>Ele chegou feito um furacão.</em></td></tr><tr><td>a metonímia</td><td>nombra una cosa por otra contigua</td><td><em>Li Clarice a tarde inteira.</em></td></tr><tr><td>a antítese</td><td>opone ideas</td><td><em>Falava muito e dizia pouco.</em></td></tr><tr><td>o paradoxo</td><td>une lo que parece imposible</td><td><em>Era um silêncio ensurdecedor.</em></td></tr><tr><td>a hipérbole</td><td>exagera</td><td><em>Já te pedi isso um milhão de vezes.</em></td></tr><tr><td>o eufemismo</td><td>suaviza</td><td><em>Seu avô nos deixou em março.</em></td></tr><tr><td>a anáfora</td><td>repite el inicio</td><td><em>Voltei pela rua, voltei pelo cheiro, voltei por ela.</em></td></tr><tr><td>a gradação</td><td>sube o baja por escalones</td><td><em>Pediu, insistiu, implorou.</em></td></tr><tr><td>a prosopopeia</td><td>da vida a lo inanimado</td><td><em>A cidade bocejava.</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "A metáfora é um figura muito comum.",
+     "right": "A metáfora é uma figura muito comum.",
+     "why": "<em>Figura</em> es femenino: <em>uma figura</em>."
+    },
+    {
+     "wrong": "Ele chegou como um furacão, a metáfora é clara.",
+     "right": "Ele chegou como um furacão: a comparação é clara.",
+     "why": "Con nexo (<em>como</em>) es comparación, no metáfora."
+    },
+    {
+     "wrong": "O paradoja do título me chamou a atenção.",
+     "right": "O paradoxo do título me chamou a atenção.",
+     "why": "En portugués es <em>o paradoxo</em>, masculino y con <em>x</em>."
+    }
+   ]
+  },
+  {
+   "id": "g-ordem",
+   "kind": "grammar",
+   "title": "Orden marcado e inversiones",
+   "html": "<p>El orden neutro es sujeto–verbo–complemento. Alterarlo pone algo en primer plano.</p><table><thead><tr><th>Recurso</th><th>Neutro</th><th>Marcado</th></tr></thead><tbody><tr><td>sujeto pospuesto</td><td><em>Os dias difíceis chegaram.</em></td><td><em>Chegaram os dias difíceis.</em></td></tr><tr><td>complemento al frente (topicalización)</td><td><em>Eu não perdoo isso.</em></td><td><em>Isso eu não perdoo.</em></td></tr><tr><td>atributo al frente</td><td><em>A noite era longa.</em></td><td><em>Longa era a noite.</em></td></tr><tr><td>negativo al frente (sin doble negación)</td><td><em>Eu não vi nada.</em></td><td><em>Nada vi.</em></td></tr><tr><td>adverbio + próclisis</td><td><em>Disseram-me isso.</em></td><td><em>Nunca me disseram isso.</em></td></tr><tr><td>condicional sin <em>se</em></td><td><em>Se eu fosse você…</em></td><td><em>Fosse eu você…</em></td></tr></tbody></table><p>El adjetivo antepuesto suele ser valorativo: <em>um grande homem</em> (admirable) / <em>um homem grande</em> (corpulento); <em>um simples gesto</em> (nada más que un gesto) / <em>um gesto simples</em> (sin complicación).</p>",
+   "watch": [
+    {
+     "wrong": "Isso eu não o perdoo.",
+     "right": "Isso eu não perdoo.",
+     "why": "En Brasil el complemento topicalizado no se duplica con pronombre átono como en español («eso no lo perdono»)."
+    },
+    {
+     "wrong": "Nunca não vi nada igual.",
+     "right": "Nunca vi nada igual.",
+     "why": "Si el negativo va antes del verbo, no se añade <em>não</em>."
+    },
+    {
+     "wrong": "Nunca disseram-me a verdade.",
+     "right": "Nunca me disseram a verdade.",
+     "why": "Las palabras negativas atraen el pronombre antes del verbo."
+    }
+   ]
+  },
+  {
+   "id": "g-tempos",
+   "kind": "grammar",
+   "title": "Tiempos compuestos y formas poco frecuentes",
+   "html": "<p>En la prosa cuidada aparecen formas que casi no se oyen en la calle.</p><table><thead><tr><th>Forma</th><th>Ejemplo</th><th>En el habla diaria</th></tr></thead><tbody><tr><td>mais-que-perfeito simples</td><td><em>Ela já partira quando cheguei.</em></td><td><em>já tinha partido</em></td></tr><tr><td>mais-que-perfeito com <em>haver</em></td><td><em>Ele havia prometido voltar.</em></td><td><em>tinha prometido</em></td></tr><tr><td>condicional composto</td><td><em>Eu teria feito o mesmo.</em></td><td>igual</td></tr><tr><td>mais-que-perfeito do subjuntivo</td><td><em>Se houvesse tempo, teríamos ficado.</em></td><td><em>se tivesse tempo</em> (coloquial)</td></tr><tr><td>optativo / exclamativo</td><td><em>Quem me dera voltar!</em> / <em>Pudera!</em></td><td>fórmulas fijas</td></tr></tbody></table><p><strong>Ojo:</strong> <em>tivera</em> es el mais-que-perfeito simple de <em>ter</em> (= <em>tinha tido</em>), no un subjuntivo como el español «tuviera». El imperfecto de subjuntivo es <em>tivesse</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Se eu tivera tempo, iria.",
+     "right": "Se eu tivesse tempo, iria.",
+     "why": "«Si tuviera» = <em>se eu tivesse</em>; <em>tivera</em> es un pasado anterior de indicativo."
+    },
+    {
+     "wrong": "Se houvessem problemas, teríamos avisado.",
+     "right": "Se houvesse problemas, teríamos avisado.",
+     "why": "<em>Haver</em> existencial va siempre en singular."
+    },
+    {
+     "wrong": "Eu haveria feito diferente.",
+     "right": "Eu teria feito diferente.",
+     "why": "Para el condicional compuesto se usa <em>ter</em>; con <em>haver</em> suena arcaico."
+    }
+   ]
+  },
+  {
+   "id": "g-literario",
+   "kind": "grammar",
+   "title": "El registro literario y sus perífrasis",
+   "html": "<p>Las perífrasis matizan el momento y la actitud; el registro literario las explota.</p><table><thead><tr><th>Perífrasis</th><th>Sentido</th><th>Ejemplo</th></tr></thead><tbody><tr><td>haver de + inf.</td><td>promesa, convicción</td><td><em>Hei de voltar a Ouro Preto.</em></td></tr><tr><td>pôr-se a + inf.</td><td>comienzo repentino</td><td><em>Pôs-se a chorar.</em></td></tr><tr><td>vir a + inf.</td><td>acabar sucediendo</td><td><em>Viria a ser um grande poeta.</em></td></tr><tr><td>estar por + inf.</td><td>aún pendiente</td><td><em>A história está por escrever.</em></td></tr><tr><td>ir + gerúndio</td><td>progresión lenta</td><td><em>A tarde ia morrendo.</em></td></tr><tr><td>não fosse / não fora</td><td>«de no ser por»</td><td><em>Não fosse a chuva, teríamos saído.</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Se pôs a chorar no meio da sala.",
+     "right": "Pôs-se a chorar no meio da sala.",
+     "why": "En la norma culta no se empieza la frase con pronombre átono."
+    },
+    {
+     "wrong": "Hei voltar um dia.",
+     "right": "Hei de voltar um dia.",
+     "why": "La perífrasis pide <em>de</em>: <em>haver de</em>."
+    },
+    {
+     "wrong": "Ele começou a pôr-se chorando.",
+     "right": "Ele pôs-se a chorar.",
+     "why": "<em>Pôr-se a</em> ya indica comienzo y lleva infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "v-recursos",
+   "kind": "vocab",
+   "title": "Vocabulario: analizar el estilo",
+   "words": [
+    {
+     "id": "w-recursos-01",
+     "en": "o recurso",
+     "es": "el recurso",
+     "example": "A repetição é o principal recurso do poema."
+    },
+    {
+     "id": "w-recursos-02",
+     "en": "a imagem",
+     "es": "la imagen",
+     "example": "A imagem do rio volta em cada estrofe."
+    },
+    {
+     "id": "w-recursos-03",
+     "en": "o sentido figurado",
+     "es": "el sentido figurado",
+     "example": "Aqui, a palavra «casa» tem sentido figurado."
+    },
+    {
+     "id": "w-recursos-04",
+     "en": "o trecho",
+     "es": "el fragmento, el pasaje",
+     "example": "Releia o trecho final em voz alta."
+    },
+    {
+     "id": "w-recursos-05",
+     "en": "a estrofe",
+     "es": "la estrofa",
+     "example": "A primeira estrofe apresenta o conflito."
+    },
+    {
+     "id": "w-recursos-06",
+     "en": "o verso",
+     "es": "el verso",
+     "example": "Cada verso termina com uma pergunta."
+    },
+    {
+     "id": "w-recursos-07",
+     "en": "o narrador",
+     "es": "el narrador",
+     "example": "O narrador não é confiável."
+    },
+    {
+     "id": "w-recursos-08",
+     "en": "o enredo",
+     "es": "la trama",
+     "example": "O enredo é simples, mas a linguagem não."
+    },
+    {
+     "id": "w-recursos-09",
+     "en": "o desfecho",
+     "es": "el desenlace",
+     "example": "O desfecho contraria a expectativa."
+    },
+    {
+     "id": "w-recursos-10",
+     "en": "a ênfase",
+     "es": "el énfasis",
+     "example": "A inversão dá ênfase ao adjetivo."
+    },
+    {
+     "id": "w-recursos-11",
+     "en": "o tom",
+     "es": "el tono",
+     "example": "O tom é melancólico sem ser dramático."
+    },
+    {
+     "id": "w-recursos-12",
+     "en": "a cadência",
+     "es": "la cadencia",
+     "example": "As frases curtas criam uma cadência seca."
+    },
+    {
+     "id": "w-recursos-13",
+     "en": "o exagero",
+     "es": "la exageración",
+     "example": "O exagero provoca o riso."
+    },
+    {
+     "id": "w-recursos-14",
+     "en": "a sutileza",
+     "es": "la sutileza",
+     "example": "A sutileza do final me conquistou."
+    }
+   ]
+  },
+  {
+   "id": "v-literario",
+   "kind": "vocab",
+   "title": "Vocabulario: palabras de registro literario",
+   "words": [
+    {
+     "id": "w-literario-01",
+     "en": "o crepúsculo",
+     "es": "el crepúsculo",
+     "example": "O crepúsculo tingia os telhados."
+    },
+    {
+     "id": "w-literario-02",
+     "en": "o alvorecer",
+     "es": "el amanecer, el alba",
+     "example": "Partimos ao alvorecer."
+    },
+    {
+     "id": "w-literario-03",
+     "en": "o entardecer",
+     "es": "el atardecer",
+     "example": "O entardecer no sertão é lento."
+    },
+    {
+     "id": "w-literario-04",
+     "en": "a penumbra",
+     "es": "la penumbra",
+     "example": "A sala ficou na penumbra."
+    },
+    {
+     "id": "w-literario-05",
+     "en": "o devaneio",
+     "es": "la ensoñación",
+     "example": "Perdeu-se num devaneio antigo."
+    },
+    {
+     "id": "w-literario-06",
+     "en": "a lembrança",
+     "es": "el recuerdo",
+     "example": "A lembrança da avó ainda o comovia."
+    },
+    {
+     "id": "w-literario-07",
+     "en": "outrora",
+     "es": "antaño",
+     "example": "Outrora, a praça era o coração da vila."
+    },
+    {
+     "id": "w-literario-08",
+     "en": "efêmero",
+     "es": "efímero",
+     "example": "A alegria foi efêmera."
+    },
+    {
+     "id": "w-literario-09",
+     "en": "longínquo",
+     "es": "lejano",
+     "example": "Ouvia-se um apito longínquo."
+    },
+    {
+     "id": "w-literario-10",
+     "en": "sereno",
+     "es": "sereno",
+     "example": "Ela respondeu com um olhar sereno."
+    },
+    {
+     "id": "w-literario-11",
+     "en": "vislumbrar",
+     "es": "vislumbrar",
+     "example": "Da janela, vislumbrava o mar."
+    },
+    {
+     "id": "w-literario-12",
+     "en": "evocar",
+     "es": "evocar",
+     "example": "O cheiro de café evoca a infância."
+    },
+    {
+     "id": "w-literario-13",
+     "en": "desvanecer-se",
+     "es": "desvanecerse",
+     "example": "A esperança desvaneceu-se aos poucos."
+    },
+    {
+     "id": "w-literario-14",
+     "en": "pairar",
+     "es": "flotar, cernerse",
+     "example": "Um silêncio pairava sobre a mesa."
+    }
+   ]
+  },
+  {
+   "id": "e-comentar",
+   "kind": "expressions",
+   "title": "Expresiones para comentar un texto",
+   "html": "<p>Fórmulas para describir efectos sin repetir «é bonito».</p><table><thead><tr><th>Función</th><th>Expresión</th></tr></thead><tbody><tr><td>identificar</td><td><em>O autor recorre a… / lança mão de…</em></td></tr><tr><td>explicar el efecto</td><td><em>Com isso, o texto ganha… / O que se cria é…</em></td></tr><tr><td>destacar</td><td><em>Chama a atenção o fato de… / Vale notar que…</em></td></tr><tr><td>interpretar</td><td><em>Dá para ler isso como… / Tudo indica que…</em></td></tr><tr><td>matizar</td><td><em>Não se trata apenas de…, mas de…</em></td></tr><tr><td>valorar</td><td><em>É aí que reside a força do trecho.</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "O autor recorre da ironia.",
+     "right": "O autor recorre à ironia.",
+     "why": "<em>Recorrer a</em>; con palabra femenina hay crase: <em>à ironia</em>."
+    },
+    {
+     "wrong": "Chama a atenção de que o narrador se cala.",
+     "right": "Chama a atenção o fato de o narrador se calar.",
+     "why": "La oración es el sujeto de <em>chamar a atenção</em>: sin <em>de que</em> suelto."
+    },
+    {
+     "wrong": "O texto lança a mão de metáforas.",
+     "right": "O texto lança mão de metáforas.",
+     "why": "La locución es <em>lançar mão de</em>, sin artículo."
+    }
+   ]
+  },
+  {
+   "id": "s-ritmo",
+   "kind": "strategy",
+   "title": "Sonido y ritmo: falara no es falará",
+   "html": "<p>Leer en voz alta revela el estilo. La sílaba tónica distingue tiempos:</p><table><thead><tr><th>Escrito</th><th>Tónica</th><th>Valor</th></tr></thead><tbody><tr><td><em>falara</em></td><td>fa-<strong>LA</strong>-ra</td><td>ya había hablado</td></tr><tr><td><em>falará</em></td><td>fa-la-<strong>RÁ</strong></td><td>hablará</td></tr><tr><td><em>cantaram</em></td><td>can-<strong>TA</strong>-ram</td><td>cantaron / habían cantado</td></tr><tr><td><em>cantarão</em></td><td>can-ta-<strong>RÃO</strong></td><td>cantarán</td></tr></tbody></table><p>La coma marca el aire del complemento antepuesto largo (<em>Naquela casa de janelas azuis, ninguém dormia.</em>). En la anáfora, repite la misma entonación y sube en el último miembro.</p>",
+   "watch": [
+    {
+     "wrong": "Amanhã ele falara com você.",
+     "right": "Amanhã ele falará com você.",
+     "why": "El futuro lleva acento en la última sílaba."
+    },
+    {
+     "wrong": "Eles cantarão ontem.",
+     "right": "Eles cantaram ontem.",
+     "why": "<em>-ram</em> átono es pasado; <em>-rão</em> tónico es futuro."
+    },
+    {
+     "wrong": "Naquela casa, ninguém não dormia.",
+     "right": "Naquela casa, ninguém dormia.",
+     "why": "<em>Ninguém</em> antepuesto ya niega."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Reconocer la figura",
+   "instructions": "Elige la figura que domina cada frase.",
+   "topic": "g-figuras",
+   "items": [
+    {
+     "id": "A1",
+     "type": "choice",
+     "prompt": "«A cidade bocejava às seis da manhã.»",
+     "options": [
+      "prosopopeia",
+      "eufemismo",
+      "metonímia"
+     ],
+     "answer": 0,
+     "explain": "Se atribuye una acción humana a la ciudad."
+    },
+    {
+     "id": "A2",
+     "type": "choice",
+     "prompt": "«Bebeu dois copos e foi dormir.» (bebió lo que contenían)",
+     "options": [
+      "hipérbole",
+      "metonímia",
+      "antítese"
+     ],
+     "answer": 1,
+     "explain": "El recipiente está por el contenido."
+    },
+    {
+     "id": "A3",
+     "type": "choice",
+     "prompt": "«Chorei rios de lágrimas.»",
+     "options": [
+      "hipérbole",
+      "eufemismo",
+      "anáfora"
+     ],
+     "answer": 0,
+     "explain": "Exageración evidente."
+    },
+    {
+     "id": "A4",
+     "type": "choice",
+     "prompt": "«O senhor faltou com a verdade.»",
+     "options": [
+      "gradação",
+      "eufemismo",
+      "paradoxo"
+     ],
+     "answer": 1,
+     "explain": "Suaviza «mentiu»."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "«Era pouco, era nada, era menos que nada.»",
+     "options": [
+      "gradação",
+      "comparação",
+      "metonímia"
+     ],
+     "answer": 0,
+     "explain": "La serie baja por escalones."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "«Quanto mais cheia a agenda, mais vazia a vida.»",
+     "options": [
+      "eufemismo",
+      "prosopopeia",
+      "antítese"
+     ],
+     "answer": 2,
+     "explain": "Opone <em>cheia</em> y <em>vazia</em>."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Seus olhos eram dois faróis na noite: é uma ___ (figura sin nexo).",
+     "answers": [
+      "metáfora"
+     ],
+     "explain": "Identifica ojos y faros sin <em>como</em>."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Orden marcado",
+   "instructions": "Completa o elige según el efecto de estilo.",
+   "topic": "g-ordem",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Neutro: «A espera foi longa.» Marcado: «___ foi a espera.»",
+     "answers": [
+      "Longa"
+     ],
+     "explain": "El atributo al frente concuerda con <em>a espera</em>."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Fosse eu o diretor, ___ (mudar, condicional) tudo.",
+     "answers": [
+      "mudaria"
+     ],
+     "explain": "<em>Fosse eu</em> = <em>se eu fosse</em>; pide condicional."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "¿Cuál topicaliza el complemento a la brasileña?",
+     "options": [
+      "Esse filme eu já vi.",
+      "Esse filme eu já o vi a ele.",
+      "Eu já vi esse filme ontem."
+     ],
+     "answer": 0,
+     "explain": "El objeto va al frente sin duplicarse."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "«Ele é um pobre homem» significa que…",
+     "options": [
+      "no tiene dinero",
+      "es digno de lástima",
+      "es tacaño"
+     ],
+     "answer": 1,
+     "explain": "<em>Pobre</em> antepuesto es valorativo."
+    },
+    {
+     "id": "B5",
+     "type": "fix",
+     "prompt": "Jamais contaram-me essa história.",
+     "answers": [
+      "Jamais me contaram essa história."
+     ],
+     "explain": "<em>Jamais</em> atrae el pronombre: próclisis."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Ninguém não soube explicar o desfecho.",
+     "answers": [
+      "Ninguém soube explicar o desfecho."
+     ],
+     "explain": "Con <em>ninguém</em> antes del verbo no va <em>não</em>."
+    },
+    {
+     "id": "B7",
+     "type": "gap",
+     "prompt": "Mal amanheceu, ___ (chegar, pretérito perfeito) as primeiras notícias.",
+     "answers": [
+      "chegaram"
+     ],
+     "explain": "El sujeto pospuesto también pide concordancia plural."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Tiempos cultos",
+   "instructions": "Escribe la forma pedida.",
+   "topic": "g-tempos",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Quando o socorro chegou, o fogo já ___ (destruir, mais-que-perfeito simples) a biblioteca.",
+     "answers": [
+      "destruíra"
+     ],
+     "explain": "<em>destruíra</em> = <em>tinha destruído</em>."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Se ___ (haver, mais-que-perfeito do subjuntivo) outra saída, ele a teria escolhido.",
+     "answers": [
+      "houvesse",
+      "tivesse havido"
+     ],
+     "explain": "<em>Haver</em> existencial, singular."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Sem a sua ajuda, eu não ___ (terminar, condicional composto) o livro.",
+     "answers": [
+      "teria terminado",
+      "teria acabado"
+     ],
+     "explain": "<em>teria</em> + participio."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "«Ela nunca vira o mar» equivale a…",
+     "options": [
+      "Ela nunca tinha visto o mar.",
+      "Ela nunca verá o mar.",
+      "Se ela nunca visse o mar."
+     ],
+     "answer": 0,
+     "explain": "<em>vira</em> es mais-que-perfeito de <em>ver</em>."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "¿Cuál es correcta?",
+     "options": [
+      "Se eu soubera, teria vindo.",
+      "Se eu soubesse, teria vindo.",
+      "Se eu saberia, teria vindo."
+     ],
+     "answer": 1,
+     "explain": "Tras <em>se</em> va el subjuntivo en <em>-sse</em>."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Se tiveram avisado antes, teríamos esperado.",
+     "answers": [
+      "Se tivessem avisado antes, teríamos esperado.",
+      "Se eles tivessem avisado antes, teríamos esperado.",
+      "Se tivessem avisado antes, nós teríamos esperado."
+     ],
+     "explain": "<em>Tiveram</em> es indicativo; la condición pide <em>tivessem</em>."
+    },
+    {
+     "id": "C7",
+     "type": "gap",
+     "prompt": "Quem me ___ (dar, forma fija de deseo) ter vinte anos de novo!",
+     "answers": [
+      "dera"
+     ],
+     "explain": "<em>Quem me dera</em> = «ojalá»."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Perífrasis literarias",
+   "instructions": "Completa con la perífrasis adecuada.",
+   "topic": "g-literario",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Ainda ___ (haver, yo, presente) de conhecer o Vale do Jequitinhonha.",
+     "answers": [
+      "hei"
+     ],
+     "explain": "<em>Hei de</em> expresa determinación."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "«O menino pôs-se a correr» indica…",
+     "options": [
+      "que dejó de correr",
+      "que empezó a correr de repente",
+      "que corría por costumbre"
+     ],
+     "answer": 1,
+     "explain": "<em>Pôr-se a</em> = comienzo súbito."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "«O melhor capítulo está por escrever» significa que…",
+     "options": [
+      "todavía no se ha escrito",
+      "se está escribiendo ahora",
+      "ya fue escrito"
+     ],
+     "answer": 0,
+     "explain": "<em>Estar por</em> = pendiente."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Nascida num sítio sem escola, ela viria ___ ser juíza.",
+     "answers": [
+      "a"
+     ],
+     "explain": "<em>Vir a</em> + infinitivo: acabar siendo."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "A luz ia ___ (desaparecer) atrás da serra.",
+     "answers": [
+      "desaparecendo"
+     ],
+     "explain": "<em>Ir</em> + gerundio: progresión."
+    },
+    {
+     "id": "D6",
+     "type": "choice",
+     "prompt": "«Não fosse o vizinho, a casa teria queimado» quiere decir:",
+     "options": [
+      "El vecino no fue.",
+      "Si no fuera por el vecino, se habría quemado.",
+      "El vecino quemó la casa."
+     ],
+     "answer": 1,
+     "explain": "<em>Não fosse</em> = de no ser por."
+    },
+    {
+     "id": "D7",
+     "type": "fix",
+     "prompt": "Se pôs a falar sem parar.",
+     "answers": [
+      "Pôs-se a falar sem parar.",
+      "Ele se pôs a falar sem parar.",
+      "Ele pôs-se a falar sem parar.",
+      "Ela se pôs a falar sem parar.",
+      "Ela pôs-se a falar sem parar."
+     ],
+     "explain": "La frase culta no empieza con pronombre átono."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Vocabulario de estilo",
+   "instructions": "Completa con una palabra de las listas.",
+   "topic": "v-recursos",
+   "items": [
+    {
+     "id": "E1",
+     "type": "gap",
+     "prompt": "A surpresa vem no ___, na última linha do conto. (desenlace)",
+     "answers": [
+      "desfecho"
+     ],
+     "explain": "<em>o desfecho</em>."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "O ___ do romance é irônico do começo ao fim. (tono)",
+     "answers": [
+      "tom"
+     ],
+     "explain": "<em>o tom</em>, con <em>m</em> final."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "Leia o ___ em que a mãe se despede. (fragmento)",
+     "answers": [
+      "trecho"
+     ],
+     "explain": "<em>o trecho</em>."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Algo «efêmero»…",
+     "options": [
+      "dura muito pouco",
+      "dura para sempre",
+      "é muito pesado"
+     ],
+     "answer": 0,
+     "explain": "<em>efêmero</em> = pasajero."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "«Outrora» quer dizer…",
+     "options": [
+      "em outra hora, mais tarde",
+      "antigamente",
+      "de vez em quando"
+     ],
+     "answer": 1,
+     "explain": "<em>outrora</em> = antaño."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Um silêncio estranho ___ (pairar, imperfeito) sobre a vila.",
+     "answers": [
+      "pairava"
+     ],
+     "explain": "<em>pairar</em> = flotar."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Comentar un texto",
+   "instructions": "Elige o completa la expresión.",
+   "topic": "e-comentar",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "A autora recorre ___ ironia para criticar os vizinhos. (a + a)",
+     "answers": [
+      "à"
+     ],
+     "explain": "Crase: <em>recorrer a</em> + <em>a ironia</em>."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "O poeta lança ___ de repetições para criar ritmo.",
+     "answers": [
+      "mão"
+     ],
+     "explain": "<em>lançar mão de</em> = echar mano de."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "Para matizar una lectura:",
+     "options": [
+      "Não se trata apenas de saudade, mas de culpa.",
+      "É bonito porque é bonito.",
+      "O texto tem palavras."
+     ],
+     "answer": 0,
+     "explain": "<em>Não se trata apenas de…, mas de…</em>"
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "«É aí que reside a força do trecho» sirve para…",
+     "options": [
+      "resumir la trama",
+      "señalar dónde está el mérito",
+      "cambiar de tema"
+     ],
+     "answer": 1,
+     "explain": "Es una fórmula de valoración."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Vale ___ que o narrador nunca diz o próprio nome. (observar)",
+     "answers": [
+      "notar",
+      "observar",
+      "ressaltar",
+      "destacar"
+     ],
+     "explain": "<em>Vale notar que</em> destaca un detalle."
+    },
+    {
+     "id": "F6",
+     "type": "fix",
+     "prompt": "O escritor recorre da metáfora.",
+     "answers": [
+      "O escritor recorre à metáfora."
+     ],
+     "explain": "<em>Recorrer a</em>, no <em>de</em>."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "fria",
+      "aquela",
+      "foi",
+      "e",
+      "longa",
+      "noite"
+     ],
+     "answers": [
+      "Longa e fria foi aquela noite.",
+      "Fria e longa foi aquela noite."
+     ],
+     "explain": "Atributo antepuesto al verbo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "jamais",
+      "feito",
+      "isso",
+      "eu",
+      "teria"
+     ],
+     "answers": [
+      "Isso eu jamais teria feito.",
+      "Isso jamais eu teria feito.",
+      "Jamais eu teria feito isso."
+     ],
+     "explain": "Complemento al frente y condicional compuesto."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "a",
+      "ido",
+      "a",
+      "pé",
+      "fosse",
+      "teríamos",
+      "chuva",
+      "não"
+     ],
+     "answers": [
+      "Não fosse a chuva, teríamos ido a pé.",
+      "Teríamos ido a pé, não fosse a chuva."
+     ],
+     "explain": "Condición sin <em>se</em>."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "a",
+      "praça",
+      "da",
+      "cantar",
+      "pôs-se",
+      "meio",
+      "no"
+     ],
+     "answers": [
+      "Pôs-se a cantar no meio da praça."
+     ],
+     "explain": "<em>Pôr-se a</em> + infinitivo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "insistir",
+      "autora",
+      "a",
+      "recorre",
+      "anáfora",
+      "para",
+      "à"
+     ],
+     "answers": [
+      "A autora recorre à anáfora para insistir."
+     ],
+     "explain": "<em>Recorrer a</em> con crase."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "nunca",
+      "nos",
+      "a",
+      "toda",
+      "verdade",
+      "disseram"
+     ],
+     "answers": [
+      "Nunca nos disseram toda a verdade."
+     ],
+     "explain": "Próclisis tras <em>nunca</em>."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Escribe en portugués.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Si yo tuviera tiempo, leería esa novela.",
+     "answers": [
+      "Se eu tivesse tempo, leria esse romance.",
+      "Se eu tivesse tempo, eu leria esse romance.",
+      "Se tivesse tempo, leria esse romance.",
+      "Se eu tivesse tempo, leria aquele romance.",
+      "Se eu tivesse tempo, eu leria aquele romance."
+     ],
+     "explain": "«Novela» extensa = <em>o romance</em>; «si tuviera» = <em>se eu tivesse</em>."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Eso no lo entiendo. (con «isso» al principio)",
+     "answers": [
+      "Isso eu não entendo.",
+      "Isso eu não compreendo.",
+      "Isso não entendo."
+     ],
+     "explain": "La topicalización no duplica el complemento."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "El autor recurre a la ironía.",
+     "answers": [
+      "O autor recorre à ironia."
+     ],
+     "explain": "<em>recorrer à</em> + femenino."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "De no ser por ti, no habría vuelto.",
+     "answers": [
+      "Não fosse você, eu não teria voltado.",
+      "Não fosse você, não teria voltado.",
+      "Se não fosse você, eu não teria voltado.",
+      "Se não fosse por você, eu não teria voltado.",
+      "Se não fosse você, não teria voltado.",
+      "Se não fosse por você, não teria voltado.",
+      "Não fosse por você, eu não teria voltado."
+     ],
+     "explain": "<em>Não fosse</em> + condicional compuesto."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Ella nunca había visto el mar.",
+     "answers": [
+      "Ela nunca tinha visto o mar.",
+      "Ela nunca havia visto o mar.",
+      "Ela nunca vira o mar.",
+      "Ela jamais tinha visto o mar."
+     ],
+     "explain": "Tres formas del mais-que-perfeito."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Un día he de volver.",
+     "answers": [
+      "Um dia hei de voltar.",
+      "Hei de voltar um dia.",
+      "Um dia eu hei de voltar.",
+      "Eu hei de voltar um dia."
+     ],
+     "explain": "<em>haver de</em> + infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Mezcla",
+   "instructions": "Repasa la unidad y lo aprendido antes.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "«Faz dias que o relógio da sala se recusa a trabalhar.»",
+     "options": [
+      "prosopopeia",
+      "eufemismo",
+      "antítese"
+     ],
+     "answer": 0,
+     "explain": "El reloj «se niega»: rasgo humano."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "É provável que ela já ___ (ler, pretérito perfeito do subjuntivo) o conto.",
+     "answers": [
+      "tenha lido"
+     ],
+     "explain": "Repaso: <em>é provável que</em> + <em>tenha</em> + participio."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Embora o final ___ (ser) previsível, o texto emociona.",
+     "answers": [
+      "seja",
+      "fosse"
+     ],
+     "explain": "Repaso: <em>embora</em> pide subjuntivo."
+    },
+    {
+     "id": "M4",
+     "type": "fix",
+     "prompt": "O sutileza do narrador é admirável.",
+     "answers": [
+      "A sutileza do narrador é admirável."
+     ],
+     "explain": "<em>a sutileza</em> es femenino."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "«Cujo» en «o escritor cujo livro venceu» indica…",
+     "options": [
+      "lugar",
+      "posesión",
+      "tiempo"
+     ],
+     "answer": 1,
+     "explain": "<em>cujo</em> = cuyo."
+    },
+    {
+     "id": "M6",
+     "type": "gap",
+     "prompt": "Se ___ (haver) mais leitores, haveria mais livrarias. (imperfeito do subjuntivo)",
+     "answers": [
+      "houvesse"
+     ],
+     "explain": "Existencial en singular."
+    },
+    {
+     "id": "M7",
+     "type": "fix",
+     "prompt": "A viagem do narrador foi longo.",
+     "answers": [
+      "A viagem do narrador foi longa."
+     ],
+     "explain": "<em>a viagem</em> es femenino."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "A pesar de la lluvia, salimos.",
+     "answers": [
+      "Apesar da chuva, saímos.",
+      "Apesar da chuva, nós saímos.",
+      "Saímos apesar da chuva.",
+      "Nós saímos apesar da chuva."
+     ],
+     "explain": "<em>Apesar de</em> + <em>a</em> = <em>apesar da</em>."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe un comentario de estilo (300–400 palabras) sobre este fragmento: «Velha e torta, a mangueira do quintal ainda mandava na casa. Sob ela se chorou, sob ela se riu, sob ela se prometeu o que ninguém cumpriu.» Identifica al menos tres recursos y explica su efecto.",
+   "targets": [
+    "figuras retóricas",
+    "orden marcado",
+    "expresiones de comentario"
+   ],
+   "checklist": [
+    "Identifica al menos tres recursos con su nombre",
+    "Explica el efecto de cada uno, no solo lo nombra",
+    "Usa «recorrer a» o «lançar mão de»",
+    "Incluye una frase con «não se trata apenas de…, mas de…»",
+    "Entre 300 y 400 palabras"
+   ],
+   "model": "Em apenas duas frases, o trecho constrói uma família inteira sem apresentar nenhum de seus membros. Para isso, o autor lança mão de recursos discretos, que trabalham juntos e transformam uma árvore de quintal em personagem principal.\n\nO primeiro recurso é a inversão. Em vez de escrever que a mangueira era velha e torta, o texto começa pelos adjetivos: «Velha e torta, a mangueira do quintal». O leitor recebe as marcas do tempo antes mesmo de saber de quem se trata. A árvore surge, assim, com o corpo cansado de uma avó, e não como um simples elemento da paisagem.\n\nEm seguida, aparece a prosopopeia: a mangueira «ainda mandava na casa». O verbo mandar pertence ao mundo das pessoas, das hierarquias e das ordens. Ao atribuí-lo à árvore, o narrador sugere que ela organiza a vida doméstica: define onde se conversa, onde se descansa e onde se tomam as decisões. O advérbio «ainda» é pequeno, mas decisivo, pois insinua que alguma autoridade já se perdeu e que talvez esta seja a última.\n\nO recurso mais evidente é a anáfora. A repetição de «sob ela» cria uma cadência quase de oração e reúne, debaixo da mesma sombra, o choro, o riso e a promessa. Há também uma antítese entre chorar e rir, que resume a convivência de qualquer família. O sujeito das três ações, porém, permanece indeterminado: não sabemos quem chorou nem quem prometeu. O silêncio sobre os nomes convida o leitor a colocar ali os seus próprios parentes.\n\nPor fim, o trecho termina em queda. Depois da gradação de lembranças, vem a frase seca: «o que ninguém cumpriu». O tom, até então afetuoso, torna-se amargo. Não se trata apenas de saudade, mas de um acerto de contas com o passado. É aí que reside a força do texto: a árvore continua de pé, enquanto as palavras das pessoas não resistiram. Eu teria parado exatamente nesse ponto, porque qualquer explicação a mais estragaria o efeito."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un relato literario breve (300–400 palabras) sobre el regreso a una casa de la infancia. Usa orden marcado, al menos dos formas cultas (mais-que-perfeito simple, haver de, não fosse…) y tres figuras retóricas.",
+   "targets": [
+    "mais-que-perfeito",
+    "perífrasis literarias",
+    "inversiones",
+    "figuras"
+   ],
+   "checklist": [
+    "Al menos una inversión estilística",
+    "Al menos dos formas del registro literario",
+    "Tres figuras reconocibles",
+    "Un desenlace que sorprenda o cierre una imagen",
+    "Entre 300 y 400 palabras"
+   ],
+   "model": "Trinta anos levei para voltar. Saíra dali aos dezessete, com uma mala de papelão e a certeza de que o mundo me esperava de braços abertos. O mundo, descobri depois, mal notara a minha chegada.\n\nPequena era a casa. Na lembrança, o corredor não tinha fim, a cozinha alimentava um batalhão e o quintal fazia fronteira com o desconhecido. Agora, com três passos, eu atravessava a sala. Alguém havia encolhido as paredes, ou fora eu que crescera para os lados errados.\n\nA porta gemeu quando a empurrei. Lá dentro, a poeira dormia sobre os móveis, e uma réstia de sol, fina como linha de costura, cruzava a penumbra. Nenhum relógio funcionava. O tempo, naquele lugar, tirara férias.\n\nNa cozinha, encontrei a lata azul de biscoitos. Isso eu não esperava. Minha mãe a escondia no alto do armário, fora do alcance das crianças e, segundo ela, das formigas. Pus-me a rir sozinho, depois a tremer. Dentro da lata não havia biscoitos, mas cartas: as minhas, todas, amarradas com um barbante, na ordem exata em que haviam chegado. Eram poucas. Rareavam de um ano para o outro, até que, a partir de certo ponto, não havia nenhuma.\n\nSentei-me no chão. Sobre a última carta, com a letra miúda dela, lia-se uma data e uma frase: «Ele anda ocupado». Não me acusava, não se queixava, não pedia nada. Desculpava-me. Não fosse aquela frase, eu teria suportado a visita como quem cumpre uma obrigação de cartório.\n\nFiquei ali até o crepúsculo. A casa, que me parecera tão pequena, agora não cabia em mim. Antes de sair, escrevi no verso do envelope a resposta que devia há quinze anos, guardei a lata no alto do armário e fechei a porta devagar, para não acordar as formigas. Hei de voltar, prometi em voz baixa. Desta vez, a mangueira do quintal foi a única testemunha."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "A frase que anda de costas",
+   "intro": "Lee este ensayo sobre el estilo y contesta.",
+   "paragraphs": [
+    "Minha professora de redação, dona Zuleide, tinha uma implicância curiosa: não suportava quem confundia escrever bem com escrever difícil. «Palavra rara», dizia ela, «é como joia: uma ilumina o rosto, vinte fazem barulho.» Na época, achei que fosse apenas uma frase de efeito, dessas que os professores repetem até perderem o sentido. Levei anos para entender que ela própria, ao condenar o enfeite, lançava mão de uma comparação, e das boas.",
+    "A lição vale para todos nós, que usamos figuras de linguagem sem pedir licença. O vendedor de feira que grita que o seu abacaxi é um mel faz metáfora. A tia que anuncia ter morrido de vergonha recorre à hipérbole. O gerente que fala em «ajuste de quadro» para não dizer «demissão» é um mestre do eufemismo, embora talvez não mereça o título de poeta. A retórica não mora nas bibliotecas: atravessa o ônibus lotado, a fila do banco e a mesa do almoço de domingo.",
+    "O que distingue o escritor não é, portanto, a posse desses recursos, mas a pontaria. Tomemos a ordem das palavras. «A casa estava vazia» informa. «Vazia estava a casa» faz o leitor entrar pelos cômodos à procura de alguém. Nada se acrescentou, nenhum adjetivo foi trocado; apenas se mudou de lugar aquele que já existia. A frase que anda de costas obriga quem lê a olhar para onde o autor quer.",
+    "Há, porém, um risco. Invertida uma vez, a frase chama a atenção; invertida dez vezes, cansa como um vizinho que só fala gritando. O mesmo se diga dos tempos raros. Um mais-que-perfeito bem colocado — «ele já partira» — tem a elegância de uma porta que se fecha sem ruído. Uma página inteira de «fizera», «dissera» e «trouxera», ao contrário, parece um museu em que não se pode tocar em nada. Os grandes prosadores sabem alternar: depois de um período longo, cheio de curvas, soltam três palavras secas. E o leitor, que vinha embalado, acorda.",
+    "Convém desconfiar, sobretudo, da ideia de que o registro literário seja uma roupa de festa, a ser vestida por cima do pensamento. Quem pensa de modo confuso não se salva com um «outrora» ou um «longínquo». O estilo não esconde a falta de assunto; quando muito, adia a sua descoberta. Já vi discursos solenes, repletos de anáforas e gradações, desmancharem-se à primeira pergunta simples: «Mas o senhor propõe o quê?»",
+    "O mesmo vale para a escolha entre o dito e o sugerido. Um principiante escreve que a velha senhora estava muito triste com a partida do filho. Outro, mais paciente, conta que ela continuou pondo dois pratos na mesa durante um mês. A segunda frase não traz palavra difícil nem figura vistosa, e no entanto comove mais, porque confia no leitor. A esse respeito, os antigos manuais falavam em sobriedade, qualidade que não se confunde com pobreza. Ser sóbrio é ter à disposição muitos recursos e escolher um só, o que exige mais trabalho do que despejar todos de uma vez.",
+    "Como se aprende isso? Desconfio que não seja decorando listas, embora os nomes ajudem a enxergar o que antes passava despercebido. Aprende-se lendo devagar e relendo em voz alta, porque o ouvido denuncia o que o olho perdoa. Quando um período nos deixa sem fôlego, talvez pedisse um ponto. Quando três frases seguidas começam do mesmo jeito, convém perguntar se a anáfora foi decisão ou descuido. A diferença entre uma e outra raramente está na frase em si: está no que vem antes e no que vem depois.",
+    "Dona Zuleide se aposentou há muito tempo. Soube que mora em Caxambu, cultiva orquídeas e continua corrigindo, a lápis, os cardápios dos restaurantes. Não fosse ela, eu ainda acreditaria que um bom texto se mede pelo número de vezes que o leitor precisa abrir o dicionário. Hoje penso o contrário: o melhor recurso é aquele que só se percebe na segunda leitura, quando já fez o seu trabalho."
+   ],
+   "glossary": [
+    {
+     "en": "a implicância",
+     "es": "manía, ojeriza"
+    },
+    {
+     "en": "o enfeite",
+     "es": "adorno"
+    },
+    {
+     "en": "a feira",
+     "es": "mercado sobre ruedas, tianguis"
+    },
+    {
+     "en": "a pontaria",
+     "es": "puntería"
+    },
+    {
+     "en": "o cômodo",
+     "es": "habitación"
+    },
+    {
+     "en": "embalado",
+     "es": "arrullado, llevado por el impulso"
+    },
+    {
+     "en": "desmanchar-se",
+     "es": "deshacerse"
+    },
+    {
+     "en": "o cardápio",
+     "es": "menú, carta"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "A autora ou autor do ensaio defende que o bom estilo depende…",
+     "options": [
+      "da quantidade de palavras raras",
+      "da precisão no uso dos recursos",
+      "de evitar toda figura de linguagem"
+     ],
+     "answer": 1,
+     "explain": "Lo decisivo es <em>a pontaria</em>."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "A ironia sobre o gerente que fala em «ajuste de quadro» é que ele…",
+     "options": [
+      "é um poeta reconhecido",
+      "suaviza uma demissão com habilidade nada poética",
+      "não sabe usar eufemismos"
+     ],
+     "answer": 1,
+     "explain": "Domina el eufemismo, pero no por ello es poeta."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "«Vazia estava a casa» acrescenta novas informações à frase original.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Solo cambia el orden y con él el foco."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Segundo o texto, abusar do mais-que-perfeito torna a prosa distante e rígida.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "La compara con un museo donde no se puede tocar nada."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "A comparação com o vizinho que grita ilustra…",
+     "options": [
+      "o cansaço causado pela repetição de inversões",
+      "a falta de educação nas cidades",
+      "o valor da hipérbole"
+     ],
+     "answer": 0,
+     "explain": "Una inversión llama la atención; diez cansan."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Segundo o ensaio, o estilo não esconde a falta de ___.",
+     "answers": [
+      "assunto"
+     ],
+     "explain": "<em>O estilo não esconde a falta de assunto.</em>"
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "De no ser por ella, yo todavía lo creería.",
+     "answers": [
+      "Não fosse ela, eu ainda acreditaria nisso.",
+      "Se não fosse ela, eu ainda acreditaria nisso.",
+      "Não fosse ela, ainda acreditaria nisso.",
+      "Não fosse por ela, eu ainda acreditaria nisso.",
+      "Se não fosse por ela, eu ainda acreditaria nisso."
+     ],
+     "explain": "<em>Não fosse</em> + condicional."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Oficina de escrita em Olinda",
+   "intro": "Camila lee el comienzo de su cuento y lo discute con Rafael. Escucha y contesta.",
+   "lines": [
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Rafael, posso ler o começo do meu conto? Quero saber se não ficou enfeitado demais."
+    },
+    {
+     "who": "Rafael",
+     "voice": "rounded",
+     "text": "Claro. Leia devagar, que eu fecho os olhos para escutar melhor."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Lá vai: «Antiga era a ladeira, e antigo o cansaço de quem a subia»."
+    },
+    {
+     "who": "Rafael",
+     "voice": "rounded",
+     "text": "Gostei da inversão. Ela faz a gente sentir o peso antes de ver a personagem."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Depois vem isto: «As janelas cochichavam, os telhados espiavam, a igreja fingia dormir»."
+    },
+    {
+     "who": "Rafael",
+     "voice": "rounded",
+     "text": "Aí são três prosopopeias em fila. A primeira me encanta; na terceira, eu já estou esperando o truque."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Você cortaria alguma?"
+    },
+    {
+     "who": "Rafael",
+     "voice": "rounded",
+     "text": "Cortaria os telhados. Entre o cochicho e o sono fingido, o contraste fica mais forte."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "E o final do parágrafo: «Ela jurara não voltar, mas as promessas, como os guarda-chuvas, se perdem»."
+    },
+    {
+     "who": "Rafael",
+     "voice": "rounded",
+     "text": "Essa comparação é ótima, porque quebra a solenidade com um pouco de humor."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Eu quase troquei «jurara» por «tinha jurado». Achei que soava antigo."
+    },
+    {
+     "who": "Rafael",
+     "voice": "rounded",
+     "text": "Num diálogo, soaria estranho. Na voz desse narrador, funciona muito bem."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Então fica. Não fosse você, eu teria apagado a página inteira."
+    },
+    {
+     "who": "Rafael",
+     "voice": "rounded",
+     "text": "Que exagero! Agora já é hipérbole. Vamos tomar um café."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "O que preocupa Camila no começo?",
+     "options": [
+      "que o texto esteja enfeitado demais",
+      "que o conto seja curto",
+      "que Rafael não goste de contos"
+     ],
+     "answer": 0,
+     "explain": "Teme que esté <em>enfeitado demais</em>."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Que efeito Rafael atribui à inversão inicial?",
+     "options": [
+      "apressa a narrativa",
+      "faz sentir o peso antes de ver a personagem",
+      "torna o texto engraçado"
+     ],
+     "answer": 1,
+     "explain": "Primero el peso, después la persona."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "O que Rafael cortaria?",
+     "options": [
+      "as janelas",
+      "a igreja",
+      "os telhados"
+     ],
+     "answer": 2,
+     "explain": "Quitaría los tejados para reforzar el contraste."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Para Rafael, «jurara» funciona na voz do narrador.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Sonaría raro en diálogo, no en narración."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "As promessas, como os ___, se perdem.",
+     "answers": [
+      "guarda-chuvas"
+     ],
+     "explain": "La comparación con los paraguas."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "No final, Rafael chama a fala de Camila de…",
+     "options": [
+      "eufemismo",
+      "hipérbole",
+      "anáfora"
+     ],
+     "answer": 1,
+     "explain": "Decir que habría borrado todo es exagerar."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Antiga era a ladeira, e antigo o cansaço de quem a subia.",
+     "answers": [
+      "Antiga era a ladeira, e antigo o cansaço de quem a subia."
+     ],
+     "explain": "Atributo antepuesto."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Ela jurara não voltar.",
+     "answers": [
+      "Ela jurara não voltar."
+     ],
+     "explain": "<em>jurara</em>, sin acento: pasado anterior."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Não fosse você, eu teria apagado a página inteira.",
+     "answers": [
+      "Não fosse você, eu teria apagado a página inteira."
+     ],
+     "explain": "<em>Não fosse</em> + condicional compuesto."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Essa comparação quebra a solenidade com um pouco de humor.",
+     "answers": [
+      "Essa comparação quebra a solenidade com um pouco de humor."
+     ],
+     "explain": "<em>comparação</em>, con <em>ç</em> y <em>ão</em>."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Comenta en voz alta una frase de una canción o poema que te guste (sin recitar la obra entera): qué figura usa y qué efecto produce.",
+     "questions": [
+      "Que recurso chama a sua atenção nessa frase?",
+      "Que efeito ele provoca em você?"
+     ],
+     "model": "A frase que escolhi personifica a saudade, como se ela batesse à porta e entrasse sem pedir licença. É uma prosopopeia simples, mas eficaz: o sentimento deixa de ser uma ideia abstrata e vira visita. Com isso, o texto ganha intimidade. Não se trata apenas de sentir falta, mas de conviver com essa falta dentro de casa.",
+     "checklist": [
+      "Nombra la figura",
+      "Explica el efecto",
+      "Usa «não se trata apenas de… mas de…»"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Cuenta, con tono literario, un momento importante de tu infancia. Usa una inversión y una perífrasis (pôr-se a, haver de, ir + gerúndio).",
+     "questions": [
+      "Que lugar marcou a sua infância?",
+      "O que você nunca há de esquecer?"
+     ],
+     "model": "Enorme me parecia o sítio do meu avô. Numa tarde de julho, enquanto o sol ia morrendo atrás do curral, ele se pôs a contar histórias de outro tempo. Eu nunca tinha visto um adulto rir e chorar na mesma frase. Hei de lembrar aquele entardecer enquanto tiver memória.",
+     "checklist": [
+      "Una inversión",
+      "Una perífrasis",
+      "Contraste de tiempos del pasado"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Da tu opinión: ¿el estilo adornado ayuda o estorba a comunicar una idea? Argumenta con un ejemplo y una comparación.",
+     "questions": [
+      "Quando um texto enfeitado cansa você?",
+      "Há situações em que o enfeite é necessário?"
+     ],
+     "model": "Na minha opinião, o enfeite é como o sal: na medida certa, realça; em excesso, estraga o prato. Um discurso cheio de repetições pode emocionar numa homenagem, mas irrita numa reunião de trabalho. Tudo indica que o problema não está no recurso, e sim em usá-lo sem saber para quê.",
+     "checklist": [
+      "Tesis clara",
+      "Un ejemplo",
+      "Una comparación o metáfora",
+      "Una concesión"
+     ]
+    }
+   ],
+   "repeat": [
+    "Longa foi a espera, e curto o abraço.",
+    "Ela já partira quando cheguei.",
+    "Amanhã ele falará do que falara antes.",
+    "Hei de voltar, haja o que houver.",
+    "Não fosse a chuva, teríamos ido a pé.",
+    "Um silêncio ensurdecedor pairava sobre a praça."
+   ]
+  }
+ }
+}

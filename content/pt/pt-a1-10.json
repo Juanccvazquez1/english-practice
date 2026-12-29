@@ -1,0 +1,1433 @@
+{
+ "id": "pt-a1-10",
+ "level": "A1",
+ "n": 10,
+ "title": "Fim de semana",
+ "goals": [
+  "Contar acciones terminadas con el pretérito perfeito.",
+  "Usar el pasado de ser, ir, ter, estar y fazer.",
+  "Situar en el tiempo con ontem, há, semana passada.",
+  "Decir qué ya hiciste y qué todavía no.",
+  "Preguntar y contar cómo te fue el fin de semana."
+ ],
+ "learn": [
+  {
+   "id": "g-perfeito-regular",
+   "kind": "grammar",
+   "title": "Pretérito perfeito: verbos regulares",
+   "html": "<p>El <strong>pretérito perfeito</strong> cuenta acciones terminadas. Equivale al \"hablé\" y también, muchas veces, al \"he hablado\" del español.</p><table><thead><tr><th>Sujeto</th><th>falar</th><th>comer</th><th>abrir</th></tr></thead><tbody><tr><td>eu</td><td>fal<strong>ei</strong></td><td>com<strong>i</strong></td><td>abr<strong>i</strong></td></tr><tr><td>você, ele, ela, a gente</td><td>fal<strong>ou</strong></td><td>com<strong>eu</strong></td><td>abr<strong>iu</strong></td></tr><tr><td>nós</td><td>fal<strong>amos</strong></td><td>com<strong>emos</strong></td><td>abr<strong>imos</strong></td></tr><tr><td>vocês, eles, elas</td><td>fal<strong>aram</strong></td><td>com<strong>eram</strong></td><td>abr<strong>iram</strong></td></tr></tbody></table><ul><li><em>Nós falamos</em> sirve para presente y pasado; el contexto lo aclara: <em>Ontem falamos.</em></li><li>Ortografía en <em>eu</em>: <em>cheguei, fiquei, comecei, joguei, toquei</em>.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Ontem eu hablé com a Ana.",
+     "right": "Ontem eu falei com a Ana.",
+     "why": "La primera persona de -ar termina en -ei."
+    },
+    {
+     "wrong": "Ele comió em casa.",
+     "right": "Ele comeu em casa.",
+     "why": "Los verbos en -er terminan en -eu."
+    },
+    {
+     "wrong": "Ela habló comigo.",
+     "right": "Ela falou comigo.",
+     "why": "La tercera persona de -ar termina en -ou."
+    },
+    {
+     "wrong": "Ontem eu chegei tarde.",
+     "right": "Ontem eu cheguei tarde.",
+     "why": "Chegar lleva gu antes de e."
+    }
+   ]
+  },
+  {
+   "id": "g-perfeito-irregular",
+   "kind": "grammar",
+   "title": "Irregulares: ser, ir, ter, estar, fazer",
+   "html": "<p><strong>Ser</strong> e <strong>ir</strong> tienen las mismas formas en pasado. El contexto dice cuál es: <em>Fui ao parque</em> (ir); <em>Foi um dia ótimo</em> (ser).</p><table><thead><tr><th>Sujeto</th><th>ser / ir</th><th>ter</th><th>estar</th><th>fazer</th></tr></thead><tbody><tr><td>eu</td><td>fui</td><td>tive</td><td>estive</td><td>fiz</td></tr><tr><td>você, ele, ela</td><td>foi</td><td>teve</td><td>esteve</td><td>fez</td></tr><tr><td>nós</td><td>fomos</td><td>tivemos</td><td>estivemos</td><td>fizemos</td></tr><tr><td>vocês, eles</td><td>foram</td><td>tiveram</td><td>estiveram</td><td>fizeram</td></tr></tbody></table><p><em>Ir</em> + lugar usa <em>a</em>: <em>Fui ao cinema. Fomos à praia.</em></p>",
+   "watch": [
+    {
+     "wrong": "Eu fue ao cinema.",
+     "right": "Eu fui ao cinema.",
+     "why": "La primera persona es fui."
+    },
+    {
+     "wrong": "Ontem eu hice um bolo.",
+     "right": "Ontem eu fiz um bolo.",
+     "why": "Hice se dice fiz."
+    },
+    {
+     "wrong": "Ele tuvo aula.",
+     "right": "Ele teve aula.",
+     "why": "Tuvo se dice teve."
+    },
+    {
+     "wrong": "Nós fuimos à festa.",
+     "right": "Nós fomos à festa.",
+     "why": "Es fomos, con o."
+    }
+   ]
+  },
+  {
+   "id": "g-ja-ainda",
+   "kind": "grammar",
+   "title": "Cuándo pasó: ontem, há, já, ainda não",
+   "html": "<table><thead><tr><th>Expresión</th><th>En español</th><th>Ejemplo</th></tr></thead><tbody><tr><td>ontem</td><td>ayer</td><td><em>Ontem trabalhei muito.</em></td></tr><tr><td>anteontem</td><td>antier</td><td><em>Anteontem fui ao médico.</em></td></tr><tr><td>semana passada</td><td>la semana pasada</td><td><em>Semana passada viajei.</em></td></tr><tr><td>há dois dias</td><td>hace dos días</td><td><em>Cheguei há dois dias.</em></td></tr><tr><td>já</td><td>ya</td><td><em>Já almocei.</em></td></tr><tr><td>ainda não</td><td>todavía no</td><td><em>Ainda não jantei.</em></td></tr><tr><td>não</td><td>no</td><td><em>Não saí no domingo.</em></td></tr></tbody></table><p>En preguntas: <em>Você já comeu?</em> Respuestas: <em>Já.</em> / <em>Ainda não.</em> El <strong>não</strong> va antes del verbo.</p>",
+   "watch": [
+    {
+     "wrong": "Cheguei hace dois dias.",
+     "right": "Cheguei há dois dias.",
+     "why": "Para el tiempo transcurrido se usa há."
+    },
+    {
+     "wrong": "Todavía não comi.",
+     "right": "Ainda não comi.",
+     "why": "Todavía = ainda."
+    },
+    {
+     "wrong": "Ya fiz a tarefa.",
+     "right": "Já fiz a tarefa.",
+     "why": "Ya = já."
+    },
+    {
+     "wrong": "Ayer não saí.",
+     "right": "Ontem não saí.",
+     "why": "Ayer = ontem."
+    }
+   ]
+  },
+  {
+   "id": "v-fim-de-semana",
+   "kind": "vocab",
+   "title": "Actividades del fin de semana",
+   "words": [
+    {
+     "id": "w-sair",
+     "en": "sair",
+     "es": "salir",
+     "example": "Saí com os meus amigos."
+    },
+    {
+     "id": "w-descansar",
+     "en": "descansar",
+     "es": "descansar",
+     "example": "No domingo descansei muito."
+    },
+    {
+     "id": "w-passear",
+     "en": "passear",
+     "es": "pasear",
+     "example": "Passeamos no parque."
+    },
+    {
+     "id": "w-dancar",
+     "en": "dançar",
+     "es": "bailar",
+     "example": "Dancei a noite toda."
+    },
+    {
+     "id": "w-assistir",
+     "en": "assistir a",
+     "es": "ver (películas, partidos)",
+     "example": "Assisti a um filme bom."
+    },
+    {
+     "id": "w-encontrar",
+     "en": "encontrar",
+     "es": "encontrarse con; hallar",
+     "example": "Encontrei a Camila no shopping."
+    },
+    {
+     "id": "w-visitar",
+     "en": "visitar",
+     "es": "visitar",
+     "example": "Visitei a minha tia."
+    },
+    {
+     "id": "w-cozinhar",
+     "en": "cozinhar",
+     "es": "cocinar",
+     "example": "Meu pai cozinhou feijoada."
+    },
+    {
+     "id": "w-dormir",
+     "en": "dormir",
+     "es": "dormir",
+     "example": "Dormi até tarde."
+    },
+    {
+     "id": "w-ficar",
+     "en": "ficar em casa",
+     "es": "quedarse en casa",
+     "example": "Fiquei em casa no sábado."
+    },
+    {
+     "id": "w-filme",
+     "en": "o filme",
+     "es": "la película",
+     "example": "O filme foi ótimo."
+    },
+    {
+     "id": "w-feira",
+     "en": "a feira",
+     "es": "el tianguis",
+     "example": "Fomos à feira no domingo."
+    },
+    {
+     "id": "w-balada",
+     "en": "a balada",
+     "es": "el antro",
+     "example": "Eles foram para a balada."
+    },
+    {
+     "id": "w-jogo",
+     "en": "o jogo",
+     "es": "el partido; el juego",
+     "example": "O jogo começou às quatro."
+    }
+   ]
+  },
+  {
+   "id": "v-passado",
+   "kind": "vocab",
+   "title": "Hablar del pasado y opinar",
+   "words": [
+    {
+     "id": "w-ontem",
+     "en": "ontem",
+     "es": "ayer",
+     "example": "Ontem choveu muito."
+    },
+    {
+     "id": "w-anteontem",
+     "en": "anteontem",
+     "es": "antier",
+     "example": "Anteontem trabalhei até tarde."
+    },
+    {
+     "id": "w-passado",
+     "en": "passado / passada",
+     "es": "pasado / pasada",
+     "example": "No mês passado viajei."
+    },
+    {
+     "id": "w-ja",
+     "en": "já",
+     "es": "ya",
+     "example": "Já comi."
+    },
+    {
+     "id": "w-aindanao",
+     "en": "ainda não",
+     "es": "todavía no",
+     "example": "Ainda não terminei."
+    },
+    {
+     "id": "w-demanha",
+     "en": "de manhã",
+     "es": "por la mañana",
+     "example": "De manhã fui correr."
+    },
+    {
+     "id": "w-anoite",
+     "en": "à noite",
+     "es": "en la noche",
+     "example": "À noite assistimos a um jogo."
+    },
+    {
+     "id": "w-otimo",
+     "en": "ótimo",
+     "es": "buenísimo",
+     "example": "O passeio foi ótimo."
+    },
+    {
+     "id": "w-chato",
+     "en": "chato",
+     "es": "aburrido; molesto",
+     "example": "A festa foi um pouco chata."
+    },
+    {
+     "id": "w-divertido",
+     "en": "divertido",
+     "es": "divertido",
+     "example": "Foi muito divertido."
+    },
+    {
+     "id": "w-cansado",
+     "en": "cansado",
+     "es": "cansado",
+     "example": "Cheguei cansado em casa."
+    },
+    {
+     "id": "w-gostoso",
+     "en": "gostoso",
+     "es": "rico, sabroso",
+     "example": "O bolo estava gostoso."
+    },
+    {
+     "id": "w-depois",
+     "en": "depois",
+     "es": "después",
+     "example": "Depois voltei para casa."
+    },
+    {
+     "id": "w-entao",
+     "en": "então",
+     "es": "entonces, así que",
+     "example": "Choveu, então fiquei em casa."
+    }
+   ]
+  },
+  {
+   "id": "e-contar",
+   "kind": "expressions",
+   "title": "Preguntar y contar cómo te fue",
+   "html": "<table><thead><tr><th>Función</th><th>Expresión</th><th>En español</th></tr></thead><tbody><tr><td>preguntar</td><td><em>Como foi o seu fim de semana?</em></td><td>¿Cómo te fue el fin de semana?</td></tr><tr><td>preguntar</td><td><em>O que você fez?</em></td><td>¿Qué hiciste?</td></tr><tr><td>preguntar</td><td><em>Aonde você foi?</em></td><td>¿A dónde fuiste?</td></tr><tr><td>responder</td><td><em>Foi ótimo! / Foi muito legal.</em></td><td>¡Estuvo genial!</td></tr><tr><td>responder</td><td><em>Foi mais ou menos.</em></td><td>Más o menos.</td></tr><tr><td>reaccionar</td><td><em>Que legal! / Que chato!</em></td><td>¡Qué padre! / ¡Qué mal!</td></tr><tr><td>reaccionar</td><td><em>Sério? E depois?</em></td><td>¿En serio? ¿Y luego?</td></tr></tbody></table><p>Devuelve la pregunta con <em>E você?</em></p>",
+   "watch": [
+    {
+     "wrong": "Como foi tu fim de semana?",
+     "right": "Como foi o seu fim de semana?",
+     "why": "Con você el posesivo es seu, y suele llevar artículo."
+    },
+    {
+     "wrong": "Muy legal!",
+     "right": "Muito legal!",
+     "why": "Muy = muito."
+    },
+    {
+     "wrong": "O que você hizo?",
+     "right": "O que você fez?",
+     "why": "Hizo se dice fez."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Verbos regulares en pasado",
+   "instructions": "Escribe el verbo en pretérito perfeito.",
+   "topic": "g-perfeito-regular",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Ontem eu ___ (falar) com a minha avó.",
+     "answers": [
+      "falei"
+     ],
+     "explain": "-ar, eu: -ei."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Ela ___ (comer) pão de queijo de manhã.",
+     "answers": [
+      "comeu"
+     ],
+     "explain": "-er, ela: -eu."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "O banco ___ (abrir) às dez.",
+     "answers": [
+      "abriu"
+     ],
+     "explain": "-ir, 3.ª persona: -iu."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Nós ___ (trabalhar) até tarde na sexta.",
+     "answers": [
+      "trabalhamos"
+     ],
+     "explain": "Nós: -amos."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "Eles ___ (assistir) ao jogo no bar.",
+     "answers": [
+      "assistiram"
+     ],
+     "explain": "-ir, eles: -iram."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "Eu ___ (chegar) em casa à meia-noite.",
+     "answers": [
+      "cheguei"
+     ],
+     "explain": "Chegar: cheguei."
+    },
+    {
+     "id": "A7",
+     "type": "choice",
+     "prompt": "Ontem o Thiago ___ violão na festa.",
+     "options": [
+      "tocou",
+      "tocó",
+      "toquei"
+     ],
+     "answer": 0,
+     "explain": "Ele: -ou."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Ser, ir, ter, estar, fazer",
+   "instructions": "Completa o elige.",
+   "topic": "g-perfeito-irregular",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "No sábado eu ___ (ir) à praia.",
+     "answers": [
+      "fui"
+     ],
+     "explain": "Ir, eu: fui."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "O que você ___ (fazer) ontem?",
+     "answers": [
+      "fez"
+     ],
+     "explain": "Fazer, você: fez."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Eu ___ (fazer) um bolo de chocolate.",
+     "answers": [
+      "fiz"
+     ],
+     "explain": "Fazer, eu: fiz."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Nós ___ (ter) uma semana difícil.",
+     "answers": [
+      "tivemos"
+     ],
+     "explain": "Ter, nós: tivemos."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "A Luíza ___ (estar) em Manaus em maio.",
+     "answers": [
+      "esteve"
+     ],
+     "explain": "Estar, ela: esteve."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "O show ___ ótimo!",
+     "options": [
+      "foi",
+      "fui",
+      "fez"
+     ],
+     "answer": 0,
+     "explain": "Ser, 3.ª persona: foi."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Meus pais fueron ao mercado.",
+     "answers": [
+      "Meus pais foram ao mercado.",
+      "Os meus pais foram ao mercado."
+     ],
+     "explain": "Fueron = foram."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Ontem, há, já, ainda não",
+   "instructions": "Elige o completa.",
+   "topic": "g-ja-ainda",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Cheguei a Recife ___ três dias. (hace)",
+     "answers": [
+      "há",
+      "faz"
+     ],
+     "explain": "Há + tiempo transcurrido."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "— Você já almoçou? — Não, ___ não.",
+     "options": [
+      "já",
+      "ainda",
+      "todavía"
+     ],
+     "answer": 1,
+     "explain": "Ainda não."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "___ (ya) fiz a tarefa, posso sair.",
+     "answers": [
+      "já"
+     ],
+     "explain": "Ya = já."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "Hoje é quarta. Segunda foi ___.",
+     "options": [
+      "ontem",
+      "anteontem",
+      "amanhã"
+     ],
+     "answer": 1,
+     "explain": "Dos días antes: anteontem."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Semana ___ (pasada) não trabalhei.",
+     "answers": [
+      "passada"
+     ],
+     "explain": "Semana es femenino."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Eu saí não no domingo.",
+     "answers": [
+      "Eu não saí no domingo.",
+      "Não saí no domingo."
+     ],
+     "explain": "Não va antes del verbo."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Todavía não jantei.",
+     "answers": [
+      "Ainda não jantei.",
+      "Eu ainda não jantei.",
+      "Não jantei ainda."
+     ],
+     "explain": "Todavía = ainda."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Actividades",
+   "instructions": "Elige o completa.",
+   "topic": "v-fim-de-semana",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "No sábado não saí: ___ em casa.",
+     "options": [
+      "fiquei",
+      "quedei",
+      "fui"
+     ],
+     "answer": 0,
+     "explain": "Ficar em casa."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Assistimos ___ um filme brasileiro.",
+     "answers": [
+      "a"
+     ],
+     "explain": "Assistir a."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "Compramos frutas na ___.",
+     "options": [
+      "feira",
+      "balada",
+      "jogo"
+     ],
+     "answer": 0,
+     "explain": "A feira."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "A gente ___ (dançar) muito na festa.",
+     "answers": [
+      "dançou"
+     ],
+     "explain": "A gente: 3.ª del singular."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Eu ___ (dormir) até as onze no domingo.",
+     "answers": [
+      "dormi"
+     ],
+     "explain": "Dormir, eu: dormi."
+    },
+    {
+     "id": "D6",
+     "type": "choice",
+     "prompt": "Meu irmão ___ uma ótima feijoada.",
+     "options": [
+      "cozinhou",
+      "cozinhei",
+      "cozinharam"
+     ],
+     "answer": 0,
+     "explain": "Ele: -ou."
+    },
+    {
+     "id": "D7",
+     "type": "gap",
+     "prompt": "Ontem eu ___ (sair) com a Camila.",
+     "answers": [
+      "saí"
+     ],
+     "explain": "Sair, eu: saí, con acento."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Tiempo y opiniones",
+   "instructions": "Elige la mejor opción.",
+   "topic": "v-passado",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Dormi mal e hoje estou ___.",
+     "options": [
+      "cansado",
+      "gostoso",
+      "ótimo"
+     ],
+     "answer": 0,
+     "explain": "Cansado."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "O bolo da minha mãe estava muito ___.",
+     "options": [
+      "gostoso",
+      "cansado",
+      "passado"
+     ],
+     "answer": 0,
+     "explain": "Gostoso = rico."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Não gostei do filme. Foi muito ___.",
+     "options": [
+      "chato",
+      "ótimo",
+      "divertido"
+     ],
+     "answer": 0,
+     "explain": "Chato = aburrido."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Estava chovendo, ___ (así que) ficamos em casa.",
+     "answers": [
+      "então"
+     ],
+     "explain": "Então."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Trabalhei e ___ (después) fui à academia.",
+     "answers": [
+      "depois"
+     ],
+     "explain": "Depois."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "___ à noite fui ao cinema.",
+     "options": [
+      "Ontem",
+      "Amanhã",
+      "Ano que vem"
+     ],
+     "answer": 0,
+     "explain": "Fui es pasado: ontem."
+    },
+    {
+     "id": "E7",
+     "type": "gap",
+     "prompt": "No mês ___ (pasado) fui a Belém.",
+     "answers": [
+      "passado"
+     ],
+     "explain": "Mês es masculino."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Cómo te fue",
+   "instructions": "Completa los diálogos.",
+   "topic": "e-contar",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "— Como ___ o seu fim de semana? — Muito bom!",
+     "options": [
+      "foi",
+      "fui",
+      "fez"
+     ],
+     "answer": 0,
+     "explain": "Como foi…?"
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "— O que você ___ (fazer)? — Fui ao parque.",
+     "answers": [
+      "fez"
+     ],
+     "explain": "Fazer, você."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "— Perdi o meu celular. — ___!",
+     "options": [
+      "Que chato",
+      "Que legal",
+      "Parabéns"
+     ],
+     "answer": 0,
+     "explain": "Mala noticia: que chato."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "— Fui a um show incrível. — ___!",
+     "options": [
+      "Que legal",
+      "Que pena",
+      "Que chato"
+     ],
+     "answer": 0,
+     "explain": "Buena noticia: que legal."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "— ___ você foi ontem? — Ao shopping. (a dónde)",
+     "answers": [
+      "aonde",
+      "onde"
+     ],
+     "explain": "Aonde = a dónde."
+    },
+    {
+     "id": "F6",
+     "type": "fix",
+     "prompt": "Muy legal o seu passeio!",
+     "answers": [
+      "Muito legal o seu passeio!"
+     ],
+     "explain": "Muy = muito."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Ordena las palabras para formar la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "fui",
+      "ontem",
+      "ao",
+      "eu",
+      "cinema"
+     ],
+     "answers": [
+      "Ontem eu fui ao cinema.",
+      "Eu fui ao cinema ontem."
+     ],
+     "explain": "Ir a: ao."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "você",
+      "o",
+      "que",
+      "fez",
+      "sábado",
+      "no"
+     ],
+     "answers": [
+      "O que você fez no sábado?",
+      "No sábado o que você fez?"
+     ],
+     "explain": "Pregunta con o que."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "ainda",
+      "não",
+      "almocei",
+      "eu"
+     ],
+     "answers": [
+      "Eu ainda não almocei.",
+      "Ainda não almocei eu."
+     ],
+     "explain": "Ainda não + verbo."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "cheguei",
+      "há",
+      "horas",
+      "duas"
+     ],
+     "answers": [
+      "Cheguei há duas horas.",
+      "Há duas horas cheguei."
+     ],
+     "explain": "Há + tiempo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "foi",
+      "fim",
+      "o",
+      "de",
+      "ótimo",
+      "semana"
+     ],
+     "answers": [
+      "O fim de semana foi ótimo."
+     ],
+     "explain": "Ser en pasado."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "comemos",
+      "à",
+      "nós",
+      "pizza",
+      "noite"
+     ],
+     "answers": [
+      "Nós comemos pizza à noite.",
+      "À noite nós comemos pizza."
+     ],
+     "explain": "À noite."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al portugués",
+   "instructions": "Traduce las frases.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Ayer trabajé mucho.",
+     "answers": [
+      "Ontem trabalhei muito.",
+      "Ontem eu trabalhei muito.",
+      "Trabalhei muito ontem.",
+      "Eu trabalhei muito ontem."
+     ],
+     "explain": "-ar, eu: -ei."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Él no habló conmigo.",
+     "answers": [
+      "Ele não falou comigo."
+     ],
+     "explain": "Falou + comigo."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Fuimos a la playa el domingo.",
+     "answers": [
+      "Fomos à praia no domingo.",
+      "Nós fomos à praia no domingo.",
+      "A gente foi à praia no domingo.",
+      "No domingo fomos à praia.",
+      "No domingo nós fomos à praia.",
+      "No domingo a gente foi à praia."
+     ],
+     "explain": "Fomos à praia."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "¿Qué hiciste anoche? (anoche = ontem à noite)",
+     "answers": [
+      "O que você fez ontem à noite?",
+      "Que você fez ontem à noite?",
+      "O que você fez ontem de noite?"
+     ],
+     "explain": "Fazer en pasado."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Todavía no he comido.",
+     "answers": [
+      "Ainda não comi.",
+      "Eu ainda não comi.",
+      "Não comi ainda."
+     ],
+     "explain": "El \"he comido\" suele ser comi."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Llegué hace dos días.",
+     "answers": [
+      "Cheguei há dois dias.",
+      "Eu cheguei há dois dias.",
+      "Cheguei faz dois dias.",
+      "Eu cheguei faz dois dias."
+     ],
+     "explain": "Há dois dias."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Mezcla de la unidad y de las anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "Ontem eu ___ muito cansado, então dormi cedo.",
+     "options": [
+      "estive",
+      "esteve",
+      "estiveram"
+     ],
+     "answer": 0,
+     "explain": "Estar, eu: estive."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Na semana passada nós ___ (visitar) a fazenda.",
+     "answers": [
+      "visitamos"
+     ],
+     "explain": "Nós: -amos."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "Amanhã eu ___ descansar.",
+     "options": [
+      "vou",
+      "fui",
+      "vou a"
+     ],
+     "answer": 0,
+     "explain": "Repaso: ir + infinitivo."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Hoje ___ muito calor. (hace)",
+     "answers": [
+      "faz"
+     ],
+     "explain": "Repaso: faz calor."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "Gosto muito ___ passear no parque.",
+     "options": [
+      "de",
+      "a",
+      "em"
+     ],
+     "answer": 0,
+     "explain": "Repaso: gostar de."
+    },
+    {
+     "id": "M6",
+     "type": "fix",
+     "prompt": "Ontem eu comí em o restaurante.",
+     "answers": [
+      "Ontem eu comi no restaurante.",
+      "Ontem comi no restaurante."
+     ],
+     "explain": "Comi sin acento; em + o = no."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Meu aniversário foi ___ (en el) dia três de abril.",
+     "answers": [
+      "no"
+     ],
+     "explain": "Repaso: no dia."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Me levanté temprano.",
+     "answers": [
+      "Eu me levantei cedo.",
+      "Me levantei cedo.",
+      "Levantei cedo.",
+      "Eu levantei cedo.",
+      "Levantei-me cedo."
+     ],
+     "explain": "Repaso: reflexivos, ahora en pasado."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Cuenta lo que hiciste el fin de semana pasado (30 a 60 palabras).",
+   "targets": [
+    "pretérito perfeito",
+    "marcadores de tiempo"
+   ],
+   "checklist": [
+    "Al menos cuatro verbos en pretérito perfeito",
+    "Usa fui, fiz o tive",
+    "Di cuándo (sábado, domingo, à noite)",
+    "Di cómo estuvo",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "No sábado fui à feira com o meu pai e comprei muitas frutas. À tarde fiz um bolo. No domingo encontrei os meus amigos e assistimos a um jogo. Não dancei, mas conversei muito. Foi um fim de semana ótimo!"
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un mensaje a una amiga: pregúntale cómo le fue y cuenta qué cosas ya hiciste y cuáles todavía no (30 a 60 palabras).",
+   "targets": [
+    "já / ainda não",
+    "preguntas en pasado"
+   ],
+   "checklist": [
+    "Un saludo",
+    "Una pregunta en pretérito perfeito",
+    "Una frase con já",
+    "Una frase con ainda não",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "Oi, Camila! Como foi o seu fim de semana? O que você fez? Eu já limpei a casa e já lavei a roupa, mas ainda não fiz a tarefa. Ontem não saí. E você? Um beijo!"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "O fim de semana do Pedro",
+   "intro": "Lee lo que Pedro cuenta sobre su fin de semana y contesta.",
+   "paragraphs": [
+    "Meu fim de semana foi muito bom. Na sexta-feira saí do trabalho às seis e fui direto para casa. Estava cansado, então jantei, tomei um banho e dormi cedo.",
+    "No sábado de manhã fui à feira com a minha mãe. Compramos bananas, mangas e tomates. Depois comi um pastel e tomei um caldo de cana. Que delícia! À tarde o meu primo Rafael chegou de Fortaleza. Ele esteve dois anos sem visitar a gente.",
+    "À noite fizemos um churrasco. O meu pai tocou violão e todo mundo cantou. A minha irmã não cantou, mas tirou muitas fotos.",
+    "No domingo choveu o dia inteiro. Ficamos em casa e assistimos a dois filmes. O primeiro foi ótimo, mas o segundo foi muito chato. Ainda não lavei a roupa... Vou lavar hoje!"
+   ],
+   "glossary": [
+    {
+     "en": "direto",
+     "es": "directo"
+    },
+    {
+     "en": "o pastel",
+     "es": "empanada frita"
+    },
+    {
+     "en": "o caldo de cana",
+     "es": "jugo de caña"
+    },
+    {
+     "en": "que delícia",
+     "es": "qué rico"
+    },
+    {
+     "en": "o primo",
+     "es": "el primo"
+    },
+    {
+     "en": "o dia inteiro",
+     "es": "todo el día"
+    },
+    {
+     "en": "lavar a roupa",
+     "es": "lavar la ropa"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Na sexta o Pedro saiu para uma balada.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Foi direto para casa."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Com quem ele foi à feira?",
+     "options": [
+      "Com a irmã",
+      "Com a mãe",
+      "Com o primo"
+     ],
+     "answer": 1,
+     "explain": "Com a minha mãe."
+    },
+    {
+     "id": "R3",
+     "type": "gap",
+     "prompt": "Na feira, ele comeu um ___.",
+     "answers": [
+      "pastel"
+     ],
+     "explain": "Comi um pastel."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Quem chegou no sábado à tarde?",
+     "options": [
+      "O primo Rafael",
+      "O pai",
+      "Um colega"
+     ],
+     "answer": 0,
+     "explain": "O primo Rafael."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "A irmã cantou no churrasco.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Não cantou, tirou fotos."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Por que ficaram em casa no domingo?",
+     "options": [
+      "Porque choveu",
+      "Porque o Pedro estava doente",
+      "Porque não tinham dinheiro"
+     ],
+     "answer": 0,
+     "explain": "Choveu o dia inteiro."
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "Todavía no he lavado la ropa.",
+     "answers": [
+      "Ainda não lavei a roupa.",
+      "Eu ainda não lavei a roupa.",
+      "Não lavei a roupa ainda."
+     ],
+     "explain": "Ainda não + perfeito."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Segunda-feira no trabalho",
+   "intro": "Escucha a Ana y Lucas hablar de su fin de semana.",
+   "lines": [
+    {
+     "who": "Ana",
+     "voice": "airy",
+     "text": "Bom dia, Lucas! Como foi o seu fim de semana?"
+    },
+    {
+     "who": "Lucas",
+     "voice": "rounded",
+     "text": "Foi ótimo! No sábado fui à praia."
+    },
+    {
+     "who": "Ana",
+     "voice": "airy",
+     "text": "Que legal! Com quem você foi?"
+    },
+    {
+     "who": "Lucas",
+     "voice": "rounded",
+     "text": "Fui com a minha namorada. Nadamos e comemos peixe."
+    },
+    {
+     "who": "Ana",
+     "voice": "airy",
+     "text": "E no domingo?"
+    },
+    {
+     "who": "Lucas",
+     "voice": "rounded",
+     "text": "No domingo joguei futebol de manhã. E você?"
+    },
+    {
+     "who": "Ana",
+     "voice": "airy",
+     "text": "Eu não saí. Estive doente."
+    },
+    {
+     "who": "Lucas",
+     "voice": "rounded",
+     "text": "Que chato! Você já foi ao médico?"
+    },
+    {
+     "who": "Ana",
+     "voice": "airy",
+     "text": "Ainda não. Vou hoje à tarde."
+    },
+    {
+     "who": "Lucas",
+     "voice": "rounded",
+     "text": "Melhoras, então!"
+    },
+    {
+     "who": "Ana",
+     "voice": "airy",
+     "text": "Obrigada!"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Aonde o Lucas foi no sábado?",
+     "options": [
+      "À praia",
+      "Ao cinema",
+      "À feira"
+     ],
+     "answer": 0,
+     "explain": "Fui à praia."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Com quem ele foi?",
+     "options": [
+      "Com os pais",
+      "Com a namorada",
+      "Sozinho"
+     ],
+     "answer": 1,
+     "explain": "Com a minha namorada."
+    },
+    {
+     "id": "L3",
+     "type": "gap",
+     "prompt": "No domingo ele ___ futebol de manhã.",
+     "answers": [
+      "jogou"
+     ],
+     "explain": "Jogar, ele: jogou."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "A Ana saiu no fim de semana.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Eu não saí."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Quando a Ana vai ao médico?",
+     "options": [
+      "Hoje à tarde",
+      "Ela já foi",
+      "Amanhã de manhã"
+     ],
+     "answer": 0,
+     "explain": "Vou hoje à tarde."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "O que comeram na praia?",
+     "options": [
+      "Carne",
+      "Peixe",
+      "Pizza"
+     ],
+     "answer": 1,
+     "explain": "Comemos peixe."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Como foi o seu fim de semana?",
+     "answers": [
+      "Como foi o seu fim de semana?"
+     ],
+     "explain": "Pregunta habitual de los lunes."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "No sábado fui à praia.",
+     "answers": [
+      "No sábado fui à praia."
+     ],
+     "explain": "Fui à praia."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Você já foi ao médico?",
+     "answers": [
+      "Você já foi ao médico?"
+     ],
+     "explain": "Já en preguntas."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Ainda não, vou hoje à tarde.",
+     "answers": [
+      "Ainda não, vou hoje à tarde."
+     ],
+     "explain": "Ainda não."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta qué hiciste ayer, de la mañana a la noche.",
+     "questions": [
+      "O que você fez ontem de manhã?",
+      "E à tarde?",
+      "O que você fez à noite?"
+     ],
+     "model": "Ontem acordei às sete e tomei café. Fui trabalhar às oito. À tarde estudei um pouco. À noite jantei com a minha família e assisti a um filme.",
+     "checklist": [
+      "Cuatro verbos en pasado",
+      "Orden de mañana a noche",
+      "Sin formas españolas como hablé"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Cuenta tu último fin de semana y di cómo estuvo.",
+     "questions": [
+      "Como foi o seu fim de semana?",
+      "Aonde você foi?",
+      "Com quem você foi?"
+     ],
+     "model": "Foi muito legal. No sábado fui ao shopping com uma amiga e comprei um presente. No domingo fiquei em casa e descansei.",
+     "checklist": [
+      "Usa fui o fiz",
+      "Di con quién",
+      "Da una opinión con foi"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Contesta si ya hiciste estas cosas hoy y pregunta algo a tu interlocutor.",
+     "questions": [
+      "Você já almoçou?",
+      "Você já fez a tarefa?",
+      "Você já falou com a sua família hoje?"
+     ],
+     "model": "Já almocei, comi arroz e feijão. Ainda não fiz a tarefa. Já falei com a minha mãe. E você, já comeu?",
+     "checklist": [
+      "Una respuesta con já",
+      "Una con ainda não",
+      "Una pregunta al final"
+     ]
+    }
+   ],
+   "repeat": [
+    "Ontem eu falei com ela.",
+    "Ele chegou há dois dias.",
+    "Fomos à praia no domingo.",
+    "O que você fez ontem?",
+    "Ainda não almocei.",
+    "Foi um fim de semana ótimo."
+   ]
+  }
+ }
+}

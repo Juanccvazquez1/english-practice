@@ -1,0 +1,1599 @@
+{
+ "id": "generos",
+ "title": "Género y acento distintos",
+ "desc": "Palabras casi iguales al español que cambian de género o de sílaba fuerte.",
+ "intro": "Aquí practicas las trampas más discretas del portugués: palabras que ya conoces, pero con otro artículo (a ponte, o leite) o con otra sílaba fuerte (polícia, academia). Aprende cada palabra con su artículo y léela en voz alta.",
+ "sets": [
+  {
+   "id": "ge-a1-1",
+   "level": "A1",
+   "title": "Género distinto: comida y cuerpo",
+   "intro": "Varias palabras muy comunes son masculinas en portugués y femeninas en español: se dice o leite, o sal, o nariz. El artículo, el adjetivo y el posesivo cambian con ellas.",
+   "learn": [
+    {
+     "id": "ge-a1-1-w1",
+     "en": "o leite",
+     "es": "la leche",
+     "def": "En español es femenino; en portugués, masculino: o leite gelado.",
+     "example": "O leite está na geladeira."
+    },
+    {
+     "id": "ge-a1-1-w2",
+     "en": "o sal",
+     "es": "la sal",
+     "def": "Masculino en portugués: o sal, um pouco de sal fino.",
+     "example": "O sal está em cima da mesa."
+    },
+    {
+     "id": "ge-a1-1-w3",
+     "en": "o mel",
+     "es": "la miel",
+     "def": "Masculino: o mel puro.",
+     "example": "Eu gosto do mel com banana."
+    },
+    {
+     "id": "ge-a1-1-w4",
+     "en": "o nariz",
+     "es": "la nariz",
+     "def": "Masculino: o nariz, meu nariz.",
+     "example": "Meu nariz está vermelho."
+    },
+    {
+     "id": "ge-a1-1-w5",
+     "en": "o sangue",
+     "es": "la sangre",
+     "def": "Masculino: o sangue, um exame de sangue.",
+     "example": "O sangue é vermelho."
+    },
+    {
+     "id": "ge-a1-1-w6",
+     "en": "a ponte",
+     "es": "el puente",
+     "def": "En español es masculino; en portugués, femenino.",
+     "example": "A ponte é muito bonita."
+    },
+    {
+     "id": "ge-a1-1-w7",
+     "en": "a árvore",
+     "es": "el árbol",
+     "def": "Femenino: a árvore alta.",
+     "example": "A árvore do parque é enorme."
+    },
+    {
+     "id": "ge-a1-1-w8",
+     "en": "a cor",
+     "es": "el color",
+     "def": "Femenino: a cor preferida, que cor bonita.",
+     "example": "Qual é a sua cor preferida?"
+    },
+    {
+     "id": "ge-a1-1-w9",
+     "en": "o legume",
+     "es": "la legumbre / la verdura",
+     "def": "Masculino: o legume, os legumes frescos.",
+     "example": "Os legumes estão frescos."
+    }
+   ],
+   "items": [
+    {
+     "id": "ge-a1-1-1",
+     "type": "gap",
+     "prompt": "___ leite está na geladeira. (artículo definido)",
+     "answers": [
+      "O"
+     ],
+     "explain": "Leite es masculino: o leite."
+    },
+    {
+     "id": "ge-a1-1-2",
+     "type": "gap",
+     "prompt": "Qual é ___ sua cor preferida? (artículo definido)",
+     "answers": [
+      "a"
+     ],
+     "explain": "Cor es femenino: a sua cor."
+    },
+    {
+     "id": "ge-a1-1-3",
+     "type": "gap",
+     "prompt": "Meu nariz está ___. (vermelho / vermelha)",
+     "answers": [
+      "vermelho"
+     ],
+     "explain": "Nariz es masculino, así que el adjetivo va en masculino."
+    },
+    {
+     "id": "ge-a1-1-4",
+     "type": "gap",
+     "prompt": "A árvore do parque é muito ___. (alto / alta)",
+     "answers": [
+      "alta"
+     ],
+     "explain": "Árvore es femenino: a árvore alta."
+    },
+    {
+     "id": "ge-a1-1-5",
+     "type": "gap",
+     "prompt": "Passe ___ sal, por favor. (artículo definido)",
+     "answers": [
+      "o"
+     ],
+     "explain": "Sal es masculino en portugués."
+    },
+    {
+     "id": "ge-a1-1-6",
+     "type": "choice",
+     "prompt": "Escolha a frase correta.",
+     "options": [
+      "A leite está fria.",
+      "O leite está frio.",
+      "O leite está fria."
+     ],
+     "answer": 1,
+     "explain": "Leite es masculino: artículo y adjetivo en masculino."
+    },
+    {
+     "id": "ge-a1-1-7",
+     "type": "choice",
+     "prompt": "Complete: «Que ___ bonita!»",
+     "options": [
+      "cor",
+      "mel",
+      "nariz"
+     ],
+     "answer": 0,
+     "explain": "Bonita es femenino y cor es la única palabra femenina."
+    },
+    {
+     "id": "ge-a1-1-8",
+     "type": "choice",
+     "prompt": "Qual destas palavras é feminina?",
+     "options": [
+      "sangue",
+      "ponte",
+      "sal"
+     ],
+     "answer": 1,
+     "explain": "A ponte es femenino; o sangue y o sal son masculinos."
+    },
+    {
+     "id": "ge-a1-1-9",
+     "type": "fix",
+     "prompt": "A mel é muito doce.",
+     "answers": [
+      "O mel é muito doce."
+     ],
+     "explain": "Mel es masculino: o mel."
+    },
+    {
+     "id": "ge-a1-1-10",
+     "type": "fix",
+     "prompt": "O ponte é muito antigo.",
+     "answers": [
+      "A ponte é muito antiga."
+     ],
+     "explain": "Ponte es femenino: a ponte antiga."
+    },
+    {
+     "id": "ge-a1-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "legumes",
+      "Os",
+      "frescos",
+      "estão"
+     ],
+     "answers": [
+      "Os legumes estão frescos.",
+      "Frescos estão os legumes."
+     ],
+     "explain": "Legume es masculino: os legumes frescos."
+    },
+    {
+     "id": "ge-a1-1-12",
+     "type": "translate",
+     "prompt": "La leche está fría.",
+     "answers": [
+      "O leite está frio.",
+      "O leite está gelado."
+     ],
+     "explain": "Leite es masculino, por eso se dice frio."
+    }
+   ]
+  },
+  {
+   "id": "ge-a2-1",
+   "level": "A2",
+   "title": "Género distinto: casa, viaje y vida diaria",
+   "intro": "Las palabras terminadas en -agem son femeninas (a viagem, a garagem), aunque en español terminen en -aje y sean masculinas. Otras, como o computador o o costume, cambian al revés.",
+   "learn": [
+    {
+     "id": "ge-a2-1-w1",
+     "en": "a viagem",
+     "es": "el viaje",
+     "def": "Las palabras en -agem son femeninas: a viagem longa.",
+     "example": "A viagem foi ótima."
+    },
+    {
+     "id": "ge-a2-1-w2",
+     "en": "a mensagem",
+     "es": "el mensaje",
+     "def": "Femenino: uma mensagem curta.",
+     "example": "Recebi uma mensagem sua."
+    },
+    {
+     "id": "ge-a2-1-w3",
+     "en": "a garagem",
+     "es": "el garaje",
+     "def": "Femenino: a garagem pequena.",
+     "example": "O carro está na garagem."
+    },
+    {
+     "id": "ge-a2-1-w4",
+     "en": "a bagagem",
+     "es": "el equipaje",
+     "def": "Femenino: a minha bagagem.",
+     "example": "A minha bagagem é pesada."
+    },
+    {
+     "id": "ge-a2-1-w5",
+     "en": "a passagem",
+     "es": "el boleto / el pasaje",
+     "def": "Femenino: uma passagem barata.",
+     "example": "Comprei uma passagem de ônibus."
+    },
+    {
+     "id": "ge-a2-1-w6",
+     "en": "o computador",
+     "es": "la computadora",
+     "def": "Masculino: o computador novo.",
+     "example": "O computador está desligado."
+    },
+    {
+     "id": "ge-a2-1-w7",
+     "en": "o costume",
+     "es": "la costumbre",
+     "def": "Masculino: um costume antigo.",
+     "example": "É um costume da minha família."
+    },
+    {
+     "id": "ge-a2-1-w8",
+     "en": "a equipe",
+     "es": "el equipo (de personas)",
+     "def": "Femenino: a equipe inteira.",
+     "example": "A equipe está reunida."
+    },
+    {
+     "id": "ge-a2-1-w9",
+     "en": "o sorriso",
+     "es": "la sonrisa",
+     "def": "Masculino: um sorriso bonito.",
+     "example": "Ela tem um sorriso lindo."
+    }
+   ],
+   "items": [
+    {
+     "id": "ge-a2-1-1",
+     "type": "gap",
+     "prompt": "A viagem foi muito ___. (longo / longa)",
+     "answers": [
+      "longa"
+     ],
+     "explain": "Viagem es femenino: viagem longa."
+    },
+    {
+     "id": "ge-a2-1-2",
+     "type": "gap",
+     "prompt": "Recebi ___ mensagem do meu chefe. (artículo indefinido)",
+     "answers": [
+      "uma"
+     ],
+     "explain": "Mensagem es femenino: uma mensagem."
+    },
+    {
+     "id": "ge-a2-1-3",
+     "type": "gap",
+     "prompt": "O meu computador é muito ___. (lento / lenta)",
+     "answers": [
+      "lento"
+     ],
+     "explain": "Computador es masculino en portugués."
+    },
+    {
+     "id": "ge-a2-1-4",
+     "type": "gap",
+     "prompt": "Deixei o carro ___ garagem. (contracción de em + artículo)",
+     "answers": [
+      "na"
+     ],
+     "explain": "Garagem es femenino: em + a = na."
+    },
+    {
+     "id": "ge-a2-1-5",
+     "type": "gap",
+     "prompt": "Toda ___ equipe participou da reunião. (artículo definido)",
+     "answers": [
+      "a"
+     ],
+     "explain": "Equipe es femenino: a equipe."
+    },
+    {
+     "id": "ge-a2-1-6",
+     "type": "choice",
+     "prompt": "Escolha a frase correta.",
+     "options": [
+      "O meu bagagem está pesado.",
+      "A minha bagagem está pesada.",
+      "A minha bagagem está pesado."
+     ],
+     "answer": 1,
+     "explain": "Bagagem es femenino: minha, pesada."
+    },
+    {
+     "id": "ge-a2-1-7",
+     "type": "choice",
+     "prompt": "Complete: «Ela tem um ___ muito bonito.»",
+     "options": [
+      "sorriso",
+      "mensagem",
+      "viagem"
+     ],
+     "answer": 0,
+     "explain": "Um pide una palabra masculina: o sorriso."
+    },
+    {
+     "id": "ge-a2-1-8",
+     "type": "choice",
+     "prompt": "«Comprei ___ para Salvador.»",
+     "options": [
+      "um passagem barato",
+      "uma passagem barata",
+      "uma passagem barato"
+     ],
+     "answer": 1,
+     "explain": "Passagem es femenino."
+    },
+    {
+     "id": "ge-a2-1-9",
+     "type": "fix",
+     "prompt": "O viagem de ônibus foi cansativo.",
+     "answers": [
+      "A viagem de ônibus foi cansativa."
+     ],
+     "explain": "Viagem es femenino: a viagem cansativa."
+    },
+    {
+     "id": "ge-a2-1-10",
+     "type": "fix",
+     "prompt": "A computador está quebrada.",
+     "answers": [
+      "O computador está quebrado."
+     ],
+     "explain": "Computador es masculino."
+    },
+    {
+     "id": "ge-a2-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "costume",
+      "É",
+      "antigo",
+      "um"
+     ],
+     "answers": [
+      "É um costume antigo."
+     ],
+     "explain": "Costume es masculino: um costume antigo."
+    },
+    {
+     "id": "ge-a2-1-12",
+     "type": "translate",
+     "prompt": "El equipo está listo.",
+     "answers": [
+      "A equipe está pronta.",
+      "A equipe está preparada.",
+      "O time está pronto."
+     ],
+     "explain": "A equipe es femenino; o time también significa equipo y es masculino."
+    }
+   ]
+  },
+  {
+   "id": "ge-a2-2",
+   "level": "A2",
+   "title": "Acento distinto: palabras de todos los días",
+   "intro": "Muchas palabras se escriben casi igual que en español, pero la sílaba fuerte cambia: po-LÍ-cia, a-ca-de-MI-a, al-GUÉM. El acento escrito te ayuda, pero no siempre aparece.",
+   "learn": [
+    {
+     "id": "ge-a2-2-w1",
+     "en": "a polícia",
+     "es": "la policía",
+     "def": "Se dice po-LÍ-cia; en español la fuerza va en «ci».",
+     "example": "A polícia chegou rápido."
+    },
+    {
+     "id": "ge-a2-2-w2",
+     "en": "a academia",
+     "es": "el gimnasio / la academia",
+     "def": "Se dice a-ca-de-MI-a, sin acento escrito; en español es a-ca-DE-mia.",
+     "example": "Vou à academia todos os dias."
+    },
+    {
+     "id": "ge-a2-2-w3",
+     "en": "alguém",
+     "es": "alguien",
+     "def": "Se dice al-GUÉM (aguda); en español, AL-guien.",
+     "example": "Alguém ligou para você."
+    },
+    {
+     "id": "ge-a2-2-w4",
+     "en": "ninguém",
+     "es": "nadie",
+     "def": "Se dice nin-GUÉM, aguda y con acento.",
+     "example": "Ninguém sabe a resposta."
+    },
+    {
+     "id": "ge-a2-2-w5",
+     "en": "o nível",
+     "es": "el nivel",
+     "def": "Se dice NÍ-vel (grave); en español, ni-VEL.",
+     "example": "O meu nível é básico."
+    },
+    {
+     "id": "ge-a2-2-w6",
+     "en": "o telefone",
+     "es": "el teléfono",
+     "def": "Se dice te-le-FO-ne; en español, te-LÉ-fo-no.",
+     "example": "O telefone está tocando."
+    },
+    {
+     "id": "ge-a2-2-w7",
+     "en": "a alergia",
+     "es": "la alergia",
+     "def": "Se dice a-ler-GI-a; en español, a-LER-gia.",
+     "example": "Tenho alergia a camarão."
+    },
+    {
+     "id": "ge-a2-2-w8",
+     "en": "o limite",
+     "es": "el límite",
+     "def": "Se dice li-MI-te, sin acento; en español, LÍ-mi-te.",
+     "example": "O limite de velocidade é baixo."
+    },
+    {
+     "id": "ge-a2-2-w9",
+     "en": "o elogio",
+     "es": "el elogio",
+     "def": "Se dice e-lo-GI-o; en español, e-LO-gio.",
+     "example": "Ela recebeu um elogio."
+    }
+   ],
+   "items": [
+    {
+     "id": "ge-a2-2-1",
+     "type": "gap",
+     "prompt": "Chame a ___! Roubaram a minha bolsa. (la policía)",
+     "answers": [
+      "polícia"
+     ],
+     "explain": "Polícia lleva acento en la í: po-LÍ-cia."
+    },
+    {
+     "id": "ge-a2-2-2",
+     "type": "gap",
+     "prompt": "Eu treino na ___ de manhã. (gimnasio; palabra parecida a «academia»)",
+     "answers": [
+      "academia"
+     ],
+     "explain": "Academia se pronuncia a-ca-de-MI-a y no lleva acento."
+    },
+    {
+     "id": "ge-a2-2-3",
+     "type": "gap",
+     "prompt": "Tem ___ em casa? (alguien)",
+     "answers": [
+      "alguém"
+     ],
+     "explain": "Alguém es aguda y lleva acento en la é."
+    },
+    {
+     "id": "ge-a2-2-4",
+     "type": "gap",
+     "prompt": "___ quer sair com essa chuva. (nadie)",
+     "answers": [
+      "Ninguém"
+     ],
+     "explain": "Ninguém es aguda: nin-GUÉM."
+    },
+    {
+     "id": "ge-a2-2-5",
+     "type": "gap",
+     "prompt": "Meu ___ de português é intermediário. (nivel)",
+     "answers": [
+      "nível"
+     ],
+     "explain": "Nível es grave y lleva acento en la í."
+    },
+    {
+     "id": "ge-a2-2-6",
+     "type": "choice",
+     "prompt": "Em «academia», onde está a sílaba forte?",
+     "options": [
+      "em «ca»",
+      "em «de»",
+      "em «mi»"
+     ],
+     "answer": 2,
+     "explain": "Se dice a-ca-de-MI-a."
+    },
+    {
+     "id": "ge-a2-2-7",
+     "type": "choice",
+     "prompt": "Em «telefone», onde está a sílaba forte?",
+     "options": [
+      "em «le»",
+      "em «fo»",
+      "em «te»"
+     ],
+     "answer": 1,
+     "explain": "Se dice te-le-FO-ne."
+    },
+    {
+     "id": "ge-a2-2-8",
+     "type": "choice",
+     "prompt": "Em «limite», onde está a sílaba forte?",
+     "options": [
+      "em «li»",
+      "em «mi»",
+      "em «te»"
+     ],
+     "answer": 1,
+     "explain": "Se dice li-MI-te, al contrario que en español."
+    },
+    {
+     "id": "ge-a2-2-9",
+     "type": "fix",
+     "prompt": "Alguien chamou o policia.",
+     "answers": [
+      "Alguém chamou a polícia."
+     ],
+     "explain": "Se dice alguém y a polícia."
+    },
+    {
+     "id": "ge-a2-2-10",
+     "type": "fix",
+     "prompt": "Ninguien atende a teléfono.",
+     "answers": [
+      "Ninguém atende o telefone.",
+      "Ninguém atende ao telefone."
+     ],
+     "explain": "Ninguém y telefone: cambian la forma y la sílaba fuerte."
+    },
+    {
+     "id": "ge-a2-2-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "alergia",
+      "a",
+      "Tenho",
+      "camarão"
+     ],
+     "answers": [
+      "Tenho alergia a camarão."
+     ],
+     "explain": "Alergia se pronuncia a-ler-GI-a."
+    },
+    {
+     "id": "ge-a2-2-12",
+     "type": "translate",
+     "prompt": "Alguien está en el gimnasio.",
+     "answers": [
+      "Alguém está na academia.",
+      "Tem alguém na academia."
+     ],
+     "explain": "Alguém y academia cambian de sílaba fuerte respecto al español."
+    }
+   ]
+  },
+  {
+   "id": "ge-b1-1",
+   "level": "B1",
+   "title": "Más géneros que engañan",
+   "intro": "A la lista se suman el sustantivo abstracto a dor y a análise (femeninos) y o sinal, o alarme u o riso (masculinos). Además, la grama es césped, pero o grama es la unidad de peso.",
+   "learn": [
+    {
+     "id": "ge-b1-1-w1",
+     "en": "a dor",
+     "es": "el dolor",
+     "def": "En español es masculino; en portugués, femenino: uma dor forte.",
+     "example": "Estou com uma dor forte nas costas."
+    },
+    {
+     "id": "ge-b1-1-w2",
+     "en": "a análise",
+     "es": "el análisis",
+     "def": "Femenino: uma análise detalhada.",
+     "example": "A análise ficou pronta."
+    },
+    {
+     "id": "ge-b1-1-w3",
+     "en": "a origem",
+     "es": "el origen",
+     "def": "Femenino: a origem humilde.",
+     "example": "Ninguém conhece a origem da festa."
+    },
+    {
+     "id": "ge-b1-1-w4",
+     "en": "a paisagem",
+     "es": "el paisaje",
+     "def": "Femenino, como todo -agem: a paisagem linda.",
+     "example": "A paisagem da serra é linda."
+    },
+    {
+     "id": "ge-b1-1-w5",
+     "en": "o sinal",
+     "es": "la señal",
+     "def": "Masculino: o sinal está fraco.",
+     "example": "O sinal do celular está fraco."
+    },
+    {
+     "id": "ge-b1-1-w6",
+     "en": "o alarme",
+     "es": "la alarma",
+     "def": "Masculino: o alarme disparou.",
+     "example": "O alarme tocou às seis."
+    },
+    {
+     "id": "ge-b1-1-w7",
+     "en": "o riso",
+     "es": "la risa",
+     "def": "Masculino: um riso nervoso.",
+     "example": "O riso dele é contagiante."
+    },
+    {
+     "id": "ge-b1-1-w8",
+     "en": "o grama",
+     "es": "el gramo",
+     "def": "Masculino cuando es peso: duzentos gramas. A grama (femenino) es el césped.",
+     "example": "Quero duzentos gramas de queijo."
+    },
+    {
+     "id": "ge-b1-1-w9",
+     "en": "as costas",
+     "es": "la espalda",
+     "def": "Femenino y siempre en plural: as minhas costas.",
+     "example": "As minhas costas estão doendo."
+    }
+   ],
+   "items": [
+    {
+     "id": "ge-b1-1-1",
+     "type": "gap",
+     "prompt": "Senti ___ dor forte no joelho. (artículo indefinido)",
+     "answers": [
+      "uma"
+     ],
+     "explain": "Dor es femenino: uma dor."
+    },
+    {
+     "id": "ge-b1-1-2",
+     "type": "gap",
+     "prompt": "O sinal do celular está muito ___. (fraco / fraca)",
+     "answers": [
+      "fraco"
+     ],
+     "explain": "Sinal es masculino."
+    },
+    {
+     "id": "ge-b1-1-3",
+     "type": "gap",
+     "prompt": "Quero ___ gramas de presunto, por favor. (doscientos / doscientas)",
+     "answers": [
+      "duzentos"
+     ],
+     "explain": "El gramo es masculino: duzentos gramas."
+    },
+    {
+     "id": "ge-b1-1-4",
+     "type": "gap",
+     "prompt": "As minhas costas estão ___. (cansado / cansadas)",
+     "answers": [
+      "cansadas"
+     ],
+     "explain": "Costas es femenino plural."
+    },
+    {
+     "id": "ge-b1-1-5",
+     "type": "gap",
+     "prompt": "A análise dos dados foi muito ___. (detalhado / detalhada)",
+     "answers": [
+      "detalhada"
+     ],
+     "explain": "Análise es femenino."
+    },
+    {
+     "id": "ge-b1-1-6",
+     "type": "choice",
+     "prompt": "Escolha a frase correta.",
+     "options": [
+      "O paisagem é maravilhoso.",
+      "A paisagem é maravilhosa.",
+      "A paisagem é maravilhoso."
+     ],
+     "answer": 1,
+     "explain": "Paisagem es femenino."
+    },
+    {
+     "id": "ge-b1-1-7",
+     "type": "choice",
+     "prompt": "Em qual frase «grama» significa «césped»?",
+     "options": [
+      "Não pise na grama.",
+      "Comprei cem gramas de café.",
+      "O bolo pesa quinhentos gramas."
+     ],
+     "answer": 0,
+     "explain": "A grama, en femenino, es el césped."
+    },
+    {
+     "id": "ge-b1-1-8",
+     "type": "choice",
+     "prompt": "Complete: «___ disparou no meio da noite.»",
+     "options": [
+      "A alarme",
+      "O alarme",
+      "As alarme"
+     ],
+     "answer": 1,
+     "explain": "Alarme es masculino."
+    },
+    {
+     "id": "ge-b1-1-9",
+     "type": "fix",
+     "prompt": "Ninguém sabe o origem desse costume.",
+     "answers": [
+      "Ninguém sabe a origem desse costume."
+     ],
+     "explain": "Origem es femenino: a origem."
+    },
+    {
+     "id": "ge-b1-1-10",
+     "type": "fix",
+     "prompt": "Minha espalda está doendo muito.",
+     "answers": [
+      "Minhas costas estão doendo muito.",
+      "As minhas costas estão doendo muito.",
+      "Estou com muita dor nas costas."
+     ],
+     "explain": "Espalda se dice as costas, en plural."
+    },
+    {
+     "id": "ge-b1-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "disparou",
+      "O",
+      "cedo",
+      "alarme"
+     ],
+     "answers": [
+      "O alarme disparou cedo.",
+      "O alarme cedo disparou."
+     ],
+     "explain": "Alarme es masculino: o alarme."
+    },
+    {
+     "id": "ge-b1-1-12",
+     "type": "translate",
+     "prompt": "El dolor es muy fuerte.",
+     "answers": [
+      "A dor é muito forte.",
+      "A dor está muito forte."
+     ],
+     "explain": "Dor es femenino en portugués."
+    }
+   ]
+  },
+  {
+   "id": "ge-b1-2",
+   "level": "B1",
+   "title": "Acento distinto: ciencia, salud y sociedad",
+   "intro": "Muchas palabras cultas cambian de sílaba fuerte: CÉ-re-bro, de-mo-cra-CI-a, he-RÓI. Varias terminan en -ia tónica (terapia, magia) y en portugués no llevan acento escrito.",
+   "learn": [
+    {
+     "id": "ge-b1-2-w1",
+     "en": "o cérebro",
+     "es": "el cerebro",
+     "def": "Esdrújula: CÉ-re-bro; en español, ce-RE-bro.",
+     "example": "O cérebro precisa de descanso."
+    },
+    {
+     "id": "ge-b1-2-w2",
+     "en": "a democracia",
+     "es": "la democracia",
+     "def": "Se dice de-mo-cra-CI-a; en español, de-mo-CRA-cia.",
+     "example": "A democracia exige participação."
+    },
+    {
+     "id": "ge-b1-2-w3",
+     "en": "o herói",
+     "es": "el héroe",
+     "def": "Se dice he-RÓI (aguda); en español, HÉ-ro-e.",
+     "example": "O bombeiro foi um herói."
+    },
+    {
+     "id": "ge-b1-2-w4",
+     "en": "a terapia",
+     "es": "la terapia",
+     "def": "Se dice te-ra-PI-a; en español, te-RA-pia.",
+     "example": "Ela faz terapia uma vez por semana."
+    },
+    {
+     "id": "ge-b1-2-w5",
+     "en": "o sintoma",
+     "es": "el síntoma",
+     "def": "Se dice sin-TO-ma; en español, SÍN-to-ma.",
+     "example": "Febre é um sintoma comum."
+    },
+    {
+     "id": "ge-b1-2-w6",
+     "en": "o oxigênio",
+     "es": "el oxígeno",
+     "def": "Se dice o-xi-GÊ-nio; en español, o-XÍ-ge-no.",
+     "example": "O paciente precisa de oxigênio."
+    },
+    {
+     "id": "ge-b1-2-w7",
+     "en": "o microfone",
+     "es": "el micrófono",
+     "def": "Se dice mi-cro-FO-ne; en español, mi-CRÓ-fo-no.",
+     "example": "O microfone não está funcionando."
+    },
+    {
+     "id": "ge-b1-2-w8",
+     "en": "a magia",
+     "es": "la magia",
+     "def": "Se dice ma-GI-a; en español, MA-gia.",
+     "example": "O filme fala de magia."
+    },
+    {
+     "id": "ge-b1-2-w9",
+     "en": "a epidemia",
+     "es": "la epidemia",
+     "def": "Se dice e-pi-de-MI-a; en español, e-pi-DE-mia.",
+     "example": "A epidemia atingiu várias cidades."
+    }
+   ],
+   "items": [
+    {
+     "id": "ge-b1-2-1",
+     "type": "gap",
+     "prompt": "O ___ humano consome muita energia. (cerebro)",
+     "answers": [
+      "cérebro"
+     ],
+     "explain": "Cérebro es esdrújula: CÉ-re-bro."
+    },
+    {
+     "id": "ge-b1-2-2",
+     "type": "gap",
+     "prompt": "O menino salvou o cachorro e virou um ___. (héroe)",
+     "answers": [
+      "herói"
+     ],
+     "explain": "Herói es aguda y termina en -ói."
+    },
+    {
+     "id": "ge-b1-2-3",
+     "type": "gap",
+     "prompt": "Na ___, o povo escolhe seus representantes. (democracia)",
+     "answers": [
+      "democracia"
+     ],
+     "explain": "Se pronuncia de-mo-cra-CI-a, sin acento escrito."
+    },
+    {
+     "id": "ge-b1-2-4",
+     "type": "gap",
+     "prompt": "A dor de garganta é o primeiro ___ da gripe. (síntoma)",
+     "answers": [
+      "sintoma"
+     ],
+     "explain": "Sintoma es grave y no lleva acento: sin-TO-ma."
+    },
+    {
+     "id": "ge-b1-2-5",
+     "type": "gap",
+     "prompt": "No alto da montanha há menos ___. (oxígeno)",
+     "answers": [
+      "oxigênio"
+     ],
+     "explain": "Oxigênio lleva ê: o-xi-GÊ-nio."
+    },
+    {
+     "id": "ge-b1-2-6",
+     "type": "choice",
+     "prompt": "Em «democracia», onde está a sílaba forte?",
+     "options": [
+      "em «mo»",
+      "em «cra»",
+      "em «ci»"
+     ],
+     "answer": 2,
+     "explain": "Se dice de-mo-cra-CI-a."
+    },
+    {
+     "id": "ge-b1-2-7",
+     "type": "choice",
+     "prompt": "Em «sintoma», onde está a sílaba forte?",
+     "options": [
+      "em «sin»",
+      "em «to»",
+      "em «ma»"
+     ],
+     "answer": 1,
+     "explain": "Se dice sin-TO-ma."
+    },
+    {
+     "id": "ge-b1-2-8",
+     "type": "choice",
+     "prompt": "Em «cérebro», onde está a sílaba forte?",
+     "options": [
+      "em «cé»",
+      "em «re»",
+      "em «bro»"
+     ],
+     "answer": 0,
+     "explain": "Es esdrújula: CÉ-re-bro."
+    },
+    {
+     "id": "ge-b1-2-9",
+     "type": "fix",
+     "prompt": "O bombeiro é um héroe.",
+     "answers": [
+      "O bombeiro é um herói."
+     ],
+     "explain": "En portugués se escribe herói."
+    },
+    {
+     "id": "ge-b1-2-10",
+     "type": "fix",
+     "prompt": "O oxígeno é essencial para o cérebro.",
+     "answers": [
+      "O oxigênio é essencial para o cérebro."
+     ],
+     "explain": "En portugués es oxigênio."
+    },
+    {
+     "id": "ge-b1-2-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "terapia",
+      "Ela",
+      "semana",
+      "faz",
+      "toda"
+     ],
+     "answers": [
+      "Ela faz terapia toda semana.",
+      "Toda semana ela faz terapia."
+     ],
+     "explain": "Terapia se pronuncia te-ra-PI-a."
+    },
+    {
+     "id": "ge-b1-2-12",
+     "type": "translate",
+     "prompt": "El micrófono no funciona.",
+     "answers": [
+      "O microfone não funciona.",
+      "O microfone não está funcionando."
+     ],
+     "explain": "Se dice mi-cro-FO-ne."
+    }
+   ]
+  },
+  {
+   "id": "ge-b2-1",
+   "level": "B2",
+   "title": "Género en textos y trabajo",
+   "intro": "En contextos formales también hay cambios: a reportagem, a porcentagem, a fraude y a ênfase son femeninas; o telefonema y o legume, masculinos. Revisa la concordancia de toda la frase.",
+   "learn": [
+    {
+     "id": "ge-b2-1-w1",
+     "en": "a reportagem",
+     "es": "el reportaje",
+     "def": "Femenino, por -agem: uma reportagem especial.",
+     "example": "A reportagem foi ao ar ontem."
+    },
+    {
+     "id": "ge-b2-1-w2",
+     "en": "a porcentagem",
+     "es": "el porcentaje",
+     "def": "Femenino: uma porcentagem alta.",
+     "example": "A porcentagem de aprovados subiu."
+    },
+    {
+     "id": "ge-b2-1-w3",
+     "en": "a aprendizagem",
+     "es": "el aprendizaje",
+     "def": "Femenino: a aprendizagem contínua.",
+     "example": "A aprendizagem é lenta, mas constante."
+    },
+    {
+     "id": "ge-b2-1-w4",
+     "en": "a linguagem",
+     "es": "el lenguaje",
+     "def": "Femenino: a linguagem formal.",
+     "example": "A linguagem do contrato é difícil."
+    },
+    {
+     "id": "ge-b2-1-w5",
+     "en": "a fraude",
+     "es": "el fraude",
+     "def": "Femenino en portugués: uma fraude grave.",
+     "example": "A polícia descobriu uma fraude."
+    },
+    {
+     "id": "ge-b2-1-w6",
+     "en": "a ênfase",
+     "es": "el énfasis",
+     "def": "Femenino: dar ênfase especial a algo.",
+     "example": "O relatório dá muita ênfase à segurança."
+    },
+    {
+     "id": "ge-b2-1-w7",
+     "en": "o telefonema",
+     "es": "la llamada",
+     "def": "Masculino: um telefonema urgente.",
+     "example": "Recebi um telefonema estranho."
+    },
+    {
+     "id": "ge-b2-1-w8",
+     "en": "a síndrome",
+     "es": "el síndrome",
+     "def": "En portugués se usa en femenino: a síndrome.",
+     "example": "A síndrome foi descrita há pouco tempo."
+    },
+    {
+     "id": "ge-b2-1-w9",
+     "en": "a pétala",
+     "es": "el pétalo",
+     "def": "Femenino y esdrújula: uma pétala branca.",
+     "example": "Uma pétala caiu no chão."
+    }
+   ],
+   "items": [
+    {
+     "id": "ge-b2-1-1",
+     "type": "gap",
+     "prompt": "A reportagem sobre o desmatamento ficou muito ___. (completo / completa)",
+     "answers": [
+      "completa"
+     ],
+     "explain": "Reportagem es femenino."
+    },
+    {
+     "id": "ge-b2-1-2",
+     "type": "gap",
+     "prompt": "___ porcentagem de jovens conectados é alta. (artículo definido)",
+     "answers": [
+      "A"
+     ],
+     "explain": "Porcentagem es femenino."
+    },
+    {
+     "id": "ge-b2-1-3",
+     "type": "gap",
+     "prompt": "O juiz afirmou que houve ___ fraude nas contas. (artículo indefinido)",
+     "answers": [
+      "uma"
+     ],
+     "explain": "Fraude es femenino en portugués."
+    },
+    {
+     "id": "ge-b2-1-4",
+     "type": "gap",
+     "prompt": "Recebi ___ telefonema urgente ontem à noite. (artículo indefinido)",
+     "answers": [
+      "um"
+     ],
+     "explain": "Telefonema es masculino."
+    },
+    {
+     "id": "ge-b2-1-5",
+     "type": "gap",
+     "prompt": "O texto usa uma linguagem muito ___. (técnico / técnica)",
+     "answers": [
+      "técnica"
+     ],
+     "explain": "Linguagem es femenino."
+    },
+    {
+     "id": "ge-b2-1-6",
+     "type": "choice",
+     "prompt": "Escolha a frase correta.",
+     "options": [
+      "O professor deu muito ênfase ao tema.",
+      "O professor deu muita ênfase ao tema.",
+      "O professor deu muitos ênfase ao tema."
+     ],
+     "answer": 1,
+     "explain": "Ênfase es femenino: muita ênfase."
+    },
+    {
+     "id": "ge-b2-1-7",
+     "type": "choice",
+     "prompt": "Complete: «___ entre os adultos pode ser mais lenta.»",
+     "options": [
+      "O aprendizagem",
+      "A aprendizagem",
+      "Os aprendizagem"
+     ],
+     "answer": 1,
+     "explain": "Aprendizagem es femenino."
+    },
+    {
+     "id": "ge-b2-1-8",
+     "type": "choice",
+     "prompt": "Qual destas palavras é masculina?",
+     "options": [
+      "pétala",
+      "fraude",
+      "telefonema"
+     ],
+     "answer": 2,
+     "explain": "Se dice o telefonema."
+    },
+    {
+     "id": "ge-b2-1-9",
+     "type": "fix",
+     "prompt": "O reportagem foi publicado ontem.",
+     "answers": [
+      "A reportagem foi publicada ontem."
+     ],
+     "explain": "Reportagem es femenino: a reportagem publicada."
+    },
+    {
+     "id": "ge-b2-1-10",
+     "type": "fix",
+     "prompt": "O porcentagem de erros é muito baixo.",
+     "answers": [
+      "A porcentagem de erros é muito baixa."
+     ],
+     "explain": "Porcentagem es femenino."
+    },
+    {
+     "id": "ge-b2-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "fraude",
+      "foi",
+      "A",
+      "descoberta",
+      "ontem"
+     ],
+     "answers": [
+      "A fraude foi descoberta ontem.",
+      "Ontem a fraude foi descoberta.",
+      "Ontem foi descoberta a fraude."
+     ],
+     "explain": "Fraude es femenino: descoberta."
+    },
+    {
+     "id": "ge-b2-1-12",
+     "type": "translate",
+     "prompt": "El lenguaje del contrato es muy formal.",
+     "answers": [
+      "A linguagem do contrato é muito formal."
+     ],
+     "explain": "Linguagem es femenino."
+    }
+   ]
+  },
+  {
+   "id": "ge-b2-2",
+   "level": "B2",
+   "title": "Acento distinto: medicina, cultura y naturaleza",
+   "intro": "Fíjate en palabras como a-ne-ste-SI-a, at-mos-FE-ra o MÍS-sil. Algunas son graves en portugués aunque en español sean esdrújulas, y otras al revés.",
+   "learn": [
+    {
+     "id": "ge-b2-2-w1",
+     "en": "a atmosfera",
+     "es": "la atmósfera",
+     "def": "Se dice at-mos-FE-ra, sin acento; en español, at-MÓS-fe-ra.",
+     "example": "A atmosfera do bar é agradável."
+    },
+    {
+     "id": "ge-b2-2-w2",
+     "en": "a nostalgia",
+     "es": "la nostalgia",
+     "def": "Se dice nos-tal-GI-a; en español, nos-TAL-gia.",
+     "example": "Senti nostalgia ao ouvir a canção."
+    },
+    {
+     "id": "ge-b2-2-w3",
+     "en": "a anestesia",
+     "es": "la anestesia",
+     "def": "Se dice a-nes-te-SI-a; en español, a-nes-TE-sia.",
+     "example": "A cirurgia foi feita com anestesia."
+    },
+    {
+     "id": "ge-b2-2-w4",
+     "en": "a hemorragia",
+     "es": "la hemorragia",
+     "def": "Se dice he-mor-ra-GI-a; en español, he-mo-RRA-gia.",
+     "example": "O médico controlou a hemorragia."
+    },
+    {
+     "id": "ge-b2-2-w5",
+     "en": "o míssil",
+     "es": "el misil",
+     "def": "Grave: MÍS-sil; en español, mi-SIL.",
+     "example": "O míssil foi interceptado."
+    },
+    {
+     "id": "ge-b2-2-w6",
+     "en": "o oceano",
+     "es": "el océano",
+     "def": "Se dice o-ce-A-no; en español, o-CÉ-a-no.",
+     "example": "O oceano cobre boa parte do planeta."
+    },
+    {
+     "id": "ge-b2-2-w7",
+     "en": "imbecil",
+     "es": "imbécil",
+     "def": "Aguda: im-be-CIL; en español, im-BÉ-cil.",
+     "example": "Ele agiu de forma imbecil."
+    },
+    {
+     "id": "ge-b2-2-w8",
+     "en": "o regime",
+     "es": "el régimen / la dieta",
+     "def": "Se dice re-GI-me; en español, RÉ-gi-men.",
+     "example": "O país mudou de regime."
+    },
+    {
+     "id": "ge-b2-2-w9",
+     "en": "a burocracia",
+     "es": "la burocracia",
+     "def": "Se dice bu-ro-cra-CI-a; en español, bu-ro-CRA-cia.",
+     "example": "A burocracia atrasou o processo."
+    }
+   ],
+   "items": [
+    {
+     "id": "ge-b2-2-1",
+     "type": "gap",
+     "prompt": "A poluição altera a composição da ___. (atmósfera)",
+     "answers": [
+      "atmosfera"
+     ],
+     "explain": "Atmosfera no lleva acento: at-mos-FE-ra."
+    },
+    {
+     "id": "ge-b2-2-2",
+     "type": "gap",
+     "prompt": "Atravessamos o ___ Atlântico de navio. (océano)",
+     "answers": [
+      "oceano"
+     ],
+     "explain": "Oceano no lleva acento: o-ce-A-no."
+    },
+    {
+     "id": "ge-b2-2-3",
+     "type": "gap",
+     "prompt": "A ___ atrasou a abertura da empresa. (burocracia)",
+     "answers": [
+      "burocracia"
+     ],
+     "explain": "Se pronuncia bu-ro-cra-CI-a."
+    },
+    {
+     "id": "ge-b2-2-4",
+     "type": "gap",
+     "prompt": "O dentista aplicou a ___ antes de começar. (anestesia)",
+     "answers": [
+      "anestesia"
+     ],
+     "explain": "Se pronuncia a-nes-te-SI-a."
+    },
+    {
+     "id": "ge-b2-2-5",
+     "type": "gap",
+     "prompt": "Ao ver as fotos antigas, senti uma grande ___. (nostalgia)",
+     "answers": [
+      "nostalgia"
+     ],
+     "explain": "Se pronuncia nos-tal-GI-a."
+    },
+    {
+     "id": "ge-b2-2-6",
+     "type": "choice",
+     "prompt": "Em «atmosfera», onde está a sílaba forte?",
+     "options": [
+      "em «mos»",
+      "em «fe»",
+      "em «at»"
+     ],
+     "answer": 1,
+     "explain": "Se dice at-mos-FE-ra."
+    },
+    {
+     "id": "ge-b2-2-7",
+     "type": "choice",
+     "prompt": "Em «hemorragia», onde está a sílaba forte?",
+     "options": [
+      "em «ra»",
+      "em «gi»",
+      "em «mor»"
+     ],
+     "answer": 1,
+     "explain": "Se dice he-mor-ra-GI-a."
+    },
+    {
+     "id": "ge-b2-2-8",
+     "type": "choice",
+     "prompt": "Em «míssil», onde está a sílaba forte?",
+     "options": [
+      "em «mís»",
+      "em «sil»",
+      "nas duas, com a mesma força"
+     ],
+     "answer": 0,
+     "explain": "Es grave: MÍS-sil."
+    },
+    {
+     "id": "ge-b2-2-9",
+     "type": "fix",
+     "prompt": "O régimen militar durou muitos anos.",
+     "answers": [
+      "O regime militar durou muitos anos."
+     ],
+     "explain": "En portugués es o regime, sin -n."
+    },
+    {
+     "id": "ge-b2-2-10",
+     "type": "fix",
+     "prompt": "A atmosfera estava muito agradable.",
+     "answers": [
+      "A atmosfera estava muito agradável."
+     ],
+     "explain": "Se dice agradável, grave y con acento."
+    },
+    {
+     "id": "ge-b2-2-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "imbecil",
+      "Foi",
+      "um",
+      "comentário"
+     ],
+     "answers": [
+      "Foi um comentário imbecil."
+     ],
+     "explain": "Imbecil es aguda: im-be-CIL."
+    },
+    {
+     "id": "ge-b2-2-12",
+     "type": "translate",
+     "prompt": "El océano está contaminado.",
+     "answers": [
+      "O oceano está poluído.",
+      "O oceano está contaminado."
+     ],
+     "explain": "Oceano se pronuncia o-ce-A-no."
+    }
+   ]
+  },
+  {
+   "id": "ge-c1-1",
+   "level": "C1",
+   "title": "Acento distinto: registro culto",
+   "intro": "En el registro culto también hay sorpresas: es-te-re-Ó-ti-po, eu-fo-RI-a, pe-da-go-GI-a o ru-IM. Pronunciarlas bien evita que suenes a portuñol.",
+   "learn": [
+    {
+     "id": "ge-c1-1-w1",
+     "en": "a euforia",
+     "es": "la euforia",
+     "def": "Se dice eu-fo-RI-a; en español, eu-FO-ria.",
+     "example": "A vitória gerou uma onda de euforia."
+    },
+    {
+     "id": "ge-c1-1-w2",
+     "en": "a pedagogia",
+     "es": "la pedagogía",
+     "def": "Se dice pe-da-go-GI-a, igual que en español, pero sin acento escrito.",
+     "example": "Ela estuda pedagogia."
+    },
+    {
+     "id": "ge-c1-1-w3",
+     "en": "o hidrogênio",
+     "es": "el hidrógeno",
+     "def": "Se dice hi-dro-GÊ-nio; en español, hi-DRÓ-ge-no.",
+     "example": "O hidrogênio é um gás muito leve."
+    },
+    {
+     "id": "ge-c1-1-w4",
+     "en": "o álcool",
+     "es": "el alcohol",
+     "def": "Se dice ÁL-co-ol, con la fuerza al principio; en español, al-co-HOL.",
+     "example": "É proibido vender álcool a menores."
+    },
+    {
+     "id": "ge-c1-1-w5",
+     "en": "ruim",
+     "es": "malo / ruin",
+     "def": "Se dice ru-IM, en dos sílabas; en español «ruin» es una sola.",
+     "example": "O tempo está muito ruim."
+    },
+    {
+     "id": "ge-c1-1-w6",
+     "en": "o ímã",
+     "es": "el imán",
+     "def": "Se dice Í-mã; en español, i-MÁN.",
+     "example": "O ímã atrai o ferro."
+    },
+    {
+     "id": "ge-c1-1-w7",
+     "en": "o pântano",
+     "es": "el pantano",
+     "def": "Esdrújula: PÂN-ta-no; en español, pan-TA-no.",
+     "example": "A casa ficava perto de um pântano."
+    },
+    {
+     "id": "ge-c1-1-w8",
+     "en": "o projétil",
+     "es": "el proyectil",
+     "def": "Grave: pro-JÉ-til.",
+     "example": "O projétil ficou alojado na parede."
+    },
+    {
+     "id": "ge-c1-1-w9",
+     "en": "o estereótipo",
+     "es": "el estereotipo",
+     "def": "Esdrújula: es-te-re-Ó-ti-po; en español suele decirse es-te-reo-TI-po.",
+     "example": "O filme reforça um estereótipo."
+    }
+   ],
+   "items": [
+    {
+     "id": "ge-c1-1-1",
+     "type": "gap",
+     "prompt": "A campanha quer combater o ___ de gênero. (estereotipo)",
+     "answers": [
+      "estereótipo"
+     ],
+     "explain": "Estereótipo lleva acento en la ó."
+    },
+    {
+     "id": "ge-c1-1-2",
+     "type": "gap",
+     "prompt": "O motorista não pode consumir ___. (alcohol)",
+     "answers": [
+      "álcool"
+     ],
+     "explain": "Álcool lleva acento en la primera sílaba."
+    },
+    {
+     "id": "ge-c1-1-3",
+     "type": "gap",
+     "prompt": "A notícia provocou uma ___ no mercado. (euforia)",
+     "answers": [
+      "euforia"
+     ],
+     "explain": "Se pronuncia eu-fo-RI-a, sin acento escrito."
+    },
+    {
+     "id": "ge-c1-1-4",
+     "type": "gap",
+     "prompt": "O ___ pode ser uma fonte de energia limpa. (hidrógeno)",
+     "answers": [
+      "hidrogênio"
+     ],
+     "explain": "Hidrogênio lleva ê: hi-dro-GÊ-nio."
+    },
+    {
+     "id": "ge-c1-1-5",
+     "type": "gap",
+     "prompt": "Comprei um ___ de geladeira em Olinda. (imán)",
+     "answers": [
+      "ímã"
+     ],
+     "explain": "Ímã lleva acento en la í y tilde en la ã."
+    },
+    {
+     "id": "ge-c1-1-6",
+     "type": "choice",
+     "prompt": "Em «pedagogia», onde está a sílaba forte?",
+     "options": [
+      "em «go»",
+      "em «gi»",
+      "em «da»"
+     ],
+     "answer": 1,
+     "explain": "Se dice pe-da-go-GI-a."
+    },
+    {
+     "id": "ge-c1-1-7",
+     "type": "choice",
+     "prompt": "Como se divide «ruim» e onde está a força?",
+     "options": [
+      "uma sílaba só: «ruim»",
+      "duas sílabas, força em «im»",
+      "duas sílabas, força em «ru»"
+     ],
+     "answer": 1,
+     "explain": "Se dice ru-IM."
+    },
+    {
+     "id": "ge-c1-1-8",
+     "type": "choice",
+     "prompt": "Em «pântano», onde está a sílaba forte?",
+     "options": [
+      "em «pân»",
+      "em «ta»",
+      "em «no»"
+     ],
+     "answer": 0,
+     "explain": "Es esdrújula: PÂN-ta-no."
+    },
+    {
+     "id": "ge-c1-1-9",
+     "type": "fix",
+     "prompt": "O imán atrai pequenas peças de ferro.",
+     "answers": [
+      "O ímã atrai pequenas peças de ferro."
+     ],
+     "explain": "Imán se dice o ímã."
+    },
+    {
+     "id": "ge-c1-1-10",
+     "type": "fix",
+     "prompt": "Beber alcohol em excesso é ruim para a saúde.",
+     "answers": [
+      "Beber álcool em excesso é ruim para a saúde.",
+      "Consumir álcool em excesso é ruim para a saúde."
+     ],
+     "explain": "En portugués es álcool, sin h."
+    },
+    {
+     "id": "ge-c1-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "reforça",
+      "estereótipo",
+      "um",
+      "antigo",
+      "A",
+      "propaganda"
+     ],
+     "answers": [
+      "A propaganda reforça um antigo estereótipo.",
+      "A propaganda reforça um estereótipo antigo."
+     ],
+     "explain": "Estereótipo es esdrújula."
+    },
+    {
+     "id": "ge-c1-1-12",
+     "type": "translate",
+     "prompt": "El clima está muy malo.",
+     "answers": [
+      "O tempo está muito ruim.",
+      "O clima está muito ruim.",
+      "O tempo está péssimo."
+     ],
+     "explain": "Ruim se pronuncia en dos sílabas: ru-IM."
+    }
+   ]
+  }
+ ]
+}

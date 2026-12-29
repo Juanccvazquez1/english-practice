@@ -1,0 +1,1443 @@
+{
+ "id": "pt-c1-01",
+ "level": "C1",
+ "n": 1,
+ "title": "Nuances",
+ "goals": [
+  "Usar el pretérito perfeito do subjuntivo (tenha feito).",
+  "Elegir entre subjuntivo e indicativo al expresar probabilidad.",
+  "Hacer conjeturas sobre el pasado con deve ter, pode ter y teria.",
+  "Graduar la fuerza de una afirmación con atenuadores y reforzadores.",
+  "Comentar rumores y misterios con cautela."
+ ],
+ "learn": [
+  {
+   "id": "g-ps",
+   "kind": "grammar",
+   "title": "Pretérito perfeito do subjuntivo: tenha feito",
+   "html": "<p>Se forma con el <strong>presente do subjuntivo de ter</strong> + participio. Expresa un hecho ya terminado (o anterior a un momento futuro) que se duda, se desea o se valora.</p><table><thead><tr><th>Persona</th><th>ter</th><th>Ejemplo</th></tr></thead><tbody><tr><td>eu</td><td>tenha</td><td>Duvido que eu <em>tenha esquecido</em> a chave.</td></tr><tr><td>você / ele / ela</td><td>tenha</td><td>É possível que ela já <em>tenha saído</em>.</td></tr><tr><td>nós</td><td>tenhamos</td><td>Talvez nós <em>tenhamos exagerado</em>.</td></tr><tr><td>vocês / eles</td><td>tenham</td><td>Espero que vocês <em>tenham entendido</em>.</td></tr></tbody></table><p>Participios irregulares: <em>feito, dito, visto, vindo, posto, escrito, aberto</em>. En español: <em>haya hecho</em>; en portugués: <em>tenha feito</em> (nunca <em>haja feito</em> en el habla común).</p>",
+   "watch": [
+    {
+     "wrong": "É possível que ele haya chegado.",
+     "right": "É possível que ele tenha chegado.",
+     "why": "El auxiliar es ter, no haber."
+    },
+    {
+     "wrong": "Duvido que você tenha fazido isso.",
+     "right": "Duvido que você tenha feito isso.",
+     "why": "Participio irregular: feito."
+    },
+    {
+     "wrong": "Espero que você tem descansado.",
+     "right": "Espero que você tenha descansado.",
+     "why": "Después de espero que va subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "g-prob",
+   "kind": "grammar",
+   "title": "Probabilidad: ¿subjuntivo o indicativo?",
+   "html": "<p>Las expresiones de <strong>posibilidad o duda</strong> con <em>que</em> piden subjuntivo. Las fórmulas de <strong>evidencia</strong> que funcionan como comentario piden indicativo.</p><table><thead><tr><th>+ subjuntivo</th><th>+ indicativo</th></tr></thead><tbody><tr><td>é provável que, é possível que</td><td>ao que parece, ela <em>já saiu</em></td></tr><tr><td>pode ser que</td><td>pelo visto, ninguém <em>sabia</em></td></tr><tr><td>duvido que, não acredito que</td><td>com certeza <em>foi</em> um engano</td></tr><tr><td>talvez (antes del verbo)</td><td>é evidente que <em>houve</em> um erro</td></tr><tr><td>não é certo que</td><td>tudo indica que <em>vai</em> chover</td></tr></tbody></table><p><em>Talvez ele <strong>venha</strong></em> (subjuntivo), pero <em>Ele vem, talvez</em> (indicativo cuando <em>talvez</em> va después).</p>",
+   "watch": [
+    {
+     "wrong": "Talvez ele vem amanhã.",
+     "right": "Talvez ele venha amanhã.",
+     "why": "Talvez antes del verbo pide subjuntivo."
+    },
+    {
+     "wrong": "Pode ser que está doente.",
+     "right": "Pode ser que esteja doente.",
+     "why": "Pode ser que + subjuntivo."
+    },
+    {
+     "wrong": "Por lo visto, ele desistiu.",
+     "right": "Pelo visto, ele desistiu.",
+     "why": "La fórmula es pelo visto (por + o)."
+    }
+   ]
+  },
+  {
+   "id": "g-deve",
+   "kind": "grammar",
+   "title": "Deve ter, pode ter, terá: conjeturas",
+   "html": "<p>Para suponer algo <strong>sobre el pasado</strong> se usa un verbo modal + <strong>ter</strong> + participio.</p><table><thead><tr><th>Estructura</th><th>Grado</th><th>Ejemplo</th></tr></thead><tbody><tr><td>deve ter + participio</td><td>probable</td><td>Ela <em>deve ter perdido</em> o ônibus.</td></tr><tr><td>pode ter + participio</td><td>posible</td><td>O arquivo <em>pode ter sido</em> apagado.</td></tr><tr><td>não pode ter + participio</td><td>casi imposible</td><td>Ele <em>não pode ter dito</em> isso.</td></tr><tr><td>terá + participio (escrito)</td><td>pregunta o conjetura</td><td><em>Terá havido</em> algum engano?</td></tr><tr><td>teria + participio</td><td>dato no confirmado</td><td>O suspeito <em>teria fugido</em> de carro.</td></tr></tbody></table><p>En español: <em>habrá salido</em>; en el habla brasileña es mucho más natural <em>deve ter saído</em>. El condicional compuesto periodístico (<em>teria fugido</em>) equivale a «al parecer huyó».</p>",
+   "watch": [
+    {
+     "wrong": "Ela deve de ter saído.",
+     "right": "Ela deve ter saído.",
+     "why": "No se usa de entre deve y ter."
+    },
+    {
+     "wrong": "Ele pode haber esquecido.",
+     "right": "Ele pode ter esquecido.",
+     "why": "Auxiliar ter, no haber."
+    },
+    {
+     "wrong": "Deve ter sido abrido por engano.",
+     "right": "Deve ter sido aberto por engano.",
+     "why": "Participio de abrir: aberto."
+    }
+   ]
+  },
+  {
+   "id": "g-matiz",
+   "kind": "grammar",
+   "title": "Matizar: afirmar con más o menos fuerza",
+   "html": "<p>Un discurso de nivel avanzado evita los extremos. Elige cuánto te comprometes.</p><table><thead><tr><th>Reforzar</th><th>Atenuar</th></tr></thead><tbody><tr><td>sem dúvida, sem sombra de dúvida</td><td>de certa forma, até certo ponto</td></tr><tr><td>de fato, com efeito</td><td>em princípio, a princípio</td></tr><tr><td>não há dúvida de que</td><td>ao menos em parte</td></tr><tr><td>justamente, precisamente</td><td>praticamente, quase</td></tr><tr><td>é claro que</td><td>diria que, parece-me que</td></tr></tbody></table><p><strong>Não necessariamente</strong> y <strong>nem sempre</strong> son formas elegantes de discrepar: <em>Nem sempre o mais caro é o melhor.</em> Ojo: <em>de fato</em> = «en efecto, de hecho».</p>",
+   "watch": [
+    {
+     "wrong": "De hecho, os dados confirmam.",
+     "right": "De fato, os dados confirmam.",
+     "why": "En portugués: de fato."
+    },
+    {
+     "wrong": "Não há dúvida que eles mentiram.",
+     "right": "Não há dúvida de que eles mentiram.",
+     "why": "La norma culta pide de que."
+    },
+    {
+     "wrong": "Em certa forma, concordo.",
+     "right": "De certa forma, concordo.",
+     "why": "La expresión es de certa forma."
+    }
+   ]
+  },
+  {
+   "id": "v-investigar",
+   "kind": "vocab",
+   "title": "Investigar y sacar conclusiones",
+   "words": [
+    {
+     "id": "w-indicio",
+     "en": "o indício",
+     "es": "el indicio",
+     "example": "Há um indício de que a porta foi forçada."
+    },
+    {
+     "id": "w-pista",
+     "en": "a pista",
+     "es": "la pista",
+     "example": "A polícia segue uma nova pista."
+    },
+    {
+     "id": "w-hipotese",
+     "en": "a hipótese",
+     "es": "la hipótesis",
+     "example": "Essa hipótese ainda não foi testada."
+    },
+    {
+     "id": "w-palpite",
+     "en": "o palpite",
+     "es": "la corazonada",
+     "example": "Meu palpite é que ele volta."
+    },
+    {
+     "id": "w-boato",
+     "en": "o boato",
+     "es": "el rumor",
+     "example": "O boato se espalhou pela cidade."
+    },
+    {
+     "id": "w-testemunha",
+     "en": "a testemunha",
+     "es": "el testigo",
+     "example": "A testemunha viu um carro branco."
+    },
+    {
+     "id": "w-laudo",
+     "en": "o laudo",
+     "es": "el dictamen pericial",
+     "example": "O laudo sai na sexta."
+    },
+    {
+     "id": "w-vestigio",
+     "en": "o vestígio",
+     "es": "el rastro",
+     "example": "Não sobrou nenhum vestígio."
+    },
+    {
+     "id": "w-apurar",
+     "en": "apurar",
+     "es": "averiguar",
+     "example": "A empresa vai apurar o caso."
+    },
+    {
+     "id": "w-desconfiar",
+     "en": "desconfiar de",
+     "es": "sospechar de",
+     "example": "Desconfio dessa versão."
+    },
+    {
+     "id": "w-supor",
+     "en": "supor",
+     "es": "suponer",
+     "example": "Suponho que já saibam."
+    },
+    {
+     "id": "w-descartar",
+     "en": "descartar",
+     "es": "descartar",
+     "example": "Os técnicos não descartam um erro humano."
+    },
+    {
+     "id": "w-esclarecer",
+     "en": "esclarecer",
+     "es": "aclarar",
+     "example": "Ainda falta esclarecer o motivo."
+    },
+    {
+     "id": "w-sumico",
+     "en": "o sumiço",
+     "es": "la desaparición",
+     "example": "O sumiço do quadro intriga a todos."
+    }
+   ]
+  },
+  {
+   "id": "v-grau",
+   "kind": "vocab",
+   "title": "Grados de certeza",
+   "words": [
+    {
+     "id": "w-provavel",
+     "en": "provável",
+     "es": "probable",
+     "example": "É provável que chova."
+    },
+    {
+     "id": "w-improvavel",
+     "en": "improvável",
+     "es": "improbable",
+     "example": "É improvável que ela desista."
+    },
+    {
+     "id": "w-duvidoso",
+     "en": "duvidoso",
+     "es": "dudoso",
+     "example": "A origem do texto é duvidosa."
+    },
+    {
+     "id": "w-inegavel",
+     "en": "inegável",
+     "es": "innegable",
+     "example": "É inegável que houve avanço."
+    },
+    {
+     "id": "w-suposto",
+     "en": "suposto",
+     "es": "supuesto",
+     "example": "O suposto autor negou tudo."
+    },
+    {
+     "id": "w-aparentemente",
+     "en": "aparentemente",
+     "es": "aparentemente",
+     "example": "Aparentemente, está tudo em ordem."
+    },
+    {
+     "id": "w-possivelmente",
+     "en": "possivelmente",
+     "es": "posiblemente",
+     "example": "Voltaremos possivelmente em maio."
+    },
+    {
+     "id": "w-certamente",
+     "en": "certamente",
+     "es": "seguramente, sin duda",
+     "example": "Certamente você já ouviu isso."
+    },
+    {
+     "id": "w-afinal",
+     "en": "afinal",
+     "es": "al fin y al cabo",
+     "example": "Afinal, ninguém é perfeito."
+    },
+    {
+     "id": "w-sequer",
+     "en": "sequer",
+     "es": "siquiera",
+     "example": "Ele nem sequer ligou."
+    },
+    {
+     "id": "w-alias",
+     "en": "aliás",
+     "es": "por cierto, es más",
+     "example": "Aliás, isso já tinha acontecido."
+    },
+    {
+     "id": "w-acaso",
+     "en": "por acaso",
+     "es": "por casualidad",
+     "example": "Você viu meus óculos, por acaso?"
+    },
+    {
+     "id": "w-ressalva",
+     "en": "a ressalva",
+     "es": "la salvedad",
+     "example": "Concordo, mas com uma ressalva."
+    }
+   ]
+  },
+  {
+   "id": "e-nuance",
+   "kind": "expressions",
+   "title": "Expresar duda, suposición y cautela",
+   "html": "<table><thead><tr><th>Para…</th><th>Expresiones</th></tr></thead><tbody><tr><td>suponer</td><td><em>Imagino que…</em>, <em>Pelo jeito…</em>, <em>Vai ver que…</em> (coloquial)</td></tr><tr><td>dudar</td><td><em>Sei não…</em> (coloquial), <em>Tenho lá minhas dúvidas.</em></td></tr><tr><td>ser cauteloso</td><td><em>Posso estar enganado, mas…</em>, <em>Salvo engano,…</em></td></tr><tr><td>no comprometerse</td><td><em>Pode ser.</em> <em>Quem sabe?</em> <em>Depende.</em></td></tr><tr><td>asegurar</td><td><em>Pode apostar.</em> <em>Não tenha dúvida.</em></td></tr><tr><td>conceder en parte</td><td><em>Até pode ser, mas…</em></td></tr></tbody></table>"
+  },
+  {
+   "id": "s-tonica",
+   "kind": "strategy",
+   "title": "Sílaba tónica y acentos en palabras de opinión",
+   "html": "<p>Varias palabras casi iguales al español cambian de acento o de sílaba fuerte.</p><table><thead><tr><th>Portugués</th><th>Se pronuncia</th><th>Ojo</th></tr></thead><tbody><tr><td>pro<strong>vá</strong>vel</td><td>pro-VA-vel</td><td>termina en -vel, con acento</td></tr><tr><td>hi<strong>pó</strong>tese</td><td>i-PÓ-te-se</td><td>la h es muda</td></tr><tr><td>in<strong>dí</strong>cio</td><td>in-DJÍ-siu</td><td>di suena /dʒi/</td></tr><tr><td>ves<strong>tí</strong>gio</td><td>ves-CHÍ-ʒiu</td><td>ti suena /tʃi/</td></tr><tr><td><strong>dú</strong>vida</td><td>DÚ-vi-da</td><td><em>a dúvida</em> es femenino</td></tr><tr><td>a<strong>liás</strong></td><td>a-li-ÁS</td><td>aguda</td></tr></tbody></table><p>En <em>talvez</em> la fuerza va al final y en muchas regiones la <em>l</em> suena como /u/: «tau-VEIS».</p>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Tenha feito",
+   "instructions": "Completa con el pretérito perfeito do subjuntivo.",
+   "topic": "g-ps",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "É possível que ela já ___ (sair).",
+     "answers": [
+      "tenha saído"
+     ],
+     "explain": "Tenha + participio."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Duvido que eles ___ (ver) o relatório.",
+     "answers": [
+      "tenham visto"
+     ],
+     "explain": "Ver → visto."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Talvez nós ___ (exagerar) um pouco.",
+     "answers": [
+      "tenhamos exagerado"
+     ],
+     "explain": "Talvez + subjuntivo."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Espero que você ___ (fazer) boa viagem.",
+     "answers": [
+      "tenha feito"
+     ],
+     "explain": "Fazer → feito."
+    },
+    {
+     "id": "A5",
+     "type": "fix",
+     "prompt": "Não acredito que ele haya dito isso.",
+     "answers": [
+      "Não acredito que ele tenha dito isso."
+     ],
+     "explain": "Auxiliar ter."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "Que bom que vocês ___ a tempo!",
+     "options": [
+      "tenham chegado",
+      "têm chegado",
+      "chegavam"
+     ],
+     "answer": 0,
+     "explain": "Valoración de un hecho pasado: perfeito do subjuntivo."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "Embora já ___ (escrever) três livros, ela se considera iniciante.",
+     "answers": [
+      "tenha escrito"
+     ],
+     "explain": "Embora pide subjuntivo; escrever → escrito."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "¿Subjuntivo o indicativo?",
+   "instructions": "Elige o completa el modo correcto.",
+   "topic": "g-prob",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "Talvez ele ___ a resposta.",
+     "options": [
+      "saiba",
+      "sabe",
+      "saberá"
+     ],
+     "answer": 0,
+     "explain": "Talvez antes del verbo: subjuntivo."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "Pelo visto, ninguém ___ da mudança.",
+     "options": [
+      "sabia",
+      "saiba",
+      "soubesse"
+     ],
+     "answer": 0,
+     "explain": "Pelo visto + indicativo."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "Pode ser que o voo ___ (estar) atrasado.",
+     "answers": [
+      "esteja"
+     ],
+     "explain": "Pode ser que + subjuntivo."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "É evidente que ___ um engano.",
+     "options": [
+      "houve",
+      "haja",
+      "houvesse"
+     ],
+     "answer": 0,
+     "explain": "Evidencia: indicativo."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "É pouco provável que eles ___ (vir) hoje.",
+     "answers": [
+      "venham"
+     ],
+     "explain": "Vir: que eles venham."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Duvido que isso é verdade.",
+     "answers": [
+      "Duvido que isso seja verdade."
+     ],
+     "explain": "Duvido que + subjuntivo."
+    },
+    {
+     "id": "B7",
+     "type": "choice",
+     "prompt": "Ao que parece, a loja ___ ontem.",
+     "options": [
+      "fechou",
+      "feche",
+      "tenha fechado"
+     ],
+     "answer": 0,
+     "explain": "Ao que parece + indicativo."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Conjeturas sobre el pasado",
+   "instructions": "Completa con modal + ter + participio.",
+   "topic": "g-deve",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "A rua está molhada: ___ (dever, chover) durante a noite.",
+     "answers": [
+      "deve ter chovido"
+     ],
+     "explain": "Probabilidad: deve ter + participio."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Não encontro o arquivo; alguém ___ (poder, apagar).",
+     "answers": [
+      "pode ter apagado"
+     ],
+     "explain": "Posibilidad: pode ter."
+    },
+    {
+     "id": "C3",
+     "type": "choice",
+     "prompt": "Segundo fontes não confirmadas, o diretor ___ o cargo.",
+     "options": [
+      "teria deixado",
+      "deixaria a ter",
+      "tenha de deixar"
+     ],
+     "answer": 0,
+     "explain": "Teria + participio: dato no confirmado."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "Ele estava do meu lado o tempo todo: não ___ quebrado o vaso.",
+     "options": [
+      "pode ter",
+      "deve de",
+      "há de haver"
+     ],
+     "answer": 0,
+     "explain": "Casi imposible: não pode ter."
+    },
+    {
+     "id": "C5",
+     "type": "fix",
+     "prompt": "Eles devem de ter perdido o ônibus.",
+     "answers": [
+      "Eles devem ter perdido o ônibus."
+     ],
+     "explain": "Sin de."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "Os livros não estão aqui. A Camila ___ (dever, levar) tudo.",
+     "answers": [
+      "deve ter levado"
+     ],
+     "explain": "Deve ter + participio."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "A janela pode ter sido abrida pelo vento.",
+     "answers": [
+      "A janela pode ter sido aberta pelo vento."
+     ],
+     "explain": "Aberta: concuerda en la pasiva."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Reforzar o atenuar",
+   "instructions": "Elige la expresión adecuada.",
+   "topic": "g-matiz",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "___, concordo com você, mas há exceções.",
+     "options": [
+      "Até certo ponto",
+      "Sem sombra de dúvida",
+      "De jeito nenhum"
+     ],
+     "answer": 0,
+     "explain": "Atenúa porque hay excepciones."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "Os números são claros: ___, as vendas caíram.",
+     "options": [
+      "de fato",
+      "talvez",
+      "quem sabe"
+     ],
+     "answer": 0,
+     "explain": "De fato confirma."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "Nem ___ o mais caro é o melhor.",
+     "options": [
+      "sempre",
+      "nunca",
+      "jamais"
+     ],
+     "answer": 0,
+     "explain": "Nem sempre: matiz."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "De certa ___, todos somos responsáveis.",
+     "answers": [
+      "forma",
+      "maneira"
+     ],
+     "explain": "De certa forma."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Não há dúvida ___ que o clima mudou.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Não há dúvida de que."
+    },
+    {
+     "id": "D6",
+     "type": "fix",
+     "prompt": "De hecho, ninguém reclamou.",
+     "answers": [
+      "De fato, ninguém reclamou."
+     ],
+     "explain": "De fato."
+    },
+    {
+     "id": "D7",
+     "type": "choice",
+     "prompt": "Ela nem ___ olhou para mim.",
+     "options": [
+      "sequer",
+      "quiçá",
+      "quase"
+     ],
+     "answer": 0,
+     "explain": "Nem sequer = ni siquiera."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Vocabulario de investigación",
+   "instructions": "Completa con la palabra adecuada.",
+   "topic": "v-investigar",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "O carro branco foi visto por uma ___.",
+     "options": [
+      "testemunha",
+      "hipótese",
+      "laudo"
+     ],
+     "answer": 0,
+     "explain": "Testigo."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Ainda é cedo: a polícia não ___ (descartar) nenhuma hipótese.",
+     "answers": [
+      "descarta"
+     ],
+     "explain": "Presente, sujeto a polícia."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Não acredite em tudo: isso é só um ___.",
+     "options": [
+      "boato",
+      "vestígio",
+      "laudo"
+     ],
+     "answer": 0,
+     "explain": "Rumor."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "A causa da morte só será conhecida quando sair o ___.",
+     "options": [
+      "laudo",
+      "palpite",
+      "boato"
+     ],
+     "answer": 0,
+     "explain": "Dictamen pericial."
+    },
+    {
+     "id": "E5",
+     "type": "fix",
+     "prompt": "Desconfio a essa versão.",
+     "answers": [
+      "Desconfio dessa versão."
+     ],
+     "explain": "Desconfiar de."
+    },
+    {
+     "id": "E6",
+     "type": "translate",
+     "prompt": "La empresa va a averiguar el caso.",
+     "answers": [
+      "A empresa vai apurar o caso.",
+      "A empresa vai averiguar o caso."
+     ],
+     "explain": "Apurar = averiguar."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Grados de certeza",
+   "instructions": "Completa o elige.",
+   "topic": "v-grau",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "É ___ que houve progresso; os dados não deixam dúvida.",
+     "options": [
+      "inegável",
+      "duvidoso",
+      "improvável"
+     ],
+     "answer": 0,
+     "explain": "Innegable."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "O ___ ladrão, na verdade, era o vizinho com a própria chave.",
+     "options": [
+      "suposto",
+      "certo",
+      "inegável"
+     ],
+     "answer": 0,
+     "explain": "Supuesto."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Concordo, mas com uma ___ : o prazo é curto.",
+     "answers": [
+      "ressalva"
+     ],
+     "explain": "Salvedad."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "___, ninguém é obrigado a saber tudo.",
+     "options": [
+      "Afinal",
+      "Sequer",
+      "Por acaso"
+     ],
+     "answer": 0,
+     "explain": "Al fin y al cabo."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Você viu minha carteira, por ___?",
+     "answers": [
+      "acaso"
+     ],
+     "explain": "Por acaso."
+    },
+    {
+     "id": "F6",
+     "type": "translate",
+     "prompt": "Es improbable que ella renuncie.",
+     "answers": [
+      "É improvável que ela desista.",
+      "É improvável que ela renuncie.",
+      "É pouco provável que ela desista.",
+      "É pouco provável que ela renuncie."
+     ],
+     "explain": "Subjuntivo tras é improvável que."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena la oración",
+   "instructions": "Ordena las palabras.",
+   "topic": "g-prob",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "saído",
+      "talvez",
+      "tenha",
+      "ela",
+      "já"
+     ],
+     "answers": [
+      "Talvez ela já tenha saído.",
+      "Ela talvez já tenha saído."
+     ],
+     "explain": "Talvez + subjuntivo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "que",
+      "pode",
+      "errados",
+      "estejamos",
+      "ser"
+     ],
+     "answers": [
+      "Pode ser que estejamos errados.",
+      "Pode ser que errados estejamos."
+     ],
+     "explain": "Pode ser que + subjuntivo."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "deve",
+      "o",
+      "ele",
+      "celular",
+      "ter",
+      "esquecido"
+     ],
+     "answers": [
+      "Ele deve ter esquecido o celular."
+     ],
+     "explain": "Modal + ter + participio."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "visto",
+      "pelo",
+      "ninguém",
+      "avisou"
+     ],
+     "answers": [
+      "Pelo visto ninguém avisou.",
+      "Ninguém avisou pelo visto."
+     ],
+     "explain": "Pelo visto."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "duvido",
+      "tenham",
+      "que",
+      "lido",
+      "contrato",
+      "o"
+     ],
+     "answers": [
+      "Duvido que tenham lido o contrato."
+     ],
+     "explain": "Tenham + participio."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "forma",
+      "de",
+      "você",
+      "certa",
+      "tem",
+      "razão"
+     ],
+     "answers": [
+      "De certa forma você tem razão.",
+      "Você tem razão de certa forma.",
+      "Você de certa forma tem razão."
+     ],
+     "explain": "Atenuador."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Traduce al portugués.",
+   "topic": "g-deve",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Debe de haber perdido el vuelo.",
+     "answers": [
+      "Ele deve ter perdido o voo.",
+      "Deve ter perdido o voo.",
+      "Ela deve ter perdido o voo."
+     ],
+     "explain": "Deve ter + participio."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Es posible que hayan cambiado de opinión.",
+     "answers": [
+      "É possível que eles tenham mudado de opinião.",
+      "É possível que tenham mudado de opinião.",
+      "É possível que elas tenham mudado de opinião.",
+      "É possível que vocês tenham mudado de opinião."
+     ],
+     "explain": "Mudar de opinião."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Quizá ella no sepa la verdad.",
+     "answers": [
+      "Talvez ela não saiba a verdade."
+     ],
+     "explain": "Talvez + saiba."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Por lo visto, nadie cerró la puerta.",
+     "answers": [
+      "Pelo visto, ninguém fechou a porta.",
+      "Ao que parece, ninguém fechou a porta."
+     ],
+     "explain": "Pelo visto + indicativo."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "No puedo haber dicho eso.",
+     "answers": [
+      "Eu não posso ter dito isso.",
+      "Não posso ter dito isso."
+     ],
+     "explain": "Não posso ter + dito."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Puedo estar equivocado, pero creo que no.",
+     "answers": [
+      "Posso estar enganado, mas acho que não.",
+      "Posso estar errado, mas acho que não.",
+      "Eu posso estar enganado, mas acho que não.",
+      "Eu posso estar errado, mas acho que não.",
+      "Posso estar enganada, mas acho que não.",
+      "Posso estar errada, mas acho que não."
+     ],
+     "explain": "Fórmula de cautela."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Unidad y repaso de cosas anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "Se eu ___ (saber) disso antes, teria avisado você.",
+     "answers": [
+      "tivesse sabido",
+      "soubesse"
+     ],
+     "explain": "Hipótesis en el pasado."
+    },
+    {
+     "id": "M2",
+     "type": "choice",
+     "prompt": "Assim que ___ o laudo, falaremos com a imprensa.",
+     "options": [
+      "tivermos",
+      "temos",
+      "tenhamos"
+     ],
+     "answer": 0,
+     "explain": "Futuro de subjuntivo."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "É provável que o museu já ___ (abrir) as portas.",
+     "answers": [
+      "tenha aberto"
+     ],
+     "explain": "Abrir → aberto."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "Por um lado, a ideia é boa; por ___, é cara.",
+     "options": [
+      "outro",
+      "otro",
+      "outra"
+     ],
+     "answer": 0,
+     "explain": "Por um lado… por outro."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "Talvez eles já foram embora.",
+     "answers": [
+      "Talvez eles já tenham ido embora.",
+      "Talvez eles já tenham ido."
+     ],
+     "explain": "Talvez + perfeito do subjuntivo."
+    },
+    {
+     "id": "M6",
+     "type": "gap",
+     "prompt": "O diretor negou que ___ (haver) irregularidades.",
+     "answers": [
+      "houvesse",
+      "tenha havido"
+     ],
+     "explain": "Negar que + subjuntivo."
+    },
+    {
+     "id": "M7",
+     "type": "choice",
+     "prompt": "Vai ver que ele ___ o horário.",
+     "options": [
+      "confundiu",
+      "confunda",
+      "confundisse"
+     ],
+     "answer": 0,
+     "explain": "Vai ver que (coloquial) + indicativo."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Salvo error mío, la reunión es mañana.",
+     "answers": [
+      "Salvo engano, a reunião é amanhã.",
+      "Se não me engano, a reunião é amanhã."
+     ],
+     "explain": "Salvo engano."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Desapareció un objeto de un pequeño museo de tu ciudad. Escribe un texto (250–350 palabras) con tus hipótesis sobre lo que pudo haber pasado, graduando tu certeza.",
+   "targets": [
+    "pretérito perfeito do subjuntivo",
+    "deve ter / pode ter",
+    "expresiones de probabilidad"
+   ],
+   "checklist": [
+    "Al menos tres formas con tenha / tenham + participio",
+    "Al menos dos conjeturas con deve ter o pode ter",
+    "Distingo hechos comprobados de suposiciones",
+    "Uso al menos una salvedad (mas, com uma ressalva, salvo engano)",
+    "Entre 250 y 350 palabras"
+   ],
+   "model": "O sumiço do pequeno relógio de prata do museu municipal ainda não foi esclarecido, e confesso que tenho acompanhado o caso com muita curiosidade. O que se sabe de fato é pouco. A vitrine estava fechada na terça-feira à noite e, na quarta de manhã, o relógio já não estava lá. Não há sinais de arrombamento, o que é, sem dúvida, o detalhe mais intrigante.\n\nÉ claro que o primeiro boato apontou para um ladrão profissional. Tenho lá minhas dúvidas. É pouco provável que alguém tão experiente tenha escolhido uma peça de valor modesto e tenha deixado intactas as moedas antigas da sala ao lado. Além disso, um estranho não poderia ter aberto a vitrine sem a chave.\n\nPor isso, meu palpite é outro. A pessoa que retirou o relógio deve conhecer bem a rotina do museu. Pode ter sido um funcionário, mas isso não significa necessariamente que tenha agido de má-fé. Talvez tenha levado a peça para uma limpeza e tenha esquecido de registrar a saída. Pelo que li, o museu passa por uma reorganização e vários objetos mudaram de lugar nas últimas semanas.\n\nTambém não descarto que o relógio tenha sido emprestado a uma exposição e que o documento se tenha perdido entre tantos papéis. Seria um engano constrangedor, porém bastante comum.\n\nSalvo engano, a diretora prometeu apresentar um relatório até sexta. Até lá, convém não acusar ninguém. Pode ser que a explicação seja muito mais simples do que imaginamos e que, afinal, o famoso relógio tenha passado todo esse tempo guardado numa gaveta. De certa forma, é o que eu espero: prefiro um museu distraído a um museu roubado."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un correo (250–350 palabras) a una amistad que no llegó a una cita importante. Expresa preocupación y posibles explicaciones sin reprochar.",
+   "targets": [
+    "conjeturas sobre el pasado",
+    "atenuadores",
+    "subjuntivo de deseo"
+   ],
+   "checklist": [
+    "Saludo y despedida adecuados",
+    "Dos o más conjeturas (deve ter, pode ter, talvez tenha)",
+    "Un deseo con espero que + tenha",
+    "Atenuadores (de certa forma, quem sabe, imagino que)",
+    "Entre 250 y 350 palabras"
+   ],
+   "model": "Oi, Rafael,\n\nEspero que você esteja bem e que nada grave tenha acontecido. Fiquei esperando na porta do teatro até o começo da peça e, como você não apareceu nem respondeu às mensagens, entrei sozinha. Não estou escrevendo para cobrar nada; só quero entender e, principalmente, saber se está tudo certo com você.\n\nImagino que tenha surgido algum imprevisto. Você comentou que a semana no trabalho estava puxada, então talvez tenha ficado preso numa reunião interminável. Também pode ser que o seu celular tenha descarregado, o que, convenhamos, já aconteceu algumas vezes. Ou quem sabe você tenha confundido o dia: salvo engano, falamos primeiro de ir na sexta e depois mudamos para quinta. Se foi isso, a culpa é, de certa forma, também minha, porque eu deveria ter confirmado.\n\nAliás, a Mariana me disse que a chuva alagou várias ruas perto da sua casa. Se o ônibus não passou, você não podia mesmo ter chegado a tempo.\n\nSobre a peça, devo admitir que gostei, embora o final me tenha parecido um pouco confuso. É provável que você entendesse melhor do que eu, já que conhece o autor. Eles ficam em cartaz até o fim do mês e, se você quiser, podemos ir juntos. Não me importo de ver de novo; talvez na segunda vez eu descubra o que aquele personagem queria, afinal.\n\nQuando puder, mande um sinal de vida, nem que seja um áudio de dez segundos. Prefiro ouvir que você simplesmente esqueceu a ficar imaginando coisas.\n\nUm abraço e até breve,\nBeatriz"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "O mistério da biblioteca de São Cristóvão",
+   "intro": "Lee la crónica sobre una desaparición y contesta.",
+   "paragraphs": [
+    "Na pequena cidade onde passei as últimas férias, não se fala de outra coisa. Um caderno de anotações de uma poeta local, guardado havia décadas na biblioteca municipal, desapareceu no início de julho. Não se trata de um objeto valioso no sentido comercial da palavra, e talvez seja justamente por isso que o caso tenha despertado tanta imaginação. Quem levaria um caderno amarelado, cheio de rabiscos, listas de compras e versos inacabados?",
+    "Os fatos comprovados cabem em poucas linhas. A bibliotecária, dona Luíza, afirma que viu o caderno pela última vez numa sexta-feira, quando o mostrou a um grupo de estudantes. Na segunda, a caixa de papelão continuava na estante, mas estava vazia. As janelas não tinham sido forçadas e apenas três pessoas possuem a chave do edifício: a própria dona Luíza, o vigia e um vereador que preside a comissão de cultura.",
+    "Daí em diante, entramos no terreno das hipóteses. Há quem jure que um colecionador de fora teria encomendado o furto. Parece-me pouco provável. Um colecionador que se preze certamente saberia que os herdeiros da poeta nunca autorizaram a venda de nada, e um documento tão conhecido dificilmente poderia ser exibido. Outros desconfiam do vigia, simplesmente porque ele estava lá. Ora, estar presente não é indício de coisa alguma, e convém ter cuidado: um boato repetido muitas vezes acaba com a reputação de qualquer pessoa.",
+    "A explicação que me soa mais plausível é menos emocionante. Naquele fim de semana, houve uma goteira na sala dos manuscritos. Alguém pode ter retirado o caderno para protegê-lo da água e deixado a caixa no lugar. Se foi assim, é possível que o tenha colocado num armário e que, com a confusão dos baldes e panos, não se tenha lembrado de avisar. Não é uma ideia brilhante, reconheço, mas os enganos cotidianos costumam explicar mais do que os grandes planos.",
+    "Antes de ir embora, passei na padaria da praça, que funciona como uma espécie de redação informal da cidade. Lá, cada freguês tem uma versão. Um aposentado afirma ter visto, no sábado à noite, uma luz acesa no segundo andar; a moça do caixa garante que era apenas o reflexo do poste. O dono, mais cauteloso, limita-se a dizer que, pelo jeito, alguém deve ter se esquecido de anotar alguma coisa. Notei que quanto menos a pessoa sabe, com mais segurança ela fala. Talvez isso não aconteça só ali. Diante de uma lacuna, preferimos uma história completa, mesmo que falsa, a admitir que ainda não sabemos.",
+    "Dona Luíza, por sua vez, não descarta nada. Contou-me que já revirou gavetas, arquivos e até a cozinha. Quando lhe perguntei se tinha algum palpite, sorriu e respondeu que a poeta adorava pregar peças e que, quem sabe, tenha voltado para corrigir um verso de que não gostava. Saí da biblioteca sem nenhuma certeza. De certa forma, porém, a cidade ganhou algo com o episódio: nunca tanta gente tinha pedido para ler aqueles poemas. Se o caderno reaparecer, o que sinceramente espero, é provável que encontre leitores que antes nem sabiam que ele existia."
+   ],
+   "glossary": [
+    {
+     "en": "o rabisco",
+     "es": "el garabato"
+    },
+    {
+     "en": "a caixa de papelão",
+     "es": "la caja de cartón"
+    },
+    {
+     "en": "o vigia",
+     "es": "el velador"
+    },
+    {
+     "en": "o vereador",
+     "es": "el concejal"
+    },
+    {
+     "en": "a goteira",
+     "es": "la gotera"
+    },
+    {
+     "en": "o balde",
+     "es": "la cubeta"
+    },
+    {
+     "en": "revirar",
+     "es": "revolver, poner patas arriba"
+    },
+    {
+     "en": "pregar uma peça",
+     "es": "gastar una broma"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Onde estava o caderno quando foi visto pela última vez?",
+     "options": [
+      "Na biblioteca, mostrado a estudantes.",
+      "Na casa do vereador.",
+      "Numa exposição fora da cidade."
+     ],
+     "answer": 0,
+     "explain": "Dona Luíza o mostrou a um grupo."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "As janelas tinham sido forçadas.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Não tinham sido forçadas."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "O que o autor pensa da hipótese do colecionador?",
+     "options": [
+      "É pouco provável.",
+      "É a mais convincente.",
+      "Já foi comprovada."
+     ],
+     "answer": 0,
+     "explain": "Parece-me pouco provável."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Para o autor, a presença do vigia prova sua culpa.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Estar presente não é indício."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Qual é a explicação preferida do autor?",
+     "options": [
+      "Alguém guardou o caderno por causa de uma goteira.",
+      "Os herdeiros o venderam.",
+      "Os estudantes o levaram de brincadeira."
+     ],
+     "answer": 0,
+     "explain": "A explicação mais plausível."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Só três pessoas possuem a ___ do edifício.",
+     "answers": [
+      "chave"
+     ],
+     "explain": "A chave."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Segundo o autor, o que a cidade ganhou?",
+     "options": [
+      "Mais leitores interessados nos poemas.",
+      "Uma biblioteca nova.",
+      "Um museu dedicado à poeta."
+     ],
+     "answer": 0,
+     "explain": "Nunca tanta gente tinha pedido para ler."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "Es posible que se haya olvidado de avisar.",
+     "answers": [
+      "É possível que tenha se esquecido de avisar.",
+      "É possível que tenha esquecido de avisar.",
+      "É possível que se tenha esquecido de avisar.",
+      "É possível que ele tenha esquecido de avisar."
+     ],
+     "explain": "Esquecer(-se) de."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Um bolo que sumiu",
+   "intro": "Escucha a dos compañeros de oficina intentar resolver un pequeño misterio.",
+   "lines": [
+    {
+     "who": "Pedro",
+     "voice": "rounded",
+     "text": "Camila, você viu o bolo que eu deixei na geladeira? Tinha meu nome na caixa."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Não vi, não. Tem certeza de que você colocou aí?"
+    },
+    {
+     "who": "Pedro",
+     "voice": "rounded",
+     "text": "Certeza absoluta. Eu guardei logo que cheguei, por volta das oito."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Então alguém deve ter pegado por engano. Ontem foi aniversário do João."
+    },
+    {
+     "who": "Pedro",
+     "voice": "rounded",
+     "text": "Será? O bolo do João era de chocolate, e o meu é de milho. Não dá para confundir."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Bom, pode ser que a faxineira tenha jogado fora. Hoje é dia de limpar a geladeira."
+    },
+    {
+     "who": "Pedro",
+     "voice": "rounded",
+     "text": "Duvido. A dona Márcia sempre avisa antes. Além disso, o meu não estava vencido."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Olha, não quero acusar ninguém, mas o Thiago passou por aqui com um prato na mão."
+    },
+    {
+     "who": "Pedro",
+     "voice": "rounded",
+     "text": "O Thiago? Ele vive dizendo que está de dieta."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Pois é. Pelo visto, a dieta tirou férias."
+    },
+    {
+     "who": "Pedro",
+     "voice": "rounded",
+     "text": "Espera. Aqui atrás tem uma caixa. Ah, não acredito. Está atrás do leite."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Viu só? Ainda bem que a gente não falou nada para o coitado do Thiago."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "O que o Pedro está procurando?",
+     "options": [
+      "Um bolo de milho.",
+      "Um bolo de chocolate.",
+      "Uma garrafa de leite."
+     ],
+     "answer": 0,
+     "explain": "O dele é de milho."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Quando ele guardou a caixa?",
+     "options": [
+      "Por volta das oito.",
+      "Na hora do almoço.",
+      "No dia anterior."
+     ],
+     "answer": 0,
+     "explain": "Logo que chegou."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Por que o Pedro duvida de que a faxineira tenha jogado o bolo fora?",
+     "options": [
+      "Porque ela sempre avisa antes.",
+      "Porque ela não veio hoje.",
+      "Porque ela não gosta de bolo."
+     ],
+     "answer": 0,
+     "explain": "A dona Márcia sempre avisa."
+    },
+    {
+     "id": "L4",
+     "type": "gap",
+     "prompt": "Segundo a Camila, o Thiago passou com um ___ na mão.",
+     "answers": [
+      "prato"
+     ],
+     "explain": "Um prato."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Onde estava o bolo?",
+     "options": [
+      "Atrás do leite.",
+      "Na mesa do Thiago.",
+      "No lixo."
+     ],
+     "answer": 0,
+     "explain": "Atrás do leite."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Os dois acabaram acusando o Thiago diretamente.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "A gente não falou nada para ele."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Alguém deve ter pegado por engano.",
+     "answers": [
+      "Alguém deve ter pegado por engano."
+     ],
+     "explain": "Deve ter + participio."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Pode ser que a faxineira tenha jogado fora.",
+     "answers": [
+      "Pode ser que a faxineira tenha jogado fora."
+     ],
+     "explain": "Tenha + participio."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Não quero acusar ninguém.",
+     "answers": [
+      "Não quero acusar ninguém."
+     ],
+     "explain": "Ninguém lleva acento."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Pelo visto, a dieta tirou férias.",
+     "answers": [
+      "Pelo visto, a dieta tirou férias."
+     ],
+     "explain": "Pelo visto."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Mira tu escritorio imaginario: falta tu cuaderno. Da tres hipótesis con distinto grado de certeza.",
+     "questions": [
+      "O que pode ter acontecido com o seu caderno?",
+      "Quem deve ter pegado?"
+     ],
+     "model": "Bom, pode ser que eu o tenha deixado em casa, mas acho pouco provável, porque me lembro de tê-lo usado de manhã. Alguém deve ter levado por engano. Também é possível que tenha caído atrás da mesa.",
+     "checklist": [
+      "Tres hipótesis distintas",
+      "Una forma con tenha + participio",
+      "Una con deve ter o pode ter"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Reacciona a un rumor sobre tu barrio con cautela, sin confirmarlo ni negarlo del todo.",
+     "questions": [
+      "Você soube que vão fechar o mercado do bairro?",
+      "Será que é verdade?"
+     ],
+     "model": "Sei não. Tenho lá minhas dúvidas. Pode ser que mudem de endereço, mas, salvo engano, o contrato vai até o ano que vem. Até pode ser verdade, mas eu esperaria uma confirmação.",
+     "checklist": [
+      "Una expresión de duda",
+      "Una salvedad",
+      "Subjuntivo tras pode ser que"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Opina sobre una afirmación general matizándola.",
+     "questions": [
+      "A tecnologia sempre melhora a vida das pessoas?"
+     ],
+     "model": "Não necessariamente. De certa forma, ela facilita muita coisa, sem dúvida, mas nem sempre traz mais tempo livre. É inegável que ajuda; o problema é o modo como a usamos.",
+     "checklist": [
+      "No respondo con un sí o no rotundo",
+      "Un atenuador y un reforzador",
+      "Un ejemplo"
+     ]
+    }
+   ],
+   "repeat": [
+    "É provável que ela já tenha saído.",
+    "Talvez nós tenhamos exagerado.",
+    "Ele deve ter perdido o ônibus.",
+    "Tenho lá minhas dúvidas.",
+    "De certa forma, você tem razão.",
+    "Essa hipótese é pouco provável."
+   ]
+  }
+ }
+}

@@ -1,0 +1,1514 @@
+{
+ "id": "pt-a2-04",
+ "level": "A2",
+ "n": 4,
+ "title": "Saúde",
+ "goals": [
+  "Nombrar las partes del cuerpo y los síntomas más comunes.",
+  "Decir cómo te sientes con estar com y con doer.",
+  "Entender y dar instrucciones con el imperativo.",
+  "Dar consejos sobre la salud.",
+  "Desenvolverte en el consultorio y en la farmacia."
+ ],
+ "learn": [
+  {
+   "id": "g-estar-com",
+   "kind": "grammar",
+   "title": "Estar com: cómo te sientes",
+   "html": "<p>Para hablar de síntomas y sensaciones pasajeras, en Brasil se usa mucho <strong>estar com + sustantivo</strong>. Donde en español dices <em>tengo hambre</em>, en portugués dices <em>estou com fome</em>. <em>Ter</em> también es correcto con enfermedades y síntomas (<em>tenho febre, tenho alergia</em>).</p><table><thead><tr><th>en español…</th><th>en portugués…</th><th>ejemplo</th></tr></thead><tbody><tr><td>tengo hambre / sed</td><td>estou com fome / sede</td><td>Estou com muita sede.</td></tr><tr><td>tengo sueño</td><td>estou com sono</td><td>O Pedro está com sono.</td></tr><tr><td>tengo frío / calor</td><td>estou com frio / calor</td><td>Vocês estão com frio?</td></tr><tr><td>tengo prisa / miedo</td><td>estou com pressa / medo</td><td>Ela está com medo de injeção.</td></tr><tr><td>me duele la cabeza</td><td>estou com dor de cabeça</td><td>Estou com dor de cabeça.</td></tr><tr><td>tengo gripa</td><td>estou gripado / gripada</td><td>A Camila está gripada.</td></tr></tbody></table><p>Presente: <em>eu estou, você está, a gente está, nós estamos, vocês estão</em>. Para intensificar: <em>muito frio, muita fome</em> (concuerda con el sustantivo).</p>",
+   "watch": [
+    {
+     "wrong": "Tengo muito sono.",
+     "right": "Estou com muito sono.",
+     "why": "Tengo no existe en portugués; la sensación va con estar com."
+    },
+    {
+     "wrong": "Estou com muito fome.",
+     "right": "Estou com muita fome.",
+     "why": "Fome es femenino: muita."
+    },
+    {
+     "wrong": "Estou com um dor de cabeça.",
+     "right": "Estou com uma dor de cabeça.",
+     "why": "A dor es femenino en portugués."
+    }
+   ]
+  },
+  {
+   "id": "g-doer",
+   "kind": "grammar",
+   "title": "O verbo doer",
+   "html": "<p><strong>Doer</strong> (doler) concuerda con la parte del cuerpo: <strong>dói</strong> (singular) y <strong>doem</strong> (plural). Lo más natural en Brasil es poner la parte del cuerpo primero, con posesivo o artículo.</p><table><thead><tr><th>Tiempo</th><th>Singular</th><th>Plural</th></tr></thead><tbody><tr><td>presente</td><td>Minha cabeça dói.</td><td>Meus pés doem.</td></tr><tr><td>pretérito perfeito</td><td>A injeção doeu.</td><td>Minhas pernas doeram.</td></tr><tr><td>pregunta</td><td>Onde dói?</td><td>Seus olhos doem?</td></tr></tbody></table><ul><li>Dos formas equivalentes: <em>Minha garganta dói</em> = <em>Estou com dor de garganta</em>.</li><li>Con <em>de</em>: <em>dor de cabeça, dor de dente, dor de barriga, dor nas costas</em>.</li></ul>",
+   "watch": [
+    {
+     "wrong": "Me duele a cabeça.",
+     "right": "Minha cabeça dói.",
+     "why": "El verbo es doer (dói); no existe duele."
+    },
+    {
+     "wrong": "Meus pés dói.",
+     "right": "Meus pés doem.",
+     "why": "Sujeto plural: doem."
+    },
+    {
+     "wrong": "Estou com dor de a barriga.",
+     "right": "Estou com dor de barriga.",
+     "why": "Dor de + parte del cuerpo, sin artículo."
+    }
+   ]
+  },
+  {
+   "id": "g-imperativo",
+   "kind": "grammar",
+   "title": "Imperativo para você y vocês",
+   "html": "<p>Para dar instrucciones (médico, farmacia, recetas) se usa el imperativo. Parte de la forma <em>eu</em> del presente y cambia la vocal: <strong>-ar → -e</strong>; <strong>-er / -ir → -a</strong>. El plural agrega <strong>-m</strong>. La negación solo añade <em>não</em>.</p><table><thead><tr><th>Infinitivo</th><th>você</th><th>vocês</th></tr></thead><tbody><tr><td>tomar</td><td>tome</td><td>tomem</td></tr><tr><td>descansar</td><td>descanse</td><td>descansem</td></tr><tr><td>beber</td><td>beba</td><td>bebam</td></tr><tr><td>abrir</td><td>abra</td><td>abram</td></tr><tr><td>fazer (faço)</td><td>faça</td><td>façam</td></tr><tr><td>dormir (durmo)</td><td>durma</td><td>durmam</td></tr><tr><td>ficar</td><td>fique</td><td>fiquem</td></tr><tr><td>ir</td><td>vá</td><td>vão</td></tr><tr><td>ser</td><td>seja</td><td>sejam</td></tr><tr><td>estar</td><td>esteja</td><td>estejam</td></tr></tbody></table><p>Ejemplos: <em>Beba muita água. Não fume. Fiquem em casa.</em> En la conversación informal también oirás <em>toma, bebe, descansa</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Toma usted este remédio.",
+     "right": "Tome este remédio.",
+     "why": "Con você el imperativo formal de -ar termina en -e; no hay usted."
+    },
+    {
+     "wrong": "No fume.",
+     "right": "Não fume.",
+     "why": "La negación es não."
+    },
+    {
+     "wrong": "Bebe muita água, por favor, senhora.",
+     "right": "Beba muita água, por favor, senhora.",
+     "why": "En trato formal, -er cambia a -a."
+    }
+   ]
+  },
+  {
+   "id": "g-conselhos",
+   "kind": "grammar",
+   "title": "Dar consejos",
+   "html": "<p>Además del imperativo, puedes aconsejar de forma más suave. Después de estas expresiones va el <strong>infinitivo</strong>.</p><table><thead><tr><th>Expresión</th><th>en español</th><th>ejemplo</th></tr></thead><tbody><tr><td>é melhor</td><td>es mejor</td><td>É melhor ficar em casa.</td></tr><tr><td>é bom</td><td>conviene</td><td>É bom beber água.</td></tr><tr><td>você deveria</td><td>deberías</td><td>Você deveria ir ao médico.</td></tr><tr><td>você tem que</td><td>tienes que</td><td>Você tem que descansar.</td></tr><tr><td>não precisa</td><td>no hace falta</td><td>Não precisa tomar antibiótico.</td></tr></tbody></table><p>Ojo: es <em>tem que</em> (o <em>tem de</em>) y <em>é melhor</em> sin <em>de</em> ni <em>que</em>.</p>",
+   "watch": [
+    {
+     "wrong": "É melhor de descansar.",
+     "right": "É melhor descansar.",
+     "why": "Sin preposición antes del infinitivo."
+    },
+    {
+     "wrong": "Você deberia ir no médico.",
+     "right": "Você deveria ir ao médico.",
+     "why": "Deveria se escribe con v."
+    },
+    {
+     "wrong": "Tienes que dormir.",
+     "right": "Você tem que dormir.",
+     "why": "Tener que = ter que."
+    }
+   ]
+  },
+  {
+   "id": "v-corpo",
+   "kind": "vocab",
+   "title": "El cuerpo",
+   "words": [
+    {
+     "id": "w-cabeca",
+     "en": "a cabeça",
+     "es": "la cabeza",
+     "example": "Minha cabeça dói muito."
+    },
+    {
+     "id": "w-olho",
+     "en": "o olho",
+     "es": "el ojo",
+     "example": "Meu olho está vermelho."
+    },
+    {
+     "id": "w-ouvido",
+     "en": "o ouvido",
+     "es": "el oído",
+     "example": "Estou com dor de ouvido."
+    },
+    {
+     "id": "w-nariz",
+     "en": "o nariz",
+     "es": "la nariz",
+     "example": "Meu nariz está entupido."
+    },
+    {
+     "id": "w-boca",
+     "en": "a boca",
+     "es": "la boca",
+     "example": "Abra a boca, por favor."
+    },
+    {
+     "id": "w-dente",
+     "en": "o dente",
+     "es": "el diente",
+     "example": "Estou com dor de dente."
+    },
+    {
+     "id": "w-garganta",
+     "en": "a garganta",
+     "es": "la garganta",
+     "example": "Minha garganta está inflamada."
+    },
+    {
+     "id": "w-pescoco",
+     "en": "o pescoço",
+     "es": "el cuello",
+     "example": "Meu pescoço dói."
+    },
+    {
+     "id": "w-ombro",
+     "en": "o ombro",
+     "es": "el hombro",
+     "example": "Machuquei o ombro."
+    },
+    {
+     "id": "w-braco",
+     "en": "o braço",
+     "es": "el brazo",
+     "example": "O Lucas quebrou o braço."
+    },
+    {
+     "id": "w-mao",
+     "en": "a mão",
+     "es": "la mano",
+     "example": "Lave as mãos antes de comer."
+    },
+    {
+     "id": "w-costas",
+     "en": "as costas",
+     "es": "la espalda",
+     "example": "Estou com dor nas costas."
+    },
+    {
+     "id": "w-barriga",
+     "en": "a barriga",
+     "es": "la panza, el estómago",
+     "example": "A criança está com dor de barriga."
+    },
+    {
+     "id": "w-perna",
+     "en": "a perna",
+     "es": "la pierna",
+     "example": "Minhas pernas doem depois da corrida."
+    },
+    {
+     "id": "w-joelho",
+     "en": "o joelho",
+     "es": "la rodilla",
+     "example": "Meu joelho está inchado."
+    },
+    {
+     "id": "w-pe",
+     "en": "o pé",
+     "es": "el pie",
+     "example": "Torci o pé na escada."
+    },
+    {
+     "id": "w-sangue",
+     "en": "o sangue",
+     "es": "la sangre",
+     "example": "Preciso fazer um exame de sangue."
+    }
+   ]
+  },
+  {
+   "id": "v-saude",
+   "kind": "vocab",
+   "title": "Salud, médico y farmacia",
+   "words": [
+    {
+     "id": "w-remedio",
+     "en": "o remédio",
+     "es": "la medicina",
+     "example": "Tome o remédio depois do almoço."
+    },
+    {
+     "id": "w-receita",
+     "en": "a receita",
+     "es": "la receta",
+     "example": "O médico me deu uma receita."
+    },
+    {
+     "id": "w-farmacia",
+     "en": "a farmácia",
+     "es": "la farmacia",
+     "example": "A farmácia fica na esquina."
+    },
+    {
+     "id": "w-consulta",
+     "en": "a consulta",
+     "es": "la cita médica",
+     "example": "Marquei uma consulta para sexta."
+    },
+    {
+     "id": "w-gripe",
+     "en": "a gripe",
+     "es": "la gripa",
+     "example": "Peguei uma gripe forte."
+    },
+    {
+     "id": "w-resfriado",
+     "en": "o resfriado",
+     "es": "el resfriado",
+     "example": "É só um resfriado."
+    },
+    {
+     "id": "w-febre",
+     "en": "a febre",
+     "es": "la fiebre",
+     "example": "Ele está com febre alta."
+    },
+    {
+     "id": "w-tosse",
+     "en": "a tosse",
+     "es": "la tos",
+     "example": "Essa tosse não passa."
+    },
+    {
+     "id": "w-comprimido",
+     "en": "o comprimido",
+     "es": "la pastilla",
+     "example": "Tome um comprimido de oito em oito horas."
+    },
+    {
+     "id": "w-xarope",
+     "en": "o xarope",
+     "es": "el jarabe",
+     "example": "O xarope é muito doce."
+    },
+    {
+     "id": "w-repouso",
+     "en": "o repouso",
+     "es": "el reposo",
+     "example": "Fique de repouso por dois dias."
+    },
+    {
+     "id": "w-doente",
+     "en": "doente",
+     "es": "enfermo",
+     "example": "A Ana está doente."
+    },
+    {
+     "id": "w-melhorar",
+     "en": "melhorar",
+     "es": "mejorar, aliviarse",
+     "example": "Espero melhorar logo."
+    },
+    {
+     "id": "w-machucar",
+     "en": "machucar-se",
+     "es": "lastimarse",
+     "example": "Eu me machuquei no futebol."
+    },
+    {
+     "id": "w-gravida",
+     "en": "grávida",
+     "es": "embarazada",
+     "example": "A Beatriz está grávida."
+    },
+    {
+     "id": "w-esquisito",
+     "en": "esquisito",
+     "es": "raro, extraño",
+     "example": "Estou sentindo uma coisa esquisita."
+    }
+   ]
+  },
+  {
+   "id": "e-medico",
+   "kind": "expressions",
+   "title": "En el médico y en la farmacia",
+   "html": "<table><thead><tr><th>Para…</th><th>Di…</th></tr></thead><tbody><tr><td>preguntar qué pasa</td><td>O que você está sentindo? / O que aconteceu?</td></tr><tr><td>explicar el malestar</td><td>Estou me sentindo mal. / Não estou bem.</td></tr><tr><td>decir desde cuándo</td><td>Comecei a passar mal ontem à noite.</td></tr><tr><td>preguntar por el dolor</td><td>Onde dói?</td></tr><tr><td>pedir en la farmacia</td><td>Você tem alguma coisa para dor de cabeça?</td></tr><tr><td>avisar de una alergia</td><td>Sou alérgico (alérgica) a penicilina.</td></tr><tr><td>preguntar la dosis</td><td>Quantas vezes por dia eu tomo?</td></tr><tr><td>desear mejoría</td><td>Melhoras!</td></tr></tbody></table>"
+  },
+  {
+   "id": "s-nasais",
+   "kind": "strategy",
+   "title": "Pronunciación: vocales nasales y ói",
+   "html": "<ul><li><em>mão, não, coração</em>: <em>ão</em> es un diptongo nasal; el aire sale por la nariz y la boca se cierra al final.</li><li><em>sim, bem, bom</em>: la <em>m</em> final no se pronuncia cerrando los labios; solo nasaliza la vocal.</li><li><em>dói</em> tiene o abierta [dói]; <em>dor</em> tiene o cerrada [dôr].</li><li><em>doente</em> suena [du-EN-tchi]: <em>te</em> final = [tchi].</li><li><em>saúde</em> tiene tres sílabas: sa-Ú-de [sa-Ú-dji].</li></ul>",
+   "watch": [
+    {
+     "wrong": "Pronunciar \"mão\" como \"mao\"",
+     "right": "mão, con vocal nasal",
+     "why": "Sin nasalidad no se entiende la palabra."
+    },
+    {
+     "wrong": "Pronunciar \"bem\" con los labios cerrados",
+     "right": "[bẽi], sin cerrar los labios",
+     "why": "La m final solo nasaliza."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Estou com…",
+   "instructions": "Completa o elige la forma correcta.",
+   "topic": "g-estar-com",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Não comi nada hoje. Estou com muita ___.",
+     "answers": [
+      "fome"
+     ],
+     "explain": "Hambre = fome."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "São duas da manhã e eu estou com ___. Vou dormir.",
+     "answers": [
+      "sono"
+     ],
+     "explain": "Sueño (de dormir) = sono."
+    },
+    {
+     "id": "A3",
+     "type": "choice",
+     "prompt": "Está fazendo 5 graus. Vocês estão ___ frio?",
+     "options": [
+      "com",
+      "de",
+      "em"
+     ],
+     "answer": 0,
+     "explain": "Sensación: estar com."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "A Camila ___ (estar) com febre desde ontem.",
+     "answers": [
+      "está"
+     ],
+     "explain": "Ela → está."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "Bebi pouca água e agora estou com ___ sede.",
+     "options": [
+      "muita",
+      "muito",
+      "muy"
+     ],
+     "answer": 0,
+     "explain": "A sede es femenino."
+    },
+    {
+     "id": "A6",
+     "type": "fix",
+     "prompt": "Tengo pressa.",
+     "answers": [
+      "Estou com pressa.",
+      "Eu estou com pressa.",
+      "Tenho pressa.",
+      "Eu tenho pressa."
+     ],
+     "explain": "Tengo es español; lo usual es estou com pressa."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Estou com uma dor de dente muito forta.",
+     "answers": [
+      "Estou com uma dor de dente muito forte.",
+      "Eu estou com uma dor de dente muito forte."
+     ],
+     "explain": "Forte no cambia en femenino."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Onde dói?",
+   "instructions": "Usa el verbo doer o la expresión dor de…",
+   "topic": "g-doer",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "Minha cabeça ___ (doer) muito.",
+     "answers": [
+      "dói"
+     ],
+     "explain": "Singular: dói."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Depois da caminhada, meus pés ___ (doer). (presente)",
+     "answers": [
+      "doem"
+     ],
+     "explain": "Plural: doem."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "A vacina ___ um pouco ontem.",
+     "options": [
+      "doeu",
+      "dói",
+      "doem"
+     ],
+     "answer": 0,
+     "explain": "Ontem: pretérito perfeito."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "— Onde ___? — Aqui, no joelho.",
+     "answers": [
+      "dói"
+     ],
+     "explain": "Pregunta habitual: Onde dói?"
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "Comi demais e estou com dor de ___.",
+     "options": [
+      "barriga",
+      "a barriga",
+      "na barriga"
+     ],
+     "answer": 0,
+     "explain": "Dor de + parte sin artículo."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Meus olhos dói.",
+     "answers": [
+      "Meus olhos doem.",
+      "Os meus olhos doem."
+     ],
+     "explain": "Plural: doem."
+    },
+    {
+     "id": "B7",
+     "type": "gap",
+     "prompt": "Carreguei caixas o dia todo e estou com dor nas ___. (espalda)",
+     "answers": [
+      "costas"
+     ],
+     "explain": "Espalda = as costas, siempre en plural."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Instruções do médico",
+   "instructions": "Escribe el imperativo para você o vocês.",
+   "topic": "g-imperativo",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "___ (tomar, você) este comprimido depois do jantar.",
+     "answers": [
+      "tome"
+     ],
+     "explain": "-ar → -e."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "___ (beber, você) bastante água.",
+     "answers": [
+      "beba"
+     ],
+     "explain": "-er → -a."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Crianças, ___ (abrir, vocês) a boca, por favor.",
+     "answers": [
+      "abram"
+     ],
+     "explain": "-ir → -a + m."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Não ___ (fumar, você) aqui.",
+     "answers": [
+      "fume"
+     ],
+     "explain": "-ar → -e."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "___ (fazer, você) repouso por três dias.",
+     "answers": [
+      "faça"
+     ],
+     "explain": "Faço → faça."
+    },
+    {
+     "id": "C6",
+     "type": "choice",
+     "prompt": "Senhor João, ___ em casa hoje.",
+     "options": [
+      "fique",
+      "fica-se",
+      "fiqui"
+     ],
+     "answer": 0,
+     "explain": "Ficar → fique (con qu)."
+    },
+    {
+     "id": "C7",
+     "type": "choice",
+     "prompt": "Se a febre não passar, ___ ao hospital.",
+     "options": [
+      "vá",
+      "vai-se",
+      "va"
+     ],
+     "answer": 0,
+     "explain": "Imperativo de ir: vá."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Conselhos",
+   "instructions": "Elige o completa el consejo.",
+   "topic": "g-conselhos",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Você está com febre. É melhor ___ em casa.",
+     "options": [
+      "ficar",
+      "de ficar",
+      "fique"
+     ],
+     "answer": 0,
+     "explain": "É melhor + infinitivo."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Você tem ___ descansar.",
+     "answers": [
+      "que",
+      "de"
+     ],
+     "explain": "Ter que / ter de + infinitivo."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Sua tosse está forte. Você ___ (dever) ir ao médico. (deberías)",
+     "answers": [
+      "deveria",
+      "devia"
+     ],
+     "explain": "Consejo suave: deveria (oral: devia)."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "É só um resfriado. Não ___ tomar antibiótico.",
+     "options": [
+      "precisa",
+      "precisa de",
+      "necessita de"
+     ],
+     "answer": 0,
+     "explain": "Precisar + infinitivo, sin de."
+    },
+    {
+     "id": "D5",
+     "type": "fix",
+     "prompt": "É melhor de beber água.",
+     "answers": [
+      "É melhor beber água."
+     ],
+     "explain": "Sin preposición."
+    },
+    {
+     "id": "D6",
+     "type": "fix",
+     "prompt": "Você tiene que dormir mais.",
+     "answers": [
+      "Você tem que dormir mais.",
+      "Você tem de dormir mais."
+     ],
+     "explain": "Tiene = tem."
+    },
+    {
+     "id": "D7",
+     "type": "gap",
+     "prompt": "É ___ comer frutas todos os dias. (conviene, es bueno)",
+     "answers": [
+      "bom"
+     ],
+     "explain": "É bom + infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "O corpo",
+   "instructions": "Completa con la parte del cuerpo.",
+   "topic": "v-corpo",
+   "items": [
+    {
+     "id": "E1",
+     "type": "gap",
+     "prompt": "Usamos os ___ para ver.",
+     "answers": [
+      "olhos"
+     ],
+     "explain": "Olho = ojo."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Antes de comer, lave as ___.",
+     "answers": [
+      "mãos"
+     ],
+     "explain": "A mão → as mãos."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "O dentista vai examinar o meu ___. (diente)",
+     "answers": [
+      "dente"
+     ],
+     "explain": "O dente."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Joguei futebol e agora meu ___ está inchado. (rodilla)",
+     "answers": [
+      "joelho"
+     ],
+     "explain": "O joelho."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Ouvimos com os ___.",
+     "options": [
+      "ouvidos",
+      "olhos",
+      "ombros"
+     ],
+     "answer": 0,
+     "explain": "O ouvido = oído."
+    },
+    {
+     "id": "E6",
+     "type": "choice",
+     "prompt": "Entre a cabeça e os ombros fica o ___.",
+     "options": [
+      "pescoço",
+      "joelho",
+      "nariz"
+     ],
+     "answer": 0,
+     "explain": "Pescoço = cuello."
+    },
+    {
+     "id": "E7",
+     "type": "fix",
+     "prompt": "Vou fazer um exame de a sangue.",
+     "answers": [
+      "Vou fazer um exame de sangue.",
+      "Eu vou fazer um exame de sangue."
+     ],
+     "explain": "O sangue es masculino y aquí va sin artículo."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Na farmácia",
+   "instructions": "Elige la palabra adecuada.",
+   "topic": "v-saude",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "Com esta ___, você pode comprar o remédio.",
+     "options": [
+      "receita",
+      "recheio",
+      "consulta"
+     ],
+     "answer": 0,
+     "explain": "Receita = receta."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "Para a tosse, o médico recomendou um ___.",
+     "options": [
+      "xarope",
+      "joelho",
+      "repouso"
+     ],
+     "answer": 0,
+     "explain": "Xarope = jarabe."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "A Beatriz vai ter um bebê: ela está ___.",
+     "options": [
+      "grávida",
+      "embaraçada",
+      "esquisita"
+     ],
+     "answer": 0,
+     "explain": "Embaraçada significa apenada o enredada."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "Esse remédio tem um gosto ___: nunca provei nada tão estranho.",
+     "options": [
+      "esquisito",
+      "gostoso",
+      "delicioso"
+     ],
+     "answer": 0,
+     "explain": "Esquisito = raro."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Liguei para o consultório e marquei uma ___ para segunda. (cita)",
+     "answers": [
+      "consulta"
+     ],
+     "explain": "Marcar uma consulta."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "Tchau! ___! (que te mejores)",
+     "answers": [
+      "melhoras"
+     ],
+     "explain": "Fórmula fija: Melhoras!"
+    },
+    {
+     "id": "F7",
+     "type": "gap",
+     "prompt": "Sou ___ a camarão. (alérgico, hombre)",
+     "answers": [
+      "alérgico"
+     ],
+     "explain": "Sou alérgico a…"
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena as frases",
+   "instructions": "Ordena las palabras para formar la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordene as palavras.",
+     "words": [
+      "de",
+      "estou",
+      "com",
+      "dor",
+      "garganta"
+     ],
+     "answers": [
+      "Estou com dor de garganta."
+     ],
+     "explain": "Estar com dor de…"
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordene as palavras.",
+     "words": [
+      "está",
+      "você",
+      "sentindo",
+      "que",
+      "o"
+     ],
+     "answers": [
+      "O que você está sentindo?"
+     ],
+     "explain": "Pregunta del médico."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordene as palavras.",
+     "words": [
+      "um",
+      "almoço",
+      "depois",
+      "comprimido",
+      "do",
+      "tome"
+     ],
+     "answers": [
+      "Tome um comprimido depois do almoço."
+     ],
+     "explain": "Imperativo."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordene as palavras.",
+     "words": [
+      "pernas",
+      "doem",
+      "muito",
+      "minhas"
+     ],
+     "answers": [
+      "Minhas pernas doem muito.",
+      "Muito doem minhas pernas."
+     ],
+     "explain": "Doer en plural."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordene as palavras.",
+     "words": [
+      "deveria",
+      "pouco",
+      "você",
+      "descansar",
+      "um"
+     ],
+     "answers": [
+      "Você deveria descansar um pouco."
+     ],
+     "explain": "Consejo con deveria."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordene as palavras.",
+     "words": [
+      "tomo",
+      "dia",
+      "quantas",
+      "eu",
+      "vezes",
+      "por"
+     ],
+     "answers": [
+      "Quantas vezes por dia eu tomo?",
+      "Quantas vezes eu tomo por dia?"
+     ],
+     "explain": "Preguntar la dosis."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduz para o português",
+   "instructions": "Traduce al portugués de Brasil.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Tengo mucho frío.",
+     "answers": [
+      "Estou com muito frio.",
+      "Eu estou com muito frio.",
+      "Tenho muito frio.",
+      "Eu tenho muito frio.",
+      "Estou com bastante frio.",
+      "Eu estou com bastante frio."
+     ],
+     "explain": "Estar com frio."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Me duele la garganta.",
+     "answers": [
+      "Minha garganta dói.",
+      "A minha garganta dói.",
+      "Estou com dor de garganta.",
+      "Eu estou com dor de garganta.",
+      "Estou com dor na garganta.",
+      "Eu estou com dor na garganta."
+     ],
+     "explain": "Doer o estar com dor de."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "No fume, señor.",
+     "answers": [
+      "Não fume, senhor.",
+      "Senhor, não fume.",
+      "O senhor não fume."
+     ],
+     "explain": "Não + imperativo."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Tienes que tomar esta medicina.",
+     "answers": [
+      "Você tem que tomar este remédio.",
+      "Você tem de tomar este remédio.",
+      "Você tem que tomar esse remédio.",
+      "Você tem de tomar esse remédio.",
+      "Tem que tomar este remédio.",
+      "Tem que tomar esse remédio.",
+      "Você precisa tomar este remédio.",
+      "Você precisa tomar esse remédio."
+     ],
+     "explain": "Ter que + infinitivo."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Es mejor ir al médico.",
+     "answers": [
+      "É melhor ir ao médico.",
+      "É melhor ir no médico."
+     ],
+     "explain": "É melhor + infinitivo."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Ella está embarazada.",
+     "answers": [
+      "Ela está grávida."
+     ],
+     "explain": "Embarazada = grávida."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Revisão mista",
+   "instructions": "Mezcla de esta unidad y de las anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "Ontem eu ___ ao médico porque estava com febre.",
+     "options": [
+      "fui",
+      "ia sempre",
+      "vou"
+     ],
+     "answer": 0,
+     "explain": "Hecho terminado: fui."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Quando eu era criança, eu ___ (ter) muitas gripes. (imperfeito)",
+     "answers": [
+      "tinha"
+     ],
+     "explain": "Imperfeito de ter: tinha."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Eu ___ (estar) dormindo quando a dor começou. (imperfeito)",
+     "answers": [
+      "estava"
+     ],
+     "explain": "Estava + gerundio… quando…"
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "Na viagem, o Rafael ___ um remédio na mala.",
+     "options": [
+      "pôs",
+      "pus",
+      "punha sempre"
+     ],
+     "answer": 0,
+     "explain": "Ele → pôs; pus es eu."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "___ (beber, você) este chá e vá dormir.",
+     "answers": [
+      "beba"
+     ],
+     "explain": "Imperativo: beba."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "Estamos ___ pressa: o ônibus sai às oito.",
+     "options": [
+      "com",
+      "de",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "Estar com pressa."
+    },
+    {
+     "id": "M7",
+     "type": "fix",
+     "prompt": "Ayer a enfermeira me dijo para descansar.",
+     "answers": [
+      "Ontem a enfermeira me disse para descansar.",
+      "Ontem a enfermeira me disse pra descansar."
+     ],
+     "explain": "Ontem y disse."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Yo vine porque me sentía mal.",
+     "answers": [
+      "Eu vim porque estava me sentindo mal.",
+      "Vim porque estava me sentindo mal.",
+      "Eu vim porque eu estava me sentindo mal.",
+      "Eu vim porque me sentia mal.",
+      "Vim porque me sentia mal.",
+      "Eu vim porque estava passando mal.",
+      "Vim porque estava passando mal."
+     ],
+     "explain": "Vim = vine."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Un amigo te pregunta por qué no fuiste a trabajar. Escríbele un mensaje (60 a 100 palabras) explicando cómo te sientes y qué vas a hacer.",
+   "targets": [
+    "estar com",
+    "doer"
+   ],
+   "checklist": [
+    "Saludo",
+    "Al menos dos frases con estar com",
+    "Una frase con dói o doem",
+    "Qué vas a hacer hoy",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "Oi, Thiago! Desculpa, hoje não fui trabalhar porque estou doente. Comecei a passar mal ontem à noite. Estou com febre, com muita tosse e com dor de garganta. Minha cabeça também dói e meu corpo está muito cansado. Não estou com fome, só com sono. Marquei uma consulta para as três da tarde. Depois vou comprar o remédio e ficar em casa. Amanhã eu te ligo, tá? Um abraço!"
+  },
+  {
+   "id": "W2",
+   "prompt": "Una amiga duerme mal y vive cansada. Escríbele consejos (60 a 100 palabras) usando el imperativo y expresiones de consejo.",
+   "targets": [
+    "imperativo",
+    "consejos"
+   ],
+   "checklist": [
+    "Al menos tres imperativos",
+    "Un consejo negativo con não",
+    "é melhor o você deveria",
+    "Una despedida",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "Querida Luíza, você precisa cuidar da sua saúde. Primeiro, durma oito horas por noite. Não use o celular na cama e não beba café depois das cinco da tarde. É melhor tomar um chá e ler um pouco. Faça também uma caminhada de meia hora todos os dias. Se o cansaço continuar, você deveria ir ao médico e fazer um exame de sangue. Melhoras e um beijo!"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "A semana difícil do Rafael",
+   "intro": "Lee el relato de Rafael y responde.",
+   "paragraphs": [
+    "Meu nome é Rafael, tenho 29 anos e moro em Florianópolis. Geralmente tenho boa saúde, mas a semana passada foi muito difícil. No domingo, fui à praia com meus amigos. Fazia muito vento e eu fiquei o dia todo com a roupa molhada. À noite, já estava com frio e com um pouco de dor de cabeça.",
+    "Na segunda-feira, acordei pior. Minha garganta doía, meu nariz estava entupido e eu estava com muita tosse. Mesmo assim, fui trabalhar, porque tinha uma reunião importante. Foi uma péssima ideia: às dez horas, comecei a tremer. Minha chefe olhou para mim e disse: \"Rafael, vá para casa agora. É melhor descansar.\"",
+    "Na farmácia perto do meu prédio, pedi alguma coisa para a gripe. A farmacêutica perguntou se eu estava com febre. Eu não sabia, porque não tenho termômetro. Ela mediu a minha temperatura: 39 graus! Então me disse: \"Não tome remédio sem receita. Procure um médico hoje.\"",
+    "A médica do posto de saúde examinou a minha garganta e os meus ouvidos. Ela receitou um comprimido para a febre e um xarope para a tosse. Também recomendou repouso, muita água e sopa. Fiquei três dias na cama. Minha vizinha, dona Célia, me trouxe canja duas vezes. Na sexta, eu já estava bem melhor. Agora aprendi: quando estou doente, fico em casa."
+   ],
+   "glossary": [
+    {
+     "en": "molhado",
+     "es": "mojado"
+    },
+    {
+     "en": "entupido",
+     "es": "tapado (nariz)"
+    },
+    {
+     "en": "tremer",
+     "es": "temblar"
+    },
+    {
+     "en": "a chefe",
+     "es": "la jefa"
+    },
+    {
+     "en": "o prédio",
+     "es": "el edificio"
+    },
+    {
+     "en": "o posto de saúde",
+     "es": "el centro de salud"
+    },
+    {
+     "en": "receitar",
+     "es": "recetar"
+    },
+    {
+     "en": "a canja",
+     "es": "caldo de pollo con arroz"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "O que o Rafael fez no domingo?",
+     "options": [
+      "Foi à praia",
+      "Trabalhou",
+      "Ficou na cama"
+     ],
+     "answer": 0,
+     "explain": "Fue a la playa."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Na segunda, o Rafael ficou em casa o dia inteiro.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Fue a trabajar y volvió a media mañana."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Quem disse para ele ir para casa?",
+     "options": [
+      "A chefe",
+      "A vizinha",
+      "A médica"
+     ],
+     "answer": 0,
+     "explain": "Su jefa."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "A farmacêutica mediu a temperatura dele.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "39 grados."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "A médica receitou um xarope para a ___.",
+     "answers": [
+      "tosse"
+     ],
+     "explain": "Jarabe para la tos."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "Quem levou canja para o Rafael?",
+     "options": [
+      "A dona Célia",
+      "A farmacêutica",
+      "A chefe"
+     ],
+     "answer": 0,
+     "explain": "La vecina."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Na sexta-feira, ele ainda estava muito mal.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Ya estaba mucho mejor."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "Me dolía la garganta.",
+     "answers": [
+      "Minha garganta doía.",
+      "A minha garganta doía.",
+      "Eu estava com dor de garganta.",
+      "Estava com dor de garganta."
+     ],
+     "explain": "Imperfeito de doer: doía."
+    }
+   ]
+  },
+  "listening": {
+   "title": "No consultório",
+   "intro": "Escucha a Mariana en la consulta con el doctor Paulo.",
+   "lines": [
+    {
+     "who": "Doutor Paulo",
+     "voice": "buttery",
+     "text": "Bom dia, Mariana. O que você está sentindo?"
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Bom dia, doutor. Estou com muita dor de barriga."
+    },
+    {
+     "who": "Doutor Paulo",
+     "voice": "buttery",
+     "text": "Desde quando?"
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Desde ontem à noite. Comi um peixe num quiosque e depois passei mal."
+    },
+    {
+     "who": "Doutor Paulo",
+     "voice": "buttery",
+     "text": "Você está com febre?"
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Acho que não, mas estou com um pouco de frio."
+    },
+    {
+     "who": "Doutor Paulo",
+     "voice": "buttery",
+     "text": "Deite aqui, por favor. Onde dói?"
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Aqui. E minhas costas também doem."
+    },
+    {
+     "who": "Doutor Paulo",
+     "voice": "buttery",
+     "text": "Não é nada grave. Beba muita água e coma coisas leves."
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Preciso tomar algum remédio?"
+    },
+    {
+     "who": "Doutor Paulo",
+     "voice": "buttery",
+     "text": "Sim. Tome um comprimido de oito em oito horas, por três dias."
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Posso trabalhar amanhã?"
+    },
+    {
+     "who": "Doutor Paulo",
+     "voice": "buttery",
+     "text": "É melhor ficar em casa. Melhoras!"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Qual é o principal problema da Mariana?",
+     "options": [
+      "Dor de barriga",
+      "Dor de dente",
+      "Tosse"
+     ],
+     "answer": 0,
+     "explain": "Dor de barriga."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "O que ela comeu?",
+     "options": [
+      "Peixe",
+      "Frango",
+      "Camarão"
+     ],
+     "answer": 0,
+     "explain": "Un pescado."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "A Mariana tem certeza de que está com febre alta.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Cree que no."
+    },
+    {
+     "id": "L4",
+     "type": "gap",
+     "prompt": "As ___ da Mariana também doem.",
+     "answers": [
+      "costas"
+     ],
+     "explain": "La espalda."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Quando ela deve tomar o comprimido?",
+     "options": [
+      "De oito em oito horas",
+      "Uma vez por dia",
+      "Só à noite"
+     ],
+     "answer": 0,
+     "explain": "Cada ocho horas."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "O que o médico aconselha para amanhã?",
+     "options": [
+      "Ficar em casa",
+      "Ir trabalhar",
+      "Voltar ao consultório"
+     ],
+     "answer": 0,
+     "explain": "Es mejor quedarse en casa."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Estou com muita dor de barriga.",
+     "answers": [
+      "Estou com muita dor de barriga."
+     ],
+     "explain": "Estar com dor de…"
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Onde dói?",
+     "answers": [
+      "Onde dói?"
+     ],
+     "explain": "Pregunta del médico."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Beba muita água.",
+     "answers": [
+      "Beba muita água."
+     ],
+     "explain": "Imperativo."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "É melhor ficar em casa.",
+     "answers": [
+      "É melhor ficar em casa."
+     ],
+     "explain": "Consejo."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Estás en el consultorio. Explica al médico qué sientes y desde cuándo.",
+     "questions": [
+      "O que você está sentindo?",
+      "Desde quando?",
+      "Você está com febre?"
+     ],
+     "model": "Doutora, não estou bem. Estou com dor de cabeça e minha garganta dói. Comecei a passar mal anteontem. Acho que estou com um pouco de febre.",
+     "checklist": [
+      "estar com + síntoma",
+      "dói o doem",
+      "Desde cuándo"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Un amigo tiene gripa. Dale tres consejos.",
+     "questions": [
+      "Estou gripado. O que eu faço?",
+      "Posso ir à academia?"
+     ],
+     "model": "Fique em casa e descanse. Beba muito suco de laranja. É melhor não ir à academia hoje. Se a febre não passar, você deveria ir ao médico. Melhoras!",
+     "checklist": [
+      "Un imperativo",
+      "é melhor o você deveria",
+      "Desea que se mejore"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Cuenta la última vez que te enfermaste: qué tenías y qué hiciste.",
+     "questions": [
+      "Quando foi a última vez que você ficou doente?",
+      "O que você sentia?",
+      "O que você fez?"
+     ],
+     "model": "No mês passado, peguei uma gripe. Eu estava com muita tosse e meu corpo doía. Fui à farmácia, comprei um xarope e fiquei dois dias na cama.",
+     "checklist": [
+      "Imperfeito para los síntomas",
+      "Perfeito para lo que hiciste",
+      "Vocabulario de salud"
+     ]
+    }
+   ],
+   "repeat": [
+    "Estou com dor de cabeça.",
+    "Meu coração e minhas mãos.",
+    "Não estou me sentindo bem.",
+    "Minhas pernas doem muito.",
+    "Você tem alguma coisa para tosse?",
+    "Saúde em primeiro lugar."
+   ]
+  }
+ }
+}

@@ -1,0 +1,1541 @@
+{
+ "id": "pt-a1-08",
+ "level": "A1",
+ "n": 8,
+ "title": "Roupas e compras",
+ "goals": [
+  "Nombrar la ropa y decir cómo es.",
+  "Usar verbos irregulares muy frecuentes en presente.",
+  "Comparar prendas, precios y tiendas.",
+  "Decir cómo te queda algo con ficar.",
+  "Comprar en una tienda: probarte, pedir otra talla y pagar."
+ ],
+ "learn": [
+  {
+   "id": "g-irregulares",
+   "kind": "grammar",
+   "title": "Verbos irregulares en presente",
+   "html": "<p>Muchos verbos muy usados cambian, sobre todo en <em>eu</em>.</p><table><thead><tr><th>Verbo</th><th>eu</th><th>você / ele</th><th>nós</th><th>vocês / eles</th></tr></thead><tbody><tr><td>vestir</td><td>visto</td><td>veste</td><td>vestimos</td><td>vestem</td></tr><tr><td>preferir</td><td>prefiro</td><td>prefere</td><td>preferimos</td><td>preferem</td></tr><tr><td>pôr (poner)</td><td>ponho</td><td>põe</td><td>pomos</td><td>põem</td></tr><tr><td>vir (venir)</td><td>venho</td><td>vem</td><td>vimos</td><td>vêm</td></tr><tr><td>ver</td><td>vejo</td><td>vê</td><td>vemos</td><td>veem</td></tr><tr><td>dar</td><td>dou</td><td>dá</td><td>damos</td><td>dão</td></tr><tr><td>saber</td><td>sei</td><td>sabe</td><td>sabemos</td><td>sabem</td></tr><tr><td>dizer</td><td>digo</td><td>diz</td><td>dizemos</td><td>dizem</td></tr><tr><td>trazer</td><td>trago</td><td>traz</td><td>trazemos</td><td>trazem</td></tr></tbody></table><p>Ojo: <em>ele vem</em> (singular) / <em>eles vêm</em> (plural). <em>Veem</em> no lleva acento. Para vestir una prenda concreta se usa mucho <em>usar</em>: <em>Hoje estou usando um vestido.</em></p>",
+   "watch": [
+    {
+     "wrong": "Eu vesto uma camisa.",
+     "right": "Eu visto uma camisa.",
+     "why": "Vestir: eu visto."
+    },
+    {
+     "wrong": "Eu preferro a saia.",
+     "right": "Eu prefiro a saia.",
+     "why": "Preferir: eu prefiro."
+    },
+    {
+     "wrong": "Eu sabo o preço.",
+     "right": "Eu sei o preço.",
+     "why": "Saber: eu sei."
+    },
+    {
+     "wrong": "Eu trazo o dinheiro.",
+     "right": "Eu trago o dinheiro.",
+     "why": "Trazer: eu trago."
+    }
+   ]
+  },
+  {
+   "id": "g-comparativo",
+   "kind": "grammar",
+   "title": "Comparar: mais, menos, tão… quanto",
+   "html": "<table><thead><tr><th>Comparación</th><th>Estructura</th><th>Ejemplo</th></tr></thead><tbody><tr><td>más que</td><td>mais + adj. + (do) que</td><td>A saia é mais cara que a blusa.</td></tr><tr><td>menos que</td><td>menos + adj. + (do) que</td><td>O tênis é menos caro do que a bota.</td></tr><tr><td>igual</td><td>tão + adj. + quanto</td><td>A blusa é tão bonita quanto o vestido.</td></tr></tbody></table><table><thead><tr><th>Adjetivo</th><th>Comparativo</th><th>En español</th></tr></thead><tbody><tr><td>bom / boa</td><td>melhor</td><td>mejor</td></tr><tr><td>ruim</td><td>pior</td><td>peor</td></tr><tr><td>grande</td><td>maior</td><td>más grande, mayor</td></tr><tr><td>pequeno</td><td>menor</td><td>más pequeño, menor</td></tr></tbody></table><p><em>Que</em> y <em>do que</em> valen igual. <em>Melhor, pior, maior, menor</em> no llevan <em>mais</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Esta calça é mais grande.",
+     "right": "Esta calça é maior.",
+     "why": "Grande → maior."
+    },
+    {
+     "wrong": "Este é mais bom.",
+     "right": "Este é melhor.",
+     "why": "Bom → melhor."
+    },
+    {
+     "wrong": "A bolsa é tão cara como a mochila.",
+     "right": "A bolsa é tão cara quanto a mochila.",
+     "why": "Tão… quanto."
+    },
+    {
+     "wrong": "A saia é más curta.",
+     "right": "A saia é mais curta.",
+     "why": "Se dice mais, sin acento."
+    }
+   ]
+  },
+  {
+   "id": "g-ficar",
+   "kind": "grammar",
+   "title": "Ficar + adjetivo: cómo te queda la ropa",
+   "html": "<p>Para decir cómo queda una prenda usa <strong>ficar</strong> + adjetivo + <strong>em</strong> + persona. El adjetivo concuerda con la prenda.</p><table><thead><tr><th>Frase</th><th>Significado</th></tr></thead><tbody><tr><td>O vestido fica ótimo em você.</td><td>El vestido te queda muy bien.</td></tr><tr><td>A calça fica larga em mim.</td><td>El pantalón me queda flojo.</td></tr><tr><td>Os sapatos ficam apertados.</td><td>Los zapatos me quedan apretados.</td></tr><tr><td>A camisa fica curta nele.</td><td>La camisa le queda corta (a él).</td></tr></tbody></table><p><em>Largo</em> = ancho, flojo; <em>comprido</em> = largo. <em>A calça</em> (el pantalón) suele ir en singular.</p>",
+   "watch": [
+    {
+     "wrong": "A calça está muito comprida na cintura: cai.",
+     "right": "A calça está muito larga na cintura: cai.",
+     "why": "Flojo o ancho es largo; comprido es de longitud."
+    },
+    {
+     "wrong": "A saia é muito larga: chega aos pés.",
+     "right": "A saia é muito comprida: chega aos pés.",
+     "why": "La longitud es comprida."
+    },
+    {
+     "wrong": "O vestido te queda bem.",
+     "right": "O vestido fica bem em você.",
+     "why": "La ropa fica bem em alguien."
+    },
+    {
+     "wrong": "Os calças são novos.",
+     "right": "A calça é nova.",
+     "why": "Calça es femenino y va en singular."
+    }
+   ]
+  },
+  {
+   "id": "v-roupas",
+   "kind": "vocab",
+   "title": "La ropa",
+   "html": "<p>Fíjate en el género. <em>A camisa</em> es la camisa de botones; <em>a camiseta</em>, la playera.</p>",
+   "words": [
+    {
+     "id": "w-camisa",
+     "en": "a camisa",
+     "es": "la camisa",
+     "example": "Ele usa uma camisa branca."
+    },
+    {
+     "id": "w-camiseta",
+     "en": "a camiseta",
+     "es": "la playera",
+     "example": "Comprei uma camiseta nova."
+    },
+    {
+     "id": "w-calca",
+     "en": "a calça",
+     "es": "el pantalón",
+     "example": "A calça é preta."
+    },
+    {
+     "id": "w-bermuda",
+     "en": "a bermuda",
+     "es": "la bermuda, el short",
+     "example": "No verão eu uso bermuda."
+    },
+    {
+     "id": "w-saia",
+     "en": "a saia",
+     "es": "la falda",
+     "example": "A saia é curta."
+    },
+    {
+     "id": "w-vestido",
+     "en": "o vestido",
+     "es": "el vestido",
+     "example": "O vestido é lindo."
+    },
+    {
+     "id": "w-blusa",
+     "en": "a blusa",
+     "es": "la blusa",
+     "example": "Esta blusa é de algodão."
+    },
+    {
+     "id": "w-casaco",
+     "en": "o casaco",
+     "es": "el abrigo, la chamarra",
+     "example": "Está frio, leve um casaco."
+    },
+    {
+     "id": "w-moletom",
+     "en": "o moletom",
+     "es": "la sudadera",
+     "example": "Adoro usar moletom em casa."
+    },
+    {
+     "id": "w-meia",
+     "en": "a meia",
+     "es": "el calcetín",
+     "example": "Onde está a outra meia?"
+    },
+    {
+     "id": "w-sapato",
+     "en": "o sapato",
+     "es": "el zapato",
+     "example": "Os sapatos são marrons."
+    },
+    {
+     "id": "w-tenis",
+     "en": "o tênis",
+     "es": "los tenis",
+     "example": "Este tênis é confortável."
+    },
+    {
+     "id": "w-sandalia",
+     "en": "a sandália",
+     "es": "la sandalia",
+     "example": "Vou de sandália para a praia."
+    },
+    {
+     "id": "w-bone",
+     "en": "o boné",
+     "es": "la gorra",
+     "example": "Ele usa boné todos os dias."
+    },
+    {
+     "id": "w-cinto",
+     "en": "o cinto",
+     "es": "el cinturón",
+     "example": "Preciso de um cinto."
+    },
+    {
+     "id": "w-bolsa",
+     "en": "a bolsa",
+     "es": "la bolsa de mano",
+     "example": "A minha bolsa é grande."
+    }
+   ]
+  },
+  {
+   "id": "v-compras",
+   "kind": "vocab",
+   "title": "De compras",
+   "html": "<p>Para pagar y elegir en una tienda.</p>",
+   "words": [
+    {
+     "id": "w-loja",
+     "en": "a loja",
+     "es": "la tienda",
+     "example": "A loja abre às nove."
+    },
+    {
+     "id": "w-shopping",
+     "en": "o shopping",
+     "es": "el centro comercial",
+     "example": "Vou ao shopping no sábado."
+    },
+    {
+     "id": "w-vendedor",
+     "en": "o vendedor",
+     "es": "el vendedor",
+     "example": "O vendedor é simpático."
+    },
+    {
+     "id": "w-provador",
+     "en": "o provador",
+     "es": "el probador",
+     "example": "Onde fica o provador?"
+    },
+    {
+     "id": "w-tamanho",
+     "en": "o tamanho",
+     "es": "la talla",
+     "example": "Qual é o seu tamanho?"
+    },
+    {
+     "id": "w-numero",
+     "en": "o número",
+     "es": "la talla de calzado, el número",
+     "example": "Que número você calça?"
+    },
+    {
+     "id": "w-preco",
+     "en": "o preço",
+     "es": "el precio",
+     "example": "O preço é bom."
+    },
+    {
+     "id": "w-desconto",
+     "en": "o desconto",
+     "es": "el descuento",
+     "example": "Tem desconto hoje?"
+    },
+    {
+     "id": "w-troco",
+     "en": "o troco",
+     "es": "el cambio (vuelto)",
+     "example": "Aqui está o seu troco."
+    },
+    {
+     "id": "w-cartao",
+     "en": "o cartão",
+     "es": "la tarjeta",
+     "example": "Posso pagar com cartão?"
+    },
+    {
+     "id": "w-dinheiro",
+     "en": "o dinheiro",
+     "es": "el dinero, el efectivo",
+     "example": "Vou pagar em dinheiro."
+    },
+    {
+     "id": "w-caixa",
+     "en": "o caixa",
+     "es": "la caja (para pagar)",
+     "example": "Pague no caixa, por favor."
+    },
+    {
+     "id": "w-provar",
+     "en": "experimentar",
+     "es": "probarse",
+     "example": "Posso experimentar este casaco?"
+    },
+    {
+     "id": "w-trocar",
+     "en": "trocar",
+     "es": "cambiar (una compra)",
+     "example": "Quero trocar esta blusa."
+    }
+   ]
+  },
+  {
+   "id": "v-qualidades",
+   "kind": "vocab",
+   "title": "Cómo es la ropa",
+   "html": "<p>Adjetivos para opinar sobre una prenda.</p>",
+   "words": [
+    {
+     "id": "w-caro",
+     "en": "caro",
+     "es": "caro",
+     "example": "O casaco é caro."
+    },
+    {
+     "id": "w-barato",
+     "en": "barato",
+     "es": "barato",
+     "example": "A camiseta é barata."
+    },
+    {
+     "id": "w-largo",
+     "en": "largo",
+     "es": "ancho, flojo",
+     "example": "A calça está larga."
+    },
+    {
+     "id": "w-apertado",
+     "en": "apertado",
+     "es": "apretado",
+     "example": "O sapato está apertado."
+    },
+    {
+     "id": "w-comprido",
+     "en": "comprido",
+     "es": "largo",
+     "example": "O vestido é comprido."
+    },
+    {
+     "id": "w-curto",
+     "en": "curto",
+     "es": "corto",
+     "example": "A saia é curta."
+    },
+    {
+     "id": "w-justo",
+     "en": "justo",
+     "es": "ajustado, ceñido",
+     "example": "Ela usa uma blusa justa."
+    },
+    {
+     "id": "w-confortavel",
+     "en": "confortável",
+     "es": "cómodo",
+     "example": "O moletom é confortável."
+    },
+    {
+     "id": "w-lindo",
+     "en": "lindo",
+     "es": "muy bonito",
+     "example": "Que vestido lindo!"
+    },
+    {
+     "id": "w-otimo",
+     "en": "ótimo",
+     "es": "buenísimo, genial",
+     "example": "Fica ótimo em você."
+    }
+   ]
+  },
+  {
+   "id": "e-loja",
+   "kind": "expressions",
+   "title": "Expresiones en una tienda",
+   "html": "<table><thead><tr><th>Portugués</th><th>Español</th></tr></thead><tbody><tr><td>Posso ajudar?</td><td>¿Puedo ayudarle?</td></tr><tr><td>Estou só olhando, obrigado.</td><td>Solo estoy viendo, gracias.</td></tr><tr><td>Queria experimentar esta calça.</td><td>Quisiera probarme este pantalón.</td></tr><tr><td>Tem um tamanho maior?</td><td>¿Hay una talla más grande?</td></tr><tr><td>Quanto custa? / Quanto é?</td><td>¿Cuánto cuesta? / ¿Cuánto es?</td></tr><tr><td>Vou levar.</td><td>Me lo llevo.</td></tr><tr><td>Crédito ou débito?</td><td>¿Crédito o débito?</td></tr><tr><td>Posso pagar em três vezes?</td><td>¿Puedo pagar en tres mensualidades?</td></tr></tbody></table><p>Formas de pago: <em>em dinheiro, no cartão, à vista</em> (de una sola vez), <em>parcelado</em> (a plazos).</p>",
+   "watch": [
+    {
+     "wrong": "Vou llevar.",
+     "right": "Vou levar.",
+     "why": "Llevar es levar."
+    },
+    {
+     "wrong": "Posso pagar con tarjeta?",
+     "right": "Posso pagar com cartão?",
+     "why": "Con = com; tarjeta = cartão."
+    },
+    {
+     "wrong": "Quanto cuesta?",
+     "right": "Quanto custa?",
+     "why": "El verbo es custar."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Verbos irregulares",
+   "instructions": "Escribe o elige la forma correcta en presente.",
+   "topic": "g-irregulares",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Eu ___ (vestir) uma camisa para trabalhar.",
+     "answers": [
+      "visto"
+     ],
+     "explain": "Vestir: eu visto."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Eu ___ (preferir) sapatos confortáveis.",
+     "answers": [
+      "prefiro"
+     ],
+     "explain": "Preferir: eu prefiro."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "Eu ___ (saber) o preço da bolsa.",
+     "answers": [
+      "sei"
+     ],
+     "explain": "Saber: eu sei."
+    },
+    {
+     "id": "A4",
+     "type": "choice",
+     "prompt": "Eu ___ o casaco no armário.",
+     "options": [
+      "ponho",
+      "ponhe",
+      "pono"
+     ],
+     "answer": 0,
+     "explain": "Pôr: eu ponho."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "Elas ___ aqui de ônibus todos os sábados.",
+     "options": [
+      "vem",
+      "vêm",
+      "veem"
+     ],
+     "answer": 1,
+     "explain": "Vir en plural: vêm."
+    },
+    {
+     "id": "A6",
+     "type": "fix",
+     "prompt": "Eu trazo o meu cartão.",
+     "answers": [
+      "Eu trago o meu cartão.",
+      "Trago o meu cartão.",
+      "Eu trago meu cartão.",
+      "Trago meu cartão."
+     ],
+     "explain": "Trazer: eu trago."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "O vendedor ___ (dizer) que hoje tem desconto.",
+     "answers": [
+      "diz"
+     ],
+     "explain": "Dizer: ele diz."
+    },
+    {
+     "id": "A8",
+     "type": "gap",
+     "prompt": "Daqui eu não ___ (ver) o provador.",
+     "answers": [
+      "vejo"
+     ],
+     "explain": "Ver: eu vejo."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Más, menos, igual",
+   "instructions": "Compara.",
+   "topic": "g-comparativo",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "A bota é mais cara ___ a sandália.",
+     "options": [
+      "que",
+      "como",
+      "de"
+     ],
+     "answer": 0,
+     "explain": "Mais… que."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "Esta blusa é tão bonita ___ aquela.",
+     "answers": [
+      "quanto"
+     ],
+     "explain": "Tão… quanto."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "Esta camisa é pequena. Quero uma ___.",
+     "options": [
+      "mais grande",
+      "maior",
+      "mais maior"
+     ],
+     "answer": 1,
+     "explain": "Grande → maior."
+    },
+    {
+     "id": "B4",
+     "type": "fix",
+     "prompt": "Este tênis é mais bom.",
+     "answers": [
+      "Este tênis é melhor."
+     ],
+     "explain": "Bom → melhor."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "O preço daquela loja é ruim, mas o desta é ainda ___. (peor)",
+     "answers": [
+      "pior"
+     ],
+     "explain": "Ruim → pior."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "A saia é ___ cara do que o vestido.",
+     "options": [
+      "menos",
+      "menor",
+      "pouco que"
+     ],
+     "answer": 0,
+     "explain": "Menos + adjetivo."
+    },
+    {
+     "id": "B7",
+     "type": "gap",
+     "prompt": "O tamanho P é ___ que o G. (pequeño, una sola palabra)",
+     "answers": [
+      "menor"
+     ],
+     "explain": "Pequeno → menor."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Cómo queda",
+   "instructions": "Completa o corrige.",
+   "topic": "g-ficar",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "Que vestido lindo! ___ ótimo em você.",
+     "options": [
+      "Fica",
+      "Queda",
+      "Está ficar"
+     ],
+     "answer": 0,
+     "explain": "La ropa fica bem."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "Os sapatos ___ (ficar) apertados em mim.",
+     "answers": [
+      "ficam"
+     ],
+     "explain": "Plural: ficam."
+    },
+    {
+     "id": "C3",
+     "type": "choice",
+     "prompt": "A calça está ___. Preciso de um cinto.",
+     "options": [
+      "comprida",
+      "larga",
+      "apertada"
+     ],
+     "answer": 1,
+     "explain": "Floja: larga."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "A saia chega até os pés. É muito ___.",
+     "options": [
+      "comprida",
+      "larga",
+      "curta"
+     ],
+     "answer": 0,
+     "explain": "Longitud: comprida."
+    },
+    {
+     "id": "C5",
+     "type": "fix",
+     "prompt": "O casaco fica muito grande para ele, los mangas também.",
+     "answers": [
+      "O casaco fica muito grande nele, as mangas também.",
+      "O casaco fica muito grande para ele, as mangas também."
+     ],
+     "explain": "Manga es femenino: as mangas."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "A blusa fica muito bem ___ Ana.",
+     "answers": [
+      "na",
+      "em"
+     ],
+     "explain": "Ficar bem em alguém."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Os calças são novas.",
+     "answers": [
+      "A calça é nova.",
+      "As calças são novas."
+     ],
+     "explain": "Calça es femenino."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "La ropa",
+   "instructions": "Elige la palabra correcta.",
+   "topic": "v-roupas",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Faz frio. Vou levar um ___.",
+     "options": [
+      "casaco",
+      "biquíni",
+      "boné"
+     ],
+     "answer": 0,
+     "explain": "Casaco abriga."
+    },
+    {
+     "id": "D2",
+     "type": "choice",
+     "prompt": "Nos pés eu uso ___ e sapatos.",
+     "options": [
+      "cinto",
+      "meias",
+      "saia"
+     ],
+     "answer": 1,
+     "explain": "Meia = calcetín."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Para a calça não cair, uso um ___.",
+     "answers": [
+      "cinto"
+     ],
+     "explain": "Cinto = cinturón."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Para me proteger do sol, ponho um ___ na cabeça. (gorra)",
+     "answers": [
+      "boné"
+     ],
+     "explain": "Boné."
+    },
+    {
+     "id": "D5",
+     "type": "choice",
+     "prompt": "Em espanhol, a camiseta é ___.",
+     "options": [
+      "la camisa",
+      "la playera",
+      "el abrigo"
+     ],
+     "answer": 1,
+     "explain": "Camiseta = playera."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Ela guarda o dinheiro e o celular na ___. (bolso de mano)",
+     "answers": [
+      "bolsa"
+     ],
+     "explain": "A bolsa."
+    },
+    {
+     "id": "D7",
+     "type": "choice",
+     "prompt": "Vou à praia. Vou de ___.",
+     "options": [
+      "sandália",
+      "moletom",
+      "casaco"
+     ],
+     "answer": 0,
+     "explain": "En la playa, sandalias."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "En la tienda",
+   "instructions": "Completa con la palabra adecuada.",
+   "topic": "v-compras",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Quero experimentar. Onde fica o ___?",
+     "options": [
+      "provador",
+      "caixa",
+      "troco"
+     ],
+     "answer": 0,
+     "explain": "Provador = probador."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Qual é o seu ___: P, M ou G?",
+     "answers": [
+      "tamanho"
+     ],
+     "explain": "Tamanho = talla."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "A blusa não serve. Posso ___?",
+     "options": [
+      "trazer",
+      "trocar",
+      "vestir"
+     ],
+     "answer": 1,
+     "explain": "Trocar = cambiar."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "Paguei com cinquenta reais e o vendedor me deu o ___. (cambio)",
+     "answers": [
+      "troco"
+     ],
+     "explain": "Troco."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Que número você ___?",
+     "options": [
+      "calça",
+      "veste-se",
+      "põe"
+     ],
+     "answer": 0,
+     "explain": "Calçar: talla de zapatos."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Hoje tudo tem 20% de ___.",
+     "answers": [
+      "desconto"
+     ],
+     "explain": "Desconto."
+    },
+    {
+     "id": "E7",
+     "type": "choice",
+     "prompt": "Pague no ___, por favor.",
+     "options": [
+      "caixa",
+      "preço",
+      "provador"
+     ],
+     "answer": 0,
+     "explain": "O caixa."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Hablar con el vendedor",
+   "instructions": "Completa la expresión.",
+   "topic": "e-loja",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "— Posso ajudar? — Não, obrigada. Estou só ___. (olhar)",
+     "answers": [
+      "olhando"
+     ],
+     "explain": "Estar + gerundio."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "Gostei desta camisa. Vou ___.",
+     "options": [
+      "levar",
+      "llevar",
+      "trazer"
+     ],
+     "answer": 0,
+     "explain": "Vou levar = me la llevo."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Quanto ___ (custar) este casaco?",
+     "answers": [
+      "custa"
+     ],
+     "explain": "Custar: custa."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "— Crédito ou ___?",
+     "options": [
+      "débito",
+      "troco",
+      "desconto"
+     ],
+     "answer": 0,
+     "explain": "Crédito ou débito."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "Queria ___ esta calça.",
+     "options": [
+      "experimentar",
+      "provar-me de",
+      "medir-me"
+     ],
+     "answer": 0,
+     "explain": "Experimentar = probarse."
+    },
+    {
+     "id": "F6",
+     "type": "fix",
+     "prompt": "Tem uno tamanho maior?",
+     "answers": [
+      "Tem um tamanho maior?"
+     ],
+     "explain": "Un = um."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Ordena las palabras para formar la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "calça",
+      "experimentar",
+      "esta",
+      "Queria"
+     ],
+     "answers": [
+      "Queria experimentar esta calça."
+     ],
+     "explain": "Queria + infinitivo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "em",
+      "fica",
+      "Este",
+      "você",
+      "vestido",
+      "ótimo"
+     ],
+     "answers": [
+      "Este vestido fica ótimo em você."
+     ],
+     "explain": "Ficar + adjetivo + em."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "que",
+      "é",
+      "bolsa",
+      "mochila",
+      "mais",
+      "A",
+      "cara",
+      "a"
+     ],
+     "answers": [
+      "A bolsa é mais cara que a mochila.",
+      "A mochila é mais cara que a bolsa."
+     ],
+     "explain": "Mais… que."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "um",
+      "tamanho",
+      "Tem",
+      "menor"
+     ],
+     "answers": [
+      "Tem um tamanho menor?"
+     ],
+     "explain": "Menor = más chico."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "roupa",
+      "prefiro",
+      "Eu",
+      "confortável"
+     ],
+     "answers": [
+      "Eu prefiro roupa confortável."
+     ],
+     "explain": "Preferir: eu prefiro."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "no",
+      "posso",
+      "Onde",
+      "cartão",
+      "pagar"
+     ],
+     "answers": [
+      "Onde posso pagar no cartão?"
+     ],
+     "explain": "Onde + posso + infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al portugués",
+   "instructions": "Traduce las frases.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "¿Cuánto cuesta esta falda?",
+     "answers": [
+      "Quanto custa esta saia?",
+      "Quanto custa essa saia?",
+      "Quanto é esta saia?",
+      "Quanto é essa saia?"
+     ],
+     "explain": "Saia = falda."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Prefiero los tenis negros.",
+     "answers": [
+      "Prefiro o tênis preto.",
+      "Eu prefiro o tênis preto.",
+      "Prefiro os tênis pretos.",
+      "Eu prefiro os tênis pretos.",
+      "Prefiro tênis pretos.",
+      "Eu prefiro tênis pretos."
+     ],
+     "explain": "Tênis suele ir en singular."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Este abrigo es más caro que ese.",
+     "answers": [
+      "Este casaco é mais caro que esse.",
+      "Este casaco é mais caro do que esse.",
+      "Esse casaco é mais caro que este.",
+      "Esse casaco é mais caro do que este."
+     ],
+     "explain": "Mais… (do) que."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "El pantalón me queda flojo.",
+     "answers": [
+      "A calça fica larga em mim.",
+      "A calça está larga em mim.",
+      "A calça ficou larga em mim."
+     ],
+     "explain": "Larga = floja."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Solo estoy viendo, gracias.",
+     "answers": [
+      "Estou só olhando, obrigado.",
+      "Estou só olhando, obrigada.",
+      "Só estou olhando, obrigado.",
+      "Só estou olhando, obrigada."
+     ],
+     "explain": "Obrigado u obrigada según quién habla."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Voy a pagar en efectivo.",
+     "answers": [
+      "Vou pagar em dinheiro.",
+      "Eu vou pagar em dinheiro."
+     ],
+     "explain": "Em dinheiro = en efectivo."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Mezcla de la unidad y de las anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "O casaco está ___ armário. (em + o)",
+     "answers": [
+      "no"
+     ],
+     "explain": "em + o = no."
+    },
+    {
+     "id": "M2",
+     "type": "choice",
+     "prompt": "Eu estou ___ um vestido azul.",
+     "options": [
+      "usar",
+      "usando",
+      "usado"
+     ],
+     "answer": 1,
+     "explain": "Estar + gerundio."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "Preciso ___ uma calça nova.",
+     "options": [
+      "de",
+      "que",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "Precisar de + sustantivo."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Eu ___ (ter) que trocar esta camisa.",
+     "answers": [
+      "tenho"
+     ],
+     "explain": "Ter que."
+    },
+    {
+     "id": "M5",
+     "type": "choice",
+     "prompt": "A loja fica ___ lado do banco.",
+     "options": [
+      "ao",
+      "no",
+      "a o"
+     ],
+     "answer": 0,
+     "explain": "Ao lado de."
+    },
+    {
+     "id": "M6",
+     "type": "fix",
+     "prompt": "A cor do vestido é bonito.",
+     "answers": [
+      "A cor do vestido é bonita."
+     ],
+     "explain": "Cor es femenino."
+    },
+    {
+     "id": "M7",
+     "type": "choice",
+     "prompt": "Elas ___ brasileiras.",
+     "options": [
+      "são",
+      "estão",
+      "tem"
+     ],
+     "answer": 0,
+     "explain": "Nacionalidad con ser."
+    },
+    {
+     "id": "M8",
+     "type": "gap",
+     "prompt": "Os sapatos são ___ (marrom).",
+     "answers": [
+      "marrons"
+     ],
+     "explain": "Marrom → marrons."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Describe la ropa que estás usando hoy y la que prefieres para el fin de semana (30 a 60 palabras).",
+   "targets": [
+    "ropa y colores",
+    "preferir"
+   ],
+   "checklist": [
+    "Al menos tres prendas",
+    "Colores con la concordancia correcta",
+    "Usa prefiro",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "Hoje estou usando uma calça preta, uma camisa branca e um tênis azul. No fim de semana eu prefiro roupa confortável: uma camiseta, uma bermuda e uma sandália. Quando está frio, visto um moletom cinza."
+  },
+  {
+   "id": "W2",
+   "prompt": "Compara dos prendas o dos tiendas y di cuál prefieres (30 a 60 palabras).",
+   "targets": [
+    "comparativo",
+    "ficar + adjetivo"
+   ],
+   "checklist": [
+    "Una comparación con mais o menos",
+    "Una con melhor, pior, maior o menor",
+    "Di cuál prefieres",
+    "Entre 30 y 60 palabras"
+   ],
+   "model": "A loja do shopping é mais cara que a loja do meu bairro. No bairro, o preço é melhor, mas a loja é menor. O casaco do shopping fica muito bem em mim, mas eu prefiro o mais barato."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Sábado no shopping",
+   "intro": "Lee el relato de Rafael y contesta.",
+   "paragraphs": [
+    "Meu nome é Rafael e moro em Recife. Hoje é sábado e estou no shopping com a minha irmã, Luíza. Ela precisa de um vestido para uma festa. Eu preciso de um tênis novo.",
+    "Na primeira loja, os vestidos são lindos, mas muito caros. Na segunda loja, os preços são melhores. Luíza experimenta um vestido verde e um vestido vermelho. O verde fica um pouco largo nela. O vermelho fica ótimo!",
+    "Eu vejo um tênis branco muito bonito. O número é quarenta e dois. Mas ele está apertado. O vendedor diz que tem um número maior e traz outro par. Agora, sim: é muito confortável.",
+    "No caixa, eu pago no cartão e Luíza paga em dinheiro. Hoje tem desconto, então estamos muito felizes. Depois, vamos comer um lanche."
+   ],
+   "glossary": [
+    {
+     "en": "a festa",
+     "es": "la fiesta"
+    },
+    {
+     "en": "um pouco",
+     "es": "un poco"
+    },
+    {
+     "en": "o par",
+     "es": "el par"
+    },
+    {
+     "en": "então",
+     "es": "así que, entonces"
+    },
+    {
+     "en": "felizes",
+     "es": "felices"
+    },
+    {
+     "en": "o lanche",
+     "es": "la comida ligera, el refrigerio"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Rafael mora em Recife.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Lo dice al principio."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Do que Luíza precisa?",
+     "options": [
+      "De um tênis",
+      "De um vestido",
+      "De um casaco"
+     ],
+     "answer": 1,
+     "explain": "Un vestido para una fiesta."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Os preços da segunda loja são piores.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Son mejores."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Qual vestido fica ótimo nela?",
+     "options": [
+      "O verde",
+      "O vermelho",
+      "O branco"
+     ],
+     "answer": 1,
+     "explain": "El rojo."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Qual é o problema do primeiro tênis?",
+     "options": [
+      "É caro",
+      "Está apertado",
+      "Está largo"
+     ],
+     "answer": 1,
+     "explain": "Está apretado."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "Rafael paga no ___.",
+     "answers": [
+      "cartão"
+     ],
+     "explain": "Paga con tarjeta."
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "El zapato está apretado.",
+     "answers": [
+      "O sapato está apertado."
+     ],
+     "explain": "Apertado = apretado."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Na loja de roupas",
+   "intro": "Escucha a Beatriz comprar un abrigo.",
+   "lines": [
+    {
+     "who": "Vendedor",
+     "voice": "buttery",
+     "text": "Oi, boa tarde! Posso ajudar?"
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "Boa tarde! Estou procurando um casaco."
+    },
+    {
+     "who": "Vendedor",
+     "voice": "buttery",
+     "text": "Temos estes aqui. Qual cor você prefere?"
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "Prefiro preto ou cinza."
+    },
+    {
+     "who": "Vendedor",
+     "voice": "buttery",
+     "text": "E qual é o seu tamanho?"
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "M. Posso experimentar o cinza?"
+    },
+    {
+     "who": "Vendedor",
+     "voice": "buttery",
+     "text": "Claro! O provador fica ali, à direita."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "Hum... Ficou um pouco apertado. Tem um maior?"
+    },
+    {
+     "who": "Vendedor",
+     "voice": "buttery",
+     "text": "Tem, sim. Aqui está o G."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "Agora ficou ótimo! Quanto custa?"
+    },
+    {
+     "who": "Vendedor",
+     "voice": "buttery",
+     "text": "Cento e oitenta reais, mas hoje tem desconto."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "Que bom! Vou levar. Posso pagar no cartão?"
+    },
+    {
+     "who": "Vendedor",
+     "voice": "buttery",
+     "text": "Pode, sim. Crédito ou débito?"
+    },
+    {
+     "who": "Beatriz",
+     "voice": "airy",
+     "text": "Débito, por favor."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "O que Beatriz está procurando?",
+     "options": [
+      "Uma calça",
+      "Um casaco",
+      "Um sapato"
+     ],
+     "answer": 1,
+     "explain": "Um casaco."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Que cores ela prefere?",
+     "options": [
+      "Preto ou cinza",
+      "Azul ou verde",
+      "Branco ou preto"
+     ],
+     "answer": 0,
+     "explain": "Preto ou cinza."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Como fica o tamanho M?",
+     "options": [
+      "Largo",
+      "Comprido",
+      "Apertado"
+     ],
+     "answer": 2,
+     "explain": "Un poco apretado."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Qual tamanho ela leva?",
+     "options": [
+      "P",
+      "M",
+      "G"
+     ],
+     "answer": 2,
+     "explain": "La talla G."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Como ela paga?",
+     "options": [
+      "Em dinheiro",
+      "No débito",
+      "No crédito"
+     ],
+     "answer": 1,
+     "explain": "Débito."
+    },
+    {
+     "id": "L6",
+     "type": "gap",
+     "prompt": "O provador fica ali, à ___.",
+     "answers": [
+      "direita"
+     ],
+     "explain": "À direita."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Estou procurando um casaco.",
+     "answers": [
+      "Estou procurando um casaco."
+     ],
+     "explain": "Procurar = buscar."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Posso experimentar o cinza?",
+     "answers": [
+      "Posso experimentar o cinza?"
+     ],
+     "explain": "Experimentar con x."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Tem um maior?",
+     "answers": [
+      "Tem um maior?"
+     ],
+     "explain": "Maior = más grande."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Posso pagar no cartão?",
+     "answers": [
+      "Posso pagar no cartão?"
+     ],
+     "explain": "Cartão termina en -ão."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Di qué ropa estás usando y qué ropa prefieres.",
+     "questions": [
+      "Que roupa você está usando hoje?",
+      "Qual é a sua roupa preferida?"
+     ],
+     "model": "Hoje estou usando uma calça e uma camiseta branca. A minha roupa preferida é o moletom, porque é muito confortável.",
+     "checklist": [
+      "estar usando",
+      "Dos prendas con color",
+      "Di cuál prefieres"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Eres cliente en una tienda: pide probarte una prenda, pregunta por otra talla y el precio.",
+     "questions": [
+      "Posso ajudar?",
+      "Qual é o seu tamanho?",
+      "Ficou bom?"
+     ],
+     "model": "Queria experimentar esta calça, por favor. O meu tamanho é M. Ficou um pouco larga. Tem um tamanho menor? Quanto custa?",
+     "checklist": [
+      "Pide probarte la prenda",
+      "Pide otra talla",
+      "Pregunta el precio"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Compara dos prendas o dos tiendas.",
+     "questions": [
+      "Que loja é melhor no seu bairro?",
+      "O que é mais caro: um tênis ou uma sandália?"
+     ],
+     "model": "Um tênis é mais caro que uma sandália. A loja do meu bairro é menor, mas é melhor e mais barata.",
+     "checklist": [
+      "mais… que",
+      "melhor, pior, maior o menor"
+     ]
+    }
+   ],
+   "repeat": [
+    "Este vestido fica ótimo em você.",
+    "Eu prefiro a calça preta.",
+    "Tem um tamanho maior?",
+    "O sapato está um pouco apertado.",
+    "Vou pagar em dinheiro.",
+    "Estou só olhando, obrigada."
+   ]
+  }
+ }
+}

@@ -1,0 +1,1428 @@
+{
+ "id": "pt-b2-02",
+ "level": "B2",
+ "n": 2,
+ "title": "O planeta",
+ "goals": [
+  "Formar la voz pasiva con ser, estar y ficar.",
+  "Usar la pasiva con se y el sujeto indeterminado.",
+  "Transformar verbos en sustantivos en textos formales.",
+  "Hablar de medio ambiente y clima.",
+  "Alertar sobre un problema y proponer soluciones."
+ ],
+ "learn": [
+  {
+   "id": "g-passiva",
+   "kind": "grammar",
+   "title": "Voz pasiva con ser, estar y ficar",
+   "html": "<p>La pasiva pone en primer lugar lo que <strong>recibe</strong> la acción. El participio <strong>concuerda</strong> en género y número con el sujeto.</p><table><thead><tr><th>Verbo</th><th>Qué expresa</th><th>Ejemplo</th></tr></thead><tbody><tr><td><em>ser</em> + participio</td><td>la acción</td><td><em>A floresta <strong>foi destruída</strong> pelo fogo.</em></td></tr><tr><td><em>estar</em> + participio</td><td>el resultado o estado</td><td><em>A praia <strong>está poluída</strong>.</em></td></tr><tr><td><em>ficar</em> + participio</td><td>el cambio de estado</td><td><em>As ruas <strong>ficaram alagadas</strong>.</em></td></tr></tbody></table><p>El agente va con <em>por</em> contraído: <em>pelo, pela, pelos, pelas</em>. Se conjuga <em>ser</em> en cualquier tiempo: <em>é reciclado, foi reciclado, será reciclado, está sendo reciclado, tem sido reciclado</em>.</p><p>Con <em>ser</em> usa el participio regular o el corto según el verbo: <em>foi aceito, foi pago, foi gasto, foi ganho, foi entregue, foi aceso, foi limpo</em>.</p>",
+   "watch": [
+    {
+     "wrong": "A lei foi aprovado.",
+     "right": "A lei foi aprovada.",
+     "why": "El participio concuerda con el sujeto."
+    },
+    {
+     "wrong": "O parque foi criado por o governo.",
+     "right": "O parque foi criado pelo governo.",
+     "why": "Por + o = pelo."
+    },
+    {
+     "wrong": "As árvores foram plantado.",
+     "right": "As árvores foram plantadas.",
+     "why": "Femenino plural."
+    }
+   ]
+  },
+  {
+   "id": "g-se",
+   "kind": "grammar",
+   "title": "Pasiva con se y sujeto indeterminado",
+   "html": "<p>Sin agente, el portugués usa mucho <strong>se</strong>.</p><table><thead><tr><th>Estructura</th><th>Regla</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Pasiva con se (verbo sin preposición)</td><td>el verbo concuerda con la cosa</td><td><em>Vende-se uma casa. / Vendem-se casas.</em></td></tr><tr><td>Sujeto indeterminado (verbo + preposición o sin objeto)</td><td>verbo en singular</td><td><em>Precisa-se de voluntários. / Vive-se bem aqui.</em></td></tr><tr><td>Con negación o <em>que</em></td><td><em>se</em> va antes del verbo</td><td><em>Não se joga lixo aqui. / Dizem que se gasta muita água.</em></td></tr></tbody></table><p>En el habla diaria también se indetermina con la 3.ª persona plural (<em>Cortaram as árvores</em>) o con <em>a gente</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Aluga-se bicicletas.",
+     "right": "Alugam-se bicicletas.",
+     "why": "En la norma culta concuerda: bicicletas, plural."
+    },
+    {
+     "wrong": "Precisam-se de voluntários.",
+     "right": "Precisa-se de voluntários.",
+     "why": "Con preposición, el verbo queda en singular."
+    },
+    {
+     "wrong": "Não joga-se lixo no rio.",
+     "right": "Não se joga lixo no rio.",
+     "why": "La negación atrae al pronombre."
+    }
+   ]
+  },
+  {
+   "id": "g-nominalizacao",
+   "kind": "grammar",
+   "title": "Nominalización: del verbo al sustantivo",
+   "html": "<p>En textos formales y noticias se usa más el sustantivo que el verbo.</p><table><thead><tr><th>Verbo</th><th>Sustantivo</th><th>Terminación</th></tr></thead><tbody><tr><td>proteger</td><td>a proteção</td><td>-ção (femenino)</td></tr><tr><td>poluir</td><td>a poluição</td><td>-ção</td></tr><tr><td>reduzir</td><td>a redução</td><td>-ção</td></tr><tr><td>emitir</td><td>a emissão</td><td>-ssão</td></tr><tr><td>desmatar</td><td>o desmatamento</td><td>-mento (masculino)</td></tr><tr><td>aquecer</td><td>o aquecimento</td><td>-mento</td></tr><tr><td>reciclar</td><td>a reciclagem</td><td>-agem (femenino)</td></tr><tr><td>consumir</td><td>o consumo</td><td>sin sufijo</td></tr><tr><td>descartar</td><td>o descarte</td><td>sin sufijo</td></tr></tbody></table><p><em>Precisamos proteger os rios → A proteção dos rios é urgente.</em> El complemento se une con <em>de</em> + artículo: <em>do, da, dos, das</em>.</p>",
+   "watch": [
+    {
+     "wrong": "o reciclagem",
+     "right": "a reciclagem",
+     "why": "Las palabras en -agem son femeninas."
+    },
+    {
+     "wrong": "a protección",
+     "right": "a proteção",
+     "why": "-ción español → -ção."
+    },
+    {
+     "wrong": "o desmatação",
+     "right": "o desmatamento",
+     "why": "El sustantivo de desmatar termina en -mento."
+    }
+   ]
+  },
+  {
+   "id": "v-ambiente",
+   "kind": "vocab",
+   "title": "Medio ambiente",
+   "words": [
+    {
+     "id": "w-meio",
+     "en": "o meio ambiente",
+     "es": "el medio ambiente",
+     "example": "Cuidar do meio ambiente é dever de todos."
+    },
+    {
+     "id": "w-lixo",
+     "en": "o lixo",
+     "es": "la basura",
+     "example": "Separe o lixo orgânico."
+    },
+    {
+     "id": "w-coleta",
+     "en": "a coleta seletiva",
+     "es": "la recolección separada",
+     "example": "O bairro tem coleta seletiva."
+    },
+    {
+     "id": "w-esgoto",
+     "en": "o esgoto",
+     "es": "el drenaje, las aguas negras",
+     "example": "O esgoto vai direto para o rio."
+    },
+    {
+     "id": "w-floresta",
+     "en": "a floresta",
+     "es": "la selva, el bosque",
+     "example": "A floresta abriga muitas espécies."
+    },
+    {
+     "id": "w-nascente",
+     "en": "a nascente",
+     "es": "el manantial",
+     "example": "A nascente está protegida."
+    },
+    {
+     "id": "w-fauna",
+     "en": "a fauna",
+     "es": "la fauna",
+     "example": "A fauna local está ameaçada."
+    },
+    {
+     "id": "w-especie",
+     "en": "a espécie",
+     "es": "la especie",
+     "example": "É uma espécie rara."
+    },
+    {
+     "id": "w-desperdicio",
+     "en": "o desperdício",
+     "es": "el desperdicio",
+     "example": "O desperdício de água é enorme."
+    },
+    {
+     "id": "w-sacola",
+     "en": "a sacola",
+     "es": "la bolsa (de compras)",
+     "example": "Leve a sua sacola ao mercado."
+    },
+    {
+     "id": "w-canudo",
+     "en": "o canudo",
+     "es": "el popote",
+     "example": "Dispenso o canudo de plástico."
+    },
+    {
+     "id": "w-composteira",
+     "en": "a composteira",
+     "es": "el compostero",
+     "example": "Temos uma composteira no quintal."
+    },
+    {
+     "id": "w-mutirao",
+     "en": "o mutirão",
+     "es": "la jornada colectiva de trabajo",
+     "example": "Fizemos um mutirão de limpeza."
+    }
+   ]
+  },
+  {
+   "id": "v-clima",
+   "kind": "vocab",
+   "title": "Clima y cambio climático",
+   "words": [
+    {
+     "id": "w-climaticas",
+     "en": "as mudanças climáticas",
+     "es": "el cambio climático",
+     "example": "As mudanças climáticas afetam as colheitas."
+    },
+    {
+     "id": "w-aquecimento",
+     "en": "o aquecimento global",
+     "es": "el calentamiento global",
+     "example": "O aquecimento global preocupa."
+    },
+    {
+     "id": "w-seca",
+     "en": "a seca",
+     "es": "la sequía",
+     "example": "A seca durou oito meses."
+    },
+    {
+     "id": "w-enchente",
+     "en": "a enchente",
+     "es": "la inundación",
+     "example": "A enchente destruiu a ponte."
+    },
+    {
+     "id": "w-queimada",
+     "en": "a queimada",
+     "es": "la quema de vegetación",
+     "example": "A fumaça das queimadas chegou à cidade."
+    },
+    {
+     "id": "w-fumaca",
+     "en": "a fumaça",
+     "es": "el humo",
+     "example": "A fumaça cobriu o céu."
+    },
+    {
+     "id": "w-calor",
+     "en": "a onda de calor",
+     "es": "la ola de calor",
+     "example": "A onda de calor bateu recordes."
+    },
+    {
+     "id": "w-chuva",
+     "en": "a chuva forte",
+     "es": "la lluvia fuerte",
+     "example": "A chuva forte alagou o centro."
+    },
+    {
+     "id": "w-emissoes",
+     "en": "as emissões",
+     "es": "las emisiones",
+     "example": "É preciso reduzir as emissões."
+    },
+    {
+     "id": "w-energia",
+     "en": "a energia solar",
+     "es": "la energía solar",
+     "example": "A escola usa energia solar."
+    },
+    {
+     "id": "w-alagar",
+     "en": "alagar",
+     "es": "inundar",
+     "example": "O rio pode alagar as casas."
+    },
+    {
+     "id": "w-ameacar",
+     "en": "ameaçar",
+     "es": "amenazar",
+     "example": "O calor ameaça a saúde."
+    },
+    {
+     "id": "w-preservar",
+     "en": "preservar",
+     "es": "conservar, preservar",
+     "example": "Precisamos preservar as nascentes."
+    }
+   ]
+  },
+  {
+   "id": "e-alertar",
+   "kind": "expressions",
+   "title": "Alertar, proponer y explicar consecuencias",
+   "html": "<table><thead><tr><th>Para…</th><th>Expresiones</th></tr></thead><tbody><tr><td>alertar</td><td><em>É preciso ficar atento a… / O problema é grave. / Se nada for feito,…</em></td></tr><tr><td>proponer</td><td><em>Que tal…? / Seria bom… / Uma saída seria…</em></td></tr><tr><td>causa</td><td><em>por causa de… / devido a… / já que…</em></td></tr><tr><td>consecuencia</td><td><em>por isso… / como resultado… / o que provoca…</em></td></tr><tr><td>invitar a actuar</td><td><em>Faça a sua parte. / Cada um pode ajudar. / Vamos cuidar de…</em></td></tr></tbody></table><p><em>Devido a</em> se contrae: <em>devido ao calor, devido à seca</em>. <em>Por causa de</em> también: <em>por causa do lixo, por causa da chuva</em>. «Hacer tu parte» = <em>fazer a sua parte</em>.</p>"
+  },
+  {
+   "id": "s-ortografia",
+   "kind": "strategy",
+   "title": "Ortografía: -ção, -ssão, -são y -agem",
+   "html": "<table><thead><tr><th>Portugués</th><th>Español</th><th>Ejemplos</th></tr></thead><tbody><tr><td>-ção</td><td>-ción</td><td><em>poluição, redução, proteção</em></td></tr><tr><td>-ssão</td><td>-sión</td><td><em>emissão, discussão, permissão</em></td></tr><tr><td>-são</td><td>-sión</td><td><em>decisão, previsão, extensão</em></td></tr><tr><td>-ções / -ssões / -sões</td><td>plural</td><td><em>soluções, emissões, decisões</em></td></tr><tr><td>-agem</td><td>-aje</td><td><em>reciclagem, paisagem, viagem</em></td></tr><tr><td>-dade</td><td>-dad</td><td><em>cidade, sustentabilidade</em></td></tr></tbody></table><p><em>Ç</em> y <em>ss</em> suenan como /s/; la <em>s</em> entre vocales (<em>decisão</em>) suena /z/. <em>-ão</em> es nasal: el aire sale por la nariz y no se pronuncia una n al final.</p>",
+   "watch": [
+    {
+     "wrong": "emisão",
+     "right": "emissão",
+     "why": "Entre vocales, el sonido /s/ se escribe ss."
+    },
+    {
+     "wrong": "soluçãos",
+     "right": "soluções",
+     "why": "Plural: -ões."
+    },
+    {
+     "wrong": "paisage",
+     "right": "paisagem",
+     "why": "Termina en -gem."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Pasiva con ser, estar y ficar",
+   "instructions": "Completa o elige. Cuida la concordancia.",
+   "topic": "g-passiva",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Ontem, centenas de árvores ___ (ser) plantadas pelos alunos.",
+     "answers": [
+      "foram"
+     ],
+     "explain": "Acción terminada, sujeto plural."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "A praia foi ___ (limpar) pelos moradores.",
+     "answers": [
+      "limpa"
+     ],
+     "explain": "Con ser: foi limpa."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "O novo parque será ___ (abrir) ao público em junho.",
+     "answers": [
+      "aberto"
+     ],
+     "explain": "Abrir → aberto."
+    },
+    {
+     "id": "A4",
+     "type": "choice",
+     "prompt": "A água do rio ___ poluída há anos.",
+     "options": [
+      "está",
+      "foi",
+      "é sido"
+     ],
+     "answer": 0,
+     "explain": "Estado que continúa: está."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "Depois do temporal, a cidade ___ sem luz e completamente alagada.",
+     "options": [
+      "ficou",
+      "foi ficada",
+      "há"
+     ],
+     "answer": 0,
+     "explain": "Cambio de estado: ficou."
+    },
+    {
+     "id": "A6",
+     "type": "gap",
+     "prompt": "As garrafas são recolhidas ___ (por + os) catadores.",
+     "answers": [
+      "pelos"
+     ],
+     "explain": "Por + os = pelos."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "A nascente foi protegido por a comunidade.",
+     "answers": [
+      "A nascente foi protegida pela comunidade."
+     ],
+     "explain": "Concordancia y contracción pela."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "La pasiva con se",
+   "instructions": "Escribe la forma correcta del verbo o corrige.",
+   "topic": "g-se",
+   "items": [
+    {
+     "id": "B1",
+     "type": "gap",
+     "prompt": "___-se (alugar) bicicletas na praça. (presente)",
+     "answers": [
+      "Alugam"
+     ],
+     "explain": "Concuerda con bicicletas."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "___-se (precisar) de voluntários para o mutirão. (presente)",
+     "answers": [
+      "Precisa"
+     ],
+     "explain": "Precisar de: singular."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "___-se (vender) mudas de árvores aqui. (presente)",
+     "answers": [
+      "Vendem"
+     ],
+     "explain": "Mudas es plural."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Nesta região não se ___ (produzir) energia solar suficiente. (presente)",
+     "answers": [
+      "produz"
+     ],
+     "explain": "Sujeto singular: energia."
+    },
+    {
+     "id": "B5",
+     "type": "choice",
+     "prompt": "___ muito bem nesta cidade pequena.",
+     "options": [
+      "Vive-se",
+      "Vivem-se",
+      "Se vivem"
+     ],
+     "answer": 0,
+     "explain": "Sin objeto: singular y en enclisis."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "Não recicla-se o vidro neste bairro.",
+     "answers": [
+      "Não se recicla o vidro neste bairro.",
+      "Neste bairro não se recicla o vidro."
+     ],
+     "explain": "Não atrae al pronombre."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Vende-se apartamentos com painéis solares.",
+     "answers": [
+      "Vendem-se apartamentos com painéis solares."
+     ],
+     "explain": "Sujeto plural: vendem."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Del verbo al sustantivo",
+   "instructions": "Escribe el sustantivo que corresponde al verbo entre paréntesis.",
+   "topic": "g-nominalizacao",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "A ___ (proteger) das florestas é urgente.",
+     "answers": [
+      "proteção"
+     ],
+     "explain": "Proteger → a proteção."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "O ___ (desmatar) ameaça muitas espécies.",
+     "answers": [
+      "desmatamento"
+     ],
+     "explain": "Desmatar → o desmatamento."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "A ___ (reciclar) do papel economiza água.",
+     "answers": [
+      "reciclagem"
+     ],
+     "explain": "Reciclar → a reciclagem."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "A cidade quer a ___ (reduzir) das emissões.",
+     "answers": [
+      "redução"
+     ],
+     "explain": "Reduzir → a redução."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "O ___ (aquecer) global altera as chuvas.",
+     "answers": [
+      "aquecimento"
+     ],
+     "explain": "Aquecer → o aquecimento."
+    },
+    {
+     "id": "C6",
+     "type": "choice",
+     "prompt": "___ excessivo de plástico gera toneladas de lixo.",
+     "options": [
+      "O consumo",
+      "A consumação",
+      "O consumimento"
+     ],
+     "answer": 0,
+     "explain": "Consumir → o consumo."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "A polución do ar provoca doenças.",
+     "answers": [
+      "A poluição do ar provoca doenças."
+     ],
+     "explain": "-ción → -ção, y poluir: poluição."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Cuidar el ambiente",
+   "instructions": "Completa con: lixo, sacola, canudo, mutirão, esgoto, nascente, desperdício.",
+   "topic": "v-ambiente",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Sempre levo uma ___ de pano quando vou à feira.",
+     "answers": [
+      "sacola"
+     ],
+     "explain": "Bolsa de compras."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Pedi o suco sem ___.",
+     "answers": [
+      "canudo"
+     ],
+     "explain": "Popote."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "No sábado, os vizinhos fizeram um ___ para limpar a praça.",
+     "answers": [
+      "mutirão"
+     ],
+     "explain": "Jornada colectiva."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Tomar banhos longos é um ___ de água.",
+     "answers": [
+      "desperdício"
+     ],
+     "explain": "Desperdicio."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "O ___ sem tratamento contamina o rio.",
+     "answers": [
+      "esgoto"
+     ],
+     "explain": "Aguas negras."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Separamos o ___ orgânico do reciclável.",
+     "answers": [
+      "lixo"
+     ],
+     "explain": "Basura."
+    },
+    {
+     "id": "D7",
+     "type": "gap",
+     "prompt": "O rio começa numa pequena ___ no alto da serra.",
+     "answers": [
+      "nascente"
+     ],
+     "explain": "Manantial."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "El clima",
+   "instructions": "Elige la palabra que mejor completa la oración.",
+   "topic": "v-clima",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Faz meses que não chove: a região vive uma ___ terrível.",
+     "options": [
+      "seca",
+      "enchente",
+      "fumaça"
+     ],
+     "answer": 0,
+     "explain": "Sequía."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Depois da chuva forte, houve uma ___ no centro.",
+     "options": [
+      "enchente",
+      "queimada",
+      "seca"
+     ],
+     "answer": 0,
+     "explain": "Inundación."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "A ___ das queimadas deixou o céu cinzento.",
+     "options": [
+      "fumaça",
+      "nascente",
+      "sacola"
+     ],
+     "answer": 0,
+     "explain": "Humo."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Com a onda de ___, os hospitais receberam mais idosos.",
+     "options": [
+      "calor",
+      "frio",
+      "vento"
+     ],
+     "answer": 0,
+     "explain": "Onda de calor."
+    },
+    {
+     "id": "E5",
+     "type": "choice",
+     "prompt": "Os painéis no telhado produzem energia ___.",
+     "options": [
+      "solar",
+      "seletiva",
+      "global"
+     ],
+     "answer": 0,
+     "explain": "Energia solar."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "A poluição ___ (ameaçar) a fauna local. (presente)",
+     "answers": [
+      "ameaça"
+     ],
+     "explain": "Ameaçar; la ç se conserva ante a."
+    },
+    {
+     "id": "E7",
+     "type": "fix",
+     "prompt": "O aquecimiento global é um problema sério.",
+     "answers": [
+      "O aquecimento global é um problema sério."
+     ],
+     "explain": "-miento → -mento."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Alertar y proponer",
+   "instructions": "Completa o elige la expresión.",
+   "topic": "e-alertar",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Os peixes morreram por causa ___ (de + o) lixo.",
+     "answers": [
+      "do"
+     ],
+     "explain": "Por causa do."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Devido ___ (a + a) seca, o preço dos alimentos subiu.",
+     "answers": [
+      "à"
+     ],
+     "explain": "Devido à: crase."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Cada um precisa fazer a sua ___.",
+     "answers": [
+      "parte"
+     ],
+     "explain": "Fazer a sua parte."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "Quieres proponer una solución con cortesía:",
+     "options": [
+      "Uma saída seria plantar mais árvores.",
+      "Plantem árvores já, e pronto!",
+      "Tanto faz as árvores."
+     ],
+     "answer": 0,
+     "explain": "Uma saída seria…"
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "Choveu demais; ___, várias famílias deixaram suas casas.",
+     "options": [
+      "por isso",
+      "já que",
+      "embora"
+     ],
+     "answer": 0,
+     "explain": "Consecuencia."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "Se nada for ___ (fazer), a situação vai piorar.",
+     "answers": [
+      "feito"
+     ],
+     "explain": "Fazer → feito."
+    },
+    {
+     "id": "F7",
+     "type": "fix",
+     "prompt": "É preciso estar atento en as queimadas.",
+     "answers": [
+      "É preciso ficar atento às queimadas.",
+      "É preciso estar atento às queimadas."
+     ],
+     "explain": "Atento a + as = às."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Ordena las palabras para formar la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "as",
+      "árvores",
+      "foram",
+      "cortadas",
+      "pela",
+      "empresa"
+     ],
+     "answers": [
+      "As árvores foram cortadas pela empresa."
+     ],
+     "explain": "Ser + participio + agente."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "precisa-se",
+      "de",
+      "voluntários",
+      "para",
+      "limpar",
+      "a",
+      "praia"
+     ],
+     "answers": [
+      "Precisa-se de voluntários para limpar a praia."
+     ],
+     "explain": "Se indeterminado."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "o",
+      "rio",
+      "está",
+      "cada",
+      "vez",
+      "mais",
+      "poluído"
+     ],
+     "answers": [
+      "O rio está cada vez mais poluído."
+     ],
+     "explain": "Estar + participio."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "não",
+      "se",
+      "deve",
+      "jogar",
+      "lixo",
+      "na",
+      "rua"
+     ],
+     "answers": [
+      "Não se deve jogar lixo na rua."
+     ],
+     "explain": "Não + se + verbo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "a",
+      "proteção",
+      "das",
+      "nascentes",
+      "é",
+      "urgente"
+     ],
+     "answers": [
+      "A proteção das nascentes é urgente."
+     ],
+     "explain": "Nominalización."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Coloque as palavras em ordem.",
+     "words": [
+      "muitas",
+      "casas",
+      "ficaram",
+      "alagadas",
+      "com",
+      "a",
+      "chuva"
+     ],
+     "answers": [
+      "Muitas casas ficaram alagadas com a chuva.",
+      "Com a chuva muitas casas ficaram alagadas."
+     ],
+     "explain": "Ficar + participio."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al portugués",
+   "instructions": "Traduce las frases.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "La ley fue aprobada el año pasado.",
+     "answers": [
+      "A lei foi aprovada no ano passado.",
+      "A lei foi aprovada ano passado.",
+      "No ano passado, a lei foi aprovada."
+     ],
+     "explain": "Ser + participio femenino."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Se venden bicicletas usadas.",
+     "answers": [
+      "Vendem-se bicicletas usadas."
+     ],
+     "explain": "Pasiva con se."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Se necesitan voluntarios.",
+     "answers": [
+      "Precisa-se de voluntários."
+     ],
+     "explain": "Precisar de: singular."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "La basura es recogida los lunes.",
+     "answers": [
+      "O lixo é recolhido às segundas.",
+      "O lixo é recolhido às segundas-feiras.",
+      "O lixo é recolhido nas segundas-feiras.",
+      "O lixo é coletado às segundas-feiras.",
+      "O lixo é coletado às segundas.",
+      "O lixo é recolhido na segunda-feira."
+     ],
+     "explain": "Recolher → recolhido."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Tenemos que reducir el desperdicio de agua.",
+     "answers": [
+      "Temos que reduzir o desperdício de água.",
+      "Temos de reduzir o desperdício de água.",
+      "Precisamos reduzir o desperdício de água.",
+      "Nós temos que reduzir o desperdício de água.",
+      "A gente tem que reduzir o desperdício de água."
+     ],
+     "explain": "Ter que + inf."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Las calles quedaron inundadas.",
+     "answers": [
+      "As ruas ficaram alagadas.",
+      "As ruas ficaram inundadas."
+     ],
+     "explain": "Ficar + participio."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Mezcla de la unidad y de las anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "Não acho que a reciclagem ___ suficiente.",
+     "options": [
+      "seja",
+      "é",
+      "será"
+     ],
+     "answer": 0,
+     "explain": "Repaso: opinión negada."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Talvez o governo ___ (criar) novas regras.",
+     "answers": [
+      "crie"
+     ],
+     "explain": "Repaso: talvez + subjuntivo."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Procuramos voluntários que ___ (ter) os sábados livres.",
+     "answers": [
+      "tenham"
+     ],
+     "explain": "Repaso: relativa con subjuntivo."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "A campanha foi ___ (organizar) pela escola.",
+     "answers": [
+      "organizada"
+     ],
+     "explain": "Participio femenino."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "___-se (plantar) árvores todos os anos neste parque. (presente)",
+     "answers": [
+      "Plantam"
+     ],
+     "explain": "Sujeto plural: árvores."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "A ___ dos resíduos deve ser feita em casa.",
+     "options": [
+      "separação",
+      "separo",
+      "separamento"
+     ],
+     "answer": 0,
+     "explain": "Separar → a separação."
+    },
+    {
+     "id": "M7",
+     "type": "fix",
+     "prompt": "Duvido que o problema se resolve sozinho.",
+     "answers": [
+      "Duvido que o problema se resolva sozinho."
+     ],
+     "explain": "Repaso: duvido que + subjuntivo."
+    },
+    {
+     "id": "M8",
+     "type": "choice",
+     "prompt": "Os painéis solares ___ instalados no mês passado.",
+     "options": [
+      "foram",
+      "estiveram sendo",
+      "ficam"
+     ],
+     "answer": 0,
+     "explain": "Pasiva en pasado."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe una nota informativa (180 a 250 palabras) sobre un problema ambiental de tu ciudad: qué pasó, qué lo causa y qué se está haciendo.",
+   "targets": [
+    "voz pasiva",
+    "pasiva con se",
+    "nominalización"
+   ],
+   "checklist": [
+    "Un título",
+    "Al menos tres oraciones en voz pasiva",
+    "Dos usos de se (pasivo o indeterminado)",
+    "Dos nominalizaciones",
+    "Una causa y una consecuencia",
+    "Entre 180 y 250 palabras"
+   ],
+   "model": "Rio volta a receber atenção dos moradores\n\nHá anos o pequeno rio que atravessa o nosso bairro está poluído. Na semana passada, depois de uma chuva forte, várias ruas ficaram alagadas e muitas casas foram invadidas pela água suja. Segundo os vizinhos, a enchente foi provocada principalmente pelo lixo acumulado nas margens e pelo esgoto sem tratamento.\n\nNo sábado, foi organizado um mutirão de limpeza. Sacos de plástico, garrafas, pneus e até um sofá foram retirados da água. O material reciclável foi entregue a uma cooperativa de catadores. A coleta seletiva, porém, ainda não é feita em todas as ruas, o que dificulta a redução do problema.\n\nA prefeitura informou que as obras de saneamento serão iniciadas no próximo semestre. Enquanto isso, precisa-se de voluntários para a plantação de mudas e para a fiscalização das margens. Sabe-se que a recuperação de um rio leva tempo, mas os organizadores acreditam que a participação de todos pode fazer diferença. As inscrições são feitas na associação de moradores, às terças e quintas à noite. Também serão aceitas doações de luvas, sacos e ferramentas."
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe un correo a tus vecinos (180 a 250 palabras) para proponer tres medidas ecológicas en el edificio.",
+   "targets": [
+    "proponer y alertar",
+    "pasiva",
+    "devido a, por causa de"
+   ],
+   "checklist": [
+    "Saludo y motivo",
+    "Tres propuestas concretas",
+    "Una causa con por causa de o devido a",
+    "Dos oraciones en pasiva o con se",
+    "Invitación a participar y despedida",
+    "Entre 180 y 250 palabras"
+   ],
+   "model": "Prezados vizinhos,\n\nEscrevo porque a conta de água do prédio subiu muito e a quantidade de lixo também aumentou. Por causa do desperdício, todos estamos pagando mais, e o meio ambiente é o maior prejudicado. Por isso, gostaria de propor três medidas simples.\n\nPrimeiro, a água da chuva poderia ser recolhida em um reservatório e usada para regar as plantas e lavar a garagem. Segundo, seria bom separar o lixo: podem ser colocadas lixeiras de cores diferentes perto da entrada, e o material reciclável seria entregue a uma cooperativa do bairro. Terceiro, que tal instalar uma composteira no jardim? Os restos de frutas e verduras seriam transformados em adubo.\n\nSei que nem tudo se resolve de um dia para o outro e que algumas mudanças têm custo. Mesmo assim, acredito que o investimento vale a pena. Proponho que as ideias sejam discutidas na próxima reunião, na quinta-feira, às oito da noite. Quem tiver outras sugestões pode enviá-las por mensagem até quarta.\n\nSe as medidas derem resultado, a economia poderá ser usada em outras melhorias. Conto com a participação de vocês. Cada um pode fazer a sua parte!\n\nUm abraço,\nMarcela, apartamento 302"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "O quintal que virou floresta",
+   "intro": "Lee el reportaje y responde.",
+   "paragraphs": [
+    "Quem passa hoje pela Rua das Acácias, num bairro da zona norte de Goiânia, dificilmente imagina que ali havia um terreno cheio de entulho. Durante quase dez anos, sofás velhos, pneus e restos de obra foram jogados no local. Na época das chuvas, a água ficava parada e os mosquitos se multiplicavam. Ligava-se para a prefeitura, fazia-se reclamação, mas pouca coisa mudava. Aos poucos, a rua ganhou má fama: as pessoas mudavam de calçada, e duas casas foram postas à venda.",
+    "A transformação começou quando a professora aposentada Célia Nogueira decidiu plantar três mudas de ipê num canto do terreno. “Pensei que seriam arrancadas na primeira semana”, lembra. Não foram. Alguns vizinhos começaram a regá-las e, em pouco tempo, foi marcado o primeiro mutirão. Em um único domingo, quarenta sacos de lixo foram enchidos e duas caçambas de entulho foram retiradas. Entre os objetos encontrados havia um fogão, três televisores e o para-choque de um carro. Parte do material foi vendida a um ferro-velho, e o dinheiro foi usado para comprar ferramentas.",
+    "A limpeza, porém, era só o começo. A terra estava dura e pobre. Com a orientação de um estudante de agronomia, os moradores montaram composteiras, e as cascas de frutas que antes iam para o aterro passaram a ser transformadas em adubo. Também se instalaram reservatórios para recolher a água da chuva, usada nos meses de seca.",
+    "Hoje, o terreno abriga mais de duzentas árvores, uma horta comunitária e dezenas de espécies de pássaros. Nas tardes de calor, a sombra é disputada por crianças e idosos. Uma medição feita por alunos de uma escola próxima mostrou que o quintal é vários graus mais fresco que o asfalto ao redor. A horta também mudou hábitos: colhem-se alface, couve e temperos, que são divididos entre as famílias que ajudam no cuidado. As crianças, que antes mal reconheciam um pé de mandioca, agora sabem quando cada planta precisa de água. Uma vez por mês, a escola leva uma turma para ter aula ao ar livre. A rua, antes evitada, virou ponto de encontro nos fins de semana.",
+    "Nem tudo está resolvido. O terreno pertence à prefeitura e, até agora, a sua proteção não foi garantida por lei. Teme-se que a área seja vendida no futuro. Por isso, um abaixo-assinado está sendo preparado. “Uma árvore leva anos para crescer e poucos minutos para ser derrubada”, diz Célia. “O que foi construído por tantas mãos não pode desaparecer com uma assinatura.”"
+   ],
+   "glossary": [
+    {
+     "en": "o entulho",
+     "es": "el cascajo, escombro"
+    },
+    {
+     "en": "o ipê",
+     "es": "el guayacán (árbol de flores vistosas)"
+    },
+    {
+     "en": "a muda",
+     "es": "la planta joven, el plantón"
+    },
+    {
+     "en": "regar",
+     "es": "regar"
+    },
+    {
+     "en": "a caçamba",
+     "es": "el contenedor de escombro"
+    },
+    {
+     "en": "o aterro",
+     "es": "el relleno sanitario"
+    },
+    {
+     "en": "o adubo",
+     "es": "el abono"
+    },
+    {
+     "en": "o abaixo-assinado",
+     "es": "la petición con firmas"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "O que havia no terreno antes?",
+     "options": [
+      "Lixo e restos de obra",
+      "Uma escola",
+      "Uma horta abandonada"
+     ],
+     "answer": 0,
+     "explain": "Escombro y basura."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Quem plantou as primeiras mudas?",
+     "options": [
+      "Uma professora aposentada",
+      "Um estudante de agronomia",
+      "Um funcionário da prefeitura"
+     ],
+     "answer": 0,
+     "explain": "Célia Nogueira."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "As primeiras mudas foram arrancadas em uma semana.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "No las arrancaron."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Em que são transformadas as cascas de frutas?",
+     "options": [
+      "Em adubo",
+      "Em energia",
+      "Em papel"
+     ],
+     "answer": 0,
+     "explain": "Abono."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "O terreno agora é mais fresco que o asfalto ao redor.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Varios grados más fresco."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "A área ainda não está protegida por ___.",
+     "answers": [
+      "lei"
+     ],
+     "explain": "Falta protección legal."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Por que se prepara um abaixo-assinado?",
+     "options": [
+      "Porque se teme que a área seja vendida",
+      "Para comprar mais árvores",
+      "Para fechar a horta"
+     ],
+     "answer": 0,
+     "explain": "Temor de venta."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "Se cosechan lechugas.",
+     "answers": [
+      "Colhem-se alfaces.",
+      "Colhe-se alface."
+     ],
+     "explain": "Pasiva con se; o alface/a alface."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Calor demais",
+   "intro": "Escucha a dos vecinos de Teresina hablar del calor.",
+   "lines": [
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Que calor, Camila! Ontem a luz acabou duas vezes no meu prédio."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "No meu também. Dizem que a rede ficou sobrecarregada por causa do ar-condicionado."
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "E com essa seca, a água também está sendo racionada em alguns bairros."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Pois é. Sem falar na fumaça das queimadas. Meu filho não para de tossir."
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Você acha que dá para fazer alguma coisa?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Claro. Na nossa rua vão ser plantadas cinquenta árvores em novembro."
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Sério? Quem organizou isso?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "A associação de moradores. As mudas foram doadas por uma escola."
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "E precisa-se de ajuda?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Muito! Principalmente para regar nos primeiros meses."
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Pode contar comigo. Eu fico responsável pelos sábados."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Ótimo! Vou anotar o seu nome."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "O que aconteceu no prédio de Pedro?",
+     "options": [
+      "A luz acabou duas vezes",
+      "A água inundou a garagem",
+      "Caiu uma árvore"
+     ],
+     "answer": 0,
+     "explain": "Se fue la luz."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Segundo Camila, o que sobrecarregou a rede?",
+     "options": [
+      "O ar-condicionado",
+      "Os painéis solares",
+      "A chuva"
+     ],
+     "answer": 0,
+     "explain": "El aire acondicionado."
+    },
+    {
+     "id": "L3",
+     "type": "gap",
+     "prompt": "O filho de Camila não para de ___ por causa da fumaça.",
+     "answers": [
+      "tossir"
+     ],
+     "explain": "Tossir = toser."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "As árvores serão plantadas em novembro.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "En noviembre."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Quem doou as mudas?",
+     "options": [
+      "Uma escola",
+      "A prefeitura",
+      "Um mercado"
+     ],
+     "answer": 0,
+     "explain": "Una escuela."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "O que Pedro vai fazer?",
+     "options": [
+      "Regar aos sábados",
+      "Comprar as mudas",
+      "Organizar a associação"
+     ],
+     "answer": 0,
+     "explain": "Sábados."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "A água está sendo racionada em alguns bairros.",
+     "answers": [
+      "A água está sendo racionada em alguns bairros."
+     ],
+     "explain": "Pasiva progresiva."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "A rede ficou sobrecarregada.",
+     "answers": [
+      "A rede ficou sobrecarregada."
+     ],
+     "explain": "Ficar + participio."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "As mudas foram doadas por uma escola.",
+     "answers": [
+      "As mudas foram doadas por uma escola."
+     ],
+     "explain": "Ser + participio + agente."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Pode contar comigo.",
+     "answers": [
+      "Pode contar comigo."
+     ],
+     "explain": "Expresión de apoyo."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Explica un problema ambiental de tu región, su causa y su consecuencia.",
+     "questions": [
+      "Qual é o maior problema ambiental onde você mora?",
+      "O que causa esse problema?"
+     ],
+     "model": "Na minha cidade, o maior problema é a falta de água. Ela é causada pela seca, mas também pelo desperdício. Em muitos bairros, a água é distribuída só três dias por semana, e as famílias precisam guardá-la.",
+     "checklist": [
+      "Una oración en pasiva",
+      "Una causa",
+      "Una consecuencia"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Cuenta qué se hace y qué no se hace en tu barrio con la basura.",
+     "questions": [
+      "Como o lixo é recolhido no seu bairro?",
+      "Recicla-se alguma coisa?"
+     ],
+     "model": "No meu bairro, o lixo é recolhido às segundas e quintas. Recicla-se pouco: separam-se as latas e o papelão, mas o vidro vai junto com o lixo comum.",
+     "checklist": [
+      "Dos usos de se",
+      "Una oración con ser + participio",
+      "Vocabulario de ambiente"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Propón una campaña ecológica para tu escuela o trabajo.",
+     "questions": [
+      "Que campanha você organizaria?",
+      "O que seria feito primeiro?"
+     ],
+     "model": "Eu organizaria uma campanha para a redução do plástico. Primeiro, os copos descartáveis seriam retirados. Depois, seria distribuída uma caneca para cada pessoa. Cada um pode fazer a sua parte.",
+     "checklist": [
+      "Una nominalización",
+      "Una pasiva",
+      "Una invitación a actuar"
+     ]
+    }
+   ],
+   "repeat": [
+    "A poluição ameaça a floresta.",
+    "Vendem-se mudas de árvores.",
+    "Precisa-se de voluntários.",
+    "A redução das emissões é urgente.",
+    "As decisões foram tomadas ontem.",
+    "A reciclagem preserva a paisagem."
+   ]
+  }
+ }
+}

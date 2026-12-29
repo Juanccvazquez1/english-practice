@@ -1,0 +1,1429 @@
+{
+ "id": "pt-c1-02",
+ "level": "C1",
+ "n": 2,
+ "title": "Registros",
+ "goals": [
+  "Reconocer las reducciones del habla brasileña.",
+  "Elegir entre você, tu y o senhor según la persona y la región.",
+  "Pasar de construcciones coloquiales a la norma culta y viceversa.",
+  "Pedir y rechazar con distintos grados de cortesía.",
+  "Reconocer gíria frecuente y léxico formal."
+ ],
+ "learn": [
+  {
+   "id": "g-oral",
+   "kind": "grammar",
+   "title": "Las reducciones del habla: tá, tô, pra, cê, né",
+   "html": "<p>En conversación, casi todos los brasileños acortan palabras, sea cual sea su escolaridad. Hay que <strong>reconocerlas</strong>; en un texto formal se escribe la forma completa.</p><table><thead><tr><th>Oral</th><th>Escrito</th><th>Ejemplo oral</th></tr></thead><tbody><tr><td>tá / tô / tava</td><td>está / estou / estava</td><td><em>Tô chegando.</em></td></tr><tr><td>pra / pro / pras / pros</td><td>para / para o / para as / para os</td><td><em>Vou pro trabalho.</em></td></tr><tr><td>cê / cês</td><td>você / vocês</td><td><em>Cê vai?</em></td></tr><tr><td>né?</td><td>não é?</td><td><em>Tá frio, né?</em></td></tr><tr><td>num</td><td>não (antes del verbo)</td><td><em>Num sei.</em></td></tr><tr><td>peraí</td><td>espera aí</td><td><em>Peraí, já volto.</em></td></tr><tr><td>dá pra</td><td>é possível</td><td><em>Dá pra ajudar?</em></td></tr></tbody></table><p><em>Num</em> también es <em>em + um</em> (<em>num minuto</em>): el contexto decide.</p>",
+   "watch": [
+    {
+     "wrong": "Prezado senhor, tô enviando o documento.",
+     "right": "Prezado senhor, estou enviando o documento.",
+     "why": "En un correo formal no se usa tô."
+    },
+    {
+     "wrong": "Vou pra o mercado.",
+     "right": "Vou pro mercado.",
+     "why": "Para + o se reduce a pro (coloquial)."
+    },
+    {
+     "wrong": "Cê pode, por favor, deferir meu requerimento?",
+     "right": "O senhor poderia, por favor, deferir meu requerimento?",
+     "why": "Mezcla de registros."
+    }
+   ]
+  },
+  {
+   "id": "g-trat",
+   "kind": "grammar",
+   "title": "Tratamiento: você, tu, o senhor",
+   "html": "<p><strong>Você</strong> es la forma común en gran parte de Brasil. <strong>Tu</strong> es habitual en el Sur, en el Norte y en partes del Nordeste y de Río, muchas veces con el verbo en 3.ª persona en el habla informal (<em>tu vai</em>). La norma culta pide <em>tu vais</em>.</p><table><thead><tr><th>Situación</th><th>Tratamiento</th><th>Ejemplo</th></tr></thead><tbody><tr><td>amigos, colegas</td><td>você / tu</td><td><em>Você viu o jogo?</em></td></tr><tr><td>personas mayores, clientes</td><td>o senhor / a senhora</td><td><em>A senhora aceita um café?</em></td></tr><tr><td>cartas oficiales</td><td>Vossa Senhoria (+ 3.ª persona)</td><td><em>Vossa Senhoria receberá a resposta.</em></td></tr><tr><td>regional, norma culta</td><td>tu + 2.ª persona</td><td><em>Tu sabes onde fica?</em></td></tr></tbody></table><p>Con <em>o senhor</em> y <em>Vossa Senhoria</em> el verbo va en 3.ª persona. El posesivo es <em>do senhor / da senhora</em> o <em>seu / sua</em>.</p>",
+   "watch": [
+    {
+     "wrong": "Vossa Senhoria sabeis o prazo.",
+     "right": "Vossa Senhoria sabe o prazo.",
+     "why": "Verbo en 3.ª persona."
+    },
+    {
+     "wrong": "O senhor pode me dizer teu nome?",
+     "right": "O senhor pode me dizer o seu nome?",
+     "why": "Con o senhor: seu o do senhor."
+    },
+    {
+     "wrong": "Usted está esperando há muito tempo?",
+     "right": "O senhor está esperando há muito tempo?",
+     "why": "Usted no existe: o senhor o você."
+    }
+   ]
+  },
+  {
+   "id": "g-sintaxe",
+   "kind": "grammar",
+   "title": "Coloquial frente a formal: la gramática cambia",
+   "html": "<p>No solo cambian las palabras: cambian las construcciones.</p><table><thead><tr><th>Coloquial</th><th>Neutro / formal</th><th>Qué cambia</th></tr></thead><tbody><tr><td>A gente vai.</td><td>Nós vamos.</td><td>pronombre</td></tr><tr><td>Tem muita gente.</td><td>Há muitas pessoas.</td><td>haber existencial</td></tr><tr><td>Me passa o sal.</td><td>Passe-me o sal.</td><td>colocación del pronombre</td></tr><tr><td>Eu vi ele ontem.</td><td>Eu o vi ontem.</td><td>objeto directo</td></tr><tr><td>O filme que eu gosto.</td><td>O filme de que gosto.</td><td>preposición ante que</td></tr><tr><td>Cheguei em casa.</td><td>Cheguei a casa.</td><td>regência de chegar</td></tr><tr><td>Se eu ver…</td><td>Se eu vir…</td><td>futuro de subjuntivo de ver</td></tr></tbody></table><p><em>Há</em> y <em>existir</em>: <em>há</em> es invariable (<em>há problemas</em>); <em>existir</em> concuerda (<em>existem problemas</em>).</p>",
+   "watch": [
+    {
+     "wrong": "Haviam muitos candidatos.",
+     "right": "Havia muitos candidatos.",
+     "why": "Haver existencial es invariable."
+    },
+    {
+     "wrong": "Existe várias razões.",
+     "right": "Existem várias razões.",
+     "why": "Existir concuerda."
+    },
+    {
+     "wrong": "Me envie o arquivo, por gentileza. (inicio de una carta formal)",
+     "right": "Envie-me o arquivo, por gentileza.",
+     "why": "En la norma escrita no se inicia la frase con pronombre átono."
+    }
+   ]
+  },
+  {
+   "id": "g-pedido",
+   "kind": "grammar",
+   "title": "Pedir y negarse: de la orden a la cortesía",
+   "html": "<p>Cuanto más formal, más se usan el condicional, el subjuntivo y las fórmulas indirectas.</p><table><thead><tr><th>Grado</th><th>Ejemplo</th></tr></thead><tbody><tr><td>muy informal</td><td><em>Me empresta aí.</em></td></tr><tr><td>informal</td><td><em>Dá pra me emprestar?</em></td></tr><tr><td>neutro</td><td><em>Você pode me emprestar, por favor?</em></td></tr><tr><td>formal</td><td><em>Será que o senhor poderia me emprestar?</em></td></tr><tr><td>muy formal escrito</td><td><em>Solicito a gentileza de que me seja emprestado…</em></td></tr></tbody></table><p>Para negarse con elegancia: <em>Infelizmente, não será possível…</em>, <em>Lamentamos informar que…</em>. Coloquial: <em>Ih, não vai rolar.</em></p>",
+   "watch": [
+    {
+     "wrong": "Solicito que me envia o contrato.",
+     "right": "Solicito que me envie o contrato.",
+     "why": "Solicitar que + subjuntivo."
+    },
+    {
+     "wrong": "Lamentamos de informar.",
+     "right": "Lamentamos informar.",
+     "why": "Sin preposición."
+    },
+    {
+     "wrong": "Seria possível que o senhor assina hoje?",
+     "right": "Seria possível que o senhor assinasse hoje?",
+     "why": "Condicional + imperfeito do subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "v-giria",
+   "kind": "vocab",
+   "title": "Gíria y habla informal",
+   "words": [
+    {
+     "id": "w-cara",
+     "en": "o cara",
+     "es": "el tipo, el chavo",
+     "example": "Aquele cara é muito gente boa."
+    },
+    {
+     "id": "w-legal",
+     "en": "legal",
+     "es": "padre, chido",
+     "example": "Que festa legal!"
+    },
+    {
+     "id": "w-bacana",
+     "en": "bacana",
+     "es": "padre, simpático",
+     "example": "Seu projeto é bacana."
+    },
+    {
+     "id": "w-beleza",
+     "en": "beleza",
+     "es": "va, todo bien",
+     "example": "— Te pego às oito. — Beleza."
+    },
+    {
+     "id": "w-valeu",
+     "en": "valeu",
+     "es": "gracias, va",
+     "example": "Valeu pela ajuda!"
+    },
+    {
+     "id": "w-grana",
+     "en": "a grana",
+     "es": "la lana (dinero)",
+     "example": "Tô sem grana este mês."
+    },
+    {
+     "id": "w-rolar",
+     "en": "rolar",
+     "es": "darse, pasar",
+     "example": "Vai rolar um churrasco."
+    },
+    {
+     "id": "w-chato",
+     "en": "chato",
+     "es": "pesado, molesto",
+     "example": "Que reunião chata!"
+    },
+    {
+     "id": "w-mico",
+     "en": "pagar mico",
+     "es": "hacer el ridículo",
+     "example": "Paguei o maior mico."
+    },
+    {
+     "id": "w-treco",
+     "en": "o treco",
+     "es": "la cosa, el chisme",
+     "example": "Me passa aquele treco."
+    },
+    {
+     "id": "w-moleza",
+     "en": "a moleza",
+     "es": "cosa fácil",
+     "example": "A prova foi moleza."
+    },
+    {
+     "id": "w-bora",
+     "en": "bora",
+     "es": "vámonos, órale",
+     "example": "Bora almoçar?"
+    },
+    {
+     "id": "w-saco",
+     "en": "que saco",
+     "es": "qué fastidio",
+     "example": "Que saco, perdi o ônibus."
+    }
+   ]
+  },
+  {
+   "id": "v-formal",
+   "kind": "vocab",
+   "title": "Léxico formal",
+   "words": [
+    {
+     "id": "w-solicitar",
+     "en": "solicitar",
+     "es": "solicitar",
+     "example": "Solicito o envio da segunda via."
+    },
+    {
+     "id": "w-informar",
+     "en": "comunicar",
+     "es": "comunicar",
+     "example": "Comunicamos a alteração do horário."
+    },
+    {
+     "id": "w-anexo",
+     "en": "em anexo",
+     "es": "adjunto",
+     "example": "Segue em anexo o relatório."
+    },
+    {
+     "id": "w-prazo",
+     "en": "o prazo",
+     "es": "el plazo",
+     "example": "O prazo termina na sexta."
+    },
+    {
+     "id": "w-requerimento",
+     "en": "o requerimento",
+     "es": "la solicitud formal",
+     "example": "Protocolei um requerimento."
+    },
+    {
+     "id": "w-deferir",
+     "en": "deferir",
+     "es": "conceder (una petición)",
+     "example": "O pedido foi deferido."
+    },
+    {
+     "id": "w-indeferir",
+     "en": "indeferir",
+     "es": "denegar",
+     "example": "O recurso foi indeferido."
+    },
+    {
+     "id": "w-outrossim",
+     "en": "ademais",
+     "es": "además",
+     "example": "Ademais, o imóvel precisa de reparos."
+    },
+    {
+     "id": "w-mediante",
+     "en": "mediante",
+     "es": "mediante",
+     "example": "A entrada é permitida mediante inscrição."
+    },
+    {
+     "id": "w-referente",
+     "en": "referente a",
+     "es": "referente a",
+     "example": "Escrevo referente ao contrato."
+    },
+    {
+     "id": "w-providencias",
+     "en": "tomar providências",
+     "es": "tomar medidas",
+     "example": "Pedimos que tomem providências."
+    },
+    {
+     "id": "w-cordialmente",
+     "en": "cordialmente",
+     "es": "cordialmente",
+     "example": "Cordialmente, a direção."
+    },
+    {
+     "id": "w-obsequio",
+     "en": "a gentileza",
+     "es": "el favor, la amabilidad",
+     "example": "Peço a gentileza de confirmar."
+    }
+   ]
+  },
+  {
+   "id": "e-registro",
+   "kind": "expressions",
+   "title": "Una misma idea en tres registros",
+   "html": "<table><thead><tr><th>Informal</th><th>Neutro</th><th>Formal</th></tr></thead><tbody><tr><td><em>E aí, beleza?</em></td><td><em>Oi, tudo bem?</em></td><td><em>Prezado senhor,</em></td></tr><tr><td><em>Foi mal.</em></td><td><em>Desculpe.</em></td><td><em>Peço desculpas pelo transtorno.</em></td></tr><tr><td><em>Valeu!</em></td><td><em>Muito obrigado.</em></td><td><em>Agradeço a atenção.</em></td></tr><tr><td><em>Falou, até.</em></td><td><em>Até logo.</em></td><td><em>Atenciosamente,</em></td></tr><tr><td><em>Não vai rolar.</em></td><td><em>Não vai dar.</em></td><td><em>Não será possível.</em></td></tr></tbody></table>"
+  },
+  {
+   "id": "s-oral",
+   "kind": "strategy",
+   "title": "Cómo suena el habla rápida",
+   "html": "<p>Para entender audios espontáneos, escucha grupos de palabras, no palabras sueltas.</p><table><thead><tr><th>Se escribe</th><th>Suele sonar</th><th>Nota</th></tr></thead><tbody><tr><td>o que é que</td><td>«ukié-ki»</td><td>pregunta muy común</td></tr><tr><td>você está</td><td>«cê tá»</td><td>dos reducciones</td></tr><tr><td>para o</td><td>«pru»</td><td>escrito coloquial: pro</td></tr><tr><td>estou esperando</td><td>«tôis-perando»</td><td>las vocales se unen</td></tr><tr><td>falar, comer</td><td>«falá, comê»</td><td>la r final del infinitivo casi desaparece</td></tr><tr><td>falando</td><td>«falano» (regional)</td><td>la d puede perderse</td></tr></tbody></table><p>Las reducciones se reconocen; no hace falta imitarlas todas. Lo más seguro para ti en situaciones nuevas es un registro neutro.</p>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Del habla a la escritura",
+   "instructions": "Escribe la forma completa o reconoce la reducción.",
+   "topic": "g-oral",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Forma escrita de «tô»: Eu ___ saindo agora.",
+     "answers": [
+      "estou"
+     ],
+     "explain": "Tô = estou."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "Forma escrita de «cê»: ___ pode repetir?",
+     "answers": [
+      "Você"
+     ],
+     "explain": "Cê = você."
+    },
+    {
+     "id": "A3",
+     "type": "choice",
+     "prompt": "«Vou pro centro» significa:",
+     "options": [
+      "Vou para o centro.",
+      "Vou pelo centro.",
+      "Vou no centro."
+     ],
+     "answer": 0,
+     "explain": "Pro = para o."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Forma coloquial de «não é»: Tá calor, ___?",
+     "answers": [
+      "né"
+     ],
+     "explain": "Né."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "En «Num vi nada», num significa:",
+     "options": [
+      "não",
+      "em um",
+      "nunca"
+     ],
+     "answer": 0,
+     "explain": "Antes del verbo es não."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "«Dá pra fechar a janela?» equivale a:",
+     "options": [
+      "É possível fechar a janela?",
+      "Você vai dar a janela?",
+      "Para que fechar a janela?"
+     ],
+     "answer": 0,
+     "explain": "Dá pra = é possível."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "Prezados, tamos à disposição.",
+     "answers": [
+      "Prezados, estamos à disposição."
+     ],
+     "explain": "Registro formal: forma completa."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Tratamientos",
+   "instructions": "Completa o elige.",
+   "topic": "g-trat",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "A una clienta de 70 años le dices:",
+     "options": [
+      "A senhora deseja mais alguma coisa?",
+      "Cê quer mais alguma coisa?",
+      "Tu quer mais alguma coisa?"
+     ],
+     "answer": 0,
+     "explain": "Cortesía con a senhora."
+    },
+    {
+     "id": "B2",
+     "type": "gap",
+     "prompt": "O senhor ___ (poder) assinar aqui, por favor?",
+     "answers": [
+      "pode",
+      "poderia"
+     ],
+     "explain": "3.ª persona."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "Vossa Senhoria ___ a resposta em dez dias.",
+     "options": [
+      "receberá",
+      "recebereis",
+      "receberás"
+     ],
+     "answer": 0,
+     "explain": "3.ª persona."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "Norma culta: Tu ___ (saber) onde fica a rodoviária?",
+     "answers": [
+      "sabes"
+     ],
+     "explain": "Tu + 2.ª persona."
+    },
+    {
+     "id": "B5",
+     "type": "fix",
+     "prompt": "O senhor esqueceu teu guarda-chuva.",
+     "answers": [
+      "O senhor esqueceu o seu guarda-chuva.",
+      "O senhor esqueceu seu guarda-chuva.",
+      "O senhor esqueceu o guarda-chuva do senhor."
+     ],
+     "explain": "Posesivo de 3.ª persona."
+    },
+    {
+     "id": "B6",
+     "type": "choice",
+     "prompt": "«Tu vai na festa?» es:",
+     "options": [
+      "habla informal regional",
+      "norma culta escrita",
+      "un error de extranjero"
+     ],
+     "answer": 0,
+     "explain": "Tu con verbo en 3.ª en el habla."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Coloquial y formal",
+   "instructions": "Pasa a la norma culta o completa.",
+   "topic": "g-sintaxe",
+   "items": [
+    {
+     "id": "C1",
+     "type": "fix",
+     "prompt": "Haviam muitas dúvidas.",
+     "answers": [
+      "Havia muitas dúvidas."
+     ],
+     "explain": "Haver existencial: singular."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "___ (existir, presente) várias soluções.",
+     "answers": [
+      "Existem"
+     ],
+     "explain": "Existir concuerda."
+    },
+    {
+     "id": "C3",
+     "type": "fix",
+     "prompt": "Eu vi ele na reunião. (norma culta)",
+     "answers": [
+      "Eu o vi na reunião.",
+      "Vi-o na reunião."
+     ],
+     "explain": "Objeto directo: o."
+    },
+    {
+     "id": "C4",
+     "type": "choice",
+     "prompt": "En registro formal escrito:",
+     "options": [
+      "O autor de que mais gosto.",
+      "O autor que eu mais gosto.",
+      "O autor que mais gosto de."
+     ],
+     "answer": 0,
+     "explain": "Gostar de + que."
+    },
+    {
+     "id": "C5",
+     "type": "gap",
+     "prompt": "Formal: Se eu o ___ (ver), darei o recado.",
+     "answers": [
+      "vir"
+     ],
+     "explain": "Futuro de subjuntivo de ver: vir."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Me informe o número do protocolo. (inicio de carta formal)",
+     "answers": [
+      "Informe-me o número do protocolo."
+     ],
+     "explain": "No se inicia con pronombre átono."
+    },
+    {
+     "id": "C7",
+     "type": "choice",
+     "prompt": "Forma neutra de «A gente precisa conversar»:",
+     "options": [
+      "Nós precisamos conversar.",
+      "A gente precisamos conversar.",
+      "Nós precisa conversar."
+     ],
+     "answer": 0,
+     "explain": "Nós + 1.ª plural."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Pedir con cortesía",
+   "instructions": "Completa o corrige.",
+   "topic": "g-pedido",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Solicito que o senhor ___ (enviar) o comprovante.",
+     "answers": [
+      "envie"
+     ],
+     "explain": "Solicitar que + subjuntivo."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "Seria possível que a senhora ___ (vir) amanhã?",
+     "answers": [
+      "viesse"
+     ],
+     "explain": "Condicional + imperfeito do subjuntivo."
+    },
+    {
+     "id": "D3",
+     "type": "choice",
+     "prompt": "La petición más formal es:",
+     "options": [
+      "Solicito a gentileza de confirmar o horário.",
+      "Confirma aí o horário.",
+      "Dá pra confirmar o horário?"
+     ],
+     "answer": 0,
+     "explain": "Fórmula escrita."
+    },
+    {
+     "id": "D4",
+     "type": "fix",
+     "prompt": "Lamentamos de informar que a vaga foi preenchida.",
+     "answers": [
+      "Lamentamos informar que a vaga foi preenchida."
+     ],
+     "explain": "Sin preposición."
+    },
+    {
+     "id": "D5",
+     "type": "choice",
+     "prompt": "A un amigo, para rechazar:",
+     "options": [
+      "Ih, hoje não vai rolar.",
+      "Lamentamos informar a impossibilidade.",
+      "Indefiro o convite."
+     ],
+     "answer": 0,
+     "explain": "Registro informal."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Será que o senhor ___ (poder, condicional) me ajudar?",
+     "answers": [
+      "poderia"
+     ],
+     "explain": "Condicional de cortesía."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Gíria",
+   "instructions": "Elige o completa.",
+   "topic": "v-giria",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "«Tô sem grana» significa que no tengo:",
+     "options": [
+      "dinero",
+      "tiempo",
+      "ganas"
+     ],
+     "answer": 0,
+     "explain": "Grana = dinheiro."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "«A prova foi moleza»: la prueba fue…",
+     "options": [
+      "fácil",
+      "aburrida",
+      "larga"
+     ],
+     "answer": 0,
+     "explain": "Moleza = fácil."
+    },
+    {
+     "id": "E3",
+     "type": "gap",
+     "prompt": "Caí na frente de todo mundo. Paguei o maior ___!",
+     "answers": [
+      "mico"
+     ],
+     "explain": "Pagar mico."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "«Vai rolar um churrasco»:",
+     "options": [
+      "Va a haber una carne asada.",
+      "Alguien va a rodar.",
+      "Se canceló la comida."
+     ],
+     "answer": 0,
+     "explain": "Rolar = acontecer."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Que ___! O elevador quebrou de novo.",
+     "answers": [
+      "saco"
+     ],
+     "explain": "Que saco."
+    },
+    {
+     "id": "E6",
+     "type": "fix",
+     "prompt": "Ele é um cara muito padre.",
+     "answers": [
+      "Ele é um cara muito legal.",
+      "Ele é um cara muito bacana."
+     ],
+     "explain": "Padre = sacerdote; usa legal o bacana."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Léxico formal",
+   "instructions": "Completa con la palabra formal.",
+   "topic": "v-formal",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Segue em ___ o documento solicitado.",
+     "answers": [
+      "anexo"
+     ],
+     "explain": "Em anexo."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "O pedido foi aceito, ou seja, foi ___.",
+     "options": [
+      "deferido",
+      "indeferido",
+      "protocolado"
+     ],
+     "answer": 0,
+     "explain": "Deferir = conceder."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Escrevo ___ ao contrato assinado em março.",
+     "answers": [
+      "referente"
+     ],
+     "explain": "Referente a."
+    },
+    {
+     "id": "F4",
+     "type": "choice",
+     "prompt": "A inscrição é feita ___ pagamento de uma taxa.",
+     "options": [
+      "mediante",
+      "referente",
+      "ademais"
+     ],
+     "answer": 0,
+     "explain": "Mediante."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "Pedimos que sejam tomadas as devidas ___.",
+     "answers": [
+      "providências"
+     ],
+     "explain": "Tomar providências."
+    },
+    {
+     "id": "F6",
+     "type": "translate",
+     "prompt": "El plazo termina el viernes.",
+     "answers": [
+      "O prazo termina na sexta-feira.",
+      "O prazo termina na sexta.",
+      "O prazo acaba na sexta-feira.",
+      "O prazo acaba na sexta.",
+      "O prazo encerra na sexta-feira.",
+      "O prazo se encerra na sexta-feira."
+     ],
+     "explain": "O prazo."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena la oración",
+   "instructions": "Ordena las palabras.",
+   "topic": "g-pedido",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "poderia",
+      "senhor",
+      "o",
+      "repetir",
+      "me"
+     ],
+     "answers": [
+      "O senhor poderia me repetir?",
+      "O senhor me poderia repetir?",
+      "Poderia me repetir o senhor?"
+     ],
+     "explain": "Pedido formal."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "que",
+      "solicito",
+      "resposta",
+      "envie",
+      "uma",
+      "me"
+     ],
+     "answers": [
+      "Solicito que me envie uma resposta."
+     ],
+     "explain": "Solicitar que + subjuntivo."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "pra",
+      "dá",
+      "esperar",
+      "um",
+      "pouco"
+     ],
+     "answers": [
+      "Dá pra esperar um pouco?"
+     ],
+     "explain": "Pedido informal."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "anexo",
+      "segue",
+      "o",
+      "em",
+      "relatório"
+     ],
+     "answers": [
+      "Segue em anexo o relatório.",
+      "O relatório segue em anexo.",
+      "Segue o relatório em anexo."
+     ],
+     "explain": "Fórmula de correo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "gente",
+      "a",
+      "falar",
+      "precisa",
+      "com",
+      "você"
+     ],
+     "answers": [
+      "A gente precisa falar com você."
+     ],
+     "explain": "A gente + singular."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena",
+     "words": [
+      "informamos",
+      "adiada",
+      "que",
+      "foi",
+      "reunião",
+      "a"
+     ],
+     "answers": [
+      "Informamos que a reunião foi adiada."
+     ],
+     "explain": "Voz pasiva formal."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Traduce cuidando el registro.",
+   "topic": "g-sintaxe",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Hay muchas razones para dudar. (formal)",
+     "answers": [
+      "Há muitas razões para duvidar.",
+      "Existem muitas razões para duvidar.",
+      "Há muitos motivos para duvidar.",
+      "Existem muitos motivos para duvidar."
+     ],
+     "explain": "Há / existem."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "No lo conozco. (norma culta, sobre un hombre)",
+     "answers": [
+      "Não o conheço.",
+      "Eu não o conheço."
+     ],
+     "explain": "Próclise con não."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Adjunto le envío mi currículum. (formal)",
+     "answers": [
+      "Segue em anexo o meu currículo.",
+      "Segue em anexo meu currículo.",
+      "Envio em anexo o meu currículo.",
+      "Envio em anexo meu currículo.",
+      "Envio-lhe em anexo o meu currículo.",
+      "Envio-lhe em anexo meu currículo.",
+      "Segue anexo o meu currículo."
+     ],
+     "explain": "Em anexo."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "¿Me prestas tu pluma? (neutro, con você)",
+     "answers": [
+      "Você me empresta a sua caneta?",
+      "Você me empresta sua caneta?",
+      "Me empresta a sua caneta?",
+      "Me empresta sua caneta?",
+      "Você pode me emprestar a sua caneta?",
+      "Você pode me emprestar sua caneta?"
+     ],
+     "explain": "Emprestar = prestar."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Disculpe las molestias. (formal)",
+     "answers": [
+      "Peço desculpas pelo transtorno.",
+      "Peço desculpas pelos transtornos.",
+      "Desculpe o transtorno.",
+      "Desculpe os transtornos.",
+      "Desculpe pelo transtorno."
+     ],
+     "explain": "Transtorno."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "La película que me gusta está en cartelera. (formal)",
+     "answers": [
+      "O filme de que gosto está em cartaz.",
+      "O filme de que eu gosto está em cartaz."
+     ],
+     "explain": "Preposición antes de que."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Unidad y repaso de la unidad 1.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "É possível que o e-mail ___ (ir) para a caixa de spam.",
+     "answers": [
+      "tenha ido"
+     ],
+     "explain": "Perfeito do subjuntivo."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Ela não respondeu: ___ (dever, esquecer).",
+     "answers": [
+      "deve ter esquecido"
+     ],
+     "explain": "Deve ter + participio."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "Talvez o senhor ___ razão.",
+     "options": [
+      "tenha",
+      "tem",
+      "terá"
+     ],
+     "answer": 0,
+     "explain": "Talvez + subjuntivo."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "Forma formal de «Valeu pela ajuda»:",
+     "options": [
+      "Agradeço a colaboração.",
+      "Falou, cara.",
+      "Beleza, mano."
+     ],
+     "answer": 0,
+     "explain": "Registro formal."
+    },
+    {
+     "id": "M5",
+     "type": "fix",
+     "prompt": "Posso estar enganado, mas acho que o prazo haya vencido.",
+     "answers": [
+      "Posso estar enganado, mas acho que o prazo venceu.",
+      "Posso estar enganado, mas acho que o prazo já venceu."
+     ],
+     "explain": "Acho que + indicativo."
+    },
+    {
+     "id": "M6",
+     "type": "gap",
+     "prompt": "Se o senhor ___ (querer), podemos remarcar.",
+     "answers": [
+      "quiser"
+     ],
+     "explain": "Futuro de subjuntivo."
+    },
+    {
+     "id": "M7",
+     "type": "choice",
+     "prompt": "___ que ele entendeu, pelo jeito como respondeu: «Beleza».",
+     "options": [
+      "Vai ver",
+      "Duvido",
+      "Tomara"
+     ],
+     "answer": 0,
+     "explain": "Vai ver que + indicativo (coloquial)."
+    },
+    {
+     "id": "M8",
+     "type": "translate",
+     "prompt": "Es probable que ya hayan recibido la solicitud.",
+     "answers": [
+      "É provável que já tenham recebido o requerimento.",
+      "É provável que já tenham recebido o pedido.",
+      "É provável que já tenham recebido a solicitação.",
+      "É provável que eles já tenham recebido o pedido.",
+      "É provável que eles já tenham recebido a solicitação.",
+      "É provável que eles já tenham recebido o requerimento."
+     ],
+     "explain": "Tenham recebido."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Tu edificio lleva tres semanas sin elevador. Escribe una carta formal (250–350 palabras) a la administración exponiendo el problema y pidiendo medidas.",
+   "targets": [
+    "registro formal",
+    "fórmulas de petición",
+    "conectores"
+   ],
+   "checklist": [
+    "Vocativo y despedida formales",
+    "Ninguna reducción oral ni gíria",
+    "Al menos dos peticiones corteses (solicito que + subjuntivo, peço a gentileza de)",
+    "Haver o existir bien usados",
+    "Entre 250 y 350 palabras"
+   ],
+   "model": "Prezado Senhor Administrador,\n\nEscrevo, na qualidade de moradora do apartamento 52 do Edifício Jacarandá, para comunicar a situação em que nos encontramos há três semanas, desde que o elevador social deixou de funcionar.\n\nComo o senhor certamente sabe, o prédio tem oito andares e nele vivem várias pessoas idosas, além de famílias com crianças pequenas. Há moradores que, desde então, praticamente não saem de casa. A senhora do sexto andar, por exemplo, precisou cancelar duas consultas médicas por não conseguir descer as escadas. Trata-se, portanto, não apenas de um incômodo, mas de um problema de acesso e de segurança.\n\nNo dia 3 deste mês, fomos informados de que a peça necessária seria entregue em cinco dias úteis. O prazo venceu e, até o momento, não recebemos nenhum esclarecimento. Compreendemos que possa ter havido dificuldades com o fornecedor; contudo, a ausência de informações tem gerado apreensão e desconfiança.\n\nDiante do exposto, solicito que a administração apresente, até sexta-feira, um cronograma atualizado do conserto. Peço também a gentileza de que seja providenciado, em caráter provisório, um funcionário que possa auxiliar os moradores com compras e volumes pesados. Caso o atual fornecedor não tenha condições de cumprir o serviço, sugerimos que se consultem outras empresas.\n\nSegue em anexo a lista de assinaturas dos condôminos que apoiam este pedido. Ressalto que os moradores sempre pagaram as taxas em dia, inclusive a parcela extra destinada à manutenção, e é natural que esperem um serviço à altura. Permaneço à disposição para uma reunião, no horário que lhe for mais conveniente, e agradeço desde já a atenção dispensada.\n\nAtenciosamente,\nCamila Andrade"
+  },
+  {
+   "id": "W2",
+   "prompt": "Ahora cuenta el mismo problema del elevador en un mensaje (250–350 palabras) a un amigo cercano, con registro coloquial.",
+   "targets": [
+    "registro informal",
+    "gíria",
+    "reducciones"
+   ],
+   "checklist": [
+    "Saludo y despedida informales",
+    "Al menos cuatro expresiones de gíria (grana, saco, rolar, mico, bora…)",
+    "Al menos tres reducciones (tô, tá, pra, né)",
+    "El mismo problema, con tono personal",
+    "Entre 250 y 350 palabras"
+   ],
+   "model": "E aí, Thiago, beleza?\n\nCara, cê não faz ideia do que tá acontecendo aqui no prédio. O elevador pifou faz três semanas e até agora nada. Três semanas! Eu moro no quinto andar, né, então já viu: tô ficando com perna de atleta sem pagar academia.\n\nOntem foi o pior. Fui no mercado, gastei uma grana e só na porta lembrei que tinha que subir aquilo tudo carregando sacola. No terceiro andar, a sacola rasgou e foi laranja rolando escada abaixo. Paguei o maior mico, porque o vizinho novo, aquele bonitinho do 31, viu tudo. Ele até ajudou, mas eu queria era sumir.\n\nO pior é a dona Cida, do sexto. A coitada não consegue descer, perdeu consulta e tudo. Aí já não é só chatice, é sério mesmo. A gente tá se revezando pra levar as compras dela.\n\nA tal da administração diz que tá esperando uma peça. Sei não, viu? Tenho lá minhas dúvidas. Pra mim, é que não querem gastar. Mandei uma carta toda chique, cheia de \"solicito\" e \"atenciosamente\", cê ia rir. Se não resolverem até sexta, vai rolar uma reunião e o bicho vai pegar.\n\nMas e você, como é que tá? Faz um tempão que a gente não se vê. Bora marcar um açaí no sábado? Só tem uma condição: tem que ser na sua casa, porque eu não vou descer essa escada à toa, não. Brincadeira! Eu vou, vai.\n\nAh, e se o seu primo ainda mexe com conserto de elevador, me passa o contato, vai. Vai que ele resolve esse treco em uma tarde e eu viro a heroína do prédio.\n\nMe fala se dá pra você.\n\nBeijo, falou!\nCami"
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Uma língua, muitas roupas",
+   "intro": "Lee el artículo sobre registros y contesta.",
+   "paragraphs": [
+    "Quem chega ao Brasil depois de estudar português em casa costuma levar um susto na primeira semana. Os livros ensinaram frases inteiras e bem comportadas; na padaria, porém, o atendente pergunta «vai querer o quê?» tão depressa que a frase parece uma única palavra. Não se trata de descuido nem de falta de instrução. O mesmo atendente, se tivesse de redigir um requerimento à prefeitura, provavelmente escolheria termos que jamais usaria no balcão. Cada falante dispõe de várias maneiras de dizer a mesma coisa e passa de uma para outra quase sem perceber.",
+    "A professora Mariana Teixeira, que há vinte anos dá aulas em Porto Alegre, costuma comparar os registros a um guarda-roupa. «Ninguém vai à praia de terno nem a uma audiência de chinelo», diz. «O problema não é a roupa em si, é a ocasião.» Para ela, o erro mais comum dos estrangeiros avançados não é gramatical. É usar uma gíria recém-aprendida numa reunião de trabalho ou, ao contrário, falar com os amigos como se lessem um contrato.",
+    "As diferenças regionais complicam um pouco o quadro. Em Porto Alegre e em Belém, o «tu» faz parte do cotidiano; em São Paulo, pode soar como marca de fora. No interior de Minas, o tratamento «o senhor» para os mais velhos continua firme, até entre pais e filhos em algumas famílias, enquanto em muitas capitais um jovem chamado de «senhor» talvez se sinta envelhecido de repente. Não há, portanto, uma tabela que resolva tudo. Convém observar como as pessoas se tratam antes de escolher.",
+    "A internet acrescentou mais uma camada. Nas mensagens, «você» vira «vc», «também» vira «tb» e uma risada se escreve com uma fileira de letras k. Há quem veja nisso uma ameaça ao idioma. A professora discorda: os mesmos alunos que abreviam tudo no celular sabem, em geral, que não podem fazer o mesmo numa redação. O que lhes falta, muitas vezes, não é a capacidade de distinguir, mas contato com textos formais suficientes para que o registro culto soe natural.",
+    "E o que fazer enquanto o ouvido não se acostuma? A recomendação é simples. Na dúvida, fique no meio do caminho: um português claro, cordial, sem gíria e sem palavras solenes. Depois, aos poucos, vale a pena imitar quem está à sua volta. Se os colegas dizem «bora almoçar», experimente. Se o cliente escreve «Prezados», responda à altura. Aprender um idioma, no fim das contas, é também aprender quando cada roupa cai bem.",
+    "Vale lembrar que a formalidade não se confunde com complicação. Muitos brasileiros, quando precisam escrever a um órgão público, enchem o texto de palavras pomposas e frases intermináveis, convencidos de que assim serão levados mais a sério. O resultado costuma ser o oposto: o leitor se perde e o pedido fica em segundo plano. Um bom texto formal é respeitoso, preciso e direto. Pode dizer «solicito» em vez de «quero», mas não precisa dar três voltas para chegar ao assunto. A clareza, nesse caso, também é uma forma de cortesia.",
+    "A professora faz ainda um alerta. Algumas expressões envelhecem depressa, e nada denuncia mais um visitante do que uma gíria que ninguém usa há décadas. Por isso, antes de repetir o que ouviu numa novela antiga, pergunte a um amigo. Ele provavelmente vai rir, mas depois explica."
+   ],
+   "glossary": [
+    {
+     "en": "o balcão",
+     "es": "el mostrador"
+    },
+    {
+     "en": "redigir",
+     "es": "redactar"
+    },
+    {
+     "en": "o terno",
+     "es": "el traje"
+    },
+    {
+     "en": "o chinelo",
+     "es": "la chancla"
+    },
+    {
+     "en": "soar",
+     "es": "sonar"
+    },
+    {
+     "en": "a fileira",
+     "es": "la hilera"
+    },
+    {
+     "en": "à altura",
+     "es": "al mismo nivel"
+    },
+    {
+     "en": "no fim das contas",
+     "es": "a fin de cuentas"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "¿Según el texto, por qué el empleado habla rápido y reducido?",
+     "options": [
+      "Porque cada hablante cambia de registro según la situación.",
+      "Porque no tiene estudios.",
+      "Porque el cliente es extranjero."
+     ],
+     "answer": 0,
+     "explain": "Não é falta de instrução."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Com o que a professora compara os registros?",
+     "options": [
+      "Com um guarda-roupa.",
+      "Com uma receita.",
+      "Com um mapa."
+     ],
+     "answer": 0,
+     "explain": "A un guarda-roupa."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Para a professora, o erro mais comum dos estrangeiros avançados é gramatical.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "É de registro."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "Em Porto Alegre, o «tu» é de uso cotidiano.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Faz parte do cotidiano."
+    },
+    {
+     "id": "R5",
+     "type": "gap",
+     "prompt": "Nas mensagens, «também» vira «___».",
+     "answers": [
+      "tb"
+     ],
+     "explain": "Abreviatura."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "O que o texto aconselha em caso de dúvida?",
+     "options": [
+      "Usar um registro intermediário, claro e cordial.",
+      "Usar gíria para parecer natural.",
+      "Falar o mais formal possível."
+     ],
+     "answer": 0,
+     "explain": "Fique no meio do caminho."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "O que falta a muitos alunos, segundo a professora?",
+     "options": [
+      "Contato com textos formais.",
+      "Capacidade de distinguir registros.",
+      "Um celular melhor."
+     ],
+     "answer": 0,
+     "explain": "Contato com textos formais."
+    },
+    {
+     "id": "R8",
+     "type": "translate",
+     "prompt": "Ella no está de acuerdo.",
+     "answers": [
+      "Ela discorda.",
+      "Ela não concorda.",
+      "Ela não está de acordo."
+     ],
+     "explain": "Discordar."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Dois telefonemas",
+   "intro": "Camila habla primero con su jefe y luego con una amiga. Escucha cómo cambia.",
+   "lines": [
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Bom dia, senhor Álvaro. Aqui é a Camila, do financeiro. O senhor teria um minuto?"
+    },
+    {
+     "who": "Álvaro",
+     "voice": "rounded",
+     "text": "Claro, Camila. Pode falar."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Gostaria de saber se seria possível adiar a entrega do relatório para segunda-feira."
+    },
+    {
+     "who": "Álvaro",
+     "voice": "rounded",
+     "text": "Houve algum problema?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Ainda não recebemos os dados de uma das filiais, e prefiro não apresentar números incompletos."
+    },
+    {
+     "who": "Álvaro",
+     "voice": "rounded",
+     "text": "Entendo. Pode ser segunda, mas peço que me envie uma versão preliminar na sexta."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Perfeitamente. Agradeço a compreensão."
+    },
+    {
+     "who": "Beatriz",
+     "voice": "buttery",
+     "text": "Alô? Cami, e aí? Cê sumiu!"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Bia, tô atolada de trabalho, menina. Mas consegui empurrar o relatório pra segunda!"
+    },
+    {
+     "who": "Beatriz",
+     "voice": "buttery",
+     "text": "Mentira! O seu chefe deixou?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Deixou, mas quer uma prévia na sexta. Então hoje não vai rolar o cinema, tá?"
+    },
+    {
+     "who": "Beatriz",
+     "voice": "buttery",
+     "text": "Ah, que saco. Beleza, fica pra sábado. Mas você paga a pipoca."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "O que Camila pede ao chefe?",
+     "options": [
+      "Adiar a entrega do relatório.",
+      "Um dia de folga.",
+      "Mudar de setor."
+     ],
+     "answer": 0,
+     "explain": "Adiar para segunda."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Por que ela precisa de mais tempo?",
+     "options": [
+      "Faltam os dados de uma filial.",
+      "Está doente.",
+      "O computador quebrou."
+     ],
+     "answer": 0,
+     "explain": "Dados de uma filial."
+    },
+    {
+     "id": "L3",
+     "type": "gap",
+     "prompt": "O chefe pede uma versão ___ na sexta.",
+     "answers": [
+      "preliminar"
+     ],
+     "explain": "Versão preliminar."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Como Camila trata o chefe?",
+     "options": [
+      "Por «o senhor».",
+      "Por «tu».",
+      "Por «cê»."
+     ],
+     "answer": 0,
+     "explain": "Registro formal."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Camila vai ao cinema hoje.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Hoje não vai rolar."
+    },
+    {
+     "id": "L6",
+     "type": "choice",
+     "prompt": "Quem vai pagar a pipoca?",
+     "options": [
+      "Camila.",
+      "Beatriz.",
+      "O senhor Álvaro."
+     ],
+     "answer": 0,
+     "explain": "Você paga a pipoca."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "O senhor teria um minuto?",
+     "answers": [
+      "O senhor teria um minuto?"
+     ],
+     "explain": "Pedido formal con condicional."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Agradeço a compreensão.",
+     "answers": [
+      "Agradeço a compreensão."
+     ],
+     "explain": "Fórmula formal."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Tô atolada de trabalho.",
+     "answers": [
+      "Tô atolada de trabalho."
+     ],
+     "explain": "Tô = estou."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Hoje não vai rolar o cinema.",
+     "answers": [
+      "Hoje não vai rolar o cinema."
+     ],
+     "explain": "Rolar = acontecer."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Pide a una directora, con registro formal, cambiar la fecha de una cita.",
+     "questions": [
+      "Bom dia. Em que posso ajudar?",
+      "O senhor ou a senhora tem outra data em mente?"
+     ],
+     "model": "Bom dia, professora. Gostaria de saber se seria possível remarcar a nossa reunião. Surgiu um compromisso inadiável na terça. A senhora teria disponibilidade na quinta à tarde?",
+     "checklist": [
+      "Saludo formal",
+      "Condicional para pedir",
+      "Sin reducciones orales"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Ahora invita a un amigo a salir, con registro coloquial.",
+     "questions": [
+      "E aí, o que cê vai fazer no sábado?",
+      "Bora?"
+     ],
+     "model": "E aí, beleza? Tô pensando em ir num show no sábado. Vai rolar ali perto de casa e nem é caro. Bora? Depois a gente come um pastel.",
+     "checklist": [
+      "Dos expresiones de gíria",
+      "Una reducción oral",
+      "Una invitación clara"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Explica cuándo usarías tu, você y o senhor.",
+     "questions": [
+      "Como você trata um desconhecido no Brasil?",
+      "E uma pessoa idosa?"
+     ],
+     "model": "Em geral, uso você com pessoas da minha idade. Com uma pessoa idosa, prefiro o senhor ou a senhora. Já o tu depende da região; no Sul é muito comum, mas eu esperaria para ver como os outros falam.",
+     "checklist": [
+      "Comparo al menos dos tratamientos",
+      "Menciono la región",
+      "Doy un ejemplo"
+     ]
+    }
+   ],
+   "repeat": [
+    "O senhor teria um minuto?",
+    "Seria possível adiar a reunião?",
+    "Tô chegando, peraí.",
+    "Cê vai pro centro hoje?",
+    "Segue em anexo o relatório.",
+    "Valeu, até mais!"
+   ]
+  }
+ }
+}

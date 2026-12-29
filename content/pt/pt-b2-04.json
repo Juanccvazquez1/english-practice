@@ -1,0 +1,1436 @@
+{
+ "id": "pt-b2-04",
+ "level": "B2",
+ "n": 4,
+ "title": "Relatar",
+ "goals": [
+  "Contar en pasado lo que otros dijeron, con la concordancia de tiempos.",
+  "Adaptar pronombres y expresiones de tiempo y lugar.",
+  "Usar afirmar, alegar, admitir, negar y garantir con su estructura.",
+  "Relatar preguntas, órdenes y recomendaciones.",
+  "Hablar de salud y de salud pública."
+ ],
+ "learn": [
+  {
+   "id": "g-tempos",
+   "kind": "grammar",
+   "title": "Discurso indirecto: el cambio de tiempos",
+   "html": "<p>Cuando cuentas en pasado lo que alguien dijo (<em>Ele disse que…, Ela afirmou que…</em>), el verbo \"retrocede\" un tiempo. Funciona casi como en español.</p><table><thead><tr><th>Discurso directo</th><th>Discurso indirecto</th></tr></thead><tbody><tr><td>presente: <em>\"Estou doente.\"</em></td><td>imperfeito: <em>Disse que estava doente.</em></td></tr><tr><td>pretérito perfeito: <em>\"Tomei o remédio.\"</em></td><td>mais-que-perfeito composto: <em>Disse que tinha tomado o remédio.</em></td></tr><tr><td>futuro: <em>\"Vou voltar.\" / \"Voltarei.\"</em></td><td><em>Disse que ia voltar. / Disse que voltaria.</em></td></tr><tr><td>presente do subjuntivo: <em>\"Espero que melhore.\"</em></td><td>imperfeito do subjuntivo: <em>Disse que esperava que melhorasse.</em></td></tr><tr><td>imperativo: <em>\"Descanse!\"</em></td><td><em>Pediu que eu descansasse. / Pediu para eu descansar.</em></td></tr></tbody></table><p>Si lo dicho sigue siendo verdad, puedes dejar el presente: <em>O médico disse que fumar faz mal.</em></p>",
+   "watch": [
+    {
+     "wrong": "Ele disse que ele había tomado o remédio.",
+     "right": "Ele disse que tinha tomado o remédio.",
+     "why": "El auxiliar de los tiempos compuestos es ter (o haver, muy formal), nunca había."
+    },
+    {
+     "wrong": "Ela disse que vai voltar no dia seguinte.",
+     "right": "Ela disse que ia voltar no dia seguinte.",
+     "why": "Con \"no dia seguinte\" ya miras desde el pasado: ia voltar o voltaria."
+    },
+    {
+     "wrong": "O médico pediu que eu descanso.",
+     "right": "O médico pediu que eu descansasse.",
+     "why": "pedir que en pasado exige imperfeito do subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "g-mudancas",
+   "kind": "grammar",
+   "title": "Personas, tiempo y lugar también cambian",
+   "html": "<p>Al relatar, ajusta pronombres, demostrativos y expresiones de tiempo y lugar al punto de vista de quien cuenta.</p><table><thead><tr><th>Directo</th><th>Indirecto</th></tr></thead><tbody><tr><td>hoje</td><td>naquele dia</td></tr><tr><td>ontem</td><td>no dia anterior / na véspera</td></tr><tr><td>amanhã</td><td>no dia seguinte</td></tr><tr><td>agora</td><td>naquele momento / então</td></tr><tr><td>na semana que vem</td><td>na semana seguinte</td></tr><tr><td>há dois dias</td><td>dois dias antes</td></tr><tr><td>aqui / cá</td><td>ali / lá</td></tr><tr><td>este, esta / esse, essa</td><td>aquele, aquela</td></tr><tr><td>meu, minha</td><td>seu, sua / dele, dela</td></tr></tbody></table><p><em>\"Vou fazer meus exames aqui amanhã.\"</em> → <em>Ela disse que ia fazer os exames dela lá no dia seguinte.</em></p>",
+   "watch": [
+    {
+     "wrong": "Ele disse que viria el dia siguiente.",
+     "right": "Ele disse que viria no dia seguinte.",
+     "why": "em + o = no; día es o dia."
+    },
+    {
+     "wrong": "Ela contou que tinha chegado en aquele momento.",
+     "right": "Ela contou que tinha chegado naquele momento.",
+     "why": "em + aquele = naquele."
+    }
+   ]
+  },
+  {
+   "id": "g-verbos",
+   "kind": "grammar",
+   "title": "Verbos para relatar y sus estructuras",
+   "html": "<p>No repitas siempre <em>disse</em>. El verbo que elijas muestra tu actitud ante la información.</p><table><thead><tr><th>Verbo</th><th>Uso y ejemplo</th></tr></thead><tbody><tr><td><em>afirmar, garantir</em></td><td>con seguridad: <em>Garantiu que a vacina era segura.</em> (indicativo)</td></tr><tr><td><em>admitir, reconhecer</em></td><td>aceptar algo incómodo: <em>Admitiu que não dormia bem.</em></td></tr><tr><td><em>alegar</em></td><td>dar una razón no comprobada: <em>Alegou que estava com febre.</em></td></tr><tr><td><em>negar</em></td><td>negar que + subjuntivo: <em>Negou que tivesse fumado.</em></td></tr><tr><td><em>perguntar</em></td><td>pregunta de sí/no con <em>se</em>: <em>Perguntou se eu fumava.</em></td></tr><tr><td><em>perguntar</em> + interrogativo</td><td><em>Perguntou o que eu sentia / onde doía.</em></td></tr><tr><td><em>pedir, recomendar, aconselhar</em></td><td><em>Recomendou que ela caminhasse.</em> (imperfeito do subjuntivo)</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Perguntou que se eu fumava.",
+     "right": "Perguntou se eu fumava.",
+     "why": "En portugués no se antepone que a se."
+    },
+    {
+     "wrong": "Ele negou de ter fumado.",
+     "right": "Ele negou ter fumado.",
+     "why": "negar va sin preposición."
+    },
+    {
+     "wrong": "Ela perguntou que sentia eu.",
+     "right": "Ela perguntou o que eu sentia.",
+     "why": "\"qué\" interrogativo indirecto = o que, con orden sujeto + verbo."
+    }
+   ]
+  },
+  {
+   "id": "v-saude",
+   "kind": "vocab",
+   "title": "La salud",
+   "words": [
+    {
+     "id": "w-consulta",
+     "en": "a consulta",
+     "es": "la cita médica",
+     "example": "Marquei uma consulta para sexta-feira."
+    },
+    {
+     "id": "w-receita",
+     "en": "a receita",
+     "es": "la receta",
+     "example": "O médico me deu uma receita."
+    },
+    {
+     "id": "w-exame",
+     "en": "o exame",
+     "es": "el análisis, el estudio",
+     "example": "Preciso fazer um exame de sangue."
+    },
+    {
+     "id": "w-vacina",
+     "en": "a vacina",
+     "es": "la vacuna",
+     "example": "A vacina é gratuita no posto."
+    },
+    {
+     "id": "w-posto",
+     "en": "o posto de saúde",
+     "es": "el centro de salud",
+     "example": "O posto de saúde abre às sete."
+    },
+    {
+     "id": "w-plano",
+     "en": "o plano de saúde",
+     "es": "el seguro médico",
+     "example": "A empresa paga o plano de saúde."
+    },
+    {
+     "id": "w-sintoma",
+     "en": "o sintoma",
+     "es": "el síntoma",
+     "example": "Quais são os sintomas?"
+    },
+    {
+     "id": "w-dor",
+     "en": "a dor",
+     "es": "el dolor",
+     "example": "A dor nas costas piorou."
+    },
+    {
+     "id": "w-sangue",
+     "en": "o sangue",
+     "es": "la sangre",
+     "example": "O hospital pede doação de sangue."
+    },
+    {
+     "id": "w-gripe",
+     "en": "a gripe",
+     "es": "la gripa",
+     "example": "Peguei uma gripe forte."
+    },
+    {
+     "id": "w-sedentarismo",
+     "en": "o sedentarismo",
+     "es": "el sedentarismo",
+     "example": "O sedentarismo aumenta os riscos."
+    },
+    {
+     "id": "w-alimentacao",
+     "en": "a alimentação",
+     "es": "la alimentación",
+     "example": "Uma boa alimentação ajuda muito."
+    },
+    {
+     "id": "w-insonia",
+     "en": "a insônia",
+     "es": "el insomnio",
+     "example": "Ela sofre de insônia há meses."
+    },
+    {
+     "id": "w-melhorar",
+     "en": "melhorar",
+     "es": "mejorar",
+     "example": "Espero que você melhore logo."
+    }
+   ]
+  },
+  {
+   "id": "v-sociedade",
+   "kind": "vocab",
+   "title": "Salud pública y sociedad",
+   "words": [
+    {
+     "id": "w-pesquisa",
+     "en": "a pesquisa",
+     "es": "la investigación, la encuesta",
+     "example": "A pesquisa ouviu duas mil pessoas."
+    },
+    {
+     "id": "w-governo",
+     "en": "o governo",
+     "es": "el gobierno",
+     "example": "O governo anunciou uma campanha."
+    },
+    {
+     "id": "w-campanha",
+     "en": "a campanha",
+     "es": "la campaña",
+     "example": "A campanha começa em maio."
+    },
+    {
+     "id": "w-orcamento",
+     "en": "o orçamento",
+     "es": "el presupuesto",
+     "example": "O orçamento da saúde diminuiu."
+    },
+    {
+     "id": "w-fila",
+     "en": "a fila",
+     "es": "la fila",
+     "example": "Há uma fila enorme no posto."
+    },
+    {
+     "id": "w-atendimento",
+     "en": "o atendimento",
+     "es": "la atención (al público)",
+     "example": "O atendimento foi rápido."
+    },
+    {
+     "id": "w-morador",
+     "en": "o morador / a moradora",
+     "es": "el vecino, el habitante",
+     "example": "Os moradores pediram um médico."
+    },
+    {
+     "id": "w-bairro",
+     "en": "o bairro",
+     "es": "la colonia, el barrio",
+     "example": "No meu bairro falta um hospital."
+    },
+    {
+     "id": "w-idoso",
+     "en": "o idoso / a idosa",
+     "es": "la persona mayor",
+     "example": "Os idosos têm prioridade."
+    },
+    {
+     "id": "w-bemestar",
+     "en": "o bem-estar",
+     "es": "el bienestar",
+     "example": "O esporte melhora o bem-estar."
+    },
+    {
+     "id": "w-falta",
+     "en": "a falta de",
+     "es": "la falta de",
+     "example": "A falta de médicos preocupa."
+    },
+    {
+     "id": "w-porta_voz",
+     "en": "o porta-voz",
+     "es": "el vocero",
+     "example": "O porta-voz negou o problema."
+    },
+    {
+     "id": "w-mutirao",
+     "en": "o mutirão",
+     "es": "jornada colectiva (de trabajo o atención)",
+     "example": "O mutirão atendeu 300 pessoas."
+    }
+   ]
+  },
+  {
+   "id": "e-relatar",
+   "kind": "expressions",
+   "title": "Para contar lo que otros dicen",
+   "html": "<table><thead><tr><th>Expresión</th><th>Para qué</th></tr></thead><tbody><tr><td><em>Segundo o médico, … / De acordo com a pesquisa, …</em></td><td>citar la fuente</td></tr><tr><td><em>Pelo que ela me contou, …</em></td><td>según lo que me contó</td></tr><tr><td><em>Ele fez questão de dizer que…</em></td><td>insistió en decir que…</td></tr><tr><td><em>Parece que…</em></td><td>parece que…, dicen que…</td></tr><tr><td><em>Ela deixou claro que…</em></td><td>dejó claro que…</td></tr><tr><td><em>Ele mandou um abraço.</em></td><td>mandó saludos</td></tr><tr><td><em>Ela disse que sim / que não.</em></td><td>dijo que sí / que no</td></tr><tr><td><em>Não foi isso que eu disse!</em></td><td>¡Eso no fue lo que dije!</td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Según o médico, é normal.",
+     "right": "Segundo o médico, é normal.",
+     "why": "según = segundo."
+    },
+    {
+     "wrong": "Ele disse que si.",
+     "right": "Ele disse que sim.",
+     "why": "sí (afirmación) = sim."
+    }
+   ]
+  },
+  {
+   "id": "s-am-ao",
+   "kind": "strategy",
+   "title": "Pronunciación: falaram o falarão",
+   "html": "<p><strong>-am</strong> y <strong>-ão</strong> suenan casi igual (diptongo nasal, algo como [ãu]), pero cambia la sílaba fuerte y, con ella, el tiempo.</p><table><thead><tr><th>Pasado (átono)</th><th>Futuro (tónico)</th></tr></thead><tbody><tr><td><em>fa<strong>la</strong>ram</em></td><td><em>fala<strong>rão</strong></em></td></tr><tr><td><em>dis<strong>se</strong>ram</em></td><td><em>di<strong>rão</strong></em></td></tr><tr><td><em>afir<strong>ma</strong>ram</em></td><td><em>afirma<strong>rão</strong></em></td></tr></tbody></table><p>La <strong>-m</strong> final no se cierra con los labios: solo nasaliza la vocal (<em>disseram, falaram, também</em>).</p>",
+   "watch": [
+    {
+     "wrong": "Os médicos disserão que sim. (para el pasado)",
+     "right": "Os médicos disseram que sim.",
+     "why": "Pasado = -am átono."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Del presente al pasado",
+   "instructions": "Completa el discurso indirecto con el tiempo correcto.",
+   "topic": "g-tempos",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "\"Estou com dor de cabeça.\" → Ela disse que ___ com dor de cabeça.",
+     "answers": [
+      "estava"
+     ],
+     "explain": "Presente → imperfeito."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "\"Tomei a vacina.\" → Ele contou que já ___ a vacina. (tomar, tiempo compuesto)",
+     "answers": [
+      "tinha tomado",
+      "havia tomado"
+     ],
+     "explain": "Perfeito → mais-que-perfeito composto."
+    },
+    {
+     "id": "A3",
+     "type": "choice",
+     "prompt": "\"Vou marcar a consulta.\" → Pedro prometeu que ___ a consulta.",
+     "options": [
+      "vai ter marcado",
+      "marcasse",
+      "ia marcar"
+     ],
+     "answer": 2,
+     "explain": "El futuro pasa a ia + infinitivo (o condicional)."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "\"Os resultados sairão na sexta.\" → O laboratório avisou que os resultados ___ na sexta. (sair, condicional)",
+     "answers": [
+      "sairiam"
+     ],
+     "explain": "Futuro do presente → futuro do pretérito."
+    },
+    {
+     "id": "A5",
+     "type": "gap",
+     "prompt": "\"Não durmo bem.\" → Camila disse que não ___ bem.",
+     "answers": [
+      "dormia"
+     ],
+     "explain": "Presente → imperfeito."
+    },
+    {
+     "id": "A6",
+     "type": "fix",
+     "prompt": "O paciente disse que había tomado o remédio.",
+     "answers": [
+      "O paciente disse que tinha tomado o remédio.",
+      "O paciente disse que tomara o remédio."
+     ],
+     "explain": "había es español; usa tinha."
+    },
+    {
+     "id": "A7",
+     "type": "gap",
+     "prompt": "\"Faça exercício!\" → A médica pediu que eu ___ exercício. (fazer)",
+     "answers": [
+      "fizesse"
+     ],
+     "explain": "Imperativo → pedir que + imperfeito do subjuntivo."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Personas, tiempo y lugar",
+   "instructions": "Elige o escribe la expresión adecuada para el relato.",
+   "topic": "g-mudancas",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "\"Volto amanhã.\" → Ela disse que voltaria ___.",
+     "options": [
+      "amanhã passado",
+      "no dia seguinte",
+      "no dia anterior"
+     ],
+     "answer": 1,
+     "explain": "amanhã → no dia seguinte."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "\"Fui ao posto ontem.\" → Ele contou que tinha ido ao posto ___.",
+     "options": [
+      "no dia seguinte",
+      "no dia anterior",
+      "na semana que vem"
+     ],
+     "answer": 1,
+     "explain": "ontem → no dia anterior."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "\"Estou muito cansado hoje.\" → João disse que estava muito cansado ___.",
+     "options": [
+      "neste próximo dia",
+      "naquele dia",
+      "no outro ano"
+     ],
+     "answer": 1,
+     "explain": "hoje → naquele dia."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "\"Trabalho aqui.\" (contado otro día, en otro lugar) → Ela disse que trabalhava ___.",
+     "options": [
+      "aqui mesmo",
+      "cá",
+      "lá"
+     ],
+     "answer": 2,
+     "explain": "aqui → lá / ali."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "\"Este tratamento é caro.\" → Ele reclamou que ___ tratamento era caro.",
+     "answers": [
+      "aquele"
+     ],
+     "explain": "este → aquele."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "A enfermeira explicou que o médico chegaria en a semana seguinte.",
+     "answers": [
+      "A enfermeira explicou que o médico chegaria na semana seguinte."
+     ],
+     "explain": "em + a = na."
+    },
+    {
+     "id": "B7",
+     "type": "choice",
+     "prompt": "\"Minha mãe está melhor.\" → Lucas contou que a mãe ___ estava melhor.",
+     "options": [
+      "dele",
+      "meu",
+      "minha"
+     ],
+     "answer": 0,
+     "explain": "Al contar lo de Lucas: a mãe dele."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Elige el verbo y la estructura",
+   "instructions": "Fíjate en preposiciones, se / o que y el subjuntivo.",
+   "topic": "g-verbos",
+   "items": [
+    {
+     "id": "C1",
+     "type": "choice",
+     "prompt": "O porta-voz ___ que houvesse falta de médicos.",
+     "options": [
+      "negou",
+      "afirmou",
+      "garantiu"
+     ],
+     "answer": 0,
+     "explain": "negar que pide subjuntivo (houvesse); los otros piden indicativo."
+    },
+    {
+     "id": "C2",
+     "type": "choice",
+     "prompt": "Depois de muita insistência, ele ___ que fumava escondido.",
+     "options": [
+      "perguntou",
+      "admitiu",
+      "pediu"
+     ],
+     "answer": 1,
+     "explain": "admitir = reconocer algo incómodo."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "\"Você fuma?\" → O médico perguntou ___ eu fumava.",
+     "answers": [
+      "se"
+     ],
+     "explain": "Pregunta de sí/no → perguntar se."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "\"Onde dói?\" → A doutora perguntou ___ doía.",
+     "answers": [
+      "onde"
+     ],
+     "explain": "El interrogativo se conserva."
+    },
+    {
+     "id": "C5",
+     "type": "fix",
+     "prompt": "A médica perguntou que se eu dormia bem.",
+     "answers": [
+      "A médica perguntou se eu dormia bem."
+     ],
+     "explain": "Solo se, sin que."
+    },
+    {
+     "id": "C6",
+     "type": "gap",
+     "prompt": "\"Eu não fiz isso.\" → Ele negou que ___ feito aquilo. (ter)",
+     "answers": [
+      "tivesse"
+     ],
+     "explain": "negar que + mais-que-perfeito do subjuntivo."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "Ela perguntou que sentia o paciente.",
+     "answers": [
+      "Ela perguntou o que o paciente sentia.",
+      "Ela perguntou o que sentia o paciente."
+     ],
+     "explain": "qué indirecto = o que."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Vocabulario de salud",
+   "instructions": "Completa con la palabra correcta.",
+   "topic": "v-saude",
+   "items": [
+    {
+     "id": "D1",
+     "type": "choice",
+     "prompt": "Sem ___ do médico, a farmácia não vende o antibiótico.",
+     "options": [
+      "a fila",
+      "a receita",
+      "o exame"
+     ],
+     "answer": 1,
+     "explain": "a receita = receta médica."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "O médico pediu um exame de ___. (sangre)",
+     "answers": [
+      "sangue"
+     ],
+     "explain": "o sangue (masculino)."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Ela não dorme há semanas: sofre de ___. (insomnio)",
+     "answers": [
+      "insônia"
+     ],
+     "explain": "a insônia."
+    },
+    {
+     "id": "D4",
+     "type": "choice",
+     "prompt": "Marquei uma ___ com a dermatologista para quinta.",
+     "options": [
+      "consulta",
+      "cita",
+      "receita"
+     ],
+     "answer": 0,
+     "explain": "cita médica = consulta."
+    },
+    {
+     "id": "D5",
+     "type": "fix",
+     "prompt": "A sangue do paciente foi analisada ontem.",
+     "answers": [
+      "O sangue do paciente foi analisado ontem."
+     ],
+     "explain": "sangue es masculino."
+    },
+    {
+     "id": "D6",
+     "type": "fix",
+     "prompt": "Estou com um dor muito forte nas costas.",
+     "answers": [
+      "Estou com uma dor muito forte nas costas."
+     ],
+     "explain": "dor es femenino: uma dor."
+    },
+    {
+     "id": "D7",
+     "type": "gap",
+     "prompt": "A ___ contra a gripe é gratuita para os idosos. (vacuna)",
+     "answers": [
+      "vacina"
+     ],
+     "explain": "a vacina."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Sociedad",
+   "instructions": "Vocabulario de salud pública.",
+   "topic": "v-sociedade",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "O ___ para a saúde diminuiu, por isso faltam remédios.",
+     "options": [
+      "presupuesto",
+      "orçamento",
+      "bairro"
+     ],
+     "answer": 1,
+     "explain": "presupuesto = orçamento."
+    },
+    {
+     "id": "E2",
+     "type": "gap",
+     "prompt": "Os ___ do bairro fizeram um abaixo-assinado. (habitantes, vecinos)",
+     "answers": [
+      "moradores",
+      "vizinhos"
+     ],
+     "explain": "o morador."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "A ___ mostrou que 40% dos entrevistados não fazem exercício.",
+     "options": [
+      "pesquisa",
+      "busca",
+      "fila"
+     ],
+     "answer": 0,
+     "explain": "encuesta o investigación = pesquisa."
+    },
+    {
+     "id": "E4",
+     "type": "gap",
+     "prompt": "No sábado houve um ___ de vacinação. (jornada colectiva)",
+     "answers": [
+      "mutirão"
+     ],
+     "explain": "Palabra muy brasileña."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "O ___ no posto foi rápido e atencioso. (atención al público)",
+     "answers": [
+      "atendimento"
+     ],
+     "explain": "o atendimento."
+    },
+    {
+     "id": "E6",
+     "type": "fix",
+     "prompt": "Os anciãos tienen prioridade na fila.",
+     "answers": [
+      "Os idosos têm prioridade na fila.",
+      "Os anciãos têm prioridade na fila."
+     ],
+     "explain": "tienen = têm; idoso es el término habitual."
+    },
+    {
+     "id": "E7",
+     "type": "choice",
+     "prompt": "Há muita gente na ___ do hospital desde cedo.",
+     "options": [
+      "fila",
+      "cola",
+      "linha"
+     ],
+     "answer": 0,
+     "explain": "fila de espera = fila."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Citar y comentar",
+   "instructions": "Usa las expresiones para relatar.",
+   "topic": "e-relatar",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "___ a pesquisa, o sedentarismo cresceu.",
+     "options": [
+      "Según",
+      "Segundo",
+      "Seguindo"
+     ],
+     "answer": 1,
+     "explain": "según = segundo."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "___ que ela me contou, a cirurgia correu bem. (según lo)",
+     "answers": [
+      "Pelo"
+     ],
+     "explain": "Pelo que = por lo que / según lo que."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "A diretora ___ claro que o posto não vai fechar.",
+     "options": [
+      "ficou",
+      "quedou",
+      "deixou"
+     ],
+     "answer": 2,
+     "explain": "deixar claro."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "O ministro fez ___ de dizer que não havia crise. (insistió en)",
+     "answers": [
+      "questão"
+     ],
+     "explain": "fazer questão de."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "De ___ com os especialistas, dormir pouco afeta a memória.",
+     "answers": [
+      "acordo"
+     ],
+     "explain": "de acordo com."
+    },
+    {
+     "id": "F6",
+     "type": "fix",
+     "prompt": "Ele respondeu que si, mas não parecia convencido.",
+     "answers": [
+      "Ele respondeu que sim, mas não parecia convencido."
+     ],
+     "explain": "sim."
+    },
+    {
+     "id": "F7",
+     "type": "choice",
+     "prompt": "Sua avó ___ um abraço para você.",
+     "options": [
+      "mandou",
+      "enviou-se",
+      "pediu"
+     ],
+     "answer": 0,
+     "explain": "mandar um abraço = mandar saludos."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena la oración",
+   "instructions": "Forma la oración.",
+   "topic": "g-tempos",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "com",
+      "que",
+      "disse",
+      "ela",
+      "estava",
+      "febre"
+     ],
+     "answers": [
+      "Ela disse que estava com febre."
+     ],
+     "explain": "disse que + imperfeito."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "alergia",
+      "eu",
+      "tinha",
+      "se",
+      "perguntou",
+      "o",
+      "médico"
+     ],
+     "answers": [
+      "O médico perguntou se eu tinha alergia."
+     ],
+     "explain": "perguntar se."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "exercício",
+      "não",
+      "ele",
+      "admitiu",
+      "fazia",
+      "que"
+     ],
+     "answers": [
+      "Ele admitiu que não fazia exercício."
+     ],
+     "explain": "admitir que + indicativo."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "pediu",
+      "enfermeira",
+      "a",
+      "ali",
+      "que",
+      "esperasse",
+      "eu"
+     ],
+     "answers": [
+      "A enfermeira pediu que eu esperasse ali."
+     ],
+     "explain": "pedir que + imperfeito do subjuntivo."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vacinas",
+      "mais",
+      "governo",
+      "o",
+      "garantiu",
+      "haveria",
+      "que"
+     ],
+     "answers": [
+      "O governo garantiu que haveria mais vacinas."
+     ],
+     "explain": "Futuro → condicional."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ela",
+      "exame",
+      "que",
+      "marcado",
+      "já",
+      "contou",
+      "o",
+      "tinha"
+     ],
+     "answers": [
+      "Ela contou que já tinha marcado o exame."
+     ],
+     "explain": "mais-que-perfeito composto."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al portugués",
+   "instructions": "Cuenta lo que otros dijeron.",
+   "topic": "g-verbos",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Él dijo que estaba enfermo.",
+     "answers": [
+      "Ele disse que estava doente."
+     ],
+     "explain": "enfermo = doente."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "La médica me preguntó si dormía bien.",
+     "answers": [
+      "A médica me perguntou se eu dormia bem.",
+      "A médica perguntou se eu dormia bem.",
+      "A médica me perguntou se dormia bem.",
+      "A médica perguntou-me se eu dormia bem."
+     ],
+     "explain": "perguntar se."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Ella admitió que no había tomado el medicamento.",
+     "answers": [
+      "Ela admitiu que não tinha tomado o remédio.",
+      "Ela admitiu que não tinha tomado o medicamento.",
+      "Ela admitiu que não havia tomado o remédio.",
+      "Ela admitiu que não havia tomado o medicamento."
+     ],
+     "explain": "tinha tomado."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "El gobierno negó que faltaran médicos.",
+     "answers": [
+      "O governo negou que faltassem médicos.",
+      "O governo negou que houvesse falta de médicos."
+     ],
+     "explain": "negar que + subjuntivo."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "El doctor me recomendó que caminara todos los días.",
+     "answers": [
+      "O médico me recomendou que caminhasse todos os dias.",
+      "O médico recomendou que eu caminhasse todos os dias.",
+      "O doutor me recomendou que caminhasse todos os dias.",
+      "O doutor recomendou que eu caminhasse todos os dias.",
+      "O médico me recomendou caminhar todos os dias.",
+      "O médico recomendou que eu andasse todos os dias."
+     ],
+     "explain": "recomendar que + imperfeito do subjuntivo."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Ana prometió que volvería al día siguiente.",
+     "answers": [
+      "Ana prometeu que voltaria no dia seguinte.",
+      "A Ana prometeu que voltaria no dia seguinte.",
+      "Ana prometeu que ia voltar no dia seguinte."
+     ],
+     "explain": "voltaria / ia voltar."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Mezcla y repaso",
+   "instructions": "Incluye repaso de unidades anteriores de B2.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "\"Amanhã vou ao posto.\" → Ele disse que no dia seguinte ___ ao posto. (ir, condicional)",
+     "answers": [
+      "iria"
+     ],
+     "explain": "Futuro → condicional."
+    },
+    {
+     "id": "M2",
+     "type": "choice",
+     "prompt": "Ela alegou que ___ com febre e não foi trabalhar.",
+     "options": [
+      "estava",
+      "esteja",
+      "está sendo"
+     ],
+     "answer": 0,
+     "explain": "alegar que + indicativo."
+    },
+    {
+     "id": "M3",
+     "type": "fix",
+     "prompt": "O médico disse que eu debia descansar.",
+     "answers": [
+      "O médico disse que eu devia descansar.",
+      "O médico disse que eu deveria descansar."
+     ],
+     "explain": "deber = dever."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "Os moradores perguntaram ___ o posto ia abrir.",
+     "options": [
+      "que quando",
+      "se quando",
+      "quando"
+     ],
+     "answer": 2,
+     "explain": "El interrogativo va solo."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Segundo a pesquisa, a falta de sono ___ a memória. (prejudicar, presente)",
+     "answers": [
+      "prejudica"
+     ],
+     "explain": "La verdad general queda en presente."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "Não acho que essa dieta ___ saudável.",
+     "options": [
+      "seja",
+      "é",
+      "ser"
+     ],
+     "answer": 0,
+     "explain": "Repaso: não acho que + subjuntivo."
+    },
+    {
+     "id": "M7",
+     "type": "gap",
+     "prompt": "Se eu ___ sabido dos riscos, não teria fumado. (ter)",
+     "answers": [
+      "tivesse"
+     ],
+     "explain": "Repaso: se + mais-que-perfeito do subjuntivo."
+    },
+    {
+     "id": "M8",
+     "type": "choice",
+     "prompt": "No mutirão, ___ atendidas trezentas pessoas.",
+     "options": [
+      "ficou",
+      "estiveram sendo",
+      "foram"
+     ],
+     "answer": 2,
+     "explain": "Repaso: voz pasiva con ser."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Cuenta a un amigo, por mensaje largo, lo que te dijo el médico en tu última consulta (puedes inventarla). 180 a 250 palabras.",
+   "targets": [
+    "discurso indirecto en pasado",
+    "vocabulario de salud"
+   ],
+   "checklist": [
+    "Al menos cinco frases en discurso indirecto",
+    "Una pregunta relatada con se o o que",
+    "Una recomendación con subjuntivo (pediu que, recomendou que)",
+    "Al menos tres verbos distintos de disse",
+    "Entre 180 y 250 palabras"
+   ],
+   "model": "Oi, Camila! Tudo bem? Você pediu que eu contasse como foi a consulta de ontem, então lá vai. Cheguei cedo ao posto, mas a enfermeira avisou que a médica estava atrasada e que eu teria de esperar quase uma hora. Quando finalmente entrei, a doutora perguntou o que eu estava sentindo. Expliquei que tinha muita dor de cabeça e que não dormia bem havia duas semanas. Ela quis saber se eu usava o celular antes de dormir. Admiti que ficava vendo vídeos até uma da manhã! Também perguntou quantos cafés eu tomava por dia. Primeiro eu disse que eram dois, mas depois reconheci que eram cinco. A doutora não me deu nenhum remédio forte. Ela garantiu que, na maioria dos casos como o meu, o problema melhora com uma rotina mais tranquila. Recomendou que eu desligasse o celular uma hora antes de deitar e que caminhasse todos os dias. Também pediu que eu fizesse um exame de sangue, só para descartar outras causas. No final, falou que queria me ver de novo no mês seguinte. Saí de lá aliviada. E você, topa caminhar comigo no sábado? Um beijo!"
+  },
+  {
+   "id": "W2",
+   "prompt": "Escribe una nota informativa sobre una reunión en tu colonia acerca de un problema de salud pública: qué dijeron los vecinos y qué respondió la autoridad. 180 a 250 palabras.",
+   "targets": [
+    "verbos introductores",
+    "registro neutro e informativo"
+   ],
+   "checklist": [
+    "Usa afirmar, admitir, negar o garantir",
+    "Cita una fuente con segundo o de acordo com",
+    "Concordancia de tiempos en pasado",
+    "Una promesa en condicional",
+    "Entre 180 y 250 palabras"
+   ],
+   "model": "Moradores cobram mais médicos no posto do Jardim das Flores\n\nNa última quinta-feira, cerca de cinquenta moradores se reuniram com representantes da prefeitura para discutir o atendimento no posto de saúde do bairro. Segundo a associação de moradores, a fila começa antes das seis da manhã e muitas pessoas voltam para casa sem consulta. Dona Márcia, de 68 anos, contou que tinha esperado três meses por um exame simples. Outro morador afirmou que faltavam remédios básicos desde janeiro. O porta-voz da Secretaria de Saúde admitiu que a equipe estava incompleta, mas negou que houvesse falta de medicamentos. De acordo com ele, os atrasos na entrega já tinham sido resolvidos na semana anterior. Ele também garantiu que dois novos médicos começariam a trabalhar em março e que o posto passaria a abrir aos sábados. A presidente da associação disse que esperava que a promessa fosse cumprida e pediu que a prefeitura apresentasse um calendário por escrito. Uma nova reunião foi marcada para o mês seguinte. O porta-voz não quis responder a outras perguntas, mas deixou claro que o orçamento deste ano não permitiria grandes obras. Até lá, os moradores pretendem acompanhar de perto o atendimento e registrar os problemas encontrados."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "Dormir virou assunto de saúde pública",
+   "intro": "Lee el reportaje y contesta.",
+   "paragraphs": [
+    "Durante muito tempo, dormir pouco foi visto no Brasil quase como uma qualidade. Quem passava a noite trabalhando ou estudando costumava contar isso com orgulho. Nos últimos anos, porém, médicos e pesquisadores começaram a repetir um alerta: a falta de sono é um problema de saúde pública, e não apenas uma questão de disciplina individual.",
+    "Para entender o que está acontecendo, conversamos com moradores de um bairro da periferia de Belém e com a médica Helena Prado, que atende há doze anos no posto de saúde da região. Segundo ela, a insônia aparece cada vez mais nas consultas, mas raramente como primeira queixa. \"Os pacientes falam de dor de cabeça, de cansaço, de irritação. Só quando pergunto quantas horas dormem é que o problema aparece\", explicou.",
+    "O motorista Bruno Lima, de 41 anos, foi um desses casos. Ele contou que dormia quatro ou cinco horas por noite e que achava aquilo normal, porque os colegas faziam o mesmo. Admitiu também que tomava vários cafés para aguentar o turno. A situação mudou quando quase cochilou ao volante. \"A doutora perguntou se eu queria esperar um acidente acontecer\", lembrou.",
+    "A estudante Beatriz Souza relatou uma história parecida. Disse que estudava de madrugada, depois do trabalho, e que ficava no celular até pegar no sono. No começo, negava que isso tivesse alguma relação com suas notas. Com o tempo, percebeu que não conseguia se concentrar nem lembrar o que tinha lido na véspera.",
+    "Para a doutora Helena, a solução não depende só de cada pessoa. Ela afirmou que muitos moradores passam mais de três horas por dia no transporte, vivem em casas quentes e barulhentas e acumulam dois empregos. \"Não adianta mandar o paciente relaxar se ele precisa acordar às quatro da manhã\", disse. A médica defendeu que as políticas de saúde considerem o transporte, o horário de trabalho e a moradia.",
+    "Mesmo assim, ela garantiu que pequenas mudanças ajudam. No último mutirão, a equipe recomendou que os participantes dormissem e acordassem em horários regulares, evitassem telas antes de deitar e não tomassem café depois das quatro da tarde. Bruno disse que tinha seguido os conselhos e que já se sentia melhor. Prometeu, ainda, que não voltaria a dirigir com sono.",
+    "Já Beatriz contou que tinha combinado com o chefe um novo horário e que passara a deixar o celular na sala. Ela não quis dizer que o problema estava resolvido. Mas afirmou que, pela primeira vez em muito tempo, tinha acordado antes do despertador e tomado café da manhã com calma."
+   ],
+   "glossary": [
+    {
+     "en": "o alerta",
+     "es": "la advertencia"
+    },
+    {
+     "en": "a queixa",
+     "es": "la queja, el motivo de consulta"
+    },
+    {
+     "en": "aguentar",
+     "es": "aguantar"
+    },
+    {
+     "en": "cochilar ao volante",
+     "es": "cabecear al manejar"
+    },
+    {
+     "en": "pegar no sono",
+     "es": "quedarse dormido"
+    },
+    {
+     "en": "de madrugada",
+     "es": "de madrugada, muy tarde"
+    },
+    {
+     "en": "não adianta",
+     "es": "no sirve de nada"
+    },
+    {
+     "en": "a moradia",
+     "es": "la vivienda"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Antigamente, muitas pessoas tinham orgulho de dormir pouco.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Dice que se contaba con orgullo."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Os pacientes costumam reclamar primeiro de insônia.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Casi nunca es la primera queja."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "O que fez Bruno mudar?",
+     "options": [
+      "Ele quase dormiu enquanto dirigia.",
+      "Os colegas pararam de tomar café.",
+      "Ele perdeu o emprego."
+     ],
+     "answer": 0,
+     "explain": "Quase cochilou ao volante."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "No começo, o que Beatriz negava?",
+     "options": [
+      "Que usava o celular à noite.",
+      "Que o pouco sono afetasse suas notas.",
+      "Que trabalhava de dia."
+     ],
+     "answer": 1,
+     "explain": "Negava que isso tivesse relação com as notas."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Segundo a médica, a solução",
+     "options": [
+      "depende também de condições sociais.",
+      "depende apenas de disciplina.",
+      "está só nos remédios."
+     ],
+     "answer": 0,
+     "explain": "Transporte, trabalho e moradia."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "A equipe recomendou que os participantes não ___ café depois das quatro. (tomar)",
+     "answers": [
+      "tomassem"
+     ],
+     "explain": "recomendar que + imperfeito do subjuntivo."
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "Bruno prometió que no volvería a manejar con sueño.",
+     "answers": [
+      "Bruno prometeu que não voltaria a dirigir com sono."
+     ],
+     "explain": "voltar a + infinitivo; dirigir = manejar."
+    }
+   ]
+  },
+  "listening": {
+   "title": "O que o médico falou?",
+   "intro": "Mariana le cuenta a su hermano Thiago cómo le fue al abuelo en la consulta.",
+   "lines": [
+    {
+     "who": "Thiago",
+     "voice": "rounded",
+     "text": "E aí, Mariana? Como foi a consulta do vovô?"
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Foi boa. O médico disse que a pressão dele estava um pouco alta."
+    },
+    {
+     "who": "Thiago",
+     "voice": "rounded",
+     "text": "Só um pouco? Ele falou que precisava de remédio?"
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Por enquanto, não. Ele pediu que o vovô cortasse o sal e caminhasse meia hora por dia."
+    },
+    {
+     "who": "Thiago",
+     "voice": "rounded",
+     "text": "E o vovô aceitou? Duvido."
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "No começo, ele alegou que o joelho doía muito."
+    },
+    {
+     "who": "Thiago",
+     "voice": "rounded",
+     "text": "Que desculpa! Ontem mesmo ele estava dançando."
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Pois é. Quando o médico perguntou se ele dançava, ele teve que admitir que sim."
+    },
+    {
+     "who": "Thiago",
+     "voice": "rounded",
+     "text": "E os exames? Já saíram?"
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "A enfermeira avisou que o resultado sairia na semana seguinte."
+    },
+    {
+     "who": "Thiago",
+     "voice": "rounded",
+     "text": "Então, quem vai caminhar com ele?"
+    },
+    {
+     "who": "Mariana",
+     "voice": "airy",
+     "text": "Ele garantiu que você ia junto todas as manhãs."
+    },
+    {
+     "who": "Thiago",
+     "voice": "rounded",
+     "text": "Eu? Não foi isso que eu prometi!"
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "O que o médico disse sobre a pressão?",
+     "options": [
+      "Que estava normal.",
+      "Que estava muito baixa.",
+      "Que estava um pouco alta."
+     ],
+     "answer": 2,
+     "explain": "Um pouco alta."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "O que o médico pediu?",
+     "options": [
+      "Um remédio novo todo dia.",
+      "Menos sal e caminhadas diárias.",
+      "Repouso total."
+     ],
+     "answer": 1,
+     "explain": "Cortar o sal e caminhar."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Qual foi a desculpa do avô?",
+     "options": [
+      "Estava com gripe.",
+      "O joelho doía.",
+      "Não tinha tempo."
+     ],
+     "answer": 1,
+     "explain": "Alegou que o joelho doía."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "O avô admitiu que dançava.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Teve que admitir que sim."
+    },
+    {
+     "id": "L5",
+     "type": "gap",
+     "prompt": "A enfermeira avisou que o resultado sairia na semana ___.",
+     "answers": [
+      "seguinte"
+     ],
+     "explain": "na semana que vem → na semana seguinte."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "O médico disse que a pressão dele estava um pouco alta.",
+     "answers": [
+      "O médico disse que a pressão dele estava um pouco alta."
+     ],
+     "explain": "disse que + imperfeito."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Ele pediu que o vovô cortasse o sal.",
+     "answers": [
+      "Ele pediu que o vovô cortasse o sal."
+     ],
+     "explain": "pedir que + imperfeito do subjuntivo."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "A enfermeira avisou que o resultado sairia na semana seguinte.",
+     "answers": [
+      "A enfermeira avisou que o resultado sairia na semana seguinte."
+     ],
+     "explain": "condicional en el relato."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Não foi isso que eu prometi!",
+     "answers": [
+      "Não foi isso que eu prometi!"
+     ],
+     "explain": "Protesta habitual."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta lo que te dijo un médico o una persona cercana sobre tu salud.",
+     "questions": [
+      "O que o médico disse na última consulta?",
+      "Ele pediu que você fizesse alguma coisa?",
+      "Você seguiu o conselho?"
+     ],
+     "model": "Na última consulta, o médico disse que eu estava bem, mas que precisava me mexer mais. Ele recomendou que eu caminhasse todos os dias. Admito que só caminhei nas duas primeiras semanas.",
+     "checklist": [
+      "disse que + imperfeito",
+      "Una recomendación con subjuntivo",
+      "Si la seguiste o no"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Relata una noticia sobre salud o sociedad que hayas visto.",
+     "questions": [
+      "Que notícia chamou sua atenção?",
+      "O que as autoridades afirmaram?",
+      "Você acredita nisso?"
+     ],
+     "model": "Vi uma reportagem segundo a qual os jovens estão dormindo cada vez menos. Os especialistas afirmaram que isso prejudicava a memória e garantiram que pequenas mudanças ajudavam. Eu acredito, porque acontece comigo.",
+     "checklist": [
+      "Cita con segundo o de acordo com",
+      "Un verbo como afirmar o garantir",
+      "Tu opinión"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Transmite un recado: un amigo te pide que se lo cuentes a otra persona.",
+     "questions": [
+      "Oi! Diga à Ana que não vou poder ir amanhã.",
+      "Pergunte se ela pode me ligar hoje.",
+      "Peça para ela trazer os exames."
+     ],
+     "model": "Ana, o Pedro disse que não ia poder vir no dia seguinte. Ele perguntou se você podia ligar para ele e pediu que você trouxesse os exames.",
+     "checklist": [
+      "ia / podia",
+      "perguntou se",
+      "pediu que + subjuntivo"
+     ]
+    }
+   ],
+   "repeat": [
+    "Eles disseram que voltariam no dia seguinte.",
+    "Os médicos falaram e os pacientes escutaram.",
+    "Amanhã eles falarão com a imprensa.",
+    "Ela perguntou se eu também tinha febre.",
+    "O médico recomendou que eu dormisse mais.",
+    "Não foi isso que eu disse!"
+   ]
+  }
+ }
+}

@@ -1,0 +1,2066 @@
+{
+ "id": "conectores",
+ "title": "Conectores del discurso",
+ "desc": "Une tus ideas como un brasileño, de e y mas a contudo y porquanto.",
+ "intro": "Los conectores muestran cómo se relacionan tus ideas: suma, contraste, causa, condición o conclusión. Muchos se parecen al español, pero no son iguales: estudia las palabras de cada grupo y después practica.",
+ "sets": [
+  {
+   "id": "co-a1-1",
+   "level": "A1",
+   "title": "Unir ideas: e, ou, mas, porque",
+   "intro": "Con estos conectores básicos ya puedes sumar, elegir, contrastar y explicar. Ojo: e (sin acento) es «y»; é (con acento) es «es».",
+   "learn": [
+    {
+     "id": "co-a1-1-w1",
+     "en": "e",
+     "es": "y",
+     "def": "Suma elementos o ideas. No lleva acento.",
+     "example": "Eu tenho um irmão e uma irmã."
+    },
+    {
+     "id": "co-a1-1-w2",
+     "en": "ou",
+     "es": "o",
+     "def": "Presenta una alternativa.",
+     "example": "Você quer café ou chá?"
+    },
+    {
+     "id": "co-a1-1-w3",
+     "en": "mas",
+     "es": "pero",
+     "def": "Opone dos ideas. No lo confundas con mais (más).",
+     "example": "A casa é pequena, mas é bonita."
+    },
+    {
+     "id": "co-a1-1-w4",
+     "en": "porque",
+     "es": "porque",
+     "def": "Explica la causa; se escribe junto en las respuestas.",
+     "example": "Fico em casa porque estou cansado."
+    },
+    {
+     "id": "co-a1-1-w5",
+     "en": "por que",
+     "es": "por qué",
+     "def": "Se escribe separado para preguntar la causa al inicio o en medio de la frase.",
+     "example": "Por que você estuda português?"
+    },
+    {
+     "id": "co-a1-1-w6",
+     "en": "também",
+     "es": "también",
+     "def": "Añade información; suele ir antes del verbo.",
+     "example": "Eu também moro aqui."
+    },
+    {
+     "id": "co-a1-1-w7",
+     "en": "nem",
+     "es": "ni / tampoco",
+     "def": "Une elementos en una negación; nem eu significa «yo tampoco».",
+     "example": "Não como carne nem peixe."
+    },
+    {
+     "id": "co-a1-1-w8",
+     "en": "com",
+     "es": "con",
+     "def": "Indica compañía o algo que acompaña.",
+     "example": "Quero um café com leite."
+    },
+    {
+     "id": "co-a1-1-w9",
+     "en": "sem",
+     "es": "sin",
+     "def": "Indica ausencia.",
+     "example": "Prefiro suco sem açúcar."
+    }
+   ],
+   "items": [
+    {
+     "id": "co-a1-1-1",
+     "type": "gap",
+     "prompt": "Paulo tem um cachorro ___ dois gatos. (y)",
+     "answers": [
+      "e"
+     ],
+     "explain": "e suma dos elementos y no lleva acento."
+    },
+    {
+     "id": "co-a1-1-2",
+     "type": "gap",
+     "prompt": "Você mora em Santos ___ em Campinas? (o)",
+     "answers": [
+      "ou"
+     ],
+     "explain": "ou presenta una alternativa."
+    },
+    {
+     "id": "co-a1-1-3",
+     "type": "gap",
+     "prompt": "Meu apartamento é pequeno, ___ é muito claro. (pero)",
+     "answers": [
+      "mas"
+     ],
+     "explain": "mas marca contraste; mais significa «más»."
+    },
+    {
+     "id": "co-a1-1-4",
+     "type": "gap",
+     "prompt": "Ela estuda português ___ adora o Brasil. (porque)",
+     "answers": [
+      "porque"
+     ],
+     "explain": "En una respuesta o explicación, porque va junto."
+    },
+    {
+     "id": "co-a1-1-5",
+     "type": "gap",
+     "prompt": "___ você está triste hoje? (por qué)",
+     "answers": [
+      "Por que"
+     ],
+     "explain": "Para preguntar la causa se escribe separado: por que."
+    },
+    {
+     "id": "co-a1-1-6",
+     "type": "choice",
+     "prompt": "Escolha a palavra certa: Eu não bebo café ___ chá.",
+     "options": [
+      "nem",
+      "mas",
+      "porque"
+     ],
+     "answer": 0,
+     "explain": "nem une dos elementos negados."
+    },
+    {
+     "id": "co-a1-1-7",
+     "type": "choice",
+     "prompt": "Quero sair, ___ está chovendo muito.",
+     "options": [
+      "ou",
+      "mas",
+      "nem"
+     ],
+     "answer": 1,
+     "explain": "La lluvia se opone al deseo de salir."
+    },
+    {
+     "id": "co-a1-1-8",
+     "type": "choice",
+     "prompt": "— Eu gosto de samba. — Eu ___.",
+     "options": [
+      "sem",
+      "ou",
+      "também"
+     ],
+     "answer": 2,
+     "explain": "também confirma que uno comparte lo dicho."
+    },
+    {
+     "id": "co-a1-1-9",
+     "type": "fix",
+     "prompt": "Eu falo inglês y um pouco de português.",
+     "answers": [
+      "Eu falo inglês e um pouco de português.",
+      "Falo inglês e um pouco de português."
+     ],
+     "explain": "En portugués «y» se dice e."
+    },
+    {
+     "id": "co-a1-1-10",
+     "type": "fix",
+     "prompt": "A praia é linda, pero a água está fria.",
+     "answers": [
+      "A praia é linda, mas a água está fria."
+     ],
+     "explain": "«Pero» se dice mas."
+    },
+    {
+     "id": "co-a1-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "porque",
+      "estou",
+      "não",
+      "cansada",
+      "vou"
+     ],
+     "answers": [
+      "Não vou porque estou cansada."
+     ],
+     "explain": "porque introduce la causa."
+    },
+    {
+     "id": "co-a1-1-12",
+     "type": "translate",
+     "prompt": "Quiero un café sin azúcar, pero con leche.",
+     "answers": [
+      "Eu quero um café sem açúcar, mas com leite.",
+      "Quero um café sem açúcar, mas com leite."
+     ],
+     "explain": "sem = sin; mas = pero; com = con."
+    }
+   ]
+  },
+  {
+   "id": "co-a1-2",
+   "level": "A1",
+   "title": "Ordenar y añadir: depois, então, só",
+   "intro": "Para contar tu rutina necesitas palabras que indiquen orden y consecuencia.",
+   "learn": [
+    {
+     "id": "co-a1-2-w1",
+     "en": "primeiro",
+     "es": "primero",
+     "def": "Señala el primer paso.",
+     "example": "Primeiro eu tomo banho."
+    },
+    {
+     "id": "co-a1-2-w2",
+     "en": "depois",
+     "es": "después / luego",
+     "def": "Indica lo que sigue.",
+     "example": "Depois eu tomo café da manhã."
+    },
+    {
+     "id": "co-a1-2-w3",
+     "en": "então",
+     "es": "entonces / así que",
+     "def": "Introduce una consecuencia o continúa el relato.",
+     "example": "Está tarde, então vou dormir."
+    },
+    {
+     "id": "co-a1-2-w4",
+     "en": "antes",
+     "es": "antes",
+     "def": "Con antes de + infinitivo: antes de sair.",
+     "example": "Antes de sair, eu como."
+    },
+    {
+     "id": "co-a1-2-w5",
+     "en": "por isso",
+     "es": "por eso",
+     "def": "Presenta el resultado de lo anterior.",
+     "example": "Está frio, por isso uso casaco."
+    },
+    {
+     "id": "co-a1-2-w6",
+     "en": "só",
+     "es": "solo / solamente",
+     "def": "Limita la idea.",
+     "example": "Trabalho só de manhã."
+    },
+    {
+     "id": "co-a1-2-w7",
+     "en": "até",
+     "es": "hasta",
+     "def": "Marca el límite en el tiempo o el espacio.",
+     "example": "Estudo até as dez."
+    },
+    {
+     "id": "co-a1-2-w8",
+     "en": "de novo",
+     "es": "otra vez",
+     "def": "Indica repetición.",
+     "example": "Pode falar de novo?"
+    },
+    {
+     "id": "co-a1-2-w9",
+     "en": "no final",
+     "es": "al final",
+     "def": "Cierra una secuencia.",
+     "example": "No final, volto para casa."
+    }
+   ],
+   "items": [
+    {
+     "id": "co-a1-2-1",
+     "type": "gap",
+     "prompt": "___ eu escovo os dentes e depois vou dormir. (primero)",
+     "answers": [
+      "Primeiro"
+     ],
+     "explain": "primeiro abre la secuencia."
+    },
+    {
+     "id": "co-a1-2-2",
+     "type": "gap",
+     "prompt": "Eu almoço e ___ volto para o trabalho. (después)",
+     "answers": [
+      "depois"
+     ],
+     "explain": "depois indica lo que sigue."
+    },
+    {
+     "id": "co-a1-2-3",
+     "type": "gap",
+     "prompt": "Hoje é domingo, ___ não vou trabalhar. (así que)",
+     "answers": [
+      "então",
+      "por isso",
+      "portanto",
+      "logo"
+     ],
+     "explain": "então introduce la consecuencia."
+    },
+    {
+     "id": "co-a1-2-4",
+     "type": "gap",
+     "prompt": "Antes ___ sair, eu tomo um café.",
+     "answers": [
+      "de"
+     ],
+     "explain": "Antes de infinitivo se usa antes de."
+    },
+    {
+     "id": "co-a1-2-5",
+     "type": "gap",
+     "prompt": "A loja abre das nove ___ as seis. (hasta)",
+     "answers": [
+      "até"
+     ],
+     "explain": "até marca el límite final."
+    },
+    {
+     "id": "co-a1-2-6",
+     "type": "choice",
+     "prompt": "Está muito calor, ___ vou tomar um sorvete.",
+     "options": [
+      "por isso",
+      "antes",
+      "até"
+     ],
+     "answer": 0,
+     "explain": "El helado es consecuencia del calor."
+    },
+    {
+     "id": "co-a1-2-7",
+     "type": "choice",
+     "prompt": "Não entendi. Você pode repetir ___?",
+     "options": [
+      "no final",
+      "de novo",
+      "primeiro"
+     ],
+     "answer": 1,
+     "explain": "de novo significa «otra vez»."
+    },
+    {
+     "id": "co-a1-2-8",
+     "type": "choice",
+     "prompt": "Tenho ___ dez reais; não posso pagar o táxi.",
+     "options": [
+      "até",
+      "depois",
+      "só"
+     ],
+     "answer": 2,
+     "explain": "só limita la cantidad."
+    },
+    {
+     "id": "co-a1-2-9",
+     "type": "fix",
+     "prompt": "Primeiro estudo e despois vejo televisão.",
+     "answers": [
+      "Primeiro estudo e depois vejo televisão.",
+      "Primeiro eu estudo e depois vejo televisão.",
+      "Primeiro estudo e depois vejo TV."
+     ],
+     "explain": "«Después» se escribe depois."
+    },
+    {
+     "id": "co-a1-2-10",
+     "type": "fix",
+     "prompt": "Está chovendo, por eso fico em casa.",
+     "answers": [
+      "Está chovendo, por isso fico em casa.",
+      "Está chovendo, por isso eu fico em casa."
+     ],
+     "explain": "«Por eso» se dice por isso."
+    },
+    {
+     "id": "co-a1-2-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vou",
+      "depois",
+      "aula",
+      "da",
+      "academia",
+      "à"
+     ],
+     "answers": [
+      "Depois da aula vou à academia.",
+      "Vou à academia depois da aula."
+     ],
+     "explain": "depois de + a = depois da."
+    },
+    {
+     "id": "co-a1-2-12",
+     "type": "translate",
+     "prompt": "Entonces, hasta mañana.",
+     "answers": [
+      "Então, até amanhã."
+     ],
+     "explain": "então = entonces; até amanhã = hasta mañana."
+    }
+   ]
+  },
+  {
+   "id": "co-a2-1",
+   "level": "A2",
+   "title": "Contar un relato: quando, enquanto, de repente",
+   "intro": "Estos conectores sitúan las acciones en el tiempo y le dan ritmo a una anécdota.",
+   "learn": [
+    {
+     "id": "co-a2-1-w1",
+     "en": "quando",
+     "es": "cuando",
+     "def": "Sitúa un momento.",
+     "example": "Quando cheguei, ela já estava lá."
+    },
+    {
+     "id": "co-a2-1-w2",
+     "en": "enquanto",
+     "es": "mientras",
+     "def": "Dos acciones simultáneas.",
+     "example": "Enquanto eu cozinhava, ele lia."
+    },
+    {
+     "id": "co-a2-1-w3",
+     "en": "de repente",
+     "es": "de repente",
+     "def": "Introduce un hecho inesperado.",
+     "example": "De repente, a luz apagou."
+    },
+    {
+     "id": "co-a2-1-w4",
+     "en": "aí",
+     "es": "entonces / y ahí",
+     "def": "Muy usado al hablar para continuar un relato; es informal.",
+     "example": "Aí ele começou a rir."
+    },
+    {
+     "id": "co-a2-1-w5",
+     "en": "logo depois",
+     "es": "justo después",
+     "def": "Indica que algo pasa enseguida.",
+     "example": "Logo depois, o telefone tocou."
+    },
+    {
+     "id": "co-a2-1-w6",
+     "en": "desde",
+     "es": "desde",
+     "def": "Punto de inicio en el tiempo.",
+     "example": "Moro aqui desde 2020."
+    },
+    {
+     "id": "co-a2-1-w7",
+     "en": "mais tarde",
+     "es": "más tarde",
+     "def": "Avanza en el relato.",
+     "example": "Mais tarde, fomos jantar."
+    },
+    {
+     "id": "co-a2-1-w8",
+     "en": "finalmente",
+     "es": "finalmente",
+     "def": "Presenta el desenlace.",
+     "example": "Finalmente, o ônibus chegou."
+    },
+    {
+     "id": "co-a2-1-w9",
+     "en": "até que",
+     "es": "hasta que",
+     "def": "Marca el momento en que algo cambia.",
+     "example": "Andamos até que achamos o hotel."
+    }
+   ],
+   "items": [
+    {
+     "id": "co-a2-1-1",
+     "type": "gap",
+     "prompt": "___ eu era criança, morava numa fazenda. (cuando)",
+     "answers": [
+      "Quando"
+     ],
+     "explain": "quando sitúa el relato en una época."
+    },
+    {
+     "id": "co-a2-1-2",
+     "type": "gap",
+     "prompt": "Minha mãe lia o jornal ___ eu fazia a lição. (mientras)",
+     "answers": [
+      "enquanto"
+     ],
+     "explain": "enquanto une dos acciones simultáneas."
+    },
+    {
+     "id": "co-a2-1-3",
+     "type": "gap",
+     "prompt": "Estávamos conversando e, ___ repente, começou a chover.",
+     "answers": [
+      "de"
+     ],
+     "explain": "La expresión es de repente."
+    },
+    {
+     "id": "co-a2-1-4",
+     "type": "gap",
+     "prompt": "Trabalho nesta empresa ___ março. (desde)",
+     "answers": [
+      "desde"
+     ],
+     "explain": "desde marca el inicio."
+    },
+    {
+     "id": "co-a2-1-5",
+     "type": "gap",
+     "prompt": "Esperamos ___ que o museu abriu. (hasta)",
+     "answers": [
+      "até"
+     ],
+     "explain": "até que marca cuándo termina la espera."
+    },
+    {
+     "id": "co-a2-1-6",
+     "type": "choice",
+     "prompt": "Eu perdi o ônibus, ___ peguei um táxi.",
+     "options": [
+      "aí",
+      "enquanto",
+      "desde"
+     ],
+     "answer": 0,
+     "explain": "aí continúa el relato oral con la consecuencia."
+    },
+    {
+     "id": "co-a2-1-7",
+     "type": "choice",
+     "prompt": "O filme durou três horas. ___, fomos embora.",
+     "options": [
+      "Enquanto",
+      "Finalmente",
+      "Desde"
+     ],
+     "answer": 1,
+     "explain": "finalmente presenta el desenlace."
+    },
+    {
+     "id": "co-a2-1-8",
+     "type": "choice",
+     "prompt": "Ele tomou banho enquanto a água ___ quente.",
+     "options": [
+      "estará",
+      "esteja",
+      "estava"
+     ],
+     "answer": 2,
+     "explain": "En un relato pasado, enquanto va con imperfeito."
+    },
+    {
+     "id": "co-a2-1-9",
+     "type": "fix",
+     "prompt": "Mientras eu dormia, o gato comeu o peixe.",
+     "answers": [
+      "Enquanto eu dormia, o gato comeu o peixe.",
+      "Enquanto dormia, o gato comeu o peixe."
+     ],
+     "explain": "«Mientras» se dice enquanto."
+    },
+    {
+     "id": "co-a2-1-10",
+     "type": "fix",
+     "prompt": "Cuando cheguei em casa, a porta estava aberta.",
+     "answers": [
+      "Quando cheguei em casa, a porta estava aberta.",
+      "Quando eu cheguei em casa, a porta estava aberta.",
+      "Quando cheguei a casa, a porta estava aberta."
+     ],
+     "explain": "«Cuando» se escribe quando."
+    },
+    {
+     "id": "co-a2-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "o",
+      "de",
+      "telefone",
+      "repente",
+      "tocou"
+     ],
+     "answers": [
+      "De repente o telefone tocou.",
+      "O telefone tocou de repente."
+     ],
+     "explain": "de repente puede abrir o cerrar la oración."
+    },
+    {
+     "id": "co-a2-1-12",
+     "type": "translate",
+     "prompt": "Más tarde, mientras comíamos, él llegó.",
+     "answers": [
+      "Mais tarde, enquanto comíamos, ele chegou.",
+      "Mais tarde, enquanto a gente comia, ele chegou.",
+      "Mais tarde, enquanto nós comíamos, ele chegou."
+     ],
+     "explain": "mais tarde y enquanto organizan el tiempo del relato."
+    }
+   ]
+  },
+  {
+   "id": "co-a2-2",
+   "level": "A2",
+   "title": "Causa, condición y finalidad",
+   "intro": "Para justificar, poner condiciones y decir para qué haces algo.",
+   "learn": [
+    {
+     "id": "co-a2-2-w1",
+     "en": "como",
+     "es": "como (ya que)",
+     "def": "Causa al inicio de la oración.",
+     "example": "Como estava doente, não fui."
+    },
+    {
+     "id": "co-a2-2-w2",
+     "en": "por causa de",
+     "es": "por culpa de / a causa de",
+     "def": "Va seguido de un sustantivo; se contrae: por causa da, do.",
+     "example": "Cheguei tarde por causa do trânsito."
+    },
+    {
+     "id": "co-a2-2-w3",
+     "en": "se",
+     "es": "si",
+     "def": "Introduce una condición; se escribe se, no «si».",
+     "example": "Se fizer sol, vamos à praia."
+    },
+    {
+     "id": "co-a2-2-w4",
+     "en": "para",
+     "es": "para",
+     "def": "Indica finalidad con infinitivo.",
+     "example": "Economizo para viajar."
+    },
+    {
+     "id": "co-a2-2-w5",
+     "en": "pois",
+     "es": "pues / porque",
+     "def": "Explica; más común en lo escrito.",
+     "example": "Vou dormir, pois estou cansada."
+    },
+    {
+     "id": "co-a2-2-w6",
+     "en": "além disso",
+     "es": "además",
+     "def": "Añade un argumento.",
+     "example": "É barato e, além disso, é perto."
+    },
+    {
+     "id": "co-a2-2-w7",
+     "en": "mesmo assim",
+     "es": "aun así",
+     "def": "Algo ocurre pese a lo anterior.",
+     "example": "Choveu; mesmo assim, saímos."
+    },
+    {
+     "id": "co-a2-2-w8",
+     "en": "pelo menos",
+     "es": "por lo menos",
+     "def": "Indica un mínimo.",
+     "example": "Beba pelo menos dois litros de água."
+    },
+    {
+     "id": "co-a2-2-w9",
+     "en": "ou seja",
+     "es": "o sea",
+     "def": "Aclara o reformula.",
+     "example": "Trabalho em casa, ou seja, não pego ônibus."
+    }
+   ],
+   "items": [
+    {
+     "id": "co-a2-2-1",
+     "type": "gap",
+     "prompt": "___ não tinha dinheiro, fiquei em casa. (como, ya que)",
+     "answers": [
+      "Como"
+     ],
+     "explain": "como al inicio presenta la causa."
+    },
+    {
+     "id": "co-a2-2-2",
+     "type": "gap",
+     "prompt": "A aula foi cancelada por causa ___ chuva.",
+     "answers": [
+      "da"
+     ],
+     "explain": "de + a = da: por causa da chuva."
+    },
+    {
+     "id": "co-a2-2-3",
+     "type": "gap",
+     "prompt": "___ você quiser, podemos estudar juntos. (si)",
+     "answers": [
+      "Se"
+     ],
+     "explain": "La condición se introduce con se."
+    },
+    {
+     "id": "co-a2-2-4",
+     "type": "gap",
+     "prompt": "Ele corre todos os dias ___ ficar em forma. (para)",
+     "answers": [
+      "para",
+      "pra"
+     ],
+     "explain": "para + infinitivo indica finalidad."
+    },
+    {
+     "id": "co-a2-2-5",
+     "type": "gap",
+     "prompt": "O hotel é caro e, além ___, fica longe.",
+     "answers": [
+      "disso"
+     ],
+     "explain": "además = além disso (de + isso)."
+    },
+    {
+     "id": "co-a2-2-6",
+     "type": "choice",
+     "prompt": "Estava muito cansado; ___, terminou o trabalho.",
+     "options": [
+      "mesmo assim",
+      "por causa",
+      "para"
+     ],
+     "answer": 0,
+     "explain": "mesmo assim expresa que actuó pese al cansancio."
+    },
+    {
+     "id": "co-a2-2-7",
+     "type": "choice",
+     "prompt": "Não jantei, ___ não estava com fome.",
+     "options": [
+      "para",
+      "pois",
+      "se"
+     ],
+     "answer": 1,
+     "explain": "pois explica la razón."
+    },
+    {
+     "id": "co-a2-2-8",
+     "type": "choice",
+     "prompt": "Ela é vegetariana, ___, não come carne.",
+     "options": [
+      "mesmo assim",
+      "por causa de",
+      "ou seja"
+     ],
+     "answer": 2,
+     "explain": "ou seja aclara lo dicho."
+    },
+    {
+     "id": "co-a2-2-9",
+     "type": "fix",
+     "prompt": "Si chover, não vamos ao parque.",
+     "answers": [
+      "Se chover, não vamos ao parque.",
+      "Se chover, não vamos no parque.",
+      "Se chover, a gente não vai ao parque."
+     ],
+     "explain": "El condicional «si» es se; sim o si no sirven."
+    },
+    {
+     "id": "co-a2-2-10",
+     "type": "fix",
+     "prompt": "Perdi o voo por causa de o trânsito.",
+     "answers": [
+      "Perdi o voo por causa do trânsito.",
+      "Eu perdi o voo por causa do trânsito."
+     ],
+     "explain": "de + o se contrae siempre: do."
+    },
+    {
+     "id": "co-a2-2-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "menos",
+      "uma",
+      "estude",
+      "por",
+      "pelo",
+      "dia",
+      "hora"
+     ],
+     "answers": [
+      "Estude pelo menos uma hora por dia."
+     ],
+     "explain": "pelo menos marca el mínimo."
+    },
+    {
+     "id": "co-a2-2-12",
+     "type": "translate",
+     "prompt": "Si tengo tiempo, voy para ayudarte.",
+     "answers": [
+      "Se eu tiver tempo, vou para te ajudar.",
+      "Se tiver tempo, vou para te ajudar.",
+      "Se eu tiver tempo, vou para ajudar você.",
+      "Se eu tiver tempo, vou te ajudar.",
+      "Se tiver tempo, vou te ajudar.",
+      "Se tiver tempo, vou pra te ajudar."
+     ],
+     "explain": "Con se y futuro se usa tiver."
+    }
+   ]
+  },
+  {
+   "id": "co-b1-1",
+   "level": "B1",
+   "title": "Oposición y concesión: porém, embora, apesar de",
+   "intro": "Aprende a contraponer ideas. Ojo: embora pide subjuntivo y apesar de pide infinitivo o sustantivo.",
+   "learn": [
+    {
+     "id": "co-b1-1-w1",
+     "en": "porém",
+     "es": "sin embargo / pero",
+     "def": "Oposición, más formal que mas; puede ir después de una pausa.",
+     "example": "O plano é bom; porém, é caro."
+    },
+    {
+     "id": "co-b1-1-w2",
+     "en": "no entanto",
+     "es": "no obstante",
+     "def": "Oposición propia del registro cuidado.",
+     "example": "Estudou muito. No entanto, ficou nervoso."
+    },
+    {
+     "id": "co-b1-1-w3",
+     "en": "embora",
+     "es": "aunque",
+     "def": "Concesión; va con subjuntivo: embora seja. Nunca significa «en hora buena».",
+     "example": "Embora seja tarde, vou sair."
+    },
+    {
+     "id": "co-b1-1-w4",
+     "en": "apesar de",
+     "es": "a pesar de",
+     "def": "Con sustantivo o infinitivo; se contrae: apesar do, da.",
+     "example": "Apesar da chuva, fomos a pé."
+    },
+    {
+     "id": "co-b1-1-w5",
+     "en": "mesmo que",
+     "es": "aunque / incluso si",
+     "def": "Concesión con subjuntivo, a menudo hipotética.",
+     "example": "Mesmo que chova, eu vou."
+    },
+    {
+     "id": "co-b1-1-w6",
+     "en": "ainda que",
+     "es": "aun cuando",
+     "def": "Concesión con subjuntivo, algo más formal.",
+     "example": "Ainda que pareça difícil, é possível."
+    },
+    {
+     "id": "co-b1-1-w7",
+     "en": "só que",
+     "es": "nada más que / pero",
+     "def": "Oposición coloquial.",
+     "example": "Queria ir, só que não pude."
+    },
+    {
+     "id": "co-b1-1-w8",
+     "en": "em vez de",
+     "es": "en vez de",
+     "def": "Presenta una sustitución.",
+     "example": "Em vez de reclamar, ajude."
+    },
+    {
+     "id": "co-b1-1-w9",
+     "en": "por outro lado",
+     "es": "por otro lado",
+     "def": "Introduce el otro aspecto de un tema.",
+     "example": "Por outro lado, há vantagens."
+    }
+   ],
+   "items": [
+    {
+     "id": "co-b1-1-1",
+     "type": "gap",
+     "prompt": "Embora ela ___ cansada, continuou trabalhando. (estar)",
+     "answers": [
+      "estivesse"
+     ],
+     "explain": "embora pide subjuntivo; en pasado, estivesse."
+    },
+    {
+     "id": "co-b1-1-2",
+     "type": "gap",
+     "prompt": "Apesar ___ frio, as crianças brincaram na rua. (usa la contracción)",
+     "answers": [
+      "do"
+     ],
+     "explain": "de + o = do: apesar do frio."
+    },
+    {
+     "id": "co-b1-1-3",
+     "type": "gap",
+     "prompt": "Mesmo que ___ amanhã, o jogo vai acontecer. (chover)",
+     "answers": [
+      "chova"
+     ],
+     "explain": "mesmo que pide presente de subjuntivo."
+    },
+    {
+     "id": "co-b1-1-4",
+     "type": "gap",
+     "prompt": "Em vez ___ pegar o carro, fomos a pé.",
+     "answers": [
+      "de"
+     ],
+     "explain": "La locución es em vez de."
+    },
+    {
+     "id": "co-b1-1-5",
+     "type": "gap",
+     "prompt": "O apartamento é ótimo; no ___, o aluguel é alto.",
+     "answers": [
+      "entanto"
+     ],
+     "explain": "La locución es no entanto."
+    },
+    {
+     "id": "co-b1-1-6",
+     "type": "choice",
+     "prompt": "___ tenha estudado pouco, ela passou na prova.",
+     "options": [
+      "Embora",
+      "Porque",
+      "Por isso"
+     ],
+     "answer": 0,
+     "explain": "Hay concesión: el resultado contradice lo esperado."
+    },
+    {
+     "id": "co-b1-1-7",
+     "type": "choice",
+     "prompt": "Ele não desistiu, ___ das dificuldades.",
+     "options": [
+      "embora",
+      "apesar",
+      "porém"
+     ],
+     "answer": 1,
+     "explain": "Solo apesar se construye con de + sustantivo."
+    },
+    {
+     "id": "co-b1-1-8",
+     "type": "choice",
+     "prompt": "Eu ia te ligar, ___ a bateria acabou.",
+     "options": [
+      "mesmo que",
+      "em vez de",
+      "só que"
+     ],
+     "answer": 2,
+     "explain": "só que introduce el obstáculo en lengua hablada."
+    },
+    {
+     "id": "co-b1-1-9",
+     "type": "fix",
+     "prompt": "Embora é caro, vale a pena.",
+     "answers": [
+      "Embora seja caro, vale a pena.",
+      "Apesar de ser caro, vale a pena."
+     ],
+     "explain": "embora exige subjuntivo: seja."
+    },
+    {
+     "id": "co-b1-1-10",
+     "type": "fix",
+     "prompt": "Sin embargo, o projeto continua.",
+     "answers": [
+      "No entanto, o projeto continua.",
+      "Porém, o projeto continua.",
+      "Contudo, o projeto continua.",
+      "Todavia, o projeto continua.",
+      "Entretanto, o projeto continua."
+     ],
+     "explain": "«Sin embargo» se dice no entanto o porém."
+    },
+    {
+     "id": "co-b1-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "apesar",
+      "saímos",
+      "chuva",
+      "da"
+     ],
+     "answers": [
+      "Saímos apesar da chuva.",
+      "Apesar da chuva saímos."
+     ],
+     "explain": "apesar da une de + a."
+    },
+    {
+     "id": "co-b1-1-12",
+     "type": "translate",
+     "prompt": "Aunque sea difícil, voy a intentarlo.",
+     "answers": [
+      "Embora seja difícil, vou tentar.",
+      "Mesmo que seja difícil, vou tentar.",
+      "Ainda que seja difícil, vou tentar.",
+      "Embora seja difícil, eu vou tentar.",
+      "Mesmo que seja difícil, eu vou tentar.",
+      "Ainda que seja difícil, eu vou tentar."
+     ],
+     "explain": "Concesión + subjuntivo: seja; sin «a» antes del infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "co-b1-2",
+   "level": "B1",
+   "title": "Causa y consecuencia: já que, portanto, graças a",
+   "intro": "Conectores para argumentar por qué pasa algo y qué resulta de ello.",
+   "learn": [
+    {
+     "id": "co-b1-2-w1",
+     "en": "já que",
+     "es": "ya que",
+     "def": "Causa conocida por los interlocutores.",
+     "example": "Já que você está aqui, me ajude."
+    },
+    {
+     "id": "co-b1-2-w2",
+     "en": "visto que",
+     "es": "visto que",
+     "def": "Causa, en registro formal.",
+     "example": "Visto que chove, adiaremos o evento."
+    },
+    {
+     "id": "co-b1-2-w3",
+     "en": "graças a",
+     "es": "gracias a",
+     "def": "Causa con efecto positivo; se contrae: graças ao, à.",
+     "example": "Graças ao seu apoio, consegui."
+    },
+    {
+     "id": "co-b1-2-w4",
+     "en": "portanto",
+     "es": "por lo tanto",
+     "def": "Conclusión o consecuencia lógica.",
+     "example": "O prazo acabou; portanto, não aceitamos pedidos."
+    },
+    {
+     "id": "co-b1-2-w5",
+     "en": "por isso",
+     "es": "por eso",
+     "def": "Consecuencia, de uso general.",
+     "example": "Dormi mal, por isso estou com sono."
+    },
+    {
+     "id": "co-b1-2-w6",
+     "en": "de modo que",
+     "es": "de modo que",
+     "def": "Consecuencia derivada de una acción.",
+     "example": "Choveu muito, de modo que a rua alagou."
+    },
+    {
+     "id": "co-b1-2-w7",
+     "en": "tanto que",
+     "es": "tanto que",
+     "def": "Indica intensidad y resultado.",
+     "example": "Riu tanto que chorou."
+    },
+    {
+     "id": "co-b1-2-w8",
+     "en": "devido a",
+     "es": "debido a",
+     "def": "Causa, formal; se contrae: devido ao, à.",
+     "example": "Devido à greve, não há aulas."
+    },
+    {
+     "id": "co-b1-2-w9",
+     "en": "afinal",
+     "es": "al fin y al cabo",
+     "def": "Justifica lo dicho o marca un desenlace.",
+     "example": "Descanse; afinal, você merece."
+    }
+   ],
+   "items": [
+    {
+     "id": "co-b1-2-1",
+     "type": "gap",
+     "prompt": "Graças ___ internet, trabalho de casa. (usa la crase)",
+     "answers": [
+      "à"
+     ],
+     "explain": "graças a + a = graças à."
+    },
+    {
+     "id": "co-b1-2-2",
+     "type": "gap",
+     "prompt": "Já ___ ninguém quer falar, vou começar.",
+     "answers": [
+      "que"
+     ],
+     "explain": "La locución es já que."
+    },
+    {
+     "id": "co-b1-2-3",
+     "type": "gap",
+     "prompt": "A empresa faliu; ___, muitos perderam o emprego. (por lo tanto)",
+     "answers": [
+      "portanto",
+      "por conseguinte"
+     ],
+     "explain": "portanto presenta la consecuencia."
+    },
+    {
+     "id": "co-b1-2-4",
+     "type": "gap",
+     "prompt": "Ela cantou ___ que ficou sem voz. (tanto)",
+     "answers": [
+      "tanto"
+     ],
+     "explain": "tanto que une intensidad y resultado."
+    },
+    {
+     "id": "co-b1-2-5",
+     "type": "gap",
+     "prompt": "Devido ___ mau tempo, o voo atrasou. (usa la contracción)",
+     "answers": [
+      "ao"
+     ],
+     "explain": "a + o = ao: devido ao."
+    },
+    {
+     "id": "co-b1-2-6",
+     "type": "choice",
+     "prompt": "___ o trânsito estava parado, fomos de metrô.",
+     "options": [
+      "Como",
+      "Portanto",
+      "Tanto que"
+     ],
+     "answer": 0,
+     "explain": "Al inicio, como presenta la causa."
+    },
+    {
+     "id": "co-b1-2-7",
+     "type": "choice",
+     "prompt": "Ele estudou bastante, ___ passou no concurso.",
+     "options": [
+      "já que",
+      "por isso",
+      "devido a"
+     ],
+     "answer": 1,
+     "explain": "El aprobado es consecuencia del estudio."
+    },
+    {
+     "id": "co-b1-2-8",
+     "type": "choice",
+     "prompt": "Não precisa ter pressa, ___ a loja só abre às dez.",
+     "options": [
+      "portanto",
+      "de modo que",
+      "já que"
+     ],
+     "answer": 2,
+     "explain": "Se introduce la razón por la que no hay prisa."
+    },
+    {
+     "id": "co-b1-2-9",
+     "type": "fix",
+     "prompt": "Gracias a você, cheguei a tempo.",
+     "answers": [
+      "Graças a você, cheguei a tempo.",
+      "Graças a você, eu cheguei a tempo.",
+      "Graças a você, cheguei na hora."
+     ],
+     "explain": "Se escribe graças, con ç y s."
+    },
+    {
+     "id": "co-b1-2-10",
+     "type": "fix",
+     "prompt": "Faltou luz, por lo tanto a reunião foi cancelada.",
+     "answers": [
+      "Faltou luz, portanto a reunião foi cancelada.",
+      "Faltou luz, por isso a reunião foi cancelada."
+     ],
+     "explain": "«Por lo tanto» se dice portanto."
+    },
+    {
+     "id": "co-b1-2-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "que",
+      "já",
+      "fome",
+      "com",
+      "vamos",
+      "comer",
+      "você",
+      "está"
+     ],
+     "answers": [
+      "Já que você está com fome vamos comer.",
+      "Vamos comer já que você está com fome."
+     ],
+     "explain": "já que introduce la causa."
+    },
+    {
+     "id": "co-b1-2-12",
+     "type": "translate",
+     "prompt": "Debido a la lluvia, no fuimos a la playa.",
+     "answers": [
+      "Por causa da chuva, não fomos à praia.",
+      "Devido à chuva, não fomos à praia."
+     ],
+     "explain": "devido à y por causa da expresan la causa."
+    }
+   ]
+  },
+  {
+   "id": "co-b2-1",
+   "level": "B2",
+   "title": "Condición y finalidad: caso, desde que, a fim de",
+   "intro": "Condiciones y propósitos con los modos verbales correctos.",
+   "learn": [
+    {
+     "id": "co-b2-1-w1",
+     "en": "caso",
+     "es": "en caso de que",
+     "def": "Condición con presente de subjuntivo, sin «que».",
+     "example": "Caso chova, ficaremos em casa."
+    },
+    {
+     "id": "co-b2-1-w2",
+     "en": "desde que",
+     "es": "siempre que / con tal de que",
+     "def": "Condición con subjuntivo; con indicativo significa «desde que».",
+     "example": "Pode sair, desde que volte cedo."
+    },
+    {
+     "id": "co-b2-1-w3",
+     "en": "contanto que",
+     "es": "con tal que",
+     "def": "Condición necesaria, con subjuntivo.",
+     "example": "Empresto, contanto que devolva."
+    },
+    {
+     "id": "co-b2-1-w4",
+     "en": "a menos que",
+     "es": "a menos que",
+     "def": "Excepción, con subjuntivo.",
+     "example": "Vou a pé, a menos que chova."
+    },
+    {
+     "id": "co-b2-1-w5",
+     "en": "a não ser que",
+     "es": "a no ser que",
+     "def": "Excepción, muy frecuente al hablar.",
+     "example": "Não vou, a não ser que você vá."
+    },
+    {
+     "id": "co-b2-1-w6",
+     "en": "para que",
+     "es": "para que",
+     "def": "Finalidad con subjuntivo.",
+     "example": "Falei alto para que todos ouvissem."
+    },
+    {
+     "id": "co-b2-1-w7",
+     "en": "a fim de",
+     "es": "a fin de",
+     "def": "Finalidad con infinitivo; coloquialmente, estar a fim de = tener ganas.",
+     "example": "Saiu cedo a fim de evitar filas."
+    },
+    {
+     "id": "co-b2-1-w8",
+     "en": "sem que",
+     "es": "sin que",
+     "def": "Acción que no ocurre; con subjuntivo.",
+     "example": "Saiu sem que ninguém percebesse."
+    },
+    {
+     "id": "co-b2-1-w9",
+     "en": "senão",
+     "es": "si no / de lo contrario",
+     "def": "Consecuencia de no cumplir algo; se escribe junto.",
+     "example": "Corra, senão vai perder o ônibus."
+    }
+   ],
+   "items": [
+    {
+     "id": "co-b2-1-1",
+     "type": "gap",
+     "prompt": "Caso você ___ alguma dúvida, escreva-nos. (ter)",
+     "answers": [
+      "tenha"
+     ],
+     "explain": "caso pide presente de subjuntivo."
+    },
+    {
+     "id": "co-b2-1-2",
+     "type": "gap",
+     "prompt": "Falei devagar para que ele ___ entender. (conseguir)",
+     "answers": [
+      "conseguisse"
+     ],
+     "explain": "para que pide subjuntivo; en pasado, conseguisse."
+    },
+    {
+     "id": "co-b2-1-3",
+     "type": "gap",
+     "prompt": "Pode usar meu carro, contanto que ___ gasolina. (você: colocar)",
+     "answers": [
+      "coloque"
+     ],
+     "explain": "contanto que pide subjuntivo."
+    },
+    {
+     "id": "co-b2-1-4",
+     "type": "gap",
+     "prompt": "Estude mais, ___ vai reprovar. (de lo contrario)",
+     "answers": [
+      "senão"
+     ],
+     "explain": "senão escrito junto significa «de lo contrario»."
+    },
+    {
+     "id": "co-b2-1-5",
+     "type": "gap",
+     "prompt": "Entrou no quarto sem que o bebê ___. (acordar)",
+     "answers": [
+      "acordasse"
+     ],
+     "explain": "sem que pide subjuntivo; en pasado, acordasse."
+    },
+    {
+     "id": "co-b2-1-6",
+     "type": "choice",
+     "prompt": "Ele não vai aceitar, ___ melhorem o salário.",
+     "options": [
+      "a menos que",
+      "para que",
+      "desde"
+     ],
+     "answer": 0,
+     "explain": "a menos que marca la única excepción."
+    },
+    {
+     "id": "co-b2-1-7",
+     "type": "choice",
+     "prompt": "Criaram o site ___ divulgar o projeto.",
+     "options": [
+      "para que",
+      "a fim de",
+      "caso"
+     ],
+     "answer": 1,
+     "explain": "Con infinitivo se usa a fim de."
+    },
+    {
+     "id": "co-b2-1-8",
+     "type": "choice",
+     "prompt": "Vou à festa, ___ você também vá.",
+     "options": [
+      "sem",
+      "a fim de",
+      "desde que"
+     ],
+     "answer": 2,
+     "explain": "desde que + subjuntivo expresa condición."
+    },
+    {
+     "id": "co-b2-1-9",
+     "type": "fix",
+     "prompt": "No caso que haja atraso, avise.",
+     "answers": [
+      "Caso haja atraso, avise.",
+      "No caso de haver atraso, avise.",
+      "Em caso de atraso, avise.",
+      "Se houver atraso, avise."
+     ],
+     "explain": "Se dice caso + subjuntivo o no caso de + infinitivo."
+    },
+    {
+     "id": "co-b2-1-10",
+     "type": "fix",
+     "prompt": "Saí cedo para que não perder o trem.",
+     "answers": [
+      "Saí cedo para não perder o trem.",
+      "Saí cedo a fim de não perder o trem."
+     ],
+     "explain": "Con el mismo sujeto se usa para + infinitivo."
+    },
+    {
+     "id": "co-b2-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "não",
+      "a",
+      "chova",
+      "que",
+      "ser",
+      "não",
+      "vamos",
+      "sair"
+     ],
+     "answers": [
+      "Não vamos sair a não ser que chova.",
+      "A não ser que chova não vamos sair."
+     ],
+     "explain": "a não ser que introduce la excepción."
+    },
+    {
+     "id": "co-b2-1-12",
+     "type": "translate",
+     "prompt": "Te lo explico para que entiendas.",
+     "answers": [
+      "Eu te explico para que você entenda.",
+      "Te explico para que você entenda.",
+      "Vou te explicar para que você entenda.",
+      "Eu explico para que você entenda.",
+      "Eu te explico para você entender.",
+      "Te explico para você entender."
+     ],
+     "explain": "para que + subjuntivo, o para você + infinitivo."
+    }
+   ]
+  },
+  {
+   "id": "co-b2-2",
+   "level": "B2",
+   "title": "Organizar un argumento: além disso, aliás, em suma",
+   "intro": "Articuladores para estructurar un texto o un debate.",
+   "learn": [
+    {
+     "id": "co-b2-2-w1",
+     "en": "aliás",
+     "es": "por cierto / es más",
+     "def": "Añade, corrige o refuerza lo dicho.",
+     "example": "Ele canta bem; aliás, muito bem."
+    },
+    {
+     "id": "co-b2-2-w2",
+     "en": "além disso",
+     "es": "además",
+     "def": "Suma un argumento.",
+     "example": "Além disso, o custo é baixo."
+    },
+    {
+     "id": "co-b2-2-w3",
+     "en": "por um lado",
+     "es": "por un lado",
+     "def": "Abre un contraste de dos aspectos.",
+     "example": "Por um lado, é prático."
+    },
+    {
+     "id": "co-b2-2-w4",
+     "en": "em contrapartida",
+     "es": "en cambio",
+     "def": "Presenta el aspecto opuesto o compensatorio.",
+     "example": "Ganha menos; em contrapartida, tem tempo."
+    },
+    {
+     "id": "co-b2-2-w5",
+     "en": "em suma",
+     "es": "en suma",
+     "def": "Cierra resumiendo.",
+     "example": "Em suma, o resultado é positivo."
+    },
+    {
+     "id": "co-b2-2-w6",
+     "en": "isto é",
+     "es": "es decir",
+     "def": "Explica o precisa.",
+     "example": "Somos três, isto é, a equipe toda."
+    },
+    {
+     "id": "co-b2-2-w7",
+     "en": "em primeiro lugar",
+     "es": "en primer lugar",
+     "def": "Ordena el primer argumento.",
+     "example": "Em primeiro lugar, falemos do preço."
+    },
+    {
+     "id": "co-b2-2-w8",
+     "en": "quanto a",
+     "es": "en cuanto a",
+     "def": "Cambia de tema; se contrae: quanto ao, à.",
+     "example": "Quanto ao prazo, não há problema."
+    },
+    {
+     "id": "co-b2-2-w9",
+     "en": "inclusive",
+     "es": "incluso / de hecho",
+     "def": "Añade un caso que refuerza.",
+     "example": "Todos foram, inclusive o chefe."
+    }
+   ],
+   "items": [
+    {
+     "id": "co-b2-2-1",
+     "type": "gap",
+     "prompt": "Em ___ lugar, quero agradecer a presença de todos. (primero)",
+     "answers": [
+      "primeiro"
+     ],
+     "explain": "em primeiro lugar abre la enumeración."
+    },
+    {
+     "id": "co-b2-2-2",
+     "type": "gap",
+     "prompt": "Quanto ___ preço, podemos negociar. (usa la contracción)",
+     "answers": [
+      "ao"
+     ],
+     "explain": "a + o = ao: quanto ao."
+    },
+    {
+     "id": "co-b2-2-3",
+     "type": "gap",
+     "prompt": "O trabalho é cansativo; em ___, paga muito bem.",
+     "answers": [
+      "contrapartida"
+     ],
+     "explain": "em contrapartida presenta la compensación."
+    },
+    {
+     "id": "co-b2-2-4",
+     "type": "gap",
+     "prompt": "Gosto de Recife. ___, morei lá por três anos. (por cierto / es más)",
+     "answers": [
+      "Aliás"
+     ],
+     "explain": "aliás añade un dato que refuerza."
+    },
+    {
+     "id": "co-b2-2-5",
+     "type": "gap",
+     "prompt": "Por um lado, é barato; por ___ lado, é pouco resistente.",
+     "answers": [
+      "outro"
+     ],
+     "explain": "La pareja es por um lado / por outro lado."
+    },
+    {
+     "id": "co-b2-2-6",
+     "type": "choice",
+     "prompt": "O curso é gratuito e, ___, oferece certificado.",
+     "options": [
+      "além disso",
+      "em contrapartida",
+      "isto é"
+     ],
+     "answer": 0,
+     "explain": "Se suma una ventaja más."
+    },
+    {
+     "id": "co-b2-2-7",
+     "type": "choice",
+     "prompt": "___, a reforma trará mais custos que benefícios.",
+     "options": [
+      "Aliás",
+      "Em suma",
+      "Quanto a"
+     ],
+     "answer": 1,
+     "explain": "em suma cierra la argumentación."
+    },
+    {
+     "id": "co-b2-2-8",
+     "type": "choice",
+     "prompt": "Voltaremos no fim do mês, ___, no dia trinta.",
+     "options": [
+      "em contrapartida",
+      "por um lado",
+      "isto é"
+     ],
+     "answer": 2,
+     "explain": "isto é precisa la fecha."
+    },
+    {
+     "id": "co-b2-2-9",
+     "type": "fix",
+     "prompt": "Ademais de caro, é feio.",
+     "answers": [
+      "Além de caro, é feio.",
+      "Além de ser caro, é feio."
+     ],
+     "explain": "«Además de» se dice além de."
+    },
+    {
+     "id": "co-b2-2-10",
+     "type": "fix",
+     "prompt": "En cambio, o outro hotel inclui o café da manhã.",
+     "answers": [
+      "Em contrapartida, o outro hotel inclui o café da manhã.",
+      "Já o outro hotel inclui o café da manhã.",
+      "Por outro lado, o outro hotel inclui o café da manhã."
+     ],
+     "explain": "«En cambio» se expresa con em contrapartida o já."
+    },
+    {
+     "id": "co-b2-2-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "inclusive",
+      "o",
+      "gostou",
+      "diretor",
+      "todo",
+      "mundo"
+     ],
+     "answers": [
+      "Todo mundo gostou, inclusive o diretor."
+     ],
+     "explain": "inclusive añade un caso llamativo."
+    },
+    {
+     "id": "co-b2-2-12",
+     "type": "translate",
+     "prompt": "En cuanto a la seguridad, no hay problema.",
+     "answers": [
+      "Quanto à segurança, não há problema.",
+      "Quanto à segurança, não tem problema.",
+      "Em relação à segurança, não há problema.",
+      "Em relação à segurança, não tem problema."
+     ],
+     "explain": "a + a = à: quanto à segurança."
+    }
+   ]
+  },
+  {
+   "id": "co-c1-1",
+   "level": "C1",
+   "title": "Registro culto: contudo, por conseguinte, não obstante",
+   "intro": "Conectores propios de textos académicos, profesionales y periodísticos.",
+   "learn": [
+    {
+     "id": "co-c1-1-w1",
+     "en": "contudo",
+     "es": "sin embargo",
+     "def": "Oposición formal, muy usada por escrito.",
+     "example": "O método é eficaz; contudo, é lento."
+    },
+    {
+     "id": "co-c1-1-w2",
+     "en": "todavia",
+     "es": "no obstante",
+     "def": "Oposición formal; no significa «todavía» (ainda).",
+     "example": "Prometeu vir; todavia, faltou."
+    },
+    {
+     "id": "co-c1-1-w3",
+     "en": "entretanto",
+     "es": "sin embargo",
+     "def": "Oposición; no significa «entretanto» (enquanto isso) en el uso actual de Brasil.",
+     "example": "As vendas subiram; entretanto, o lucro caiu."
+    },
+    {
+     "id": "co-c1-1-w4",
+     "en": "por conseguinte",
+     "es": "por consiguiente",
+     "def": "Consecuencia formal.",
+     "example": "Não houve quórum; por conseguinte, adiou-se a votação."
+    },
+    {
+     "id": "co-c1-1-w5",
+     "en": "outrossim",
+     "es": "asimismo",
+     "def": "Adición muy formal, típica de documentos.",
+     "example": "Outrossim, solicito a revisão do contrato."
+    },
+    {
+     "id": "co-c1-1-w6",
+     "en": "não obstante",
+     "es": "no obstante / pese a",
+     "def": "Concesión formal; admite sustantivo directo.",
+     "example": "Não obstante a crise, a empresa cresceu."
+    },
+    {
+     "id": "co-c1-1-w7",
+     "en": "haja vista",
+     "es": "habida cuenta de",
+     "def": "Presenta la justificación o prueba.",
+     "example": "Há riscos, haja vista o último relatório."
+    },
+    {
+     "id": "co-c1-1-w8",
+     "en": "posto que",
+     "es": "puesto que / aunque",
+     "def": "En la norma clásica es concesivo; en Brasil se usa a menudo como causal.",
+     "example": "Aceitou o cargo, posto que o temesse."
+    },
+    {
+     "id": "co-c1-1-w9",
+     "en": "com efeito",
+     "es": "en efecto",
+     "def": "Confirma y refuerza una afirmación.",
+     "example": "Com efeito, os dados confirmam a tese."
+    }
+   ],
+   "items": [
+    {
+     "id": "co-c1-1-1",
+     "type": "gap",
+     "prompt": "O estudo é rigoroso; ___, sua amostra é pequena. (sin embargo, empieza por c)",
+     "answers": [
+      "contudo"
+     ],
+     "explain": "contudo introduce una objeción formal."
+    },
+    {
+     "id": "co-c1-1-2",
+     "type": "gap",
+     "prompt": "A lei não foi aprovada; por ___, nada muda.",
+     "answers": [
+      "conseguinte"
+     ],
+     "explain": "La locución es por conseguinte."
+    },
+    {
+     "id": "co-c1-1-3",
+     "type": "gap",
+     "prompt": "Não ___ os esforços, o déficit persiste.",
+     "answers": [
+      "obstante"
+     ],
+     "explain": "não obstante equivale a «pese a»."
+    },
+    {
+     "id": "co-c1-1-4",
+     "type": "gap",
+     "prompt": "Os preços subiram, haja ___ o índice de março.",
+     "answers": [
+      "vista"
+     ],
+     "explain": "haja vista se mantiene invariable en este uso."
+    },
+    {
+     "id": "co-c1-1-5",
+     "type": "gap",
+     "prompt": "Com ___, o autor tem razão ao criticar o modelo. (en efecto)",
+     "answers": [
+      "efeito"
+     ],
+     "explain": "com efeito confirma lo afirmado."
+    },
+    {
+     "id": "co-c1-1-6",
+     "type": "choice",
+     "prompt": "Ele ___ não respondeu ao e-mail; continuamos esperando. (todavía)",
+     "options": [
+      "ainda",
+      "todavia",
+      "contudo"
+     ],
+     "answer": 0,
+     "explain": "«Todavía no» se dice ainda não; todavia significa «sin embargo»."
+    },
+    {
+     "id": "co-c1-1-7",
+     "type": "choice",
+     "prompt": "A obra é cara; ___, é indispensável.",
+     "options": [
+      "por conseguinte",
+      "entretanto",
+      "haja vista"
+     ],
+     "answer": 1,
+     "explain": "Hay oposición entre coste y necesidad."
+    },
+    {
+     "id": "co-c1-1-8",
+     "type": "choice",
+     "prompt": "Os recursos se esgotaram; ___, o programa foi encerrado.",
+     "options": [
+      "não obstante",
+      "todavia",
+      "por conseguinte"
+     ],
+     "answer": 2,
+     "explain": "El cierre es consecuencia de la falta de recursos."
+    },
+    {
+     "id": "co-c1-1-9",
+     "type": "fix",
+     "prompt": "Sin embargo de tudo, seguimos otimistas.",
+     "answers": [
+      "Apesar de tudo, seguimos otimistas.",
+      "Não obstante tudo, seguimos otimistas."
+     ],
+     "explain": "Se dice apesar de tudo o não obstante tudo."
+    },
+    {
+     "id": "co-c1-1-10",
+     "type": "fix",
+     "prompt": "Por consiguiente, o prazo será prorrogado.",
+     "answers": [
+      "Por conseguinte, o prazo será prorrogado.",
+      "Portanto, o prazo será prorrogado.",
+      "Consequentemente, o prazo será prorrogado."
+     ],
+     "explain": "La forma portuguesa es por conseguinte."
+    },
+    {
+     "id": "co-c1-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "crise",
+      "a",
+      "não",
+      "cresceu",
+      "obstante",
+      "empresa",
+      "a"
+     ],
+     "answers": [
+      "Não obstante a crise a empresa cresceu.",
+      "A empresa cresceu não obstante a crise."
+     ],
+     "explain": "não obstante va directamente con el sustantivo."
+    },
+    {
+     "id": "co-c1-1-12",
+     "type": "translate",
+     "prompt": "El plan es ambicioso; sin embargo, es viable.",
+     "answers": [
+      "O plano é ambicioso; contudo, é viável.",
+      "O plano é ambicioso; no entanto, é viável.",
+      "O plano é ambicioso; porém, é viável.",
+      "O plano é ambicioso; todavia, é viável.",
+      "O plano é ambicioso; entretanto, é viável.",
+      "O plano é ambicioso, mas é viável."
+     ],
+     "explain": "contudo, porém o no entanto expresan la oposición."
+    }
+   ]
+  },
+  {
+   "id": "co-c2-1",
+   "level": "C2",
+   "title": "Matices de precisión: porquanto, conquanto, ao passo que",
+   "intro": "Conectores de alta precisión para prosa jurídica, académica y literaria.",
+   "learn": [
+    {
+     "id": "co-c2-1-w1",
+     "en": "conquanto",
+     "es": "aunque",
+     "def": "Concesión literaria o jurídica; pide subjuntivo.",
+     "example": "Conquanto discorde, respeito a decisão."
+    },
+    {
+     "id": "co-c2-1-w2",
+     "en": "porquanto",
+     "es": "por cuanto / ya que",
+     "def": "Causa muy formal, sobre todo en textos jurídicos.",
+     "example": "O recurso é nulo, porquanto foi apresentado tarde."
+    },
+    {
+     "id": "co-c2-1-w3",
+     "en": "ao passo que",
+     "es": "mientras que",
+     "def": "Contrasta dos hechos paralelos.",
+     "example": "Ela é calma, ao passo que o irmão é agitado."
+    },
+    {
+     "id": "co-c2-1-w4",
+     "en": "se bem que",
+     "es": "si bien",
+     "def": "Matiza o corrige lo anterior.",
+     "example": "Gostei do filme, se bem que o final é fraco."
+    },
+    {
+     "id": "co-c2-1-w5",
+     "en": "por mais que",
+     "es": "por más que",
+     "def": "Concesión intensiva, con subjuntivo.",
+     "example": "Por mais que tente, não consigo."
+    },
+    {
+     "id": "co-c2-1-w6",
+     "en": "nem que",
+     "es": "aunque sea / ni aunque",
+     "def": "Condición extrema, con subjuntivo.",
+     "example": "Vou terminar, nem que passe a noite."
+    },
+    {
+     "id": "co-c2-1-w7",
+     "en": "tanto mais que",
+     "es": "tanto más cuanto que",
+     "def": "Refuerza un argumento con otra razón.",
+     "example": "Convém recusar, tanto mais que há riscos."
+    },
+    {
+     "id": "co-c2-1-w8",
+     "en": "de resto",
+     "es": "por lo demás",
+     "def": "Cierra o añade una observación general.",
+     "example": "De resto, nada a declarar."
+    },
+    {
+     "id": "co-c2-1-w9",
+     "en": "à medida que",
+     "es": "a medida que",
+     "def": "Proporción; no la confundas con na medida em que (porque / en la medida en que).",
+     "example": "À medida que envelhece, fica mais paciente."
+    }
+   ],
+   "items": [
+    {
+     "id": "co-c2-1-1",
+     "type": "gap",
+     "prompt": "O Norte cresceu, ao ___ que o Sul estagnou.",
+     "answers": [
+      "passo"
+     ],
+     "explain": "ao passo que contrasta dos situaciones."
+    },
+    {
+     "id": "co-c2-1-2",
+     "type": "gap",
+     "prompt": "Por mais que ela ___, ninguém a escuta. (insistir)",
+     "answers": [
+      "insista"
+     ],
+     "explain": "por mais que pide subjuntivo."
+    },
+    {
+     "id": "co-c2-1-3",
+     "type": "gap",
+     "prompt": "Vou entregar o relatório, nem que ___ que virar a noite. (ter, eu)",
+     "answers": [
+      "tenha",
+      "eu tenha"
+     ],
+     "explain": "nem que pide presente de subjuntivo."
+    },
+    {
+     "id": "co-c2-1-4",
+     "type": "gap",
+     "prompt": "___ medida que os anos passam, as lembranças mudam.",
+     "answers": [
+      "À"
+     ],
+     "explain": "La locución lleva crase: à medida que."
+    },
+    {
+     "id": "co-c2-1-5",
+     "type": "gap",
+     "prompt": "Conquanto ___ talentoso, falta-lhe disciplina. (ser, ele)",
+     "answers": [
+      "seja",
+      "ele seja"
+     ],
+     "explain": "conquanto pide subjuntivo."
+    },
+    {
+     "id": "co-c2-1-6",
+     "type": "choice",
+     "prompt": "O pedido foi indeferido, ___ não havia provas.",
+     "options": [
+      "porquanto",
+      "conquanto",
+      "ao passo que"
+     ],
+     "answer": 0,
+     "explain": "porquanto introduce la causa."
+    },
+    {
+     "id": "co-c2-1-7",
+     "type": "choice",
+     "prompt": "___ reconheça o esforço, não posso aprovar o texto.",
+     "options": [
+      "Porquanto",
+      "Conquanto",
+      "De resto"
+     ],
+     "answer": 1,
+     "explain": "Se concede algo y luego se niega la aprobación."
+    },
+    {
+     "id": "co-c2-1-8",
+     "type": "choice",
+     "prompt": "Aceito o convite, ___ não poderei ficar até o fim.",
+     "options": [
+      "nem que",
+      "tanto mais que",
+      "se bem que"
+     ],
+     "answer": 2,
+     "explain": "se bem que matiza la aceptación."
+    },
+    {
+     "id": "co-c2-1-9",
+     "type": "fix",
+     "prompt": "Por mais que é difícil, vale tentar.",
+     "answers": [
+      "Por mais que seja difícil, vale tentar.",
+      "Por mais difícil que seja, vale tentar."
+     ],
+     "explain": "por mais que exige subjuntivo: seja."
+    },
+    {
+     "id": "co-c2-1-10",
+     "type": "fix",
+     "prompt": "Ele trabalha, mientras que ela descansa.",
+     "answers": [
+      "Ele trabalha, ao passo que ela descansa.",
+      "Ele trabalha, enquanto ela descansa."
+     ],
+     "explain": "«Mientras que» se dice ao passo que o enquanto."
+    },
+    {
+     "id": "co-c2-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "que",
+      "o",
+      "mais",
+      "há",
+      "riscos",
+      "recuse",
+      "tanto",
+      "pedido"
+     ],
+     "answers": [
+      "Recuse o pedido tanto mais que há riscos."
+     ],
+     "explain": "tanto mais que refuerza la recomendación."
+    },
+    {
+     "id": "co-c2-1-12",
+     "type": "translate",
+     "prompt": "Mi hermana estudia derecho, mientras que yo estudio medicina.",
+     "answers": [
+      "Minha irmã estuda direito, ao passo que eu estudo medicina.",
+      "A minha irmã estuda direito, ao passo que eu estudo medicina.",
+      "Minha irmã estuda direito, enquanto eu estudo medicina.",
+      "A minha irmã estuda direito, enquanto eu estudo medicina.",
+      "Minha irmã estuda direito, ao passo que estudo medicina."
+     ],
+     "explain": "ao passo que o enquanto contrastan los dos sujetos."
+    }
+   ]
+  }
+ ]
+}

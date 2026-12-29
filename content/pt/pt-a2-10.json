@@ -1,0 +1,1454 @@
+{
+ "id": "pt-a2-10",
+ "level": "A2",
+ "n": 10,
+ "title": "Cultura e lazer",
+ "goals": [
+  "Decir cuánto tiempo llevas haciendo algo con há y faz.",
+  "Usar desde y durante.",
+  "Hablar de lo que se ha repetido últimamente con tenho + participio.",
+  "Hablar de cine, música, teatro y libros.",
+  "Opinar, recomendar y responder a otras opiniones."
+ ],
+ "learn": [
+  {
+   "id": "g-ha-faz",
+   "kind": "grammar",
+   "title": "Há y faz: tiempo transcurrido",
+   "html": "<p>Para decir cuánto tiempo lleva algo, se usan <strong>há</strong> o <strong>faz</strong> + cantidad de tiempo, con el verbo en presente si la acción sigue.</p><table><thead><tr><th>En español</th><th>En portugués</th></tr></thead><tbody><tr><td>Vivo aquí desde hace dos años.</td><td><em>Moro aqui há dois anos.</em></td></tr><tr><td>Hace tres meses que no voy al cine.</td><td><em>Faz três meses que não vou ao cinema.</em></td></tr><tr><td>Vi la película hace una semana.</td><td><em>Vi o filme há uma semana.</em></td></tr><tr><td>¿Cuánto tiempo llevas tocando?</td><td><em>Há quanto tempo você toca?</em></td></tr></tbody></table><p><strong>Faz</strong> y <strong>há</strong> no cambian aunque el tiempo sea plural: <em>faz dez anos</em>. Con <em>há</em> no se añade <em>atrás</em> en la norma culta.</p>",
+   "watch": [
+    {
+     "wrong": "Fazem dois anos que estudo violão.",
+     "right": "Faz dois anos que estudo violão.",
+     "why": "Faz de tiempo es invariable."
+    },
+    {
+     "wrong": "Tenho dois anos morando aqui.",
+     "right": "Moro aqui há dois anos.",
+     "why": "«Tengo dos años viviendo» no existe en portugués."
+    },
+    {
+     "wrong": "Vi a peça faz três dias atrás.",
+     "right": "Vi a peça faz três dias.",
+     "why": "Faz o há ya indican pasado: atrás sobra."
+    }
+   ]
+  },
+  {
+   "id": "g-desde-durante",
+   "kind": "grammar",
+   "title": "Desde y durante",
+   "html": "<p><strong>Desde</strong> marca el punto de partida; <strong>durante</strong> marca cuánto dura.</p><table><thead><tr><th>Palabra</th><th>Indica</th><th>Ejemplo</th></tr></thead><tbody><tr><td>desde</td><td>inicio</td><td><em>Toco violão desde 2020.</em></td></tr><tr><td>desde que</td><td>inicio con verbo</td><td><em>Leio mais desde que me mudei.</em></td></tr><tr><td>durante</td><td>duración</td><td><em>Li muito durante as férias.</em></td></tr><tr><td>há / faz</td><td>cantidad de tiempo</td><td><em>Canto no coral há um ano.</em></td></tr></tbody></table><p>Fíjate: <em>desde 2020</em> (fecha) pero <em>há quatro anos</em> (cantidad).</p>",
+   "watch": [
+    {
+     "wrong": "Estudo dança desde três anos.",
+     "right": "Estudo dança há três anos.",
+     "why": "Una cantidad de tiempo pide há o faz; desde pide un punto de inicio."
+    },
+    {
+     "wrong": "Dormi en el filme durante.",
+     "right": "Dormi durante o filme.",
+     "why": "Durante va antes del sustantivo."
+    },
+    {
+     "wrong": "Durante que eu lia, ele cantava.",
+     "right": "Enquanto eu lia, ele cantava.",
+     "why": "Con verbo se usa enquanto, no durante que."
+    }
+   ]
+  },
+  {
+   "id": "g-ppc",
+   "kind": "grammar",
+   "title": "Tenho estudado: el pretérito perfeito composto",
+   "html": "<p>Se forma con el presente de <strong>ter</strong> + participio. Expresa algo que se <strong>repite o continúa desde el pasado hasta hoy</strong>. No equivale al «he estudiado» de una sola vez.</p><table><thead><tr><th>Sujeto</th><th>ter + participio</th></tr></thead><tbody><tr><td>eu</td><td><em>tenho lido</em></td></tr><tr><td>você, ele, ela, a gente</td><td><em>tem lido</em></td></tr><tr><td>nós</td><td><em>temos lido</em></td></tr><tr><td>vocês, eles, elas</td><td><em>têm lido</em></td></tr></tbody></table><p>Participios irregulares: <em>feito, visto, dito, escrito, vindo, posto, aberto</em>.</p><table><thead><tr><th>En español</th><th>En portugués</th></tr></thead><tbody><tr><td>He visto esa película.</td><td><em>Já vi esse filme.</em></td></tr><tr><td>Últimamente he visto muchas series.</td><td><em>Ultimamente tenho visto muitas séries.</em></td></tr><tr><td>Nunca he ido a Salvador.</td><td><em>Nunca fui a Salvador.</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Eu tenho visto esse filme uma vez.",
+     "right": "Eu já vi esse filme uma vez.",
+     "why": "Una experiencia puntual va en perfeito simple."
+    },
+    {
+     "wrong": "Ultimamente eu he lido muito.",
+     "right": "Ultimamente eu tenho lido muito.",
+     "why": "El auxiliar es ter."
+    },
+    {
+     "wrong": "Eles tem ensaiado muito.",
+     "right": "Eles têm ensaiado muito.",
+     "why": "La tercera persona del plural lleva acento: têm."
+    }
+   ]
+  },
+  {
+   "id": "v-cinema",
+   "kind": "vocab",
+   "title": "Cine, música y salidas",
+   "words": [
+    {
+     "id": "w-filme",
+     "en": "o filme",
+     "es": "la película",
+     "example": "O filme começa às oito."
+    },
+    {
+     "id": "w-sessao",
+     "en": "a sessão",
+     "es": "la función",
+     "example": "A sessão das seis está lotada."
+    },
+    {
+     "id": "w-ingresso",
+     "en": "o ingresso",
+     "es": "el boleto, la entrada",
+     "example": "Comprei dois ingressos."
+    },
+    {
+     "id": "w-estreia",
+     "en": "a estreia",
+     "es": "el estreno",
+     "example": "A estreia é na quinta."
+    },
+    {
+     "id": "w-legenda",
+     "en": "a legenda",
+     "es": "el subtítulo",
+     "example": "Vejo com legenda em português."
+    },
+    {
+     "id": "w-ator",
+     "en": "o ator",
+     "es": "el actor",
+     "example": "O ator principal é muito bom."
+    },
+    {
+     "id": "w-diretora",
+     "en": "a diretora",
+     "es": "la directora",
+     "example": "A diretora é de Recife."
+    },
+    {
+     "id": "w-show",
+     "en": "o show",
+     "es": "el concierto",
+     "example": "O show foi incrível."
+    },
+    {
+     "id": "w-cancao",
+     "en": "a canção",
+     "es": "la canción",
+     "example": "Essa canção é antiga."
+    },
+    {
+     "id": "w-letra",
+     "en": "a letra",
+     "es": "la letra",
+     "example": "Não entendi a letra."
+    },
+    {
+     "id": "w-banda",
+     "en": "a banda",
+     "es": "la banda",
+     "example": "A banda toca forró."
+    },
+    {
+     "id": "w-palco",
+     "en": "o palco",
+     "es": "el escenario",
+     "example": "Eles subiram no palco."
+    },
+    {
+     "id": "w-peca",
+     "en": "a peça",
+     "es": "la obra de teatro",
+     "example": "A peça dura duas horas."
+    },
+    {
+     "id": "w-museu",
+     "en": "o museu",
+     "es": "el museo",
+     "example": "O museu fecha às cinco."
+    },
+    {
+     "id": "w-exposicao",
+     "en": "a exposição",
+     "es": "la exposición",
+     "example": "Há uma exposição de fotos."
+    },
+    {
+     "id": "w-ensaiar",
+     "en": "ensaiar",
+     "es": "ensayar",
+     "example": "Ensaiamos toda quarta."
+    }
+   ]
+  },
+  {
+   "id": "v-livros",
+   "kind": "vocab",
+   "title": "Libros y opiniones sobre obras",
+   "words": [
+    {
+     "id": "w-livro",
+     "en": "o livro",
+     "es": "el libro",
+     "example": "Estou lendo um livro ótimo."
+    },
+    {
+     "id": "w-romance",
+     "en": "o romance",
+     "es": "la novela",
+     "example": "É um romance de amor."
+    },
+    {
+     "id": "w-conto",
+     "en": "o conto",
+     "es": "el cuento",
+     "example": "Li um conto curto."
+    },
+    {
+     "id": "w-poema",
+     "en": "o poema",
+     "es": "el poema",
+     "example": "Ela leu um poema em voz alta."
+    },
+    {
+     "id": "w-autor",
+     "en": "a autora",
+     "es": "la autora",
+     "example": "A autora nasceu em Belém."
+    },
+    {
+     "id": "w-personagem",
+     "en": "o personagem",
+     "es": "el personaje",
+     "example": "O personagem principal é um menino."
+    },
+    {
+     "id": "w-enredo",
+     "en": "o enredo",
+     "es": "la trama",
+     "example": "O enredo é surpreendente."
+    },
+    {
+     "id": "w-capitulo",
+     "en": "o capítulo",
+     "es": "el capítulo",
+     "example": "Parei no terceiro capítulo."
+    },
+    {
+     "id": "w-livraria",
+     "en": "a livraria",
+     "es": "la librería",
+     "example": "Vou à livraria no sábado."
+    },
+    {
+     "id": "w-biblioteca",
+     "en": "a biblioteca",
+     "es": "la biblioteca",
+     "example": "Pego livros na biblioteca."
+    },
+    {
+     "id": "w-emprestar",
+     "en": "emprestar",
+     "es": "prestar",
+     "example": "Você me empresta esse livro?"
+    },
+    {
+     "id": "w-chato",
+     "en": "chato",
+     "es": "aburrido, pesado",
+     "example": "O final é um pouco chato."
+    },
+    {
+     "id": "w-emocionante",
+     "en": "emocionante",
+     "es": "emocionante",
+     "example": "A história é emocionante."
+    },
+    {
+     "id": "w-engracado",
+     "en": "engraçado",
+     "es": "gracioso",
+     "example": "O filme é muito engraçado."
+    },
+    {
+     "id": "w-recomendar",
+     "en": "recomendar",
+     "es": "recomendar",
+     "example": "Recomendo esse romance."
+    }
+   ]
+  },
+  {
+   "id": "e-opiniao",
+   "kind": "expressions",
+   "title": "Opinar y recomendar",
+   "html": "<p>Para dar tu opinión y reaccionar a la de otros:</p><table><thead><tr><th>Expresión</th><th>Uso</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Eu acho que…</td><td>opinar</td><td><em>Eu acho que o filme é longo.</em></td></tr><tr><td>Na minha opinião,…</td><td>opinar</td><td><em>Na minha opinião, a atriz é ótima.</em></td></tr><tr><td>Para mim,…</td><td>opinar</td><td><em>Para mim, o livro é melhor.</em></td></tr><tr><td>Concordo. / Também acho.</td><td>estar de acuerdo</td><td><em>Também acho! Adorei.</em></td></tr><tr><td>Discordo. / Não acho.</td><td>no estar de acuerdo</td><td><em>Não acho. Achei chato.</em></td></tr><tr><td>O que você achou?</td><td>pedir opinión</td><td><em>O que você achou do show?</em></td></tr><tr><td>Vale a pena.</td><td>recomendar</td><td><em>A exposição vale a pena.</em></td></tr></tbody></table><p><em>Achei</em> + adjetivo = «me pareció»: <em>Achei o final triste.</em></p>"
+  },
+  {
+   "id": "s-pron",
+   "kind": "strategy",
+   "title": "Pronunciación: há, a, ã y las sílabas tónicas",
+   "html": "<p>La <em>h</em> inicial es muda: <em>há</em> (hace) y <em>a</em> suenan igual, pero se escriben distinto.</p><table><thead><tr><th>Escritura</th><th>Idea</th><th>Ejemplos</th></tr></thead><tbody><tr><td>há</td><td>hace (tiempo pasado) o hay</td><td><em>há um ano</em></td></tr><tr><td>a</td><td>distancia o tiempo futuro</td><td><em>daqui a um ano</em></td></tr><tr><td>ão, ã</td><td>vocal nasal</td><td><em>canção, sessão, fã</em></td></tr><tr><td>sílaba tónica</td><td>distinta al español</td><td><em>a polícia, o nível, a academia</em></td></tr><tr><td>é / ê</td><td>abierta / cerrada</td><td><em>a peça (abierta), o poema (cerrada)</em></td></tr></tbody></table>"
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Há y faz",
+   "instructions": "Completa o corrige expresiones de tiempo.",
+   "topic": "g-ha-faz",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "Moro neste bairro ___ cinco anos. (verbo haver)",
+     "answers": [
+      "há"
+     ],
+     "explain": "Há + cantidad de tiempo."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "___ dois meses que não vou a um show. (verbo fazer)",
+     "answers": [
+      "faz"
+     ],
+     "explain": "Faz invariable."
+    },
+    {
+     "id": "A3",
+     "type": "choice",
+     "prompt": "Vi a exposição ___ uma semana.",
+     "options": [
+      "desde",
+      "há",
+      "durante"
+     ],
+     "answer": 1,
+     "explain": "Hace una semana: há."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "Há ___ tempo você toca violão?",
+     "answers": [
+      "quanto"
+     ],
+     "explain": "Há quanto tempo…?"
+    },
+    {
+     "id": "A5",
+     "type": "fix",
+     "prompt": "Fazem três anos que canto no coral.",
+     "answers": [
+      "Faz três anos que canto no coral.",
+      "Há três anos que canto no coral."
+     ],
+     "explain": "Faz no cambia."
+    },
+    {
+     "id": "A6",
+     "type": "fix",
+     "prompt": "Tenho um ano estudando teatro.",
+     "answers": [
+      "Estudo teatro há um ano.",
+      "Faz um ano que estudo teatro.",
+      "Há um ano que estudo teatro.",
+      "Estou estudando teatro há um ano.",
+      "Faz um ano que estou estudando teatro."
+     ],
+     "explain": "Há o faz + tiempo."
+    },
+    {
+     "id": "A7",
+     "type": "choice",
+     "prompt": "O filme estreou há um mês. Significa que estreou…",
+     "options": [
+      "um mês atrás",
+      "daqui a um mês",
+      "durante um mês"
+     ],
+     "answer": 0,
+     "explain": "Há mira al pasado."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Desde o durante",
+   "instructions": "Elige la palabra correcta.",
+   "topic": "g-desde-durante",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "Toco bateria ___ 2021.",
+     "options": [
+      "há",
+      "durante",
+      "desde"
+     ],
+     "answer": 2,
+     "explain": "Punto de inicio: desde."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "Ninguém falou ___ a peça.",
+     "options": [
+      "desde",
+      "durante",
+      "há"
+     ],
+     "answer": 1,
+     "explain": "Duración: durante."
+    },
+    {
+     "id": "B3",
+     "type": "choice",
+     "prompt": "Leio mais ___ que me mudei.",
+     "options": [
+      "desde",
+      "durante",
+      "há"
+     ],
+     "answer": 0,
+     "explain": "Desde que + verbo."
+    },
+    {
+     "id": "B4",
+     "type": "choice",
+     "prompt": "Ele estuda cinema ___ três anos.",
+     "options": [
+      "desde",
+      "há",
+      "durante que"
+     ],
+     "answer": 1,
+     "explain": "Cantidad de tiempo: há."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "Li dois romances ___ as férias. (en el transcurso de)",
+     "answers": [
+      "durante"
+     ],
+     "explain": "Durante + sustantivo."
+    },
+    {
+     "id": "B6",
+     "type": "gap",
+     "prompt": "A livraria está fechada ___ ontem. (punto de inicio)",
+     "answers": [
+      "desde"
+     ],
+     "explain": "Desde + momento."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Canto nesta banda desde dois anos.",
+     "answers": [
+      "Canto nesta banda há dois anos.",
+      "Canto nesta banda faz dois anos.",
+      "Eu canto nesta banda há dois anos.",
+      "Eu canto nesta banda faz dois anos."
+     ],
+     "explain": "Dos años es una cantidad."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Tenho estudado",
+   "instructions": "Forma el pretérito perfeito composto o el simple.",
+   "topic": "g-ppc",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "Ultimamente eu tenho ___ (ler) muitos contos.",
+     "answers": [
+      "lido"
+     ],
+     "explain": "Participio de ler."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "A banda ___ (ter) ensaiado muito este mês.",
+     "answers": [
+      "tem"
+     ],
+     "explain": "A banda: tercera del singular."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "Eles ___ (ter) visto muitas séries ultimamente.",
+     "answers": [
+      "têm"
+     ],
+     "explain": "Plural con acento."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Nós temos ___ (fazer) aulas de dança todo sábado.",
+     "answers": [
+      "feito"
+     ],
+     "explain": "Participio irregular."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "«He visto ese filme» (una experiencia) se dice:",
+     "options": [
+      "Tenho visto esse filme.",
+      "Já vi esse filme.",
+      "Vejo já esse filme."
+     ],
+     "answer": 1,
+     "explain": "Perfeito simple con já."
+    },
+    {
+     "id": "C6",
+     "type": "fix",
+     "prompt": "Ultimamente ela tem escrevido poemas.",
+     "answers": [
+      "Ultimamente ela tem escrito poemas.",
+      "Ela tem escrito poemas ultimamente."
+     ],
+     "explain": "Participio irregular: escrito."
+    },
+    {
+     "id": "C7",
+     "type": "choice",
+     "prompt": "«Nos últimos dias tem chovido muito» significa que…",
+     "options": [
+      "choveu uma única vez",
+      "vai chover amanhã",
+      "choveu várias vezes até hoje"
+     ],
+     "answer": 2,
+     "explain": "Repetición hasta hoy."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Cine, música y salidas",
+   "instructions": "Completa con: ingresso, legenda, palco, peça, sessão, letra, estreia.",
+   "topic": "v-cinema",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "Comprei o ___ pela internet.",
+     "answers": [
+      "ingresso"
+     ],
+     "explain": "Entrada."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "A ___ das nove está lotada: não há lugar no cinema.",
+     "answers": [
+      "sessão"
+     ],
+     "explain": "Función."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "O filme é coreano, então vamos ver com ___.",
+     "answers": [
+      "legenda"
+     ],
+     "explain": "Subtítulos."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "A cantora entrou no ___ e o público aplaudiu.",
+     "answers": [
+      "palco"
+     ],
+     "explain": "Escenario."
+    },
+    {
+     "id": "D5",
+     "type": "gap",
+     "prompt": "Gosto da música, mas não entendo a ___.",
+     "answers": [
+      "letra"
+     ],
+     "explain": "Las palabras de la canción."
+    },
+    {
+     "id": "D6",
+     "type": "gap",
+     "prompt": "Fomos ao teatro ver uma ___.",
+     "answers": [
+      "peça"
+     ],
+     "explain": "Obra de teatro."
+    },
+    {
+     "id": "D7",
+     "type": "choice",
+     "prompt": "A primeira apresentação de um filme é a ___.",
+     "options": [
+      "estreia",
+      "legenda",
+      "exposição"
+     ],
+     "answer": 0,
+     "explain": "Estreno."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Libros y obras",
+   "instructions": "Elige la opción correcta.",
+   "topic": "v-livros",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "Onde posso pegar um livro sem comprar?",
+     "options": [
+      "na livraria",
+      "na biblioteca",
+      "no palco"
+     ],
+     "answer": 1,
+     "explain": "La biblioteca presta; la livraria vende."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "A história do livro, o que acontece, é o ___.",
+     "options": [
+      "enredo",
+      "ingresso",
+      "capítulo"
+     ],
+     "answer": 0,
+     "explain": "Trama."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "Uma narrativa longa é um ___.",
+     "options": [
+      "conto",
+      "poema",
+      "romance"
+     ],
+     "answer": 2,
+     "explain": "Novela."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Ri o tempo todo. O filme é muito ___.",
+     "options": [
+      "chato",
+      "engraçado",
+      "triste"
+     ],
+     "answer": 1,
+     "explain": "Gracioso."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "Você me ___ (emprestar) esse livro?",
+     "answers": [
+      "empresta"
+     ],
+     "explain": "Presente: me empresta."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Dormi no cinema porque o filme era muito ___. (aburrido)",
+     "answers": [
+      "chato"
+     ],
+     "explain": "Chato."
+    },
+    {
+     "id": "E7",
+     "type": "gap",
+     "prompt": "A menina é a ___ principal da história.",
+     "answers": [
+      "personagem"
+     ],
+     "explain": "Personagem puede ser femenino."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Opinar",
+   "instructions": "Completa la expresión.",
+   "topic": "e-opiniao",
+   "items": [
+    {
+     "id": "F1",
+     "type": "gap",
+     "prompt": "Na minha ___, o show foi ótimo.",
+     "answers": [
+      "opinião"
+     ],
+     "explain": "Na minha opinião."
+    },
+    {
+     "id": "F2",
+     "type": "gap",
+     "prompt": "Eu ___ que o livro é melhor que o filme. (achar)",
+     "answers": [
+      "acho"
+     ],
+     "explain": "Eu acho que."
+    },
+    {
+     "id": "F3",
+     "type": "gap",
+     "prompt": "Para ___, o final é triste. (yo)",
+     "answers": [
+      "mim"
+     ],
+     "explain": "Para mim."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "O que você ___ da exposição? (achar, pasado)",
+     "answers": [
+      "achou"
+     ],
+     "explain": "Pedir opinión."
+    },
+    {
+     "id": "F5",
+     "type": "choice",
+     "prompt": "Para estar de acordo, você diz:",
+     "options": [
+      "Também acho.",
+      "Não acho.",
+      "Discordo."
+     ],
+     "answer": 0,
+     "explain": "Acuerdo."
+    },
+    {
+     "id": "F6",
+     "type": "choice",
+     "prompt": "Se algo merece o seu tempo, você diz:",
+     "options": [
+      "Vale a pena.",
+      "Não vai dar.",
+      "Que pena."
+     ],
+     "answer": 0,
+     "explain": "Recomendación."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena las frases",
+   "instructions": "Ordena las palabras para formar la frase.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordene as palavras.",
+     "words": [
+      "há",
+      "anos",
+      "aqui",
+      "moro",
+      "dois"
+     ],
+     "answers": [
+      "Moro aqui há dois anos.",
+      "Há dois anos moro aqui.",
+      "Aqui moro há dois anos."
+     ],
+     "explain": "Há + tiempo."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordene as palavras.",
+     "words": [
+      "que",
+      "faz",
+      "não",
+      "um",
+      "mês",
+      "leio"
+     ],
+     "answers": [
+      "Faz um mês que não leio."
+     ],
+     "explain": "Faz… que."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordene as palavras.",
+     "words": [
+      "tenho",
+      "muito",
+      "ultimamente",
+      "estudado"
+     ],
+     "answers": [
+      "Tenho estudado muito ultimamente.",
+      "Ultimamente tenho estudado muito."
+     ],
+     "explain": "Acción repetida."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordene as palavras.",
+     "words": [
+      "você",
+      "esse",
+      "viu",
+      "já",
+      "filme",
+      "?"
+     ],
+     "answers": [
+      "Você já viu esse filme?"
+     ],
+     "explain": "Experiencia con já."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordene as palavras.",
+     "words": [
+      "minha",
+      "na",
+      "é",
+      "opinião",
+      "chata",
+      "a",
+      "peça"
+     ],
+     "answers": [
+      "Na minha opinião, a peça é chata.",
+      "A peça é chata na minha opinião."
+     ],
+     "explain": "Dar opinión."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordene as palavras.",
+     "words": [
+      "desde",
+      "2020",
+      "toco",
+      "violão"
+     ],
+     "answers": [
+      "Toco violão desde 2020.",
+      "Desde 2020 toco violão."
+     ],
+     "explain": "Desde + año."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce al portugués",
+   "instructions": "Traduce las frases.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "Llevo dos años estudiando portugués.",
+     "answers": [
+      "Estudo português há dois anos.",
+      "Eu estudo português há dois anos.",
+      "Faz dois anos que estudo português.",
+      "Faz dois anos que eu estudo português.",
+      "Há dois anos que estudo português.",
+      "Há dois anos que eu estudo português.",
+      "Estou estudando português há dois anos.",
+      "Eu estou estudando português há dois anos.",
+      "Faz dois anos que estou estudando português."
+     ],
+     "explain": "Há o faz + tiempo."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Ya vi esa película.",
+     "answers": [
+      "Já vi esse filme.",
+      "Eu já vi esse filme.",
+      "Já assisti a esse filme.",
+      "Eu já assisti a esse filme.",
+      "Já assisti esse filme."
+     ],
+     "explain": "Perfeito simple con já."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Últimamente he leído mucho.",
+     "answers": [
+      "Ultimamente tenho lido muito.",
+      "Ultimamente eu tenho lido muito.",
+      "Tenho lido muito ultimamente.",
+      "Eu tenho lido muito ultimamente."
+     ],
+     "explain": "Tenho + lido."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Creo que la canción es bonita.",
+     "answers": [
+      "Acho que a canção é bonita.",
+      "Eu acho que a canção é bonita.",
+      "Acho que a música é bonita.",
+      "Eu acho que a música é bonita.",
+      "Acho que a canção é linda.",
+      "Acho que a música é linda."
+     ],
+     "explain": "Acho que."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Toco la guitarra desde 2019.",
+     "answers": [
+      "Toco violão desde 2019.",
+      "Eu toco violão desde 2019.",
+      "Toco guitarra desde 2019.",
+      "Eu toco guitarra desde 2019."
+     ],
+     "explain": "Violão es la acústica; guitarra, la eléctrica."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Nadie habló durante la película.",
+     "answers": [
+      "Ninguém falou durante o filme."
+     ],
+     "explain": "Durante + sustantivo."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mixto",
+   "instructions": "Mezcla de la unidad y de las anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "choice",
+     "prompt": "O cinema ___ a gente vê filmes é antigo.",
+     "options": [
+      "quem",
+      "onde",
+      "desde"
+     ],
+     "answer": 1,
+     "explain": "Lugar: onde."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Obrigada ___ (por + o) ingresso!",
+     "answers": [
+      "pelo"
+     ],
+     "explain": "por + o = pelo."
+    },
+    {
+     "id": "M3",
+     "type": "gap",
+     "prompt": "Quando eu era adolescente, eu ___ (ouvir) rádio toda noite.",
+     "answers": [
+      "ouvia"
+     ],
+     "explain": "Imperfeito."
+    },
+    {
+     "id": "M4",
+     "type": "gap",
+     "prompt": "Se você ___ (poder), venha ao show.",
+     "answers": [
+      "puder"
+     ],
+     "explain": "Futuro do subjuntivo."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Ontem eu ___ (ver) um documentário.",
+     "answers": [
+      "vi"
+     ],
+     "explain": "Perfeito de ver."
+    },
+    {
+     "id": "M6",
+     "type": "choice",
+     "prompt": "Esta é a ___ banda da cidade: todos adoram.",
+     "options": [
+      "melhor",
+      "mais boa",
+      "boíssima de"
+     ],
+     "answer": 0,
+     "explain": "Bom → o melhor."
+    },
+    {
+     "id": "M7",
+     "type": "fix",
+     "prompt": "O ator quem ganhou o prêmio é mineiro.",
+     "answers": [
+      "O ator que ganhou o prêmio é mineiro."
+     ],
+     "explain": "Sin preposición: que."
+    },
+    {
+     "id": "M8",
+     "type": "choice",
+     "prompt": "Daqui ___ um mês vai ter um festival.",
+     "options": [
+      "há",
+      "a",
+      "de"
+     ],
+     "answer": 1,
+     "explain": "Futuro: daqui a."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Cuenta tus actividades culturales: desde cuándo las haces y qué has hecho últimamente (60 a 100 palabras).",
+   "targets": [
+    "há / faz / desde",
+    "tenho + participio",
+    "cine, música y libros"
+   ],
+   "checklist": [
+    "Un há o faz con tiempo",
+    "Un desde",
+    "Una frase con tenho + participio",
+    "Vocabulario de la unidad",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "Eu gosto muito de música e de livros. Toco violão desde 2021 e canto num coral há um ano. Ultimamente tenho ensaiado muito porque vamos fazer um show em junho. Também tenho lido contos de autoras brasileiras. Faz dois meses que não vou ao cinema, mas quero ver a estreia de sexta. No domingo, visitei uma exposição de fotos e achei muito bonita."
+  },
+  {
+   "id": "W2",
+   "prompt": "Recomienda una película, un libro o un concierto a un amigo y da tu opinión (60 a 100 palabras).",
+   "targets": [
+    "opinar",
+    "relativos",
+    "recomendar"
+   ],
+   "checklist": [
+    "Nombre o tipo de obra",
+    "Al menos dos opiniones (acho que, para mim, na minha opinião)",
+    "Una razón",
+    "Una recomendación",
+    "Entre 60 y 100 palabras"
+   ],
+   "model": "Oi, João! Você já leu um romance que se passa numa cidade pequena do Nordeste? Estou lendo um agora e acho que você vai gostar. O enredo é emocionante e a personagem principal é muito engraçada. Na minha opinião, os primeiros capítulos são um pouco lentos, mas depois a história melhora muito. Para mim, vale a pena. Se quiser, eu empresto o livro quando terminar. Um abraço, Ana."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "O cineclube do bairro",
+   "intro": "Lee sobre un cineclub en Olinda y responde.",
+   "paragraphs": [
+    "Há três anos, um grupo de amigos de Olinda criou um cineclube num antigo salão da igreja. A ideia foi de Thiago, um professor de história que adora filmes brasileiros. No começo, só apareciam cinco ou seis pessoas, e a tela era um lençol branco preso na parede.",
+    "Desde então, muita coisa mudou. Hoje o cineclube tem cadeiras, um bom equipamento de som e uma tela de verdade. As sessões acontecem toda sexta-feira, às sete da noite, e a entrada é gratuita. Quem quiser pode levar um bolo ou um suco para dividir depois do filme.",
+    "Nos últimos meses, o público tem crescido bastante. Muitos jovens têm participado, e alguns até fizeram seus primeiros vídeos. Depois de cada exibição, há uma conversa de meia hora. Cada um diz o que achou da história, dos atores e da trilha sonora. Nem todos concordam, e é isso que torna a noite interessante.",
+    "Dona Lurdes, de setenta anos, não perde uma sessão. Ela conta que não ia ao cinema fazia muito tempo, porque o mais próximo fica longe e o ingresso é caro. Agora, ela escolhe o filme do mês junto com os outros. Para ela, o cineclube não é só um lugar para ver filmes: é um lugar para fazer amigos."
+   ],
+   "glossary": [
+    {
+     "en": "o salão",
+     "es": "el salón"
+    },
+    {
+     "en": "o lençol",
+     "es": "la sábana"
+    },
+    {
+     "en": "preso",
+     "es": "sujeto, colgado"
+    },
+    {
+     "en": "a tela",
+     "es": "la pantalla"
+    },
+    {
+     "en": "gratuito",
+     "es": "gratuito"
+    },
+    {
+     "en": "dividir",
+     "es": "compartir"
+    },
+    {
+     "en": "a trilha sonora",
+     "es": "la banda sonora"
+    },
+    {
+     "en": "tornar",
+     "es": "volver, hacer"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "O cineclube existe há três anos.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Há três anos."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "Quem teve a ideia?",
+     "options": [
+      "Dona Lurdes",
+      "Um professor de história",
+      "O padre"
+     ],
+     "answer": 1,
+     "explain": "Thiago."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Quanto custa a entrada?",
+     "options": [
+      "Dez reais",
+      "É de graça",
+      "Meia-entrada"
+     ],
+     "answer": 1,
+     "explain": "Es gratuita."
+    },
+    {
+     "id": "R4",
+     "type": "gap",
+     "prompt": "As sessões acontecem toda ___-feira.",
+     "answers": [
+      "sexta"
+     ],
+     "explain": "Viernes."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Nos últimos meses, o público tem diminuído.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Ha crecido."
+    },
+    {
+     "id": "R6",
+     "type": "choice",
+     "prompt": "O que acontece depois do filme?",
+     "options": [
+      "Uma conversa",
+      "Um show",
+      "Uma aula de inglês"
+     ],
+     "answer": 0,
+     "explain": "Conversación de media hora."
+    },
+    {
+     "id": "R7",
+     "type": "choice",
+     "prompt": "Por que Dona Lurdes não ia ao cinema?",
+     "options": [
+      "Porque não gostava de filmes",
+      "Porque era longe e caro",
+      "Porque trabalhava à noite"
+     ],
+     "answer": 1,
+     "explain": "Lejos y caro."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Depois do show",
+   "intro": "Escucha a Camila y Pedro a la salida de un concierto.",
+   "lines": [
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "E aí, Pedro, o que você achou do show?"
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Adorei! Fazia tempo que eu não ouvia forró ao vivo."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Eu também. Há quanto tempo você conhece essa banda?"
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Desde a faculdade. Faz uns seis anos."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Para mim, a cantora é incrível."
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Concordo, mas acho que o som estava muito alto."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "É verdade. Você tem ido a muitos shows?"
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Não, ultimamente tenho trabalhado demais."
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "No sábado que vem tem uma peça no teatro. Vamos?"
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Que peça é?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "É uma comédia sobre uma família de Manaus."
+    },
+    {
+     "who": "Pedro",
+     "voice": "buttery",
+     "text": "Topo! Quanto é o ingresso?"
+    },
+    {
+     "who": "Camila",
+     "voice": "airy",
+     "text": "Trinta reais. Eu compro hoje e você me paga depois."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Que tipo de música eles ouviram?",
+     "options": [
+      "Forró",
+      "Rock",
+      "Samba"
+     ],
+     "answer": 0,
+     "explain": "Forró."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Há quanto tempo Pedro conhece a banda?",
+     "options": [
+      "Uns dois anos",
+      "Uns seis anos",
+      "Um mês"
+     ],
+     "answer": 1,
+     "explain": "Desde la universidad, unos seis años."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "Do que Pedro não gostou?",
+     "options": [
+      "Da cantora",
+      "Do som muito alto",
+      "Do preço"
+     ],
+     "answer": 1,
+     "explain": "El volumen."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Por que Pedro não tem ido a shows?",
+     "options": [
+      "Porque tem trabalhado demais",
+      "Porque não tem dinheiro",
+      "Porque prefere o cinema"
+     ],
+     "answer": 0,
+     "explain": "Trabajo."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "A peça é um drama.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "Es una comedia."
+    },
+    {
+     "id": "L6",
+     "type": "gap",
+     "prompt": "O ingresso custa ___ reais. (escribe con letras)",
+     "answers": [
+      "trinta",
+      "30"
+     ],
+     "explain": "Treinta."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "Fazia tempo que eu não ouvia forró.",
+     "answers": [
+      "Fazia tempo que eu não ouvia forró."
+     ],
+     "explain": "Fazia en pasado."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Há quanto tempo você conhece essa banda?",
+     "answers": [
+      "Há quanto tempo você conhece essa banda?"
+     ],
+     "explain": "Há + quanto tempo."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Ultimamente tenho trabalhado demais.",
+     "answers": [
+      "Ultimamente tenho trabalhado demais."
+     ],
+     "explain": "Perfeito composto."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Para mim, a cantora é incrível.",
+     "answers": [
+      "Para mim, a cantora é incrível."
+     ],
+     "explain": "Opinión."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta desde cuándo haces un pasatiempo.",
+     "questions": [
+      "O que você gosta de fazer no tempo livre?",
+      "Há quanto tempo você faz isso?",
+      "Você tem praticado ultimamente?"
+     ],
+     "model": "Gosto de dançar. Faço aulas há um ano, desde que me mudei. Ultimamente tenho praticado duas vezes por semana.",
+     "checklist": [
+      "Un há o faz",
+      "Un desde",
+      "Un tenho + participio"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Habla de la última película o serie que viste y da tu opinión.",
+     "questions": [
+      "O que você viu recentemente?",
+      "O que você achou?",
+      "Você recomenda?"
+     ],
+     "model": "Vi um filme brasileiro na semana passada. Achei a história emocionante e, na minha opinião, os atores são ótimos. Vale a pena!",
+     "checklist": [
+      "Pasado correcto",
+      "Una opinión",
+      "Una recomendación"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Reacciona a la opinión de un amigo y propón una salida.",
+     "questions": [
+      "Para mim, ler é chato. E para você?",
+      "Você quer ir ao museu no sábado?",
+      "O que você prefere fazer?"
+     ],
+     "model": "Não acho. Para mim, ler é ótimo. Podemos ir ao museu, sim! Há uma exposição que vale a pena. Depois, que tal um café?",
+     "checklist": [
+      "Acuerdo o desacuerdo",
+      "Una razón",
+      "Una propuesta"
+     ]
+    }
+   ],
+   "repeat": [
+    "Há quanto tempo você mora aqui?",
+    "Faz um mês que não leio.",
+    "Tenho ouvido muita música.",
+    "A sessão começa às oito.",
+    "Que canção bonita!",
+    "Na minha opinião, vale a pena."
+   ]
+  }
+ }
+}

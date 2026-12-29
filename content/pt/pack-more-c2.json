@@ -1,0 +1,4438 @@
+{
+ "id": "more-c2",
+ "title": "Más práctica · C2",
+ "desc": "Ejercicios extra de cada unidad de C2.",
+ "home": "c2",
+ "intro": "Un tema por cada parte de la unidad. Cada práctica trae TODOS los ejercicios del tema: primero los que fallaste, luego los nuevos.",
+ "sets": [
+  {
+   "id": "mp-pt-c2-01-1",
+   "level": "C2",
+   "group": "Unidad 1 · Estilo e retórica",
+   "title": "Figuras retóricas",
+   "intro": "Practica cómo reconocer y nombrar las figuras retóricas en portugués y explicar su efecto. Fíjate en el género de cada nombre.",
+   "watch": [
+    {
+     "wrong": "A antítese é um recurso muito forte; o antítese aparece duas vezes.",
+     "right": "A antítese é um recurso muito forte; a antítese aparece duas vezes.",
+     "why": "<em>Antítese</em> es femenino."
+    },
+    {
+     "wrong": "O poema usa de uma metáfora.",
+     "right": "O poema usa uma metáfora.",
+     "why": "<em>Usar</em> va sin <em>de</em> en este sentido."
+    },
+    {
+     "wrong": "A hiperbole chama a atenção.",
+     "right": "A hipérbole chama a atenção.",
+     "why": "Es esdrújula: lleva tilde en la <em>e</em>."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-c2-01-1-1",
+     "type": "choice",
+     "prompt": "«O vento assobiava canções antigas.» A figura principal é…",
+     "options": [
+      "o eufemismo",
+      "a antítese",
+      "a prosopopeia",
+      "a metonímia"
+     ],
+     "answer": 2,
+     "explain": "El viento actúa como una persona."
+    },
+    {
+     "id": "mp-pt-c2-01-1-2",
+     "type": "choice",
+     "prompt": "«Depois de três copos de café, ele ainda dormia em pé.» A expressão «dormir em pé» é…",
+     "options": [
+      "uma hipérbole",
+      "uma anáfora",
+      "uma prosopopeia"
+     ],
+     "answer": 0,
+     "explain": "Exagera el cansancio."
+    },
+    {
+     "id": "mp-pt-c2-01-1-3",
+     "type": "choice",
+     "prompt": "«Sem casa, sem nome, sem volta.» A repetição de «sem» no início é…",
+     "options": [
+      "uma anáfora",
+      "uma metonímia",
+      "um eufemismo",
+      "um paradoxo"
+     ],
+     "answer": 0,
+     "explain": "La anáfora repite el inicio."
+    },
+    {
+     "id": "mp-pt-c2-01-1-4",
+     "type": "choice",
+     "prompt": "«O estádio inteiro gritou.» Nesta frase há…",
+     "options": [
+      "uma gradação",
+      "um paradoxo",
+      "uma metonímia"
+     ],
+     "answer": 2,
+     "explain": "Se nombra el lugar por las personas que están en él."
+    },
+    {
+     "id": "mp-pt-c2-01-1-5",
+     "type": "gap",
+     "prompt": "«A saudade é uma presença feita de ausência.» Isso é um ___ (une ideas que parecen imposibles).",
+     "answers": [
+      "paradoxo"
+     ],
+     "explain": "El paradoxo une contrarios en una misma idea."
+    },
+    {
+     "id": "mp-pt-c2-01-1-6",
+     "type": "gap",
+     "prompt": "«Chegou, sentou, desabou.» A sequência que sobe em intensidade é uma ___.",
+     "answers": [
+      "gradação"
+     ],
+     "explain": "La gradación avanza por escalones."
+    },
+    {
+     "id": "mp-pt-c2-01-1-7",
+     "type": "gap",
+     "prompt": "«O governo fez um ajuste nos preços» em vez de «aumentou tudo»: é um ___.",
+     "answers": [
+      "eufemismo"
+     ],
+     "explain": "El eufemismo suaviza una realidad desagradable."
+    },
+    {
+     "id": "mp-pt-c2-01-1-8",
+     "type": "gap",
+     "prompt": "«Teus olhos são como o mar» é uma ___, porque usa o nexo «como».",
+     "answers": [
+      "comparação"
+     ],
+     "explain": "Con nexo es comparación."
+    },
+    {
+     "id": "mp-pt-c2-01-1-9",
+     "type": "gap",
+     "prompt": "«A ___ saiu às ruas para protestar.» (metonímia: a fase da vida no lugar dos jovens)",
+     "answers": [
+      "juventude"
+     ],
+     "explain": "Lo abstracto nombra a las personas."
+    },
+    {
+     "id": "mp-pt-c2-01-1-10",
+     "type": "gap",
+     "prompt": "A frase «Li Machado nas férias» ___ (nomear, presente) o autor em lugar da obra.",
+     "answers": [
+      "nomeia"
+     ],
+     "explain": "<em>Nomear</em> conjuga con <em>ei</em> en las formas tónicas."
+    },
+    {
+     "id": "mp-pt-c2-01-1-11",
+     "type": "gap",
+     "prompt": "A metáfora do farol ___ (reforçar, presente) a ideia de guia.",
+     "answers": [
+      "reforça"
+     ],
+     "explain": "<em>Reforçar</em> conserva la <em>ç</em> ante <em>a</em>."
+    },
+    {
+     "id": "mp-pt-c2-01-1-12",
+     "type": "gap",
+     "prompt": "O contraste entre luz e sombra ___ (sugerir, presente) um conflito interior.",
+     "answers": [
+      "sugere"
+     ],
+     "explain": "<em>Sugerir</em> cambia la vocal: <em>eu sugiro, ele sugere</em>."
+    },
+    {
+     "id": "mp-pt-c2-01-1-13",
+     "type": "gap",
+     "prompt": "A autora ___ mão da ironia para denunciar o descaso. (lançar, presente)",
+     "answers": [
+      "lança"
+     ],
+     "explain": "<em>Lançar mão de</em> = recurrir a."
+    },
+    {
+     "id": "mp-pt-c2-01-1-14",
+     "type": "fix",
+     "prompt": "A poeta recorre da antítese para mostrar o conflito.",
+     "answers": [
+      "A poeta recorre à antítese para mostrar o conflito.",
+      "A poetisa recorre à antítese para mostrar o conflito."
+     ],
+     "explain": "<em>Recorrer a</em>; con femenino, <em>à</em>."
+    },
+    {
+     "id": "mp-pt-c2-01-1-15",
+     "type": "fix",
+     "prompt": "Esta imagem é muito forte e o sutileza dela impressiona.",
+     "answers": [
+      "Esta imagem é muito forte e a sutileza dela impressiona."
+     ],
+     "explain": "<em>Sutileza</em> es femenino."
+    },
+    {
+     "id": "mp-pt-c2-01-1-16",
+     "type": "fix",
+     "prompt": "O autor compara a cidade como um bicho adormecido.",
+     "answers": [
+      "O autor compara a cidade a um bicho adormecido.",
+      "O autor compara a cidade com um bicho adormecido."
+     ],
+     "explain": "<em>Comparar</em> pide <em>a</em> o <em>com</em>."
+    },
+    {
+     "id": "mp-pt-c2-01-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "personifica",
+      "a",
+      "o",
+      "narrador",
+      "noite"
+     ],
+     "answers": [
+      "O narrador personifica a noite.",
+      "A noite personifica o narrador."
+     ],
+     "explain": "La prosopopeya da vida a lo inanimado."
+    },
+    {
+     "id": "mp-pt-c2-01-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "é",
+      "nem",
+      "metáfora",
+      "comparação",
+      "toda",
+      "uma"
+     ],
+     "answers": [
+      "Nem toda comparação é uma metáfora."
+     ],
+     "explain": "<em>Nem toda</em> = no toda."
+    },
+    {
+     "id": "mp-pt-c2-01-1-19",
+     "type": "translate",
+     "prompt": "La metáfora refuerza el tono melancólico del poema.",
+     "answers": [
+      "A metáfora reforça o tom melancólico do poema."
+     ],
+     "explain": "<em>El tono</em> = <em>o tom</em>."
+    },
+    {
+     "id": "mp-pt-c2-01-1-20",
+     "type": "translate",
+     "prompt": "El autor exagera para provocar la risa.",
+     "answers": [
+      "O autor exagera para provocar o riso.",
+      "O autor exagera para provocar risos.",
+      "O autor exagera para fazer rir."
+     ],
+     "explain": "<em>La risa</em> = <em>o riso</em>, masculino."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-c2-01-2",
+   "level": "C2",
+   "group": "Unidad 1 · Estilo e retórica",
+   "title": "Orden marcado e inversiones",
+   "intro": "Practica cómo cambiar el orden de la frase para dar énfasis y ritmo, sin perder la gramática culta.",
+   "watch": [
+    {
+     "wrong": "Nunca não ouvi algo assim.",
+     "right": "Nunca ouvi algo assim.",
+     "why": "Con el negativo antes del verbo no se añade <em>não</em>."
+    },
+    {
+     "wrong": "Esse livro eu já o li.",
+     "right": "Esse livro eu já li.",
+     "why": "El objeto topicalizado no se duplica con pronombre."
+    },
+    {
+     "wrong": "Jamais esqueci-me daquele dia.",
+     "right": "Jamais me esqueci daquele dia.",
+     "why": "<em>Jamais</em> atrae el pronombre antes del verbo."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-c2-01-2-1",
+     "type": "gap",
+     "prompt": "Neutro: «As chuvas de verão voltaram.» Marcado: «___ as chuvas de verão.»",
+     "answers": [
+      "Voltaram"
+     ],
+     "explain": "El verbo concuerda con el sujeto pospuesto."
+    },
+    {
+     "id": "mp-pt-c2-01-2-2",
+     "type": "gap",
+     "prompt": "Neutro: «A estrada era estreita.» Marcado: «___ era a estrada.»",
+     "answers": [
+      "Estreita"
+     ],
+     "explain": "El atributo al frente gana énfasis."
+    },
+    {
+     "id": "mp-pt-c2-01-2-3",
+     "type": "gap",
+     "prompt": "Neutro: «Eu não entendi nada.» Marcado: «___ entendi.»",
+     "answers": [
+      "Nada"
+     ],
+     "explain": "<em>Nada</em> antepuesto ya niega."
+    },
+    {
+     "id": "mp-pt-c2-01-2-4",
+     "type": "gap",
+     "prompt": "Neutro: «Se eu soubesse, não viria.» Sin «se»: «___ eu, não viria.» (saber, imperfeito do subjuntivo)",
+     "answers": [
+      "Soubesse"
+     ],
+     "explain": "Sin <em>se</em>, el verbo va antes del sujeto."
+    },
+    {
+     "id": "mp-pt-c2-01-2-5",
+     "type": "gap",
+     "prompt": "Faltavam poucos minutos quando ___ (surgir, pretérito perfeito) no horizonte as primeiras velas.",
+     "answers": [
+      "surgiram"
+     ],
+     "explain": "El sujeto <em>as primeiras velas</em> es plural."
+    },
+    {
+     "id": "mp-pt-c2-01-2-6",
+     "type": "gap",
+     "prompt": "Raramente ___ (se ver, presente, 3.ª sing.) um gesto tão generoso.",
+     "answers": [
+      "se vê"
+     ],
+     "explain": "El adverbio atrae el pronombre."
+    },
+    {
+     "id": "mp-pt-c2-01-2-7",
+     "type": "gap",
+     "prompt": "___ fora o aviso do guarda, teríamos entrado na água. (forma de «de no ser por», con «não»)",
+     "answers": [
+      "Não"
+     ],
+     "explain": "<em>Não fora</em> = <em>não fosse</em>: de no ser por."
+    },
+    {
+     "id": "mp-pt-c2-01-2-8",
+     "type": "choice",
+     "prompt": "Em qual frase o adjetivo indica admiração?",
+     "options": [
+      "Era um grande médico.",
+      "Era um médico grande.",
+      "Era um médico alto."
+     ],
+     "answer": 0,
+     "explain": "Antepuesto, <em>grande</em> es valorativo."
+    },
+    {
+     "id": "mp-pt-c2-01-2-9",
+     "type": "choice",
+     "prompt": "«Um gesto simples» quer dizer…",
+     "options": [
+      "nada mais que um gesto",
+      "um gesto sem complicação",
+      "um gesto tolo"
+     ],
+     "answer": 1,
+     "explain": "Pospuesto, <em>simples</em> = sin complicación."
+    },
+    {
+     "id": "mp-pt-c2-01-2-10",
+     "type": "choice",
+     "prompt": "Qual frase tem o complemento topicalizado?",
+     "options": [
+      "Eu conheço essa música de cor.",
+      "Conheço essa música de cor.",
+      "Essa música eu conheço de cor."
+     ],
+     "answer": 2,
+     "explain": "El complemento va al frente, sin pronombre que lo repita."
+    },
+    {
+     "id": "mp-pt-c2-01-2-11",
+     "type": "choice",
+     "prompt": "Qual frase está correta?",
+     "options": [
+      "Longa foi a espera e curta, a alegria.",
+      "Longo foi a espera e curto, a alegria.",
+      "Longa foram a espera e curta, a alegria."
+     ],
+     "answer": 0,
+     "explain": "El atributo concuerda con el sujeto."
+    },
+    {
+     "id": "mp-pt-c2-01-2-12",
+     "type": "fix",
+     "prompt": "Nunca disseram-nos o motivo.",
+     "answers": [
+      "Nunca nos disseram o motivo."
+     ],
+     "explain": "<em>Nunca</em> exige próclisis."
+    },
+    {
+     "id": "mp-pt-c2-01-2-13",
+     "type": "fix",
+     "prompt": "Chegou os convidados antes da hora.",
+     "answers": [
+      "Chegaram os convidados antes da hora.",
+      "Os convidados chegaram antes da hora."
+     ],
+     "explain": "El verbo concuerda aunque el sujeto vaya después."
+    },
+    {
+     "id": "mp-pt-c2-01-2-14",
+     "type": "fix",
+     "prompt": "Ninguém não percebeu a mudança.",
+     "answers": [
+      "Ninguém percebeu a mudança."
+     ],
+     "explain": "Doble negación innecesaria."
+    },
+    {
+     "id": "mp-pt-c2-01-2-15",
+     "type": "fix",
+     "prompt": "Essa história eu nunca a tinha ouvido.",
+     "answers": [
+      "Essa história eu nunca tinha ouvido."
+     ],
+     "explain": "No se duplica el objeto topicalizado."
+    },
+    {
+     "id": "mp-pt-c2-01-2-16",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "era",
+      "a",
+      "serena",
+      "madrugada"
+     ],
+     "answers": [
+      "Serena era a madrugada.",
+      "A madrugada era serena.",
+      "Era serena a madrugada.",
+      "Era a madrugada serena."
+     ],
+     "explain": "El atributo puede abrir la frase."
+    },
+    {
+     "id": "mp-pt-c2-01-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vi",
+      "coisa",
+      "nunca",
+      "igual"
+     ],
+     "answers": [
+      "Nunca vi coisa igual.",
+      "Coisa igual nunca vi.",
+      "Nunca coisa igual vi."
+     ],
+     "explain": "<em>Nunca</em> antes del verbo, sin <em>não</em>."
+    },
+    {
+     "id": "mp-pt-c2-01-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "isso",
+      "eu",
+      "não",
+      "aceito"
+     ],
+     "answers": [
+      "Isso eu não aceito.",
+      "Eu não aceito isso."
+     ],
+     "explain": "Topicalización brasileña."
+    },
+    {
+     "id": "mp-pt-c2-01-2-19",
+     "type": "translate",
+     "prompt": "Triste fue la despedida.",
+     "answers": [
+      "Triste foi a despedida."
+     ],
+     "explain": "<em>Despedida</em> es igual en portugués; <em>fue</em> = <em>foi</em>."
+    },
+    {
+     "id": "mp-pt-c2-01-2-20",
+     "type": "translate",
+     "prompt": "Nada me dijeron sobre el final.",
+     "answers": [
+      "Nada me disseram sobre o final.",
+      "Nada me disseram sobre o desfecho.",
+      "Não me disseram nada sobre o final.",
+      "Não me disseram nada sobre o desfecho."
+     ],
+     "explain": "Con <em>nada</em> antepuesto no hace falta <em>não</em>."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-c2-01-3",
+   "level": "C2",
+   "group": "Unidad 1 · Estilo e retórica",
+   "title": "Tiempos cultos y perífrasis literarias",
+   "intro": "Practica el mais-que-perfeito simple y compuesto y las perífrasis que dan color literario a un relato.",
+   "watch": [
+    {
+     "wrong": "Quando cheguei, ele já tivera saído.",
+     "right": "Quando cheguei, ele já tinha saído.",
+     "why": "No se mezcla el simple de <em>ter</em> con participio en el habla actual."
+    },
+    {
+     "wrong": "Haviam muitas razões para partir.",
+     "right": "Havia muitas razões para partir.",
+     "why": "<em>Haver</em> existencial es impersonal."
+    },
+    {
+     "wrong": "Pôs-se de chorar.",
+     "right": "Pôs-se a chorar.",
+     "why": "La perífrasis es <em>pôr-se a</em>."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-c2-01-3-1",
+     "type": "gap",
+     "prompt": "Quando abri a porta, o gato já ___ (fugir, mais-que-perfeito simples).",
+     "answers": [
+      "fugira"
+     ],
+     "explain": "<em>Fugira</em> = <em>tinha fugido</em>."
+    },
+    {
+     "id": "mp-pt-c2-01-3-2",
+     "type": "gap",
+     "prompt": "Ela reconheceu a cidade onde ___ (nascer, mais-que-perfeito simples).",
+     "answers": [
+      "nascera"
+     ],
+     "explain": "<em>Nascera</em> = <em>tinha nascido</em>."
+    },
+    {
+     "id": "mp-pt-c2-01-3-3",
+     "type": "gap",
+     "prompt": "Eles contaram que nunca ___ (ver, mais-que-perfeito simples) o mar.",
+     "answers": [
+      "viram",
+      "tinham visto"
+     ],
+     "explain": "La 3.ª del plural simple coincide con el pretérito: <em>viram</em>."
+    },
+    {
+     "id": "mp-pt-c2-01-3-4",
+     "type": "gap",
+     "prompt": "O velho repetia o que o pai lhe ___ (dizer, mais-que-perfeito simples).",
+     "answers": [
+      "dissera"
+     ],
+     "explain": "<em>Dissera</em> = <em>tinha dito</em>."
+    },
+    {
+     "id": "mp-pt-c2-01-3-5",
+     "type": "gap",
+     "prompt": "Ninguém sabia que ele ___ (haver, imperfeito) escrito aquelas cartas.",
+     "answers": [
+      "havia"
+     ],
+     "explain": "<em>Havia escrito</em> = <em>tinha escrito</em>, más formal."
+    },
+    {
+     "id": "mp-pt-c2-01-3-6",
+     "type": "gap",
+     "prompt": "Um dia ___ (haver, nós, presente) de rir de tudo isso.",
+     "answers": [
+      "havemos"
+     ],
+     "explain": "<em>Haver de</em> expresa convicción."
+    },
+    {
+     "id": "mp-pt-c2-01-3-7",
+     "type": "gap",
+     "prompt": "Ao ouvir a notícia, a menina ___ (pôr-se, pretérito perfeito) a soluçar.",
+     "answers": [
+      "pôs-se"
+     ],
+     "explain": "<em>Pôr-se a</em> marca un comienzo súbito."
+    },
+    {
+     "id": "mp-pt-c2-01-3-8",
+     "type": "gap",
+     "prompt": "O jovem desconhecido ___ (vir, pretérito perfeito) a ser o maior pintor da região.",
+     "answers": [
+      "veio"
+     ],
+     "explain": "<em>Vir a ser</em> = acabar siendo."
+    },
+    {
+     "id": "mp-pt-c2-01-3-9",
+     "type": "gap",
+     "prompt": "A verdade ainda está ___ descobrir.",
+     "answers": [
+      "por"
+     ],
+     "explain": "<em>Estar por</em> + infinitivo = aún pendiente."
+    },
+    {
+     "id": "mp-pt-c2-01-3-10",
+     "type": "gap",
+     "prompt": "Aos poucos, a chama ia ___ (apagar-se, gerúndio).",
+     "answers": [
+      "se apagando",
+      "apagando-se"
+     ],
+     "explain": "<em>Ir</em> + gerúndio indica progreso lento."
+    },
+    {
+     "id": "mp-pt-c2-01-3-11",
+     "type": "gap",
+     "prompt": "Quem me ___ (dar, forma fija) um dia de silêncio!",
+     "answers": [
+      "dera"
+     ],
+     "explain": "<em>Quem me dera</em> = ojalá."
+    },
+    {
+     "id": "mp-pt-c2-01-3-12",
+     "type": "choice",
+     "prompt": "«Ele partira antes do amanhecer» equivale a…",
+     "options": [
+      "Ele partiria antes do amanhecer.",
+      "Ele tinha partido antes do amanhecer.",
+      "Ele partisse antes do amanhecer."
+     ],
+     "answer": 1,
+     "explain": "El simple equivale al compuesto."
+    },
+    {
+     "id": "mp-pt-c2-01-3-13",
+     "type": "choice",
+     "prompt": "«Hei de vencer!» expressa…",
+     "options": [
+      "uma ação passada",
+      "uma dúvida",
+      "uma firme convicção"
+     ],
+     "answer": 2,
+     "explain": "<em>Haver de</em> = promesa o convicción."
+    },
+    {
+     "id": "mp-pt-c2-01-3-14",
+     "type": "choice",
+     "prompt": "Qual frase é a correta?",
+     "options": [
+      "Se tivesse havido tempo, teríamos ficado.",
+      "Se tivessem havido tempo, teríamos ficado.",
+      "Se houvesse havidos tempo, teríamos ficado."
+     ],
+     "answer": 0,
+     "explain": "<em>Haver</em> existencial contagia la impersonalidad al auxiliar."
+    },
+    {
+     "id": "mp-pt-c2-01-3-15",
+     "type": "fix",
+     "prompt": "Se eu tivera um barco, atravessaria o rio.",
+     "answers": [
+      "Se eu tivesse um barco, atravessaria o rio."
+     ],
+     "explain": "<em>Tivera</em> no es subjuntivo como <em>tuviera</em>."
+    },
+    {
+     "id": "mp-pt-c2-01-3-16",
+     "type": "fix",
+     "prompt": "Houveram muitos boatos na vila.",
+     "answers": [
+      "Houve muitos boatos na vila."
+     ],
+     "explain": "<em>Haver</em> existencial va en singular."
+    },
+    {
+     "id": "mp-pt-c2-01-3-17",
+     "type": "fix",
+     "prompt": "Me pus a pensar no passado.",
+     "answers": [
+      "Pus-me a pensar no passado.",
+      "Eu me pus a pensar no passado."
+     ],
+     "explain": "No se inicia la frase culta con pronombre átono."
+    },
+    {
+     "id": "mp-pt-c2-01-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "já",
+      "quando",
+      "dormira",
+      "a",
+      "voltei",
+      "cidade"
+     ],
+     "answers": [
+      "Quando voltei a cidade já dormira.",
+      "A cidade já dormira quando voltei.",
+      "Já dormira a cidade quando voltei.",
+      "Quando voltei já dormira a cidade."
+     ],
+     "explain": "Acción anterior a otra pasada."
+    },
+    {
+     "id": "mp-pt-c2-01-3-19",
+     "type": "translate",
+     "prompt": "De no ser por el frío, habríamos ido a la playa.",
+     "answers": [
+      "Não fosse o frio, teríamos ido à praia.",
+      "Não fora o frio, teríamos ido à praia.",
+      "Se não fosse o frio, teríamos ido à praia.",
+      "Se não fosse pelo frio, teríamos ido à praia."
+     ],
+     "explain": "<em>Não fosse</em> = de no ser por."
+    },
+    {
+     "id": "mp-pt-c2-01-3-20",
+     "type": "translate",
+     "prompt": "El sol iba muriendo detrás de los cerros.",
+     "answers": [
+      "O sol ia morrendo atrás dos morros.",
+      "O sol ia morrendo atrás das montanhas.",
+      "O sol ia morrendo por trás dos morros.",
+      "O sol ia morrendo por trás das montanhas."
+     ],
+     "explain": "<em>Ir</em> + gerúndio."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-c2-02-1",
+   "level": "C2",
+   "group": "Unidad 2 · Nas entrelinhas",
+   "title": "Ironía y sobrentendidos",
+   "intro": "Practica cómo detectar la ironía brasileña y cómo sugerir algo sin decirlo de frente.",
+   "watch": [
+    {
+     "wrong": "Digamos de que não foi um sucesso.",
+     "right": "Digamos que não foi um sucesso.",
+     "why": "<em>Digamos que</em>, sin <em>de</em>."
+    },
+    {
+     "wrong": "Não é que o filme é chato, mas dormi.",
+     "right": "Não é que o filme seja chato, mas dormi.",
+     "why": "<em>Não é que</em> pide subjuntivo."
+    },
+    {
+     "wrong": "Sim, claro, a gente vai acreditar nisso, pois não.",
+     "right": "Sei… a gente vai acreditar nisso, com certeza.",
+     "why": "<em>Pois não</em> en Brasil es cortesía (claro que sí, a la orden), no burla."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-c2-02-1-1",
+     "type": "gap",
+     "prompt": "Chove, o ônibus não vem e alguém suspira: «Que ___, hein!» (ironia: elogio que começa com «bel…»)",
+     "answers": [
+      "beleza"
+     ],
+     "explain": "<em>Que beleza</em> se usa para quejarse con ironía."
+    },
+    {
+     "id": "mp-pt-c2-02-1-2",
+     "type": "gap",
+     "prompt": "— Ele prometeu não atrasar nunca mais. — Até ___!",
+     "answers": [
+      "parece"
+     ],
+     "explain": "<em>Até parece</em> = ni creerlo."
+    },
+    {
+     "id": "mp-pt-c2-02-1-3",
+     "type": "gap",
+     "prompt": "Adoro quando o elevador quebra. ___ que não.",
+     "answers": [
+      "Só"
+     ],
+     "explain": "<em>Só que não</em> desmiente lo anterior."
+    },
+    {
+     "id": "mp-pt-c2-02-1-4",
+     "type": "gap",
+     "prompt": "— Obrigado pela ajuda! — ___, foi um prazer.",
+     "answers": [
+      "Imagina"
+     ],
+     "explain": "<em>Imagina</em> = para nada, no hay de qué."
+    },
+    {
+     "id": "mp-pt-c2-02-1-5",
+     "type": "gap",
+     "prompt": "___ que ele não é o mais pontual da equipe. (dizer, nós, presente do subjuntivo: suaviza)",
+     "answers": [
+      "Digamos"
+     ],
+     "explain": "<em>Digamos que</em> atenúa una crítica."
+    },
+    {
+     "id": "mp-pt-c2-02-1-6",
+     "type": "gap",
+     "prompt": "Não é que eu não ___ (querer, presente do subjuntivo) ir, mas estou exausto.",
+     "answers": [
+      "queira"
+     ],
+     "explain": "<em>Queira</em> es subjuntivo de <em>querer</em>."
+    },
+    {
+     "id": "mp-pt-c2-02-1-7",
+     "type": "gap",
+     "prompt": "Quem ___ eu para discordar de um especialista como você? (ser, presente)",
+     "answers": [
+      "sou"
+     ],
+     "explain": "<em>Quem sou eu para…</em>"
+    },
+    {
+     "id": "mp-pt-c2-02-1-8",
+     "type": "gap",
+     "prompt": "O ministro ___ (estar, futuro do pretérito) pensando em renunciar, segundo fontes.",
+     "answers": [
+      "estaria"
+     ],
+     "explain": "El condicional marca rumor no confirmado."
+    },
+    {
+     "id": "mp-pt-c2-02-1-9",
+     "type": "gap",
+     "prompt": "Que filme ___ (curto, diminutivo irónico): só três horas e meia!",
+     "answers": [
+      "curtinho"
+     ],
+     "explain": "El diminutivo sirve para burlarse."
+    },
+    {
+     "id": "mp-pt-c2-02-1-10",
+     "type": "choice",
+     "prompt": "O chefe, ao ver a sala bagunçada: «Que organização impressionante!» Ele está…",
+     "options": [
+      "criticando a bagunça",
+      "elogiando a limpeza",
+      "pedindo desculpa"
+     ],
+     "answer": 0,
+     "explain": "Elogio fuera de lugar = ironía."
+    },
+    {
+     "id": "mp-pt-c2-02-1-11",
+     "type": "choice",
+     "prompt": "«Nossa, como está abafado aqui dentro…» Na prática, a pessoa sugere…",
+     "options": [
+      "fechar a porta",
+      "abrir uma janela",
+      "ligar o fogão"
+     ],
+     "answer": 1,
+     "explain": "La observación funciona como petición."
+    },
+    {
+     "id": "mp-pt-c2-02-1-12",
+     "type": "choice",
+     "prompt": "Sobre um bolo: «A cobertura está ótima.» O sobrentendido provável é que…",
+     "options": [
+      "o bolo inteiro é perfeito",
+      "a pessoa quer a receita da cobertura e do bolo",
+      "o resto do bolo não agradou"
+     ],
+     "answer": 2,
+     "explain": "El elogio parcial insinúa una crítica."
+    },
+    {
+     "id": "mp-pt-c2-02-1-13",
+     "type": "choice",
+     "prompt": "«Eu não disse que você mentiu.» O falante…",
+     "options": [
+      "pode desmentir o que só deu a entender",
+      "confirma a acusação em voz alta",
+      "faz uma pergunta"
+     ],
+     "answer": 0,
+     "explain": "El sobrentendido se puede negar."
+    },
+    {
+     "id": "mp-pt-c2-02-1-14",
+     "type": "fix",
+     "prompt": "Que bem, o sistema caiu de novo!",
+     "answers": [
+      "Que bom, o sistema caiu de novo!",
+      "Que ótimo, o sistema caiu de novo!",
+      "Que beleza, o sistema caiu de novo!"
+     ],
+     "explain": "La exclamación es <em>que bom / que ótimo</em>."
+    },
+    {
+     "id": "mp-pt-c2-02-1-15",
+     "type": "fix",
+     "prompt": "Quem sou eu de opinar?",
+     "answers": [
+      "Quem sou eu para opinar?"
+     ],
+     "explain": "Finalidad: <em>para</em>."
+    },
+    {
+     "id": "mp-pt-c2-02-1-16",
+     "type": "fix",
+     "prompt": "Ele ficou dando indiretas todo o dia.",
+     "answers": [
+      "Ele ficou dando indiretas o dia todo.",
+      "Ele ficou dando indiretas o dia inteiro."
+     ],
+     "explain": "<em>Todo dia</em> es cada día; <em>o dia todo</em> es todo el día."
+    },
+    {
+     "id": "mp-pt-c2-02-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "parece",
+      "até",
+      "que",
+      "pagar",
+      "vai",
+      "ele"
+     ],
+     "answers": [
+      "Até parece que ele vai pagar."
+     ],
+     "explain": "<em>Até parece</em> niega con ironía."
+    },
+    {
+     "id": "mp-pt-c2-02-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "não",
+      "é",
+      "que",
+      "me",
+      "importe",
+      "não"
+     ],
+     "answers": [
+      "Não é que não me importe."
+     ],
+     "explain": "Doble negación que atenúa."
+    },
+    {
+     "id": "mp-pt-c2-02-1-19",
+     "type": "translate",
+     "prompt": "Digamos que la comida no estaba muy buena.",
+     "answers": [
+      "Digamos que a comida não estava muito boa.",
+      "Digamos que a comida não estava muito gostosa.",
+      "Digamos que a comida não estava lá muito boa."
+     ],
+     "explain": "<em>Digamos que</em>."
+    },
+    {
+     "id": "mp-pt-c2-02-1-20",
+     "type": "translate",
+     "prompt": "¿Me estás mandando una indirecta?",
+     "answers": [
+      "Você está me mandando uma indireta?",
+      "Você está me dando uma indireta?",
+      "Está me mandando uma indireta?",
+      "Está me dando uma indireta?",
+      "Isso é uma indireta para mim?"
+     ],
+     "explain": "<em>La indirecta</em> = <em>a indireta</em>."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-c2-02-2",
+   "level": "C2",
+   "group": "Unidad 2 · Nas entrelinhas",
+   "title": "Presuposiciones",
+   "intro": "Practica los verbos y adverbios que hacen que una frase dé algo por hecho.",
+   "watch": [
+    {
+     "wrong": "Ela parou fumar.",
+     "right": "Ela parou de fumar.",
+     "why": "<em>Parar de</em> + infinitivo."
+    },
+    {
+     "wrong": "Voltou chover.",
+     "right": "Voltou a chover.",
+     "why": "<em>Voltar a</em> + infinitivo."
+    },
+    {
+     "wrong": "Ele segue esperar.",
+     "right": "Ele continua esperando.",
+     "why": "En Brasil, <em>continuar</em> + gerúndio."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-c2-02-2-1",
+     "type": "gap",
+     "prompt": "Meu tio deixou ___ comer carne no ano passado.",
+     "answers": [
+      "de"
+     ],
+     "explain": "<em>Deixar de</em> = dejar de."
+    },
+    {
+     "id": "mp-pt-c2-02-2-2",
+     "type": "gap",
+     "prompt": "A fábrica voltou ___ funcionar.",
+     "answers": [
+      "a"
+     ],
+     "explain": "Presupone que ya funcionaba antes."
+    },
+    {
+     "id": "mp-pt-c2-02-2-3",
+     "type": "gap",
+     "prompt": "Depois das férias, ela tornou ___ reclamar do trânsito.",
+     "answers": [
+      "a"
+     ],
+     "explain": "<em>Tornar a</em> = volver a."
+    },
+    {
+     "id": "mp-pt-c2-02-2-4",
+     "type": "gap",
+     "prompt": "Eles continuam ___ (morar, gerúndio) na mesma rua.",
+     "answers": [
+      "morando"
+     ],
+     "explain": "<em>Continuar</em> + gerúndio presupone que ya vivían allí."
+    },
+    {
+     "id": "mp-pt-c2-02-2-5",
+     "type": "gap",
+     "prompt": "Você ___ não terminou o relatório? (todavía)",
+     "answers": [
+      "ainda"
+     ],
+     "explain": "<em>Ainda</em> presupone que se esperaba que ya estuviera."
+    },
+    {
+     "id": "mp-pt-c2-02-2-6",
+     "type": "gap",
+     "prompt": "___ você lavou a louça! Achei que ia esperar até o Natal. (por fin)",
+     "answers": [
+      "Finalmente",
+      "Enfim",
+      "Até que enfim"
+     ],
+     "explain": "<em>Finalmente</em> presupone una larga espera."
+    },
+    {
+     "id": "mp-pt-c2-02-2-7",
+     "type": "gap",
+     "prompt": "Lamento que o show ___ (ser, pretérito perfeito do subjuntivo) cancelado.",
+     "answers": [
+      "tenha sido"
+     ],
+     "explain": "<em>Lamentar que</em> presupone el hecho."
+    },
+    {
+     "id": "mp-pt-c2-02-2-8",
+     "type": "gap",
+     "prompt": "Ele sabe que eu ___ (mentir, pretérito perfeito do indicativo).",
+     "answers": [
+      "menti"
+     ],
+     "explain": "<em>Saber que</em> presupone que es verdad."
+    },
+    {
+     "id": "mp-pt-c2-02-2-9",
+     "type": "gap",
+     "prompt": "___ o gerente chegou na hora hoje! (hasta: nadie lo esperaba)",
+     "answers": [
+      "Até"
+     ],
+     "explain": "<em>Até</em> presupone que era improbable."
+    },
+    {
+     "id": "mp-pt-c2-02-2-10",
+     "type": "choice",
+     "prompt": "«Ela já não mora em Recife.» Presupõe que…",
+     "options": [
+      "ela nunca morou em Recife",
+      "ela morava em Recife",
+      "ela vai morar em Recife"
+     ],
+     "answer": 1,
+     "explain": "<em>Já não</em> = ya no."
+    },
+    {
+     "id": "mp-pt-c2-02-2-11",
+     "type": "choice",
+     "prompt": "«O Caio perdeu o ônibus de novo.» Presupõe que…",
+     "options": [
+      "ele nunca anda de ônibus",
+      "o ônibus quebrou",
+      "ele já tinha perdido o ônibus antes"
+     ],
+     "answer": 2,
+     "explain": "<em>De novo</em> presupone repetición."
+    },
+    {
+     "id": "mp-pt-c2-02-2-12",
+     "type": "choice",
+     "prompt": "Qual frase NÃO presupõe que Marta fumava?",
+     "options": [
+      "Marta nunca quis fumar.",
+      "Marta parou de fumar.",
+      "Marta não parou de fumar."
+     ],
+     "answer": 0,
+     "explain": "La presuposición sobrevive a la negación; <em>nunca quis</em> no la activa."
+    },
+    {
+     "id": "mp-pt-c2-02-2-13",
+     "type": "choice",
+     "prompt": "«Até o bebê dormiu com a palestra.» Sugere que…",
+     "options": [
+      "o bebê sempre dorme cedo demais",
+      "a palestra era muito monótona",
+      "a palestra era curta"
+     ],
+     "answer": 1,
+     "explain": "<em>Até</em> marca el caso extremo."
+    },
+    {
+     "id": "mp-pt-c2-02-2-14",
+     "type": "fix",
+     "prompt": "O preço da gasolina tornou subir.",
+     "answers": [
+      "O preço da gasolina tornou a subir."
+     ],
+     "explain": "<em>Tornar a</em> + infinitivo."
+    },
+    {
+     "id": "mp-pt-c2-02-2-15",
+     "type": "fix",
+     "prompt": "Ele deixou beber refrigerante.",
+     "answers": [
+      "Ele deixou de beber refrigerante.",
+      "Ele parou de beber refrigerante."
+     ],
+     "explain": "Sin <em>de</em>, <em>deixar</em> es permitir."
+    },
+    {
+     "id": "mp-pt-c2-02-2-16",
+     "type": "fix",
+     "prompt": "Todavia você trabalha naquela loja?",
+     "answers": [
+      "Você ainda trabalha naquela loja?",
+      "Ainda você trabalha naquela loja?",
+      "Ainda trabalha naquela loja?"
+     ],
+     "explain": "<em>Todavia</em> en portugués significa sin embargo."
+    },
+    {
+     "id": "mp-pt-c2-02-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "a",
+      "voltou",
+      "jornal",
+      "o",
+      "circular"
+     ],
+     "answers": [
+      "O jornal voltou a circular."
+     ],
+     "explain": "Ya circulaba antes."
+    },
+    {
+     "id": "mp-pt-c2-02-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "parou",
+      "de",
+      "nunca",
+      "reclamar",
+      "ela"
+     ],
+     "answers": [
+      "Ela nunca parou de reclamar.",
+      "Nunca ela parou de reclamar."
+     ],
+     "explain": "Presupone que ella reclamaba."
+    },
+    {
+     "id": "mp-pt-c2-02-2-19",
+     "type": "translate",
+     "prompt": "Volvió a llover ayer.",
+     "answers": [
+      "Voltou a chover ontem.",
+      "Ontem voltou a chover.",
+      "Ontem choveu de novo.",
+      "Choveu de novo ontem."
+     ],
+     "explain": "<em>Voltar a</em> + infinitivo."
+    },
+    {
+     "id": "mp-pt-c2-02-2-20",
+     "type": "translate",
+     "prompt": "Hasta mi abuela ya usa esa aplicación.",
+     "answers": [
+      "Até a minha avó já usa esse aplicativo.",
+      "Até minha avó já usa esse aplicativo.",
+      "Até a minha avó já usa esse app.",
+      "Até minha avó já usa esse app.",
+      "Até a minha vó já usa esse aplicativo.",
+      "Até minha vó já usa esse aplicativo."
+     ],
+     "explain": "<em>Aplicación</em> (de celular) = <em>aplicativo</em>."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-c2-02-3",
+   "level": "C2",
+   "group": "Unidad 2 · Nas entrelinhas",
+   "title": "Juegos de palabras y humor",
+   "intro": "Practica los dobles sentidos, el vocabulario del humor y las expresiones para reaccionar con gracia.",
+   "watch": [
+    {
+     "wrong": "A piada não teve graça nenhum.",
+     "right": "A piada não teve graça nenhuma.",
+     "why": "<em>Graça</em> es femenino."
+    },
+    {
+     "wrong": "Ele riu de mim com um chiste.",
+     "right": "Ele riu de mim com uma piada.",
+     "why": "<em>Chiste</em> = <em>piada</em>."
+    },
+    {
+     "wrong": "Contei um trocadilha.",
+     "right": "Contei um trocadilho.",
+     "why": "<em>O trocadilho</em> es masculino."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-c2-02-3-1",
+     "type": "gap",
+     "prompt": "No fim da consulta, o médico garantiu que os gêmeos ___ idênticos e saudáveis. (a mesma palavra também significa «sano»)",
+     "answers": [
+      "são"
+     ],
+     "explain": "<em>São</em> = son o sano."
+    },
+    {
+     "id": "mp-pt-c2-02-3-2",
+     "type": "gap",
+     "prompt": "Manchei de fruta a ___ da camisa. (a palavra também é o nome de uma fruta)",
+     "answers": [
+      "manga"
+     ],
+     "explain": "<em>Manga</em>: mango o manga."
+    },
+    {
+     "id": "mp-pt-c2-02-3-3",
+     "type": "gap",
+     "prompt": "O réu pegou uma ___ leve: a palavra também nomeia a pluma de uma ave.",
+     "answers": [
+      "pena"
+     ],
+     "explain": "<em>Pena</em>: pluma o condena."
+    },
+    {
+     "id": "mp-pt-c2-02-3-4",
+     "type": "gap",
+     "prompt": "Contou a mesma ___ três vezes e ninguém riu. (chiste)",
+     "answers": [
+      "piada"
+     ],
+     "explain": "<em>Piada</em> = chiste."
+    },
+    {
+     "id": "mp-pt-c2-02-3-5",
+     "type": "gap",
+     "prompt": "Ela escorregou no palco, mas levou na ___.",
+     "answers": [
+      "esportiva"
+     ],
+     "explain": "<em>Levar na esportiva</em> = tomarlo con humor."
+    },
+    {
+     "id": "mp-pt-c2-02-3-6",
+     "type": "gap",
+     "prompt": "Todo mundo caiu na ___ quando o cachorro latiu no meio do discurso.",
+     "answers": [
+      "risada",
+      "gargalhada"
+     ],
+     "explain": "<em>Cair na risada</em> = soltar la risa."
+    },
+    {
+     "id": "mp-pt-c2-02-3-7",
+     "type": "gap",
+     "prompt": "A ___ do jornal mostrava o prefeito remando na avenida alagada. (cartón político)",
+     "answers": [
+      "charge"
+     ],
+     "explain": "<em>A charge</em> = caricatura política."
+    },
+    {
+     "id": "mp-pt-c2-02-3-8",
+     "type": "gap",
+     "prompt": "Não entenda ao ___ da letra: era só força de expressão.",
+     "answers": [
+      "pé"
+     ],
+     "explain": "<em>Ao pé da letra</em>."
+    },
+    {
+     "id": "mp-pt-c2-02-3-9",
+     "type": "gap",
+     "prompt": "Os colegas vivem tirando ___ dele por causa do time.",
+     "answers": [
+      "sarro"
+     ],
+     "explain": "<em>Tirar sarro</em> = vacilar."
+    },
+    {
+     "id": "mp-pt-c2-02-3-10",
+     "type": "gap",
+     "prompt": "Pegou o dinheiro e ainda pediu troco: que cara de ___!",
+     "answers": [
+      "pau"
+     ],
+     "explain": "<em>Cara de pau</em> = descaro."
+    },
+    {
+     "id": "mp-pt-c2-02-3-11",
+     "type": "choice",
+     "prompt": "«O padeiro pôs a mão na massa, e a massa aplaudiu.» O jogo está em «massa», que significa…",
+     "options": [
+      "farinha e forno",
+      "dinheiro e sal",
+      "pasta de pão e multidão"
+     ],
+     "answer": 2,
+     "explain": "<em>A massa</em>: masa o las masas."
+    },
+    {
+     "id": "mp-pt-c2-02-3-12",
+     "type": "choice",
+     "prompt": "«Ela desconversou.» Quer dizer que…",
+     "options": [
+      "mudou de assunto para não responder",
+      "parou de ser amiga",
+      "contou tudo"
+     ],
+     "answer": 0,
+     "explain": "<em>Desconversar</em> = evadir el tema."
+    },
+    {
+     "id": "mp-pt-c2-02-3-13",
+     "type": "choice",
+     "prompt": "«Zoeira» é…",
+     "options": [
+      "um silêncio pesado",
+      "brincadeira, bagunça divertida",
+      "uma reclamação formal"
+     ],
+     "answer": 1,
+     "explain": "Palabra coloquial para el relajo."
+    },
+    {
+     "id": "mp-pt-c2-02-3-14",
+     "type": "choice",
+     "prompt": "«Essa sacada foi ótima.» Neste contexto, «sacada» é…",
+     "options": [
+      "uma varanda",
+      "um saque no banco",
+      "uma ideia espirituosa"
+     ],
+     "answer": 2,
+     "explain": "<em>Sacada</em> también es balcón: ahí está el doble sentido posible."
+    },
+    {
+     "id": "mp-pt-c2-02-3-15",
+     "type": "fix",
+     "prompt": "A comediante fez um jogo de palavras muito chistoso.",
+     "answers": [
+      "A comediante fez um jogo de palavras muito engraçado.",
+      "A comediante fez um trocadilho muito engraçado."
+     ],
+     "explain": "<em>Chistoso</em> en el habla brasileña se dice <em>engraçado</em>."
+    },
+    {
+     "id": "mp-pt-c2-02-3-16",
+     "type": "fix",
+     "prompt": "Sentei numa banca do parque para ler.",
+     "answers": [
+      "Sentei num banco do parque para ler.",
+      "Sentei em um banco do parque para ler.",
+      "Eu me sentei num banco do parque para ler.",
+      "Sentei-me num banco do parque para ler."
+     ],
+     "explain": "El asiento es <em>o banco</em>."
+    },
+    {
+     "id": "mp-pt-c2-02-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "não",
+      "me",
+      "a",
+      "leve",
+      "mal"
+     ],
+     "answers": [
+      "Não me leve a mal."
+     ],
+     "explain": "Fórmula para suavizar."
+    },
+    {
+     "id": "mp-pt-c2-02-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "tem",
+      "essa",
+      "sentido",
+      "frase",
+      "duplo"
+     ],
+     "answers": [
+      "Essa frase tem duplo sentido.",
+      "Essa frase tem sentido duplo."
+     ],
+     "explain": "<em>Duplo sentido</em>."
+    },
+    {
+     "id": "mp-pt-c2-02-3-19",
+     "type": "translate",
+     "prompt": "Solo estaba bromeando.",
+     "answers": [
+      "Eu só estava brincando.",
+      "Só estava brincando.",
+      "Estava só brincando.",
+      "Eu estava só brincando.",
+      "Eu só estava zoando.",
+      "Só estava zoando.",
+      "Tava só brincando."
+     ],
+     "explain": "<em>Bromear</em> = <em>brincar</em>."
+    },
+    {
+     "id": "mp-pt-c2-02-3-20",
+     "type": "translate",
+     "prompt": "No le veo la gracia a ese chiste.",
+     "answers": [
+      "Não vejo graça nessa piada.",
+      "Não acho graça nessa piada.",
+      "Eu não vejo graça nessa piada.",
+      "Eu não acho graça nessa piada.",
+      "Não vejo graça nessa piada aí.",
+      "Não acho essa piada engraçada."
+     ],
+     "explain": "<em>Ver / achar graça em</em>."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-c2-03-1",
+   "level": "C2",
+   "group": "Unidad 3 · O português no mundo",
+   "title": "Portugués de Portugal: léxico y estructuras",
+   "intro": "Practica para reconocer el portugués europeo y pasarlo al uso brasileño, sin mezclar normas.",
+   "watch": [
+    {
+     "wrong": "Ela está a cantando.",
+     "right": "Ela está a cantar.",
+     "why": "<em>Estar a</em> va con infinitivo."
+    },
+    {
+     "wrong": "Tu pode vir?",
+     "right": "Tu podes vir?",
+     "why": "En la norma escrita, <em>tu</em> pide 2.ª persona."
+    },
+    {
+     "wrong": "Comprei o meu telemóvel numa loja de São Paulo, disse o jornal paulista.",
+     "right": "Comprei o meu celular numa loja de São Paulo, disse o jornal paulista.",
+     "why": "En texto brasileño, <em>celular</em>."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-c2-03-1-1",
+     "type": "gap",
+     "prompt": "(Portugal) Os miúdos estão ___ brincar no jardim.",
+     "answers": [
+      "a"
+     ],
+     "explain": "<em>Estar a</em> + infinitivo."
+    },
+    {
+     "id": "mp-pt-c2-03-1-2",
+     "type": "gap",
+     "prompt": "(Brasil) Os meninos estão ___ (brincar) no jardim.",
+     "answers": [
+      "brincando"
+     ],
+     "explain": "En Brasil, <em>estar</em> + gerúndio."
+    },
+    {
+     "id": "mp-pt-c2-03-1-3",
+     "type": "gap",
+     "prompt": "(Portugal) Onde é que tu ___ (morar, presente)?",
+     "answers": [
+      "moras"
+     ],
+     "explain": "<em>Tu moras</em>."
+    },
+    {
+     "id": "mp-pt-c2-03-1-4",
+     "type": "gap",
+     "prompt": "(Portugal) Vou tomar o ___-almoço na pastelaria. (BR: café da manhã)",
+     "answers": [
+      "pequeno"
+     ],
+     "explain": "<em>Pequeno-almoço</em> = desayuno."
+    },
+    {
+     "id": "mp-pt-c2-03-1-5",
+     "type": "gap",
+     "prompt": "(Portugal) O ___ para Coimbra está atrasado. (BR: trem)",
+     "answers": [
+      "comboio"
+     ],
+     "explain": "<em>Comboio</em> = tren."
+    },
+    {
+     "id": "mp-pt-c2-03-1-6",
+     "type": "gap",
+     "prompt": "(Portugal) A casa de ___ fica ao fundo do corredor. (BR: banheiro)",
+     "answers": [
+      "banho"
+     ],
+     "explain": "<em>Casa de banho</em> = baño."
+    },
+    {
+     "id": "mp-pt-c2-03-1-7",
+     "type": "gap",
+     "prompt": "(Portugal) Queres um ___ de laranja? (BR: suco)",
+     "answers": [
+      "sumo"
+     ],
+     "explain": "<em>Sumo</em> = jugo."
+    },
+    {
+     "id": "mp-pt-c2-03-1-8",
+     "type": "gap",
+     "prompt": "(Portugal) Desliga o ___ do computador. (BR: tela)",
+     "answers": [
+      "ecrã"
+     ],
+     "explain": "<em>Ecrã</em> = pantalla."
+    },
+    {
+     "id": "mp-pt-c2-03-1-9",
+     "type": "gap",
+     "prompt": "(Brasil) O que em Portugal é «gelado», aqui é ___.",
+     "answers": [
+      "sorvete"
+     ],
+     "explain": "<em>Sorvete</em> = helado."
+    },
+    {
+     "id": "mp-pt-c2-03-1-10",
+     "type": "choice",
+     "prompt": "Um português diz «Vou apanhar o autocarro». Um brasileiro diria…",
+     "options": [
+      "Vou bater no ônibus.",
+      "Vou pegar o ônibus.",
+      "Vou consertar o carro."
+     ],
+     "answer": 1,
+     "explain": "<em>Apanhar</em> = <em>pegar</em>; en Brasil <em>apanhar</em> también es recibir golpes."
+    },
+    {
+     "id": "mp-pt-c2-03-1-11",
+     "type": "choice",
+     "prompt": "Em Lisboa, «uma rapariga» é…",
+     "options": [
+      "uma velhinha",
+      "uma criança pequena de colo",
+      "uma moça"
+     ],
+     "answer": 2,
+     "explain": "En Portugal es neutro."
+    },
+    {
+     "id": "mp-pt-c2-03-1-12",
+     "type": "choice",
+     "prompt": "«Há gente à espera» corresponde, na fala brasileira, a…",
+     "options": [
+      "Tem gente esperando.",
+      "Há gente a esperar, cara.",
+      "A gente espera."
+     ],
+     "answer": 0,
+     "explain": "Brasil: <em>tem</em> + gerúndio."
+    },
+    {
+     "id": "mp-pt-c2-03-1-13",
+     "type": "choice",
+     "prompt": "Qual palavra é típica de Portugal para «legal, bacana»?",
+     "options": [
+      "maningue",
+      "fixe",
+      "bué de fila"
+     ],
+     "answer": 1,
+     "explain": "<em>Fixe</em> = padre."
+    },
+    {
+     "id": "mp-pt-c2-03-1-14",
+     "type": "fix",
+     "prompt": "Estou a escrevendo um postal.",
+     "answers": [
+      "Estou escrevendo um postal.",
+      "Estou a escrever um postal."
+     ],
+     "explain": "No se mezclan las dos formas."
+    },
+    {
+     "id": "mp-pt-c2-03-1-15",
+     "type": "fix",
+     "prompt": "Tu queres que eu te ajudo?",
+     "answers": [
+      "Tu queres que eu te ajude?",
+      "Queres que eu te ajude?"
+     ],
+     "explain": "<em>Querer que</em> pide subjuntivo."
+    },
+    {
+     "id": "mp-pt-c2-03-1-16",
+     "type": "fix",
+     "prompt": "No Brasil chamamos o ecrã como tela.",
+     "answers": [
+      "No Brasil chamamos o ecrã de tela."
+     ],
+     "explain": "<em>Chamar de</em>."
+    },
+    {
+     "id": "mp-pt-c2-03-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "estás",
+      "o",
+      "que",
+      "a",
+      "fazer"
+     ],
+     "answers": [
+      "O que estás a fazer?"
+     ],
+     "explain": "Forma europea de la acción en curso."
+    },
+    {
+     "id": "mp-pt-c2-03-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "meu",
+      "o",
+      "avariou",
+      "frigorífico"
+     ],
+     "answers": [
+      "O meu frigorífico avariou."
+     ],
+     "explain": "Posesivo con artículo, habitual en Portugal."
+    },
+    {
+     "id": "mp-pt-c2-03-1-19",
+     "type": "translate",
+     "prompt": "Estamos comiendo. (forma de Portugal)",
+     "answers": [
+      "Estamos a comer.",
+      "Nós estamos a comer."
+     ],
+     "explain": "<em>Estar a</em> + infinitivo."
+    },
+    {
+     "id": "mp-pt-c2-03-1-20",
+     "type": "translate",
+     "prompt": "¿Dónde está la parada del autobús? (con léxico de Portugal)",
+     "answers": [
+      "Onde fica a paragem do autocarro?",
+      "Onde é a paragem do autocarro?",
+      "Onde está a paragem do autocarro?",
+      "Onde é que é a paragem do autocarro?",
+      "Onde é que fica a paragem do autocarro?"
+     ],
+     "explain": "<em>Paragem</em> y <em>autocarro</em>."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-c2-03-2",
+   "level": "C2",
+   "group": "Unidad 3 · O português no mundo",
+   "title": "Colocación de pronombres: Portugal y Brasil",
+   "intro": "Practica la énclisis europea, la próclisis brasileña y las palabras que atraen el pronombre en ambos países.",
+   "watch": [
+    {
+     "wrong": "(Portugal) Não lembro-me.",
+     "right": "Não me lembro.",
+     "why": "La negación atrae el pronombre."
+    },
+    {
+     "wrong": "(Portugal) Me chamo Inês.",
+     "right": "Chamo-me Inês.",
+     "why": "En Portugal no se empieza con pronombre átono."
+    },
+    {
+     "wrong": "Espero que ligue-me.",
+     "right": "Espero que me ligue.",
+     "why": "<em>Que</em> atrae el pronombre."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-c2-03-2-1",
+     "type": "gap",
+     "prompt": "(Portugal) Chamo-___ Duarte. (yo)",
+     "answers": [
+      "me"
+     ],
+     "explain": "Énclisis al inicio."
+    },
+    {
+     "id": "mp-pt-c2-03-2-2",
+     "type": "gap",
+     "prompt": "(Portugal) Sentou-___ à mesa e pediu um café. (ele)",
+     "answers": [
+      "se"
+     ],
+     "explain": "Énclisis en afirmativa."
+    },
+    {
+     "id": "mp-pt-c2-03-2-3",
+     "type": "gap",
+     "prompt": "(Portugal) Nunca ___ esqueço do teu aniversário. (yo)",
+     "answers": [
+      "me"
+     ],
+     "explain": "<em>Nunca</em> atrae."
+    },
+    {
+     "id": "mp-pt-c2-03-2-4",
+     "type": "gap",
+     "prompt": "(Portugal) Já ___ disse que sim. (a ti)",
+     "answers": [
+      "te"
+     ],
+     "explain": "<em>Já</em> atrae el pronombre."
+    },
+    {
+     "id": "mp-pt-c2-03-2-5",
+     "type": "gap",
+     "prompt": "(Portugal) Quem ___ contou isso? (a vocês)",
+     "answers": [
+      "vos"
+     ],
+     "explain": "<em>Vos</em> se usa en Portugal para <em>vocês</em>."
+    },
+    {
+     "id": "mp-pt-c2-03-2-6",
+     "type": "gap",
+     "prompt": "(Portugal) Os bilhetes? Comprei-___ ontem. (objeto directo, masculino plural)",
+     "answers": [
+      "os"
+     ],
+     "explain": "<em>Comprei-os</em>."
+    },
+    {
+     "id": "mp-pt-c2-03-2-7",
+     "type": "gap",
+     "prompt": "(Portugal) Vamos encontrar-___ na estação. (nós)",
+     "answers": [
+      "nos"
+     ],
+     "explain": "<em>Encontrar-nos</em>."
+    },
+    {
+     "id": "mp-pt-c2-03-2-8",
+     "type": "gap",
+     "prompt": "(Portugal) A conta? Vou pagá-___ agora. (la)",
+     "answers": [
+      "la"
+     ],
+     "explain": "La <em>r</em> del infinitivo cae: <em>pagá-la</em>."
+    },
+    {
+     "id": "mp-pt-c2-03-2-9",
+     "type": "gap",
+     "prompt": "(Portugal) Eles viram-___ na rua e cumprimentaram-me. (a mim)",
+     "answers": [
+      "me"
+     ],
+     "explain": "Énclisis en afirmativa."
+    },
+    {
+     "id": "mp-pt-c2-03-2-10",
+     "type": "choice",
+     "prompt": "Em qual frase a colocação é europeia?",
+     "options": [
+      "O meu irmão me telefonou.",
+      "Meu irmão me ligou.",
+      "O meu irmão telefonou-me."
+     ],
+     "answer": 2,
+     "explain": "La énclisis afirmativa es la norma en Portugal."
+    },
+    {
+     "id": "mp-pt-c2-03-2-11",
+     "type": "choice",
+     "prompt": "Qual frase vale nos dois países?",
+     "options": [
+      "Não te preocupes.",
+      "Não preocupes-te.",
+      "Não preocupe-te."
+     ],
+     "answer": 0,
+     "explain": "La negación pide próclisis."
+    },
+    {
+     "id": "mp-pt-c2-03-2-12",
+     "type": "choice",
+     "prompt": "«Encontrei ela no mercado» (fala brasileira). Em Portugal diriam…",
+     "options": [
+      "A encontrei no mercado.",
+      "Encontrei-a no mercado.",
+      "Encontrei-lhe no mercado."
+     ],
+     "answer": 1,
+     "explain": "Objeto directo: <em>-a</em>."
+    },
+    {
+     "id": "mp-pt-c2-03-2-13",
+     "type": "choice",
+     "prompt": "Qual frase está correta em Portugal?",
+     "options": [
+      "Quando vi-te, fiquei feliz.",
+      "Quando vi a ti, fiquei feliz-me.",
+      "Quando te vi, fiquei feliz."
+     ],
+     "answer": 2,
+     "explain": "La subordinante pide próclisis."
+    },
+    {
+     "id": "mp-pt-c2-03-2-14",
+     "type": "fix",
+     "prompt": "(Portugal) Também chamam-me Zé.",
+     "answers": [
+      "Também me chamam Zé."
+     ],
+     "explain": "<em>Também</em> atrae el pronombre."
+    },
+    {
+     "id": "mp-pt-c2-03-2-15",
+     "type": "fix",
+     "prompt": "(Portugal) Me dá a chave, por favor.",
+     "answers": [
+      "Dá-me a chave, por favor."
+     ],
+     "explain": "Imperativo afirmativo: énclisis."
+    },
+    {
+     "id": "mp-pt-c2-03-2-16",
+     "type": "fix",
+     "prompt": "(Portugal) Vou a telefonar-te logo.",
+     "answers": [
+      "Vou telefonar-te logo.",
+      "Vou-te telefonar logo."
+     ],
+     "explain": "<em>Ir</em> + infinitivo, sin <em>a</em>."
+    },
+    {
+     "id": "mp-pt-c2-03-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "disse",
+      "me",
+      "não",
+      "nada",
+      "ela"
+     ],
+     "answers": [
+      "Ela não me disse nada."
+     ],
+     "explain": "Próclisis con <em>não</em>."
+    },
+    {
+     "id": "mp-pt-c2-03-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "amanhã",
+      "ligar-te",
+      "vou"
+     ],
+     "answers": [
+      "Vou ligar-te amanhã.",
+      "Amanhã vou ligar-te."
+     ],
+     "explain": "Énclisis al infinitivo."
+    },
+    {
+     "id": "mp-pt-c2-03-2-19",
+     "type": "translate",
+     "prompt": "Me levanto temprano. (con colocación de Portugal, sin «eu»)",
+     "answers": [
+      "Levanto-me cedo."
+     ],
+     "explain": "<em>Temprano</em> = <em>cedo</em>."
+    },
+    {
+     "id": "mp-pt-c2-03-2-20",
+     "type": "translate",
+     "prompt": "No te lo dije. (forma brasileña, con «isso»)",
+     "answers": [
+      "Não te disse isso.",
+      "Eu não te disse isso.",
+      "Não te falei isso.",
+      "Eu não te falei isso.",
+      "Não lhe disse isso.",
+      "Eu não lhe disse isso.",
+      "Não falei isso para você.",
+      "Eu não falei isso para você.",
+      "Não disse isso para você.",
+      "Eu não disse isso para você."
+     ],
+     "explain": "La negación atrae el pronombre."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-c2-03-3",
+   "level": "C2",
+   "group": "Unidad 3 · O português no mundo",
+   "title": "África lusófona, ortografía y acentos",
+   "intro": "Practica el vocabulario de Angola, Mozambique y Cabo Verde, las grafías que cambian y cómo hablar de variedades con respeto.",
+   "watch": [
+    {
+     "wrong": "Em Moçambique a chapa é um minibus.",
+     "right": "Em Moçambique o chapa é um minibus.",
+     "why": "<em>O chapa</em> es masculino."
+    },
+    {
+     "wrong": "O sotaque dela é uma maneira errada de falar.",
+     "right": "O sotaque dela é uma maneira diferente de falar.",
+     "why": "Un acento no es un error."
+    },
+    {
+     "wrong": "Pode falar mais despacio?",
+     "right": "Pode falar mais devagar?",
+     "why": "<em>Despacio</em> = <em>devagar</em>."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-c2-03-3-1",
+     "type": "gap",
+     "prompt": "Em Angola, o transporte coletivo informal chama-se o ___.",
+     "answers": [
+      "candongueiro"
+     ],
+     "explain": "<em>Candongueiro</em>."
+    },
+    {
+     "id": "mp-pt-c2-03-3-2",
+     "type": "gap",
+     "prompt": "Em Angola e Moçambique, o ônibus grande é o ___.",
+     "answers": [
+      "machimbombo"
+     ],
+     "explain": "<em>Machimbombo</em> = autobús."
+    },
+    {
+     "id": "mp-pt-c2-03-3-3",
+     "type": "gap",
+     "prompt": "Em Angola, «___ de gente» quer dizer «muita gente».",
+     "answers": [
+      "bué"
+     ],
+     "explain": "<em>Bué</em> = mucho."
+    },
+    {
+     "id": "mp-pt-c2-03-3-4",
+     "type": "gap",
+     "prompt": "A ___ é a hospitalidade amável que se associa a Cabo Verde.",
+     "answers": [
+      "morabeza"
+     ],
+     "explain": "<em>Morabeza</em>."
+    },
+    {
+     "id": "mp-pt-c2-03-3-5",
+     "type": "gap",
+     "prompt": "A maioria dos cabo-verdianos tem o ___ como língua materna.",
+     "answers": [
+      "crioulo"
+     ],
+     "explain": "El criollo caboverdiano."
+    },
+    {
+     "id": "mp-pt-c2-03-3-6",
+     "type": "gap",
+     "prompt": "(Portugal) «Receção»; (Brasil) «___».",
+     "answers": [
+      "recepção"
+     ],
+     "explain": "En Brasil se pronuncia la <em>p</em>."
+    },
+    {
+     "id": "mp-pt-c2-03-3-7",
+     "type": "gap",
+     "prompt": "(Portugal) «Fenómeno»; (Brasil) «___».",
+     "answers": [
+      "fenômeno"
+     ],
+     "explain": "Vocal cerrada en Brasil: circunflejo."
+    },
+    {
+     "id": "mp-pt-c2-03-3-8",
+     "type": "gap",
+     "prompt": "(Portugal) «Contacto»; (Brasil) «___».",
+     "answers": [
+      "contato"
+     ],
+     "explain": "Sin la <em>c</em>."
+    },
+    {
+     "id": "mp-pt-c2-03-3-9",
+     "type": "gap",
+     "prompt": "Cada região tem o seu ___. (acento al hablar)",
+     "answers": [
+      "sotaque"
+     ],
+     "explain": "<em>Sotaque</em> = acento."
+    },
+    {
+     "id": "mp-pt-c2-03-3-10",
+     "type": "choice",
+     "prompt": "Qual destes países NÃO tem o português como língua oficial?",
+     "options": [
+      "o Senegal",
+      "a Guiné-Bissau",
+      "São Tomé e Príncipe"
+     ],
+     "answer": 0,
+     "explain": "Senegal tiene el francés como lengua oficial."
+    },
+    {
+     "id": "mp-pt-c2-03-3-11",
+     "type": "choice",
+     "prompt": "Na Ásia, um país que tem o português como língua oficial é…",
+     "options": [
+      "a Tailândia",
+      "Timor-Leste",
+      "o Vietnã"
+     ],
+     "answer": 1,
+     "explain": "Timor-Leste, junto con el tetum."
+    },
+    {
+     "id": "mp-pt-c2-03-3-12",
+     "type": "choice",
+     "prompt": "A «morna» é…",
+     "options": [
+      "um prato de Angola",
+      "um transporte de Moçambique",
+      "um gênero musical de Cabo Verde"
+     ],
+     "answer": 2,
+     "explain": "Género musical."
+    },
+    {
+     "id": "mp-pt-c2-03-3-13",
+     "type": "choice",
+     "prompt": "Ao ouvir um falante de Portugal, o brasileiro costuma estranhar…",
+     "options": [
+      "as vogais átonas muito reduzidas",
+      "a falta de consoantes",
+      "a ausência do artigo"
+     ],
+     "answer": 0,
+     "explain": "Las átonas casi desaparecen."
+    },
+    {
+     "id": "mp-pt-c2-03-3-14",
+     "type": "fix",
+     "prompt": "Em Angola se fala um português erróneo.",
+     "answers": [
+      "Em Angola fala-se uma variedade própria do português.",
+      "Em Angola se fala uma variedade própria do português."
+     ],
+     "explain": "Una variedad distinta no es un error."
+    },
+    {
+     "id": "mp-pt-c2-03-3-15",
+     "type": "fix",
+     "prompt": "O sotaque dele é mais cerrado que o meu.",
+     "answers": [
+      "O sotaque dele é mais fechado que o meu.",
+      "O sotaque dele é mais fechado do que o meu."
+     ],
+     "explain": "«Cerrado» (acento) = <em>fechado</em>."
+    },
+    {
+     "id": "mp-pt-c2-03-3-16",
+     "type": "fix",
+     "prompt": "Em Cabo Verde, a gente chamam isso de morabeza.",
+     "answers": [
+      "Em Cabo Verde, a gente chama isso de morabeza."
+     ],
+     "explain": "<em>A gente</em> pide verbo en singular."
+    },
+    {
+     "id": "mp-pt-c2-03-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "várias",
+      "o",
+      "tem",
+      "normas",
+      "português"
+     ],
+     "answers": [
+      "O português tem várias normas."
+     ],
+     "explain": "Hay más de una norma de referencia."
+    },
+    {
+     "id": "mp-pt-c2-03-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "depende",
+      "sotaque",
+      "o",
+      "região",
+      "da"
+     ],
+     "answers": [
+      "O sotaque depende da região."
+     ],
+     "explain": "<em>Depender de</em> + artículo: <em>da</em>."
+    },
+    {
+     "id": "mp-pt-c2-03-3-19",
+     "type": "translate",
+     "prompt": "Ningún acento es mejor que otro.",
+     "answers": [
+      "Nenhum sotaque é melhor que outro.",
+      "Nenhum sotaque é melhor do que outro.",
+      "Nenhum sotaque é melhor que o outro.",
+      "Nenhum sotaque é melhor do que o outro."
+     ],
+     "explain": "<em>Nenhum</em> + sustantivo."
+    },
+    {
+     "id": "mp-pt-c2-03-3-20",
+     "type": "translate",
+     "prompt": "En Brasil le decimos «geladeira».",
+     "answers": [
+      "No Brasil, chamamos isso de geladeira.",
+      "No Brasil a gente chama isso de geladeira.",
+      "No Brasil, nós chamamos isso de geladeira.",
+      "No Brasil, dizemos geladeira.",
+      "No Brasil a gente diz geladeira.",
+      "No Brasil, nós dizemos geladeira."
+     ],
+     "explain": "<em>Chamar de</em>."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-c2-04-1",
+   "level": "C2",
+   "group": "Unidad 4 · Ler a imprensa",
+   "title": "Atribuir la información: fuentes y rumor",
+   "intro": "Usa «segundo», «conforme», «de acordo com» y «para» para señalar la fuente. El futuro do pretérito (simple o con «teria») presenta algo como no confirmado.",
+   "watch": [
+    {
+     "wrong": "Conforme a o laudo, houve falha.",
+     "right": "Conforme o laudo, houve falha.",
+     "why": "«Conforme» con sentido de «según» no lleva preposición."
+    },
+    {
+     "wrong": "Segundo ao porta-voz, nada mudou.",
+     "right": "Segundo o porta-voz, nada mudou.",
+     "why": "«Segundo» va directo con el sustantivo."
+    },
+    {
+     "wrong": "A empresa habria demitido cem pessoas.",
+     "right": "A empresa teria demitido cem pessoas.",
+     "why": "El rumor en pasado se forma con teria + participio."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-c2-04-1-1",
+     "type": "gap",
+     "prompt": "De acordo com o sindicato, os funcionários ___ (receber, futuro do pretérito composto) o salário com atraso.",
+     "answers": [
+      "teriam recebido"
+     ],
+     "explain": "Teriam + participio presenta el dato sin confirmarlo."
+    },
+    {
+     "id": "mp-pt-c2-04-1-2",
+     "type": "gap",
+     "prompt": "Fontes ligadas ao clube afirmam que o técnico ___ (estar, futuro do pretérito) negociando com outro time.",
+     "answers": [
+      "estaria"
+     ],
+     "explain": "«Estaria» + gerundio marca un rumor en curso."
+    },
+    {
+     "id": "mp-pt-c2-04-1-3",
+     "type": "gap",
+     "prompt": "___ o laudo dos bombeiros, o incêndio começou na cozinha. (= según; empieza con c)",
+     "answers": [
+      "Conforme"
+     ],
+     "explain": "«Conforme» introduce la fuente sin preposición."
+    },
+    {
+     "id": "mp-pt-c2-04-1-4",
+     "type": "gap",
+     "prompt": "___ os comerciantes, a obra afastou a clientela. (= en opinión de)",
+     "answers": [
+      "Para",
+      "Segundo",
+      "Conforme"
+     ],
+     "explain": "«Para» o «segundo» atribuyen la opinión a alguien."
+    },
+    {
+     "id": "mp-pt-c2-04-1-5",
+     "type": "gap",
+     "prompt": "O ___ (alegar, participio como adjetivo) erro no edital será analisado pelo tribunal.",
+     "answers": [
+      "alegado"
+     ],
+     "explain": "«Alegado» indica algo que se afirma pero no está probado."
+    },
+    {
+     "id": "mp-pt-c2-04-1-6",
+     "type": "gap",
+     "prompt": "A prefeitura informou, por meio ___ nota, que o contrato foi suspenso.",
+     "answers": [
+      "de"
+     ],
+     "explain": "La locución es «por meio de»."
+    },
+    {
+     "id": "mp-pt-c2-04-1-7",
+     "type": "gap",
+     "prompt": "A diretora declarou ___ não pretende deixar o cargo.",
+     "answers": [
+      "que"
+     ],
+     "explain": "Tras «declarar» se usa «que», sin preposición."
+    },
+    {
+     "id": "mp-pt-c2-04-1-8",
+     "type": "gap",
+     "prompt": "As vítimas ___ (ter, futuro do pretérito) sido levadas a um hospital da região, mas a informação não foi confirmada.",
+     "answers": [
+      "teriam"
+     ],
+     "explain": "Concuerda en plural: as vítimas teriam."
+    },
+    {
+     "id": "mp-pt-c2-04-1-9",
+     "type": "gap",
+     "prompt": "De acordo com ___ Secretaria de Saúde, os casos caíram pela metade. (artículo)",
+     "answers": [
+      "a"
+     ],
+     "explain": "«Secretaria» es femenino: com a Secretaria."
+    },
+    {
+     "id": "mp-pt-c2-04-1-10",
+     "type": "choice",
+     "prompt": "¿Qué titular presenta el hecho como comprobado?",
+     "options": [
+      "Deputado teria usado verba pública em viagem",
+      "Deputado usou verba pública em viagem, mostram recibos",
+      "Deputado é suspeito de usar verba pública em viagem"
+     ],
+     "answer": 1,
+     "explain": "El pretérito perfeito con prueba afirma el hecho."
+    },
+    {
+     "id": "mp-pt-c2-04-1-11",
+     "type": "choice",
+     "prompt": "En «Para o economista, a alta é passageira», «para» significa…",
+     "options": [
+      "la finalidad de la subida",
+      "en opinión de",
+      "el destinatario de la subida"
+     ],
+     "answer": 1,
+     "explain": "«Para» + persona atribuye el punto de vista."
+    },
+    {
+     "id": "mp-pt-c2-04-1-12",
+     "type": "choice",
+     "prompt": "¿Qué palabra mantiene la reserva sobre la culpa?",
+     "options": [
+      "o criminoso",
+      "o culpado",
+      "o suspeito"
+     ],
+     "answer": 2,
+     "explain": "«Suspeito» no da la culpa por probada."
+    },
+    {
+     "id": "mp-pt-c2-04-1-13",
+     "type": "choice",
+     "prompt": "«Segundo moradores, a água estaria contaminada.» El redactor…",
+     "options": [
+      "confirma la contaminación",
+      "transmite una versión sin asumirla",
+      "niega lo que dicen los vecinos"
+     ],
+     "answer": 1,
+     "explain": "«Segundo» más el condicional dan doble reserva."
+    },
+    {
+     "id": "mp-pt-c2-04-1-14",
+     "type": "fix",
+     "prompt": "Segundo ao delegado, o caso está encerrado.",
+     "answers": [
+      "Segundo o delegado, o caso está encerrado."
+     ],
+     "explain": "«Segundo» no lleva preposición."
+    },
+    {
+     "id": "mp-pt-c2-04-1-15",
+     "type": "fix",
+     "prompt": "Conforme com a nota oficial, ninguém foi demitido.",
+     "answers": [
+      "Conforme a nota oficial, ninguém foi demitido.",
+      "De acordo com a nota oficial, ninguém foi demitido."
+     ],
+     "explain": "Se dice «conforme a nota» o «de acordo com a nota»."
+    },
+    {
+     "id": "mp-pt-c2-04-1-16",
+     "type": "fix",
+     "prompt": "O governador haveria assinado o decreto na madrugada.",
+     "answers": [
+      "O governador teria assinado o decreto na madrugada."
+     ],
+     "explain": "El auxiliar es «ter», no «haver»."
+    },
+    {
+     "id": "mp-pt-c2-04-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "A",
+      "teria",
+      "ministra",
+      "noite",
+      "à",
+      "pedido",
+      "ontem",
+      "demissão"
+     ],
+     "answers": [
+      "A ministra teria pedido demissão ontem à noite.",
+      "Ontem à noite a ministra teria pedido demissão.",
+      "A ministra teria pedido demissão ontem, à noite."
+     ],
+     "explain": "«Teria pedido» marca un rumor."
+    },
+    {
+     "id": "mp-pt-c2-04-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "De",
+      "polícia",
+      "liberado",
+      "já",
+      "o",
+      "trânsito",
+      "com",
+      "a",
+      "foi",
+      "acordo"
+     ],
+     "answers": [
+      "De acordo com a polícia, o trânsito já foi liberado.",
+      "O trânsito já foi liberado, de acordo com a polícia."
+     ],
+     "explain": "La fuente puede ir al inicio o al final."
+    },
+    {
+     "id": "mp-pt-c2-04-1-19",
+     "type": "translate",
+     "prompt": "Según los vecinos, la escuela habría cerrado.",
+     "answers": [
+      "Segundo os vizinhos, a escola teria fechado.",
+      "De acordo com os vizinhos, a escola teria fechado.",
+      "Segundo os moradores, a escola teria fechado.",
+      "De acordo com os moradores, a escola teria fechado.",
+      "Conforme os vizinhos, a escola teria fechado.",
+      "Conforme os moradores, a escola teria fechado."
+     ],
+     "explain": "El condicional de rumor es «teria» + participio."
+    },
+    {
+     "id": "mp-pt-c2-04-1-20",
+     "type": "translate",
+     "prompt": "Para la investigadora, el dato todavía es frágil.",
+     "answers": [
+      "Para a pesquisadora, o dado ainda é frágil.",
+      "Para a pesquisadora, o dado ainda está frágil.",
+      "Segundo a pesquisadora, o dado ainda é frágil."
+     ],
+     "explain": "«Para a pesquisadora» atribuye la opinión."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-c2-04-2",
+   "level": "C2",
+   "group": "Unidad 4 · Ler a imprensa",
+   "title": "Reformular: nominalización, pasiva y reformuladores",
+   "intro": "Para parafrasear, cambia la estructura sin cambiar el contenido: convierte verbos en sustantivos, usa la voz pasiva y enlaza con «ou seja», «isto é» o «em outras palavras».",
+   "watch": [
+    {
+     "wrong": "A aumento das tarifas irritou a população.",
+     "right": "O aumento das tarifas irritou a população.",
+     "why": "«O aumento» es masculino."
+    },
+    {
+     "wrong": "O queda do desemprego surpreendeu.",
+     "right": "A queda do desemprego surpreendeu.",
+     "why": "«A queda» es femenino."
+    },
+    {
+     "wrong": "A lei foi sancionada por o presidente.",
+     "right": "A lei foi sancionada pelo presidente.",
+     "why": "Por + o se contrae en «pelo»."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-c2-04-2-1",
+     "type": "gap",
+     "prompt": "O desemprego caiu. → A ___ do desemprego animou o mercado.",
+     "answers": [
+      "queda",
+      "redução",
+      "diminuição"
+     ],
+     "explain": "La nominalización de «cair» es «a queda»."
+    },
+    {
+     "id": "mp-pt-c2-04-2-2",
+     "type": "gap",
+     "prompt": "A universidade ampliou as vagas. → A ___ (ampliar, sustantivo) das vagas foi elogiada.",
+     "answers": [
+      "ampliação"
+     ],
+     "explain": "Ampliar → a ampliação."
+    },
+    {
+     "id": "mp-pt-c2-04-2-3",
+     "type": "gap",
+     "prompt": "Adiaram o julgamento. → O julgamento foi ___ (adiar).",
+     "answers": [
+      "adiado"
+     ],
+     "explain": "El participio concuerda con «o julgamento»."
+    },
+    {
+     "id": "mp-pt-c2-04-2-4",
+     "type": "gap",
+     "prompt": "Suspenderam as obras. → As obras foram ___ (suspender).",
+     "answers": [
+      "suspensas"
+     ],
+     "explain": "En la pasiva con «ser» se usa «suspensas»."
+    },
+    {
+     "id": "mp-pt-c2-04-2-5",
+     "type": "gap",
+     "prompt": "A empresa fechou duas fábricas. → O ___ (fechar, sustantivo) de duas fábricas preocupa a cidade.",
+     "answers": [
+      "fechamento"
+     ],
+     "explain": "Fechar → o fechamento."
+    },
+    {
+     "id": "mp-pt-c2-04-2-6",
+     "type": "gap",
+     "prompt": "O relatório foi elaborado ___ (por + os) próprios servidores.",
+     "answers": [
+      "pelos"
+     ],
+     "explain": "Por + os = pelos."
+    },
+    {
+     "id": "mp-pt-c2-04-2-7",
+     "type": "gap",
+     "prompt": "A verba acabou; em outras ___, o projeto para.",
+     "answers": [
+      "palavras"
+     ],
+     "explain": "«Em outras palavras» reformula."
+    },
+    {
+     "id": "mp-pt-c2-04-2-8",
+     "type": "gap",
+     "prompt": "Ninguém planejou a mudança. → Houve ___ de planejamento.",
+     "answers": [
+      "falta",
+      "ausência"
+     ],
+     "explain": "«Falta de» convierte la negación en sustantivo."
+    },
+    {
+     "id": "mp-pt-c2-04-2-9",
+     "type": "gap",
+     "prompt": "Os eleitores rejeitaram a proposta. → A ___ (rejeitar, sustantivo) da proposta era esperada.",
+     "answers": [
+      "rejeição"
+     ],
+     "explain": "Rejeitar → a rejeição."
+    },
+    {
+     "id": "mp-pt-c2-04-2-10",
+     "type": "choice",
+     "prompt": "¿Cuál es la paráfrasis fiel de «O conselho aprovou o orçamento»?",
+     "options": [
+      "O orçamento foi aprovado pelo conselho.",
+      "O conselho finalmente aprovou o péssimo orçamento.",
+      "O orçamento deveria ter sido aprovado pelo conselho."
+     ],
+     "answer": 0,
+     "explain": "La pasiva conserva el contenido sin añadir juicios."
+    },
+    {
+     "id": "mp-pt-c2-04-2-11",
+     "type": "choice",
+     "prompt": "¿Qué conector introduce una síntesis?",
+     "options": [
+      "todavia",
+      "em suma",
+      "embora"
+     ],
+     "answer": 1,
+     "explain": "«Em suma» resume lo dicho."
+    },
+    {
+     "id": "mp-pt-c2-04-2-12",
+     "type": "choice",
+     "prompt": "¿Qué sustantivo corresponde a «analisar»?",
+     "options": [
+      "o análise",
+      "a analisação",
+      "a análise"
+     ],
+     "answer": 2,
+     "explain": "«A análise» es femenino."
+    },
+    {
+     "id": "mp-pt-c2-04-2-13",
+     "type": "choice",
+     "prompt": "«A tarifa subiu 100%, vale dizer, dobrou.» «Vale dizer» equivale a…",
+     "options": [
+      "ou seja",
+      "no entanto",
+      "por isso"
+     ],
+     "answer": 0,
+     "explain": "Introduce una reformulación."
+    },
+    {
+     "id": "mp-pt-c2-04-2-14",
+     "type": "fix",
+     "prompt": "O redução dos impostos foi anunciado ontem.",
+     "answers": [
+      "A redução dos impostos foi anunciada ontem.",
+      "A redução dos impostos foi anunciada, ontem."
+     ],
+     "explain": "«Redução» es femenino; el participio concuerda."
+    },
+    {
+     "id": "mp-pt-c2-04-2-15",
+     "type": "fix",
+     "prompt": "As casas foram construídas por os próprios moradores.",
+     "answers": [
+      "As casas foram construídas pelos próprios moradores."
+     ],
+     "explain": "Por + os = pelos."
+    },
+    {
+     "id": "mp-pt-c2-04-2-16",
+     "type": "fix",
+     "prompt": "A decisão foi tomado sem consulta.",
+     "answers": [
+      "A decisão foi tomada sem consulta."
+     ],
+     "explain": "El participio concuerda con «decisão»."
+    },
+    {
+     "id": "mp-pt-c2-04-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "afetou",
+      "corte",
+      "de",
+      "hospitais",
+      "os",
+      "governo",
+      "verbas",
+      "O",
+      "pelo"
+     ],
+     "answers": [
+      "O corte de verbas pelo governo afetou os hospitais."
+     ],
+     "explain": "La nominalización condensa «o governo cortou verbas»."
+    },
+    {
+     "id": "mp-pt-c2-04-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "continua",
+      "o",
+      "Em",
+      "problema",
+      "sem",
+      "outras",
+      "solução",
+      "palavras"
+     ],
+     "answers": [
+      "Em outras palavras, o problema continua sem solução.",
+      "O problema, em outras palavras, continua sem solução.",
+      "O problema continua sem solução, em outras palavras."
+     ],
+     "explain": "El reformulador aclara la idea anterior."
+    },
+    {
+     "id": "mp-pt-c2-04-2-19",
+     "type": "translate",
+     "prompt": "La subida de los precios fue confirmada por el instituto.",
+     "answers": [
+      "A alta dos preços foi confirmada pelo instituto.",
+      "O aumento dos preços foi confirmado pelo instituto.",
+      "A subida dos preços foi confirmada pelo instituto."
+     ],
+     "explain": "Por + o = pelo."
+    },
+    {
+     "id": "mp-pt-c2-04-2-20",
+     "type": "translate",
+     "prompt": "Dicho de otro modo, falta fiscalización.",
+     "answers": [
+      "Dito de outro modo, falta fiscalização.",
+      "Dito de outra forma, falta fiscalização.",
+      "Em outras palavras, falta fiscalização."
+     ],
+     "explain": "«Dito de outro modo» reformula."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-c2-04-3",
+   "level": "C2",
+   "group": "Unidad 4 · Ler a imprensa",
+   "title": "Editorial y crônica: postura y verbos para decir",
+   "intro": "El editorial defiende una postura en tono formal; la crônica opina desde una escena cotidiana. Elige con cuidado el verbo que atribuye: «admitir», «ressaltar» o «rebater» no dicen lo mismo.",
+   "watch": [
+    {
+     "wrong": "Haja visto os números, é preciso agir.",
+     "right": "Haja vista os números, é preciso agir.",
+     "why": "La forma recomendada es «haja vista», invariable."
+    },
+    {
+     "wrong": "É preciso de rever o plano.",
+     "right": "É preciso rever o plano.",
+     "why": "«É preciso» + infinitivo no lleva «de»."
+    },
+    {
+     "wrong": "Cabe o Estado proteger as praças.",
+     "right": "Cabe ao Estado proteger as praças.",
+     "why": "«Caber» en este sentido pide la preposición «a»."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-c2-04-3-1",
+     "type": "gap",
+     "prompt": "___ agir antes que o rio morra. (= es urgente; verbo «urgir», presente)",
+     "answers": [
+      "Urge"
+     ],
+     "explain": "«Urge» + infinitivo expresa urgencia."
+    },
+    {
+     "id": "mp-pt-c2-04-3-2",
+     "type": "gap",
+     "prompt": "Não à ___, as filas voltaram depois do corte.",
+     "answers": [
+      "toa"
+     ],
+     "explain": "«Não à toa» significa que no es casualidad."
+    },
+    {
+     "id": "mp-pt-c2-04-3-3",
+     "type": "gap",
+     "prompt": "É preciso, haja ___ o abandono das calçadas, um plano sério.",
+     "answers": [
+      "vista"
+     ],
+     "explain": "«Haja vista» = teniendo en cuenta."
+    },
+    {
+     "id": "mp-pt-c2-04-3-4",
+     "type": "gap",
+     "prompt": "«Sim, houve falhas», ___ (admitir, pretérito perfeito) o secretário.",
+     "answers": [
+      "admitiu"
+     ],
+     "explain": "«Admitir» reconoce algo desfavorable."
+    },
+    {
+     "id": "mp-pt-c2-04-3-5",
+     "type": "gap",
+     "prompt": "O prefeito ___ (rebater, pretérito perfeito) as críticas da oposição com números.",
+     "answers": [
+      "rebateu"
+     ],
+     "explain": "«Rebater» es responder para refutar."
+    },
+    {
+     "id": "mp-pt-c2-04-3-6",
+     "type": "gap",
+     "prompt": "A especialista ___ (ressaltar, presente) que o dado mais grave é a evasão escolar.",
+     "answers": [
+      "ressalta"
+     ],
+     "explain": "«Ressaltar» destaca un punto."
+    },
+    {
+     "id": "mp-pt-c2-04-3-7",
+     "type": "gap",
+     "prompt": "Moradores ___ (cobrar, presente) da prefeitura uma solução.",
+     "answers": [
+      "cobram"
+     ],
+     "explain": "«Cobrar» es exigir respuesta."
+    },
+    {
+     "id": "mp-pt-c2-04-3-8",
+     "type": "gap",
+     "prompt": "O editorial reconhece o avanço, mas ___ (ponderar, presente) que ele chega tarde.",
+     "answers": [
+      "pondera"
+     ],
+     "explain": "«Ponderar» matiza con prudencia."
+    },
+    {
+     "id": "mp-pt-c2-04-3-9",
+     "type": "gap",
+     "prompt": "Cabe ___ (a + os) vereadores votar o projeto sem demora.",
+     "answers": [
+      "aos"
+     ],
+     "explain": "A + os = aos."
+    },
+    {
+     "id": "mp-pt-c2-04-3-10",
+     "type": "choice",
+     "prompt": "¿Qué frase es propia de un editorial?",
+     "options": [
+      "Ontem eu vi um senhor brigando com o caixa eletrônico.",
+      "É imperativo que o poder público reveja suas prioridades.",
+      "Gente, que fila foi aquela!"
+     ],
+     "answer": 1,
+     "explain": "El editorial usa registro formal e impersonal."
+    },
+    {
+     "id": "mp-pt-c2-04-3-11",
+     "type": "choice",
+     "prompt": "¿Qué rasgo es típico de la crônica?",
+     "options": [
+      "Partir de una escena cotidiana con voz personal",
+      "Presentar solo cifras sin opinión",
+      "Redactarse como norma legal"
+     ],
+     "answer": 0,
+     "explain": "La crônica opina desde lo cotidiano."
+    },
+    {
+     "id": "mp-pt-c2-04-3-12",
+     "type": "choice",
+     "prompt": "Si la nota «minimiza o vazamento», la empresa…",
+     "options": [
+      "exagera la fuga",
+      "le quita importancia",
+      "la investiga a fondo"
+     ],
+     "answer": 1,
+     "explain": "«Minimizar» reduce la gravedad."
+    },
+    {
+     "id": "mp-pt-c2-04-3-13",
+     "type": "choice",
+     "prompt": "En «o tão esperado “legado” da obra», las comillas sugieren…",
+     "options": [
+      "ironía o distancia",
+      "una cita científica",
+      "entusiasmo sincero"
+     ],
+     "answer": 0,
+     "explain": "Las comillas marcan reserva ante el término."
+    },
+    {
+     "id": "mp-pt-c2-04-3-14",
+     "type": "fix",
+     "prompt": "É necessário de investir em transporte.",
+     "answers": [
+      "É necessário investir em transporte."
+     ],
+     "explain": "«É necessário» + infinitivo no lleva «de»."
+    },
+    {
+     "id": "mp-pt-c2-04-3-15",
+     "type": "fix",
+     "prompt": "Cabe a o governo dar explicações.",
+     "answers": [
+      "Cabe ao governo dar explicações."
+     ],
+     "explain": "A + o = ao."
+    },
+    {
+     "id": "mp-pt-c2-04-3-16",
+     "type": "fix",
+     "prompt": "Mesmo que a medida é popular, sai cara.",
+     "answers": [
+      "Mesmo que a medida seja popular, sai cara."
+     ],
+     "explain": "«Mesmo que» pide subjuntivo."
+    },
+    {
+     "id": "mp-pt-c2-04-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "precisa",
+      "cidade",
+      "seja",
+      "a",
+      "tarde",
+      "que",
+      "Ainda",
+      "reagir"
+     ],
+     "answers": [
+      "Ainda que seja tarde, a cidade precisa reagir.",
+      "A cidade precisa reagir, ainda que seja tarde."
+     ],
+     "explain": "La concesión con «ainda que» usa subjuntivo."
+    },
+    {
+     "id": "mp-pt-c2-04-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "à",
+      "respostas",
+      "toa",
+      "claras",
+      "Não",
+      "os",
+      "cobram",
+      "leitores"
+     ],
+     "answers": [
+      "Não à toa, os leitores cobram respostas claras.",
+      "Os leitores, não à toa, cobram respostas claras."
+     ],
+     "explain": "«Não à toa» señala una causa evidente."
+    },
+    {
+     "id": "mp-pt-c2-04-3-19",
+     "type": "translate",
+     "prompt": "Corresponde a la prefectura cuidar las plazas.",
+     "answers": [
+      "Cabe à prefeitura cuidar das praças.",
+      "Cabe à prefeitura cuidar as praças."
+     ],
+     "explain": "A + a se funde en «à»; «cuidar de»."
+    },
+    {
+     "id": "mp-pt-c2-04-3-20",
+     "type": "translate",
+     "prompt": "El periódico respalda la propuesta, pero exige plazos.",
+     "answers": [
+      "O jornal endossa a proposta, mas cobra prazos.",
+      "O jornal apoia a proposta, mas cobra prazos.",
+      "O jornal endossa a proposta, mas exige prazos.",
+      "O jornal apoia a proposta, mas exige prazos."
+     ],
+     "explain": "«Endossar» = respaldar; «cobrar» = exigir."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-c2-05-1",
+   "level": "C2",
+   "group": "Unidad 5 · A palavra certa",
+   "title": "Parónimos y sinonimia fina",
+   "intro": "Una letra cambia el sentido: «ratificar» confirma y «retificar» corrige. Entre sinónimos, elige el que tenga la intensidad y el registro exactos.",
+   "watch": [
+    {
+     "wrong": "Conto com a sua descrição sobre este assunto.",
+     "right": "Conto com a sua discrição sobre este assunto.",
+     "why": "«Discrição» es reserva; «descrição» es describir."
+    },
+    {
+     "wrong": "O comprimento do prazo é obrigatório.",
+     "right": "O cumprimento do prazo é obrigatório.",
+     "why": "«Cumprimento» es ejecución; «comprimento» es largo."
+    },
+    {
+     "wrong": "O ilustre e iminente jurista discursou.",
+     "right": "O ilustre e eminente jurista discursou.",
+     "why": "«Eminente» es ilustre; «iminente» es inminente."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-c2-05-1-1",
+     "type": "gap",
+     "prompt": "Antes de assinar, o diretor pediu para ___ (corregir: ratificar/retificar) a cláusula errada.",
+     "answers": [
+      "retificar"
+     ],
+     "explain": "«Retificar» es corregir."
+    },
+    {
+     "id": "mp-pt-c2-05-1-2",
+     "type": "gap",
+     "prompt": "A assembleia votou para ___ (confirmar: ratificar/retificar) a decisão anterior.",
+     "answers": [
+      "ratificar"
+     ],
+     "explain": "«Ratificar» es confirmar."
+    },
+    {
+     "id": "mp-pt-c2-05-1-3",
+     "type": "gap",
+     "prompt": "Com o desabamento ___ (inminente: eminente/iminente), a rua foi interditada.",
+     "answers": [
+      "iminente"
+     ],
+     "explain": "«Iminente» es lo que está por ocurrir."
+    },
+    {
+     "id": "mp-pt-c2-05-1-4",
+     "type": "gap",
+     "prompt": "O mergulhador precisou ___ (sumergir: emergir/imergir) a câmera no tanque.",
+     "answers": [
+      "imergir"
+     ],
+     "explain": "«Imergir» es sumergir."
+    },
+    {
+     "id": "mp-pt-c2-05-1-5",
+     "type": "gap",
+     "prompt": "O juiz expediu um ___ de prisão. (mandado/mandato)",
+     "answers": [
+      "mandado"
+     ],
+     "explain": "«Mandado» es orden judicial; «mandato», periodo de cargo."
+    },
+    {
+     "id": "mp-pt-c2-05-1-6",
+     "type": "gap",
+     "prompt": "A multa será aplicada a quem ___ (violar: infringir/infligir, presente do subjuntivo) o regulamento.",
+     "answers": [
+      "infrinja"
+     ],
+     "explain": "«Infringir» es violar una norma."
+    },
+    {
+     "id": "mp-pt-c2-05-1-7",
+     "type": "gap",
+     "prompt": "A guerra ___ (infligir, pretérito perfeito) enormes sofrimentos à população.",
+     "answers": [
+      "infligiu"
+     ],
+     "explain": "«Infligir» es imponer un daño."
+    },
+    {
+     "id": "mp-pt-c2-05-1-8",
+     "type": "gap",
+     "prompt": "A mudança não passou ___: todos repararam. (= inadvertida; empieza con des)",
+     "answers": [
+      "despercebida"
+     ],
+     "explain": "Se dice «despercebido» = sin ser notado."
+    },
+    {
+     "id": "mp-pt-c2-05-1-9",
+     "type": "gap",
+     "prompt": "Os aposentados vão ___ (exigir como un derecho; empieza con rei) o reajuste.",
+     "answers": [
+      "reivindicar"
+     ],
+     "explain": "«Reivindicar» es reclamar un derecho."
+    },
+    {
+     "id": "mp-pt-c2-05-1-10",
+     "type": "choice",
+     "prompt": "¿Qué palabra completa «O ___ de drogas é crime»?",
+     "options": [
+      "tráfego",
+      "trânsito",
+      "tráfico"
+     ],
+     "answer": 2,
+     "explain": "«Tráfico» es comercio ilegal."
+    },
+    {
+     "id": "mp-pt-c2-05-1-11",
+     "type": "choice",
+     "prompt": "¿Cuál describe a quien gasta poco por prudencia, sin matiz negativo?",
+     "options": [
+      "avarento",
+      "parcimonioso",
+      "mesquinho"
+     ],
+     "answer": 1,
+     "explain": "«Parcimonioso» es moderado; «avarento», tacaño."
+    },
+    {
+     "id": "mp-pt-c2-05-1-12",
+     "type": "choice",
+     "prompt": "¿Cuál tiene una connotación más positiva de persistencia?",
+     "options": [
+      "obstinado",
+      "teimoso",
+      "cabeça-dura"
+     ],
+     "answer": 0,
+     "explain": "«Teimoso» y «cabeça-dura» sugieren terquedad."
+    },
+    {
+     "id": "mp-pt-c2-05-1-13",
+     "type": "choice",
+     "prompt": "«A dor era sutil.» Aquí «sutil» significa…",
+     "options": [
+      "muy intensa",
+      "apenas perceptible",
+      "constante"
+     ],
+     "answer": 1,
+     "explain": "«Sutil» es leve, delicado."
+    },
+    {
+     "id": "mp-pt-c2-05-1-14",
+     "type": "fix",
+     "prompt": "A polícia pegou o ladrão em fragrante.",
+     "answers": [
+      "A polícia pegou o ladrão em flagrante."
+     ],
+     "explain": "«Flagrante» = en el acto; «fragrante» = perfumado."
+    },
+    {
+     "id": "mp-pt-c2-05-1-15",
+     "type": "fix",
+     "prompt": "O deputado cumpre seu terceiro mandado.",
+     "answers": [
+      "O deputado cumpre seu terceiro mandato."
+     ],
+     "explain": "El periodo de un cargo es «mandato»."
+    },
+    {
+     "id": "mp-pt-c2-05-1-16",
+     "type": "fix",
+     "prompt": "Meça o cumprimento da mesa antes de comprar.",
+     "answers": [
+      "Meça o comprimento da mesa antes de comprar."
+     ],
+     "explain": "El largo es «comprimento»."
+    },
+    {
+     "id": "mp-pt-c2-05-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "iminente",
+      "frente",
+      "da",
+      "A",
+      "é",
+      "fria",
+      "chegada"
+     ],
+     "answers": [
+      "A chegada da frente fria é iminente.",
+      "É iminente a chegada da frente fria."
+     ],
+     "explain": "«Iminente» = a punto de ocurrir."
+    },
+    {
+     "id": "mp-pt-c2-05-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "no",
+      "dia",
+      "a",
+      "informação",
+      "retificou",
+      "O",
+      "jornal",
+      "seguinte"
+     ],
+     "answers": [
+      "O jornal retificou a informação no dia seguinte.",
+      "No dia seguinte o jornal retificou a informação."
+     ],
+     "explain": "«Retificar» = corregir."
+    },
+    {
+     "id": "mp-pt-c2-05-1-19",
+     "type": "translate",
+     "prompt": "Agradecemos su discreción.",
+     "answers": [
+      "Agradecemos a sua discrição.",
+      "Agradecemos sua discrição.",
+      "Nós agradecemos a sua discrição.",
+      "Nós agradecemos sua discrição.",
+      "Agradecemos pela sua discrição."
+     ],
+     "explain": "«Discrição» = reserva."
+    },
+    {
+     "id": "mp-pt-c2-05-1-20",
+     "type": "translate",
+     "prompt": "El tránsito en la avenida está lento.",
+     "answers": [
+      "O tráfego na avenida está lento.",
+      "O trânsito na avenida está lento.",
+      "O trânsito na avenida está devagar.",
+      "O tráfego na avenida está devagar."
+     ],
+     "explain": "Para vehículos se usa «tráfego» o «trânsito»."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-c2-05-2",
+   "level": "C2",
+   "group": "Unidad 5 · A palavra certa",
+   "title": "Acentos diferenciales y guion",
+   "intro": "Quedan pocos acentos que distinguen palabras: «pôr/por», «pôde/pode», «têm/tem», «vêm/vem». Con prefijos, revisa la letra con que empieza la segunda parte para decidir el guion.",
+   "watch": [
+    {
+     "wrong": "Eles tem razão.",
+     "right": "Eles têm razão.",
+     "why": "El plural de «ter» lleva circunflejo."
+    },
+    {
+     "wrong": "Vou por a mesa agora.",
+     "right": "Vou pôr a mesa agora.",
+     "why": "El verbo «pôr» lleva acento; la preposición no."
+    },
+    {
+     "wrong": "Comprei um antiinflamatório.",
+     "right": "Comprei um anti-inflamatório.",
+     "why": "Con vocales iguales se usa guion."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-c2-05-2-1",
+     "type": "choice",
+     "prompt": "Elige la forma correcta: «Ontem ele não ___ sair de casa.»",
+     "options": [
+      "pode",
+      "pôde",
+      "podia ter"
+     ],
+     "answer": 1,
+     "explain": "«Pôde» es pasado; «pode», presente."
+    },
+    {
+     "id": "mp-pt-c2-05-2-2",
+     "type": "choice",
+     "prompt": "Elige: «As crianças ___ da escola ao meio-dia.»",
+     "options": [
+      "vem",
+      "veem",
+      "vêm"
+     ],
+     "answer": 2,
+     "explain": "«Vêm» es plural de «vir»; «veem» es de «ver»."
+    },
+    {
+     "id": "mp-pt-c2-05-2-3",
+     "type": "choice",
+     "prompt": "Elige: «Os turistas ___ o mar pela primeira vez.»",
+     "options": [
+      "vêm",
+      "veem",
+      "vêem"
+     ],
+     "answer": 1,
+     "explain": "«Veem» ya no lleva acento desde el Acuerdo."
+    },
+    {
+     "id": "mp-pt-c2-05-2-4",
+     "type": "choice",
+     "prompt": "Elige: «A caixa ___ três compartimentos.»",
+     "options": [
+      "contem",
+      "contém",
+      "contêem"
+     ],
+     "answer": 1,
+     "explain": "Singular de «conter»: contém."
+    },
+    {
+     "id": "mp-pt-c2-05-2-5",
+     "type": "choice",
+     "prompt": "Elige: «Esses dados ___ da última pesquisa.»",
+     "options": [
+      "provêm",
+      "provem",
+      "provéem"
+     ],
+     "answer": 0,
+     "explain": "Plural de «provir»: provêm."
+    },
+    {
+     "id": "mp-pt-c2-05-2-6",
+     "type": "choice",
+     "prompt": "¿En cuál de estas palabras se mantiene un acento diferencial?",
+     "options": [
+      "para (verbo parar)",
+      "pelo (cabello)",
+      "pôr (verbo)"
+     ],
+     "answer": 2,
+     "explain": "«Pôr» conserva el acento; «para» y «pelo» lo perdieron."
+    },
+    {
+     "id": "mp-pt-c2-05-2-7",
+     "type": "choice",
+     "prompt": "¿Qué palabra está bien escrita?",
+     "options": [
+      "auto-estrada",
+      "autoestrada",
+      "autostrada"
+     ],
+     "answer": 1,
+     "explain": "Vocales distintas: se une."
+    },
+    {
+     "id": "mp-pt-c2-05-2-8",
+     "type": "choice",
+     "prompt": "¿Qué palabra está bien escrita?",
+     "options": [
+      "antissocial",
+      "antisocial",
+      "anti-social"
+     ],
+     "answer": 0,
+     "explain": "Ante s tras vocal se duplica."
+    },
+    {
+     "id": "mp-pt-c2-05-2-9",
+     "type": "gap",
+     "prompt": "Os pais ___ (manter, presente) a mesma opinião.",
+     "answers": [
+      "mantêm"
+     ],
+     "explain": "Plural de «manter»: mantêm."
+    },
+    {
+     "id": "mp-pt-c2-05-2-10",
+     "type": "gap",
+     "prompt": "A diretora ___ (intervir, presente) sempre que há conflito.",
+     "answers": [
+      "intervém"
+     ],
+     "explain": "Singular: intervém."
+    },
+    {
+     "id": "mp-pt-c2-05-2-11",
+     "type": "gap",
+     "prompt": "Esquentei o jantar no ___-ondas.",
+     "answers": [
+      "micro"
+     ],
+     "explain": "Vocales iguales (o-o): micro-ondas."
+    },
+    {
+     "id": "mp-pt-c2-05-2-12",
+     "type": "gap",
+     "prompt": "Ela faz um curso de ___-graduação em Jornalismo. (prefijo)",
+     "answers": [
+      "pós"
+     ],
+     "explain": "«Pós-» siempre lleva guion."
+    },
+    {
+     "id": "mp-pt-c2-05-2-13",
+     "type": "gap",
+     "prompt": "O ___-presidente assumiu durante a viagem.",
+     "answers": [
+      "vice"
+     ],
+     "explain": "«Vice-» siempre lleva guion."
+    },
+    {
+     "id": "mp-pt-c2-05-2-14",
+     "type": "fix",
+     "prompt": "Deixar o lixo na rua é um hábito antihigiênico.",
+     "answers": [
+      "Deixar o lixo na rua é um hábito anti-higiênico."
+     ],
+     "explain": "Antes de h se usa guion."
+    },
+    {
+     "id": "mp-pt-c2-05-2-15",
+     "type": "fix",
+     "prompt": "A mini-saia voltou à moda.",
+     "answers": [
+      "A minissaia voltou à moda."
+     ],
+     "explain": "Ante s tras vocal se duplica y se une."
+    },
+    {
+     "id": "mp-pt-c2-05-2-16",
+     "type": "fix",
+     "prompt": "Meu exmarido mora em Belém.",
+     "answers": [
+      "Meu ex-marido mora em Belém.",
+      "O meu ex-marido mora em Belém."
+     ],
+     "explain": "«Ex-» siempre lleva guion."
+    },
+    {
+     "id": "mp-pt-c2-05-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "pôr",
+      "têm",
+      "ordem",
+      "em",
+      "os",
+      "documentos",
+      "Eles",
+      "de"
+     ],
+     "answers": [
+      "Eles têm de pôr os documentos em ordem.",
+      "Eles têm de pôr em ordem os documentos."
+     ],
+     "explain": "«Têm» plural y «pôr» verbo llevan acento."
+    },
+    {
+     "id": "mp-pt-c2-05-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vice-diretor",
+      "reunião",
+      "participar",
+      "pôde",
+      "da",
+      "não",
+      "O"
+     ],
+     "answers": [
+      "O vice-diretor não pôde participar da reunião."
+     ],
+     "explain": "«Pôde» indica pasado."
+    },
+    {
+     "id": "mp-pt-c2-05-2-19",
+     "type": "translate",
+     "prompt": "Ellos vienen a poner la mesa.",
+     "answers": [
+      "Eles vêm pôr a mesa.",
+      "Eles vêm para pôr a mesa.",
+      "Elas vêm pôr a mesa.",
+      "Eles vêm colocar a mesa."
+     ],
+     "explain": "«Vêm» plural y «pôr» con acento."
+    },
+    {
+     "id": "mp-pt-c2-05-2-20",
+     "type": "translate",
+     "prompt": "Los profesores de posgrado tienen dudas.",
+     "answers": [
+      "Os professores de pós-graduação têm dúvidas.",
+      "Os professores da pós-graduação têm dúvidas."
+     ],
+     "explain": "«Pós-graduação» con guion y «têm» en plural."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-c2-05-3",
+   "level": "C2",
+   "group": "Unidad 5 · A palavra certa",
+   "title": "La coma y el punto y coma",
+   "intro": "La coma sigue la sintaxis: nunca separa sujeto y verbo, pero encierra aposiciones, vocativos y explicaciones. El punto y coma ordena ideas que ya tienen comas.",
+   "watch": [
+    {
+     "wrong": "A diretora da escola, pediu silêncio.",
+     "right": "A diretora da escola pediu silêncio.",
+     "why": "No se separa el sujeto del verbo."
+    },
+    {
+     "wrong": "Ana você já almoçou?",
+     "right": "Ana, você já almoçou?",
+     "why": "El vocativo se separa con coma."
+    },
+    {
+     "wrong": "Curitiba capital do Paraná, é fria.",
+     "right": "Curitiba, capital do Paraná, é fria.",
+     "why": "La aposición va entre dos comas."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-c2-05-3-1",
+     "type": "choice",
+     "prompt": "En «Manaus, capital do Amazonas, fica à beira do rio Negro», las comas…",
+     "options": [
+      "encierran una aposición",
+      "separan sujeto y verbo",
+      "marcan un vocativo"
+     ],
+     "answer": 0,
+     "explain": "La aposición explica el nombre anterior."
+    },
+    {
+     "id": "mp-pt-c2-05-3-2",
+     "type": "choice",
+     "prompt": "En «Meninos, lavem as mãos», la coma marca…",
+     "options": [
+      "un verbo omitido",
+      "un vocativo",
+      "una enumeración"
+     ],
+     "answer": 1,
+     "explain": "Se llama a alguien: vocativo."
+    },
+    {
+     "id": "mp-pt-c2-05-3-3",
+     "type": "choice",
+     "prompt": "«Os atletas que treinaram venceram.» ¿Qué se entiende?",
+     "options": [
+      "Todos entrenaron y todos vencieron",
+      "Solo vencieron los que entrenaron",
+      "Nadie entrenó"
+     ],
+     "answer": 1,
+     "explain": "Sin comas, la relativa es restrictiva."
+    },
+    {
+     "id": "mp-pt-c2-05-3-4",
+     "type": "choice",
+     "prompt": "«Meu pai, que é médico, mora em Natal.» La relativa es…",
+     "options": [
+      "restrictiva",
+      "condicional",
+      "explicativa"
+     ],
+     "answer": 2,
+     "explain": "Entre comas solo añade información."
+    },
+    {
+     "id": "mp-pt-c2-05-3-5",
+     "type": "choice",
+     "prompt": "¿Dónde sobra una coma en «Os moradores do prédio antigo, reclamam do barulho»?",
+     "options": [
+      "Después de «antigo»",
+      "No sobra ninguna",
+      "Después de «reclamam»"
+     ],
+     "answer": 0,
+     "explain": "Separa indebidamente sujeto y verbo."
+    },
+    {
+     "id": "mp-pt-c2-05-3-6",
+     "type": "choice",
+     "prompt": "En «Ele estudou Direito; a irmã, Medicina», la segunda coma indica…",
+     "options": [
+      "un vocativo",
+      "el verbo omitido «estudou»",
+      "una aposición"
+     ],
+     "answer": 1,
+     "explain": "La coma sustituye al verbo repetido."
+    },
+    {
+     "id": "mp-pt-c2-05-3-7",
+     "type": "choice",
+     "prompt": "¿Para qué sirve el punto y coma en «Visitamos Belém, no Norte; Recife, no Nordeste; e Pelotas, no Sul»?",
+     "options": [
+      "Separar elementos que ya llevan comas",
+      "Marcar una pregunta",
+      "Introducir una cita"
+     ],
+     "answer": 0,
+     "explain": "Ordena una enumeración compleja."
+    },
+    {
+     "id": "mp-pt-c2-05-3-8",
+     "type": "choice",
+     "prompt": "¿En qué frase es obligatoria una coma tras la primera parte?",
+     "options": [
+      "O menino correu para casa.",
+      "Quando a chuva passou todos saíram.",
+      "Ela comprou pão e leite."
+     ],
+     "answer": 1,
+     "explain": "La subordinada antepuesta se separa con coma."
+    },
+    {
+     "id": "mp-pt-c2-05-3-9",
+     "type": "gap",
+     "prompt": "Em «Jorge, o padeiro, acorda cedo», o termo entre vírgulas é um ___.",
+     "answers": [
+      "aposto"
+     ],
+     "explain": "«Aposto» es la aposición."
+    },
+    {
+     "id": "mp-pt-c2-05-3-10",
+     "type": "gap",
+     "prompt": "Em «Professora, posso sair?», a palavra «Professora» é um ___.",
+     "answers": [
+      "vocativo"
+     ],
+     "explain": "El vocativo llama al interlocutor."
+    },
+    {
+     "id": "mp-pt-c2-05-3-11",
+     "type": "gap",
+     "prompt": "A oração relativa sem vírgulas, que limita o sentido, chama-se ___.",
+     "answers": [
+      "restritiva"
+     ],
+     "explain": "La restrictiva selecciona un grupo."
+    },
+    {
+     "id": "mp-pt-c2-05-3-12",
+     "type": "gap",
+     "prompt": "A oração relativa entre vírgulas, que só acrescenta informação, chama-se ___.",
+     "answers": [
+      "explicativa"
+     ],
+     "explain": "La explicativa no limita."
+    },
+    {
+     "id": "mp-pt-c2-05-3-13",
+     "type": "gap",
+     "prompt": "O Recife, ___ tem muitos rios, é chamado de cidade das pontes. (relativo)",
+     "answers": [
+      "que",
+      "o qual"
+     ],
+     "explain": "«Que» introduce la explicativa."
+    },
+    {
+     "id": "mp-pt-c2-05-3-14",
+     "type": "fix",
+     "prompt": "Uns gostam de praia; outros, de la montanha.",
+     "answers": [
+      "Uns gostam de praia; outros, da montanha."
+     ],
+     "explain": "De + a = da; en portugués no existe «de la»."
+    },
+    {
+     "id": "mp-pt-c2-05-3-15",
+     "type": "fix",
+     "prompt": "No fim de la aula, todos saíram.",
+     "answers": [
+      "No fim da aula, todos saíram.",
+      "No final da aula, todos saíram."
+     ],
+     "explain": "De + a = da."
+    },
+    {
+     "id": "mp-pt-c2-05-3-16",
+     "type": "fix",
+     "prompt": "Os alunos, que estudou, passaram.",
+     "answers": [
+      "Os alunos, que estudaram, passaram."
+     ],
+     "explain": "El verbo de la relativa concuerda con «os alunos»."
+    },
+    {
+     "id": "mp-pt-c2-05-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "voltaram",
+      "ao",
+      "todos",
+      "reunião",
+      "Depois",
+      "da",
+      "trabalho"
+     ],
+     "answers": [
+      "Depois da reunião, todos voltaram ao trabalho.",
+      "Todos voltaram ao trabalho depois da reunião."
+     ],
+     "explain": "El complemento antepuesto se separa con coma."
+    },
+    {
+     "id": "mp-pt-c2-05-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "Horizonte",
+      "Belo",
+      "nasci",
+      "cresceu",
+      "onde",
+      "muito"
+     ],
+     "answers": [
+      "Belo Horizonte, onde nasci, cresceu muito."
+     ],
+     "explain": "La explicación con «onde» va entre comas."
+    },
+    {
+     "id": "mp-pt-c2-05-3-19",
+     "type": "translate",
+     "prompt": "Lucía, ¿trajiste el informe?",
+     "answers": [
+      "Lúcia, você trouxe o relatório?",
+      "Lúcia, trouxe o relatório?",
+      "Lúcia, tu trouxeste o relatório?"
+     ],
+     "explain": "El vocativo va seguido de coma."
+    },
+    {
+     "id": "mp-pt-c2-05-3-20",
+     "type": "translate",
+     "prompt": "Mi abuela, que tiene noventa años, todavía cose.",
+     "answers": [
+      "A minha avó, que tem noventa anos, ainda costura.",
+      "Minha avó, que tem noventa anos, ainda costura.",
+      "A minha avó, que tem 90 anos, ainda costura.",
+      "Minha avó, que tem 90 anos, ainda costura."
+     ],
+     "explain": "La relativa explicativa va entre comas."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-c2-06-1",
+   "level": "C2",
+   "group": "Unidad 6 · Pensamento e cultura",
+   "title": "Conceder para argumentar",
+   "intro": "Reconoce la objeción antes de responder: «embora», «ainda que», «por mais que» y «sem que» piden subjuntivo; «apesar de» y «a despeito de» van con infinitivo o sustantivo.",
+   "watch": [
+    {
+     "wrong": "Apesar de que seja caro, vou.",
+     "right": "Apesar de ser caro, vou.|Embora seja caro, vou.",
+     "why": "Lo más cuidado es «apesar de» + infinitivo o «embora» + subjuntivo."
+    },
+    {
+     "wrong": "Embora ele tem razão, discordo.",
+     "right": "Embora ele tenha razão, discordo.",
+     "why": "«Embora» pide subjuntivo."
+    },
+    {
+     "wrong": "A despeito das críticas de que ela sofreu, seguiu.",
+     "right": "A despeito das críticas que ela sofreu, seguiu.",
+     "why": "«Sofrer críticas» no lleva «de»."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-c2-06-1-1",
+     "type": "gap",
+     "prompt": "Embora a peça ___ (durar, presente) três horas, ninguém saiu.",
+     "answers": [
+      "dure"
+     ],
+     "explain": "«Embora» + presente do subjuntivo."
+    },
+    {
+     "id": "mp-pt-c2-06-1-2",
+     "type": "gap",
+     "prompt": "Ainda que os críticos ___ (torcer, presente) o nariz, o público lota o teatro.",
+     "answers": [
+      "torçam"
+     ],
+     "explain": "Subjuntivo de «torcer»: torçam."
+    },
+    {
+     "id": "mp-pt-c2-06-1-3",
+     "type": "gap",
+     "prompt": "Por mais que eu ___ (reler, presente) o poema, descubro algo novo.",
+     "answers": [
+      "releia"
+     ],
+     "explain": "«Por mais que» pide subjuntivo."
+    },
+    {
+     "id": "mp-pt-c2-06-1-4",
+     "type": "gap",
+     "prompt": "Mesmo que o filme não ___ (ganhar, presente) prêmios, vale a pena.",
+     "answers": [
+      "ganhe"
+     ],
+     "explain": "«Mesmo que» + subjuntivo."
+    },
+    {
+     "id": "mp-pt-c2-06-1-5",
+     "type": "gap",
+     "prompt": "O romance circulou sem que a censura o ___ (perceber, imperfeito do subjuntivo).",
+     "answers": [
+      "percebesse"
+     ],
+     "explain": "En pasado, «sem que» pide imperfeito do subjuntivo."
+    },
+    {
+     "id": "mp-pt-c2-06-1-6",
+     "type": "gap",
+     "prompt": "Apesar ___ (de + a) falta de apoio, o festival cresceu.",
+     "answers": [
+      "da"
+     ],
+     "explain": "De + a = da."
+    },
+    {
+     "id": "mp-pt-c2-06-1-7",
+     "type": "gap",
+     "prompt": "A ___ das diferenças, os dois autores dialogam. (= a pesar de; empieza con d)",
+     "answers": [
+      "despeito"
+     ],
+     "explain": "«A despeito de» = a pesar de."
+    },
+    {
+     "id": "mp-pt-c2-06-1-8",
+     "type": "gap",
+     "prompt": "Por muito que se ___ (falar) em leitura, faltam bibliotecas.",
+     "answers": [
+      "fale"
+     ],
+     "explain": "Impersonal en subjuntivo: se fale."
+    },
+    {
+     "id": "mp-pt-c2-06-1-9",
+     "type": "gap",
+     "prompt": "Não que o clássico ___ (ser) ruim, mas exige paciência.",
+     "answers": [
+      "seja"
+     ],
+     "explain": "«Não que» pide subjuntivo."
+    },
+    {
+     "id": "mp-pt-c2-06-1-10",
+     "type": "choice",
+     "prompt": "¿Qué frase concede y luego responde?",
+     "options": [
+      "É verdade que o teatro é caro; ainda assim, há sessões gratuitas.",
+      "O teatro é caro porque o aluguel subiu.",
+      "Se o teatro baixar o preço, irei."
+     ],
+     "answer": 0,
+     "explain": "Primero admite y después replica con «ainda assim»."
+    },
+    {
+     "id": "mp-pt-c2-06-1-11",
+     "type": "choice",
+     "prompt": "¿Qué conector necesita indicativo?",
+     "options": [
+      "embora",
+      "se bem que",
+      "por mais que"
+     ],
+     "answer": 1,
+     "explain": "«Se bem que» suele ir con indicativo."
+    },
+    {
+     "id": "mp-pt-c2-06-1-12",
+     "type": "choice",
+     "prompt": "«Seja qual for a sua opinião, leia o livro» significa…",
+     "options": [
+      "solo si opinas así",
+      "da igual la opinión que tengas",
+      "porque tienes esa opinión"
+     ],
+     "answer": 1,
+     "explain": "«Seja qual for» = sea cual sea."
+    },
+    {
+     "id": "mp-pt-c2-06-1-13",
+     "type": "choice",
+     "prompt": "¿Qué opción completa «___ conhecer pouco o tema, opinou»?",
+     "options": [
+      "Embora",
+      "Apesar de",
+      "Ainda que"
+     ],
+     "answer": 1,
+     "explain": "Ante infinitivo se usa «apesar de»."
+    },
+    {
+     "id": "mp-pt-c2-06-1-14",
+     "type": "fix",
+     "prompt": "Por mais que ele explica, ninguém concorda.",
+     "answers": [
+      "Por mais que ele explique, ninguém concorda."
+     ],
+     "explain": "«Por mais que» pide subjuntivo."
+    },
+    {
+     "id": "mp-pt-c2-06-1-15",
+     "type": "fix",
+     "prompt": "Seja qual sea o resultado, continuaremos.",
+     "answers": [
+      "Seja qual for o resultado, continuaremos.",
+      "Seja qual for o resultado, vamos continuar."
+     ],
+     "explain": "La fórmula es «seja qual for»."
+    },
+    {
+     "id": "mp-pt-c2-06-1-16",
+     "type": "fix",
+     "prompt": "Embora de ser jovem, escreve com maturidade.",
+     "answers": [
+      "Embora seja jovem, escreve com maturidade.",
+      "Apesar de ser jovem, escreve com maturidade."
+     ],
+     "explain": "«Embora» no lleva «de» ni infinitivo."
+    },
+    {
+     "id": "mp-pt-c2-06-1-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "ela",
+      "que",
+      "a",
+      "justa",
+      "dura",
+      "Ainda",
+      "é",
+      "seja",
+      "crítica"
+     ],
+     "answers": [
+      "Ainda que a crítica seja dura, ela é justa."
+     ],
+     "explain": "«Ainda que» + subjuntivo."
+    },
+    {
+     "id": "mp-pt-c2-06-1-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "terem",
+      "uma",
+      "editora",
+      "montaram",
+      "Apesar",
+      "dinheiro",
+      "de",
+      "pouco"
+     ],
+     "answers": [
+      "Apesar de terem pouco dinheiro, montaram uma editora.",
+      "Montaram uma editora, apesar de terem pouco dinheiro."
+     ],
+     "explain": "Infinitivo pessoal tras «apesar de»."
+    },
+    {
+     "id": "mp-pt-c2-06-1-19",
+     "type": "translate",
+     "prompt": "Aunque la canción sea antigua, sigue viva.",
+     "answers": [
+      "Embora a canção seja antiga, continua viva.",
+      "Ainda que a canção seja antiga, continua viva.",
+      "Embora a música seja antiga, continua viva.",
+      "Ainda que a música seja antiga, continua viva.",
+      "Embora a canção seja antiga, segue viva.",
+      "Embora a música seja antiga, segue viva.",
+      "Mesmo que a canção seja antiga, continua viva."
+     ],
+     "explain": "«Embora» + subjuntivo."
+    },
+    {
+     "id": "mp-pt-c2-06-1-20",
+     "type": "translate",
+     "prompt": "Por más que insistan, no cambiaré de opinión.",
+     "answers": [
+      "Por mais que insistam, não vou mudar de opinião.",
+      "Por mais que insistam, não mudarei de opinião.",
+      "Por mais que eles insistam, não vou mudar de opinião.",
+      "Por mais que eles insistam, não mudarei de opinião."
+     ],
+     "explain": "«Por mais que» + subjuntivo; «mudar de opinião»."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-c2-06-2",
+   "level": "C2",
+   "group": "Unidad 6 · Pensamento e cultura",
+   "title": "Relativos para hablar de obras e ideas",
+   "intro": "«Cujo» concuerda con lo poseído y nunca lleva artículo después. La preposición que pide el verbo va antes del relativo: «o livro de que gosto».",
+   "watch": [
+    {
+     "wrong": "O poeta cujo os versos citei é mineiro.",
+     "right": "O poeta cujos versos citei é mineiro.",
+     "why": "«Cujo» concuerda y no admite artículo."
+    },
+    {
+     "wrong": "O disco que eu mais gosto é este.",
+     "right": "O disco de que eu mais gosto é este.",
+     "why": "«Gostar» exige «de» antes del relativo."
+    },
+    {
+     "wrong": "A época onde viveu foi turbulenta.",
+     "right": "A época em que viveu foi turbulenta.",
+     "why": "«Onde» es para lugares físicos."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-c2-06-2-1",
+     "type": "gap",
+     "prompt": "É um escritor ___ (cujo) personagens parecem vivos.",
+     "answers": [
+      "cujos"
+     ],
+     "explain": "Concuerda con «personagens»: cujos."
+    },
+    {
+     "id": "mp-pt-c2-06-2-2",
+     "type": "gap",
+     "prompt": "A cineasta ___ (cujo) obra estudamos estreia um novo filme.",
+     "answers": [
+      "cuja"
+     ],
+     "explain": "Concuerda con «obra»: cuja."
+    },
+    {
+     "id": "mp-pt-c2-06-2-3",
+     "type": "gap",
+     "prompt": "O museu ___ está o quadro fecha às segundas. (lugar físico)",
+     "answers": [
+      "onde"
+     ],
+     "explain": "«Onde» se refiere a un lugar."
+    },
+    {
+     "id": "mp-pt-c2-06-2-4",
+     "type": "gap",
+     "prompt": "O período ___ que surgiu a bossa nova foi de otimismo.",
+     "answers": [
+      "em"
+     ],
+     "explain": "Para tiempo: «em que»."
+    },
+    {
+     "id": "mp-pt-c2-06-2-5",
+     "type": "gap",
+     "prompt": "A canção ___ que mais gosto é um samba antigo.",
+     "answers": [
+      "de"
+     ],
+     "explain": "«Gostar de» adelanta la preposición."
+    },
+    {
+     "id": "mp-pt-c2-06-2-6",
+     "type": "gap",
+     "prompt": "O tema ___ que o ensaio trata é a memória.",
+     "answers": [
+      "de"
+     ],
+     "explain": "«Tratar de» → de que."
+    },
+    {
+     "id": "mp-pt-c2-06-2-7",
+     "type": "gap",
+     "prompt": "Os valores ___ que acreditamos mudam com o tempo.",
+     "answers": [
+      "em"
+     ],
+     "explain": "«Acreditar em» → em que."
+    },
+    {
+     "id": "mp-pt-c2-06-2-8",
+     "type": "gap",
+     "prompt": "A autora ___ quem conversamos ganhou um prêmio.",
+     "answers": [
+      "com"
+     ],
+     "explain": "«Conversar com» → com quem."
+    },
+    {
+     "id": "mp-pt-c2-06-2-9",
+     "type": "gap",
+     "prompt": "Há um conceito segundo o ___ a língua molda o pensamento.",
+     "answers": [
+      "qual"
+     ],
+     "explain": "Tras «segundo» se usa «o qual»."
+    },
+    {
+     "id": "mp-pt-c2-06-2-10",
+     "type": "choice",
+     "prompt": "Completa: «O músico ___ disco comprei vive em Salvador.»",
+     "options": [
+      "cujo o",
+      "cujo",
+      "que o"
+     ],
+     "answer": 1,
+     "explain": "«Cujo» no lleva artículo."
+    },
+    {
+     "id": "mp-pt-c2-06-2-11",
+     "type": "choice",
+     "prompt": "Completa: «A peça ___ assistimos era excelente.»",
+     "options": [
+      "que",
+      "a que",
+      "de que"
+     ],
+     "answer": 1,
+     "explain": "En la norma culta, «assistir a»."
+    },
+    {
+     "id": "mp-pt-c2-06-2-12",
+     "type": "choice",
+     "prompt": "Completa: «A cidade ___ sempre sonhei conhecer é Ouro Preto.»",
+     "options": [
+      "que",
+      "onde",
+      "em que"
+     ],
+     "answer": 0,
+     "explain": "«Conhecer» pide objeto directo: «que»."
+    },
+    {
+     "id": "mp-pt-c2-06-2-13",
+     "type": "choice",
+     "prompt": "¿Cuándo conviene «a qual» en vez de «que»?",
+     "options": [
+      "Para evitar ambigüedad entre dos antecedentes",
+      "Siempre que se habla de una mujer",
+      "Solo en preguntas"
+     ],
+     "answer": 0,
+     "explain": "El género de «o/a qual» aclara el antecedente."
+    },
+    {
+     "id": "mp-pt-c2-06-2-14",
+     "type": "fix",
+     "prompt": "O romance cuja a heroína é professora virou série.",
+     "answers": [
+      "O romance cuja heroína é professora virou série."
+     ],
+     "explain": "Tras «cuja» no va artículo."
+    },
+    {
+     "id": "mp-pt-c2-06-2-15",
+     "type": "fix",
+     "prompt": "O artista que te falei ontem expõe aqui.",
+     "answers": [
+      "O artista de que te falei ontem expõe aqui.",
+      "O artista de quem te falei ontem expõe aqui.",
+      "O artista do qual te falei ontem expõe aqui."
+     ],
+     "explain": "«Falar de» exige la preposición."
+    },
+    {
+     "id": "mp-pt-c2-06-2-16",
+     "type": "fix",
+     "prompt": "É uma ideia a qual não concordo.",
+     "answers": [
+      "É uma ideia com a qual não concordo.",
+      "É uma ideia com que não concordo."
+     ],
+     "explain": "«Concordar com» → com a qual."
+    },
+    {
+     "id": "mp-pt-c2-06-2-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "a",
+      "quadros",
+      "pintora",
+      "cujos",
+      "Esta",
+      "admiramos",
+      "é"
+     ],
+     "answers": [
+      "Esta é a pintora cujos quadros admiramos."
+     ],
+     "explain": "«Cujos» concuerda con «quadros»."
+    },
+    {
+     "id": "mp-pt-c2-06-2-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "onde",
+      "se",
+      "imenso",
+      "a",
+      "história",
+      "passa",
+      "é",
+      "sertão",
+      "O"
+     ],
+     "answers": [
+      "O sertão onde a história se passa é imenso.",
+      "É imenso o sertão onde a história se passa."
+     ],
+     "explain": "«Onde» para el lugar de la historia."
+    },
+    {
+     "id": "mp-pt-c2-06-2-19",
+     "type": "translate",
+     "prompt": "Es el libro del que te hablé.",
+     "answers": [
+      "É o livro de que te falei.",
+      "É o livro do qual te falei.",
+      "É o livro de que eu te falei.",
+      "É o livro do qual eu te falei.",
+      "É o livro de que lhe falei.",
+      "É o livro de que falei para você.",
+      "É o livro sobre o qual te falei."
+     ],
+     "explain": "La preposición va antes del relativo."
+    },
+    {
+     "id": "mp-pt-c2-06-2-20",
+     "type": "translate",
+     "prompt": "Leímos a una autora cuyas ideas todavía incomodan.",
+     "answers": [
+      "Lemos uma autora cujas ideias ainda incomodam.",
+      "Nós lemos uma autora cujas ideias ainda incomodam."
+     ],
+     "explain": "«Cujas» concuerda con «ideias»."
+    }
+   ]
+  },
+  {
+   "id": "mp-pt-c2-06-3",
+   "level": "C2",
+   "group": "Unidad 6 · Pensamento e cultura",
+   "title": "Hipótesis elegantes e infinitivo en el ensayo",
+   "intro": "En el ensayo puedes omitir «se» («Não fosse…», «Tivéssemos…») y condensar con el infinitivo pessoal: «o fato de lerem pouco».",
+   "watch": [
+    {
+     "wrong": "Se não seria a escola, eu não leria.",
+     "right": "Se não fosse a escola, eu não leria.|Não fosse a escola, eu não leria.",
+     "why": "La condición usa imperfeito do subjuntivo."
+    },
+    {
+     "wrong": "Se tivemos mais tempo, iríamos ao museu.",
+     "right": "Se tivéssemos mais tempo, iríamos ao museu.|Tivéssemos mais tempo, iríamos ao museu.",
+     "why": "La hipótesis pide «tivéssemos»."
+    },
+    {
+     "wrong": "É hora de nós repensar o cânone.",
+     "right": "É hora de repensarmos o cânone.|É hora de nós repensarmos o cânone.",
+     "why": "El infinitivo pessoal de «nós» termina en -mos."
+    }
+   ],
+   "items": [
+    {
+     "id": "mp-pt-c2-06-3-1",
+     "type": "gap",
+     "prompt": "Não ___ (ser) os bibliotecários, muitos acervos teriam desaparecido.",
+     "answers": [
+      "fossem"
+     ],
+     "explain": "Concuerda en plural: não fossem."
+    },
+    {
+     "id": "mp-pt-c2-06-3-2",
+     "type": "gap",
+     "prompt": "___ (ter, eles) registrado as canções, hoje as conheceríamos.",
+     "answers": [
+      "Tivessem"
+     ],
+     "explain": "Sin «se»: tivessem + participio."
+    },
+    {
+     "id": "mp-pt-c2-06-3-3",
+     "type": "gap",
+     "prompt": "___ eu sabido disso antes, teria escrito outro ensaio. (verbo «ter», sin «se»)",
+     "answers": [
+      "Tivesse"
+     ],
+     "explain": "«Tivesse eu sabido» = si lo hubiera sabido."
+    },
+    {
+     "id": "mp-pt-c2-06-3-4",
+     "type": "gap",
+     "prompt": "É preciso lermos os clássicos para ___ (poder, nós) criticá-los.",
+     "answers": [
+      "podermos"
+     ],
+     "explain": "Infinitivo pessoal: podermos."
+    },
+    {
+     "id": "mp-pt-c2-06-3-5",
+     "type": "gap",
+     "prompt": "O fato de os leitores ___ (discordar) enriquece o debate.",
+     "answers": [
+      "discordarem"
+     ],
+     "explain": "Infinitivo pessoal plural: discordarem."
+    },
+    {
+     "id": "mp-pt-c2-06-3-6",
+     "type": "gap",
+     "prompt": "Antes de ___ (julgar, tu) a obra, lê até o fim.",
+     "answers": [
+      "julgares"
+     ],
+     "explain": "Con «tu»: julgares."
+    },
+    {
+     "id": "mp-pt-c2-06-3-7",
+     "type": "gap",
+     "prompt": "Não houvesse censura, o autor ___ (publicar, futuro do pretérito composto) muito mais.",
+     "answers": [
+      "teria publicado"
+     ],
+     "explain": "Consecuencia irreal pasada: teria publicado."
+    },
+    {
+     "id": "mp-pt-c2-06-3-8",
+     "type": "gap",
+     "prompt": "___ como for, a pergunta permanece aberta.",
+     "answers": [
+      "Seja"
+     ],
+     "explain": "«Seja como for» = sea como sea."
+    },
+    {
+     "id": "mp-pt-c2-06-3-9",
+     "type": "gap",
+     "prompt": "Ainda ___, vale a pena insistir. (= aun así)",
+     "answers": [
+      "assim"
+     ],
+     "explain": "«Ainda assim» = aun así."
+    },
+    {
+     "id": "mp-pt-c2-06-3-10",
+     "type": "choice",
+     "prompt": "«Não fosse o rádio, o samba não teria viajado tanto» equivale a…",
+     "options": [
+      "Se não tivesse sido o rádio",
+      "Porque não existia o rádio",
+      "Quando não houver rádio"
+     ],
+     "answer": 0,
+     "explain": "Es una condición irreal sin «se»."
+    },
+    {
+     "id": "mp-pt-c2-06-3-11",
+     "type": "choice",
+     "prompt": "¿Qué forma es más propia de un ensayo?",
+     "options": [
+      "Se a gente tivesse lido mais, a gente ia saber.",
+      "Tivéssemos lido mais, saberíamos.",
+      "Se lemos mais, sabíamos."
+     ],
+     "answer": 1,
+     "explain": "Omitir «se» da un tono cuidado."
+    },
+    {
+     "id": "mp-pt-c2-06-3-12",
+     "type": "choice",
+     "prompt": "En «o fato de votarem cedo», ¿quién es el sujeto de «votarem»?",
+     "options": [
+      "yo",
+      "ellos o ustedes",
+      "nosotros"
+     ],
+     "answer": 1,
+     "explain": "La terminación -em marca la 3.ª persona del plural."
+    },
+    {
+     "id": "mp-pt-c2-06-3-13",
+     "type": "choice",
+     "prompt": "Completa: «É importante ___ a memória da cidade.»",
+     "options": [
+      "que preservarmos",
+      "de preservarmos",
+      "preservarmos"
+     ],
+     "answer": 2,
+     "explain": "Tras «é importante» va el infinitivo sin «de»."
+    },
+    {
+     "id": "mp-pt-c2-06-3-14",
+     "type": "fix",
+     "prompt": "Não seria a tradução, eu não conheceria esse autor.",
+     "answers": [
+      "Não fosse a tradução, eu não conheceria esse autor.",
+      "Se não fosse a tradução, eu não conheceria esse autor."
+     ],
+     "explain": "La condición pide «fosse», no «seria»."
+    },
+    {
+     "id": "mp-pt-c2-06-3-15",
+     "type": "fix",
+     "prompt": "O fato de os jovens escreve pouco é discutível.",
+     "answers": [
+      "O fato de os jovens escreverem pouco é discutível."
+     ],
+     "explain": "Con sujeto plural: escreverem."
+    },
+    {
+     "id": "mp-pt-c2-06-3-16",
+     "type": "fix",
+     "prompt": "Sea como for, o livro é importante.",
+     "answers": [
+      "Seja como for, o livro é importante."
+     ],
+     "explain": "El subjuntivo portugués de «ser» es «seja»."
+    },
+    {
+     "id": "mp-pt-c2-06-3-17",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "a",
+      "a",
+      "música",
+      "outra",
+      "seria",
+      "cidade",
+      "Não",
+      "fosse"
+     ],
+     "answers": [
+      "Não fosse a música, a cidade seria outra."
+     ],
+     "explain": "«Não fosse» sustituye a «se não fosse»."
+    },
+    {
+     "id": "mp-pt-c2-06-3-18",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "passado",
+      "o",
+      "entendermos",
+      "revisitar",
+      "Para",
+      "presente",
+      "convém",
+      "o"
+     ],
+     "answers": [
+      "Para entendermos o presente, convém revisitar o passado.",
+      "Convém revisitar o passado para entendermos o presente."
+     ],
+     "explain": "Infinitivo pessoal con «nós»: entendermos."
+    },
+    {
+     "id": "mp-pt-c2-06-3-19",
+     "type": "translate",
+     "prompt": "De haberlo sabido, habríamos ido a la exposición.",
+     "answers": [
+      "Tivéssemos sabido, teríamos ido à exposição.",
+      "Se tivéssemos sabido, teríamos ido à exposição.",
+      "Se soubéssemos, teríamos ido à exposição.",
+      "Tivéssemos sabido disso, teríamos ido à exposição.",
+      "Se tivéssemos sabido disso, teríamos ido à exposição."
+     ],
+     "explain": "Condición irreal pasada; «à» = a + a."
+    },
+    {
+     "id": "mp-pt-c2-06-3-20",
+     "type": "translate",
+     "prompt": "De no ser por los libros, no conoceríamos otros mundos.",
+     "answers": [
+      "Não fossem os livros, não conheceríamos outros mundos.",
+      "Se não fossem os livros, não conheceríamos outros mundos.",
+      "Não fossem os livros, nós não conheceríamos outros mundos.",
+      "Se não fossem os livros, nós não conheceríamos outros mundos."
+     ],
+     "explain": "«Não fossem» concuerda con «os livros»."
+    }
+   ]
+  }
+ ]
+}

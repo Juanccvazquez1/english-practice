@@ -1,0 +1,1473 @@
+{
+ "id": "pt-b1-05",
+ "level": "B1",
+ "n": 5,
+ "title": "Informar-se",
+ "goals": [
+  "Contar lo que otra persona dijo con disse que.",
+  "Reproducir preguntas y pedidos de forma indirecta.",
+  "Entender y formar la voz pasiva con ser.",
+  "Usar participios dobles como pago, entregue y preso.",
+  "Comentar noticias y dudar de rumores."
+ ],
+ "learn": [
+  {
+   "id": "g-indireto",
+   "kind": "grammar",
+   "title": "Discurso indireto: disse que…",
+   "html": "<p>Para contar lo que alguien dijo usamos <strong>dizer / contar / explicar que</strong>. Si el verbo introductor está en pasado, el tiempo suele «retroceder».</p><table><thead><tr><th>Discurso direto</th><th>Discurso indireto</th></tr></thead><tbody><tr><td><em>«Estou cansado.»</em></td><td><em>Ele disse que estava cansado.</em> (presente → imperfeito)</td></tr><tr><td><em>«Cheguei cedo.»</em></td><td><em>Ela disse que tinha chegado cedo.</em> (perfeito → mais-que-perfeito)</td></tr><tr><td><em>«Vou viajar.»</em></td><td><em>Ele disse que ia viajar.</em> (vou → ia)</td></tr><tr><td><em>«Voltarei amanhã.»</em></td><td><em>Ela disse que voltaria no dia seguinte.</em> (futuro → condicional)</td></tr></tbody></table><p>También cambian las personas y las palabras de tiempo y lugar: <em>eu → ele/ela; hoje → naquele dia; amanhã → no dia seguinte; aqui → lá; este → aquele</em>. <strong>Dizer</strong>: eu disse, ele disse, eles disseram. <strong>Falar</strong> se usa mucho al hablar (<em>ele falou que…</em>).</p>",
+   "watch": [
+    {
+     "wrong": "Ele disse que está cansado ontem.",
+     "right": "Ele disse ontem que estava cansado.",
+     "why": "Con disse en pasado, el presente pasa a imperfeito."
+    },
+    {
+     "wrong": "Ela me dijo que ia chegar.",
+     "right": "Ela me disse que ia chegar.",
+     "why": "Disse, no «dijo»."
+    },
+    {
+     "wrong": "Ele disse de que não podia.",
+     "right": "Ele disse que não podia.",
+     "why": "Dizer que, sin de."
+    }
+   ]
+  },
+  {
+   "id": "g-perguntas",
+   "kind": "grammar",
+   "title": "Perguntou se… / perguntou onde…",
+   "html": "<p>En preguntas indirectas:</p><ul><li>Pregunta de sí o no → <strong>se</strong>: <em>«Você viu a notícia?» → Ele perguntou se eu tinha visto a notícia.</em></li><li>Pregunta con palabra interrogativa → se repite: <em>o que, onde, quando, quem, como, por que, quanto</em>.</li><li>Pedido u orden → <strong>pedir para</strong> + infinitivo o <strong>pedir que</strong> + subjuntivo: <em>Ela pediu para eu esperar.</em></li></ul><table><thead><tr><th>Direto</th><th>Indireto</th></tr></thead><tbody><tr><td><em>«Onde você mora?»</em></td><td><em>Ela perguntou onde eu morava.</em></td></tr><tr><td><em>«Você pode ajudar?»</em></td><td><em>Ele perguntou se eu podia ajudar.</em></td></tr><tr><td><em>«O que aconteceu?»</em></td><td><em>Perguntaram o que tinha acontecido.</em></td></tr><tr><td><em>«Desligue o celular.»</em></td><td><em>Ela pediu para eu desligar o celular.</em></td></tr></tbody></table>",
+   "watch": [
+    {
+     "wrong": "Ele perguntou que eu queria.",
+     "right": "Ele perguntou o que eu queria.",
+     "why": "La pregunta indirecta usa o que."
+    },
+    {
+     "wrong": "Ela perguntou si eu vinha.",
+     "right": "Ela perguntou se eu vinha.",
+     "why": "En portugués se escribe se."
+    },
+    {
+     "wrong": "Ele perguntou onde morava eu.",
+     "right": "Ele perguntou onde eu morava.",
+     "why": "En la pregunta indirecta va sujeto + verbo."
+    }
+   ]
+  },
+  {
+   "id": "g-passiva",
+   "kind": "grammar",
+   "title": "Voz passiva: ser + particípio",
+   "html": "<p>Muy usada en noticias: lo importante es el hecho, no quién lo hizo. <strong>ser</strong> (en el tiempo necesario) + <strong>particípio</strong> que concuerda con el sujeto; el agente va con <strong>por, pelo, pela</strong>.</p><table><thead><tr><th>Ativa</th><th>Passiva</th></tr></thead><tbody><tr><td><em>A prefeitura inaugurou o parque.</em></td><td><em>O parque foi inaugurado pela prefeitura.</em></td></tr><tr><td><em>Os bombeiros salvaram as crianças.</em></td><td><em>As crianças foram salvas pelos bombeiros.</em></td></tr><tr><td><em>A empresa vai contratar cem pessoas.</em></td><td><em>Cem pessoas vão ser contratadas pela empresa.</em></td></tr><tr><td><em>Muita gente lê o jornal.</em></td><td><em>O jornal é lido por muita gente.</em></td></tr></tbody></table><p>Contracciones: <em>por + o = pelo, por + a = pela, por + os = pelos, por + as = pelas</em>.</p>",
+   "watch": [
+    {
+     "wrong": "A ponte foi construído em 1950.",
+     "right": "A ponte foi construída em 1950.",
+     "why": "A ponte es femenino: el participio concuerda."
+    },
+    {
+     "wrong": "O ladrão foi preso por a polícia.",
+     "right": "O ladrão foi preso pela polícia.",
+     "why": "Por + a = pela."
+    },
+    {
+     "wrong": "As casas foi vendidas.",
+     "right": "As casas foram vendidas.",
+     "why": "Ser concuerda con el sujeto plural."
+    }
+   ]
+  },
+  {
+   "id": "g-participios",
+   "kind": "grammar",
+   "title": "Particípios duplos: pago, aceito, entregue",
+   "html": "<p>Algunos verbos tienen dos participios. Con <strong>ser</strong> y <strong>estar</strong> se usa la forma corta (irregular); con <strong>ter</strong>, por lo general, la regular.</p><table><thead><tr><th>Verbo</th><th>Con ter (tinha…)</th><th>Con ser / estar (foi…)</th></tr></thead><tbody><tr><td>aceitar</td><td>aceitado</td><td><em>aceito</em></td></tr><tr><td>entregar</td><td>entregado</td><td><em>entregue</em></td></tr><tr><td>prender</td><td>prendido</td><td><em>preso</em></td></tr><tr><td>eleger</td><td>elegido</td><td><em>eleito</em></td></tr><tr><td>salvar</td><td>salvado</td><td><em>salvo</em></td></tr><tr><td>pagar</td><td>pago (pagado casi no se usa)</td><td><em>pago</em></td></tr><tr><td>ganhar</td><td>ganho (ganhado es raro)</td><td><em>ganho</em></td></tr><tr><td>gastar</td><td>gasto</td><td><em>gasto</em></td></tr></tbody></table><p>Ejemplos: <em>A conta foi paga. O pacote foi entregue. Ele tinha aceitado o convite.</em></p>",
+   "watch": [
+    {
+     "wrong": "O pacote foi entregado ontem.",
+     "right": "O pacote foi entregue ontem.",
+     "why": "Con ser: entregue."
+    },
+    {
+     "wrong": "Ele foi elegido presidente.",
+     "right": "Ele foi eleito presidente.",
+     "why": "Con ser: eleito."
+    },
+    {
+     "wrong": "A proposta foi aceitada.",
+     "right": "A proposta foi aceita.",
+     "why": "Con ser: aceita."
+    }
+   ]
+  },
+  {
+   "id": "v-noticias",
+   "kind": "vocab",
+   "title": "La noticia y los medios",
+   "words": [
+    {
+     "id": "w-noticia",
+     "en": "a notícia",
+     "es": "la noticia",
+     "example": "Você viu a notícia sobre a chuva?"
+    },
+    {
+     "id": "w-manchete",
+     "en": "a manchete",
+     "es": "el titular",
+     "example": "A manchete chamou minha atenção."
+    },
+    {
+     "id": "w-reportagem",
+     "en": "a reportagem",
+     "es": "el reportaje",
+     "example": "A reportagem foi ao ar ontem."
+    },
+    {
+     "id": "w-jornal",
+     "en": "o jornal",
+     "es": "el periódico, el noticiero",
+     "example": "Meu avô lê o jornal todo dia."
+    },
+    {
+     "id": "w-telejornal",
+     "en": "o telejornal",
+     "es": "el noticiero de televisión",
+     "example": "O telejornal começa às oito."
+    },
+    {
+     "id": "w-emissora",
+     "en": "a emissora",
+     "es": "la televisora, la emisora",
+     "example": "A emissora entrevistou o prefeito."
+    },
+    {
+     "id": "w-reporter",
+     "en": "o/a repórter",
+     "es": "el/la reportero/a",
+     "example": "A repórter falou ao vivo."
+    },
+    {
+     "id": "w-aovivo",
+     "en": "ao vivo",
+     "es": "en vivo",
+     "example": "O jogo será transmitido ao vivo."
+    },
+    {
+     "id": "w-fonte",
+     "en": "a fonte",
+     "es": "la fuente",
+     "example": "Qual é a fonte dessa informação?"
+    },
+    {
+     "id": "w-boato",
+     "en": "o boato",
+     "es": "el rumor",
+     "example": "Era só um boato."
+    },
+    {
+     "id": "w-entrevista",
+     "en": "a entrevista",
+     "es": "la entrevista",
+     "example": "A entrevista durou dez minutos."
+    },
+    {
+     "id": "w-ouvinte",
+     "en": "o/a ouvinte",
+     "es": "el/la radioescucha",
+     "example": "Os ouvintes ligaram para a rádio."
+    },
+    {
+     "id": "w-leitor",
+     "en": "o leitor",
+     "es": "el lector",
+     "example": "O jornal pediu a opinião dos leitores."
+    },
+    {
+     "id": "w-redacao",
+     "en": "a redação",
+     "es": "la redacción",
+     "example": "Ele trabalha na redação do jornal."
+    },
+    {
+     "id": "w-assinatura",
+     "en": "a assinatura",
+     "es": "la suscripción, la firma",
+     "example": "Cancelei a assinatura da revista."
+    }
+   ]
+  },
+  {
+   "id": "v-acontecimentos",
+   "kind": "vocab",
+   "title": "Sucesos y verbos de noticia",
+   "words": [
+    {
+     "id": "w-acontecer",
+     "en": "acontecer",
+     "es": "suceder",
+     "example": "O que aconteceu na avenida?"
+    },
+    {
+     "id": "w-divulgar",
+     "en": "divulgar",
+     "es": "difundir, dar a conocer",
+     "example": "A polícia divulgou o nome."
+    },
+    {
+     "id": "w-anunciar",
+     "en": "anunciar",
+     "es": "anunciar",
+     "example": "O governo anunciou a obra."
+    },
+    {
+     "id": "w-informar",
+     "en": "informar",
+     "es": "informar",
+     "example": "O hospital informou que ele está bem."
+    },
+    {
+     "id": "w-prefeitura",
+     "en": "a prefeitura",
+     "es": "la alcaldía",
+     "example": "A prefeitura fechou a ponte."
+    },
+    {
+     "id": "w-incendio",
+     "en": "o incêndio",
+     "es": "el incendio",
+     "example": "O incêndio foi controlado."
+    },
+    {
+     "id": "w-bombeiro",
+     "en": "o bombeiro",
+     "es": "el bombero",
+     "example": "Os bombeiros chegaram rápido."
+    },
+    {
+     "id": "w-acidente",
+     "en": "o acidente",
+     "es": "el accidente",
+     "example": "O acidente parou o trânsito."
+    },
+    {
+     "id": "w-greve",
+     "en": "a greve",
+     "es": "la huelga",
+     "example": "Os motoristas entraram em greve."
+    },
+    {
+     "id": "w-eleicao",
+     "en": "a eleição",
+     "es": "la elección",
+     "example": "A eleição será em outubro."
+    },
+    {
+     "id": "w-inaugurar",
+     "en": "inaugurar",
+     "es": "inaugurar",
+     "example": "Vão inaugurar o museu em maio."
+    },
+    {
+     "id": "w-prender",
+     "en": "prender",
+     "es": "arrestar",
+     "example": "A polícia prendeu o ladrão."
+    },
+    {
+     "id": "w-ferido",
+     "en": "o ferido",
+     "es": "el herido",
+     "example": "O acidente deixou dois feridos."
+    },
+    {
+     "id": "w-apurar",
+     "en": "apurar",
+     "es": "investigar, verificar",
+     "example": "O repórter foi apurar o caso."
+    },
+    {
+     "id": "w-alerta",
+     "en": "o alerta",
+     "es": "la alerta",
+     "example": "A defesa civil emitiu um alerta."
+    }
+   ]
+  },
+  {
+   "id": "e-noticias",
+   "kind": "expressions",
+   "title": "Contar y comentar noticias",
+   "html": "<table><thead><tr><th>Para…</th><th>Frases en portugués</th></tr></thead><tbody><tr><td>empezar</td><td><em>Você viu que…? / Soube da última? / Ouvi dizer que…</em></td></tr><tr><td>citar la fuente</td><td><em>Segundo o jornal… / De acordo com a prefeitura…</em></td></tr><tr><td>reaccionar</td><td><em>Sério? / Não acredito! / Que absurdo! / Que bom!</em></td></tr><tr><td>dudar</td><td><em>Será que é verdade? / Isso parece boato.</em></td></tr><tr><td>opinar</td><td><em>Na minha opinião… / O que você acha disso?</em></td></tr></tbody></table><p><strong>Segundo</strong> y <strong>de acordo com</strong> significan «según». <em>Ouvi dizer que</em> = «oí que / dicen que».</p>",
+   "watch": [
+    {
+     "wrong": "Según o jornal, vai chover.",
+     "right": "Segundo o jornal, vai chover.",
+     "why": "«Según» es segundo."
+    },
+    {
+     "wrong": "De acordo a prefeitura…",
+     "right": "De acordo com a prefeitura…",
+     "why": "La expresión es de acordo com."
+    }
+   ]
+  },
+  {
+   "id": "s-final",
+   "kind": "strategy",
+   "title": "Pronunciación: -ção, -ções y -am / -ão",
+   "html": "<p>En las noticias abundan las palabras en <strong>-ção</strong> (español -ción). Suena nasal y es la sílaba fuerte; el plural es <strong>-ções</strong>.</p><table><thead><tr><th>Singular</th><th>Plural</th><th>Español</th></tr></thead><tbody><tr><td><em>informação</em></td><td><em>informações</em></td><td>información</td></tr><tr><td><em>eleição</em></td><td><em>eleições</em></td><td>elección</td></tr><tr><td><em>redação</em></td><td><em>redações</em></td><td>redacción</td></tr></tbody></table><p>Ojo con los verbos: <strong>-am</strong> es átono (<em>FA-lam, anunciaram</em>) y <strong>-ão</strong> es tónico, marca el futuro (<em>anunciarão</em>).</p>",
+   "watch": [
+    {
+     "wrong": "a informacion",
+     "right": "a informação",
+     "why": "En portugués termina en -ção."
+    },
+    {
+     "wrong": "Eles anunciarão ontem.",
+     "right": "Eles anunciaram ontem.",
+     "why": "-aram es pasado; -arão es futuro."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "A",
+   "title": "Discurso indireto",
+   "instructions": "Pasa al discurso indirecto.",
+   "topic": "g-indireto",
+   "items": [
+    {
+     "id": "A1",
+     "type": "gap",
+     "prompt": "«Estou doente.» → Ela disse que ___ (estar) doente.",
+     "answers": [
+      "estava"
+     ],
+     "explain": "Presente → imperfeito."
+    },
+    {
+     "id": "A2",
+     "type": "gap",
+     "prompt": "«Moramos em Belém.» → Eles disseram que ___ (morar) em Belém.",
+     "answers": [
+      "moravam"
+     ],
+     "explain": "Presente → imperfeito."
+    },
+    {
+     "id": "A3",
+     "type": "gap",
+     "prompt": "«Perdi o ônibus.» → Ele contou que ___ o ônibus. (mais-que-perfeito composto de perder)",
+     "answers": [
+      "tinha perdido"
+     ],
+     "explain": "Perfeito → tinha + participio."
+    },
+    {
+     "id": "A4",
+     "type": "gap",
+     "prompt": "«Vou ligar.» → A repórter disse que ___ ligar.",
+     "answers": [
+      "ia"
+     ],
+     "explain": "Vou → ia."
+    },
+    {
+     "id": "A5",
+     "type": "choice",
+     "prompt": "«Voltarei amanhã.» → Ele disse que voltaria ___.",
+     "options": [
+      "no dia seguinte",
+      "amanhã atrás",
+      "ontem"
+     ],
+     "answer": 0,
+     "explain": "Amanhã → no dia seguinte."
+    },
+    {
+     "id": "A6",
+     "type": "choice",
+     "prompt": "«Trabalho aqui.» (dicho en el hospital; lo cuentas en otro lugar) → Ela disse que trabalhava ___.",
+     "options": [
+      "aqui",
+      "lá",
+      "cá"
+     ],
+     "answer": 1,
+     "explain": "Aqui → lá."
+    },
+    {
+     "id": "A7",
+     "type": "fix",
+     "prompt": "O prefeito disse de que a obra estava pronta.",
+     "answers": [
+      "O prefeito disse que a obra estava pronta."
+     ],
+     "explain": "Dizer que, sin de."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Preguntas y pedidos indirectos",
+   "instructions": "Completa o corrige.",
+   "topic": "g-perguntas",
+   "items": [
+    {
+     "id": "B1",
+     "type": "choice",
+     "prompt": "«Você tem filhos?» → Ele perguntou ___ eu tinha filhos.",
+     "options": [
+      "que",
+      "se",
+      "si"
+     ],
+     "answer": 1,
+     "explain": "Pregunta de sí o no: se."
+    },
+    {
+     "id": "B2",
+     "type": "choice",
+     "prompt": "«O que você quer?» → Ela perguntou ___ eu queria.",
+     "options": [
+      "o que",
+      "se",
+      "que se"
+     ],
+     "answer": 0,
+     "explain": "Se conserva o que."
+    },
+    {
+     "id": "B3",
+     "type": "gap",
+     "prompt": "«Onde você mora?» → Ele perguntou onde eu ___ (morar).",
+     "answers": [
+      "morava"
+     ],
+     "explain": "Presente → imperfeito."
+    },
+    {
+     "id": "B4",
+     "type": "gap",
+     "prompt": "«Feche a porta.» → Ela pediu ___ eu fechar a porta. (preposición)",
+     "answers": [
+      "para",
+      "pra"
+     ],
+     "explain": "Pedir para + sujeto + infinitivo."
+    },
+    {
+     "id": "B5",
+     "type": "gap",
+     "prompt": "«Quando começa a greve?» → Perguntei ___ começava a greve.",
+     "answers": [
+      "quando"
+     ],
+     "explain": "La palabra interrogativa se repite."
+    },
+    {
+     "id": "B6",
+     "type": "fix",
+     "prompt": "A jornalista perguntou que tinha acontecido.",
+     "answers": [
+      "A jornalista perguntou o que tinha acontecido."
+     ],
+     "explain": "Falta o."
+    },
+    {
+     "id": "B7",
+     "type": "fix",
+     "prompt": "Ela perguntou si eu tinha lido o jornal.",
+     "answers": [
+      "Ela perguntou se eu tinha lido o jornal."
+     ],
+     "explain": "En portugués: se, no si."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Voz passiva",
+   "instructions": "Completa la voz pasiva.",
+   "topic": "g-passiva",
+   "items": [
+    {
+     "id": "C1",
+     "type": "gap",
+     "prompt": "O museu ___ inaugurado em 2010. (ser, pretérito perfeito)",
+     "answers": [
+      "foi"
+     ],
+     "explain": "Ser en perfeito: foi."
+    },
+    {
+     "id": "C2",
+     "type": "gap",
+     "prompt": "As escolas ___ fechadas por causa da chuva ontem. (ser)",
+     "answers": [
+      "foram"
+     ],
+     "explain": "Plural: foram."
+    },
+    {
+     "id": "C3",
+     "type": "gap",
+     "prompt": "A nova avenida foi ___ (construir) pela prefeitura.",
+     "answers": [
+      "construída"
+     ],
+     "explain": "Concuerda con a avenida."
+    },
+    {
+     "id": "C4",
+     "type": "gap",
+     "prompt": "Os feridos foram atendidos ___ bombeiros. (por + os)",
+     "answers": [
+      "pelos"
+     ],
+     "explain": "Por + os = pelos."
+    },
+    {
+     "id": "C5",
+     "type": "choice",
+     "prompt": "A notícia foi ___ pela emissora.",
+     "options": [
+      "divulgado",
+      "divulgada",
+      "divulgou"
+     ],
+     "answer": 1,
+     "explain": "A notícia: femenino."
+    },
+    {
+     "id": "C6",
+     "type": "choice",
+     "prompt": "«A polícia prendeu o ladrão.» En pasiva:",
+     "options": [
+      "O ladrão foi preso pela polícia.",
+      "O ladrão foi prendido por a polícia.",
+      "O ladrão foi preso da polícia."
+     ],
+     "answer": 0,
+     "explain": "Foi preso pela polícia."
+    },
+    {
+     "id": "C7",
+     "type": "fix",
+     "prompt": "A entrevista vai ser transmitido ao vivo.",
+     "answers": [
+      "A entrevista vai ser transmitida ao vivo."
+     ],
+     "explain": "Femenino: transmitida."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Particípios duplos",
+   "instructions": "Usa el participio correcto.",
+   "topic": "g-participios",
+   "items": [
+    {
+     "id": "D1",
+     "type": "gap",
+     "prompt": "A conta já foi ___ (pagar).",
+     "answers": [
+      "paga"
+     ],
+     "explain": "Con ser: paga."
+    },
+    {
+     "id": "D2",
+     "type": "gap",
+     "prompt": "A encomenda foi ___ (entregar) de manhã.",
+     "answers": [
+      "entregue"
+     ],
+     "explain": "Con ser: entregue."
+    },
+    {
+     "id": "D3",
+     "type": "gap",
+     "prompt": "Ela foi ___ (eleger) presidente da associação.",
+     "answers": [
+      "eleita"
+     ],
+     "explain": "Con ser: eleita."
+    },
+    {
+     "id": "D4",
+     "type": "gap",
+     "prompt": "Ele tinha ___ (aceitar) o convite antes de saber a data.",
+     "answers": [
+      "aceitado"
+     ],
+     "explain": "Con ter: aceitado."
+    },
+    {
+     "id": "D5",
+     "type": "choice",
+     "prompt": "Todos os passageiros foram ___.",
+     "options": [
+      "salvados",
+      "salvos",
+      "salvaram"
+     ],
+     "answer": 1,
+     "explain": "Con ser: salvos."
+    },
+    {
+     "id": "D6",
+     "type": "fix",
+     "prompt": "O suspeito foi prendido ontem.",
+     "answers": [
+      "O suspeito foi preso ontem."
+     ],
+     "explain": "Con ser: preso."
+    },
+    {
+     "id": "D7",
+     "type": "fix",
+     "prompt": "A nossa proposta foi aceitada.",
+     "answers": [
+      "A nossa proposta foi aceita.",
+      "Nossa proposta foi aceita."
+     ],
+     "explain": "Con ser: aceita."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "Vocabulario de los medios",
+   "instructions": "Elige o completa.",
+   "topic": "v-noticias",
+   "items": [
+    {
+     "id": "E1",
+     "type": "choice",
+     "prompt": "El título grande de un periódico es a ___.",
+     "options": [
+      "manchete",
+      "fonte",
+      "assinatura"
+     ],
+     "answer": 0,
+     "explain": "A manchete = el titular."
+    },
+    {
+     "id": "E2",
+     "type": "choice",
+     "prompt": "Uma informação que ninguém confirmou é um ___.",
+     "options": [
+      "ouvinte",
+      "boato",
+      "jornal"
+     ],
+     "answer": 1,
+     "explain": "O boato = el rumor."
+    },
+    {
+     "id": "E3",
+     "type": "choice",
+     "prompt": "O programa de notícias da televisão é o ___.",
+     "options": [
+      "telejornal",
+      "leitor",
+      "boato"
+     ],
+     "answer": 0,
+     "explain": "O telejornal."
+    },
+    {
+     "id": "E4",
+     "type": "choice",
+     "prompt": "Quem escuta rádio é o ___.",
+     "options": [
+      "leitor",
+      "repórter",
+      "ouvinte"
+     ],
+     "answer": 2,
+     "explain": "O ouvinte."
+    },
+    {
+     "id": "E5",
+     "type": "gap",
+     "prompt": "O jogo foi transmitido ao ___. (en directo)",
+     "answers": [
+      "vivo"
+     ],
+     "explain": "Ao vivo."
+    },
+    {
+     "id": "E6",
+     "type": "gap",
+     "prompt": "Antes de compartilhar, confira a ___ da informação. (el origen)",
+     "answers": [
+      "fonte"
+     ],
+     "explain": "A fonte."
+    },
+    {
+     "id": "E7",
+     "type": "fix",
+     "prompt": "O reportagem sobre a greve foi muito bom.",
+     "answers": [
+      "A reportagem sobre a greve foi muito boa."
+     ],
+     "explain": "Las palabras en -agem son femeninas."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Sucesos",
+   "instructions": "Elige o completa.",
+   "topic": "v-acontecimentos",
+   "items": [
+    {
+     "id": "F1",
+     "type": "choice",
+     "prompt": "Os motoristas pararam de trabalhar: entraram em ___.",
+     "options": [
+      "greve",
+      "eleição",
+      "alerta"
+     ],
+     "answer": 0,
+     "explain": "A greve = huelga."
+    },
+    {
+     "id": "F2",
+     "type": "choice",
+     "prompt": "Os ___ apagaram o incêndio.",
+     "options": [
+      "feridos",
+      "bombeiros",
+      "leitores"
+     ],
+     "answer": 1,
+     "explain": "Os bombeiros."
+    },
+    {
+     "id": "F3",
+     "type": "choice",
+     "prompt": "A polícia vai ___ o caso para saber a verdade.",
+     "options": [
+      "inaugurar",
+      "apurar",
+      "assinar"
+     ],
+     "answer": 1,
+     "explain": "Apurar = investigar."
+    },
+    {
+     "id": "F4",
+     "type": "gap",
+     "prompt": "O que ___ (acontecer) ontem na sua rua?",
+     "answers": [
+      "aconteceu"
+     ],
+     "explain": "Perfeito."
+    },
+    {
+     "id": "F5",
+     "type": "gap",
+     "prompt": "A ___ anunciou que a ponte ficará fechada. (gobierno municipal)",
+     "answers": [
+      "prefeitura"
+     ],
+     "explain": "A prefeitura."
+    },
+    {
+     "id": "F6",
+     "type": "gap",
+     "prompt": "O acidente deixou três ___. (personas lastimadas)",
+     "answers": [
+      "feridos"
+     ],
+     "explain": "Os feridos."
+    },
+    {
+     "id": "F7",
+     "type": "fix",
+     "prompt": "O incêndio foi muito grande, mas não houve nenhum herido.",
+     "answers": [
+      "O incêndio foi muito grande, mas não houve nenhum ferido."
+     ],
+     "explain": "Herido = ferido."
+    }
+   ]
+  },
+  {
+   "id": "O",
+   "title": "Ordena",
+   "instructions": "Forma la oración.",
+   "topic": "g-indireto",
+   "items": [
+    {
+     "id": "O1",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "disse",
+      "ela",
+      "que",
+      "cansada",
+      "estava"
+     ],
+     "answers": [
+      "Ela disse que estava cansada."
+     ],
+     "explain": "Disse que + imperfeito."
+    },
+    {
+     "id": "O2",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "perguntou",
+      "ele",
+      "se",
+      "a notícia",
+      "visto",
+      "eu",
+      "tinha"
+     ],
+     "answers": [
+      "Ele perguntou se eu tinha visto a notícia."
+     ],
+     "explain": "Se + sujeto + verbo."
+    },
+    {
+     "id": "O3",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "foi",
+      "o parque",
+      "pela",
+      "inaugurado",
+      "prefeitura"
+     ],
+     "answers": [
+      "O parque foi inaugurado pela prefeitura."
+     ],
+     "explain": "Ser + participio + agente."
+    },
+    {
+     "id": "O4",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "pediu",
+      "esperar",
+      "para",
+      "eu",
+      "ela"
+     ],
+     "answers": [
+      "Ela pediu para eu esperar."
+     ],
+     "explain": "Pedir para."
+    },
+    {
+     "id": "O5",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "o que",
+      "perguntaram",
+      "acontecido",
+      "tinha"
+     ],
+     "answers": [
+      "Perguntaram o que tinha acontecido."
+     ],
+     "explain": "Pregunta indirecta."
+    },
+    {
+     "id": "O6",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "vai",
+      "o museu",
+      "inaugurado",
+      "ser",
+      "em maio"
+     ],
+     "answers": [
+      "O museu vai ser inaugurado em maio.",
+      "Em maio o museu vai ser inaugurado."
+     ],
+     "explain": "Pasiva con ir."
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Traduce",
+   "instructions": "Escribe en portugués.",
+   "topic": "g-passiva",
+   "items": [
+    {
+     "id": "T1",
+     "type": "translate",
+     "prompt": "La escuela fue construida en 1980.",
+     "answers": [
+      "A escola foi construída em 1980."
+     ],
+     "explain": "A escola → construída."
+    },
+    {
+     "id": "T2",
+     "type": "translate",
+     "prompt": "Él dijo que no podía ir.",
+     "answers": [
+      "Ele disse que não podia ir.",
+      "Ele falou que não podia ir."
+     ],
+     "explain": "Disse que + imperfeito."
+    },
+    {
+     "id": "T3",
+     "type": "translate",
+     "prompt": "Ella preguntó si yo tenía tiempo.",
+     "answers": [
+      "Ela perguntou se eu tinha tempo.",
+      "Ela me perguntou se eu tinha tempo."
+     ],
+     "explain": "Perguntou se."
+    },
+    {
+     "id": "T4",
+     "type": "translate",
+     "prompt": "Las cuentas fueron pagadas.",
+     "answers": [
+      "As contas foram pagas."
+     ],
+     "explain": "Pago/paga con ser."
+    },
+    {
+     "id": "T5",
+     "type": "translate",
+     "prompt": "Según el periódico, el ladrón fue arrestado.",
+     "answers": [
+      "Segundo o jornal, o ladrão foi preso.",
+      "De acordo com o jornal, o ladrão foi preso.",
+      "O ladrão foi preso, segundo o jornal."
+     ],
+     "explain": "Segundo; preso."
+    },
+    {
+     "id": "T6",
+     "type": "translate",
+     "prompt": "Me preguntaron dónde vivía.",
+     "answers": [
+      "Perguntaram onde eu morava.",
+      "Me perguntaram onde eu morava.",
+      "Perguntaram-me onde eu morava."
+     ],
+     "explain": "Morar + imperfeito."
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Repaso mezclado",
+   "instructions": "Un poco de todo, con repaso de unidades anteriores.",
+   "topic": "mixed",
+   "items": [
+    {
+     "id": "M1",
+     "type": "gap",
+     "prompt": "A repórter disse que o show já ___ começado. (ter, imperfeito)",
+     "answers": [
+      "tinha"
+     ],
+     "explain": "Mais-que-perfeito composto."
+    },
+    {
+     "id": "M2",
+     "type": "gap",
+     "prompt": "Se eu ___ (ser) jornalista, apuraria tudo duas vezes.",
+     "answers": [
+      "fosse"
+     ],
+     "explain": "Repaso: se + subjuntivo."
+    },
+    {
+     "id": "M3",
+     "type": "choice",
+     "prompt": "Se a notícia fosse falsa, a emissora ___ um erro grave.",
+     "options": [
+      "cometeria",
+      "cometerá",
+      "cometa"
+     ],
+     "answer": 0,
+     "explain": "Repaso: condicional."
+    },
+    {
+     "id": "M4",
+     "type": "choice",
+     "prompt": "Quando cheguei, o telejornal já ___.",
+     "options": [
+      "tinha terminado",
+      "termina",
+      "vai terminar"
+     ],
+     "answer": 0,
+     "explain": "Repaso: acción anterior a otra del pasado."
+    },
+    {
+     "id": "M5",
+     "type": "gap",
+     "prompt": "Ele fala como se ___ (saber) tudo sobre a eleição.",
+     "answers": [
+      "soubesse"
+     ],
+     "explain": "Repaso: como se + subjuntivo."
+    },
+    {
+     "id": "M6",
+     "type": "fix",
+     "prompt": "A carta foi escrito pela minha avó.",
+     "answers": [
+      "A carta foi escrita pela minha avó.",
+      "A carta foi escrita por minha avó."
+     ],
+     "explain": "A carta: escrita."
+    },
+    {
+     "id": "M7",
+     "type": "translate",
+     "prompt": "Si hubiera huelga, trabajaríamos desde casa.",
+     "answers": [
+      "Se houvesse greve, trabalharíamos de casa.",
+      "Se tivesse greve, trabalharíamos de casa.",
+      "Se houvesse greve, nós trabalharíamos de casa.",
+      "Se houvesse uma greve, trabalharíamos de casa.",
+      "Se houvesse greve, trabalharíamos em casa.",
+      "Se tivesse greve, a gente trabalharia de casa.",
+      "Se houvesse greve, a gente trabalharia de casa."
+     ],
+     "explain": "Houvesse / tivesse + condicional."
+    },
+    {
+     "id": "M8",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "contou",
+      "ele",
+      "que",
+      "em 2015",
+      "se formado",
+      "tinha"
+     ],
+     "answers": [
+      "Ele contou que tinha se formado em 2015."
+     ],
+     "explain": "Repaso: trajetória."
+    }
+   ]
+  }
+ ],
+ "write": [
+  {
+   "id": "W1",
+   "prompt": "Escribe una noticia breve (120 a 180 palabras) sobre algo que pasó en tu colonia o ciudad (real o inventado).",
+   "targets": [
+    "voz passiva",
+    "discurso indireto"
+   ],
+   "checklist": [
+    "Un titular",
+    "Al menos dos oraciones en voz pasiva",
+    "Citar lo que dijo alguien con disse que",
+    "Usar segundo o de acordo com",
+    "Entre 120 y 180 palabras"
+   ],
+   "model": "Biblioteca do bairro é reaberta depois de um ano\n\nA biblioteca Cecília Ramos, no centro de Olinda, foi reaberta ontem pela prefeitura. O prédio tinha sido fechado no ano passado por causa de uma enchente, e muitos livros foram perdidos. Durante a obra, o telhado foi trocado e as salas foram pintadas. Além disso, dois mil livros foram doados por moradores e escolas da região.\n\nDe acordo com a diretora, Camila Nunes, o espaço vai funcionar de terça a sábado. Ela disse que a equipe queria atrair mais jovens e que, por isso, haveria oficinas de leitura e de teatro. Um estudante contou que tinha sentido muita falta do lugar. A entrada é gratuita, e a carteirinha é feita na hora. Segundo a prefeitura, uma sala de computadores será inaugurada em março."
+  },
+  {
+   "id": "W2",
+   "prompt": "Un amigo te contó una noticia. Cuéntasela a otra persona con discurso indirecto y di qué opinas (120 a 180 palabras).",
+   "targets": [
+    "discurso indireto",
+    "perguntas indiretas",
+    "opinião"
+   ],
+   "checklist": [
+    "Usar disse que o contou que",
+    "Usar perguntou se o perguntou o que",
+    "Tiempos en pasado concordados",
+    "Una opinión o duda",
+    "Entre 120 y 180 palabras"
+   ],
+   "model": "Oi, Beatriz! Você não vai acreditar no que o Thiago me contou hoje. Ele disse que tinha visto na televisão que o cinema antigo da nossa rua ia virar um mercado. Fiquei muito surpresa e perguntei se ele tinha certeza. Ele respondeu que a notícia tinha sido divulgada no telejornal da manhã e que os vizinhos já estavam organizando um protesto. Depois, perguntou se eu queria participar. Eu disse que precisava pensar um pouco, porque não sabia se era verdade. Na minha opinião, antes de reclamar, temos que conferir a fonte. Às vezes, um boato é repetido tantas vezes que todo mundo acredita. Mesmo assim, se fosse verdade, seria uma pena. Foi naquele cinema que eu vi meu primeiro filme! E você, o que acha? Soube de alguma coisa? Me liga quando puder. Um beijo, Luíza."
+  }
+ ],
+ "skills": {
+  "reading": {
+   "title": "O boato da ponte",
+   "intro": "Lee la crónica sobre una noticia falsa en una ciudad pequeña.",
+   "paragraphs": [
+    "Na terça-feira passada, os moradores de uma pequena cidade do interior de Santa Catarina acordaram preocupados. Uma mensagem de áudio tinha sido enviada a centenas de celulares durante a noite. Nela, uma voz desconhecida dizia que a ponte principal estava com uma rachadura enorme e que seria fechada por seis meses. A voz também pedia que todos compartilhassem o aviso imediatamente. Como o áudio parecia sério e citava o nome da prefeitura, pouca gente duvidou. Muitos o repassaram para parentes e grupos da escola sem perguntar de onde vinha.",
+    "Antes das oito da manhã, a padaria já não falava de outra coisa. Uma senhora contou que o filho dela não ia conseguir chegar ao trabalho. Um comerciante perguntou se os caminhões ainda trariam as mercadorias. Alguns correram ao posto para encher o tanque, como se a cidade fosse ficar isolada. Na escola, uma professora disse que vários pais tinham telefonado para perguntar se haveria aula no dia seguinte.",
+    "A repórter Mariana Teles, da rádio local, decidiu apurar o caso. Primeiro, ligou para a prefeitura. Um engenheiro explicou que a ponte tinha sido examinada em março e que nenhum problema grave tinha sido encontrado. Depois, Mariana foi até o local e transmitiu ao vivo. Os ouvintes puderam escutar os carros passando normalmente enquanto ela descrevia o que via: apenas uma pintura velha e um pouco de ferrugem. Ela também entrevistou um motorista de ônibus, que afirmou passar por ali oito vezes por dia sem notar nada diferente.",
+    "À tarde, descobriu-se a origem da confusão. Um rapaz disse que tinha gravado o áudio para assustar um amigo e que nunca imaginou que ele seria repassado. Pediu desculpas na rádio. Para Mariana, a lição é clara: uma informação sem fonte não é notícia. “Se cada pessoa esperasse cinco minutos antes de compartilhar”, comentou, “muitos boatos morreriam no primeiro telefone”."
+   ],
+   "glossary": [
+    {
+     "en": "rachadura",
+     "es": "grieta"
+    },
+    {
+     "en": "compartilhar",
+     "es": "compartir"
+    },
+    {
+     "en": "mercadorias",
+     "es": "mercancías"
+    },
+    {
+     "en": "posto",
+     "es": "gasolinera"
+    },
+    {
+     "en": "encher o tanque",
+     "es": "llenar el tanque"
+    },
+    {
+     "en": "engenheiro",
+     "es": "ingeniero"
+    },
+    {
+     "en": "ferrugem",
+     "es": "óxido"
+    },
+    {
+     "en": "assustar",
+     "es": "asustar"
+    },
+    {
+     "en": "repassado",
+     "es": "reenviado"
+    }
+   ],
+   "items": [
+    {
+     "id": "R1",
+     "type": "choice",
+     "prompt": "Como o boato chegou aos moradores?",
+     "options": [
+      "Pelo jornal impresso",
+      "Por uma mensagem de áudio",
+      "Pela rádio local"
+     ],
+     "answer": 1,
+     "explain": "Un audio enviado a los celulares."
+    },
+    {
+     "id": "R2",
+     "type": "choice",
+     "prompt": "O áudio dizia que a ponte seria fechada por seis meses.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Así decía el audio."
+    },
+    {
+     "id": "R3",
+     "type": "choice",
+     "prompt": "Quem apurou o caso?",
+     "options": [
+      "Uma repórter de rádio",
+      "Um comerciante",
+      "O filho de uma senhora"
+     ],
+     "answer": 0,
+     "explain": "Mariana Teles."
+    },
+    {
+     "id": "R4",
+     "type": "choice",
+     "prompt": "O engenheiro disse que a ponte tinha um problema grave.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 1,
+     "explain": "No se había encontrado ningún problema grave."
+    },
+    {
+     "id": "R5",
+     "type": "choice",
+     "prompt": "Quem tinha gravado o áudio?",
+     "options": [
+      "Um engenheiro",
+      "Um rapaz que queria assustar um amigo",
+      "Um caminhoneiro"
+     ],
+     "answer": 1,
+     "explain": "Un muchacho."
+    },
+    {
+     "id": "R6",
+     "type": "gap",
+     "prompt": "A repórter foi até a ponte e transmitiu ao ___.",
+     "answers": [
+      "vivo"
+     ],
+     "explain": "Ao vivo."
+    },
+    {
+     "id": "R7",
+     "type": "translate",
+     "prompt": "El puente había sido examinado en marzo.",
+     "answers": [
+      "A ponte tinha sido examinada em março."
+     ],
+     "explain": "A ponte es femenino."
+    }
+   ]
+  },
+  "listening": {
+   "title": "Você ouviu a notícia?",
+   "intro": "Escucha a Rafael y Camila comentar lo que oyeron en la radio.",
+   "lines": [
+    {
+     "who": "Camila",
+     "voice": "glassy",
+     "text": "Rafael, você soube da última? O metrô vai parar amanhã."
+    },
+    {
+     "who": "Rafael",
+     "voice": "rounded",
+     "text": "Sério? Quem te contou isso?"
+    },
+    {
+     "who": "Camila",
+     "voice": "glassy",
+     "text": "Ouvi no rádio. O repórter disse que os funcionários tinham votado pela greve."
+    },
+    {
+     "who": "Rafael",
+     "voice": "rounded",
+     "text": "Mas é o dia inteiro ou só de manhã?"
+    },
+    {
+     "who": "Camila",
+     "voice": "glassy",
+     "text": "Ele explicou que a greve começaria à meia-noite e duraria vinte e quatro horas."
+    },
+    {
+     "who": "Rafael",
+     "voice": "rounded",
+     "text": "Que complicação! E a prefeitura, o que disse?"
+    },
+    {
+     "who": "Camila",
+     "voice": "glassy",
+     "text": "Disse que mais ônibus seriam colocados nas ruas."
+    },
+    {
+     "who": "Rafael",
+     "voice": "rounded",
+     "text": "Minha chefe perguntou ontem se eu podia chegar cedo amanhã."
+    },
+    {
+     "who": "Camila",
+     "voice": "glassy",
+     "text": "E o que você respondeu?"
+    },
+    {
+     "who": "Rafael",
+     "voice": "rounded",
+     "text": "Eu disse que sim. Agora vou ter que pedir para trabalhar de casa."
+    },
+    {
+     "who": "Camila",
+     "voice": "glassy",
+     "text": "Espera um pouco. Segundo o jornal, haverá uma reunião hoje à noite."
+    },
+    {
+     "who": "Rafael",
+     "voice": "rounded",
+     "text": "Então a greve ainda pode ser cancelada."
+    }
+   ],
+   "items": [
+    {
+     "id": "L1",
+     "type": "choice",
+     "prompt": "Qual é a notícia?",
+     "options": [
+      "O metrô pode parar amanhã",
+      "Uma estação será inaugurada",
+      "A passagem vai ficar mais cara"
+     ],
+     "answer": 0,
+     "explain": "Huelga del metro."
+    },
+    {
+     "id": "L2",
+     "type": "choice",
+     "prompt": "Quanto tempo duraria a greve?",
+     "options": [
+      "Só de manhã",
+      "Vinte e quatro horas",
+      "Uma semana"
+     ],
+     "answer": 1,
+     "explain": "24 horas."
+    },
+    {
+     "id": "L3",
+     "type": "choice",
+     "prompt": "O que a prefeitura disse?",
+     "options": [
+      "Que mais ônibus seriam colocados nas ruas",
+      "Que as escolas seriam fechadas",
+      "Que o metrô seria gratuito"
+     ],
+     "answer": 0,
+     "explain": "Más autobuses."
+    },
+    {
+     "id": "L4",
+     "type": "choice",
+     "prompt": "Rafael tinha dito à chefe que podia chegar cedo.",
+     "options": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "answer": 0,
+     "explain": "Él dijo que sí."
+    },
+    {
+     "id": "L5",
+     "type": "choice",
+     "prompt": "Por que a greve ainda pode ser cancelada?",
+     "options": [
+      "Porque vai chover",
+      "Porque haverá uma reunião hoje à noite",
+      "Porque o repórter errou"
+     ],
+     "answer": 1,
+     "explain": "Hay reunión esta noche."
+    },
+    {
+     "id": "L6",
+     "type": "gap",
+     "prompt": "Camila ouviu a notícia no ___.",
+     "answers": [
+      "rádio"
+     ],
+     "explain": "No rádio."
+    }
+   ],
+   "dictation": [
+    {
+     "id": "LD1",
+     "type": "dictation",
+     "text": "O repórter disse que os funcionários tinham votado pela greve.",
+     "answers": [
+      "O repórter disse que os funcionários tinham votado pela greve."
+     ],
+     "explain": "Pela = por + a."
+    },
+    {
+     "id": "LD2",
+     "type": "dictation",
+     "text": "Mais ônibus seriam colocados nas ruas.",
+     "answers": [
+      "Mais ônibus seriam colocados nas ruas."
+     ],
+     "explain": "Pasiva en condicional."
+    },
+    {
+     "id": "LD3",
+     "type": "dictation",
+     "text": "Minha chefe perguntou se eu podia chegar cedo.",
+     "answers": [
+      "Minha chefe perguntou se eu podia chegar cedo."
+     ],
+     "explain": "Perguntou se."
+    },
+    {
+     "id": "LD4",
+     "type": "dictation",
+     "text": "Então a greve ainda pode ser cancelada.",
+     "answers": [
+      "Então a greve ainda pode ser cancelada."
+     ],
+     "explain": "Ser + cancelada."
+    }
+   ]
+  },
+  "speaking": {
+   "tasks": [
+    {
+     "id": "S1",
+     "prompt": "Cuenta una noticia reciente: qué pasó, dónde y según quién.",
+     "questions": [
+      "Você viu alguma notícia interessante esta semana?"
+     ],
+     "model": "Vi uma reportagem sobre um parque novo na minha cidade. Segundo o jornal, ele foi inaugurado pela prefeitura no sábado. Milhares de árvores foram plantadas e a entrada é gratuita.",
+     "checklist": [
+      "Segundo o de acordo com",
+      "Una oración en pasiva",
+      "Di dónde pasó"
+     ]
+    },
+    {
+     "id": "S2",
+     "prompt": "Escucha estas frases de un vecino y cuéntalas en discurso indirecto: «Estou sem luz», «Perdi a reunião», «Vou reclamar».",
+     "questions": [
+      "O que o seu vizinho disse?"
+     ],
+     "model": "Ele disse que estava sem luz. Contou que tinha perdido a reunião e disse que ia reclamar.",
+     "checklist": [
+      "Usa disse que",
+      "estava / tinha perdido / ia",
+      "Tres frases"
+     ]
+    },
+    {
+     "id": "S3",
+     "prompt": "Opina: ¿cómo puede uno saber si una noticia es verdadera?",
+     "questions": [
+      "Como você sabe se uma notícia é verdadeira?",
+      "Você já acreditou num boato?"
+     ],
+     "model": "Na minha opinião, é importante conferir a fonte e ler mais de um jornal. Uma vez acreditei num boato sobre uma escola que ia fechar, mas era tudo mentira.",
+     "checklist": [
+      "Da tu opinión",
+      "Menciona a fonte",
+      "Cuenta un ejemplo en pasado"
+     ]
+    }
+   ],
+   "repeat": [
+    "Segundo o jornal, a ponte foi fechada.",
+    "Ela disse que não sabia de nada.",
+    "Ele perguntou se era verdade.",
+    "As informações foram divulgadas ontem.",
+    "A eleição vai ser transmitida ao vivo.",
+    "Ouvi dizer que as estações estão lotadas."
+   ]
+  }
+ }
+}

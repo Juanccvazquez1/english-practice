@@ -1,0 +1,2510 @@
+{
+ "id": "falsosamigos",
+ "title": "Falsos amigos",
+ "desc": "Palabras portuguesas que parecen españolas y significan otra cosa.",
+ "intro": "El español te ayuda a entender el portugués, pero también te tiende trampas. En cada set conoce los falsos amigos, lee la advertencia y practica hasta usarlos sin dudar.",
+ "sets": [
+  {
+   "id": "fa-a1-1",
+   "level": "A1",
+   "title": "Comida y mesa",
+   "intro": "Estas palabras aparecen en el restaurante y en la cocina. Parecen españolas, pero muchas significan otra cosa.",
+   "learn": [
+    {
+     "id": "fa-a1-1-w1",
+     "en": "o polvo",
+     "es": "el pulpo",
+     "def": "No es «polvo» de suciedad: significa pulpo; el polvo se dice a poeira o o pó.",
+     "example": "O polvo com arroz é muito bom."
+    },
+    {
+     "id": "fa-a1-1-w2",
+     "en": "o presunto",
+     "es": "el jamón",
+     "def": "No es «presunto» (supuesto): significa jamón.",
+     "example": "Quero um sanduíche de queijo e presunto."
+    },
+    {
+     "id": "fa-a1-1-w3",
+     "en": "a salsa",
+     "es": "el perejil",
+     "def": "No es salsa para la comida: significa perejil; la salsa se dice o molho.",
+     "example": "A sopa tem salsa e cebola."
+    },
+    {
+     "id": "fa-a1-1-w4",
+     "en": "o copo",
+     "es": "el vaso",
+     "def": "No es «copo» de nieve ni copa: es el vaso para beber; la copa se dice a taça.",
+     "example": "Um copo de água, por favor."
+    },
+    {
+     "id": "fa-a1-1-w5",
+     "en": "o vaso",
+     "es": "el florero, la maceta",
+     "def": "No es el vaso para beber: es un florero o maceta; el vaso se dice o copo.",
+     "example": "As flores estão no vaso."
+    },
+    {
+     "id": "fa-a1-1-w6",
+     "en": "a sobremesa",
+     "es": "el postre",
+     "def": "No es la «sobremesa» (plática después de comer): significa postre.",
+     "example": "A sobremesa hoje é pudim."
+    },
+    {
+     "id": "fa-a1-1-w7",
+     "en": "a cena",
+     "es": "la escena",
+     "def": "No es la cena: significa escena; la cena se dice o jantar.",
+     "example": "Essa cena do filme é linda."
+    },
+    {
+     "id": "fa-a1-1-w8",
+     "en": "esquisito",
+     "es": "raro, extraño",
+     "def": "No es «exquisito»: significa raro; exquisito se dice delicioso o requintado.",
+     "example": "Este leite está com um cheiro esquisito."
+    },
+    {
+     "id": "fa-a1-1-w9",
+     "en": "rico",
+     "es": "rico (con dinero)",
+     "def": "No se usa para decir que la comida está rica: significa con dinero; rico (sabroso) se dice gostoso.",
+     "example": "Ele é muito rico, mas come coisas simples."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-a1-1-1",
+     "type": "gap",
+     "prompt": "Para beber água, eu preciso de um ___. (vaso)",
+     "answers": [
+      "copo"
+     ],
+     "explain": "El vaso para beber es o copo."
+    },
+    {
+     "id": "fa-a1-1-2",
+     "type": "gap",
+     "prompt": "Coloquei as rosas no ___ da sala. (florero)",
+     "answers": [
+      "vaso"
+     ],
+     "explain": "O vaso es el florero o la maceta."
+    },
+    {
+     "id": "fa-a1-1-3",
+     "type": "gap",
+     "prompt": "Meu sanduíche tem queijo e ___. (jamón)",
+     "answers": [
+      "presunto"
+     ],
+     "explain": "Jamón se dice presunto."
+    },
+    {
+     "id": "fa-a1-1-4",
+     "type": "gap",
+     "prompt": "De ___ temos sorvete de chocolate. (postre)",
+     "answers": [
+      "sobremesa"
+     ],
+     "explain": "A sobremesa es el postre."
+    },
+    {
+     "id": "fa-a1-1-5",
+     "type": "gap",
+     "prompt": "Esta comida está muito ___! Adorei. (sabrosa: g…)",
+     "answers": [
+      "gostosa"
+     ],
+     "explain": "Para la comida sabrosa se usa gostoso/gostosa."
+    },
+    {
+     "id": "fa-a1-1-6",
+     "type": "choice",
+     "prompt": "«O polvo» é…",
+     "options": [
+      "um tipo de pão",
+      "um animal do mar",
+      "a sujeira fina que fica nos móveis"
+     ],
+     "answer": 1,
+     "explain": "Polvo es pulpo; el polvo de los muebles es a poeira."
+    },
+    {
+     "id": "fa-a1-1-7",
+     "type": "choice",
+     "prompt": "Eu como arroz e peixe às oito da noite. Essa refeição é…",
+     "options": [
+      "a sobremesa",
+      "o jantar",
+      "a cena"
+     ],
+     "answer": 1,
+     "explain": "La cena es o jantar; a cena es una escena."
+    },
+    {
+     "id": "fa-a1-1-8",
+     "type": "choice",
+     "prompt": "«Este queijo tem um gosto esquisito» quer dizer que o gosto é…",
+     "options": [
+      "delicioso",
+      "doce",
+      "estranho"
+     ],
+     "answer": 2,
+     "explain": "Esquisito significa raro."
+    },
+    {
+     "id": "fa-a1-1-9",
+     "type": "fix",
+     "prompt": "Para o molho, preciso de tomate e uma salsa de perejil.",
+     "answers": [
+      "Para o molho, preciso de tomate e salsa.",
+      "Para o molho, preciso de tomate e um pouco de salsa.",
+      "Para o molho, eu preciso de tomate e salsa."
+     ],
+     "explain": "«Perejil» es salsa en portugués."
+    },
+    {
+     "id": "fa-a1-1-10",
+     "type": "fix",
+     "prompt": "Eu quero um vaso de suco de laranja.",
+     "answers": [
+      "Eu quero um copo de suco de laranja.",
+      "Quero um copo de suco de laranja."
+     ],
+     "explain": "Para beber se usa copo."
+    },
+    {
+     "id": "fa-a1-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "restaurante",
+      "gostosa",
+      "muito",
+      "sobremesa",
+      "a",
+      "é",
+      "do"
+     ],
+     "answers": [
+      "A sobremesa do restaurante é muito gostosa.",
+      "A sobremesa é muito gostosa do restaurante."
+     ],
+     "explain": "A sobremesa es el postre."
+    },
+    {
+     "id": "fa-a1-1-12",
+     "type": "translate",
+     "prompt": "El pulpo está muy sabroso.",
+     "answers": [
+      "O polvo está muito gostoso.",
+      "O polvo está muito saboroso.",
+      "O polvo está muito delicioso."
+     ],
+     "explain": "Pulpo es polvo; sabroso es gostoso o saboroso."
+    }
+   ]
+  },
+  {
+   "id": "fa-a1-2",
+   "level": "A1",
+   "title": "Casa, familia y escuela",
+   "intro": "Cuidado al presentarte y al hablar de la escuela o la oficina: estas palabras cambian de sentido.",
+   "learn": [
+    {
+     "id": "fa-a1-2-w1",
+     "en": "o apelido",
+     "es": "el apodo",
+     "def": "No es «apellido»: significa apodo.",
+     "example": "O apelido do Francisco é Chico."
+    },
+    {
+     "id": "fa-a1-2-w2",
+     "en": "o sobrenome",
+     "es": "el apellido",
+     "def": "No es «sobrenombre»: significa apellido.",
+     "example": "Meu sobrenome é García."
+    },
+    {
+     "id": "fa-a1-2-w3",
+     "en": "o escritório",
+     "es": "la oficina; el estudio",
+     "def": "No es «escritorio» (mueble): es la oficina; el mueble se dice a escrivaninha o a mesa de trabalho.",
+     "example": "Meu pai trabalha num escritório."
+    },
+    {
+     "id": "fa-a1-2-w4",
+     "en": "a oficina",
+     "es": "el taller",
+     "def": "No es la «oficina»: significa taller; la oficina se dice o escritório.",
+     "example": "O carro está na oficina."
+    },
+    {
+     "id": "fa-a1-2-w5",
+     "en": "a borracha",
+     "es": "la goma de borrar; el hule",
+     "def": "No es «borracha» (ebria): es la goma de borrar; borracha se dice bêbada.",
+     "example": "Você tem uma borracha?"
+    },
+    {
+     "id": "fa-a1-2-w6",
+     "en": "a cadeira",
+     "es": "la silla",
+     "def": "No es «cadera»: significa silla; la cadera se dice o quadril.",
+     "example": "Pegue uma cadeira e sente-se."
+    },
+    {
+     "id": "fa-a1-2-w7",
+     "en": "a aula",
+     "es": "la clase",
+     "def": "No es el «aula» (salón): es la clase o lección; el salón se dice a sala de aula.",
+     "example": "A aula de português começa às nove."
+    },
+    {
+     "id": "fa-a1-2-w8",
+     "en": "o rato",
+     "es": "el ratón",
+     "def": "No es «rato» (momento): significa ratón.",
+     "example": "Tem um rato na cozinha!"
+    },
+    {
+     "id": "fa-a1-2-w9",
+     "en": "ruivo",
+     "es": "pelirrojo",
+     "def": "No es «rubio»: significa pelirrojo; rubio se dice loiro.",
+     "example": "Minha irmã é ruiva."
+    },
+    {
+     "id": "fa-a1-2-w10",
+     "en": "o quarto",
+     "es": "la recámara",
+     "def": "No es solo «cuarto» (parte de cuatro): en la casa es la recámara.",
+     "example": "Meu quarto é pequeno."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-a1-2-1",
+     "type": "gap",
+     "prompt": "Meu nome é Ana e meu ___ é Ramírez. (apellido)",
+     "answers": [
+      "sobrenome"
+     ],
+     "explain": "Apellido se dice sobrenome."
+    },
+    {
+     "id": "fa-a1-2-2",
+     "type": "gap",
+     "prompt": "Todos me chamam de Beto: é o meu ___. (apodo)",
+     "answers": [
+      "apelido"
+     ],
+     "explain": "Apodo se dice apelido."
+    },
+    {
+     "id": "fa-a1-2-3",
+     "type": "gap",
+     "prompt": "Errei a palavra. Você me empresta uma ___? (goma de borrar)",
+     "answers": [
+      "borracha"
+     ],
+     "explain": "A borracha es la goma de borrar."
+    },
+    {
+     "id": "fa-a1-2-4",
+     "type": "gap",
+     "prompt": "A moto quebrou e agora está na ___. (taller)",
+     "answers": [
+      "oficina"
+     ],
+     "explain": "Taller se dice oficina."
+    },
+    {
+     "id": "fa-a1-2-5",
+     "type": "gap",
+     "prompt": "Ela tem o cabelo vermelho: ela é ___. (pelirroja)",
+     "answers": [
+      "ruiva"
+     ],
+     "explain": "Pelirroja se dice ruiva."
+    },
+    {
+     "id": "fa-a1-2-6",
+     "type": "choice",
+     "prompt": "Onde uma secretária normalmente trabalha?",
+     "options": [
+      "num escritório",
+      "numa borracha",
+      "numa oficina mecânica"
+     ],
+     "answer": 0,
+     "explain": "La oficina es o escritório."
+    },
+    {
+     "id": "fa-a1-2-7",
+     "type": "choice",
+     "prompt": "«Sente-se na cadeira» quer dizer que você vai sentar-se…",
+     "options": [
+      "no quadril de alguém",
+      "no chão",
+      "num móvel com encosto"
+     ],
+     "answer": 2,
+     "explain": "Cadeira es silla."
+    },
+    {
+     "id": "fa-a1-2-8",
+     "type": "choice",
+     "prompt": "A minha ___ de inglês é na segunda-feira.",
+     "options": [
+      "borracha",
+      "sala",
+      "aula"
+     ],
+     "answer": 2,
+     "explain": "La clase es a aula; sala es el salón."
+    },
+    {
+     "id": "fa-a1-2-9",
+     "type": "fix",
+     "prompt": "Qual é o seu apelido? García ou López?",
+     "answers": [
+      "Qual é o seu sobrenome? García ou López?",
+      "Qual é o seu sobrenome, García ou López?"
+     ],
+     "explain": "García es un apellido: sobrenome."
+    },
+    {
+     "id": "fa-a1-2-10",
+     "type": "fix",
+     "prompt": "Eu durmo no meu cuarto com duas janelas.",
+     "answers": [
+      "Eu durmo no meu quarto com duas janelas.",
+      "Durmo no meu quarto com duas janelas."
+     ],
+     "explain": "Recámara es quarto, con qu."
+    },
+    {
+     "id": "fa-a1-2-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "música",
+      "às",
+      "de",
+      "aula",
+      "dez",
+      "começa",
+      "a"
+     ],
+     "answers": [
+      "A aula de música começa às dez.",
+      "Às dez começa a aula de música.",
+      "Às dez a aula de música começa."
+     ],
+     "explain": "A aula es la clase."
+    },
+    {
+     "id": "fa-a1-2-12",
+     "type": "translate",
+     "prompt": "Mi papá trabaja en una oficina.",
+     "answers": [
+      "Meu pai trabalha num escritório.",
+      "Meu pai trabalha em um escritório.",
+      "O meu pai trabalha num escritório.",
+      "O meu pai trabalha em um escritório.",
+      "Meu papai trabalha num escritório.",
+      "Meu papai trabalha em um escritório."
+     ],
+     "explain": "Oficina (de trabajo) es escritório."
+    }
+   ]
+  },
+  {
+   "id": "fa-a2-1",
+   "level": "A2",
+   "title": "Verbos de todos los días",
+   "intro": "Verbos muy usados que se parecen al español pero hacen otra cosa.",
+   "learn": [
+    {
+     "id": "fa-a2-1-w1",
+     "en": "pegar",
+     "es": "agarrar, tomar",
+     "def": "No es «pegar» (golpear o adherir): significa agarrar o tomar; golpear se dice bater y adherir, colar.",
+     "example": "Vou pegar o ônibus às sete."
+    },
+    {
+     "id": "fa-a2-1-w2",
+     "en": "tirar",
+     "es": "quitar, sacar",
+     "def": "No es «tirar» (arrojar): significa quitar o sacar; tirar a la basura se dice jogar fora.",
+     "example": "Tire os sapatos, por favor."
+    },
+    {
+     "id": "fa-a2-1-w3",
+     "en": "fechar",
+     "es": "cerrar",
+     "def": "No es «fechar» (poner la fecha): significa cerrar; fechar se dice datar.",
+     "example": "A loja fecha às seis."
+    },
+    {
+     "id": "fa-a2-1-w4",
+     "en": "acordar",
+     "es": "despertar(se)",
+     "def": "No es «acordarse»: significa despertar; acordarse se dice lembrar(-se).",
+     "example": "Eu acordo cedo todos os dias."
+    },
+    {
+     "id": "fa-a2-1-w5",
+     "en": "brincar",
+     "es": "jugar, bromear",
+     "def": "No es «brincar» (saltar): significa jugar o bromear; brincar se dice pular.",
+     "example": "As crianças brincam no parque."
+    },
+    {
+     "id": "fa-a2-1-w6",
+     "en": "ligar",
+     "es": "llamar; encender",
+     "def": "No es solo «ligar» (coquetear): significa llamar por teléfono o encender.",
+     "example": "Ligue a televisão."
+    },
+    {
+     "id": "fa-a2-1-w7",
+     "en": "assinar",
+     "es": "firmar; suscribirse",
+     "def": "No es «asignar»: significa firmar; asignar se dice atribuir o designar.",
+     "example": "Assine aqui, por favor."
+    },
+    {
+     "id": "fa-a2-1-w8",
+     "en": "prender",
+     "es": "sujetar; arrestar",
+     "def": "No es «prender» (encender): significa sujetar o arrestar; prender la luz se dice acender a luz.",
+     "example": "A polícia prendeu o ladrão."
+    },
+    {
+     "id": "fa-a2-1-w9",
+     "en": "sacar",
+     "es": "retirar (dinero)",
+     "def": "No es «sacar» en general: se usa sobre todo para retirar dinero; sacar algo se dice tirar.",
+     "example": "Preciso sacar dinheiro no banco."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-a2-1-1",
+     "type": "gap",
+     "prompt": "Está frio. Vou ___ a janela. (cerrar)",
+     "answers": [
+      "fechar"
+     ],
+     "explain": "Cerrar se dice fechar."
+    },
+    {
+     "id": "fa-a2-1-2",
+     "type": "gap",
+     "prompt": "No sábado eu ___ às dez da manhã. (despertar, presente)",
+     "answers": [
+      "acordo"
+     ],
+     "explain": "Acordar es despertarse."
+    },
+    {
+     "id": "fa-a2-1-3",
+     "type": "gap",
+     "prompt": "Vou ___ o metrô para ir ao trabalho. (tomar, p…)",
+     "answers": [
+      "pegar"
+     ],
+     "explain": "Para tomar un transporte se usa pegar."
+    },
+    {
+     "id": "fa-a2-1-4",
+     "type": "gap",
+     "prompt": "Por favor, ___ este documento. (firme: verbo assinar, você)",
+     "answers": [
+      "assine",
+      "assina"
+     ],
+     "explain": "Firmar es assinar."
+    },
+    {
+     "id": "fa-a2-1-5",
+     "type": "gap",
+     "prompt": "Preciso ___ a mesa do sol: ela está muito quente. (quitar, t…)",
+     "answers": [
+      "tirar"
+     ],
+     "explain": "Quitar o sacar se dice tirar."
+    },
+    {
+     "id": "fa-a2-1-6",
+     "type": "choice",
+     "prompt": "As crianças estão brincando. Elas estão…",
+     "options": [
+      "jogando e se divertindo",
+      "dando saltos, só isso",
+      "discutindo"
+     ],
+     "answer": 0,
+     "explain": "Brincar es jugar o bromear."
+    },
+    {
+     "id": "fa-a2-1-7",
+     "type": "choice",
+     "prompt": "Para telefonar para a minha mãe, eu vou…",
+     "options": [
+      "acordar com ela",
+      "assinar para ela",
+      "ligar para ela"
+     ],
+     "answer": 2,
+     "explain": "Llamar es ligar para."
+    },
+    {
+     "id": "fa-a2-1-8",
+     "type": "choice",
+     "prompt": "Está escuro aqui. ___ a luz, por favor.",
+     "options": [
+      "Prenda",
+      "Assine",
+      "Acenda"
+     ],
+     "answer": 2,
+     "explain": "Encender la luz es acender; prender es arrestar o sujetar."
+    },
+    {
+     "id": "fa-a2-1-9",
+     "type": "fix",
+     "prompt": "Não me acordo do nome dele.",
+     "answers": [
+      "Não me lembro do nome dele.",
+      "Não lembro o nome dele.",
+      "Eu não me lembro do nome dele.",
+      "Eu não lembro o nome dele.",
+      "Não lembro do nome dele.",
+      "Não me recordo do nome dele.",
+      "Eu não me recordo do nome dele."
+     ],
+     "explain": "Acordarse se dice lembrar-se."
+    },
+    {
+     "id": "fa-a2-1-10",
+     "type": "fix",
+     "prompt": "Vou tirar este papel velho no lixo.",
+     "answers": [
+      "Vou jogar este papel velho no lixo.",
+      "Vou jogar fora este papel velho.",
+      "Vou jogar este papel velho fora.",
+      "Eu vou jogar este papel velho no lixo."
+     ],
+     "explain": "Tirar a la basura es jogar fora o jogar no lixo."
+    },
+    {
+     "id": "fa-a2-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "da",
+      "oito",
+      "noite",
+      "a",
+      "padaria",
+      "às",
+      "fecha"
+     ],
+     "answers": [
+      "A padaria fecha às oito da noite.",
+      "Às oito da noite a padaria fecha.",
+      "Às oito da noite fecha a padaria."
+     ],
+     "explain": "Fechar es cerrar."
+    },
+    {
+     "id": "fa-a2-1-12",
+     "type": "translate",
+     "prompt": "Me despierto a las siete.",
+     "answers": [
+      "Eu acordo às sete.",
+      "Acordo às sete.",
+      "Eu acordo às sete horas.",
+      "Acordo às sete horas."
+     ],
+     "explain": "Despertarse es acordar, sin pronombre reflexivo."
+    }
+   ]
+  },
+  {
+   "id": "fa-a2-2",
+   "level": "A2",
+   "title": "Describir personas y cosas",
+   "intro": "Adjetivos y palabras para describir que pueden causar situaciones incómodas.",
+   "learn": [
+    {
+     "id": "fa-a2-2-w1",
+     "en": "embaraçada",
+     "es": "apenada; enredada",
+     "def": "No es «embarazada»: significa avergonzada o enredada; embarazada se dice grávida.",
+     "example": "Fiquei muito embaraçada com a pergunta."
+    },
+    {
+     "id": "fa-a2-2-w2",
+     "en": "largo",
+     "es": "ancho",
+     "def": "No es «largo»: significa ancho; largo se dice comprido.",
+     "example": "Esta rua é larga."
+    },
+    {
+     "id": "fa-a2-2-w3",
+     "en": "comprido",
+     "es": "largo",
+     "def": "No es «comprimido» ni «cumplido»: significa largo.",
+     "example": "Ela tem o cabelo comprido."
+    },
+    {
+     "id": "fa-a2-2-w4",
+     "en": "pelado",
+     "es": "desnudo; pelón",
+     "def": "No es solo «pelado» (sin cáscara o rapado): con personas suele significar desnudo.",
+     "example": "O menino corre pelado pela casa."
+    },
+    {
+     "id": "fa-a2-2-w5",
+     "en": "o pelo",
+     "es": "el pelaje; el vello",
+     "def": "No es el «pelo» de la cabeza: es vello o pelaje; el pelo de la cabeza se dice o cabelo.",
+     "example": "O gato tem o pelo macio."
+    },
+    {
+     "id": "fa-a2-2-w6",
+     "en": "a gordura",
+     "es": "la grasa",
+     "def": "No es «gordura» (estar gordo): significa grasa.",
+     "example": "Esta comida tem muita gordura."
+    },
+    {
+     "id": "fa-a2-2-w7",
+     "en": "engraçado",
+     "es": "gracioso, chistoso",
+     "def": "No es «engrasado»: significa chistoso; engrasado se dice engraxado.",
+     "example": "Meu tio é muito engraçado."
+    },
+    {
+     "id": "fa-a2-2-w8",
+     "en": "chato",
+     "es": "fastidioso, aburrido",
+     "def": "No es «chato» (de nariz aplastada): significa fastidioso o aburrido.",
+     "example": "Que filme chato!"
+    },
+    {
+     "id": "fa-a2-2-w9",
+     "en": "tonto",
+     "es": "mareado; tonto",
+     "def": "No siempre es «tonto»: estou tonto significa estoy mareado.",
+     "example": "Estou tonto, preciso sentar."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-a2-2-1",
+     "type": "gap",
+     "prompt": "Minha amiga está ___ e o bebê nasce em maio. (embarazada)",
+     "answers": [
+      "grávida"
+     ],
+     "explain": "Embarazada se dice grávida."
+    },
+    {
+     "id": "fa-a2-2-2",
+     "type": "gap",
+     "prompt": "A ponte é muito ___: tem quatro quilômetros. (largo)",
+     "answers": [
+      "comprida"
+     ],
+     "explain": "Largo es comprido; concuerda con a ponte."
+    },
+    {
+     "id": "fa-a2-2-3",
+     "type": "gap",
+     "prompt": "Esta avenida é ___: passam seis carros juntos. (ancha)",
+     "answers": [
+      "larga"
+     ],
+     "explain": "Ancho se dice largo."
+    },
+    {
+     "id": "fa-a2-2-4",
+     "type": "gap",
+     "prompt": "Lavei o ___ com um xampu novo. (pelo de la cabeza)",
+     "answers": [
+      "cabelo"
+     ],
+     "explain": "El pelo de la cabeza es o cabelo."
+    },
+    {
+     "id": "fa-a2-2-5",
+     "type": "gap",
+     "prompt": "Ele sempre faz a gente rir: é muito ___. (chistoso: en…)",
+     "answers": [
+      "engraçado"
+     ],
+     "explain": "Chistoso se dice engraçado."
+    },
+    {
+     "id": "fa-a2-2-6",
+     "type": "choice",
+     "prompt": "«Estou tonto» normalmente quer dizer que a pessoa…",
+     "options": [
+      "é pouco inteligente para sempre",
+      "está com a cabeça girando",
+      "está muito feliz"
+     ],
+     "answer": 1,
+     "explain": "Estar tonto es estar mareado."
+    },
+    {
+     "id": "fa-a2-2-7",
+     "type": "choice",
+     "prompt": "Um filme chato é um filme…",
+     "options": [
+      "plano, em duas dimensões",
+      "muito curto",
+      "aburrido e irritante"
+     ],
+     "answer": 2,
+     "explain": "Chato describe algo fastidioso."
+    },
+    {
+     "id": "fa-a2-2-8",
+     "type": "choice",
+     "prompt": "Carne frita no óleo tem muita…",
+     "options": [
+      "borracha",
+      "gordura",
+      "largura"
+     ],
+     "answer": 1,
+     "explain": "La grasa es a gordura."
+    },
+    {
+     "id": "fa-a2-2-9",
+     "type": "fix",
+     "prompt": "Meu cachorro tem o cabelo muito comprido.",
+     "answers": [
+      "Meu cachorro tem o pelo muito comprido.",
+      "O meu cachorro tem o pelo muito comprido.",
+      "Meu cachorro tem pelo muito comprido."
+     ],
+     "explain": "En los animales se habla de pelo."
+    },
+    {
+     "id": "fa-a2-2-10",
+     "type": "fix",
+     "prompt": "A minha irmã está embaraçada de três meses.",
+     "answers": [
+      "A minha irmã está grávida de três meses.",
+      "Minha irmã está grávida de três meses."
+     ],
+     "explain": "Embarazo es gravidez; embarazada, grávida."
+    },
+    {
+     "id": "fa-a2-2-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "fica",
+      "quando",
+      "embaraçada",
+      "público",
+      "ela",
+      "em",
+      "fala"
+     ],
+     "answers": [
+      "Ela fica embaraçada quando fala em público.",
+      "Quando fala em público, ela fica embaraçada.",
+      "Quando ela fala em público, fica embaraçada."
+     ],
+     "explain": "Embaraçada significa apenada."
+    },
+    {
+     "id": "fa-a2-2-12",
+     "type": "translate",
+     "prompt": "La calle es muy larga y ancha.",
+     "answers": [
+      "A rua é muito comprida e larga.",
+      "A rua é muito longa e larga."
+     ],
+     "explain": "Largo = comprido (o longo); ancho = largo."
+    }
+   ]
+  },
+  {
+   "id": "fa-b1-1",
+   "level": "B1",
+   "title": "Trabajo y dinero",
+   "intro": "En la oficina o al pagar, un falso amigo puede salir caro.",
+   "learn": [
+    {
+     "id": "fa-b1-1-w1",
+     "en": "a propina",
+     "es": "el soborno",
+     "def": "No es la «propina»: significa soborno; la propina se dice a gorjeta.",
+     "example": "O fiscal foi preso por aceitar propina."
+    },
+    {
+     "id": "fa-b1-1-w2",
+     "en": "a gorjeta",
+     "es": "la propina",
+     "def": "No es «gorjeo»: es la propina que se deja al mesero.",
+     "example": "Deixamos dez por cento de gorjeta."
+    },
+    {
+     "id": "fa-b1-1-w3",
+     "en": "o balcão",
+     "es": "el mostrador; la barra",
+     "def": "No es el «balcón»: es el mostrador; el balcón se dice a sacada o a varanda.",
+     "example": "Pague no balcão."
+    },
+    {
+     "id": "fa-b1-1-w4",
+     "en": "a sacada",
+     "es": "el balcón",
+     "def": "No es una «sacada»: es el balcón de una casa.",
+     "example": "O apartamento tem uma sacada pequena."
+    },
+    {
+     "id": "fa-b1-1-w5",
+     "en": "contestar",
+     "es": "impugnar, cuestionar",
+     "def": "No es «contestar» (responder): significa cuestionar; contestar se dice responder o atender.",
+     "example": "O cliente vai contestar a cobrança."
+    },
+    {
+     "id": "fa-b1-1-w6",
+     "en": "a bolsa",
+     "es": "la beca; el bolso",
+     "def": "No es solo «bolsa» de plástico: es también beca y bolso de mano; la bolsa de plástico se dice a sacola.",
+     "example": "Ela ganhou uma bolsa de estudos."
+    },
+    {
+     "id": "fa-b1-1-w7",
+     "en": "demitir",
+     "es": "despedir (del empleo)",
+     "def": "No es «dimitir»: significa despedir; renunciar se dice pedir demissão.",
+     "example": "A empresa vai demitir vinte pessoas."
+    },
+    {
+     "id": "fa-b1-1-w8",
+     "en": "aposentado",
+     "es": "jubilado",
+     "def": "No es «aposentado» (alojado): significa jubilado.",
+     "example": "Meu avô está aposentado."
+    },
+    {
+     "id": "fa-b1-1-w9",
+     "en": "a assinatura",
+     "es": "la firma; la suscripción",
+     "def": "No es «asignatura»: significa firma o suscripción; la materia escolar se dice a disciplina o a matéria.",
+     "example": "Falta a sua assinatura no contrato."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-b1-1-1",
+     "type": "gap",
+     "prompt": "O garçom foi ótimo, vamos deixar uma boa ___. (propina)",
+     "answers": [
+      "gorjeta"
+     ],
+     "explain": "Propina al mesero es gorjeta."
+    },
+    {
+     "id": "fa-b1-1-2",
+     "type": "gap",
+     "prompt": "O político recebeu ___ para aprovar a obra. (soborno)",
+     "answers": [
+      "propina"
+     ],
+     "explain": "Soborno se dice propina."
+    },
+    {
+     "id": "fa-b1-1-3",
+     "type": "gap",
+     "prompt": "Depois de 35 anos de trabalho, ele está ___. (jubilado)",
+     "answers": [
+      "aposentado"
+     ],
+     "explain": "Jubilado es aposentado."
+    },
+    {
+     "id": "fa-b1-1-4",
+     "type": "gap",
+     "prompt": "Para validar o contrato, falta a sua ___. (firma)",
+     "answers": [
+      "assinatura"
+     ],
+     "explain": "La firma es a assinatura."
+    },
+    {
+     "id": "fa-b1-1-5",
+     "type": "gap",
+     "prompt": "Ele não quis continuar na empresa e pediu ___. (renuncia)",
+     "answers": [
+      "demissão"
+     ],
+     "explain": "Renunciar es pedir demissão."
+    },
+    {
+     "id": "fa-b1-1-6",
+     "type": "choice",
+     "prompt": "«Vou contestar a multa» quer dizer que vou…",
+     "options": [
+      "discordar e pedir revisão",
+      "pagar imediatamente",
+      "responder uma ligação"
+     ],
+     "answer": 0,
+     "explain": "Contestar es impugnar."
+    },
+    {
+     "id": "fa-b1-1-7",
+     "type": "choice",
+     "prompt": "Onde você pede o café numa padaria?",
+     "options": [
+      "no balcão",
+      "na bolsa",
+      "na sacada"
+     ],
+     "answer": 0,
+     "explain": "El mostrador es o balcão."
+    },
+    {
+     "id": "fa-b1-1-8",
+     "type": "choice",
+     "prompt": "A universidade paga os estudos do Rui. Ele tem uma…",
+     "options": [
+      "bolsa",
+      "assinatura",
+      "gorjeta"
+     ],
+     "answer": 0,
+     "explain": "La beca es a bolsa."
+    },
+    {
+     "id": "fa-b1-1-9",
+     "type": "fix",
+     "prompt": "O balcão do meu quarto tem vista para o mar.",
+     "answers": [
+      "A sacada do meu quarto tem vista para o mar.",
+      "A varanda do meu quarto tem vista para o mar."
+     ],
+     "explain": "El balcón es a sacada o a varanda."
+    },
+    {
+     "id": "fa-b1-1-10",
+     "type": "fix",
+     "prompt": "Ele contestou o telefone muito rápido.",
+     "answers": [
+      "Ele atendeu o telefone muito rápido.",
+      "Ele atendeu ao telefone muito rápido."
+     ],
+     "explain": "Contestar el teléfono es atender."
+    },
+    {
+     "id": "fa-b1-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "este",
+      "vai",
+      "a",
+      "demitir",
+      "ano",
+      "empresa",
+      "não",
+      "ninguém"
+     ],
+     "answers": [
+      "A empresa não vai demitir ninguém este ano.",
+      "Este ano a empresa não vai demitir ninguém."
+     ],
+     "explain": "Demitir es despedir."
+    },
+    {
+     "id": "fa-b1-1-12",
+     "type": "translate",
+     "prompt": "Ella ganó una beca para estudiar en Brasil.",
+     "answers": [
+      "Ela ganhou uma bolsa para estudar no Brasil.",
+      "Ela ganhou uma bolsa de estudos para estudar no Brasil.",
+      "Ela conseguiu uma bolsa para estudar no Brasil.",
+      "Ela conseguiu uma bolsa de estudos para estudar no Brasil."
+     ],
+     "explain": "Beca es bolsa (de estudos)."
+    }
+   ]
+  },
+  {
+   "id": "fa-b1-2",
+   "level": "B1",
+   "title": "En la calle y de viaje",
+   "intro": "Palabras que verás en letreros, mapas y boletos.",
+   "learn": [
+    {
+     "id": "fa-b1-2-w1",
+     "en": "a passagem",
+     "es": "el boleto, el pasaje",
+     "def": "No es solo un «pasaje» estrecho: es sobre todo el boleto de viaje.",
+     "example": "Comprei a passagem de ônibus."
+    },
+    {
+     "id": "fa-b1-2-w2",
+     "en": "a calçada",
+     "es": "la banqueta",
+     "def": "No es la «calzada» de los coches: es la banqueta.",
+     "example": "Ande pela calçada, não pela rua."
+    },
+    {
+     "id": "fa-b1-2-w3",
+     "en": "a mala",
+     "es": "la maleta",
+     "def": "No es «mala» (malvada): significa maleta; mala (adjetivo) se dice má.",
+     "example": "Minha mala está muito pesada."
+    },
+    {
+     "id": "fa-b1-2-w4",
+     "en": "o sítio",
+     "es": "la finca, el rancho",
+     "def": "No es un «sitio» cualquiera: en Brasil suele ser una pequeña finca; un lugar se dice lugar.",
+     "example": "Passamos o domingo no sítio do meu avô."
+    },
+    {
+     "id": "fa-b1-2-w5",
+     "en": "a borracharia",
+     "es": "la vulcanizadora",
+     "def": "No tiene que ver con borrachos: es la vulcanizadora.",
+     "example": "Furou o pneu; procure uma borracharia."
+    },
+    {
+     "id": "fa-b1-2-w6",
+     "en": "o cartaz",
+     "es": "el cartel, el póster",
+     "def": "No es «cartas» ni «cártel»: es un cartel pegado en la pared.",
+     "example": "Há um cartaz do show na estação."
+    },
+    {
+     "id": "fa-b1-2-w7",
+     "en": "o cartão",
+     "es": "la tarjeta",
+     "def": "No es «cartón»: significa tarjeta; cartón se dice papelão.",
+     "example": "Posso pagar com cartão?"
+    },
+    {
+     "id": "fa-b1-2-w8",
+     "en": "o posto",
+     "es": "la gasolinera; el centro de salud; el puesto",
+     "def": "No es «poste»: según el contexto es gasolinera, módulo o puesto.",
+     "example": "Há um posto de gasolina na esquina."
+    },
+    {
+     "id": "fa-b1-2-w9",
+     "en": "o ponto",
+     "es": "la parada (de autobús)",
+     "def": "No es solo «punto»: o ponto de ônibus es la parada.",
+     "example": "Desço no próximo ponto."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-b1-2-1",
+     "type": "gap",
+     "prompt": "Espero o ônibus no ___ em frente ao mercado. (parada)",
+     "answers": [
+      "ponto"
+     ],
+     "explain": "La parada de autobús es o ponto."
+    },
+    {
+     "id": "fa-b1-2-2",
+     "type": "gap",
+     "prompt": "A caixa é de ___, não de plástico. (cartón)",
+     "answers": [
+      "papelão"
+     ],
+     "explain": "Cartón es papelão."
+    },
+    {
+     "id": "fa-b1-2-3",
+     "type": "gap",
+     "prompt": "Vou fazer a ___ hoje porque viajo amanhã. (maleta)",
+     "answers": [
+      "mala"
+     ],
+     "explain": "Maleta es mala."
+    },
+    {
+     "id": "fa-b1-2-4",
+     "type": "gap",
+     "prompt": "O pneu furou; ainda bem que há uma ___ perto. (vulcanizadora)",
+     "answers": [
+      "borracharia"
+     ],
+     "explain": "Vulcanizadora se dice borracharia."
+    },
+    {
+     "id": "fa-b1-2-5",
+     "type": "gap",
+     "prompt": "A ___ de avião para Salvador está cara. (boleto)",
+     "answers": [
+      "passagem"
+     ],
+     "explain": "El boleto de viaje es a passagem."
+    },
+    {
+     "id": "fa-b1-2-6",
+     "type": "choice",
+     "prompt": "Os pedestres devem andar…",
+     "options": [
+      "na calçada",
+      "na pista dos carros",
+      "no cartaz"
+     ],
+     "answer": 0,
+     "explain": "La banqueta es a calçada."
+    },
+    {
+     "id": "fa-b1-2-7",
+     "type": "choice",
+     "prompt": "«Meu tio tem um sítio perto da cidade» quer dizer que ele tem…",
+     "options": [
+      "uma pequena propriedade no campo",
+      "um assento reservado",
+      "uma página na internet, só"
+     ],
+     "answer": 0,
+     "explain": "Sítio suele ser una finca."
+    },
+    {
+     "id": "fa-b1-2-8",
+     "type": "choice",
+     "prompt": "Para abastecer o carro, você vai ao…",
+     "options": [
+      "cartaz",
+      "posto",
+      "ponto"
+     ],
+     "answer": 1,
+     "explain": "La gasolinera es o posto."
+    },
+    {
+     "id": "fa-b1-2-9",
+     "type": "fix",
+     "prompt": "Vi um cartel muito bonito sobre o festival na parede.",
+     "answers": [
+      "Vi um cartaz muito bonito sobre o festival na parede.",
+      "Eu vi um cartaz muito bonito sobre o festival na parede."
+     ],
+     "explain": "El póster es o cartaz; cartel es un grupo de empresas o criminales."
+    },
+    {
+     "id": "fa-b1-2-10",
+     "type": "fix",
+     "prompt": "O senhor aceita tarjeta de crédito?",
+     "answers": [
+      "O senhor aceita cartão de crédito?",
+      "O senhor aceita o cartão de crédito?"
+     ],
+     "explain": "Tarjeta se dice cartão."
+    },
+    {
+     "id": "fa-b1-2-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "siga",
+      "pela",
+      "desça",
+      "próximo",
+      "calçada",
+      "ponto",
+      "e",
+      "no"
+     ],
+     "answers": [
+      "Desça no próximo ponto e siga pela calçada.",
+      "Siga pela calçada e desça no próximo ponto."
+     ],
+     "explain": "Ponto es parada y calçada, banqueta."
+    },
+    {
+     "id": "fa-b1-2-12",
+     "type": "translate",
+     "prompt": "Mi maleta está en el coche.",
+     "answers": [
+      "Minha mala está no carro.",
+      "A minha mala está no carro."
+     ],
+     "explain": "Maleta es mala."
+    }
+   ]
+  },
+  {
+   "id": "fa-b1-3",
+   "level": "B1",
+   "title": "Sentimientos y relaciones",
+   "intro": "Para hablar de tu pareja, de tus gustos y de lo que te molesta sin malentendidos.",
+   "learn": [
+    {
+     "id": "fa-b1-3-w1",
+     "en": "o namorado",
+     "es": "el novio",
+     "def": "No es «enamorado»: es el novio; enamorado se dice apaixonado.",
+     "example": "Meu namorado mora em Curitiba."
+    },
+    {
+     "id": "fa-b1-3-w2",
+     "en": "o noivo",
+     "es": "el prometido; el novio en la boda",
+     "def": "No es el novio de todos los días: es el prometido o el que se casa.",
+     "example": "O noivo chegou antes à igreja."
+    },
+    {
+     "id": "fa-b1-3-w3",
+     "en": "apaixonado",
+     "es": "enamorado; apasionado",
+     "def": "No es solo «apasionado»: suele significar enamorado.",
+     "example": "Ele está apaixonado pela colega."
+    },
+    {
+     "id": "fa-b1-3-w4",
+     "en": "bravo",
+     "es": "enojado",
+     "def": "No es «bravo» (valiente): significa enojado o feroz; valiente se dice corajoso.",
+     "example": "Minha mãe ficou brava comigo."
+    },
+    {
+     "id": "fa-b1-3-w5",
+     "en": "aborrecer",
+     "es": "molestar, disgustar",
+     "def": "No es «aborrecer» (detestar): significa molestar o fastidiar; detestar se dice detestar u odiar.",
+     "example": "Não quero aborrecer você."
+    },
+    {
+     "id": "fa-b1-3-w6",
+     "en": "assistir",
+     "es": "ver (un programa, un partido)",
+     "def": "No es solo «asistir»: significa ver como espectador y pide a: assistir ao jogo.",
+     "example": "Vamos assistir ao filme."
+    },
+    {
+     "id": "fa-b1-3-w7",
+     "en": "procurar",
+     "es": "buscar",
+     "def": "No es «procurar» (intentar) en primer lugar: significa buscar; procurar + infinitivo puede ser tratar de.",
+     "example": "Estou procurando minhas chaves."
+    },
+    {
+     "id": "fa-b1-3-w8",
+     "en": "reparar",
+     "es": "notar, fijarse",
+     "def": "No es solo «reparar» (arreglar): reparar em significa fijarse en; arreglar se dice consertar.",
+     "example": "Você reparou no meu corte de cabelo?"
+    },
+    {
+     "id": "fa-b1-3-w9",
+     "en": "torcer",
+     "es": "apoyar a un equipo",
+     "def": "No es solo «torcer» (doblar): torcer por significa echar porras.",
+     "example": "Eu torço pela seleção."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-b1-3-1",
+     "type": "gap",
+     "prompt": "Não encontro os óculos; estou ___ há meia hora. (buscando)",
+     "answers": [
+      "procurando"
+     ],
+     "explain": "Buscar se dice procurar."
+    },
+    {
+     "id": "fa-b1-3-2",
+     "type": "gap",
+     "prompt": "Meu pai ficou ___ porque cheguei tarde. (enojado)",
+     "answers": [
+      "bravo"
+     ],
+     "explain": "Enojado es bravo."
+    },
+    {
+     "id": "fa-b1-3-3",
+     "type": "gap",
+     "prompt": "Ela está ___ há dois anos com o Rafael: vão se casar em junho. (comprometida: n…)",
+     "answers": [
+      "noiva"
+     ],
+     "explain": "Noiva es la prometida."
+    },
+    {
+     "id": "fa-b1-3-4",
+     "type": "gap",
+     "prompt": "Hoje à noite vamos ___ ao jogo na televisão. (ver)",
+     "answers": [
+      "assistir"
+     ],
+     "explain": "Ver un partido es assistir a."
+    },
+    {
+     "id": "fa-b1-3-5",
+     "type": "gap",
+     "prompt": "Ele fez um gol e eu gritei: eu ___ muito por esse time! (apoyo, verbo torcer)",
+     "answers": [
+      "torço"
+     ],
+     "explain": "Torcer por es apoyar a un equipo."
+    },
+    {
+     "id": "fa-b1-3-6",
+     "type": "choice",
+     "prompt": "«O João é muito corajoso» quer dizer que ele é…",
+     "options": [
+      "apaixonado",
+      "valente",
+      "zangado"
+     ],
+     "answer": 1,
+     "explain": "Valiente es corajoso; bravo suele ser enojado."
+    },
+    {
+     "id": "fa-b1-3-7",
+     "type": "choice",
+     "prompt": "Você reparou que ela mudou o cabelo? «Reparar» aqui significa…",
+     "options": [
+      "consertar",
+      "notar",
+      "separar"
+     ],
+     "answer": 1,
+     "explain": "Reparar em es fijarse."
+    },
+    {
+     "id": "fa-b1-3-8",
+     "type": "choice",
+     "prompt": "Carlos está apaixonado pela Bia. Isso quer dizer que ele…",
+     "options": [
+      "está enamorado dela",
+      "está bravo com ela",
+      "é irmão dela"
+     ],
+     "answer": 0,
+     "explain": "Apaixonado es enamorado."
+    },
+    {
+     "id": "fa-b1-3-9",
+     "type": "fix",
+     "prompt": "Esse filme me aborreceu tanto que dormi.",
+     "answers": [
+      "Esse filme me entediou tanto que dormi.",
+      "Esse filme me entediou tanto que eu dormi.",
+      "Esse filme me entediou tanto que adormeci."
+     ],
+     "explain": "Aburrir es entediar; aborrecer es molestar."
+    },
+    {
+     "id": "fa-b1-3-10",
+     "type": "fix",
+     "prompt": "Vamos assistir o show na sexta.",
+     "answers": [
+      "Vamos assistir ao show na sexta.",
+      "Vamos assistir ao show na sexta-feira."
+     ],
+     "explain": "En la norma culta, assistir (ver) pide a."
+    },
+    {
+     "id": "fa-b1-3-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "meu",
+      "namorado",
+      "quando",
+      "bravo",
+      "atrasada",
+      "chego",
+      "fica"
+     ],
+     "answers": [
+      "Meu namorado fica bravo quando chego atrasada.",
+      "Quando chego atrasada, meu namorado fica bravo."
+     ],
+     "explain": "Namorado es novio; bravo, enojado."
+    },
+    {
+     "id": "fa-b1-3-12",
+     "type": "translate",
+     "prompt": "Mi novio está viendo el partido.",
+     "answers": [
+      "Meu namorado está assistindo ao jogo.",
+      "O meu namorado está assistindo ao jogo.",
+      "Meu namorado está vendo o jogo.",
+      "O meu namorado está vendo o jogo."
+     ],
+     "explain": "Novio es namorado; ver un partido, assistir ao jogo."
+    }
+   ]
+  },
+  {
+   "id": "fa-b2-1",
+   "level": "B2",
+   "title": "Adverbios y conectores engañosos",
+   "intro": "Pequeñas palabras que cambian todo el sentido de una frase.",
+   "learn": [
+    {
+     "id": "fa-b2-1-w1",
+     "en": "todavia",
+     "es": "sin embargo",
+     "def": "No es «todavía»: significa sin embargo; todavía se dice ainda.",
+     "example": "Estudou muito; todavia, não passou."
+    },
+    {
+     "id": "fa-b2-1-w2",
+     "en": "entretanto",
+     "es": "sin embargo",
+     "def": "No es «entretanto» (mientras tanto) en el uso común: significa sin embargo; mientras tanto se dice enquanto isso.",
+     "example": "O plano é bom; entretanto, é caro."
+    },
+    {
+     "id": "fa-b2-1-w3",
+     "en": "apenas",
+     "es": "solamente",
+     "def": "No es «apenas» (casi no): significa solamente.",
+     "example": "Temos apenas dez minutos."
+    },
+    {
+     "id": "fa-b2-1-w4",
+     "en": "logo",
+     "es": "enseguida, pronto",
+     "def": "No es «luego» (después, sin prisa): significa enseguida o pronto; después se dice depois.",
+     "example": "Volto logo."
+    },
+    {
+     "id": "fa-b2-1-w5",
+     "en": "enquanto",
+     "es": "mientras",
+     "def": "No es «en cuanto»: significa mientras; en cuanto se dice assim que o logo que.",
+     "example": "Li o jornal enquanto esperava."
+    },
+    {
+     "id": "fa-b2-1-w6",
+     "en": "aliás",
+     "es": "por cierto, es más",
+     "def": "No es «alias»: sirve para añadir o corregir algo; el alias se dice apelido o codinome.",
+     "example": "Ele é médico; aliás, um ótimo médico."
+    },
+    {
+     "id": "fa-b2-1-w7",
+     "en": "embora",
+     "es": "aunque",
+     "def": "No es «en buena hora»: como conector significa aunque y pide subjuntivo; ir embora significa irse.",
+     "example": "Embora esteja cansado, vou sair."
+    },
+    {
+     "id": "fa-b2-1-w8",
+     "en": "mal",
+     "es": "apenas, en cuanto",
+     "def": "No es solo «mal»: mal + verbo significa apenas.",
+     "example": "Mal cheguei, o telefone tocou."
+    },
+    {
+     "id": "fa-b2-1-w9",
+     "en": "afinal",
+     "es": "al fin y al cabo, a fin de cuentas",
+     "def": "No es «afinar» ni solo «al final»: significa a fin de cuentas.",
+     "example": "Afinal, o que você quer?"
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-b2-1-1",
+     "type": "gap",
+     "prompt": "Ele ainda não chegou. ___ isso, vamos pedir um café. (mientras)",
+     "answers": [
+      "Enquanto"
+     ],
+     "explain": "Enquanto isso significa mientras tanto."
+    },
+    {
+     "id": "fa-b2-1-2",
+     "type": "gap",
+     "prompt": "Ela ___ não respondeu ao meu e-mail. (todavía)",
+     "answers": [
+      "ainda"
+     ],
+     "explain": "Todavía se dice ainda."
+    },
+    {
+     "id": "fa-b2-1-3",
+     "type": "gap",
+     "prompt": "___ eu entrei no ônibus, começou a chover. (apenas: m…)",
+     "answers": [
+      "Mal"
+     ],
+     "explain": "Mal + verbo indica que algo acaba de pasar."
+    },
+    {
+     "id": "fa-b2-1-4",
+     "type": "gap",
+     "prompt": "___ chova, o evento será ao ar livre. (aunque: em…)",
+     "answers": [
+      "Embora"
+     ],
+     "explain": "Embora + subjuntivo significa aunque."
+    },
+    {
+     "id": "fa-b2-1-5",
+     "type": "gap",
+     "prompt": "Não se preocupe, a reunião é rápida: volto ___. (pronto, l…)",
+     "answers": [
+      "logo"
+     ],
+     "explain": "Logo significa enseguida."
+    },
+    {
+     "id": "fa-b2-1-6",
+     "type": "choice",
+     "prompt": "«O hotel é ótimo; todavia, fica longe.» «Todavia» indica…",
+     "options": [
+      "tempo (até agora)",
+      "causa",
+      "oposição"
+     ],
+     "answer": 2,
+     "explain": "Todavia es sin embargo."
+    },
+    {
+     "id": "fa-b2-1-7",
+     "type": "choice",
+     "prompt": "«Temos apenas um dia.» Qual palavra tem o mesmo sentido de «apenas»?",
+     "options": [
+      "somente",
+      "talvez",
+      "quase nunca"
+     ],
+     "answer": 0,
+     "explain": "Apenas significa solamente."
+    },
+    {
+     "id": "fa-b2-1-8",
+     "type": "choice",
+     "prompt": "«Gosto de café. Aliás, tomo três por dia.» «Aliás» serve para…",
+     "options": [
+      "dar um segundo nome",
+      "acrescentar uma informação",
+      "negar o que foi dito"
+     ],
+     "answer": 1,
+     "explain": "Aliás añade o precisa algo."
+    },
+    {
+     "id": "fa-b2-1-9",
+     "type": "fix",
+     "prompt": "Todavia não terminei o relatório.",
+     "answers": [
+      "Ainda não terminei o relatório.",
+      "Eu ainda não terminei o relatório.",
+      "Não terminei o relatório ainda."
+     ],
+     "explain": "Todavía es ainda."
+    },
+    {
+     "id": "fa-b2-1-10",
+     "type": "fix",
+     "prompt": "Enquanto eu chegar em casa, te ligo.",
+     "answers": [
+      "Assim que eu chegar em casa, te ligo.",
+      "Logo que eu chegar em casa, te ligo.",
+      "Assim que eu chegar em casa, ligo para você.",
+      "Assim que chegar em casa, te ligo.",
+      "Quando eu chegar em casa, te ligo.",
+      "Assim que eu chegar em casa, eu te ligo."
+     ],
+     "explain": "En cuanto se dice assim que o logo que."
+    },
+    {
+     "id": "fa-b2-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "muito",
+      "sabe",
+      "ele",
+      "jovem",
+      "seja",
+      "embora"
+     ],
+     "answers": [
+      "Embora ele seja jovem, sabe muito.",
+      "Sabe muito, embora ele seja jovem."
+     ],
+     "explain": "Embora pide subjuntivo."
+    },
+    {
+     "id": "fa-b2-1-12",
+     "type": "translate",
+     "prompt": "Solo tengo cinco minutos.",
+     "answers": [
+      "Tenho apenas cinco minutos.",
+      "Eu tenho apenas cinco minutos.",
+      "Só tenho cinco minutos.",
+      "Eu só tenho cinco minutos.",
+      "Tenho só cinco minutos.",
+      "Eu tenho só cinco minutos."
+     ],
+     "explain": "Solo se dice só o apenas."
+    }
+   ]
+  },
+  {
+   "id": "fa-b2-2",
+   "level": "B2",
+   "title": "Noticias, gobierno y trámites",
+   "intro": "Vocabulario de periódicos y oficinas públicas que no conviene traducir a la ligera.",
+   "learn": [
+    {
+     "id": "fa-b2-2-w1",
+     "en": "acreditar",
+     "es": "creer",
+     "def": "No es «acreditar»: significa creer; acreditar se dice credenciar o comprovar.",
+     "example": "Não acredito nessa notícia."
+    },
+    {
+     "id": "fa-b2-2-w2",
+     "en": "o expediente",
+     "es": "el horario de trabajo",
+     "def": "No es el «expediente» (archivo): es la jornada de atención; el archivo se dice o processo o o dossiê.",
+     "example": "O expediente termina às cinco."
+    },
+    {
+     "id": "fa-b2-2-w3",
+     "en": "apurar",
+     "es": "investigar; contar (votos)",
+     "def": "No es «apurar» (dar prisa): significa investigar o hacer el escrutinio; apurar se dice apressar.",
+     "example": "A polícia vai apurar o caso."
+    },
+    {
+     "id": "fa-b2-2-w4",
+     "en": "exonerar",
+     "es": "destituir de un cargo",
+     "def": "No es «exonerar» (absolver): significa quitar de un cargo; absolver se dice absolver o inocentar.",
+     "example": "O governador decidiu exonerar o secretário."
+    },
+    {
+     "id": "fa-b2-2-w5",
+     "en": "a prefeitura",
+     "es": "la presidencia municipal",
+     "def": "No es una «prefectura»: es el gobierno del municipio.",
+     "example": "A prefeitura vai reformar a praça."
+    },
+    {
+     "id": "fa-b2-2-w6",
+     "en": "o concurso",
+     "es": "la oposición para un empleo público",
+     "def": "No es cualquier «concurso» de premios: con frecuencia es el examen para un puesto público.",
+     "example": "Ela passou num concurso público."
+    },
+    {
+     "id": "fa-b2-2-w7",
+     "en": "a vaga",
+     "es": "la vacante; el lugar libre",
+     "def": "No es «vaga» (perezosa o imprecisa) en este uso: es una plaza disponible.",
+     "example": "Há uma vaga para professor."
+    },
+    {
+     "id": "fa-b2-2-w8",
+     "en": "eventualmente",
+     "es": "ocasionalmente, quizá",
+     "def": "No es «finalmente»: significa de vez en cuando o posiblemente; finalmente se dice finalmente o por fim.",
+     "example": "Eventualmente trabalho aos sábados."
+    },
+    {
+     "id": "fa-b2-2-w9",
+     "en": "a ocorrência",
+     "es": "el incidente; el reporte policial",
+     "def": "No es «ocurrencia» (idea chistosa): es un suceso registrado.",
+     "example": "Registramos a ocorrência na delegacia."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-b2-2-1",
+     "type": "gap",
+     "prompt": "Não ___ em tudo o que leio na internet. (creo)",
+     "answers": [
+      "acredito"
+     ],
+     "explain": "Creer se dice acreditar."
+    },
+    {
+     "id": "fa-b2-2-2",
+     "type": "gap",
+     "prompt": "O ___ do banco vai até as quatro da tarde. (horario de atención)",
+     "answers": [
+      "expediente"
+     ],
+     "explain": "Expediente es la jornada."
+    },
+    {
+     "id": "fa-b2-2-3",
+     "type": "gap",
+     "prompt": "A ___ anunciou novas ciclovias na cidade. (gobierno municipal)",
+     "answers": [
+      "prefeitura"
+     ],
+     "explain": "El municipio gobierna desde a prefeitura."
+    },
+    {
+     "id": "fa-b2-2-4",
+     "type": "gap",
+     "prompt": "O estacionamento está cheio: não há nenhuma ___. (lugar libre)",
+     "answers": [
+      "vaga"
+     ],
+     "explain": "Un lugar libre es uma vaga."
+    },
+    {
+     "id": "fa-b2-2-5",
+     "type": "gap",
+     "prompt": "Depois do roubo, fomos à delegacia registrar a ___. (reporte)",
+     "answers": [
+      "ocorrência"
+     ],
+     "explain": "A ocorrência es el reporte del incidente."
+    },
+    {
+     "id": "fa-b2-2-6",
+     "type": "choice",
+     "prompt": "«O ministro foi exonerado» quer dizer que ele…",
+     "options": [
+      "perdeu o cargo",
+      "foi declarado inocente",
+      "recebeu um prêmio"
+     ],
+     "answer": 0,
+     "explain": "Exonerar es destituir."
+    },
+    {
+     "id": "fa-b2-2-7",
+     "type": "choice",
+     "prompt": "«Vamos apurar os fatos» significa que vamos…",
+     "options": [
+      "esconder os fatos",
+      "apressar os fatos",
+      "investigar os fatos"
+     ],
+     "answer": 2,
+     "explain": "Apurar es investigar."
+    },
+    {
+     "id": "fa-b2-2-8",
+     "type": "choice",
+     "prompt": "«Eventualmente almoço fora» quer dizer que almoço fora…",
+     "options": [
+      "todos os dias",
+      "às vezes",
+      "finalmente, depois de muito tempo"
+     ],
+     "answer": 1,
+     "explain": "Eventualmente es de vez en cuando."
+    },
+    {
+     "id": "fa-b2-2-9",
+     "type": "fix",
+     "prompt": "Estou apurado: a reunião começa em dois minutos.",
+     "answers": [
+      "Estou com pressa: a reunião começa em dois minutos.",
+      "Estou apressado: a reunião começa em dois minutos.",
+      "Eu estou com pressa: a reunião começa em dois minutos."
+     ],
+     "explain": "Tener prisa es estar com pressa."
+    },
+    {
+     "id": "fa-b2-2-10",
+     "type": "fix",
+     "prompt": "Ela passou num concurso de oposições do governo.",
+     "answers": [
+      "Ela passou num concurso público do governo.",
+      "Ela passou num concurso do governo.",
+      "Ela passou em um concurso público do governo.",
+      "Ela passou em um concurso do governo."
+     ],
+     "explain": "En Brasil es um concurso público."
+    },
+    {
+     "id": "fa-b2-2-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "apurando",
+      "que",
+      "o",
+      "ainda",
+      "aconteceu",
+      "a",
+      "está",
+      "polícia"
+     ],
+     "answers": [
+      "A polícia ainda está apurando o que aconteceu."
+     ],
+     "explain": "Apurar es investigar."
+    },
+    {
+     "id": "fa-b2-2-12",
+     "type": "translate",
+     "prompt": "No creo que la presidencia municipal haga algo.",
+     "answers": [
+      "Não acredito que a prefeitura faça algo.",
+      "Eu não acredito que a prefeitura faça algo.",
+      "Não acredito que a prefeitura faça alguma coisa.",
+      "Eu não acredito que a prefeitura faça alguma coisa.",
+      "Não acho que a prefeitura faça algo.",
+      "Não acho que a prefeitura faça alguma coisa.",
+      "Eu não acho que a prefeitura faça nada.",
+      "Não acredito que a prefeitura vá fazer algo."
+     ],
+     "explain": "Creer es acreditar y pide subjuntivo al negar."
+    }
+   ]
+  },
+  {
+   "id": "fa-c1-1",
+   "level": "C1",
+   "title": "Matices en la vida social y cultural",
+   "intro": "Errores sutiles que delatan el portuñol incluso en niveles avanzados.",
+   "learn": [
+    {
+     "id": "fa-c1-1-w1",
+     "en": "o sucesso",
+     "es": "el éxito",
+     "def": "No es «suceso»: significa éxito; un suceso se dice um acontecimento.",
+     "example": "O livro foi um sucesso."
+    },
+    {
+     "id": "fa-c1-1-w2",
+     "en": "o compromisso",
+     "es": "la cita, el pendiente",
+     "def": "No es solo «compromiso» moral o nupcial: es una cita u obligación en la agenda.",
+     "example": "Tenho um compromisso às três."
+    },
+    {
+     "id": "fa-c1-1-w3",
+     "en": "pronto",
+     "es": "listo",
+     "def": "No es «pronto» (en poco tiempo): significa listo; pronto se dice logo o em breve.",
+     "example": "O jantar está pronto."
+    },
+    {
+     "id": "fa-c1-1-w4",
+     "en": "o romance",
+     "es": "la novela",
+     "def": "No es solo un «romance» amoroso: es la novela literaria.",
+     "example": "Ela escreveu um romance histórico."
+    },
+    {
+     "id": "fa-c1-1-w5",
+     "en": "a novela",
+     "es": "la telenovela",
+     "def": "No es la «novela» literaria: es la telenovela; la novela se dice o romance.",
+     "example": "Minha avó assiste à novela das nove."
+    },
+    {
+     "id": "fa-c1-1-w6",
+     "en": "presumido",
+     "es": "vanidoso, presuntuoso",
+     "def": "No es «presumido» como supuesto: describe a alguien vanidoso; supuesto se dice presumível o suposto.",
+     "example": "Ele é tão presumido que só fala de si."
+    },
+    {
+     "id": "fa-c1-1-w7",
+     "en": "envolver",
+     "es": "involucrar; envolver",
+     "def": "No es solo «envolver» un paquete: con frecuencia significa involucrar.",
+     "example": "O projeto envolve toda a escola."
+    },
+    {
+     "id": "fa-c1-1-w8",
+     "en": "o cumprimento",
+     "es": "el saludo; el cumplimiento",
+     "def": "No es «cumplido» de elogio ni largo: es saludo o cumplimiento; el elogio se dice o elogio.",
+     "example": "Ele respondeu ao meu cumprimento."
+    },
+    {
+     "id": "fa-c1-1-w9",
+     "en": "constranger",
+     "es": "incomodar, avergonzar",
+     "def": "No es «constreñir» en el uso diario: significa poner a alguém em situação embaraçosa.",
+     "example": "Não quero constranger ninguém."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-c1-1-1",
+     "type": "gap",
+     "prompt": "A peça foi um ___: os ingressos acabaram. (éxito)",
+     "answers": [
+      "sucesso"
+     ],
+     "explain": "Éxito es sucesso."
+    },
+    {
+     "id": "fa-c1-1-2",
+     "type": "gap",
+     "prompt": "Pode vir comer: o almoço já está ___. (listo)",
+     "answers": [
+      "pronto"
+     ],
+     "explain": "Listo se dice pronto."
+    },
+    {
+     "id": "fa-c1-1-3",
+     "type": "gap",
+     "prompt": "Hoje não posso; tenho um ___ com o dentista. (cita)",
+     "answers": [
+      "compromisso"
+     ],
+     "explain": "Una cita en la agenda es um compromisso."
+    },
+    {
+     "id": "fa-c1-1-4",
+     "type": "gap",
+     "prompt": "Estou lendo um ___ de 500 páginas. (novela literaria)",
+     "answers": [
+      "romance"
+     ],
+     "explain": "La novela literaria es o romance."
+    },
+    {
+     "id": "fa-c1-1-5",
+     "type": "gap",
+     "prompt": "A pergunta indiscreta acabou por ___ a convidada. (incomodar: const…)",
+     "answers": [
+      "constranger"
+     ],
+     "explain": "Constranger es avergonzar."
+    },
+    {
+     "id": "fa-c1-1-6",
+     "type": "choice",
+     "prompt": "«A novela termina na sexta» refere-se a…",
+     "options": [
+      "um programa de televisão",
+      "uma notícia de jornal",
+      "um livro de contos"
+     ],
+     "answer": 0,
+     "explain": "A novela es la telenovela."
+    },
+    {
+     "id": "fa-c1-1-7",
+     "type": "choice",
+     "prompt": "Um homem presumido é um homem…",
+     "options": [
+      "muito tímido",
+      "vaidoso",
+      "supostamente culpado"
+     ],
+     "answer": 1,
+     "explain": "Presumido es vanidoso."
+    },
+    {
+     "id": "fa-c1-1-8",
+     "type": "choice",
+     "prompt": "«O acidente foi um acontecimento triste.» Em espanhol, «acontecimento» é…",
+     "options": [
+      "compromiso",
+      "éxito",
+      "suceso"
+     ],
+     "answer": 2,
+     "explain": "Suceso es acontecimento; sucesso es éxito."
+    },
+    {
+     "id": "fa-c1-1-9",
+     "type": "fix",
+     "prompt": "Voltarei pronto com as respostas.",
+     "answers": [
+      "Voltarei logo com as respostas.",
+      "Voltarei em breve com as respostas.",
+      "Eu voltarei logo com as respostas.",
+      "Voltarei já com as respostas."
+     ],
+     "explain": "Pronto (en poco tiempo) es logo o em breve."
+    },
+    {
+     "id": "fa-c1-1-10",
+     "type": "fix",
+     "prompt": "Obrigada pelo cumplido: você é muito gentil.",
+     "answers": [
+      "Obrigada pelo elogio: você é muito gentil.",
+      "Obrigada pelo elogio, você é muito gentil."
+     ],
+     "explain": "Un cumplido es um elogio; cumprimento es saludo."
+    },
+    {
+     "id": "fa-c1-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "o",
+      "muita",
+      "gente",
+      "sucesso",
+      "do",
+      "envolve",
+      "projeto"
+     ],
+     "answers": [
+      "O sucesso do projeto envolve muita gente."
+     ],
+     "explain": "Sucesso es éxito; envolver, involucrar."
+    },
+    {
+     "id": "fa-c1-1-12",
+     "type": "translate",
+     "prompt": "Ese suceso no tuvo ningún éxito en la prensa.",
+     "answers": [
+      "Esse acontecimento não teve nenhum sucesso na imprensa.",
+      "Esse acontecimento não fez nenhum sucesso na imprensa.",
+      "Esse acontecimento não teve sucesso nenhum na imprensa.",
+      "Esse acontecimento não fez sucesso nenhum na imprensa.",
+      "Aquele acontecimento não teve nenhum sucesso na imprensa.",
+      "Aquele acontecimento não fez nenhum sucesso na imprensa."
+     ],
+     "explain": "Suceso = acontecimento; éxito = sucesso."
+    }
+   ]
+  },
+  {
+   "id": "fa-c1-2",
+   "level": "C1",
+   "title": "Acciones, objetos y carácter",
+   "intro": "Vocabulario preciso para relatos y descripciones donde el parecido engaña.",
+   "learn": [
+    {
+     "id": "fa-c1-2-w1",
+     "en": "espantar",
+     "es": "asustar, ahuyentar; asombrar",
+     "def": "No es solo «espantar»: espantoso puede significar asombroso, y ficar espantado es quedarse sorprendido.",
+     "example": "Fiquei espantado com o preço."
+    },
+    {
+     "id": "fa-c1-2-w2",
+     "en": "desastrado",
+     "es": "torpe",
+     "def": "No es «desastrado» (desaliñado o desafortunado): significa torpe.",
+     "example": "Sou tão desastrado que quebrei o copo."
+    },
+    {
+     "id": "fa-c1-2-w3",
+     "en": "espremer",
+     "es": "exprimir",
+     "def": "Ojo: para sacar jugo es espremer, no exprimir.",
+     "example": "Esprema dois limões."
+    },
+    {
+     "id": "fa-c1-2-w4",
+     "en": "exprimir",
+     "es": "expresar",
+     "def": "No es «exprimir» (sacar jugo): significa expresar.",
+     "example": "É difícil exprimir o que sinto."
+    },
+    {
+     "id": "fa-c1-2-w5",
+     "en": "o legume",
+     "es": "la verdura (de guiso)",
+     "def": "No es «legumbre» (frijol, lenteja): en Brasil son verduras como zanahoria o papa.",
+     "example": "Cenoura e batata são legumes."
+    },
+    {
+     "id": "fa-c1-2-w6",
+     "en": "polido",
+     "es": "cortés; pulido",
+     "def": "No es solo «pulido»: aplicado a personas significa cortés.",
+     "example": "Ele é sempre muito polido."
+    },
+    {
+     "id": "fa-c1-2-w7",
+     "en": "o ralo",
+     "es": "la coladera, el desagüe",
+     "def": "No es «ralo» (escaso): como sustantivo es la coladera.",
+     "example": "O cabelo entupiu o ralo."
+    },
+    {
+     "id": "fa-c1-2-w8",
+     "en": "a habilitação",
+     "es": "la licencia de conducir",
+     "def": "No es una «habilitación» cualquiera: a carteira de habilitação es la licencia de manejo.",
+     "example": "Esqueci minha habilitação em casa."
+    },
+    {
+     "id": "fa-c1-2-w9",
+     "en": "atrapalhar",
+     "es": "estorbar, entorpecer",
+     "def": "No es «atrapar»: significa estorbar o confundir; atrapar se dice pegar o apanhar.",
+     "example": "O barulho atrapalha meu trabalho."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-c1-2-1",
+     "type": "gap",
+     "prompt": "Antes de fazer o suco, ___ as laranjas. (exprima: verbo espremer, você)",
+     "answers": [
+      "esprema",
+      "espreme"
+     ],
+     "explain": "Exprimir fruta es espremer."
+    },
+    {
+     "id": "fa-c1-2-2",
+     "type": "gap",
+     "prompt": "Faltam-me palavras para ___ a minha gratidão. (expresar)",
+     "answers": [
+      "exprimir",
+      "expressar"
+     ],
+     "explain": "Exprimir es expresar."
+    },
+    {
+     "id": "fa-c1-2-3",
+     "type": "gap",
+     "prompt": "A água não desce porque o ___ está entupido. (coladera)",
+     "answers": [
+      "ralo"
+     ],
+     "explain": "La coladera es o ralo."
+    },
+    {
+     "id": "fa-c1-2-4",
+     "type": "gap",
+     "prompt": "Para dirigir no Brasil, leve a sua carteira de ___. (licencia de manejo)",
+     "answers": [
+      "habilitação"
+     ],
+     "explain": "A habilitação es la licencia."
+    },
+    {
+     "id": "fa-c1-2-5",
+     "type": "gap",
+     "prompt": "Desligue a música, por favor: ela me ___. (estorba, atrapalhar)",
+     "answers": [
+      "atrapalha"
+     ],
+     "explain": "Atrapalhar es estorbar."
+    },
+    {
+     "id": "fa-c1-2-6",
+     "type": "choice",
+     "prompt": "Uma pessoa desastrada…",
+     "options": [
+      "derruba e quebra coisas com frequência",
+      "anda sempre mal vestida",
+      "nunca tem sorte no jogo"
+     ],
+     "answer": 0,
+     "explain": "Desastrado es torpe."
+    },
+    {
+     "id": "fa-c1-2-7",
+     "type": "choice",
+     "prompt": "Qual destes é um «legume» no uso brasileiro?",
+     "options": [
+      "a abobrinha",
+      "o peixe",
+      "o feijão-preto seco"
+     ],
+     "answer": 0,
+     "explain": "Legume es una verdura como a abobrinha."
+    },
+    {
+     "id": "fa-c1-2-8",
+     "type": "choice",
+     "prompt": "«Ela foi muito polida com os visitantes» quer dizer que foi…",
+     "options": [
+      "brilhante como um metal",
+      "fria e grosseira",
+      "cortês"
+     ],
+     "answer": 2,
+     "explain": "Polido es cortés."
+    },
+    {
+     "id": "fa-c1-2-9",
+     "type": "fix",
+     "prompt": "O gato tentou atrapar o passarinho.",
+     "answers": [
+      "O gato tentou pegar o passarinho.",
+      "O gato tentou apanhar o passarinho.",
+      "O gato tentou agarrar o passarinho."
+     ],
+     "explain": "Atrapar es pegar o apanhar."
+    },
+    {
+     "id": "fa-c1-2-10",
+     "type": "fix",
+     "prompt": "Ela não conseguiu espremer a sua opinião com clareza.",
+     "answers": [
+      "Ela não conseguiu exprimir a sua opinião com clareza.",
+      "Ela não conseguiu expressar a sua opinião com clareza.",
+      "Ela não conseguiu exprimir sua opinião com clareza.",
+      "Ela não conseguiu expressar sua opinião com clareza."
+     ],
+     "explain": "Una opinión se exprime o expressa; espremer es para jugos."
+    },
+    {
+     "id": "fa-c1-2-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "o",
+      "ralo",
+      "com",
+      "tamanho",
+      "do",
+      "espantada",
+      "fiquei"
+     ],
+     "answers": [
+      "Fiquei espantada com o tamanho do ralo."
+     ],
+     "explain": "Espantado significa sorprendido."
+    },
+    {
+     "id": "fa-c1-2-12",
+     "type": "translate",
+     "prompt": "Mi primo es muy torpe y siempre estorba en la cocina.",
+     "answers": [
+      "Meu primo é muito desastrado e sempre atrapalha na cozinha.",
+      "O meu primo é muito desastrado e sempre atrapalha na cozinha.",
+      "Meu primo é muito desajeitado e sempre atrapalha na cozinha.",
+      "O meu primo é muito desajeitado e sempre atrapalha na cozinha."
+     ],
+     "explain": "Torpe es desastrado; estorbar, atrapalhar."
+    }
+   ]
+  },
+  {
+   "id": "fa-c2-1",
+   "level": "C2",
+   "title": "Falsos amigos del registro culto",
+   "intro": "En textos jurídicos, periodísticos y literarios abundan formas que parecen transparentes y no lo son.",
+   "learn": [
+    {
+     "id": "fa-c2-1-w1",
+     "en": "despido",
+     "es": "desnudo, despojado",
+     "def": "No es «despido» laboral: significa desnudo o desprovisto; el despido se dice a demissão.",
+     "example": "Fez um discurso despido de ornamentos."
+    },
+    {
+     "id": "fa-c2-1-w2",
+     "en": "recorrer",
+     "es": "apelar; acudir",
+     "def": "No es «recorrer» (un lugar): significa apelar o acudir a; recorrer se dice percorrer.",
+     "example": "A defesa vai recorrer da sentença."
+    },
+    {
+     "id": "fa-c2-1-w3",
+     "en": "percorrer",
+     "es": "recorrer (un trayecto)",
+     "def": "No es «percutir»: significa recorrer una distancia o lugar.",
+     "example": "Percorremos o litoral de carro."
+    },
+    {
+     "id": "fa-c2-1-w4",
+     "en": "conquanto",
+     "es": "aunque",
+     "def": "No es «con cuanto» ni «con tal que»: es una concesiva culta, equivale a embora.",
+     "example": "Conquanto seja tarde, prosseguiremos."
+    },
+    {
+     "id": "fa-c2-1-w5",
+     "en": "porquanto",
+     "es": "puesto que",
+     "def": "No es «por cuanto» en toda su extensión ni interrogativo: equivale a porque o visto que.",
+     "example": "O pedido foi negado, porquanto faltavam provas."
+    },
+    {
+     "id": "fa-c2-1-w6",
+     "en": "sequer",
+     "es": "siquiera, ni siquiera",
+     "def": "Aunque se parece a «siquiera», se usa con negación (nem sequer); no confundir con o sequestro.",
+     "example": "Ele nem sequer leu o contrato."
+    },
+    {
+     "id": "fa-c2-1-w7",
+     "en": "escusado",
+     "es": "innecesario",
+     "def": "No es «excusado» (baño): significa innecesario; el baño se dice o banheiro.",
+     "example": "É escusado dizer que todos aplaudiram."
+    },
+    {
+     "id": "fa-c2-1-w8",
+     "en": "vultoso",
+     "es": "cuantioso",
+     "def": "No es «voluminoso» de cuerpo: se dice de sumas o cifras muy grandes; no confundir con vultuoso.",
+     "example": "A obra exigiu um investimento vultoso."
+    },
+    {
+     "id": "fa-c2-1-w9",
+     "en": "a ilação",
+     "es": "la inferencia",
+     "def": "No es «ilusión» ni «dilación»: significa conclusión inferida; la dilación se dice a demora.",
+     "example": "Não tire ilações precipitadas."
+    }
+   ],
+   "items": [
+    {
+     "id": "fa-c2-1-1",
+     "type": "gap",
+     "prompt": "O réu decidiu ___ ao tribunal superior. (apelar: rec…)",
+     "answers": [
+      "recorrer"
+     ],
+     "explain": "Recorrer es apelar o acudir."
+    },
+    {
+     "id": "fa-c2-1-2",
+     "type": "gap",
+     "prompt": "Precisamos ___ cem quilômetros antes do anoitecer. (recorrer un trayecto)",
+     "answers": [
+      "percorrer"
+     ],
+     "explain": "Recorrer una distancia es percorrer."
+    },
+    {
+     "id": "fa-c2-1-3",
+     "type": "gap",
+     "prompt": "Ela saiu sem ___ se despedir. (siquiera)",
+     "answers": [
+      "sequer"
+     ],
+     "explain": "Sem sequer significa sin siquiera."
+    },
+    {
+     "id": "fa-c2-1-4",
+     "type": "gap",
+     "prompt": "O banco perdeu uma quantia ___ no negócio. (cuantiosa: vul…)",
+     "answers": [
+      "vultosa"
+     ],
+     "explain": "Vultoso califica sumas grandes."
+    },
+    {
+     "id": "fa-c2-1-5",
+     "type": "gap",
+     "prompt": "É um estilo ___ de qualquer enfeite. (desprovisto: desp…)",
+     "answers": [
+      "despido"
+     ],
+     "explain": "Despido de significa desprovisto de."
+    },
+    {
+     "id": "fa-c2-1-6",
+     "type": "choice",
+     "prompt": "«Conquanto o texto seja longo, é claro.» «Conquanto» equivale a…",
+     "options": [
+      "porque",
+      "desde que",
+      "embora"
+     ],
+     "answer": 2,
+     "explain": "Conquanto es concesiva."
+    },
+    {
+     "id": "fa-c2-1-7",
+     "type": "choice",
+     "prompt": "«A multa foi anulada, porquanto não houve infração.» «Porquanto» indica…",
+     "options": [
+      "concessão",
+      "causa",
+      "finalidade"
+     ],
+     "answer": 1,
+     "explain": "Porquanto equivale a porque."
+    },
+    {
+     "id": "fa-c2-1-8",
+     "type": "choice",
+     "prompt": "«É escusado repetir o aviso» quer dizer que repeti-lo é…",
+     "options": [
+      "desnecessário",
+      "proibido por lei",
+      "obrigatório"
+     ],
+     "answer": 0,
+     "explain": "Escusado es innecesario."
+    },
+    {
+     "id": "fa-c2-1-9",
+     "type": "fix",
+     "prompt": "Os turistas recorreram o centro histórico a pé.",
+     "answers": [
+      "Os turistas percorreram o centro histórico a pé."
+     ],
+     "explain": "Recorrer un lugar es percorrer."
+    },
+    {
+     "id": "fa-c2-1-10",
+     "type": "fix",
+     "prompt": "O despido de trinta funcionários causou protestos.",
+     "answers": [
+      "A demissão de trinta funcionários causou protestos.",
+      "A dispensa de trinta funcionários causou protestos."
+     ],
+     "explain": "El despido laboral es a demissão."
+    },
+    {
+     "id": "fa-c2-1-11",
+     "type": "order",
+     "prompt": "Ordena las palabras.",
+     "words": [
+      "se",
+      "tão",
+      "dados",
+      "de",
+      "poucos",
+      "ilações",
+      "tirar",
+      "podem",
+      "não"
+     ],
+     "answers": [
+      "Não se podem tirar ilações de tão poucos dados.",
+      "De tão poucos dados não se podem tirar ilações."
+     ],
+     "explain": "Ilação es inferencia."
+    },
+    {
+     "id": "fa-c2-1-12",
+     "type": "translate",
+     "prompt": "Ni siquiera apeló la sentencia.",
+     "answers": [
+      "Nem sequer recorreu da sentença.",
+      "Ele nem sequer recorreu da sentença.",
+      "Nem sequer recorreu contra a sentença.",
+      "Ele nem sequer recorreu contra a sentença.",
+      "Ela nem sequer recorreu da sentença."
+     ],
+     "explain": "Ni siquiera es nem sequer; apelar, recorrer de."
+    }
+   ]
+  }
+ ]
+}
