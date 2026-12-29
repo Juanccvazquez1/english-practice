@@ -52,11 +52,12 @@ a{color:var(--accent);text-decoration:none}
 .navbar{position:sticky;top:0;z-index:20;padding:calc(var(--sat) + 8px) 16px 8px;display:flex;align-items:center;gap:8px;min-height:44px;
   background:transparent;border-bottom:1px solid transparent;transition:background .2s,border-color .2s}
 .navbar.solid{background:var(--bar);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border-bottom-color:var(--sep)}
-.navbar .small-title{flex:1;text-align:center;font-weight:600;opacity:0;transition:opacity .2s}
+.navbar .small-title{flex:1;min-width:0;text-align:center;font-weight:600;opacity:0;transition:opacity .2s;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .navbar.solid .small-title{opacity:1}
-.navbar .side{width:88px;display:flex;align-items:center}
+.navbar .side{min-width:88px;max-width:38%;flex-shrink:0;display:flex;align-items:center}
+.back .bl{overflow:hidden;text-overflow:ellipsis;min-width:0}
 .navbar .side.right{justify-content:flex-end}
-.back{display:flex;align-items:center;gap:2px;color:var(--accent);font-size:17px;min-height:44px}
+.back{display:flex;align-items:center;gap:2px;color:var(--accent);font-size:17px;min-height:44px;white-space:nowrap;min-width:0;max-width:100%}
 .cloud{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:4px;white-space:nowrap}
 .cloud i{width:8px;height:8px;border-radius:99px;background:var(--muted);display:inline-block}
 .cloud.on i{background:var(--ok)}
@@ -581,7 +582,7 @@ function frame(title, opts={}){
   const v=view(); v.replaceChildren(); window.scrollTo({top:0});
   $("#smallTitle").textContent = title;
   const left=$("#navLeft"); left.replaceChildren();
-  if (opts.back) left.append(h("button",{class:"back",onclick:()=>go(opts.back)}, svg(IC.back,"svg"), opts.backLabel||"Back"));
+  if (opts.back) left.append(h("button",{class:"back",onclick:()=>go(opts.back)}, svg(IC.back,"svg"), h("span",{class:"bl"},opts.backLabel||"Back")));
   const head=h("div",{style:"padding-top:4px"}, h("h1",{class:"large"},title), opts.sub? h("p",{class:"sub"},opts.sub):null);
   v.append(head);
   if (titleObs) titleObs.disconnect();
